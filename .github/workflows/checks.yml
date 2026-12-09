@@ -14,4 +14,6 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: No checks defined yet
-        run: echo "No checks are defined yet. This job only proves that the required check works."
+        run: |
+          echo "Gate test: this check fails on purpose."
+          exit 1

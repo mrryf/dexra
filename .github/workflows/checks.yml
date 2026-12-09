@@ -1,0 +1,17 @@
+# Checks that every pull request must pass before it can be merged.
+# The branch rules on main require the job "checks".
+# No checks are defined yet: this job only proves that the mechanism works.
+name: Checks
+
+on:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    steps:
+      - name: No checks defined yet
+        run: echo "No checks are defined yet. This job only proves that the required check works."

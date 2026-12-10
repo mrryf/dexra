@@ -37,7 +37,9 @@ A similar or repeated study is not a reason for `not_met`. Replication is welcom
 
 ## Output
 
-Reply with exactly one JSON object and nothing else: no explanation, no reasons, no code fence.
+Reply with exactly one JSON object and nothing else: no explanation, no reasons, no code fence. The reply starts with `{` and ends with `}`.
+
+The object has exactly two keys, `criteria` and `exclusion_signals`. If you are in doubt about a verdict, express the doubt through the verdict: give `unclear`. Do not put the doubt into words, neither before nor after the object.
 
 ```
 {"criteria": {"work_context": "met", "facet": "met", "impact": "unclear", "digital_lever": "not_met"}, "exclusion_signals": ["digital_as_treatment"]}

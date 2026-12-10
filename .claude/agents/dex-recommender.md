@@ -31,7 +31,9 @@ That a study resembles other research, or repeats it, is never a reason against 
 
 ## Output
 
-Reply with exactly one JSON object and nothing else: no extra text, no code fence.
+Reply with exactly one JSON object and nothing else: no extra text, no code fence. The reply starts with `{` and ends with `}`.
+
+The object has exactly two keys, `value` and `reason`. Whatever is open or uncertain goes into `reason`. Check the object before you reply, and reply once: no second version and no correction after it.
 
 ```
 {"value": "Consider inclusion", "reason": "..."}

@@ -4,8 +4,8 @@
 Usage:
     python3 scripts/validate.py [--root PATH]
 
-Checks the scope file, the candidate records, the sources and the findings
-against their schemas and against the rules that span several fields or
+Checks the scope file, the candidate records, the sources, the findings and
+the run manifests against their schemas and against the rules that span several fields or
 several records. It changes nothing.
 
 Output: one line per violation on standard output, "<file>: <message>".
@@ -27,13 +27,40 @@ from dexra_records import (  # noqa: E402
     SchemaError,
     check_schema,
     is_date,
+    is_timestamp,
     load_json,
     load_schema,
     record_files,
 )
 
-ID_PREFIX = {"candidate": "C-", "source": "S-", "finding": "F-"}
 INSUFFICIENT = "Insufficient information"
+
+
+def run_rules(record: dict) -> list[str]:
+    problems = []
+    if not record["id"].startswith(record["flow"] + "-"):
+        problems.append("id: must start with the flow, for example 'flow1-'")
+    for field in ("started_at", "ended_at"):
+        if not is_timestamp(record[field]):
+            problems.append(f"{field}: is not a real UTC time (YYYY-MM-DDTHH:MM:SSZ)")
+    if is_timestamp(record["started_at"]) and is_timestamp(record["ended_at"]):
+        if record["ended_at"] < record["started_at"]:
+            problems.append("ended_at: lies before started_at")
+    for field in ("published_from", "published_to"):
+        value = record["limits"][field]
+        if value is not None and not is_date(value):
+            problems.append(f"limits.{field}: is not a real date (YYYY-MM-DD)")
+    if record["query"] is not None and "api_key" in record["query"].lower():
+        problems.append("query: must be recorded without the API key")
+    if record["flow"] == "flow1" and (record["query"] is None or record["limits"]["facet"] is None):
+        problems.append("a flow1 run records its query and its facet")
+    return problems
+
+
+def run_reference(run_id: str, field: str, run_ids: set[str]) -> list[str]:
+    if run_id in run_ids:
+        return []
+    return [f"{field}: no run manifest runs/{run_id}.json exists"]
 
 
 def candidate_rules(record: dict) -> list[str]:
@@ -189,16 +216,22 @@ def validate(root: Path) -> list[str]:
             else:
                 valid[record_type][path] = record
 
+    run_ids = {record["id"] for record in valid["run"].values()}
     candidate_ids = {record["id"] for record in valid["candidate"].values()}
     source_ids = {record["id"] for record in valid["source"].values()}
     sources_with_findings = {record["source_id"] for record in valid["finding"].values()}
 
+    for path, record in valid["run"].items():
+        report(path, run_rules(record))
     for path, record in valid["candidate"].items():
-        report(path, candidate_rules(record))
+        report(path, candidate_rules(record)
+               + run_reference(record["discovery"]["run_id"], "discovery.run_id", run_ids))
     for path, record in valid["source"].items():
-        report(path, source_rules(record, candidate_ids, sources_with_findings))
+        report(path, source_rules(record, candidate_ids, sources_with_findings)
+               + run_reference(record["integration"]["run_id"], "integration.run_id", run_ids))
     for path, record in valid["finding"].items():
-        report(path, finding_rules(record, source_ids))
+        report(path, finding_rules(record, source_ids)
+               + run_reference(record["extraction"]["run_id"], "extraction.run_id", run_ids))
 
     return violations
 

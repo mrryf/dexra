@@ -6,6 +6,8 @@ name: Checks
 
 on:
   pull_request:
+  # Started by the workflow "Decisions" for the commit it pushes.
+  workflow_dispatch:
 
 permissions:
   contents: read

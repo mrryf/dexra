@@ -23,7 +23,7 @@ The steps of a flow stand in its skills.
 
 Each boundary names what enforces it.
 
-- **The decision belongs to the human reviewer.** The four decision fields of a candidate record are filled in by the reviewer and by nobody else, also when a session is asked to fill them. Enforced by: the reviewer's review of the diff. `scripts/candidates.py`, the only script that writes candidate records, never writes a decision.
+- **The decision belongs to the human reviewer.** The reviewer decides in the checklist of the Flow 1 pull request: a tick approves a candidate, and a tick on "Review complete" ends the review. A session never ticks or unticks a box and never fills a decision field of a candidate record, also when it is asked to. The GitHub workflow `Decisions` copies the ticks into the records with `scripts/decisions.py`, the only script that writes a decision; the person is the GitHub login that edited the description. `scripts/candidates.py` never writes a decision. Enforced by: the workflow runs only when the owner of the repository edited the description; otherwise the reviewer's look at the pull request before the merge.
 - **Nothing enters the corpus without approval.** A source and its findings exist in `corpus/` only if the candidate is `Approved` on `main`, with person and date. Enforced by: `scripts/approved_check.py` in the pull-request check, which reads the decision from `main`.
 - **The file tools do not write into `corpus/`.** The only way in is the `write` command of the integration skill, which runs the Approved check first. Enforced by: a permission deny rule in `.claude/settings.json`.
 - **`main` changes only through a pull request that the reviewer merges.** Work goes on a branch. Enforced by: the branch rules on GitHub.

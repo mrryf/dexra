@@ -997,9 +997,9 @@
     "reason": "This is a bibliometric and topic-modelling review that builds a theoretical framework. It links information overload and technostress, which the abstract calls \"digital obesity\", to labour productivity and to environmental costs. Impact (technostress, productivity) and digital lever (information flow, notifications, AI tools) are met. The work context stays open, because the frame is digital life in general and covers children, older adults and excluded communities. Employees appear only through the productivity pathway, platform workers and the organisational recommendations. The facet is also only partly F4, since the sustainability and digital-justice angle is broad and the part on private-life overload is not core. The framework is untested, and the reviewer should check whether the work-related content is substantial enough to count."
   },
   "decision": {
-    "status": "",
-    "decided_by": "",
-    "decided_on": "",
-    "note": ""
+    "status": "Approved",
+    "decided_by": "mrryf",
+    "decided_on": "2026-12-10",
+    "note": "Approved in the checklist of pull request #12."
   }
 }

@@ -621,9 +621,9 @@
     "reason": "The study surveys 476 employees in service and government organisations in Uzbekistan. It tests whether digital burnout links technology-related job stress, including technology invasion, to cognitive fatigue, and whether the links differ across three generations. The facet (F4, invasion and digital fatigue), the psychological impact and the digital cause (technostress creators measured with a technostress job stress scale) all fit the scope. The criterion that tips it to Consider is work_context, which screening left unclear. The abstract describes employees at work, but it does not say that they are white-collar or knowledge workers, and the scope limits the population to those groups. The digital cause is also described only through scale dimensions, not named tools or information flows, so a reviewer should check how well it can be shaped by digital means. Much of the abstract covers scale validation, but the mediation and generational analyses are within scope."
   },
   "decision": {
-    "status": "",
-    "decided_by": "",
-    "decided_on": "",
-    "note": ""
+    "status": "Rejected",
+    "decided_by": "mrryf",
+    "decided_on": "2026-12-10",
+    "note": "Not approved in the checklist of pull request #12."
   }
 }

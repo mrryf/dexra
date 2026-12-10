@@ -657,9 +657,9 @@
     "reason": "The study is a proposed questionnaire survey of employees in organizations. It examines how constant work-related digital connectivity (techno-invasion, a technostress creator in facet F4) affects employee well-being. All four criteria are met. The work context is employees, the facet is being reachable in the work context, and the effect is psychological. The cause is communication technology and the expectation of availability it creates, which can be shaped by digital means. The abstract also names digital communication practices as a possible practical outcome. The study is a protocol, so it reports no findings yet. The abstract does not say whether the sample is white-collar or knowledge work, but the cause and effect are clearly inside the scope."
   },
   "decision": {
-    "status": "",
-    "decided_by": "",
-    "decided_on": "",
-    "note": ""
+    "status": "Approved",
+    "decided_by": "mrryf",
+    "decided_on": "2026-12-10",
+    "note": "Approved in the checklist of pull request #12."
   }
 }

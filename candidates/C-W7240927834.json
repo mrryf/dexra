@@ -554,9 +554,9 @@
     "reason": "The study surveys 180 IT professionals in Bangalore on how a bundle of HR practices affects their engagement and performance. The bundle includes digital onboarding, AI feedback, hybrid models, gamified rewards and wellness programmes. The criterion that tips it is digital_lever, which screening left unclear. The cause under study is the HR programme package, not a characteristic of digital work that digital design can shape, so the exclusion for HR-programme levers applies. Hybrid work is also excluded for now, as a form of work. 'Digital fatigue' appears only as a reported challenge, not as the examined cause, so the mixed-case rule (digital cause, organisational remedy) does not rescue it."
   },
   "decision": {
-    "status": "",
-    "decided_by": "",
-    "decided_on": "",
-    "note": ""
+    "status": "Rejected",
+    "decided_by": "mrryf",
+    "decided_on": "2026-12-10",
+    "note": "Not approved in the checklist of pull request #12."
   }
 }

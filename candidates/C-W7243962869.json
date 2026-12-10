@@ -728,9 +728,9 @@
     "reason": "The study surveys 320 IT employees. It tests whether workplace flexibility and the digital work environment affect work-life balance, with technostress as the mediator. It names techno-overload, techno-invasion and techno-complexity as the creators. That fits the work context, the F3/F4 facets and a psychological impact, and the digital cause (technostress creators) meets the digital-lever criterion. Two points stay open for the reviewer. Workplace flexibility is a main predictor and may amount to remote or hybrid work as a form of work, which the scope excludes for now. The outcome, work-life balance, also touches private life. The remedies it proposes (disconnection standards, workload monitoring, training) are organisational, which the mixed-case rule allows for now."
   },
   "decision": {
-    "status": "",
-    "decided_by": "",
-    "decided_on": "",
-    "note": ""
+    "status": "Approved",
+    "decided_by": "mrryf",
+    "decided_on": "2026-12-10",
+    "note": "Approved in the checklist of pull request #12."
   }
 }

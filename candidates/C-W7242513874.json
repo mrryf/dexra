@@ -600,9 +600,9 @@
     "reason": "The study is a cross-sectional survey of 429 employed people. It tests whether using AI communication tools weakens the link between perceived information overload and stress, burnout, job satisfaction and work performance. All four criteria are met. It is a work context, the facet is information load (F4), the effects are strain, satisfaction and performance, and the digital lever criterion holds because information overload is a cause that tools and information flow can shape. The only open point is that the sample is described as employees in diverse organisational settings, not explicitly as white-collar or knowledge workers. The internal-communication setting makes a white-collar population likely, but the reviewer may want to confirm it. The cross-sectional design supports associations only, not causal claims."
   },
   "decision": {
-    "status": "",
-    "decided_by": "",
-    "decided_on": "",
-    "note": ""
+    "status": "Approved",
+    "decided_by": "mrryf",
+    "decided_on": "2026-12-10",
+    "note": "Approved in the checklist of pull request #12."
   }
 }

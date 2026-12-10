@@ -594,9 +594,9 @@
     "reason": "The study surveys 153 Generation Z employees in Semarang. It tests whether techno-overload, a technostress creator in facet F4, raises their job insecurity, occupation insecurity and turnover intention, and whether job insecurity mediates the link to turnover intention. All four criteria look met. It covers employees at work, an F4 facet, organisational and psychological effects, and a cause (technology-related work demands) that digital design can shape. One point is open. The abstract does not say what kind of work the respondents do, so the white-collar and knowledge-work population limit cannot be confirmed. The abstract also has inconsistencies: it says 'moderated' where it means mediated, it names job insecurity twice, and it mentions 'five theories' without naming them. The suggested remedies (balanced digital workload, training, support) are organisational, which the scope's mixed-case rule allows."
   },
   "decision": {
-    "status": "",
-    "decided_by": "",
-    "decided_on": "",
-    "note": ""
+    "status": "Approved",
+    "decided_by": "mrryf",
+    "decided_on": "2026-12-10",
+    "note": "Approved in the checklist of pull request #12."
   }
 }

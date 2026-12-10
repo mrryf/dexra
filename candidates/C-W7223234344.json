@@ -667,9 +667,9 @@
     "reason": "The study surveys knowledge-sector employees (IT, digital marketing, financial services, remote administrative work) and tests a model of burnout. Techno strain and digital disconnection mediate the link between job well-being and burnout. Work context, facet (constant connectivity and interruptions, F4) and impact (burnout) are met, and techno strain is a digital cause, so digital_lever is arguably met. Three points stay open for the reviewer. The model centres on general job well-being, which is not a digital cause. Disconnection is closer to an organisational or behavioural remedy, which the mixed-case rule includes for now. The abstract words its findings as proposals and expectations, so it is unclear whether results are reported."
   },
   "decision": {
-    "status": "",
-    "decided_by": "",
-    "decided_on": "",
-    "note": ""
+    "status": "Rejected",
+    "decided_by": "mrryf",
+    "decided_on": "2026-12-10",
+    "note": "Not approved in the checklist of pull request #12."
   }
 }

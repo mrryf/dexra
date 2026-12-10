@@ -471,9 +471,9 @@
     "reason": "The study is a cross-sectional survey of 424 respondents. It tests how leadership vision, working with AI, techno-overload and AI overreliance relate to decision autonomy and adaptive performance. Work context, facet (human-AI collaboration and techno-overload, F2/F4) and impact (performance) fit the scope. Two points are open. The digital_lever criterion is partly at the edge: the digital causes (AI collaboration, techno-overload) are examined, but leadership vision is a main driver in the model, and the scope excludes leadership as a lever. The mixed-case rule (digital cause, organisational remedy) probably lets it through. The abstract also does not say who the respondents are, so the white-collar and knowledge-work population cannot be confirmed. The reviewer should weigh these two points."
   },
   "decision": {
-    "status": "",
-    "decided_by": "",
-    "decided_on": "",
-    "note": ""
+    "status": "Rejected",
+    "decided_by": "mrryf",
+    "decided_on": "2026-12-10",
+    "note": "Not approved in the checklist of pull request #12."
   }
 }

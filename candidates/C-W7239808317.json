@@ -544,9 +544,9 @@
     "reason": "The study surveys employees of Malaysian SMEs to find which organisational and technical success factors drive operational performance when online collaboration tools are adopted. It also tests whether personality traits change that link. It fits facet F4 (collaboration tools) and a performance and adoption impact, and IT infrastructure is a digitally shapeable cause, so those criteria look met. Two points stay open. Screening left work_context as unclear, because the respondents are SME employees involved in technology adoption and the abstract never says they are white-collar or knowledge workers. The lever criterion is also mixed, because the strongest predictor is structure and culture and the practical advice centres on culture-building and personality-aware onboarding, which are organisational. The scope's rule for mixed cases lets a digital cause with an organisational remedy in for now, so this is probably in scope, but the reviewer should check the population and the lever balance."
   },
   "decision": {
-    "status": "",
-    "decided_by": "",
-    "decided_on": "",
-    "note": ""
+    "status": "Rejected",
+    "decided_by": "mrryf",
+    "decided_on": "2026-12-10",
+    "note": "Not approved in the checklist of pull request #12."
   }
 }

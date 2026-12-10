@@ -517,9 +517,9 @@
     "reason": "This conceptual literature review looks at how digital channels (email, messaging, video calls, collaboration platforms and AI tools) have changed organisational communication. It also covers the strains these channels bring, such as information overload and digital fatigue. The facet (communication and information load) and the digital lever (channel choice, policies and training) both fit the scope. Two criteria stay open, as they did in screening. The work context is framed as organisations and stakeholders in general, not as employees at work. The impact is open because information overload and digital fatigue appear only as listed challenges, with no examination of psychological, performance or usage effects on employees. The reviewer should check whether the full treatment gives enough weight to employee strain to count as in scope."
   },
   "decision": {
-    "status": "",
-    "decided_by": "",
-    "decided_on": "",
-    "note": ""
+    "status": "Rejected",
+    "decided_by": "mrryf",
+    "decided_on": "2026-12-10",
+    "note": "Not approved in the checklist of pull request #12."
   }
 }

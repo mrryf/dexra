@@ -558,9 +558,9 @@
     "reason": "The study is a survey of 387 ICT-sector employees in Türkiye. It tests whether technostress explains the link between how employees perceive AI use in HR processes and their intention to leave. Work context and impact (technostress, turnover intention) are clearly met, and the technostress dimensions it reports (techno-complexity, techno-overload) fit facets F3 and F4. Two points are open for the reviewer. The first is the digital_lever criterion: the cause is AI-enabled HR practices such as recruitment, appraisal and career management, which is software, but it is also an HR function and not clearly a digitally shapeable feature of everyday work. The second is whether AI-based appraisal sits too close to the people analytics and digital monitoring that the scope excludes for now. The abstract does not say which of these the AI applications are, so I rate this as probably in scope but at the edge."
   },
   "decision": {
-    "status": "",
-    "decided_by": "",
-    "decided_on": "",
-    "note": ""
+    "status": "Rejected",
+    "decided_by": "mrryf",
+    "decided_on": "2026-12-10",
+    "note": "Not approved in the checklist of pull request #12."
   }
 }

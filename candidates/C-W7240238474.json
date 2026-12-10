@@ -677,9 +677,9 @@
     "reason": "The study surveys 310 employees of B2B organizations. It tests whether the intensity of professional social media use, the pressure to use it and the volume of information flow lead to digital information overload. It then tests whether that overload erodes intellectual capital, which is linked to lower creativity and to fatigue-related withdrawal, with perceived organizational support as a moderator. All four criteria are met. The work context is employees at work. The facet is information overload and communication tools (F4). The effects are psychological and performance-related. The cause is the use and information flow of a work communication tool, which digital design can shape. The private-life exclusion does not apply, because the social media use studied is professional. The organizational-support moderator is a remedy outside digital design, but the scope's mixed-case rule allows that. One point to check: the sample comes from the Prolific platform, and the abstract does not say that respondents are white-collar or knowledge workers."
   },
   "decision": {
-    "status": "",
-    "decided_by": "",
-    "decided_on": "",
-    "note": ""
+    "status": "Rejected",
+    "decided_by": "mrryf",
+    "decided_on": "2026-12-10",
+    "note": "Not approved in the checklist of pull request #12."
   }
 }

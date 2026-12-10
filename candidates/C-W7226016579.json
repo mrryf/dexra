@@ -355,9 +355,9 @@
     "reason": "The chapter is a conceptual and integrative review of how digital work shapes occupational stress. It covers cognitive load, information fragmentation, constant connectivity and blurred work-private boundaries, and it draws on stress models such as JD-R. This fits facet F4 (information load and connectivity in the work context) and the Belastung impact. The digital cause is a tool-shaped characteristic of work, so the digital_lever criterion looks met. The open point is work_context, which screening left unclear. The abstract refers to digital work environments and organisational levels, but it never names employees or a white-collar or knowledge-work population. It also gives no sign of an exclusion such as remote work, monitoring or digital treatment. The reviewer should check that the chapter's population is working people and that the boundary-erosion theme is not mainly about private life."
   },
   "decision": {
-    "status": "",
-    "decided_by": "",
-    "decided_on": "",
-    "note": ""
+    "status": "Approved",
+    "decided_by": "mrryf",
+    "decided_on": "2026-12-10",
+    "note": "Approved in the checklist of pull request #12."
   }
 }

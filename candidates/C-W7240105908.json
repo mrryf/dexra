@@ -545,9 +545,9 @@
     "reason": "This systematic review of 89 studies looks at what shapes the productivity of individual knowledge workers. It covers cognitive mechanisms, behavioral self-management, and technology-related strain (technology overload, techno-invasion, technostress), and it derives a research agenda for information systems. Work context, facet F4 (information load and interruptions) and impact (productivity, technostress) are clearly met. The open point is the digital_lever criterion. The technology-strain strand is a digital cause, but much of the review rests on cognitive and self-regulation mechanisms, which come close to the excluded individual-coping lever. Its agenda also includes productivity monitoring and sensing, which touches the monitoring exclusion. The reviewer should decide whether the technology-strain part is enough to bring it into scope."
   },
   "decision": {
-    "status": "",
-    "decided_by": "",
-    "decided_on": "",
-    "note": ""
+    "status": "Rejected",
+    "decided_by": "mrryf",
+    "decided_on": "2026-12-10",
+    "note": "Not approved in the checklist of pull request #12."
   }
 }

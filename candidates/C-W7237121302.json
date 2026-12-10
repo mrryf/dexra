@@ -581,9 +581,9 @@
     "reason": "The study builds and tests a risk-scoring model for occupational health hazards among workers in smart petrochemical plants. It also evaluates a six-month intervention program. The population is production and plant operators, but the scope covers white-collar and knowledge work only, so the work_context criterion is not met in substance, even though screening left it unclear. Information overload is only one of several risk indicators, next to instruction errors and monitoring gaps. The main outcome is a composite occupational-safety risk score, not a psychological, performance or usage effect of a digital workplace feature. The impact and digital_lever criteria therefore stay doubtful. The intervention appears to be a general risk-management program, not a change to digital design. A reviewer who reads the population more broadly could reopen the case, but I see it as outside the scope."
   },
   "decision": {
-    "status": "",
-    "decided_by": "",
-    "decided_on": "",
-    "note": ""
+    "status": "Rejected",
+    "decided_by": "mrryf",
+    "decided_on": "2026-12-10",
+    "note": "Not approved in the checklist of pull request #12."
   }
 }

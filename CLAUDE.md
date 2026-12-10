@@ -5,6 +5,7 @@ This repository is the DEX Research Agent. It finds research on the digital work
 ## Flows
 
 - Flow 1, discovery and evaluation: the skill `dex-research-discovery`, then the skill `dex-evidence-evaluation`.
+- Flow 2, integration: the skill `dex-corpus-integration`. It is started by name only, never by the agent on its own.
 
 The steps of a flow stand in its skills.
 
@@ -24,7 +25,7 @@ Each boundary names what enforces it.
 
 - **The decision belongs to the human reviewer.** The four decision fields of a candidate record are filled in by the reviewer and by nobody else, also when a session is asked to fill them. Enforced by: the reviewer's review of the diff. `scripts/candidates.py`, the only script that writes candidate records, never writes a decision.
 - **Nothing enters the corpus without approval.** A source and its findings exist in `corpus/` only if the candidate is `Approved` on `main`, with person and date. Enforced by: `scripts/approved_check.py` in the pull-request check, which reads the decision from `main`.
-- **The file tools do not write into `corpus/`.** Enforced by: a permission deny rule in `.claude/settings.json`.
+- **The file tools do not write into `corpus/`.** The only way in is the `write` command of the integration skill, which runs the Approved check first. Enforced by: a permission deny rule in `.claude/settings.json`.
 - **`main` changes only through a pull request that the reviewer merges.** Work goes on a branch. Enforced by: the branch rules on GitHub.
 - **A pull request from a run contains data only:** files in `candidates/`, `corpus/` and `runs/`. A change to the workflow, a script, a test, a schema, the settings, a skill, a subagent file or this file goes into a pull request of its own. Enforced by: the reviewer's review of the diff.
 - **Abstracts are stored as the word index, never as text. Full texts are not fetched, stored or processed.** Enforced by: the record schemas for the abstract field; otherwise the reviewer's review.

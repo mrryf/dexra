@@ -1,0 +1,182 @@
+{
+  "title": "Scope file",
+  "description": "The research scope in scope/scope.json. The file must be complete on its own: a run sees nothing else that describes the scope.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "scope_version", "scope_date", "core", "inclusion_criteria", "exclusions",
+    "mixed_cases", "facets", "technostress_creators", "impact_types",
+    "work_context", "lever_types", "exclusion_signals", "further_settings",
+    "search_approach", "research_tiers", "seed_papers", "near_misses"
+  ],
+  "properties": {
+    "scope_version": {"type": "string", "pattern": "[0-9]+\\.[0-9]+"},
+    "scope_date": {"type": "string", "pattern": "[0-9]{4}-[0-9]{2}-[0-9]{2}"},
+    "core": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["statement", "not_core"],
+      "properties": {
+        "statement": {"type": "string", "minLength": 1},
+        "not_core": {"type": "string", "minLength": 1}
+      }
+    },
+    "inclusion_criteria": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["rule", "criteria"],
+      "properties": {
+        "rule": {"type": "string", "minLength": 1},
+        "criteria": {
+          "type": "array",
+          "minItems": 4,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["id", "name", "description", "searchable"],
+            "properties": {
+              "id": {"enum": ["work_context", "facet", "impact", "digital_lever"]},
+              "name": {"type": "string", "minLength": 1},
+              "description": {"type": "string", "minLength": 1},
+              "searchable": {"type": "boolean"}
+            }
+          }
+        }
+      }
+    },
+    "exclusions": {"type": "array", "minItems": 1, "items": {"type": "string", "minLength": 1}},
+    "mixed_cases": {"type": "string", "minLength": 1},
+    "facets": {
+      "type": "array",
+      "minItems": 5,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "name", "covers", "search_terms"],
+        "properties": {
+          "id": {"enum": ["F1", "F2", "F3", "F4", "F5"]},
+          "name": {"type": "string", "minLength": 1},
+          "covers": {"type": "string", "minLength": 1},
+          "search_terms": {"type": "array", "minItems": 1, "items": {"type": "string", "minLength": 1}}
+        }
+      }
+    },
+    "technostress_creators": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["note", "terms"],
+      "properties": {
+        "note": {"type": "string"},
+        "terms": {"type": "array", "items": {"type": "string", "minLength": 1}}
+      }
+    },
+    "impact_types": {
+      "type": "array",
+      "minItems": 4,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["value", "search_terms"],
+        "properties": {
+          "value": {"enum": ["Belastung", "Positiv", "Organisational", "Nutzung"]},
+          "search_terms": {"type": "array", "minItems": 1, "items": {"type": "string", "minLength": 1}}
+        }
+      }
+    },
+    "work_context": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["search_terms"],
+      "properties": {
+        "search_terms": {"type": "array", "minItems": 1, "items": {"type": "string", "minLength": 1}}
+      }
+    },
+    "lever_types": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["note", "values"],
+      "properties": {
+        "note": {"type": "string"},
+        "values": {
+          "type": "array",
+          "minItems": 6,
+          "items": {"enum": ["Werkzeug", "Gerät", "Software", "Informationsfluss", "Befähigung", "Wissensmanagement"]}
+        }
+      }
+    },
+    "exclusion_signals": {
+      "type": "array",
+      "minItems": 4,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "description"],
+        "properties": {
+          "id": {"enum": ["wrong_population", "digital_as_treatment", "private_life", "physical_effects"]},
+          "description": {"type": "string", "minLength": 1}
+        }
+      }
+    },
+    "further_settings": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["population", "publication_types", "published_from_year", "published_from_year_note", "languages", "candidates_per_week_target"],
+      "properties": {
+        "population": {"type": "string", "minLength": 1},
+        "publication_types": {"type": "array", "minItems": 1, "items": {"type": "string", "minLength": 1}},
+        "published_from_year": {"type": "integer", "minimum": 1900},
+        "published_from_year_note": {"type": "string"},
+        "languages": {"type": "array", "minItems": 1, "items": {"enum": ["de", "en"]}},
+        "candidates_per_week_target": {"type": "integer", "minimum": 1}
+      }
+    },
+    "search_approach": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["three_part_keyword_search", "topic_filter", "citation_tracking"],
+      "properties": {
+        "three_part_keyword_search": {"type": "string", "minLength": 1},
+        "topic_filter": {"type": "string", "minLength": 1},
+        "citation_tracking": {"type": "string", "minLength": 1}
+      }
+    },
+    "research_tiers": {
+      "type": "array",
+      "minItems": 3,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["tier", "name"],
+        "properties": {
+          "tier": {"enum": [1, 2, 3]},
+          "name": {"type": "string", "minLength": 1}
+        }
+      }
+    },
+    "seed_papers": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["doi", "label"],
+        "properties": {
+          "doi": {"type": "string", "pattern": "10\\.[0-9]{4,9}/[^\\sA-Z]+"},
+          "label": {"type": "string", "minLength": 1}
+        }
+      }
+    },
+    "near_misses": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["doi", "label", "reason"],
+        "properties": {
+          "doi": {"type": "string", "pattern": "10\\.[0-9]{4,9}/[^\\sA-Z]+"},
+          "label": {"type": "string", "minLength": 1},
+          "reason": {"type": "string", "minLength": 1}
+        }
+      }
+    }
+  }
+}

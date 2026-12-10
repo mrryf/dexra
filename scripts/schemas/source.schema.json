@@ -1,0 +1,47 @@
+{
+  "title": "Source record",
+  "description": "An approved source in the corpus. Created from an approved candidate. Lives in corpus/sources/<id>.json.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id", "record_type", "schema_version", "candidate_id", "openalex_id", "title",
+    "authors", "publication_year", "publication_date", "type", "language", "doi",
+    "no_doi", "url", "found_on", "research_tier", "abstract_inverted_index",
+    "discovered_on", "status", "approved_by", "approved_on", "integration"
+  ],
+  "properties": {
+    "id": {"type": "string", "pattern": "S-W[0-9]+"},
+    "record_type": {"const": "source"},
+    "schema_version": {"const": "1"},
+    "candidate_id": {"type": "string", "pattern": "C-W[0-9]+"},
+    "openalex_id": {"type": "string", "pattern": "W[0-9]+"},
+    "title": {"type": "string", "minLength": 1},
+    "authors": {"type": "array", "items": {"type": "string", "minLength": 1}},
+    "publication_year": {"type": ["integer", "null"], "minimum": 1900},
+    "publication_date": {"type": ["string", "null"], "pattern": "[0-9]{4}-[0-9]{2}-[0-9]{2}"},
+    "type": {"type": ["string", "null"]},
+    "language": {"type": ["string", "null"]},
+    "doi": {"type": ["string", "null"], "pattern": "10\\.[0-9]{4,9}/[^\\sA-Z]+"},
+    "no_doi": {"type": "boolean"},
+    "url": {"type": "string", "pattern": "https?://\\S+"},
+    "found_on": {"type": ["string", "null"]},
+    "research_tier": {"enum": [1, 2, 3]},
+    "abstract_inverted_index": {
+      "description": "The abstract as the word index delivered by OpenAlex. Never plain text. A source always has one.",
+      "type": "object"
+    },
+    "discovered_on": {"type": "string", "pattern": "[0-9]{4}-[0-9]{2}-[0-9]{2}"},
+    "status": {"const": "Approved"},
+    "approved_by": {"description": "Copied from the decision in the candidate record.", "type": "string", "minLength": 1},
+    "approved_on": {"description": "Copied from the decision in the candidate record.", "type": "string", "pattern": "[0-9]{4}-[0-9]{2}-[0-9]{2}"},
+    "integration": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["run_id", "integrated_on"],
+      "properties": {
+        "run_id": {"type": "string", "minLength": 1},
+        "integrated_on": {"type": "string", "pattern": "[0-9]{4}-[0-9]{2}-[0-9]{2}"}
+      }
+    }
+  }
+}

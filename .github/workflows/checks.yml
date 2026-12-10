@@ -1,6 +1,7 @@
 # Checks that every pull request must pass before it can be merged.
 # The branch rules on main require the job "checks".
-# No checks are defined yet: this job only proves that the mechanism works.
+#
+# The scripts need Python 3 and nothing else; the runner brings it along.
 name: Checks
 
 on:
@@ -13,5 +14,14 @@ jobs:
   checks:
     runs-on: ubuntu-latest
     steps:
-      - name: No checks defined yet
-        run: echo "No checks are defined yet. This job only proves that the required check works."
+      - name: Get the pull request
+        uses: actions/checkout@v4
+
+      - name: Show the Python version
+        run: python3 --version
+
+      - name: Validate the scope file and all records
+        run: python3 scripts/validate.py
+
+      - name: Run the tests of the scripts
+        run: python3 -m unittest discover -s scripts/tests -v

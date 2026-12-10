@@ -1,0 +1,95 @@
+{
+  "title": "Candidate record",
+  "description": "One search hit after deduplication, with screening, recommendation and the human decision. Lives in candidates/<id>.json.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id", "record_type", "schema_version", "openalex_id", "title", "authors",
+    "publication_year", "publication_date", "type", "language", "doi", "no_doi",
+    "url", "found_on", "research_tier", "abstract_inverted_index",
+    "discovery", "screening", "recommendation", "decision"
+  ],
+  "properties": {
+    "id": {"type": "string", "pattern": "C-W[0-9]+"},
+    "record_type": {"const": "candidate"},
+    "schema_version": {"const": "1"},
+    "openalex_id": {"type": "string", "pattern": "W[0-9]+"},
+    "title": {"type": "string", "minLength": 1},
+    "authors": {"type": "array", "items": {"type": "string", "minLength": 1}},
+    "publication_year": {"type": ["integer", "null"], "minimum": 1900},
+    "publication_date": {"type": ["string", "null"], "pattern": "[0-9]{4}-[0-9]{2}-[0-9]{2}"},
+    "type": {"type": ["string", "null"]},
+    "language": {"type": ["string", "null"]},
+    "doi": {
+      "description": "Normalised DOI: lower case, without resolver prefix. null if the hit has none.",
+      "type": ["string", "null"],
+      "pattern": "10\\.[0-9]{4,9}/[^\\sA-Z]+"
+    },
+    "no_doi": {"description": "true marks a hit without DOI.", "type": "boolean"},
+    "url": {"type": "string", "pattern": "https?://\\S+"},
+    "found_on": {"description": "Platform or journal where the work was found.", "type": ["string", "null"]},
+    "research_tier": {"enum": [1, 2, 3]},
+    "abstract_inverted_index": {
+      "description": "The abstract as the word index delivered by OpenAlex. Never plain text. null if the work has no abstract.",
+      "type": ["object", "null"]
+    },
+    "discovery": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["run_id", "discovered_on", "source", "facet", "query"],
+      "properties": {
+        "run_id": {"type": "string", "minLength": 1},
+        "discovered_on": {"type": "string", "pattern": "[0-9]{4}-[0-9]{2}-[0-9]{2}"},
+        "source": {"enum": ["openalex"]},
+        "facet": {"enum": ["F1", "F2", "F3", "F4", "F5"]},
+        "query": {"description": "The query as sent, without the API key.", "type": "string", "minLength": 1}
+      }
+    },
+    "screening": {
+      "description": "null until the hit is screened. A hit without abstract is not screened.",
+      "type": ["object", "null"],
+      "additionalProperties": false,
+      "required": ["criteria", "exclusion_signals", "passed"],
+      "properties": {
+        "criteria": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["work_context", "facet", "impact", "digital_lever"],
+          "properties": {
+            "work_context": {"enum": ["met", "not_met", "unclear"]},
+            "facet": {"enum": ["met", "not_met", "unclear"]},
+            "impact": {"enum": ["met", "not_met", "unclear"]},
+            "digital_lever": {"enum": ["met", "not_met", "unclear"]}
+          }
+        },
+        "exclusion_signals": {
+          "type": "array",
+          "items": {"enum": ["wrong_population", "digital_as_treatment", "private_life", "physical_effects"]}
+        },
+        "passed": {"type": "boolean"}
+      }
+    },
+    "recommendation": {
+      "description": "null until a recommendation exists. A hit that fails screening gets none.",
+      "type": ["object", "null"],
+      "additionalProperties": false,
+      "required": ["value", "reason"],
+      "properties": {
+        "value": {"enum": ["Recommend inclusion", "Consider inclusion", "Recommend rejection", "Insufficient information"]},
+        "reason": {"type": "string", "minLength": 1}
+      }
+    },
+    "decision": {
+      "description": "Entered by the human reviewer only. Scripts and agents leave all four fields empty.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["status", "decided_by", "decided_on", "note"],
+      "properties": {
+        "status": {"enum": ["", "Approved", "Rejected", "Hold"]},
+        "decided_by": {"type": "string"},
+        "decided_on": {"type": "string"},
+        "note": {"type": "string"}
+      }
+    }
+  }
+}

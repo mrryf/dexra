@@ -1,0 +1,159 @@
+{
+  "scope_version": "0.1",
+  "scope_date": "2026-12-08",
+  "core": {
+    "statement": "The digital workplace and its psychological effects on employees.",
+    "not_core": "Technostress in private life (social media, being reachable outside work) is not part of the core, even though the literature on it is large."
+  },
+  "inclusion_criteria": {
+    "rule": "A candidate is in scope only if all four criteria are met.",
+    "criteria": [
+      {
+        "id": "work_context",
+        "name": "Arbeitskontext",
+        "description": "The study examines employees in their work.",
+        "searchable": true
+      },
+      {
+        "id": "facet",
+        "name": "Facette des digitalen Arbeitsplatzes",
+        "description": "A characteristic of digital work is the object of study (see facets).",
+        "searchable": true
+      },
+      {
+        "id": "impact",
+        "name": "Auswirkung",
+        "description": "The study examines a psychological, performance-related or usage-related effect (see impact_types).",
+        "searchable": true
+      },
+      {
+        "id": "digital_lever",
+        "name": "Digital gestaltbarer Hebel",
+        "description": "The cause under study can be shaped by digital means: tools, devices, software, information flow, enablement or knowledge management. The criterion is independent of organisational units.",
+        "searchable": false
+      }
+    ]
+  },
+  "exclusions": [
+    "Digital offerings as treatment, for example digital mental health interventions at the workplace. Technology is the means of therapy there, not the work environment.",
+    "Studies whose lever lies outside digital design: leadership, organisational development, HR programmes, individual coping strategies such as mindfulness or spirituality.",
+    "Technostress without a work context.",
+    "Physical effects such as eye strain, screen time or visual fatigue; the core is psychological.",
+    "Digital monitoring and people analytics, and remote and hybrid work as a form of work. Both are excluded for now."
+  ],
+  "mixed_cases": "A study whose cause is digital but whose examined remedy is organisational is included for now.",
+  "facets": [
+    {
+      "id": "F1",
+      "name": "Digitaler Arbeitsplatz gesamthaft",
+      "covers": "The digital work environment as a whole.",
+      "search_terms": ["digital workplace", "digital work", "digitalization of work", "workplace digitalization", "workplace digitization", "digital transformation", "digital employee experience", "digitaler Arbeitsplatz", "digitale Arbeit", "Digitalisierung der Arbeit"]
+    },
+    {
+      "id": "F2",
+      "name": "KI in der Wissensarbeit",
+      "covers": "AI tools that change the work.",
+      "search_terms": ["generative AI", "generative artificial intelligence", "AI assistant", "AI adoption", "human-AI collaboration", "AI anxiety", "AI awareness", "algorithmic management", "generative KI", "künstliche Intelligenz"]
+    },
+    {
+      "id": "F3",
+      "name": "Geräte, Systeme und Zuverlässigkeit",
+      "covers": "Hardware, software, usability, outages, support.",
+      "search_terms": ["techno-unreliability", "techno-complexity", "technology hassles", "technical difficulties", "technical problems", "system usability", "enterprise software", "IT support", "technische Störungen", "IT-Support"]
+    },
+    {
+      "id": "F4",
+      "name": "Kommunikation, Zusammenarbeit und Informationslast",
+      "covers": "Meetings, e-mail, information flood, interruptions, being reachable in the work context.",
+      "search_terms": ["information overload", "techno-overload", "techno-invasion", "virtual meetings", "videoconferencing", "digital interruptions", "constant connectivity", "digital fatigue", "collaboration tools", "Informationsüberflutung", "virtuelle Meetings"]
+    },
+    {
+      "id": "F5",
+      "name": "Befähigung, Kompetenzen und Wissen",
+      "covers": "Digital skills, training, knowledge management, adoption.",
+      "search_terms": ["digital literacy", "digital skills", "digital competence", "employee training", "technology acceptance", "technology adoption", "knowledge management", "intranet", "digitale Kompetenz", "digitale Kompetenzen", "Wissensmanagement"]
+    }
+  ],
+  "technostress_creators": {
+    "note": "The established scientific terms for technology-related strain. They belong to the facets F3 and F4.",
+    "terms": ["techno-overload", "techno-invasion", "techno-complexity", "techno-insecurity", "techno-uncertainty", "techno-unreliability"]
+  },
+  "impact_types": [
+    {
+      "value": "Belastung",
+      "search_terms": ["stress", "technostress", "occupational stress", "burnout", "emotional exhaustion", "exhaustion", "anxiety", "mental health", "digital fatigue", "Stress", "Erschöpfung", "psychische Gesundheit", "Arbeitsbelastung"]
+    },
+    {
+      "value": "Positiv",
+      "search_terms": ["well-being", "wellbeing", "work engagement", "job satisfaction", "employee autonomy", "digital well-being", "Wohlbefinden", "Arbeitszufriedenheit", "Arbeitsengagement"]
+    },
+    {
+      "value": "Organisational",
+      "search_terms": ["performance", "productivity", "turnover intention", "retention", "Leistung", "Produktivität"]
+    },
+    {
+      "value": "Nutzung",
+      "search_terms": ["adoption", "technology acceptance", "continuance intention", "Akzeptanz", "Nutzung"]
+    }
+  ],
+  "work_context": {
+    "search_terms": ["employee", "employees", "worker", "workers", "workplace", "knowledge work", "white-collar", "office work", "Beschäftigte", "Mitarbeitende", "Arbeitnehmer", "Arbeitsplatz", "Wissensarbeit", "Büroarbeit"]
+  },
+  "lever_types": {
+    "note": "Classification value only, never a search term.",
+    "values": ["Werkzeug", "Gerät", "Software", "Informationsfluss", "Befähigung", "Wissensmanagement"]
+  },
+  "exclusion_signals": [
+    {
+      "id": "wrong_population",
+      "description": "Wrong population: students, online learning, teachers and university staff, patients."
+    },
+    {
+      "id": "digital_as_treatment",
+      "description": "Digital as treatment: digital mental health interventions."
+    },
+    {
+      "id": "private_life",
+      "description": "Private life: use of social media outside work."
+    },
+    {
+      "id": "physical_effects",
+      "description": "Physical effects: eye strain, screen time, visual fatigue."
+    }
+  ],
+  "further_settings": {
+    "population": "White-collar and knowledge work only.",
+    "publication_types": ["empirical studies", "reviews", "theory contributions", "preprints"],
+    "published_from_year": 2023,
+    "published_from_year_note": "Applies to newly found publications. Seed papers are exempt.",
+    "languages": ["de", "en"],
+    "candidates_per_week_target": 10
+  },
+  "search_approach": {
+    "three_part_keyword_search": "Work context AND facet AND impact. Within a block one term is enough; all three blocks must occur together in title or abstract. An impact term is never searched alone.",
+    "topic_filter": "OpenAlex topic 'Technostress in Professional Settings'.",
+    "citation_tracking": "Starting from the seed papers."
+  },
+  "research_tiers": [
+    {"tier": 1, "name": "Scientific Research"},
+    {"tier": 2, "name": "Analyst / Consulting Research"},
+    {"tier": 3, "name": "Vendor Research"}
+  ],
+  "seed_papers": [
+    {"doi": "10.3389/fpsyg.2025.1642489", "label": "Frontiers in Psychology 2025, workplace digitization and well-being"},
+    {"doi": "10.3389/fpsyg.2025.1546832", "label": "Frontiers in Psychology 2025, attitudes and work-related stress"},
+    {"doi": "10.1177/21582440241268830", "label": "SAGE Open 2024, information overload and fear of missing out"},
+    {"doi": "10.1016/j.chbr.2025.100839", "label": "Computers in Human Behavior Reports 2025, digital transformation and psychophysiological stress"},
+    {"doi": "10.1007/s43076-024-00408-w", "label": "Trends in Psychology 2024, digital psychology"},
+    {"doi": "10.4018/ijdldc.2018040102", "label": "International Journal of Digital Literacy and Digital Competence 2018, digital literacy"},
+    {"doi": "10.30872/5tpdkd80", "label": "Psikostudia 2026, digital workload and well-being"},
+    {"doi": "10.15680/ijctece.2026.0901003", "label": "IJCTECE 2026, human-technology interaction models (not indexed in OpenAlex)"}
+  ],
+  "near_misses": [
+    {"doi": "10.2196/71253", "label": "JMIR 2025, workplace digital mental health interventions", "reason": "digital as treatment"},
+    {"doi": "10.1371/journal.pdig.0000123", "label": "PLOS Digital Health 2022, tailored digital health interventions", "reason": "digital as treatment"},
+    {"doi": "10.2196/80417", "label": "JMIR Research Protocols 2026, self-guided mental health interventions", "reason": "digital as treatment"},
+    {"doi": "10.1007/s10869-024-09947-6", "label": "Journal of Business and Psychology 2024, leader digital competence", "reason": "lever is leadership"},
+    {"doi": "10.1016/j.actpsy.2024.104601", "label": "Acta Psychologica 2024, workplace spirituality and mindfulness", "reason": "lever is individual coping"}
+  ]
+}

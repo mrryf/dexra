@@ -8,11 +8,14 @@ A record is one JSON file. Where the records live:
     candidates/<id>.json      candidate records
     corpus/sources/<id>.json  approved sources
     corpus/findings/<id>.json findings of approved sources
+    runs/<id>.json            run manifests
 """
 from __future__ import annotations
 
+import datetime
 import json
 import re
+import unicodedata
 from pathlib import Path
 
 SCHEMA_DIR = Path(__file__).resolve().parent / "schemas"
@@ -22,6 +25,7 @@ RECORD_AREAS = {
     "candidate": ("candidates", "candidate.schema.json"),
     "source": ("corpus/sources", "source.schema.json"),
     "finding": ("corpus/findings", "finding.schema.json"),
+    "run": ("runs", "run.schema.json"),
 }
 SCOPE_FILE = "scope/scope.json"
 SCOPE_SCHEMA = "scope.schema.json"
@@ -140,8 +144,6 @@ def record_files(root: Path, record_type: str) -> list[Path]:
 
 def is_date(text: str) -> bool:
     """True for a real calendar date written as YYYY-MM-DD."""
-    import datetime
-
     if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", text or ""):
         return False
     try:
@@ -149,3 +151,48 @@ def is_date(text: str) -> bool:
     except ValueError:
         return False
     return True
+
+
+def is_timestamp(text: str) -> bool:
+    """True for a real UTC time written as YYYY-MM-DDTHH:MM:SSZ."""
+    try:
+        datetime.datetime.strptime(text or "", "%Y-%m-%dT%H:%M:%SZ")
+    except ValueError:
+        return False
+    return True
+
+
+def normalise_doi(raw) -> str | None:
+    """Bring a DOI into the one form the records use.
+
+    Lower case, without resolver prefix or "doi:" label, without surrounding
+    whitespace. Returns None if the input holds no DOI.
+    """
+    if not isinstance(raw, str):
+        return None
+    doi = raw.strip().lower()
+    for prefix in ("https://doi.org/", "http://doi.org/", "https://dx.doi.org/",
+                   "http://dx.doi.org/", "doi:"):
+        if doi.startswith(prefix):
+            doi = doi[len(prefix):].strip()
+    return doi if doi.startswith("10.") and "/" in doi else None
+
+
+def rebuild_abstract(inverted_index) -> str:
+    """Rebuild the abstract text from the word index.
+
+    The index maps each word to the positions where it occurs. The text is
+    for use at run time only; it is never written into a record.
+    """
+    if not inverted_index:
+        return ""
+    words = {}
+    for word, positions in inverted_index.items():
+        for position in positions:
+            words[position] = word
+    return " ".join(words[position] for position in sorted(words))
+
+
+def plain(text: str) -> str:
+    """Text with unified Unicode form and single spaces, for comparing."""
+    return " ".join(unicodedata.normalize("NFC", text).split())

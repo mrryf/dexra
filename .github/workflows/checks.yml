@@ -20,8 +20,21 @@ jobs:
       - name: Show the Python version
         run: python3 --version
 
+      # The human decisions are read from main, not from the pull request.
+      - name: Get the base branch
+        run: git fetch --no-tags --depth=1 origin +refs/heads/main:refs/remotes/origin/main
+
       - name: Validate the scope file and all records
         run: python3 scripts/validate.py
+
+      - name: Check for technical duplicates
+        run: python3 scripts/dedup.py check
+
+      - name: Check the quotes of the findings against the abstracts
+        run: python3 scripts/quote_check.py
+
+      - name: Check that everything in the corpus is approved on main
+        run: python3 scripts/approved_check.py --base origin/main
 
       - name: Run the tests of the scripts
         run: python3 -m unittest discover -s scripts/tests -v

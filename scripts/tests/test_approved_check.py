@@ -8,10 +8,9 @@ import contextlib
 import copy
 import io
 import json
-import subprocess
 import unittest
 
-from fixtures import FINDING, SOURCE, RepoCase, validate  # first: makes the scripts importable
+from fixtures import FINDING, SOURCE, GitCase, validate  # first: makes the scripts importable
 
 import approved_check  # noqa: E402
 import run_manifest  # noqa: E402
@@ -27,23 +26,7 @@ def quiet(function, *args):
     return code, out.getvalue()
 
 
-class GitCase(RepoCase):
-    def git(self, *args: str) -> str:
-        result = subprocess.run(
-            ["git", "-C", str(self.root), "-c", "user.name=Test", "-c", "user.email=test@example.invalid",
-             "-c", "commit.gpgsign=false", *args],
-            capture_output=True, text=True, check=True)
-        return result.stdout.strip()
-
-    def setUp(self):
-        super().setUp()
-        self.git("init", "-q", "-b", "main")
-        self.commit("start")
-
-    def commit(self, message: str) -> None:
-        self.git("add", "-A")
-        self.git("commit", "-q", "--allow-empty", "-m", message)
-
+class ApprovalCase(GitCase):
     def main_holds(self, decision: dict) -> None:
         """Put a candidate with this decision on main, then open the branch of a run."""
         self.write("candidates", self.candidate(decision=decision))
@@ -63,7 +46,7 @@ class GitCase(RepoCase):
         self.assertIn(fragment, out)
 
 
-class ApprovedCheck(GitCase):
+class ApprovedCheck(ApprovalCase):
     def test_approved_on_main_passes(self):
         self.main_holds(APPROVED)
         self.integrate()

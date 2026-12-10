@@ -2,10 +2,16 @@
 """Write the manifest of one run into runs/<run id>.json.
 
 Usage, last step of a flow:
+    python3 scripts/run_manifest.py --search-summary FILE
+        [--error TEXT ...] [--base REF] [--root PATH]
     python3 scripts/run_manifest.py --run-id ID --started-at TIME
         [--ended-at TIME] [--facet F4] [--published-from DATE]
         [--published-to DATE] [--query TEXT] [--hits N] [--duplicates N]
         [--error TEXT ...] [--base REF] [--root PATH]
+
+--search-summary takes run id, start time, limits, query and the numbers of
+hits and duplicates from the file the search script saved, so that nobody
+has to retype them.
 
 ID has the form flow1-YYYY-MM-DDTHHMMZ or flow2-...; times are UTC,
 YYYY-MM-DDTHH:MM:SSZ. --ended-at defaults to now.
@@ -159,8 +165,9 @@ def build(args, root: Path) -> tuple[dict | None, list[str]]:
 
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description="Write the manifest of one run.")
-    parser.add_argument("--run-id", required=True)
-    parser.add_argument("--started-at", required=True)
+    parser.add_argument("--search-summary", type=Path)
+    parser.add_argument("--run-id")
+    parser.add_argument("--started-at")
     parser.add_argument("--ended-at")
     parser.add_argument("--facet", choices=["F1", "F2", "F3", "F4", "F5"])
     parser.add_argument("--published-from")
@@ -174,6 +181,14 @@ def main(argv: list[str] | None = None) -> int:
     args = parser.parse_args(argv)
     root = args.root.resolve()
     try:
+        if args.search_summary:
+            summary = load_json(args.search_summary)
+            args.run_id, args.started_at = summary["run_id"], summary["started_at"]
+            args.facet, args.query = summary["facet"], summary["query"]
+            args.published_from, args.published_to = summary["published_from"], summary["published_to"]
+            args.hits, args.duplicates = summary["hits"], summary["duplicates"]
+        if not args.run_id or not args.started_at:
+            parser.error("give --search-summary, or --run-id and --started-at")
         manifest, refused = build(args, root)
     except (OSError, ValueError, KeyError, RuntimeError) as err:
         print(f"run_manifest: {err}", file=sys.stderr)

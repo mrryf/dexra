@@ -1,6 +1,6 @@
 {
-  "scope_version": "0.1",
-  "scope_date": "2026-12-08",
+  "scope_version": "0.2",
+  "scope_date": "2026-12-10",
   "core": {
     "statement": "The digital workplace and its psychological effects on employees.",
     "not_core": "Technostress in private life (social media, being reachable outside work) is not part of the core, even though the literature on it is large."
@@ -28,8 +28,8 @@
       },
       {
         "id": "digital_lever",
-        "name": "Digital gestaltbarer Hebel",
-        "description": "The cause under study can be shaped by digital means: tools, devices, software, information flow, enablement or knowledge management. The criterion is independent of organisational units.",
+        "name": "Digital gestaltbare Ursache",
+        "description": "The cause under study is a characteristic of digital work that can be shaped by digital means: tools, devices, software, information flow, enablement or knowledge management. The study does not have to examine a remedy or a lever; it is enough that it examines the cause. The criterion is not met when the cause lies outside digital design, for example in leadership or HR programmes (see exclusions). The criterion is independent of organisational units.",
         "searchable": false
       }
     ]

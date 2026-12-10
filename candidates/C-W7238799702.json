@@ -1,0 +1,525 @@
+{
+  "id": "C-W7238799702",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7238799702",
+  "title": "Business Communication in the Digital Era: Evolution, Challenges and Future Perspectives",
+  "authors": [
+    "Sakhi Sharma"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-11-23",
+  "type": "article",
+  "language": "en",
+  "doi": "10.55041/ijcope.v2i11.141",
+  "url": "https://doi.org/10.55041/ijcope.v2i11.141",
+  "found_on": "International Journal of Creative and Open Research in Engineering and Management",
+  "abstract_inverted_index": {
+    "Business": [
+      0,
+      178
+    ],
+    "communication": [
+      1,
+      24,
+      59,
+      69,
+      106,
+      135,
+      165
+    ],
+    "has": [
+      2
+    ],
+    "moved": [
+      3
+    ],
+    "from": [
+      4
+    ],
+    "location-dependent": [
+      5
+    ],
+    "practices": [
+      6
+    ],
+    "to": [
+      7,
+      83,
+      153
+    ],
+    "integrated": [
+      8
+    ],
+    "digital": [
+      9,
+      28,
+      97,
+      140,
+      150
+    ],
+    "systems": [
+      10
+    ],
+    "shaped": [
+      11
+    ],
+    "by": [
+      12
+    ],
+    "rapid": [
+      13
+    ],
+    "technological": [
+      14,
+      167
+    ],
+    "change.": [
+      15
+    ],
+    "This": [
+      16
+    ],
+    "conceptual": [
+      17
+    ],
+    "study": [
+      18
+    ],
+    "reviews": [
+      19
+    ],
+    "the": [
+      20,
+      27,
+      161
+    ],
+    "literature": [
+      21
+    ],
+    "on": [
+      22
+    ],
+    "business": [
+      23,
+      105,
+      164
+    ],
+    "transformation": [
+      25
+    ],
+    "in": [
+      26,
+      139,
+      187
+    ],
+    "environment": [
+      29
+    ],
+    "(communication": [
+      30
+    ],
+    "channels,": [
+      31
+    ],
+    "Media": [
+      32,
+      72,
+      182
+    ],
+    "Richness": [
+      33,
+      73,
+      183
+    ],
+    "Theory": [
+      34,
+      74
+    ],
+    "and": [
+      35,
+      47,
+      151,
+      173
+    ],
+    "Artificial": [
+      36,
+      185
+    ],
+    "Intelligence).": [
+      37
+    ],
+    "Digital": [
+      38,
+      104,
+      180
+    ],
+    "technologies": [
+      39,
+      114
+    ],
+    "such": [
+      40
+    ],
+    "as": [
+      41
+    ],
+    "email,": [
+      42
+    ],
+    "instant": [
+      43
+    ],
+    "messaging,": [
+      44
+    ],
+    "video": [
+      45
+    ],
+    "conferencing": [
+      46
+    ],
+    "collaborative": [
+      48
+    ],
+    "platforms": [
+      49
+    ],
+    "have": [
+      50
+    ],
+    "increased": [
+      51
+    ],
+    "speed": [
+      52
+    ],
+    "accessibility": [
+      53
+    ],
+    "flexibility": [
+      54
+    ],
+    "geographical": [
+      55
+    ],
+    "reach": [
+      56
+    ],
+    "of": [
+      57,
+      144,
+      163
+    ],
+    "organizational": [
+      58
+    ],
+    "while": [
+      60
+    ],
+    "AI": [
+      61,
+      145
+    ],
+    "expands": [
+      62
+    ],
+    "capabilities": [
+      63
+    ],
+    "(automated": [
+      64
+    ],
+    "responses": [
+      65
+    ],
+    "content": [
+      66
+    ],
+    "generation": [
+      67
+    ],
+    "translation": [
+      68
+    ],
+    "analysis)": [
+      70
+    ],
+    "further;": [
+      71
+    ],
+    "is": [
+      75,
+      108,
+      166
+    ],
+    "a": [
+      76
+    ],
+    "useful": [
+      77
+    ],
+    "basis": [
+      78
+    ],
+    "for": [
+      79
+    ],
+    "selecting": [
+      80
+    ],
+    "channels": [
+      81,
+      125
+    ],
+    "according": [
+      82
+    ],
+    "message": [
+      84,
+      99
+    ],
+    "complexity": [
+      85
+    ],
+    "ambiguity": [
+      86
+    ],
+    "need": [
+      87
+    ],
+    "feedback": [
+      88
+    ],
+    "but": [
+      89,
+      118
+    ],
+    "also": [
+      90,
+      119
+    ],
+    "challenges": [
+      91
+    ],
+    "(information": [
+      92
+    ],
+    "overload": [
+      93
+    ],
+    "cybersecurity": [
+      94
+    ],
+    "privacy": [
+      95
+    ],
+    "concerns": [
+      96
+    ],
+    "fatigue": [
+      98
+    ],
+    "misinterpretation": [
+      100
+    ],
+    "interpersonal": [
+      101,
+      174
+    ],
+    "interaction": [
+      102,
+      155
+    ],
+    "reduced).": [
+      103
+    ],
+    "effectiveness": [
+      107
+    ],
+    "not": [
+      109
+    ],
+    "only": [
+      110
+    ],
+    "about": [
+      111
+    ],
+    "how": [
+      112
+    ],
+    "many": [
+      113
+    ],
+    "an": [
+      115
+    ],
+    "organization": [
+      116
+    ],
+    "adopts": [
+      117
+    ],
+    "whether": [
+      120
+    ],
+    "it": [
+      121
+    ],
+    "can": [
+      122
+    ],
+    "select": [
+      123
+    ],
+    "suitable": [
+      124
+    ],
+    "protect": [
+      126
+    ],
+    "information": [
+      127
+    ],
+    "develop": [
+      128
+    ],
+    "employee": [
+      129
+    ],
+    "competencies": [
+      130
+    ],
+    "build": [
+      131
+    ],
+    "stakeholder": [
+      132
+    ],
+    "trust.": [
+      133
+    ],
+    "Clear": [
+      134
+    ],
+    "policies": [
+      136
+    ],
+    "regular": [
+      137
+    ],
+    "training": [
+      138
+    ],
+    "literacy": [
+      141
+    ],
+    "responsible": [
+      142
+    ],
+    "use": [
+      143
+    ],
+    "data": [
+      146
+    ],
+    "protection": [
+      147
+    ],
+    "balance": [
+      148
+    ],
+    "between": [
+      149
+    ],
+    "face": [
+      152,
+      154
+    ],
+    "are": [
+      156
+    ],
+    "needed.": [
+      157
+    ],
+    "It": [
+      158
+    ],
+    "concludes": [
+      159
+    ],
+    "that": [
+      160
+    ],
+    "future": [
+      162
+    ],
+    "efficiency": [
+      168
+    ],
+    "combined": [
+      169
+    ],
+    "with": [
+      170
+    ],
+    "human-centered,": [
+      171
+    ],
+    "ethical": [
+      172
+    ],
+    "approaches.": [
+      175
+    ],
+    "Key": [
+      176
+    ],
+    "words": [
+      177
+    ],
+    "Communication,": [
+      179,
+      181
+    ],
+    "Theory,": [
+      184
+    ],
+    "Intelligence": [
+      186
+    ],
+    "Communication": [
+      188
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-10T1125Z",
+    "discovered_on": "2026-12-10",
+    "source": "openalex",
+    "facet": "F4",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22information+overload%22+OR+%22techno-overload%22+OR+%22techno-invasion%22+OR+%22virtual+meetings%22+OR+videoconferencing+OR+%22digital+interruptions%22+OR+%22constant+connectivity%22+OR+%22digital+fatigue%22+OR+%22collaboration+tools%22+OR+Informations%C3%BCberflutung+OR+%22virtuelle+Meetings%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-12%2Cto_publication_date%3A2026-12-10%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "unclear",
+      "facet": "met",
+      "impact": "unclear",
+      "digital_lever": "met"
+    },
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Consider inclusion",
+    "reason": "The study is a conceptual literature review of business communication in digital settings. It covers email, instant messaging, video conferencing, collaboration platforms and AI, and it names information overload and digital fatigue as challenges. The facet (F4, communication and information load) and the digital lever (tools, channel choice, training) are met. Two criteria remain open, as screening found. The abstract never says it studies employees in their work, since it speaks of organizations and stakeholders in general. It also gives no examined psychological, performance or usage effect, because overload and fatigue appear only as listed challenges. A reviewer should judge whether this general overview is close enough to the core, which is employees and the psychological effects of digital work."
+  },
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

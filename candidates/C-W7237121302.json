@@ -1,0 +1,586 @@
+{
+  "id": "C-W7237121302",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7237121302",
+  "title": "Intelligent chemical production mode occupational health risk identification, assessment and intervention study",
+  "authors": [
+    "Yin Fei Shen",
+    "Jian Qing Xu"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-11-20",
+  "type": "article",
+  "language": "en",
+  "doi": "10.1371/journal.pone.0363258",
+  "url": "https://doi.org/10.1371/journal.pone.0363258",
+  "found_on": "PLoS ONE",
+  "abstract_inverted_index": {
+    "The": [
+      0,
+      156
+    ],
+    "intelligent": [
+      1,
+      25,
+      121,
+      198
+    ],
+    "transformation": [
+      2
+    ],
+    "of": [
+      3,
+      57,
+      196
+    ],
+    "the": [
+      4,
+      193
+    ],
+    "chemical": [
+      5,
+      26
+    ],
+    "industry": [
+      6
+    ],
+    "has": [
+      7
+    ],
+    "reshaped": [
+      8
+    ],
+    "petrochemical": [
+      9,
+      190
+    ],
+    "production": [
+      10
+    ],
+    "workflows": [
+      11
+    ],
+    "and": [
+      12,
+      28,
+      40,
+      79,
+      96,
+      114,
+      137,
+      167,
+      185,
+      202
+    ],
+    "altered": [
+      13
+    ],
+    "occupational-health": [
+      14,
+      118,
+      204
+    ],
+    "risk": [
+      15,
+      33,
+      147,
+      181
+    ],
+    "landscapes.": [
+      16
+    ],
+    "This": [
+      17,
+      175
+    ],
+    "paper": [
+      18
+    ],
+    "delineates": [
+      19
+    ],
+    "four": [
+      20
+    ],
+    "typical": [
+      21
+    ],
+    "operating": [
+      22
+    ],
+    "scenarios": [
+      23
+    ],
+    "for": [
+      24,
+      180,
+      188
+    ],
+    "manufacturing": [
+      27
+    ],
+    "develops": [
+      29
+    ],
+    "a": [
+      30,
+      103
+    ],
+    "four-tier": [
+      31
+    ],
+    "hierarchical": [
+      32
+    ],
+    "indicator": [
+      34
+    ],
+    "system": [
+      35
+    ],
+    "covering": [
+      36
+    ],
+    "objectives,": [
+      37
+    ],
+    "criteria,": [
+      38
+    ],
+    "factors,": [
+      39
+    ],
+    "measurable": [
+      41
+    ],
+    "indicators.": [
+      42
+    ],
+    "A": [
+      43
+    ],
+    "hybrid": [
+      44
+    ],
+    "entropy-weighted": [
+      45,
+      85
+    ],
+    "Bayesian-network": [
+      46
+    ],
+    "evaluation": [
+      47
+    ],
+    "model": [
+      48,
+      158
+    ],
+    "is": [
+      49,
+      71,
+      90,
+      172
+    ],
+    "established,": [
+      50
+    ],
+    "where": [
+      51
+    ],
+    "entropy": [
+      52
+    ],
+    "weights": [
+      53
+    ],
+    "calibrate": [
+      54
+    ],
+    "prior": [
+      55
+    ],
+    "probabilities": [
+      56
+    ],
+    "root-node": [
+      58
+    ],
+    "inputs": [
+      59
+    ],
+    "while": [
+      60
+    ],
+    "conditional-probability": [
+      61
+    ],
+    "tables": [
+      62
+    ],
+    "are": [
+      63,
+      129
+    ],
+    "retained": [
+      64
+    ],
+    "to": [
+      65,
+      92
+    ],
+    "characterize": [
+      66
+    ],
+    "risk-coupling": [
+      67
+    ],
+    "behaviors.": [
+      68
+    ],
+    "Model": [
+      69
+    ],
+    "performance": [
+      70
+    ],
+    "validated": [
+      72
+    ],
+    "via": [
+      73
+    ],
+    "time-series": [
+      74,
+      98,
+      164
+    ],
+    "partitioning,": [
+      75
+    ],
+    "multi-model": [
+      76
+    ],
+    "benchmark": [
+      77
+    ],
+    "comparisons,": [
+      78
+    ],
+    "cross-validation": [
+      80
+    ],
+    "using": [
+      81
+    ],
+    "Monte-Carlo": [
+      82
+    ],
+    "simulations.": [
+      83
+    ],
+    "An": [
+      84
+    ],
+    "TOPSIS": [
+      86
+    ],
+    "multi-criteria": [
+      87
+    ],
+    "decision-making": [
+      88
+    ],
+    "method": [
+      89
+    ],
+    "adopted": [
+      91
+    ],
+    "rank": [
+      93
+    ],
+    "intervention-target": [
+      94
+    ],
+    "priorities,": [
+      95
+    ],
+    "discrete": [
+      97
+    ],
+    "analysis": [
+      99,
+      142
+    ],
+    "quantifies": [
+      100
+    ],
+    "outcomes": [
+      101
+    ],
+    "from": [
+      102
+    ],
+    "six-month": [
+      104
+    ],
+    "closed-loop": [
+      105
+    ],
+    "intervention": [
+      106,
+      154
+    ],
+    "program.": [
+      107
+    ],
+    "Results": [
+      108
+    ],
+    "demonstrate": [
+      109
+    ],
+    "that": [
+      110,
+      145
+    ],
+    "human-machine": [
+      111
+    ],
+    "interaction,": [
+      112
+    ],
+    "psychological,": [
+      113
+    ],
+    "managerial": [
+      115
+    ],
+    "risks": [
+      116
+    ],
+    "dominate": [
+      117
+    ],
+    "hazards": [
+      119
+    ],
+    "within": [
+      120
+    ],
+    "chemical-production": [
+      122
+    ],
+    "contexts.": [
+      123
+    ],
+    "Three": [
+      124
+    ],
+    "highly": [
+      125
+    ],
+    "sensitive": [
+      126
+    ],
+    "critical": [
+      127
+    ],
+    "drivers": [
+      128
+    ],
+    "identified:": [
+      130
+    ],
+    "operating-instruction": [
+      131
+    ],
+    "error": [
+      132
+    ],
+    "rate,": [
+      133
+    ],
+    "risk-monitoring": [
+      134
+    ],
+    "gap": [
+      135
+    ],
+    "duration,": [
+      136
+    ],
+    "information-overload": [
+      138
+    ],
+    "frequency.": [
+      139
+    ],
+    "Multi-criteria": [
+      140
+    ],
+    "decision": [
+      141
+    ],
+    "further": [
+      143
+    ],
+    "reveals": [
+      144
+    ],
+    "high-sensitivity": [
+      146
+    ],
+    "factors": [
+      148
+    ],
+    "do": [
+      149
+    ],
+    "not": [
+      150
+    ],
+    "inherently": [
+      151
+    ],
+    "represent": [
+      152
+    ],
+    "optimal": [
+      153
+    ],
+    "targets.": [
+      155
+    ],
+    "proposed": [
+      157
+    ],
+    "achieves": [
+      159
+    ],
+    "88.2%": [
+      160
+    ],
+    "prediction": [
+      161
+    ],
+    "accuracy": [
+      162
+    ],
+    "on": [
+      163
+    ],
+    "test": [
+      165
+    ],
+    "datasets,": [
+      166
+    ],
+    "statistically": [
+      168
+    ],
+    "significant": [
+      169
+    ],
+    "overall-risk": [
+      170
+    ],
+    "reduction": [
+      171
+    ],
+    "observed": [
+      173
+    ],
+    "post-intervention.": [
+      174
+    ],
+    "work": [
+      176
+    ],
+    "offers": [
+      177
+    ],
+    "theoretical": [
+      178
+    ],
+    "support": [
+      179
+    ],
+    "identification,": [
+      182
+    ],
+    "equipment": [
+      183
+    ],
+    "retrofitting,": [
+      184
+    ],
+    "worker-health": [
+      186
+    ],
+    "protection": [
+      187
+    ],
+    "smart": [
+      189
+    ],
+    "sites,": [
+      191
+    ],
+    "facilitating": [
+      192
+    ],
+    "synergistic": [
+      194
+    ],
+    "advancement": [
+      195
+    ],
+    "chemical-industry": [
+      197
+    ],
+    "modernization,": [
+      199
+    ],
+    "operational": [
+      200
+    ],
+    "safety,": [
+      201
+    ],
+    "employee": [
+      203
+    ],
+    "outcomes.": [
+      205
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-10T1125Z",
+    "discovered_on": "2026-12-10",
+    "source": "openalex",
+    "facet": "F4",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22information+overload%22+OR+%22techno-overload%22+OR+%22techno-invasion%22+OR+%22virtual+meetings%22+OR+videoconferencing+OR+%22digital+interruptions%22+OR+%22constant+connectivity%22+OR+%22digital+fatigue%22+OR+%22collaboration+tools%22+OR+Informations%C3%BCberflutung+OR+%22virtuelle+Meetings%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-12%2Cto_publication_date%3A2026-12-10%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "not_met",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "met"
+    },
+    "exclusion_signals": [],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

@@ -1,0 +1,387 @@
+{
+  "id": "C-W7225850335",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7225850335",
+  "title": "Personalized English Teaching Model for Cross-Border E-Commerce Talents Driven by Big Data and E-Collaboration",
+  "authors": [
+    "Xiangju Fan",
+    "Xuemei Wang"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-11-12",
+  "type": "article",
+  "language": "en",
+  "doi": "10.4018/ijwltt.427789",
+  "url": "https://doi.org/10.4018/ijwltt.427789",
+  "found_on": "International Journal of Web-Based Learning and Teaching Technologies",
+  "abstract_inverted_index": {
+    "With": [
+      0
+    ],
+    "the": [
+      1,
+      79
+    ],
+    "booming": [
+      2
+    ],
+    "digital": [
+      3,
+      52
+    ],
+    "trade,": [
+      4
+    ],
+    "cross-border": [
+      5,
+      46,
+      116
+    ],
+    "e-commerce": [
+      6,
+      47,
+      117
+    ],
+    "raises": [
+      7
+    ],
+    "higher": [
+      8,
+      95
+    ],
+    "standards": [
+      9
+    ],
+    "for": [
+      10,
+      45,
+      73,
+      113,
+      124,
+      126
+    ],
+    "practitioners'": [
+      11
+    ],
+    "professional": [
+      12,
+      86
+    ],
+    "English": [
+      13,
+      17,
+      48,
+      87,
+      118,
+      125
+    ],
+    "proficiency.": [
+      14
+    ],
+    "Traditional": [
+      15
+    ],
+    "general": [
+      16
+    ],
+    "has": [
+      18
+    ],
+    "homogenized": [
+      19
+    ],
+    "content,": [
+      20
+    ],
+    "divorced": [
+      21
+    ],
+    "from": [
+      22
+    ],
+    "real": [
+      23
+    ],
+    "workplace": [
+      24
+    ],
+    "scenarios": [
+      25
+    ],
+    "and": [
+      26,
+      31,
+      54,
+      64,
+      68,
+      89,
+      110,
+      120,
+      131
+    ],
+    "lacking": [
+      27
+    ],
+    "personalized": [
+      28,
+      42,
+      115
+    ],
+    "learning": [
+      29,
+      59,
+      96
+    ],
+    "paths": [
+      30
+    ],
+    "collaborative": [
+      32
+    ],
+    "support.": [
+      33
+    ],
+    "To": [
+      34
+    ],
+    "solve": [
+      35
+    ],
+    "these": [
+      36
+    ],
+    "problems,": [
+      37
+    ],
+    "this": [
+      38
+    ],
+    "study": [
+      39
+    ],
+    "constructs": [
+      40
+    ],
+    "a": [
+      41,
+      69,
+      106
+    ],
+    "teaching": [
+      43
+    ],
+    "model": [
+      44
+    ],
+    "based": [
+      49
+    ],
+    "on": [
+      50
+    ],
+    "learners'": [
+      51
+    ],
+    "portraits": [
+      53
+    ],
+    "e-Collaboration": [
+      55
+    ],
+    "technologies.": [
+      56
+    ],
+    "It": [
+      57
+    ],
+    "integrates": [
+      58
+    ],
+    "analytics,": [
+      60
+    ],
+    "adaptive": [
+      61
+    ],
+    "recommendation": [
+      62
+    ],
+    "mechanisms": [
+      63
+    ],
+    "online": [
+      65
+    ],
+    "collaboration": [
+      66
+    ],
+    "tools,": [
+      67
+    ],
+    "quasi-experiment": [
+      70
+    ],
+    "is": [
+      71
+    ],
+    "implemented": [
+      72
+    ],
+    "validation.": [
+      74
+    ],
+    "The": [
+      75
+    ],
+    "results": [
+      76
+    ],
+    "show": [
+      77
+    ],
+    "that": [
+      78
+    ],
+    "experimental": [
+      80
+    ],
+    "group": [
+      81
+    ],
+    "achieved": [
+      82
+    ],
+    "better": [
+      83
+    ],
+    "performance": [
+      84
+    ],
+    "in": [
+      85
+    ],
+    "tests": [
+      88
+    ],
+    "practical": [
+      90,
+      111
+    ],
+    "tasks,": [
+      91
+    ],
+    "along": [
+      92
+    ],
+    "with": [
+      93
+    ],
+    "much": [
+      94
+    ],
+    "engagement.": [
+      97
+    ],
+    "Questionnaires": [
+      98
+    ],
+    "reflect": [
+      99
+    ],
+    "high": [
+      100
+    ],
+    "learner": [
+      101
+    ],
+    "satisfaction.": [
+      102
+    ],
+    "This": [
+      103
+    ],
+    "research": [
+      104
+    ],
+    "provides": [
+      105
+    ],
+    "replicable": [
+      107
+    ],
+    "technical": [
+      108
+    ],
+    "framework": [
+      109
+    ],
+    "paradigm": [
+      112
+    ],
+    "digital,": [
+      114
+    ],
+    "teaching,": [
+      119
+    ],
+    "offers": [
+      121
+    ],
+    "valuable": [
+      122
+    ],
+    "references": [
+      123
+    ],
+    "Specific": [
+      127
+    ],
+    "Purposes": [
+      128
+    ],
+    "(ESP)": [
+      129
+    ],
+    "theories": [
+      130
+    ],
+    "e-Collaboration's": [
+      132
+    ],
+    "educational": [
+      133
+    ],
+    "application.": [
+      134
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-10T1125Z",
+    "discovered_on": "2026-12-10",
+    "source": "openalex",
+    "facet": "F4",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22information+overload%22+OR+%22techno-overload%22+OR+%22techno-invasion%22+OR+%22virtual+meetings%22+OR+videoconferencing+OR+%22digital+interruptions%22+OR+%22constant+connectivity%22+OR+%22digital+fatigue%22+OR+%22collaboration+tools%22+OR+Informations%C3%BCberflutung+OR+%22virtuelle+Meetings%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-12%2Cto_publication_date%3A2026-12-10%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "not_met",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "met"
+    },
+    "exclusion_signals": [
+      "wrong_population"
+    ],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

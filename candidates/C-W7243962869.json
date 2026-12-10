@@ -1,0 +1,736 @@
+{
+  "id": "C-W7243962869",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7243962869",
+  "title": "Digital work paradox: Examining the role of workplace flexibility and technostress in shaping work–life balance",
+  "authors": [
+    "Sudeshna Chatterjee",
+    "Jaya Ganesan"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-11-14",
+  "type": "article",
+  "language": "en",
+  "doi": "10.31893/multiscience.2027377",
+  "url": "https://doi.org/10.31893/multiscience.2027377",
+  "found_on": "Multidisciplinary Science Journal",
+  "abstract_inverted_index": {
+    "The": [
+      0,
+      20,
+      141,
+      190,
+      225
+    ],
+    "information": [
+      1
+    ],
+    "technology": [
+      2
+    ],
+    "(IT)": [
+      3
+    ],
+    "sector's": [
+      4
+    ],
+    "rapid": [
+      5
+    ],
+    "digitalization": [
+      6
+    ],
+    "has": [
+      7,
+      151,
+      182
+    ],
+    "influenced": [
+      8
+    ],
+    "people's": [
+      9
+    ],
+    "perceptions": [
+      10
+    ],
+    "of": [
+      11,
+      23,
+      40,
+      88,
+      95,
+      111,
+      137,
+      146,
+      179,
+      192,
+      216,
+      278,
+      300
+    ],
+    "their": [
+      12
+    ],
+    "employment": [
+      13
+    ],
+    "and": [
+      14,
+      28,
+      42,
+      71,
+      81,
+      101,
+      114,
+      197,
+      213,
+      222,
+      240,
+      290
+    ],
+    "presented": [
+      15
+    ],
+    "organizational": [
+      16
+    ],
+    "management": [
+      17
+    ],
+    "with": [
+      18,
+      154,
+      176
+    ],
+    "difficulties.": [
+      19
+    ],
+    "fast": [
+      21
+    ],
+    "growth": [
+      22
+    ],
+    "digital": [
+      24,
+      89,
+      116,
+      162,
+      233,
+      258,
+      286,
+      303
+    ],
+    "technologies": [
+      25
+    ],
+    "boosts": [
+      26
+    ],
+    "productivity": [
+      27
+    ],
+    "flexibility,": [
+      29
+    ],
+    "but": [
+      30,
+      74,
+      172
+    ],
+    "they": [
+      31,
+      260
+    ],
+    "can": [
+      32,
+      46
+    ],
+    "also": [
+      33,
+      174
+    ],
+    "have": [
+      34
+    ],
+    "unintended": [
+      35
+    ],
+    "repercussions,": [
+      36
+    ],
+    "like": [
+      37
+    ],
+    "the": [
+      38,
+      67,
+      93,
+      108,
+      115,
+      132,
+      144,
+      161,
+      217,
+      274,
+      298
+    ],
+    "dissolution": [
+      39
+    ],
+    "personal": [
+      41,
+      70
+    ],
+    "professional": [
+      43,
+      72
+    ],
+    "boundaries,": [
+      44
+    ],
+    "which": [
+      45,
+      181
+    ],
+    "result": [
+      47
+    ],
+    "in": [
+      48,
+      85,
+      292
+    ],
+    "technology-related": [
+      49
+    ],
+    "stress.": [
+      50
+    ],
+    "This": [
+      51
+    ],
+    "study": [
+      52,
+      226
+    ],
+    "extends": [
+      53
+    ],
+    "boundary": [
+      54,
+      62,
+      205,
+      245
+    ],
+    "theory": [
+      55
+    ],
+    "to": [
+      56,
+      61,
+      83,
+      106,
+      130,
+      209,
+      228,
+      251,
+      262,
+      266,
+      297
+    ],
+    "examine": [
+      57
+    ],
+    "this": [
+      58
+    ],
+    "dynamic.": [
+      59
+    ],
+    "According": [
+      60
+    ],
+    "theory,": [
+      63
+    ],
+    "people": [
+      64,
+      257
+    ],
+    "actively": [
+      65
+    ],
+    "manage": [
+      66
+    ],
+    "borders": [
+      68,
+      76
+    ],
+    "between": [
+      69,
+      220
+    ],
+    "lives,": [
+      73
+    ],
+    "these": [
+      75
+    ],
+    "are": [
+      77,
+      194
+    ],
+    "becoming": [
+      78
+    ],
+    "more": [
+      79,
+      253
+    ],
+    "permeable": [
+      80
+    ],
+    "difficult": [
+      82
+    ],
+    "maintain": [
+      84
+    ],
+    "an": [
+      86,
+      103
+    ],
+    "era": [
+      87
+    ],
+    "technology.": [
+      90,
+      293
+    ],
+    "We": [
+      91,
+      121
+    ],
+    "extended": [
+      92
+    ],
+    "concept": [
+      94
+    ],
+    "technostress": [
+      96,
+      193,
+      242
+    ],
+    "as": [
+      97,
+      202,
+      243
+    ],
+    "a": [
+      98,
+      135,
+      166,
+      183,
+      203,
+      214,
+      244
+    ],
+    "mediating": [
+      99
+    ],
+    "mechanism": [
+      100,
+      207
+    ],
+    "developed": [
+      102
+    ],
+    "integrated": [
+      104
+    ],
+    "model": [
+      105
+    ],
+    "understand": [
+      107
+    ],
+    "joint": [
+      109
+    ],
+    "effects": [
+      110
+    ],
+    "workplace": [
+      112,
+      147,
+      163
+    ],
+    "flexibility": [
+      113,
+      150,
+      171
+    ],
+    "environment": [
+      117
+    ],
+    "on": [
+      118,
+      187,
+      269
+    ],
+    "work-life": [
+      119,
+      156,
+      188,
+      211,
+      237,
+      275
+    ],
+    "balance.": [
+      120,
+      189
+    ],
+    "used": [
+      122
+    ],
+    "partial": [
+      123
+    ],
+    "least": [
+      124
+    ],
+    "squares": [
+      125
+    ],
+    "structural": [
+      126
+    ],
+    "equation": [
+      127
+    ],
+    "modelling": [
+      128
+    ],
+    "(PLS-SEM)": [
+      129
+    ],
+    "analyse": [
+      131
+    ],
+    "data": [
+      133
+    ],
+    "from": [
+      134
+    ],
+    "survey": [
+      136
+    ],
+    "320": [
+      138
+    ],
+    "IT": [
+      139
+    ],
+    "personnel.": [
+      140
+    ],
+    "results": [
+      142
+    ],
+    "reveal": [
+      143
+    ],
+    "duality": [
+      145
+    ],
+    "digitalisation.": [
+      148
+    ],
+    "Workplace": [
+      149
+    ],
+    "been": [
+      152
+    ],
+    "associated": [
+      153,
+      175
+    ],
+    "enhanced": [
+      155
+    ],
+    "balance": [
+      157,
+      212,
+      238,
+      276
+    ],
+    "for": [
+      158,
+      285
+    ],
+    "employees.": [
+      159
+    ],
+    "However,": [
+      160
+    ],
+    "itself": [
+      164
+    ],
+    "is": [
+      165,
+      173,
+      200
+    ],
+    "double-edged": [
+      167
+    ],
+    "sword:": [
+      168
+    ],
+    "it": [
+      169
+    ],
+    "creates": [
+      170
+    ],
+    "higher": [
+      177
+    ],
+    "levels": [
+      178
+    ],
+    "technostress,": [
+      180
+    ],
+    "significant": [
+      184,
+      204
+    ],
+    "negative": [
+      185
+    ],
+    "effect": [
+      186
+    ],
+    "exemplars": [
+      191
+    ],
+    "techno-overload,": [
+      195
+    ],
+    "techno-invasion": [
+      196
+    ],
+    "techno-complexity.": [
+      198
+    ],
+    "Technostress": [
+      199
+    ],
+    "revealed": [
+      201
+    ],
+    "disrupting": [
+      206
+    ],
+    "linked": [
+      208
+    ],
+    "lower": [
+      210
+    ],
+    "lessening": [
+      215
+    ],
+    "psychological": [
+      218
+    ],
+    "barrier": [
+      219
+    ],
+    "work": [
+      221,
+      234
+    ],
+    "home": [
+      223
+    ],
+    "life.": [
+      224
+    ],
+    "contributes": [
+      227
+    ],
+    "business": [
+      229
+    ],
+    "literature": [
+      230,
+      239
+    ],
+    "by": [
+      231
+    ],
+    "integrating": [
+      232
+    ],
+    "dynamics": [
+      235
+    ],
+    "into": [
+      236
+    ],
+    "conceptualising": [
+      241
+    ],
+    "disruption": [
+      246
+    ],
+    "mechanism.": [
+      247
+    ],
+    "So,": [
+      248
+    ],
+    "organisations": [
+      249
+    ],
+    "need": [
+      250,
+      261
+    ],
+    "do": [
+      252
+    ],
+    "than": [
+      254
+    ],
+    "just": [
+      255
+    ],
+    "give": [
+      256
+    ],
+    "resources;": [
+      259
+    ],
+    "create": [
+      263
+    ],
+    "deliberate": [
+      264
+    ],
+    "rules": [
+      265
+    ],
+    "cut": [
+      267
+    ],
+    "down": [
+      268
+    ],
+    "stress,": [
+      270
+    ],
+    "while": [
+      271
+    ],
+    "still": [
+      272
+    ],
+    "preserving": [
+      273
+    ],
+    "benefits": [
+      277
+    ],
+    "flexible": [
+      279
+    ],
+    "working.": [
+      280
+    ],
+    "These": [
+      281
+    ],
+    "policies": [
+      282
+    ],
+    "include": [
+      283
+    ],
+    "standards": [
+      284
+    ],
+    "disconnection,": [
+      287
+    ],
+    "monitoring": [
+      288
+    ],
+    "workload,": [
+      289
+    ],
+    "training": [
+      291
+    ],
+    "Managerial": [
+      294
+    ],
+    "implications": [
+      295
+    ],
+    "point": [
+      296
+    ],
+    "importance": [
+      299
+    ],
+    "creating": [
+      301
+    ],
+    "human-centred": [
+      302
+    ],
+    "workplaces.": [
+      304
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-10T1125Z",
+    "discovered_on": "2026-12-10",
+    "source": "openalex",
+    "facet": "F4",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22information+overload%22+OR+%22techno-overload%22+OR+%22techno-invasion%22+OR+%22virtual+meetings%22+OR+videoconferencing+OR+%22digital+interruptions%22+OR+%22constant+connectivity%22+OR+%22digital+fatigue%22+OR+%22collaboration+tools%22+OR+Informations%C3%BCberflutung+OR+%22virtuelle+Meetings%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-12%2Cto_publication_date%3A2026-12-10%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "met",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "met"
+    },
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Consider inclusion",
+    "reason": "The study surveys 320 IT employees. It tests whether technostress, split into techno-overload, techno-invasion and techno-complexity, mediates the link between workplace flexibility and work-life balance. This fits work context, facets F3 and F4, a psychological impact and a digital cause, and the suggested remedies (disconnection standards, workload monitoring, technology training) are organisational, which the mixed-case rule admits for now. The open point is the digital lever criterion. Workplace flexibility is a form of work, close to the remote and hybrid work exclusion, and work-life balance is a boundary outcome that edges toward private life. The reviewer should confirm that the technostress part keeps the study inside the scope."
+  },
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

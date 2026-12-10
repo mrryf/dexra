@@ -1,0 +1,559 @@
+{
+  "id": "C-W7240927834",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7240927834",
+  "title": "OPTIMIZING INNOVATIVE HR PRACTICES ON TECH WORKFORCE ENGAGEMENT AND PERFORMANCE IN BANGALORE",
+  "authors": [
+    "J. P. Eniyaa"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-11-29",
+  "type": "article",
+  "language": "en",
+  "doi": "10.67851/ijcmth.vol.1.issue.3.019",
+  "url": "https://doi.org/10.67851/ijcmth.vol.1.issue.3.019",
+  "found_on": "International Journal on Commerce Management Tourism and Home Science",
+  "abstract_inverted_index": {
+    "In": [
+      0
+    ],
+    "the": [
+      1,
+      61,
+      96,
+      128,
+      134,
+      159,
+      162
+    ],
+    "current": [
+      2
+    ],
+    "corporate": [
+      3,
+      170
+    ],
+    "scenario,": [
+      4
+    ],
+    "human": [
+      5
+    ],
+    "resource": [
+      6
+    ],
+    "management": [
+      7
+    ],
+    "practices": [
+      8,
+      20,
+      68
+    ],
+    "are": [
+      9
+    ],
+    "rapidly": [
+      10
+    ],
+    "evolving": [
+      11
+    ],
+    "to": [
+      12,
+      59,
+      126,
+      203
+    ],
+    "sustain": [
+      13
+    ],
+    "talent": [
+      14
+    ],
+    "in": [
+      15,
+      50,
+      75
+    ],
+    "competitive": [
+      16
+    ],
+    "environments.": [
+      17
+    ],
+    "Innovative": [
+      18
+    ],
+    "HR": [
+      19,
+      67,
+      171
+    ],
+    "such": [
+      21
+    ],
+    "as": [
+      22,
+      182
+    ],
+    "digital": [
+      23
+    ],
+    "on": [
+      24,
+      69
+    ],
+    "boarding,": [
+      25
+    ],
+    "AI-driven": [
+      26,
+      144
+    ],
+    "real-time": [
+      27
+    ],
+    "feedback": [
+      28,
+      146
+    ],
+    "loops,": [
+      29
+    ],
+    "flexible/hybrid": [
+      30
+    ],
+    "workplace": [
+      31,
+      141
+    ],
+    "models,": [
+      32
+    ],
+    "gamified": [
+      33
+    ],
+    "rewards,": [
+      34
+    ],
+    "and": [
+      35,
+      43,
+      72,
+      92,
+      121,
+      143,
+      164,
+      185
+    ],
+    "comprehensive": [
+      36
+    ],
+    "wellness": [
+      37
+    ],
+    "programs": [
+      38
+    ],
+    "significantly": [
+      39
+    ],
+    "influence": [
+      40
+    ],
+    "employee": [
+      41,
+      70
+    ],
+    "engagement": [
+      42,
+      71
+    ],
+    "overall": [
+      44,
+      166
+    ],
+    "job": [
+      45
+    ],
+    "performance": [
+      46,
+      74
+    ],
+    "among": [
+      47
+    ],
+    "IT": [
+      48,
+      82,
+      193
+    ],
+    "professionals": [
+      49,
+      179
+    ],
+    "Bangalore.": [
+      51,
+      76
+    ],
+    "The": [
+      52,
+      148,
+      173,
+      189
+    ],
+    "main": [
+      53
+    ],
+    "purpose": [
+      54
+    ],
+    "of": [
+      55,
+      64,
+      80,
+      118,
+      136,
+      161
+    ],
+    "this": [
+      56
+    ],
+    "research": [
+      57
+    ],
+    "is": [
+      58,
+      154
+    ],
+    "study": [
+      60,
+      149,
+      190
+    ],
+    "empirical": [
+      62
+    ],
+    "impact": [
+      63
+    ],
+    "these": [
+      65
+    ],
+    "innovative": [
+      66
+    ],
+    "workforce": [
+      73
+    ],
+    "A": [
+      77
+    ],
+    "sample": [
+      78
+    ],
+    "size": [
+      79
+    ],
+    "180": [
+      81
+    ],
+    "respondents": [
+      83,
+      137,
+      163
+    ],
+    "was": [
+      84,
+      180
+    ],
+    "selected": [
+      85
+    ],
+    "using": [
+      86,
+      102
+    ],
+    "convenience": [
+      87
+    ],
+    "sampling,": [
+      88
+    ],
+    "utilizing": [
+      89
+    ],
+    "both": [
+      90
+    ],
+    "primary": [
+      91,
+      174
+    ],
+    "secondary": [
+      93
+    ],
+    "data": [
+      94,
+      99
+    ],
+    "for": [
+      95
+    ],
+    "study.": [
+      97
+    ],
+    "Primary": [
+      98
+    ],
+    "were": [
+      100,
+      124
+    ],
+    "gathered": [
+      101
+    ],
+    "a": [
+      103
+    ],
+    "structured": [
+      104
+    ],
+    "questionnaire.": [
+      105
+    ],
+    "Statistical": [
+      106
+    ],
+    "tools": [
+      107
+    ],
+    "including": [
+      108
+    ],
+    "simple": [
+      109
+    ],
+    "percentage": [
+      110
+    ],
+    "analysis,": [
+      111
+    ],
+    "weighted": [
+      112
+    ],
+    "average": [
+      113
+    ],
+    "score": [
+      114
+    ],
+    "ranking": [
+      115
+    ],
+    "method,": [
+      116
+    ],
+    "analysis": [
+      117,
+      123
+    ],
+    "variance": [
+      119
+    ],
+    "(Anova),": [
+      120
+    ],
+    "chi-square": [
+      122
+    ],
+    "adopted": [
+      125
+    ],
+    "process": [
+      127
+    ],
+    "data.": [
+      129
+    ],
+    "This": [
+      130
+    ],
+    "article": [
+      131
+    ],
+    "reveals": [
+      132
+    ],
+    "that": [
+      133,
+      152,
+      192
+    ],
+    "majority": [
+      135
+    ],
+    "strongly": [
+      138
+    ],
+    "prefer": [
+      139
+    ],
+    "hybrid": [
+      140,
+      200
+    ],
+    "models": [
+      142
+    ],
+    "transparent": [
+      145
+    ],
+    "loops.": [
+      147
+    ],
+    "further": [
+      150
+    ],
+    "indicates": [
+      151
+    ],
+    "there": [
+      153
+    ],
+    "no": [
+      155
+    ],
+    "significant": [
+      156
+    ],
+    "difference": [
+      157
+    ],
+    "between": [
+      158
+    ],
+    "age": [
+      160
+    ],
+    "their": [
+      165
+    ],
+    "satisfaction": [
+      167
+    ],
+    "level": [
+      168
+    ],
+    "with": [
+      169
+    ],
+    "practices.": [
+      172
+    ],
+    "challenge": [
+      175
+    ],
+    "faced": [
+      176
+    ],
+    "by": [
+      177
+    ],
+    "tech": [
+      178
+    ],
+    "identified": [
+      181
+    ],
+    "'digital": [
+      183
+    ],
+    "fatigue": [
+      184
+    ],
+    "blurred": [
+      186
+    ],
+    "work-life": [
+      187
+    ],
+    "boundaries'.": [
+      188
+    ],
+    "suggests": [
+      191
+    ],
+    "companies": [
+      194
+    ],
+    "must": [
+      195
+    ],
+    "strategically": [
+      196
+    ],
+    "design": [
+      197
+    ],
+    "balanced,": [
+      198
+    ],
+    "high-touch": [
+      199
+    ],
+    "framework": [
+      201
+    ],
+    "policies": [
+      202
+    ],
+    "mitigate": [
+      204
+    ],
+    "burn-out": [
+      205
+    ],
+    "while": [
+      206
+    ],
+    "sustaining": [
+      207
+    ],
+    "productivity": [
+      208
+    ],
+    "levels.": [
+      209
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-10T1125Z",
+    "discovered_on": "2026-12-10",
+    "source": "openalex",
+    "facet": "F4",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22information+overload%22+OR+%22techno-overload%22+OR+%22techno-invasion%22+OR+%22virtual+meetings%22+OR+videoconferencing+OR+%22digital+interruptions%22+OR+%22constant+connectivity%22+OR+%22digital+fatigue%22+OR+%22collaboration+tools%22+OR+Informations%C3%BCberflutung+OR+%22virtuelle+Meetings%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-12%2Cto_publication_date%3A2026-12-10%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "met",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "not_met"
+    },
+    "exclusion_signals": [],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

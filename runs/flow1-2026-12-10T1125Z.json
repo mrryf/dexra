@@ -1,0 +1,84 @@
+{
+  "id": "flow1-2026-12-10T1125Z",
+  "record_type": "run",
+  "schema_version": "1",
+  "flow": "flow1",
+  "started_at": "2026-12-10T11:25:32Z",
+  "ended_at": "2026-12-10T11:29:39Z",
+  "scope_version": "0.1",
+  "limits": {
+    "facet": "F4",
+    "published_from": "2026-11-12",
+    "published_to": "2026-12-10"
+  },
+  "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22information+overload%22+OR+%22techno-overload%22+OR+%22techno-invasion%22+OR+%22virtual+meetings%22+OR+videoconferencing+OR+%22digital+interruptions%22+OR+%22constant+connectivity%22+OR+%22digital+fatigue%22+OR+%22collaboration+tools%22+OR+Informations%C3%BCberflutung+OR+%22virtuelle+Meetings%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-12%2Cto_publication_date%3A2026-12-10%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100",
+  "counts": {
+    "hits": 29,
+    "duplicates": 0,
+    "candidates": 29,
+    "without_doi": 2,
+    "without_abstract": 2,
+    "screened": 27,
+    "passed_screening": 16,
+    "sources": 0,
+    "findings": 0
+  },
+  "record_ids": [
+    "C-W7223234344",
+    "C-W7223980752",
+    "C-W7225741872",
+    "C-W7225850335",
+    "C-W7225857864",
+    "C-W7226016579",
+    "C-W7235098673",
+    "C-W7235769106",
+    "C-W7236674553",
+    "C-W7236808616",
+    "C-W7237024750",
+    "C-W7237121302",
+    "C-W7237994998",
+    "C-W7238729386",
+    "C-W7238799702",
+    "C-W7238863921",
+    "C-W7239411329",
+    "C-W7239808317",
+    "C-W7240025841",
+    "C-W7240032143",
+    "C-W7240105908",
+    "C-W7240238474",
+    "C-W7240927834",
+    "C-W7241955997",
+    "C-W7242513874",
+    "C-W7243962869",
+    "C-W7244560152",
+    "C-W7247509791",
+    "C-W7249996369"
+  ],
+  "start_commit": "c6ba579d59b6e08288c0f0ce550d1fbdb4d36618",
+  "models": [
+    {
+      "subagent": "dex-cross-checker",
+      "model": "claude-sonnet-5-5",
+      "effort": "high"
+    },
+    {
+      "subagent": "dex-finding-extractor",
+      "model": "claude-fable-5-2",
+      "effort": "high"
+    },
+    {
+      "subagent": "dex-recommender",
+      "model": "claude-sonnet-5-5",
+      "effort": "medium"
+    },
+    {
+      "subagent": "dex-screener",
+      "model": "claude-haiku-5-5",
+      "effort": "medium"
+    }
+  ],
+  "errors": [
+    "Screening reply for C-W7223234344 was not one JSON object; the task was given to dex-screener once more and the second reply was used.",
+    "Recommendation reply for C-W7247509791 was not one JSON object; the task was given to dex-recommender once more and the second reply was used."
+  ]
+}

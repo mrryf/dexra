@@ -1,0 +1,561 @@
+{
+  "id": "C-W7240032143",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7240032143",
+  "title": "The Effects of Digital Fatigue on Psychological Well-Being and Family Communication Patterns among Seafarers",
+  "authors": [
+    "Marcellus Jayawibawa",
+    "Wisnu Adriadi",
+    "Ardiyanto Saleh"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-11-26",
+  "type": "article",
+  "language": "en",
+  "doi": "10.65739/archipel.v2i3.98",
+  "url": "https://doi.org/10.65739/archipel.v2i3.98",
+  "found_on": "Archipel Journal of Indonesian Interdisciplinary Studies",
+  "abstract_inverted_index": {
+    "Ships": [
+      0
+    ],
+    "have": [
+      1
+    ],
+    "become": [
+      2
+    ],
+    "connected": [
+      3
+    ],
+    "workplaces": [
+      4
+    ],
+    "in": [
+      5
+    ],
+    "which": [
+      6
+    ],
+    "seafarers": [
+      7,
+      33
+    ],
+    "rely": [
+      8
+    ],
+    "on": [
+      9,
+      17,
+      47,
+      97
+    ],
+    "digital": [
+      10,
+      35,
+      45,
+      99
+    ],
+    "systems": [
+      11
+    ],
+    "for": [
+      12,
+      20
+    ],
+    "navigation": [
+      13
+    ],
+    "and": [
+      14,
+      16,
+      51,
+      73,
+      88,
+      93,
+      118,
+      131,
+      145,
+      148,
+      156,
+      168,
+      184,
+      198
+    ],
+    "reporting,": [
+      15
+    ],
+    "satellite": [
+      18
+    ],
+    "internet": [
+      19
+    ],
+    "almost": [
+      21
+    ],
+    "all": [
+      22
+    ],
+    "contact": [
+      23,
+      116,
+      171
+    ],
+    "with": [
+      24,
+      139,
+      195
+    ],
+    "home.": [
+      25
+    ],
+    "This": [
+      26,
+      37,
+      175
+    ],
+    "connectivity": [
+      27
+    ],
+    "eases": [
+      28
+    ],
+    "isolation": [
+      29
+    ],
+    "but": [
+      30
+    ],
+    "also": [
+      31
+    ],
+    "exposes": [
+      32
+    ],
+    "to": [
+      34,
+      40
+    ],
+    "fatigue.": [
+      36
+    ],
+    "study": [
+      38,
+      176
+    ],
+    "aims": [
+      39
+    ],
+    "analyse": [
+      41
+    ],
+    "the": [
+      42,
+      48,
+      70,
+      187,
+      191
+    ],
+    "effects": [
+      43
+    ],
+    "of": [
+      44,
+      55,
+      190
+    ],
+    "fatigue": [
+      46,
+      144
+    ],
+    "psychological": [
+      49,
+      124
+    ],
+    "well-being": [
+      50
+    ],
+    "family": [
+      52,
+      150,
+      170
+    ],
+    "communication": [
+      53,
+      151,
+      167
+    ],
+    "patterns": [
+      54
+    ],
+    "seafarers.": [
+      56
+    ],
+    "A": [
+      57
+    ],
+    "systematic": [
+      58
+    ],
+    "literature": [
+      59
+    ],
+    "review": [
+      60
+    ],
+    "was": [
+      61
+    ],
+    "conducted": [
+      62
+    ],
+    "following": [
+      63
+    ],
+    "PRISMA": [
+      64
+    ],
+    "2020.": [
+      65
+    ],
+    "Records": [
+      66
+    ],
+    "were": [
+      67
+    ],
+    "retrieved": [
+      68
+    ],
+    "from": [
+      69
+    ],
+    "Consensus": [
+      71
+    ],
+    "database": [
+      72
+    ],
+    "supplemented": [
+      74
+    ],
+    "by": [
+      75,
+      128
+    ],
+    "citation": [
+      76
+    ],
+    "searching": [
+      77
+    ],
+    "through": [
+      78,
+      102
+    ],
+    "Google": [
+      79
+    ],
+    "Scholar,": [
+      80
+    ],
+    "yielding": [
+      81
+    ],
+    "25": [
+      82
+    ],
+    "peer-reviewed": [
+      83
+    ],
+    "articles": [
+      84
+    ],
+    "published": [
+      85
+    ],
+    "between": [
+      86
+    ],
+    "2022": [
+      87
+    ],
+    "2026": [
+      89
+    ],
+    "(16": [
+      90
+    ],
+    "maritime": [
+      91
+    ],
+    "studies": [
+      92,
+      96
+    ],
+    "nine": [
+      94
+    ],
+    "anchor": [
+      95
+    ],
+    "shore-based": [
+      98
+    ],
+    "work),": [
+      100
+    ],
+    "analysed": [
+      101
+    ],
+    "thematic": [
+      103
+    ],
+    "synthesis.": [
+      104
+    ],
+    "The": [
+      105
+    ],
+    "findings": [
+      106
+    ],
+    "reveal": [
+      107
+    ],
+    "three": [
+      108
+    ],
+    "mechanisms:": [
+      109
+    ],
+    "(1)": [
+      110
+    ],
+    "onboard": [
+      111,
+      162
+    ],
+    "digitalisation,": [
+      112
+    ],
+    "fragmented": [
+      113,
+      155
+    ],
+    "connectivity,": [
+      114,
+      161
+    ],
+    "compressed": [
+      115
+    ],
+    "windows": [
+      117
+    ],
+    "intensive": [
+      119
+    ],
+    "off-duty": [
+      120
+    ],
+    "screen": [
+      121
+    ],
+    "use": [
+      122
+    ],
+    "deplete": [
+      123
+    ],
+    "resources": [
+      125
+    ],
+    "already": [
+      126
+    ],
+    "strained": [
+      127
+    ],
+    "long": [
+      129
+    ],
+    "hours": [
+      130
+    ],
+    "poor": [
+      132
+    ],
+    "sleep;": [
+      133
+    ],
+    "(2)": [
+      134
+    ],
+    "this": [
+      135
+    ],
+    "depletion": [
+      136
+    ],
+    "is": [
+      137
+    ],
+    "associated": [
+      138
+    ],
+    "stress,": [
+      140
+    ],
+    "anxiety,": [
+      141
+    ],
+    "depression,": [
+      142
+    ],
+    "chronic": [
+      143
+    ],
+    "emotional": [
+      146
+    ],
+    "exhaustion;": [
+      147
+    ],
+    "(3)": [
+      149
+    ],
+    "shifts": [
+      152
+    ],
+    "toward": [
+      153
+    ],
+    "shorter,": [
+      154
+    ],
+    "emotionally": [
+      157
+    ],
+    "guarded": [
+      158
+    ],
+    "exchanges.": [
+      159
+    ],
+    "Reliable": [
+      160
+    ],
+    "peer": [
+      163
+    ],
+    "support,": [
+      164
+    ],
+    "clear": [
+      165
+    ],
+    "shore-management": [
+      166
+    ],
+    "agreed": [
+      169
+    ],
+    "routines": [
+      172
+    ],
+    "are": [
+      173
+    ],
+    "protective.": [
+      174
+    ],
+    "proposes": [
+      177
+    ],
+    "a": [
+      178
+    ],
+    "Digital": [
+      179
+    ],
+    "Fatigue–Ship–Shore": [
+      180
+    ],
+    "Family": [
+      181
+    ],
+    "Spillover": [
+      182
+    ],
+    "framework": [
+      183
+    ],
+    "recommends": [
+      185
+    ],
+    "implementing": [
+      186
+    ],
+    "social-connectivity": [
+      188
+    ],
+    "provisions": [
+      189
+    ],
+    "Maritime": [
+      192
+    ],
+    "Labour": [
+      193
+    ],
+    "Convention": [
+      194
+    ],
+    "digital-wellness": [
+      196
+    ],
+    "training": [
+      197
+    ],
+    "family-inclusive": [
+      199
+    ],
+    "welfare": [
+      200
+    ],
+    "programmes": [
+      201
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-10T1125Z",
+    "discovered_on": "2026-12-10",
+    "source": "openalex",
+    "facet": "F4",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22information+overload%22+OR+%22techno-overload%22+OR+%22techno-invasion%22+OR+%22virtual+meetings%22+OR+videoconferencing+OR+%22digital+interruptions%22+OR+%22constant+connectivity%22+OR+%22digital+fatigue%22+OR+%22collaboration+tools%22+OR+Informations%C3%BCberflutung+OR+%22virtuelle+Meetings%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-12%2Cto_publication_date%3A2026-12-10%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "unclear",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "met"
+    },
+    "exclusion_signals": [
+      "private_life"
+    ],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

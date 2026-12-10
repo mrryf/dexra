@@ -1,0 +1,657 @@
+{
+  "id": "C-W7238863921",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7238863921",
+  "title": "Screen Burnout in the Digital Workplace: Examining the Impact of Digital Fatigue on Work Performance among Generation Z Employees in Remote Work Settings",
+  "authors": [
+    "Adrija Bhattacharyya",
+    "Senior Assistant Professor Shivaji Banerjee"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-11-21",
+  "type": "article",
+  "language": "en",
+  "doi": "10.21844/smsjei.v12i02.30008",
+  "url": "https://doi.org/10.21844/smsjei.v12i02.30008",
+  "found_on": "SMS Journal of Entrepreneurship & Innovation",
+  "abstract_inverted_index": {
+    "Technology": [
+      0
+    ],
+    "has": [
+      1,
+      16
+    ],
+    "been": [
+      2
+    ],
+    "an": [
+      3
+    ],
+    "integral": [
+      4
+    ],
+    "part": [
+      5
+    ],
+    "of": [
+      6,
+      49,
+      59,
+      81,
+      98,
+      126,
+      160,
+      220,
+      231
+    ],
+    "human": [
+      7
+    ],
+    "lives": [
+      8
+    ],
+    "in": [
+      9,
+      69,
+      75,
+      94,
+      198
+    ],
+    "the": [
+      10,
+      14,
+      27,
+      47,
+      54,
+      70,
+      95,
+      102,
+      137,
+      166,
+      213,
+      217,
+      229
+    ],
+    "21st": [
+      11
+    ],
+    "century,": [
+      12
+    ],
+    "but": [
+      13,
+      215
+    ],
+    "overdependence": [
+      15
+    ],
+    "constantly": [
+      17
+    ],
+    "triggered": [
+      18
+    ],
+    "both": [
+      19
+    ],
+    "psychological": [
+      20,
+      218
+    ],
+    "and": [
+      21,
+      35,
+      89,
+      114,
+      129,
+      143,
+      171,
+      241,
+      257
+    ],
+    "physical": [
+      22,
+      214
+    ],
+    "well-being.": [
+      23
+    ],
+    "Generation": [
+      24,
+      83,
+      248
+    ],
+    "Z": [
+      25,
+      84,
+      249
+    ],
+    "is": [
+      26
+    ],
+    "first": [
+      28
+    ],
+    "generation": [
+      29
+    ],
+    "to": [
+      30,
+      45,
+      135,
+      147,
+      191
+    ],
+    "be": [
+      31
+    ],
+    "considered": [
+      32
+    ],
+    "digital": [
+      33,
+      112,
+      140,
+      169,
+      188,
+      208
+    ],
+    "natives,": [
+      34
+    ],
+    "significantly": [
+      36
+    ],
+    "constitutes": [
+      37
+    ],
+    "today's": [
+      38
+    ],
+    "growing": [
+      39
+    ],
+    "workforce.": [
+      40
+    ],
+    "The": [
+      41,
+      78,
+      106,
+      203
+    ],
+    "present": [
+      42
+    ],
+    "study": [
+      43
+    ],
+    "seeks": [
+      44
+    ],
+    "understand": [
+      46
+    ],
+    "impact": [
+      48
+    ],
+    "exhausting": [
+      50
+    ],
+    "screen": [
+      51,
+      161
+    ],
+    "exposure": [
+      52
+    ],
+    "on": [
+      53
+    ],
+    "overall": [
+      55,
+      259
+    ],
+    "performance": [
+      56,
+      116,
+      173,
+      194
+    ],
+    "at": [
+      57
+    ],
+    "work": [
+      58,
+      115,
+      172,
+      193,
+      201,
+      260
+    ],
+    "those": [
+      60
+    ],
+    "employees": [
+      61,
+      85,
+      155,
+      196,
+      250
+    ],
+    "who": [
+      62
+    ],
+    "are": [
+      63
+    ],
+    "working": [
+      64,
+      92,
+      197,
+      222
+    ],
+    "remotely": [
+      65,
+      93,
+      223
+    ],
+    "from": [
+      66,
+      224
+    ],
+    "home,": [
+      67
+    ],
+    "particularly": [
+      68
+    ],
+    "information": [
+      71,
+      122
+    ],
+    "technology": [
+      72
+    ],
+    "(IT)": [
+      73
+    ],
+    "sector": [
+      74
+    ],
+    "Eastern": [
+      76,
+      99
+    ],
+    "India.": [
+      77
+    ],
+    "sample": [
+      79
+    ],
+    "consisted": [
+      80
+    ],
+    "106": [
+      82
+    ],
+    "comprising": [
+      86
+    ],
+    "55": [
+      87
+    ],
+    "females": [
+      88,
+      144
+    ],
+    "51": [
+      90
+    ],
+    "males": [
+      91,
+      142
+    ],
+    "IT": [
+      96
+    ],
+    "sectors": [
+      97
+    ],
+    "India": [
+      100
+    ],
+    "through": [
+      101
+    ],
+    "purposive": [
+      103
+    ],
+    "sampling": [
+      104
+    ],
+    "technique.": [
+      105
+    ],
+    "data": [
+      107
+    ],
+    "collection": [
+      108
+    ],
+    "was": [
+      109
+    ],
+    "conducted": [
+      110
+    ],
+    "using": [
+      111
+    ],
+    "fatigue": [
+      113,
+      170,
+      189
+    ],
+    "questionnaires,": [
+      117
+    ],
+    "along": [
+      118
+    ],
+    "with": [
+      119,
+      153
+    ],
+    "a": [
+      120,
+      149,
+      157,
+      175,
+      199
+    ],
+    "general": [
+      121
+    ],
+    "schedule.": [
+      123
+    ],
+    "One-way": [
+      124
+    ],
+    "analysis": [
+      125
+    ],
+    "Variance": [
+      127
+    ],
+    "(ANOVA)": [
+      128
+    ],
+    "Pearson": [
+      130
+    ],
+    "product-moment": [
+      131
+    ],
+    "correlation": [
+      132,
+      178
+    ],
+    "were": [
+      133,
+      145
+    ],
+    "employed": [
+      134
+    ],
+    "test": [
+      136
+    ],
+    "hypotheses.": [
+      138
+    ],
+    "Concerning": [
+      139
+    ],
+    "fatigue,": [
+      141,
+      253
+    ],
+    "found": [
+      146
+    ],
+    "have": [
+      148
+    ],
+    "statistically": [
+      150
+    ],
+    "significant": [
+      151,
+      176
+    ],
+    "difference,": [
+      152
+    ],
+    "female": [
+      154
+    ],
+    "reporting": [
+      156
+    ],
+    "higher": [
+      158,
+      187
+    ],
+    "level": [
+      159
+    ],
+    "burnout": [
+      162
+    ],
+    "than": [
+      163
+    ],
+    "males.": [
+      164
+    ],
+    "Furthermore,": [
+      165
+    ],
+    "relation": [
+      167
+    ],
+    "between": [
+      168
+    ],
+    "revealed": [
+      174
+    ],
+    "negative": [
+      177
+    ],
+    "(r": [
+      179
+    ],
+    "=": [
+      180
+    ],
+    "-0.227,": [
+      181
+    ],
+    "p": [
+      182
+    ],
+    "<": [
+      183
+    ],
+    ".05),": [
+      184
+    ],
+    "showing": [
+      185
+    ],
+    "that": [
+      186,
+      245
+    ],
+    "corresponded": [
+      190
+    ],
+    "lower": [
+      192
+    ],
+    "among": [
+      195
+    ],
+    "remote": [
+      200
+    ],
+    "setting.": [
+      202
+    ],
+    "findings": [
+      204
+    ],
+    "accentuate": [
+      205
+    ],
+    "how": [
+      206
+    ],
+    "prolonged": [
+      207
+    ],
+    "engagement": [
+      209
+    ],
+    "affects": [
+      210
+    ],
+    "not": [
+      211
+    ],
+    "only": [
+      212
+    ],
+    "also": [
+      216
+    ],
+    "health": [
+      219
+    ],
+    "individuals": [
+      221
+    ],
+    "their": [
+      225
+    ],
+    "homes.": [
+      226
+    ],
+    "It": [
+      227
+    ],
+    "underscores": [
+      228
+    ],
+    "importance": [
+      230
+    ],
+    "organizational": [
+      232
+    ],
+    "strategies": [
+      233
+    ],
+    "such": [
+      234
+    ],
+    "as": [
+      235
+    ],
+    "mandated": [
+      236
+    ],
+    "micro-breaks,": [
+      237
+    ],
+    "short": [
+      238
+    ],
+    "meeting": [
+      239
+    ],
+    "durations,": [
+      240
+    ],
+    "targeted": [
+      242
+    ],
+    "well-being": [
+      243
+    ],
+    "support": [
+      244
+    ],
+    "will": [
+      246
+    ],
+    "benefit": [
+      247
+    ],
+    "by": [
+      251
+    ],
+    "mitigating": [
+      252
+    ],
+    "preserving": [
+      254
+    ],
+    "cognitive": [
+      255
+    ],
+    "health,": [
+      256
+    ],
+    "improving": [
+      258
+    ],
+    "efficiency.": [
+      261
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-10T1125Z",
+    "discovered_on": "2026-12-10",
+    "source": "openalex",
+    "facet": "F4",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22information+overload%22+OR+%22techno-overload%22+OR+%22techno-invasion%22+OR+%22virtual+meetings%22+OR+videoconferencing+OR+%22digital+interruptions%22+OR+%22constant+connectivity%22+OR+%22digital+fatigue%22+OR+%22collaboration+tools%22+OR+Informations%C3%BCberflutung+OR+%22virtuelle+Meetings%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-12%2Cto_publication_date%3A2026-12-10%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "met",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "met"
+    },
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Consider inclusion",
+    "reason": "The study surveys 106 Generation Z remote IT employees and relates digital fatigue (screen burnout) to work performance. That fits the work context, the F4 facet (digital fatigue) and an organisational performance impact, and screening found no exclusion signals. Two points stay open for the reviewer. The sample works remotely, and the scope excludes remote work as a form of work for now. Its recommended remedies (micro-breaks, shorter meetings, well-being support) are organisational, which the mixed-case rule includes for now. The 'exhausting screen exposure' framing also comes close to the physical-effects exclusion, but the outcome measured is psychological fatigue and burnout, so I read it as inside the scope. The digital lever is not clearly defined, so I do not recommend plain inclusion."
+  },
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

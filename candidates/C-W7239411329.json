@@ -1,0 +1,580 @@
+{
+  "id": "C-W7239411329",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7239411329",
+  "title": "Facilitators and Barriers to Rumor and Infodemic Management Across Different Disaster Types: A Scoping Review of Evidence From Iran",
+  "authors": [
+    "Azam Bazrafshan",
+    "Maliheh Sadat Bazrafshani",
+    "Hojjat Farahmandnia",
+    "Hamid Pour Sharifi"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-11-24",
+  "type": "review",
+  "language": "en",
+  "doi": "10.1017/dmp.2026.10477",
+  "url": "https://doi.org/10.1017/dmp.2026.10477",
+  "found_on": "Disaster Medicine and Public Health Preparedness",
+  "abstract_inverted_index": {
+    "BACKGROUND:": [
+      0
+    ],
+    "Global": [
+      1
+    ],
+    "frameworks": [
+      2,
+      198
+    ],
+    "stress": [
+      3,
+      191
+    ],
+    "risk": [
+      4
+    ],
+    "communication": [
+      5
+    ],
+    "and": [
+      6,
+      31,
+      35,
+      47,
+      53,
+      70,
+      88,
+      91,
+      112,
+      120,
+      123,
+      128,
+      155,
+      159,
+      165,
+      182,
+      203
+    ],
+    "community": [
+      7,
+      116
+    ],
+    "engagement": [
+      8
+    ],
+    "(RCCE),": [
+      9
+    ],
+    "but": [
+      10
+    ],
+    "evidence": [
+      11,
+      28
+    ],
+    "of": [
+      12,
+      163
+    ],
+    "their": [
+      13
+    ],
+    "use": [
+      14
+    ],
+    "in": [
+      15,
+      38,
+      185
+    ],
+    "various": [
+      16
+    ],
+    "contexts": [
+      17
+    ],
+    "is": [
+      18
+    ],
+    "limited.": [
+      19
+    ],
+    "OBJECTIVES:": [
+      20
+    ],
+    "This": [
+      21
+    ],
+    "scoping": [
+      22
+    ],
+    "review": [
+      23
+    ],
+    "aimed": [
+      24
+    ],
+    "to": [
+      25,
+      33,
+      43,
+      49,
+      57
+    ],
+    "map": [
+      26
+    ],
+    "the": [
+      27,
+      76,
+      177,
+      192
+    ],
+    "on": [
+      29,
+      81,
+      148
+    ],
+    "facilitators": [
+      30,
+      90,
+      95,
+      181
+    ],
+    "barriers": [
+      32,
+      184
+    ],
+    "rumor": [
+      34,
+      129
+    ],
+    "infodemic": [
+      36
+    ],
+    "management": [
+      37,
+      86
+    ],
+    "Iran.": [
+      39
+    ],
+    "The": [
+      40
+    ],
+    "goal": [
+      41
+    ],
+    "was": [
+      42
+    ],
+    "identify": [
+      44
+    ],
+    "knowledge": [
+      45
+    ],
+    "gaps": [
+      46
+    ],
+    "challenges": [
+      48
+    ],
+    "inform": [
+      50
+    ],
+    "future": [
+      51
+    ],
+    "research": [
+      52
+    ],
+    "adapt": [
+      54
+    ],
+    "RCCE": [
+      55,
+      100,
+      197
+    ],
+    "strategies": [
+      56
+    ],
+    "complex": [
+      58
+    ],
+    "settings.": [
+      59
+    ],
+    "METHODS:": [
+      60
+    ],
+    "Following": [
+      61
+    ],
+    "PRISMA-Scoping": [
+      62
+    ],
+    "Review": [
+      63
+    ],
+    "guidelines,": [
+      64
+    ],
+    "we": [
+      65
+    ],
+    "searched": [
+      66
+    ],
+    "PubMed,": [
+      67
+    ],
+    "Embase,": [
+      68
+    ],
+    "Scopus,": [
+      69
+    ],
+    "Iranian": [
+      71
+    ],
+    "databases.": [
+      72
+    ],
+    "35": [
+      73
+    ],
+    "studies": [
+      74
+    ],
+    "met": [
+      75
+    ],
+    "criteria.": [
+      77
+    ],
+    "We": [
+      78
+    ],
+    "extracted": [
+      79
+    ],
+    "data": [
+      80
+    ],
+    "study": [
+      82
+    ],
+    "design,": [
+      83
+    ],
+    "disaster": [
+      84
+    ],
+    "type,": [
+      85
+    ],
+    "phases,": [
+      87
+    ],
+    "reported": [
+      89
+    ],
+    "barriers.": [
+      92
+    ],
+    "RESULTS:": [
+      93
+    ],
+    "Key": [
+      94
+    ],
+    "included": [
+      96
+    ],
+    "institutional": [
+      97
+    ],
+    "preparedness": [
+      98
+    ],
+    "(national": [
+      99
+    ],
+    "programs,": [
+      101
+    ],
+    "specialized": [
+      102
+    ],
+    "call": [
+      103
+    ],
+    "centers,": [
+      104
+    ],
+    "hotlines),": [
+      105
+    ],
+    "human": [
+      106
+    ],
+    "resource": [
+      107,
+      160
+    ],
+    "capacity": [
+      108
+    ],
+    "(trained": [
+      109
+    ],
+    "health": [
+      110,
+      187
+    ],
+    "workers": [
+      111
+    ],
+    "rapid": [
+      113
+    ],
+    "response": [
+      114
+    ],
+    "teams),": [
+      115
+    ],
+    "solidarity": [
+      117
+    ],
+    "(religious": [
+      118
+    ],
+    "leaders": [
+      119
+    ],
+    "local": [
+      121
+    ],
+    "organizations),": [
+      122
+    ],
+    "media": [
+      124
+    ],
+    "collaboration": [
+      125
+    ],
+    "(preventive": [
+      126
+    ],
+    "protocols": [
+      127
+    ],
+    "debunking).": [
+      130
+    ],
+    "Barriers": [
+      131
+    ],
+    "encompassed": [
+      132
+    ],
+    "fragmented": [
+      133
+    ],
+    "governance,": [
+      134
+    ],
+    "policy": [
+      135
+    ],
+    "gaps,": [
+      136
+    ],
+    "weak": [
+      137
+    ],
+    "legal": [
+      138
+    ],
+    "oversight,": [
+      139
+    ],
+    "information": [
+      140
+    ],
+    "overload,": [
+      141
+    ],
+    "public": [
+      142
+    ],
+    "distrust,": [
+      143
+    ],
+    "cultural": [
+      144,
+      204
+    ],
+    "influences": [
+      145
+    ],
+    "(e.g.,": [
+      146
+    ],
+    "reliance": [
+      147
+    ],
+    "traditional": [
+      149
+    ],
+    "medicine),": [
+      150
+    ],
+    "technological": [
+      151
+    ],
+    "limitations": [
+      152
+    ],
+    "(digital": [
+      153
+    ],
+    "divides": [
+      154
+    ],
+    "inadequate": [
+      156
+    ],
+    "monitoring": [
+      157
+    ],
+    "tools),": [
+      158
+    ],
+    "constraints": [
+      161
+    ],
+    "(shortages": [
+      162
+    ],
+    "spokespersons": [
+      164
+    ],
+    "documentation": [
+      166
+    ],
+    "gaps).": [
+      167
+    ],
+    "Pandemic": [
+      168
+    ],
+    "responses": [
+      169
+    ],
+    "were": [
+      170
+    ],
+    "more": [
+      171
+    ],
+    "structured.": [
+      172
+    ],
+    "CONCLUSIONS:": [
+      173
+    ],
+    "These": [
+      174
+    ],
+    "findings": [
+      175
+    ],
+    "highlight": [
+      176
+    ],
+    "interplay": [
+      178
+    ],
+    "between": [
+      179
+    ],
+    "universal": [
+      180
+    ],
+    "context-specific": [
+      183
+    ],
+    "Iran's": [
+      186
+    ],
+    "care": [
+      188
+    ],
+    "system.": [
+      189
+    ],
+    "They": [
+      190
+    ],
+    "need": [
+      193
+    ],
+    "for": [
+      194
+    ],
+    "tailored,": [
+      195
+    ],
+    "evidence-based": [
+      196
+    ],
+    "that": [
+      199
+    ],
+    "consider": [
+      200
+    ],
+    "governance": [
+      201
+    ],
+    "fragmentation": [
+      202
+    ],
+    "dynamics.": [
+      205
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-10T1125Z",
+    "discovered_on": "2026-12-10",
+    "source": "openalex",
+    "facet": "F4",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22information+overload%22+OR+%22techno-overload%22+OR+%22techno-invasion%22+OR+%22virtual+meetings%22+OR+videoconferencing+OR+%22digital+interruptions%22+OR+%22constant+connectivity%22+OR+%22digital+fatigue%22+OR+%22collaboration+tools%22+OR+Informations%C3%BCberflutung+OR+%22virtuelle+Meetings%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-12%2Cto_publication_date%3A2026-12-10%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "not_met",
+      "facet": "not_met",
+      "impact": "not_met",
+      "digital_lever": "not_met"
+    },
+    "exclusion_signals": [],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

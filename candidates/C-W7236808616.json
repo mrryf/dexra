@@ -1,0 +1,665 @@
+{
+  "id": "C-W7236808616",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7236808616",
+  "title": "Impact of Techno-Invasion on Employee Well-Being",
+  "authors": [
+    "Annmol Varghese"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-11-19",
+  "type": "article",
+  "language": "en",
+  "doi": "10.21275/sr261118201201",
+  "url": "https://doi.org/10.21275/sr261118201201",
+  "found_on": "International Journal of Science and Research (IJSR)",
+  "abstract_inverted_index": {
+    "The": [
+      0,
+      142,
+      190,
+      216,
+      234
+    ],
+    "rapid": [
+      1
+    ],
+    "development": [
+      2
+    ],
+    "and": [
+      3,
+      8,
+      17,
+      29,
+      44,
+      52,
+      101,
+      110,
+      120,
+      131,
+      134,
+      139,
+      186,
+      202,
+      213,
+      231,
+      246,
+      254
+    ],
+    "widespread": [
+      4
+    ],
+    "adoption": [
+      5
+    ],
+    "of": [
+      6,
+      65,
+      78,
+      85,
+      97,
+      150,
+      242
+    ],
+    "information": [
+      7,
+      177
+    ],
+    "communication": [
+      9,
+      23,
+      250
+    ],
+    "technologies": [
+      10,
+      48
+    ],
+    "have": [
+      11
+    ],
+    "transformed": [
+      12
+    ],
+    "the": [
+      13,
+      83,
+      95,
+      148,
+      209,
+      224,
+      240
+    ],
+    "way": [
+      14
+    ],
+    "organizations": [
+      15,
+      238
+    ],
+    "operate": [
+      16
+    ],
+    "employees": [
+      18,
+      34,
+      171
+    ],
+    "perform": [
+      19
+    ],
+    "their": [
+      20,
+      39
+    ],
+    "work.": [
+      21
+    ],
+    "Digital": [
+      22
+    ],
+    "platforms,": [
+      24
+    ],
+    "smartphones,": [
+      25
+    ],
+    "email,": [
+      26
+    ],
+    "messaging": [
+      27
+    ],
+    "applications": [
+      28
+    ],
+    "online": [
+      30
+    ],
+    "work": [
+      31,
+      90,
+      100,
+      244
+    ],
+    "systems": [
+      32
+    ],
+    "enable": [
+      33
+    ],
+    "to": [
+      35,
+      82,
+      89,
+      146,
+      170,
+      220
+    ],
+    "remain": [
+      36
+    ],
+    "connected": [
+      37,
+      88
+    ],
+    "with": [
+      38
+    ],
+    "workplaces": [
+      40
+    ],
+    "across": [
+      41
+    ],
+    "different": [
+      42,
+      174
+    ],
+    "times": [
+      43
+    ],
+    "locations.": [
+      45
+    ],
+    "Although": [
+      46
+    ],
+    "these": [
+      47
+    ],
+    "improve": [
+      49
+    ],
+    "communication,": [
+      50
+    ],
+    "flexibility": [
+      51
+    ],
+    "efficiency,": [
+      53
+    ],
+    "they": [
+      54
+    ],
+    "may": [
+      55,
+      105,
+      124,
+      135,
+      192,
+      236
+    ],
+    "also": [
+      56
+    ],
+    "intrude": [
+      57
+    ],
+    "into": [
+      58,
+      223
+    ],
+    "employees?": [
+      59,
+      137
+    ],
+    "personal": [
+      60,
+      102,
+      132
+    ],
+    "lives": [
+      61
+    ],
+    "by": [
+      62
+    ],
+    "creating": [
+      63
+    ],
+    "expectations": [
+      64
+    ],
+    "continuous": [
+      66,
+      227
+    ],
+    "availability.": [
+      67
+    ],
+    "This": [
+      68
+    ],
+    "phenomenon": [
+      69
+    ],
+    "is": [
+      70,
+      159,
+      218
+    ],
+    "commonly": [
+      71
+    ],
+    "described": [
+      72
+    ],
+    "as": [
+      73
+    ],
+    "techno-invasion,": [
+      74
+    ],
+    "an": [
+      75
+    ],
+    "important": [
+      76
+    ],
+    "dimension": [
+      77
+    ],
+    "technostress.": [
+      79
+    ],
+    "Techno-invasion": [
+      80
+    ],
+    "refers": [
+      81
+    ],
+    "experience": [
+      84
+    ],
+    "being": [
+      86
+    ],
+    "constantly": [
+      87
+    ],
+    "through": [
+      91,
+      165
+    ],
+    "technology,": [
+      92
+    ],
+    "resulting": [
+      93
+    ],
+    "in": [
+      94,
+      173
+    ],
+    "blurring": [
+      96
+    ],
+    "boundaries": [
+      98
+    ],
+    "between": [
+      99,
+      226
+    ],
+    "life.": [
+      103
+    ],
+    "Employees": [
+      104
+    ],
+    "receive": [
+      106
+    ],
+    "work-related": [
+      107,
+      228
+    ],
+    "calls,": [
+      108
+    ],
+    "messages": [
+      109
+    ],
+    "emails": [
+      111
+    ],
+    "outside": [
+      112
+    ],
+    "regular": [
+      113
+    ],
+    "working": [
+      114,
+      172
+    ],
+    "hours,": [
+      115
+    ],
+    "including": [
+      116
+    ],
+    "during": [
+      117
+    ],
+    "evenings,": [
+      118
+    ],
+    "weekends": [
+      119
+    ],
+    "holidays.": [
+      121
+    ],
+    "Such": [
+      122
+    ],
+    "interruptions": [
+      123
+    ],
+    "limit": [
+      125
+    ],
+    "opportunities": [
+      126
+    ],
+    "for": [
+      127
+    ],
+    "rest,": [
+      128
+    ],
+    "family": [
+      129
+    ],
+    "interaction": [
+      130
+    ],
+    "activities,": [
+      133
+    ],
+    "influence": [
+      136
+    ],
+    "psychological": [
+      138
+    ],
+    "overall": [
+      140
+    ],
+    "well-being.": [
+      141,
+      154,
+      233
+    ],
+    "present": [
+      143
+    ],
+    "study": [
+      144,
+      191,
+      217
+    ],
+    "proposes": [
+      145
+    ],
+    "examine": [
+      147
+    ],
+    "impact": [
+      149
+    ],
+    "techno-invasion": [
+      151
+    ],
+    "on": [
+      152,
+      208
+    ],
+    "employee": [
+      153,
+      232
+    ],
+    "A": [
+      155
+    ],
+    "quantitative": [
+      156
+    ],
+    "research": [
+      157,
+      182
+    ],
+    "design": [
+      158
+    ],
+    "proposed,": [
+      160
+    ],
+    "using": [
+      161
+    ],
+    "primary": [
+      162
+    ],
+    "data": [
+      163
+    ],
+    "collected": [
+      164
+    ],
+    "a": [
+      166
+    ],
+    "structured": [
+      167
+    ],
+    "questionnaire": [
+      168
+    ],
+    "administered": [
+      169
+    ],
+    "organizations.": [
+      175
+    ],
+    "Secondary": [
+      176
+    ],
+    "will": [
+      178
+    ],
+    "be": [
+      179
+    ],
+    "obtained": [
+      180
+    ],
+    "from": [
+      181
+    ],
+    "journals,": [
+      183
+    ],
+    "books,": [
+      184
+    ],
+    "reports": [
+      185
+    ],
+    "other": [
+      187
+    ],
+    "relevant": [
+      188
+    ],
+    "sources.": [
+      189
+    ],
+    "employ": [
+      193
+    ],
+    "descriptive": [
+      194
+    ],
+    "statistics,": [
+      195
+    ],
+    "reliability": [
+      196
+    ],
+    "analysis,": [
+      197,
+      199
+    ],
+    "correlation": [
+      198
+    ],
+    "regression": [
+      200
+    ],
+    "analysis": [
+      201
+    ],
+    "Structural": [
+      203
+    ],
+    "Equation": [
+      204
+    ],
+    "Modeling": [
+      205
+    ],
+    "(SEM)/PLS-SEM,": [
+      206
+    ],
+    "depending": [
+      207
+    ],
+    "final": [
+      210
+    ],
+    "measurement": [
+      211
+    ],
+    "model": [
+      212
+    ],
+    "sample": [
+      214
+    ],
+    "characteristics.": [
+      215
+    ],
+    "expected": [
+      219
+    ],
+    "provide": [
+      221
+    ],
+    "insights": [
+      222
+    ],
+    "relationship": [
+      225
+    ],
+    "digital": [
+      229,
+      249
+    ],
+    "connectivity": [
+      230
+    ],
+    "findings": [
+      235
+    ],
+    "help": [
+      237
+    ],
+    "understand": [
+      239
+    ],
+    "implications": [
+      241
+    ],
+    "technology-related": [
+      243
+    ],
+    "intrusion": [
+      245
+    ],
+    "develop": [
+      247
+    ],
+    "appropriate": [
+      248
+    ],
+    "practices,": [
+      251
+    ],
+    "boundary-management": [
+      252
+    ],
+    "measures": [
+      253
+    ],
+    "employee-support": [
+      255
+    ],
+    "initiatives.": [
+      256
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-10T1125Z",
+    "discovered_on": "2026-12-10",
+    "source": "openalex",
+    "facet": "F4",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22information+overload%22+OR+%22techno-overload%22+OR+%22techno-invasion%22+OR+%22virtual+meetings%22+OR+videoconferencing+OR+%22digital+interruptions%22+OR+%22constant+connectivity%22+OR+%22digital+fatigue%22+OR+%22collaboration+tools%22+OR+Informations%C3%BCberflutung+OR+%22virtuelle+Meetings%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-12%2Cto_publication_date%3A2026-12-10%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "unclear",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "met"
+    },
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Consider inclusion",
+    "reason": "The study is a proposed questionnaire design on how constant work-related connectivity (techno-invasion) affects employee well-being. That fits the facet (F4, being reachable), the impact (well-being) and the digital lever (communication tools and practices). The tipping point is work_context, which screening left unclear. The sample is only 'employees in different organizations', so white-collar or knowledge work is not confirmed. The focus on contact outside working hours also sits near the scope's 'private life' boundary. Both points are for the reviewer to settle."
+  },
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

@@ -1,0 +1,553 @@
+{
+  "id": "C-W7240105908",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7240105908",
+  "title": "Information Systems for Knowledge Worker Productivity: A Systematic Review of Cognitive, Behavioral, and Technology-Related Insights",
+  "authors": [
+    "Alexandar Schkolski",
+    "Robin Helbig",
+    "Falco Korn",
+    "Erik Karger",
+    "Frederik Ahlemann"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-11-26",
+  "type": "review",
+  "language": "en",
+  "doi": "10.3390/informatics13120203",
+  "url": "https://doi.org/10.3390/informatics13120203",
+  "found_on": "Informatics",
+  "abstract_inverted_index": {
+    "Knowledge": [
+      0
+    ],
+    "worker": [
+      1
+    ],
+    "productivity": [
+      2,
+      127
+    ],
+    "(KWP)": [
+      3
+    ],
+    "is": [
+      4
+    ],
+    "increasingly": [
+      5
+    ],
+    "challenged": [
+      6
+    ],
+    "by": [
+      7,
+      52
+    ],
+    "information": [
+      8,
+      23
+    ],
+    "overload,": [
+      9,
+      109
+    ],
+    "interruptions,": [
+      10
+    ],
+    "technostress,": [
+      11
+    ],
+    "and": [
+      12,
+      29,
+      36,
+      47,
+      54,
+      62,
+      84,
+      102,
+      104,
+      111,
+      129,
+      132,
+      142,
+      145,
+      157,
+      166,
+      187,
+      190
+    ],
+    "growing": [
+      13
+    ],
+    "cognitive": [
+      14,
+      76,
+      80,
+      85
+    ],
+    "complexity.": [
+      15
+    ],
+    "This": [
+      16
+    ],
+    "systematic": [
+      17
+    ],
+    "literature": [
+      18
+    ],
+    "review": [
+      19,
+      118,
+      153
+    ],
+    "synthesizes": [
+      20
+    ],
+    "research": [
+      21,
+      122,
+      169
+    ],
+    "from": [
+      22
+    ],
+    "systems": [
+      24,
+      146
+    ],
+    "(IS),": [
+      25
+    ],
+    "psychology,": [
+      26
+    ],
+    "organizational": [
+      27
+    ],
+    "behavior,": [
+      28
+    ],
+    "knowledge": [
+      30,
+      135
+    ],
+    "management": [
+      31
+    ],
+    "to": [
+      32,
+      171
+    ],
+    "examine": [
+      33
+    ],
+    "cognitive,": [
+      34,
+      155
+    ],
+    "behavioral,": [
+      35,
+      156
+    ],
+    "technology-related": [
+      37,
+      105,
+      158,
+      185
+    ],
+    "mechanisms": [
+      38
+    ],
+    "shaping": [
+      39
+    ],
+    "individual": [
+      40,
+      164
+    ],
+    "KWP.": [
+      41
+    ],
+    "Following": [
+      42
+    ],
+    "a": [
+      43,
+      65
+    ],
+    "search": [
+      44
+    ],
+    "of": [
+      45,
+      49,
+      163
+    ],
+    "Scopus": [
+      46
+    ],
+    "Web": [
+      48
+    ],
+    "Science,": [
+      50
+    ],
+    "supplemented": [
+      51
+    ],
+    "backward": [
+      53
+    ],
+    "forward": [
+      55
+    ],
+    "citation": [
+      56
+    ],
+    "searching,": [
+      57
+    ],
+    "89": [
+      58
+    ],
+    "studies": [
+      59
+    ],
+    "were": [
+      60
+    ],
+    "included": [
+      61
+    ],
+    "analyzed": [
+      63
+    ],
+    "using": [
+      64
+    ],
+    "hybrid": [
+      66
+    ],
+    "deductive–inductive": [
+      67
+    ],
+    "thematic": [
+      68
+    ],
+    "synthesis.": [
+      69
+    ],
+    "The": [
+      70,
+      174
+    ],
+    "findings": [
+      71,
+      175
+    ],
+    "identify": [
+      72
+    ],
+    "three": [
+      73
+    ],
+    "interrelated": [
+      74
+    ],
+    "dimensions:": [
+      75
+    ],
+    "mechanisms,": [
+      77
+    ],
+    "including": [
+      78,
+      90,
+      107
+    ],
+    "attention,": [
+      79
+    ],
+    "flexibility,": [
+      81
+    ],
+    "memory,": [
+      82
+    ],
+    "creativity,": [
+      83
+    ],
+    "load;": [
+      86
+    ],
+    "behavioral": [
+      87
+    ],
+    "self-management": [
+      88
+    ],
+    "processes,": [
+      89
+    ],
+    "situation": [
+      91
+    ],
+    "analysis,": [
+      92
+    ],
+    "goal": [
+      93,
+      131
+    ],
+    "setting,": [
+      94
+    ],
+    "action": [
+      95,
+      99
+    ],
+    "planning,": [
+      96
+    ],
+    "resource": [
+      97
+    ],
+    "identification,": [
+      98
+    ],
+    "implementation,": [
+      100
+    ],
+    "evaluation,": [
+      101
+    ],
+    "motivation;": [
+      103
+    ],
+    "strain,": [
+      106
+    ],
+    "technology": [
+      108
+    ],
+    "techno-invasion,": [
+      110
+    ],
+    "technostress.": [
+      112
+    ],
+    "Building": [
+      113
+    ],
+    "on": [
+      114
+    ],
+    "these": [
+      115
+    ],
+    "findings,": [
+      116
+    ],
+    "the": [
+      117
+    ],
+    "develops": [
+      119
+    ],
+    "an": [
+      120
+    ],
+    "IS": [
+      121,
+      179
+    ],
+    "agenda": [
+      123
+    ],
+    "comprising": [
+      124
+    ],
+    "six": [
+      125
+    ],
+    "avenues:": [
+      126
+    ],
+    "monitoring": [
+      128
+    ],
+    "sensing,": [
+      130
+    ],
+    "habit": [
+      133
+    ],
+    "support,": [
+      134,
+      141
+    ],
+    "extraction,": [
+      136
+    ],
+    "personalized": [
+      137
+    ],
+    "digital": [
+      138
+    ],
+    "interventions,": [
+      139
+    ],
+    "learning": [
+      140
+    ],
+    "productivity-based": [
+      143
+    ],
+    "recommendations": [
+      144
+    ],
+    "integration.": [
+      147
+    ],
+    "Unlike": [
+      148
+    ],
+    "prior": [
+      149
+    ],
+    "single-mechanism": [
+      150
+    ],
+    "reviews,": [
+      151
+    ],
+    "this": [
+      152
+    ],
+    "integrates": [
+      154
+    ],
+    "perspectives": [
+      159
+    ],
+    "into": [
+      160
+    ],
+    "one": [
+      161
+    ],
+    "framework": [
+      162
+    ],
+    "KWP": [
+      165
+    ],
+    "links": [
+      167
+    ],
+    "each": [
+      168
+    ],
+    "avenue": [
+      170
+    ],
+    "its": [
+      172
+    ],
+    "evidence.": [
+      173
+    ],
+    "imply": [
+      176
+    ],
+    "that": [
+      177
+    ],
+    "productivity-oriented": [
+      178
+    ],
+    "should": [
+      180
+    ],
+    "support": [
+      181
+    ],
+    "self-regulation": [
+      182
+    ],
+    "while": [
+      183
+    ],
+    "mitigating": [
+      184
+    ],
+    "strain": [
+      186
+    ],
+    "preserving": [
+      188
+    ],
+    "autonomy": [
+      189
+    ],
+    "privacy;": [
+      191
+    ],
+    "many": [
+      192
+    ],
+    "artificial-intelligence-based": [
+      193
+    ],
+    "solutions": [
+      194
+    ],
+    "still": [
+      195
+    ],
+    "await": [
+      196
+    ],
+    "empirical": [
+      197
+    ],
+    "validation.": [
+      198
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-10T1125Z",
+    "discovered_on": "2026-12-10",
+    "source": "openalex",
+    "facet": "F4",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22information+overload%22+OR+%22techno-overload%22+OR+%22techno-invasion%22+OR+%22virtual+meetings%22+OR+videoconferencing+OR+%22digital+interruptions%22+OR+%22constant+connectivity%22+OR+%22digital+fatigue%22+OR+%22collaboration+tools%22+OR+Informations%C3%BCberflutung+OR+%22virtuelle+Meetings%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-12%2Cto_publication_date%3A2026-12-10%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "met",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "met"
+    },
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Consider inclusion",
+    "reason": "This systematic review of 89 studies looks at what shapes individual knowledge worker productivity. It covers cognitive mechanisms, behavioral self-management and technology-related strain: overload, techno-invasion and technostress. Work context, facet (information load and interruptions), impact (productivity and strain) and the digital lever (information systems that support workers) all look met, as screening found. Two points stay open for the reviewer. Much of the evidence concerns individual cognitive and self-regulation processes, which sit close to the excluded individual coping levers. One of the six research avenues is productivity monitoring and sensing, and monitoring is excluded for now. The core of the paper is still technology-related strain in knowledge work and how systems can reduce it, so it is probably inside the scope."
+  },
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

@@ -1,0 +1,83 @@
+# Copies the reviewer's ticks from the description of a Flow 1 pull request
+# into the candidate records.
+#
+# The reviewer ticks the candidates to approve and then "Review complete".
+# This workflow then runs scripts/decisions.py, commits the decisions to the
+# branch of the pull request and starts the checks for that commit. The script
+# holds no model and makes no judgement.
+#
+# A commit pushed with the token of a workflow does not start the checks on
+# its own, so the last step starts them (workflow_dispatch in checks.yml).
+name: Decisions
+
+on:
+  pull_request:
+    types: [edited]
+
+permissions:
+  contents: write  # commit the decisions to the branch of the pull request
+  actions: write   # start the checks for that commit
+
+concurrency:
+  group: decisions-${{ github.event.pull_request.number }}
+
+jobs:
+  decisions:
+    # Only for a branch of this repository, only when the owner of the
+    # repository edited the description, and only when "Review complete" is
+    # ticked or was ticked before this edit.
+    if: >-
+      github.event.pull_request.head.repo.full_name == github.repository
+      && github.event.sender.login == github.repository_owner
+      && (contains(github.event.pull_request.body, '- [x] Review complete')
+      || contains(github.event.changes.body.from, '- [x] Review complete'))
+    runs-on: ubuntu-latest
+    steps:
+      - name: Get the branch of the pull request
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.ref }}
+          path: branch
+
+      # The script is taken from the base branch, not from the pull request.
+      - name: Get the script from the base branch
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.base.ref }}
+          path: base
+
+      # Text from the pull request reaches the shell only through the
+      # environment, never as part of a command.
+      - name: Write the decisions into the candidate records
+        env:
+          BODY: ${{ github.event.pull_request.body }}
+          NUMBER: ${{ github.event.pull_request.number }}
+          LOGIN: ${{ github.event.sender.login }}
+          EDITED_AT: ${{ github.event.pull_request.updated_at }}
+        run: |
+          printf '%s' "$BODY" > "$RUNNER_TEMP/description.md"
+          python3 base/scripts/decisions.py apply \
+            --body-file "$RUNNER_TEMP/description.md" \
+            --pull-request "$NUMBER" \
+            --decided-by "$LOGIN" \
+            --decided-on "${EDITED_AT%%T*}" \
+            --root branch
+
+      - name: Commit the decisions and start the checks
+        working-directory: branch
+        env:
+          BRANCH: ${{ github.event.pull_request.head.ref }}
+          NUMBER: ${{ github.event.pull_request.number }}
+          LOGIN: ${{ github.event.sender.login }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ -z "$(git status --porcelain -- candidates)" ]; then
+            echo "The records already say what the checklist says. Nothing to commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- candidates
+          git commit -m "Record the decisions of pull request #$NUMBER, ticked by $LOGIN"
+          git push origin "HEAD:refs/heads/$BRANCH"
+          gh workflow run checks.yml --ref "$BRANCH"

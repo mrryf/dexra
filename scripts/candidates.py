@@ -1,9 +1,11 @@
 #!/usr/bin/env python3
 """Write and update candidate records.
 
-This is the only script that writes candidate records. It never writes a
-decision: a new record gets four empty decision fields, and an update leaves
-the decision exactly as it is. The decision belongs to the human reviewer.
+This script creates candidate records and writes screening and recommendation
+into them. It never writes a decision: a new record gets four empty decision
+fields, and an update leaves the decision exactly as it is. The decision
+belongs to the human reviewer; decisions.py copies it from the checklist of
+the pull request.
 
 Usage:
     python3 scripts/candidates.py work-files --run-id ID [--root PATH]
@@ -21,7 +23,8 @@ apply       Reads the results the subagents returned, saved as
             and writes them into the candidate records. Whether a hit passes
             screening is worked out here, not taken from the file.
 queue       Prints the candidates of the run that passed screening as a
-            Markdown table, for the pull request.
+            Markdown table, for the recommendation step. The pull request
+            gets the checklist that decisions.py prints.
 clean       Deletes .work/<run id>/.
 
 Output: results on standard output, messages on standard error.

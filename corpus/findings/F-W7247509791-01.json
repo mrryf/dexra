@@ -1,0 +1,27 @@
+{
+  "id": "F-W7247509791-01",
+  "record_type": "finding",
+  "schema_version": "1",
+  "source_id": "S-W7247509791",
+  "research_question": "Does techno-overload influence Generation Z employees' turnover intention and occupation insecurity, and does job insecurity mediate this influence?",
+  "claim": "In a cross-sectional structural model, techno-overload had significant positive paths to job insecurity (beta = 0.801), occupation insecurity (beta = 0.569) and turnover intention (beta = 0.325) among Generation Z employees.",
+  "method": "Quantitative cross-sectional online questionnaire survey, analysed with PLS-SEM (SmartPLS)",
+  "sample": "153 Generation Z employees, purposive sampling",
+  "region": "Semarang",
+  "context": null,
+  "facet": "F4",
+  "impact_type": "Belastung",
+  "lever_type": "Informationsfluss",
+  "direction": "more techno-overload, more job insecurity, more occupation insecurity, higher turnover intention",
+  "limitations": null,
+  "agent_note": "The finding covers three outcomes. I chose Belastung because two of them are insecurity perceptions; turnover intention alone would be Organisational. The lever type Informationsfluss is my reading of techno-overload as technology-driven work and information load; the abstract also recommends training (Befähigung). The abstract writes 'affects' although the design is cross-sectional. It names neither the country nor the sector or kind of work, so white-collar work is not confirmed.",
+  "quote": "The results show that techno-overload significantly and positively affects job insecurity",
+  "cross_check": {
+    "result": "agrees",
+    "note": null
+  },
+  "extraction": {
+    "run_id": "flow2-2026-12-10T1332Z",
+    "extracted_on": "2026-12-10"
+  }
+}

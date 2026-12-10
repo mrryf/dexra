@@ -1,0 +1,590 @@
+{
+  "id": "S-W7242513874",
+  "record_type": "source",
+  "schema_version": "1",
+  "candidate_id": "C-W7242513874",
+  "openalex_id": "W7242513874",
+  "title": "Strategic internal communication efficiency: AI CommTech as job resources – buffering the effects of information overload and enhancing employee experience",
+  "authors": [
+    "Kristen Nicole Werling"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-04",
+  "type": "article",
+  "language": "en",
+  "doi": "10.1108/jcom-01-2026-0054",
+  "no_doi": false,
+  "url": "https://doi.org/10.1108/jcom-01-2026-0054",
+  "found_on": "Journal of Communication Management",
+  "research_tier": 1,
+  "abstract_inverted_index": {
+    "Purpose": [
+      0
+    ],
+    "This": [
+      1
+    ],
+    "study": [
+      2,
+      198
+    ],
+    "investigates": [
+      3
+    ],
+    "how": [
+      4
+    ],
+    "artificial": [
+      5
+    ],
+    "intelligence": [
+      6
+    ],
+    "(AI)": [
+      7
+    ],
+    "communication": [
+      8,
+      229
+    ],
+    "technologies": [
+      9
+    ],
+    "(AI": [
+      10
+    ],
+    "CommTech)": [
+      11
+    ],
+    "usage": [
+      12,
+      181,
+      203
+    ],
+    "moderates": [
+      13
+    ],
+    "the": [
+      14,
+      29,
+      144,
+      157,
+      194,
+      216
+    ],
+    "associations": [
+      15
+    ],
+    "between": [
+      16
+    ],
+    "perceived": [
+      17,
+      51,
+      85
+    ],
+    "information": [
+      18,
+      62,
+      86,
+      123,
+      161,
+      237
+    ],
+    "overload": [
+      19,
+      124,
+      162
+    ],
+    "and": [
+      20,
+      43,
+      45,
+      50,
+      64,
+      95,
+      114,
+      130,
+      167,
+      182,
+      186,
+      244
+    ],
+    "employee": [
+      21,
+      39,
+      65,
+      241
+    ],
+    "outcomes": [
+      22,
+      47
+    ],
+    "in": [
+      23,
+      211
+    ],
+    "strategic": [
+      24,
+      212
+    ],
+    "internal": [
+      25,
+      213
+    ],
+    "communication.": [
+      26
+    ],
+    "Drawing": [
+      27
+    ],
+    "on": [
+      28,
+      163,
+      168
+    ],
+    "job": [
+      30,
+      91,
+      132,
+      172,
+      209
+    ],
+    "demands–resources": [
+      31
+    ],
+    "(JD-R)": [
+      32
+    ],
+    "model,": [
+      33
+    ],
+    "it": [
+      34
+    ],
+    "examines": [
+      35
+    ],
+    "two": [
+      36
+    ],
+    "parallel": [
+      37
+    ],
+    "pathways:": [
+      38
+    ],
+    "well-being": [
+      40,
+      243
+    ],
+    "(occupational": [
+      41
+    ],
+    "stress": [
+      42,
+      129
+    ],
+    "burnout)": [
+      44
+    ],
+    "performance": [
+      46,
+      94,
+      170
+    ],
+    "(job": [
+      48
+    ],
+    "satisfaction": [
+      49,
+      133
+    ],
+    "work": [
+      52,
+      93,
+      169
+    ],
+    "performance),": [
+      53
+    ],
+    "responding": [
+      54
+    ],
+    "to": [
+      55,
+      106,
+      232,
+      235
+    ],
+    "claims": [
+      56
+    ],
+    "that": [
+      57,
+      200
+    ],
+    "AI": [
+      58,
+      96,
+      118,
+      139,
+      179,
+      192,
+      201,
+      234
+    ],
+    "can": [
+      59
+    ],
+    "enhance": [
+      60
+    ],
+    "efficiency,": [
+      61
+    ],
+    "flow": [
+      63
+    ],
+    "experience.": [
+      66
+    ],
+    "Design/methodology/approach": [
+      67
+    ],
+    "A": [
+      68
+    ],
+    "cross-sectional": [
+      69,
+      217
+    ],
+    "online": [
+      70
+    ],
+    "survey": [
+      71
+    ],
+    "was": [
+      72,
+      125,
+      151
+    ],
+    "conducted": [
+      73
+    ],
+    "with": [
+      74,
+      127,
+      131,
+      206
+    ],
+    "429": [
+      75
+    ],
+    "employed": [
+      76
+    ],
+    "participants": [
+      77
+    ],
+    "across": [
+      78,
+      143
+    ],
+    "diverse": [
+      79
+    ],
+    "organizational": [
+      80
+    ],
+    "settings.": [
+      81
+    ],
+    "Established": [
+      82
+    ],
+    "scales": [
+      83
+    ],
+    "measured": [
+      84
+    ],
+    "overload,": [
+      87
+    ],
+    "occupational": [
+      88,
+      128
+    ],
+    "stress,": [
+      89
+    ],
+    "burnout,": [
+      90
+    ],
+    "satisfaction,": [
+      92
+    ],
+    "CommTech": [
+      97,
+      119,
+      140,
+      180,
+      202
+    ],
+    "usage.": [
+      98,
+      120,
+      188
+    ],
+    "Moderated": [
+      99
+    ],
+    "mediation": [
+      100
+    ],
+    "analyses": [
+      101
+    ],
+    "used": [
+      102
+    ],
+    "PROCESS": [
+      103
+    ],
+    "Model": [
+      104
+    ],
+    "7": [
+      105
+    ],
+    "test": [
+      107
+    ],
+    "conditional": [
+      108
+    ],
+    "indirect": [
+      109,
+      158
+    ],
+    "effects": [
+      110,
+      159
+    ],
+    "at": [
+      111,
+      135,
+      177,
+      184
+    ],
+    "low,": [
+      112
+    ],
+    "moderate": [
+      113,
+      185
+    ],
+    "high": [
+      115,
+      187
+    ],
+    "levels": [
+      116,
+      137
+    ],
+    "of": [
+      117,
+      138,
+      147,
+      160
+    ],
+    "Findings": [
+      121,
+      224
+    ],
+    "Perceived": [
+      122
+    ],
+    "associated": [
+      126
+    ],
+    "only": [
+      134,
+      176
+    ],
+    "low": [
+      136,
+      178
+    ],
+    "usage;": [
+      141
+    ],
+    "averaged": [
+      142
+    ],
+    "observed": [
+      145
+    ],
+    "range": [
+      146
+    ],
+    "usage,": [
+      148
+    ],
+    "neither": [
+      149
+    ],
+    "association": [
+      150
+    ],
+    "statistically": [
+      152
+    ],
+    "significant.": [
+      153
+    ],
+    "In": [
+      154
+    ],
+    "both": [
+      155
+    ],
+    "models,": [
+      156
+    ],
+    "burnout": [
+      164
+    ],
+    "(via": [
+      165,
+      171
+    ],
+    "stress)": [
+      166
+    ],
+    "satisfaction)": [
+      173
+    ],
+    "were": [
+      174
+    ],
+    "significant": [
+      175
+    ],
+    "nonsignificant": [
+      183
+    ],
+    "Originality/value": [
+      189
+    ],
+    "By": [
+      190
+    ],
+    "integrating": [
+      191
+    ],
+    "into": [
+      193
+    ],
+    "JD-R": [
+      195
+    ],
+    "framework,": [
+      196
+    ],
+    "this": [
+      197
+    ],
+    "shows": [
+      199
+    ],
+    "is": [
+      204
+    ],
+    "consistent": [
+      205
+    ],
+    "a": [
+      207
+    ],
+    "usage-contingent": [
+      208
+    ],
+    "resource": [
+      210
+    ],
+    "communication,": [
+      214
+    ],
+    "although": [
+      215
+    ],
+    "design": [
+      218
+    ],
+    "does": [
+      219
+    ],
+    "not": [
+      220
+    ],
+    "establish": [
+      221
+    ],
+    "causal": [
+      222
+    ],
+    "effects.": [
+      223
+    ],
+    "offer": [
+      225
+    ],
+    "practical": [
+      226
+    ],
+    "insights": [
+      227
+    ],
+    "for": [
+      228
+    ],
+    "managers": [
+      230
+    ],
+    "seeking": [
+      231
+    ],
+    "leverage": [
+      233
+    ],
+    "manage": [
+      236
+    ],
+    "demands": [
+      238
+    ],
+    "while": [
+      239
+    ],
+    "supporting": [
+      240
+    ],
+    "experience,": [
+      242
+    ],
+    "performance.": [
+      245
+    ]
+  },
+  "discovered_on": "2026-12-10",
+  "status": "Approved",
+  "approved_by": "mrryf",
+  "approved_on": "2026-12-10",
+  "integration": {
+    "run_id": "flow2-2026-12-10T1332Z",
+    "integrated_on": "2026-12-10"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "id": "F-W7226016579-01",
+  "record_type": "finding",
+  "schema_version": "1",
+  "source_id": "S-W7226016579",
+  "research_question": "How does the digital transformation of work change occupational stress, and through which mechanisms does digitalisation contribute to maladaptive and adaptive outcomes?",
+  "claim": "The chapter argues that the digital workplace brings a qualitatively distinct set of stressors: intensified cognitive load, information fragmentation, constant connectivity, accelerated work cycles and eroded boundaries between professional and personal spheres. It holds that classic occupational stress models remain conceptually robust.",
+  "method": "integrative review of cross-disciplinary evidence (book chapter)",
+  "sample": null,
+  "region": null,
+  "context": "contemporary digital work environments in general; no sector named",
+  "facet": "F1",
+  "impact_type": "Belastung",
+  "lever_type": "Informationsfluss",
+  "direction": "digital workplace: distinct additional stressors (cognitive load, information fragmentation, constant connectivity, faster work cycles, blurred boundaries)",
+  "limitations": null,
+  "agent_note": "The abstract describes the chapter's aim and framing and reports no results of its own, so the claim is the chapter's stated position, not an empirical finding. I chose F1 because the chapter treats the digital work environment as a whole, although most of the stressors named would fit F4. The abstract names no lever; Informationsfluss is the closest fit to information fragmentation and constant connectivity. The abstract also mentions adaptive outcomes without specifying them, so I chose Belastung.",
+  "quote": "the digital workplace introduces a qualitatively distinct ecology of stressors. These include intensified cognitive load, information fragmentation, constant connectivity, accelerated work cycles, and the erosion of boundaries between professional and personal spheres.",
+  "cross_check": {
+    "result": "agrees",
+    "note": null
+  },
+  "extraction": {
+    "run_id": "flow2-2026-12-10T1332Z",
+    "extracted_on": "2026-12-10"
+  }
+}

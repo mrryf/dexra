@@ -1,0 +1,27 @@
+{
+  "id": "F-W7240025841-02",
+  "record_type": "finding",
+  "schema_version": "1",
+  "source_id": "S-W7240025841",
+  "research_question": "What are the cognitive, behavioural and environmental consequences of digitalisation described in the fragmented literature, and how can digital obesity and the sustainability paradox be integrated into one socio-technical framework?",
+  "claim": "The proposed framework models the relationship between digital obesity and labour productivity as a mediated pathway and proposes governance mechanisms, including algorithmic accountability and AI impact assessments. This pathway is theoretically grounded and has not been tested empirically.",
+  "method": "Bibliometric analysis combined with topic modelling of the literature, used to develop a conceptual framework",
+  "sample": "Publications retrieved from Web of Science and Scopus, limited to the cognitive-sociotechnical subset after content screening; number of publications not stated",
+  "region": null,
+  "context": "Digital transformation in organisations; no specific sector or kind of work",
+  "facet": "F4",
+  "impact_type": "Organisational",
+  "lever_type": "Informationsfluss",
+  "direction": "digital obesity linked to labour productivity through a mediated pathway; the abstract does not state the direction or name the mediator",
+  "limitations": "The mediated pathway linking digital obesity to labour productivity is theoretically grounded but has not been tested empirically. The study is limited to bibliometric and topic modelling analyses of Web of Science and Scopus publications in the cognitive-sociotechnical subset.",
+  "agent_note": "This is a theoretical proposition, not an empirical result. The abstract names neither the mediator nor the direction of the effect on productivity. The governance mechanisms it proposes are mostly organisational or policy measures (digital wellbeing policies, right-to-disconnect practices, algorithmic accountability, AI impact assessments), which lie outside digital design. The lever type Informationsfluss refers to the cause, digital inputs and information overload, and the monitoring indicators named (notification intensity, out-of-hours digital access) fit it.",
+  "quote": "The proposed framework treats the relationship between digital obesity and labour productivity as a mediated pathway and proposes concrete governance mechanisms, including algorithmic accountability and AI impact assessments.",
+  "cross_check": {
+    "result": "agrees",
+    "note": null
+  },
+  "extraction": {
+    "run_id": "flow2-2026-12-10T1332Z",
+    "extracted_on": "2026-12-10"
+  }
+}

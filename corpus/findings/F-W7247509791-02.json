@@ -1,0 +1,27 @@
+{
+  "id": "F-W7247509791-02",
+  "record_type": "finding",
+  "schema_version": "1",
+  "source_id": "S-W7247509791",
+  "research_question": "Does job insecurity mediate the influence of techno-overload on Generation Z employees' turnover intention and occupation insecurity?",
+  "claim": "Job insecurity carried part of the link between techno-overload and turnover intention: the abstract reports two significant indirect paths (beta = 0.183 and beta = 0.290) and states that all five hypotheses were supported.",
+  "method": "Quantitative cross-sectional online questionnaire survey, analysed with PLS-SEM (SmartPLS)",
+  "sample": "153 Generation Z employees, purposive sampling",
+  "region": "Semarang",
+  "context": null,
+  "facet": "F4",
+  "impact_type": "Organisational",
+  "lever_type": "Informationsfluss",
+  "direction": "more techno-overload, more job insecurity, higher turnover intention",
+  "limitations": null,
+  "agent_note": "The abstract is garbled at this point. It says 'moderated' where its stated purpose is mediation, and it names job insecurity for both indirect paths. The second path (beta = 0.290) probably runs to occupation insecurity, but the abstract does not say so, and the claim leaves it open. The reviewer should treat this finding with caution.",
+  "quote": "the connection between techno-overload also desire to leave is moderated by both job insecurity",
+  "cross_check": {
+    "result": "disputed",
+    "note": "The claim calls the two paths (beta = 0.183 and 0.290) 'indirect' and says job insecurity 'carried part of the link' to turnover intention. The abstract says the link is 'moderated' by job insecurity, and it never calls the paths indirect or reports partial mediation. The quote therefore does not support the claim. The claim also ties both paths to turnover intention, but the abstract names job insecurity twice, and the agent_note says the second path probably runs to occupation insecurity."
+  },
+  "extraction": {
+    "run_id": "flow2-2026-12-10T1332Z",
+    "extracted_on": "2026-12-10"
+  }
+}

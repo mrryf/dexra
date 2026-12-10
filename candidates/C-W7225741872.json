@@ -1,0 +1,629 @@
+{
+  "id": "C-W7225741872",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7225741872",
+  "title": "Workplace Technostress and Cognitive Fatigue Across Generations: A Replication and Cross-Cultural Extension Using Psychometric Validation of the Digital Burnout Scale",
+  "authors": [
+    "Mehrigul Hayitova",
+    "Saodat Nizamova",
+    "Ферузахон Джума кизи Асадова",
+    "Dildora Olimova",
+    "Malika AGZAMOVA",
+    "Kodir Khayrullaev"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-02",
+  "type": "article",
+  "language": "en",
+  "doi": "10.65696/001c.175187",
+  "url": "https://doi.org/10.65696/001c.175187",
+  "found_on": "North American journal of psychology",
+  "abstract_inverted_index": {
+    "First,": [
+      0
+    ],
+    "to": [
+      1,
+      15,
+      132,
+      245,
+      251
+    ],
+    "validate": [
+      2
+    ],
+    "the": [
+      3,
+      8,
+      22,
+      39,
+      67,
+      128,
+      162,
+      192,
+      211
+    ],
+    "Digital": [
+      4,
+      79
+    ],
+    "Burnout": [
+      5,
+      80
+    ],
+    "Scale": [
+      6
+    ],
+    "within": [
+      7
+    ],
+    "organizational": [
+      9
+    ],
+    "context": [
+      10
+    ],
+    "of": [
+      11,
+      36,
+      41,
+      93,
+      102,
+      136,
+      152,
+      182,
+      187
+    ],
+    "Uzbekistan;": [
+      12
+    ],
+    "and": [
+      13,
+      30,
+      50,
+      56,
+      77,
+      82,
+      109,
+      122,
+      155,
+      197,
+      216,
+      225,
+      232
+    ],
+    "second,": [
+      14
+    ],
+    "examine": [
+      16
+    ],
+    "a": [
+      17,
+      42,
+      62,
+      147
+    ],
+    "moderated": [
+      18
+    ],
+    "mediation": [
+      19,
+      138
+    ],
+    "model": [
+      20,
+      101
+    ],
+    "exploring": [
+      21
+    ],
+    "relationships": [
+      23
+    ],
+    "among": [
+      24
+    ],
+    "job": [
+      25,
+      153,
+      195
+    ],
+    "stress": [
+      26,
+      154,
+      196
+    ],
+    "dimensions,": [
+      27
+    ],
+    "digital": [
+      28,
+      103,
+      143,
+      198,
+      214
+    ],
+    "burnout,": [
+      29
+    ],
+    "cognitive": [
+      31,
+      156,
+      217,
+      252
+    ],
+    "fatigue": [
+      32,
+      218
+    ],
+    "across": [
+      33
+    ],
+    "three": [
+      34,
+      99
+    ],
+    "generations": [
+      35
+    ],
+    "workers.": [
+      37
+    ],
+    "Within": [
+      38
+    ],
+    "framework": [
+      40
+    ],
+    "quantitative": [
+      43
+    ],
+    "cross-sectional": [
+      44
+    ],
+    "study,": [
+      45,
+      69
+    ],
+    "476": [
+      46
+    ],
+    "employees": [
+      47
+    ],
+    "from": [
+      48,
+      130
+    ],
+    "service": [
+      49
+    ],
+    "governmental": [
+      51
+    ],
+    "organizations": [
+      52
+    ],
+    "in": [
+      53,
+      127,
+      185
+    ],
+    "Tashkent,": [
+      54
+    ],
+    "Samarkand,": [
+      55
+    ],
+    "Bukhara": [
+      57
+    ],
+    "cities": [
+      58
+    ],
+    "were": [
+      59,
+      126
+    ],
+    "selected": [
+      60
+    ],
+    "using": [
+      61
+    ],
+    "quota": [
+      63
+    ],
+    "sampling": [
+      64
+    ],
+    "method.": [
+      65
+    ],
+    "In": [
+      66,
+      190
+    ],
+    "current": [
+      68
+    ],
+    "Tarafdar": [
+      70
+    ],
+    "et": [
+      71
+    ],
+    "al.": [
+      72
+    ],
+    "Job": [
+      73
+    ],
+    "Stress": [
+      74
+    ],
+    "Scale,": [
+      75,
+      81
+    ],
+    "Orton": [
+      76
+    ],
+    "Ozjan’s": [
+      78
+    ],
+    "Chalder’s": [
+      83
+    ],
+    "Mental": [
+      84
+    ],
+    "Fatigue": [
+      85
+    ],
+    "Subscale": [
+      86
+    ],
+    "served": [
+      87
+    ],
+    "as": [
+      88,
+      146
+    ],
+    "data": [
+      89
+    ],
+    "collection": [
+      90
+    ],
+    "tools.": [
+      91
+    ],
+    "Results": [
+      92
+    ],
+    "confirmatory": [
+      94
+    ],
+    "factor": [
+      95,
+      124
+    ],
+    "analysis": [
+      96,
+      139,
+      176
+    ],
+    "demonstrated": [
+      97
+    ],
+    "that": [
+      98,
+      142,
+      177,
+      239
+    ],
+    "factors": [
+      100
+    ],
+    "burnout": [
+      104,
+      144,
+      199,
+      215
+    ],
+    "(digital": [
+      105
+    ],
+    "fatigue,": [
+      106,
+      157
+    ],
+    "mental": [
+      107
+    ],
+    "distancing,": [
+      108
+    ],
+    "diminished": [
+      110
+    ],
+    "technological": [
+      111,
+      246
+    ],
+    "competence)": [
+      112
+    ],
+    "possessed": [
+      113
+    ],
+    "good": [
+      114
+    ],
+    "fit": [
+      115
+    ],
+    "(CFI": [
+      116
+    ],
+    "=": [
+      117,
+      120,
+      168,
+      208,
+      230
+    ],
+    "0.94,": [
+      118
+    ],
+    "RMSEA": [
+      119
+    ],
+    "0.058),": [
+      121
+    ],
+    "all": [
+      123,
+      150
+    ],
+    "loadings": [
+      125
+    ],
+    "range": [
+      129
+    ],
+    "0.63": [
+      131
+    ],
+    "0.88.": [
+      133
+    ],
+    "The": [
+      134
+    ],
+    "results": [
+      135
+    ],
+    "bootstrap": [
+      137
+    ],
+    "have": [
+      140
+    ],
+    "shown": [
+      141
+    ],
+    "acted": [
+      145
+    ],
+    "mediator": [
+      148
+    ],
+    "between": [
+      149,
+      194,
+      213
+    ],
+    "dimensions": [
+      151
+    ],
+    "with": [
+      158
+    ],
+    "technology": [
+      159
+    ],
+    "invasion": [
+      160
+    ],
+    "being": [
+      161
+    ],
+    "most": [
+      163
+    ],
+    "potent": [
+      164
+    ],
+    "indirect": [
+      165
+    ],
+    "effect": [
+      166,
+      184
+    ],
+    "(β": [
+      167,
+      207,
+      229
+    ],
+    "0.22).": [
+      169
+    ],
+    "It": [
+      170
+    ],
+    "has": [
+      171,
+      200,
+      219
+    ],
+    "been": [
+      172,
+      201,
+      220
+    ],
+    "found": [
+      173
+    ],
+    "through": [
+      174
+    ],
+    "multigroup": [
+      175
+    ],
+    "there": [
+      178
+    ],
+    "is": [
+      179
+    ],
+    "another": [
+      180
+    ],
+    "pattern": [
+      181
+    ],
+    "moderation": [
+      183
+    ],
+    "terms": [
+      186
+    ],
+    "different": [
+      188
+    ],
+    "generations.": [
+      189
+    ],
+    "particular,": [
+      191
+    ],
+    "relationship": [
+      193,
+      212
+    ],
+    "more": [
+      202,
+      221,
+      243
+    ],
+    "significant": [
+      203,
+      222
+    ],
+    "for": [
+      204,
+      223
+    ],
+    "GenX": [
+      205
+    ],
+    "individuals": [
+      206,
+      228
+    ],
+    "0.62)": [
+      209
+    ],
+    "while": [
+      210,
+      248
+    ],
+    "millennials": [
+      224
+    ],
+    "Generation": [
+      226
+    ],
+    "Z": [
+      227
+    ],
+    "0.65": [
+      231
+    ],
+    "0.70,": [
+      233
+    ],
+    "respectively).": [
+      234
+    ],
+    "Thus,": [
+      235
+    ],
+    "one": [
+      236
+    ],
+    "may": [
+      237
+    ],
+    "conclude": [
+      238
+    ],
+    "older": [
+      240
+    ],
+    "workers": [
+      241,
+      250
+    ],
+    "are": [
+      242
+    ],
+    "sensitive": [
+      244
+    ],
+    "pressure": [
+      247
+    ],
+    "younger": [
+      249
+    ],
+    "burnout.": [
+      253
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-10T1240Z",
+    "discovered_on": "2026-12-10",
+    "source": "openalex",
+    "facet": "F4",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22information+overload%22+OR+%22techno-overload%22+OR+%22techno-invasion%22+OR+%22virtual+meetings%22+OR+videoconferencing+OR+%22digital+interruptions%22+OR+%22constant+connectivity%22+OR+%22digital+fatigue%22+OR+%22collaboration+tools%22+OR+Informations%C3%BCberflutung+OR+%22virtuelle+Meetings%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-12%2Cto_publication_date%3A2026-12-10%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "unclear",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "met"
+    },
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Consider inclusion",
+    "reason": "The study surveys 476 employees in service and government organisations in Uzbekistan. It tests whether digital burnout links technology-related job stress, including technology invasion, to cognitive fatigue, and whether the links differ across three generations. The facet (F4, invasion and digital fatigue), the psychological impact and the digital cause (technostress creators measured with a technostress job stress scale) all fit the scope. The criterion that tips it to Consider is work_context, which screening left unclear. The abstract describes employees at work, but it does not say that they are white-collar or knowledge workers, and the scope limits the population to those groups. The digital cause is also described only through scale dimensions, not named tools or information flows, so a reviewer should check how well it can be shaped by digital means. Much of the abstract covers scale validation, but the mediation and generational analyses are within scope."
+  },
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

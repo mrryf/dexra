@@ -1,0 +1,737 @@
+{
+  "id": "C-W7237994998",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7237994998",
+  "title": "THE IMPACT OF FLEXIBLE WORK ARRANGEMENTS ON EMPLOYEE PRODUCTIVITY IN PRIVATE ORGANIZATIONS: A SURVEY OF KANO STATE, NIGERIA",
+  "authors": [
+    "Auwal Muhammad Isah",
+    "IBRAHIM AHMED"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-11-22",
+  "type": "article",
+  "language": "en",
+  "doi": "10.70382/sjmscd.v14i7.0113",
+  "url": "https://doi.org/10.70382/sjmscd.v14i7.0113",
+  "found_on": "Journal of Management Science and Career Development",
+  "abstract_inverted_index": {
+    "The": [
+      0,
+      133,
+      221
+    ],
+    "increasing": [
+      1
+    ],
+    "adoption": [
+      2
+    ],
+    "of": [
+      3,
+      49,
+      92,
+      197,
+      210,
+      217,
+      266
+    ],
+    "flexible": [
+      4,
+      50,
+      67,
+      137,
+      198,
+      245
+    ],
+    "work": [
+      5,
+      38,
+      51,
+      163
+    ],
+    "arrangements": [
+      6,
+      52,
+      228
+    ],
+    "(FWAs)": [
+      7
+    ],
+    "in": [
+      8,
+      56,
+      59,
+      75,
+      240,
+      254
+    ],
+    "Nigerian": [
+      9
+    ],
+    "private": [
+      10,
+      57,
+      238
+    ],
+    "organizations—accelerated": [
+      11
+    ],
+    "by": [
+      12,
+      161,
+      275
+    ],
+    "the": [
+      13,
+      47,
+      80,
+      140,
+      195,
+      207,
+      214,
+      248,
+      263
+    ],
+    "2024": [
+      14
+    ],
+    "fuel": [
+      15
+    ],
+    "subsidy": [
+      16
+    ],
+    "removal": [
+      17
+    ],
+    "and": [
+      18,
+      42,
+      71,
+      102,
+      121,
+      206,
+      258,
+      269,
+      289
+    ],
+    "its": [
+      19,
+      201
+    ],
+    "attendant": [
+      20
+    ],
+    "commuting": [
+      21
+    ],
+    "cost": [
+      22
+    ],
+    "burdens—has": [
+      23
+    ],
+    "raised": [
+      24
+    ],
+    "critical": [
+      25
+    ],
+    "questions": [
+      26
+    ],
+    "about": [
+      27
+    ],
+    "whether": [
+      28
+    ],
+    "workplace": [
+      29
+    ],
+    "flexibility": [
+      30,
+      227
+    ],
+    "genuinely": [
+      31
+    ],
+    "enhances": [
+      32
+    ],
+    "employee": [
+      33,
+      54,
+      146
+    ],
+    "productivity": [
+      34,
+      55,
+      147,
+      251
+    ],
+    "or": [
+      35
+    ],
+    "merely": [
+      36
+    ],
+    "redistributes": [
+      37
+    ],
+    "effort": [
+      39
+    ],
+    "across": [
+      40
+    ],
+    "time": [
+      41
+    ],
+    "space.": [
+      43
+    ],
+    "This": [
+      44
+    ],
+    "study": [
+      45,
+      81,
+      222
+    ],
+    "examined": [
+      46
+    ],
+    "effect": [
+      48,
+      144,
+      182,
+      209
+    ],
+    "on": [
+      53,
+      64,
+      145
+    ],
+    "organizations": [
+      58,
+      239
+    ],
+    "Kano": [
+      60,
+      241
+    ],
+    "State,": [
+      61
+    ],
+    "Nigeria,": [
+      62
+    ],
+    "focusing": [
+      63
+    ],
+    "three": [
+      65
+    ],
+    "dimensions:": [
+      66
+    ],
+    "scheduling,": [
+      68
+    ],
+    "remote": [
+      69,
+      162,
+      267
+    ],
+    "work,": [
+      70,
+      268
+    ],
+    "compressed": [
+      72,
+      177,
+      211,
+      273
+    ],
+    "workweeks.": [
+      73
+    ],
+    "Anchored": [
+      74
+    ],
+    "Job": [
+      76
+    ],
+    "Demands-Resources": [
+      77
+    ],
+    "(JD-R)": [
+      78
+    ],
+    "theory,": [
+      79
+    ],
+    "adopted": [
+      82
+    ],
+    "a": [
+      83,
+      89
+    ],
+    "mixed-methods": [
+      84
+    ],
+    "explanatory": [
+      85
+    ],
+    "sequential": [
+      86
+    ],
+    "design": [
+      87
+    ],
+    "combining": [
+      88
+    ],
+    "cross-sectional": [
+      90
+    ],
+    "survey": [
+      91
+    ],
+    "286": [
+      93
+    ],
+    "employees": [
+      94
+    ],
+    "drawn": [
+      95
+    ],
+    "from": [
+      96,
+      203
+    ],
+    "ten": [
+      97
+    ],
+    "purposively": [
+      98
+    ],
+    "selected": [
+      99
+    ],
+    "manufacturing,": [
+      100
+    ],
+    "technology,": [
+      101
+    ],
+    "professional": [
+      103
+    ],
+    "services": [
+      104
+    ],
+    "firms": [
+      105
+    ],
+    "with": [
+      106,
+      272
+    ],
+    "key": [
+      107
+    ],
+    "informant": [
+      108
+    ],
+    "interviews.": [
+      109
+    ],
+    "Quantitative": [
+      110
+    ],
+    "data": [
+      111,
+      127
+    ],
+    "were": [
+      112,
+      128
+    ],
+    "analysed": [
+      113
+    ],
+    "using": [
+      114
+    ],
+    "descriptive": [
+      115
+    ],
+    "statistics,": [
+      116
+    ],
+    "Pearson": [
+      117
+    ],
+    "Product": [
+      118
+    ],
+    "Moment": [
+      119
+    ],
+    "Correlation,": [
+      120
+    ],
+    "multiple": [
+      122
+    ],
+    "regression": [
+      123
+    ],
+    "analysis,": [
+      124
+    ],
+    "while": [
+      125,
+      284
+    ],
+    "qualitative": [
+      126
+    ],
+    "subjected": [
+      129
+    ],
+    "to": [
+      130,
+      200,
+      213,
+      261
+    ],
+    "thematic": [
+      131
+    ],
+    "analysis.": [
+      132
+    ],
+    "findings": [
+      134
+    ],
+    "revealed": [
+      135
+    ],
+    "that": [
+      136,
+      224,
+      237
+    ],
+    "scheduling": [
+      138,
+      199,
+      246
+    ],
+    "exerted": [
+      139
+    ],
+    "strongest": [
+      141
+    ],
+    "significant": [
+      142,
+      181
+    ],
+    "positive": [
+      143
+    ],
+    "(β": [
+      148,
+      164,
+      183
+    ],
+    "=": [
+      149,
+      152,
+      158,
+      165,
+      168,
+      174,
+      184,
+      187,
+      190
+    ],
+    "0.642,": [
+      150
+    ],
+    "t": [
+      151,
+      167,
+      186
+    ],
+    "13.658,": [
+      153
+    ],
+    "p": [
+      154,
+      170,
+      189
+    ],
+    "<": [
+      155,
+      171
+    ],
+    "0.001;": [
+      156,
+      172
+    ],
+    "R²": [
+      157,
+      173
+    ],
+    "0.412),": [
+      159
+    ],
+    "followed": [
+      160
+    ],
+    "0.530,": [
+      166
+    ],
+    "8.650,": [
+      169
+    ],
+    "0.281),": [
+      175
+    ],
+    "whereas": [
+      176
+    ],
+    "workweeks": [
+      178,
+      212,
+      274
+    ],
+    "had": [
+      179
+    ],
+    "no": [
+      180
+    ],
+    "0.062,": [
+      185
+    ],
+    "1.014,": [
+      188
+    ],
+    "0.312).": [
+      191
+    ],
+    "Qualitative": [
+      192
+    ],
+    "evidence": [
+      193
+    ],
+    "attributed": [
+      194
+    ],
+    "superiority": [
+      196
+    ],
+    "independence": [
+      202
+    ],
+    "infrastructural": [
+      204
+    ],
+    "constraints,": [
+      205
+    ],
+    "null": [
+      208
+    ],
+    "offsetting": [
+      215
+    ],
+    "strain": [
+      216
+    ],
+    "extended": [
+      218
+    ],
+    "daily": [
+      219
+    ],
+    "hours.": [
+      220
+    ],
+    "concludes": [
+      223
+    ],
+    "not": [
+      225
+    ],
+    "all": [
+      226,
+      294
+    ],
+    "function": [
+      229
+    ],
+    "as": [
+      230,
+      247
+    ],
+    "equally": [
+      231
+    ],
+    "effective": [
+      232
+    ],
+    "job": [
+      233
+    ],
+    "resources.": [
+      234
+    ],
+    "It": [
+      235
+    ],
+    "recommends": [
+      236
+    ],
+    "State": [
+      242
+    ],
+    "prioritize": [
+      243
+    ],
+    "core-hours": [
+      244
+    ],
+    "most": [
+      249
+    ],
+    "cost-effective": [
+      250
+    ],
+    "intervention,": [
+      252
+    ],
+    "invest": [
+      253
+    ],
+    "reliable": [
+      255
+    ],
+    "digital": [
+      256
+    ],
+    "infrastructure": [
+      257
+    ],
+    "collaboration": [
+      259
+    ],
+    "tools": [
+      260
+    ],
+    "unlock": [
+      262
+    ],
+    "full": [
+      264
+    ],
+    "benefits": [
+      265
+    ],
+    "exercise": [
+      270
+    ],
+    "caution": [
+      271
+    ],
+    "ensuring": [
+      276
+    ],
+    "genuine": [
+      277
+    ],
+    "workload": [
+      278
+    ],
+    "reduction": [
+      279
+    ],
+    "rather": [
+      280
+    ],
+    "than": [
+      281
+    ],
+    "mere": [
+      282
+    ],
+    "compression,": [
+      283
+    ],
+    "providing": [
+      285
+    ],
+    "consistent": [
+      286
+    ],
+    "managerial": [
+      287
+    ],
+    "training": [
+      288
+    ],
+    "clear": [
+      290
+    ],
+    "boundary-setting": [
+      291
+    ],
+    "protocols": [
+      292
+    ],
+    "for": [
+      293
+    ],
+    "FWA": [
+      295
+    ],
+    "policies.": [
+      296
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-10T1240Z",
+    "discovered_on": "2026-12-10",
+    "source": "openalex",
+    "facet": "F4",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22information+overload%22+OR+%22techno-overload%22+OR+%22techno-invasion%22+OR+%22virtual+meetings%22+OR+videoconferencing+OR+%22digital+interruptions%22+OR+%22constant+connectivity%22+OR+%22digital+fatigue%22+OR+%22collaboration+tools%22+OR+Informations%C3%BCberflutung+OR+%22virtuelle+Meetings%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-12%2Cto_publication_date%3A2026-12-10%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "unclear",
+      "facet": "not_met",
+      "impact": "met",
+      "digital_lever": "not_met"
+    },
+    "exclusion_signals": [],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

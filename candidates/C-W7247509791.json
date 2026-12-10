@@ -1,0 +1,602 @@
+{
+  "id": "C-W7247509791",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7247509791",
+  "title": "Techno-Overload and Generation Z Employees’ Turnover Intention and Occupation Insecurity: The Mediating Role of Job",
+  "authors": [
+    "Amelia Azmi Fadhilla",
+    "Annisa Fajri"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-04",
+  "type": "article",
+  "language": "en",
+  "doi": null,
+  "url": "https://ejournal.iainpalopo.ac.id/index.php/alkharaj/article/view/13340",
+  "found_on": "Al-Kharaj Journal of Islamic Economic and Business",
+  "abstract_inverted_index": {
+    "Purpose:": [
+      0
+    ],
+    "This": [
+      1
+    ],
+    "study": [
+      2
+    ],
+    "aims": [
+      3
+    ],
+    "to": [
+      4,
+      75,
+      130,
+      204,
+      220,
+      227,
+      242
+    ],
+    "examine": [
+      5,
+      76
+    ],
+    "the": [
+      6,
+      21,
+      77,
+      124,
+      184,
+      191,
+      197,
+      222
+    ],
+    "influence": [
+      7
+    ],
+    "of": [
+      8,
+      24,
+      46,
+      49,
+      170,
+      190,
+      199
+    ],
+    "techno-overload": [
+      9,
+      84,
+      127
+    ],
+    "on": [
+      10
+    ],
+    "Generation": [
+      11,
+      50,
+      237
+    ],
+    "Z": [
+      12,
+      51,
+      238
+    ],
+    "employees’": [
+      13,
+      206
+    ],
+    "turnover": [
+      14,
+      100,
+      177
+    ],
+    "intention": [
+      15,
+      101,
+      219
+    ],
+    "and": [
+      16,
+      86,
+      111,
+      147,
+      179,
+      212,
+      234
+    ],
+    "occupation": [
+      17,
+      112,
+      182
+    ],
+    "insecurity,": [
+      18,
+      174,
+      183
+    ],
+    "while": [
+      19
+    ],
+    "investigating": [
+      20
+    ],
+    "mediating": [
+      22
+    ],
+    "role": [
+      23
+    ],
+    "job": [
+      25,
+      89,
+      136,
+      148,
+      173
+    ],
+    "insecurity": [
+      26,
+      90,
+      113,
+      137,
+      149
+    ],
+    "among": [
+      27
+    ],
+    "employees": [
+      28,
+      239
+    ],
+    "in": [
+      29,
+      41,
+      240
+    ],
+    "Semarang.": [
+      30
+    ],
+    "Methods:": [
+      31
+    ],
+    "A": [
+      32,
+      44
+    ],
+    "quantitative": [
+      33
+    ],
+    "technique": [
+      34
+    ],
+    "using": [
+      35,
+      55,
+      70
+    ],
+    "a": [
+      36,
+      56,
+      168
+    ],
+    "cross-sectional": [
+      37
+    ],
+    "design": [
+      38
+    ],
+    "was": [
+      39,
+      73
+    ],
+    "utilized": [
+      40
+    ],
+    "this": [
+      42
+    ],
+    "investigation.": [
+      43
+    ],
+    "total": [
+      45
+    ],
+    "153": [
+      47
+    ],
+    "members": [
+      48
+    ],
+    "who": [
+      52
+    ],
+    "were": [
+      53
+    ],
+    "chosen": [
+      54
+    ],
+    "purposive": [
+      57
+    ],
+    "sample": [
+      58
+    ],
+    "process": [
+      59
+    ],
+    "filled": [
+      60
+    ],
+    "out": [
+      61
+    ],
+    "online": [
+      62
+    ],
+    "questionnaires.": [
+      63
+    ],
+    "Structural": [
+      64
+    ],
+    "Equation": [
+      65
+    ],
+    "Modeling—Partial": [
+      66
+    ],
+    "Least": [
+      67
+    ],
+    "Squares": [
+      68
+    ],
+    "(SEM-PLS)": [
+      69
+    ],
+    "SmartPLS": [
+      71
+    ],
+    "4.1.2.1": [
+      72
+    ],
+    "used": [
+      74
+    ],
+    "data.": [
+      78
+    ],
+    "Results:": [
+      79
+    ],
+    "The": [
+      80
+    ],
+    "results": [
+      81
+    ],
+    "show": [
+      82
+    ],
+    "that": [
+      83
+    ],
+    "significantly": [
+      85
+    ],
+    "positively": [
+      87
+    ],
+    "affects": [
+      88
+    ],
+    "(β": [
+      91,
+      102,
+      114,
+      138,
+      150
+    ],
+    "=": [
+      92,
+      95,
+      103,
+      106,
+      109,
+      115,
+      118,
+      139,
+      142,
+      145,
+      151,
+      154,
+      157
+    ],
+    "0.801;": [
+      93
+    ],
+    "t": [
+      94,
+      105,
+      117,
+      141,
+      153
+    ],
+    "35.135;": [
+      96
+    ],
+    "p": [
+      97,
+      108,
+      120,
+      144,
+      156
+    ],
+    "<": [
+      98,
+      121
+    ],
+    "0.001),": [
+      99
+    ],
+    "0.325;": [
+      104
+    ],
+    "2.581;": [
+      107
+    ],
+    "0.010),": [
+      110
+    ],
+    "0.569;": [
+      116
+    ],
+    "6.111;": [
+      119
+    ],
+    "0.001).": [
+      122
+    ],
+    "Additionally,": [
+      123
+    ],
+    "connection": [
+      125
+    ],
+    "between": [
+      126
+    ],
+    "also": [
+      128
+    ],
+    "desire": [
+      129
+    ],
+    "leave": [
+      131,
+      221
+    ],
+    "is": [
+      132
+    ],
+    "moderated": [
+      133
+    ],
+    "by": [
+      134
+    ],
+    "both": [
+      135
+    ],
+    "0.183;": [
+      140
+    ],
+    "2.387;": [
+      143
+    ],
+    "0.017)": [
+      146
+    ],
+    "0.290;": [
+      152
+    ],
+    "2.876;": [
+      155
+    ],
+    "0.004).": [
+      158
+    ],
+    "Support": [
+      159
+    ],
+    "has": [
+      160
+    ],
+    "been": [
+      161
+    ],
+    "found": [
+      162
+    ],
+    "for": [
+      163,
+      172,
+      176,
+      181,
+      188,
+      236
+    ],
+    "all": [
+      164
+    ],
+    "five": [
+      165
+    ],
+    "theories.": [
+      166
+    ],
+    "With": [
+      167
+    ],
+    "R²": [
+      169
+    ],
+    "0.642": [
+      171
+    ],
+    "42.5%": [
+      175
+    ],
+    "intention,": [
+      178
+    ],
+    "58.4%": [
+      180
+    ],
+    "research": [
+      185
+    ],
+    "model": [
+      186
+    ],
+    "accounts": [
+      187
+    ],
+    "64.2%": [
+      189
+    ],
+    "variation.": [
+      192
+    ],
+    "Implications:": [
+      193
+    ],
+    "These": [
+      194
+    ],
+    "findings": [
+      195
+    ],
+    "highlight": [
+      196
+    ],
+    "importance": [
+      198
+    ],
+    "managing": [
+      200
+    ],
+    "technology-related": [
+      201
+    ],
+    "work": [
+      202
+    ],
+    "demands": [
+      203
+    ],
+    "reduce": [
+      205
+    ],
+    "uncertainty": [
+      207
+    ],
+    "about": [
+      208
+    ],
+    "their": [
+      209,
+      218
+    ],
+    "current": [
+      210
+    ],
+    "jobs": [
+      211
+    ],
+    "future": [
+      213
+    ],
+    "careers,": [
+      214
+    ],
+    "as": [
+      215,
+      217
+    ],
+    "well": [
+      216
+    ],
+    "organization.": [
+      223
+    ],
+    "Organizations": [
+      224
+    ],
+    "are": [
+      225
+    ],
+    "encouraged": [
+      226
+    ],
+    "provide": [
+      228
+    ],
+    "balanced": [
+      229
+    ],
+    "digital": [
+      230
+    ],
+    "workloads,": [
+      231
+    ],
+    "continuous": [
+      232
+    ],
+    "training,": [
+      233
+    ],
+    "support": [
+      235
+    ],
+    "adapting": [
+      241
+    ],
+    "technological": [
+      243
+    ],
+    "developments.": [
+      244
+    ]
+  },
+  "no_doi": true,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-10T1240Z",
+    "discovered_on": "2026-12-10",
+    "source": "openalex",
+    "facet": "F4",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22information+overload%22+OR+%22techno-overload%22+OR+%22techno-invasion%22+OR+%22virtual+meetings%22+OR+videoconferencing+OR+%22digital+interruptions%22+OR+%22constant+connectivity%22+OR+%22digital+fatigue%22+OR+%22collaboration+tools%22+OR+Informations%C3%BCberflutung+OR+%22virtuelle+Meetings%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-12%2Cto_publication_date%3A2026-12-10%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "met",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "met"
+    },
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Consider inclusion",
+    "reason": "The study surveys 153 Generation Z employees in Semarang. It tests whether techno-overload, a technostress creator in facet F4, raises their job insecurity, occupation insecurity and turnover intention, and whether job insecurity mediates the link to turnover intention. All four criteria look met. It covers employees at work, an F4 facet, organisational and psychological effects, and a cause (technology-related work demands) that digital design can shape. One point is open. The abstract does not say what kind of work the respondents do, so the white-collar and knowledge-work population limit cannot be confirmed. The abstract also has inconsistencies: it says 'moderated' where it means mediated, it names job insecurity twice, and it mentions 'five theories' without naming them. The suggested remedies (balanced digital workload, training, support) are organisational, which the scope's mixed-case rule allows."
+  },
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

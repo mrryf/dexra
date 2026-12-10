@@ -1,0 +1,429 @@
+{
+  "id": "C-W7244560152",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7244560152",
+  "title": "Digital Governance: Assessing Technologies Powering Hybrid Work Models in Nigerian Deposit Money Banks",
+  "authors": [
+    "BRIDGET PHILIPS",
+    "Olasanmi Omoneye"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-05",
+  "type": "article",
+  "language": "en",
+  "doi": "10.51415/8whsbp44",
+  "url": "https://doi.org/10.51415/8whsbp44",
+  "found_on": "Journal of public management and international relations",
+  "abstract_inverted_index": {
+    "This": [
+      0
+    ],
+    "study": [
+      1,
+      32,
+      53
+    ],
+    "evaluates": [
+      2
+    ],
+    "the": [
+      3,
+      57,
+      111,
+      121,
+      129,
+      153
+    ],
+    "technologies": [
+      4
+    ],
+    "enabling": [
+      5
+    ],
+    "hybrid": [
+      6
+    ],
+    "work": [
+      7
+    ],
+    "models": [
+      8
+    ],
+    "in": [
+      9
+    ],
+    "Nigerian": [
+      10,
+      37
+    ],
+    "Deposit": [
+      11,
+      38
+    ],
+    "Money": [
+      12,
+      39
+    ],
+    "Banks": [
+      13
+    ],
+    "(DMBs)": [
+      14
+    ],
+    "from": [
+      15
+    ],
+    "a": [
+      16,
+      42,
+      105
+    ],
+    "digital": [
+      17,
+      87,
+      115
+    ],
+    "governance": [
+      18,
+      137
+    ],
+    "perspective.": [
+      19
+    ],
+    "A": [
+      20
+    ],
+    "descriptive": [
+      21
+    ],
+    "survey": [
+      22
+    ],
+    "research": [
+      23
+    ],
+    "design": [
+      24
+    ],
+    "was": [
+      25,
+      46,
+      54
+    ],
+    "employed,": [
+      26
+    ],
+    "using": [
+      27
+    ],
+    "primary": [
+      28
+    ],
+    "quantitative": [
+      29
+    ],
+    "data.": [
+      30
+    ],
+    "The": [
+      31,
+      52,
+      62,
+      102
+    ],
+    "population": [
+      33
+    ],
+    "comprised": [
+      34
+    ],
+    "employees": [
+      35
+    ],
+    "of": [
+      36,
+      67
+    ],
+    "Banks,": [
+      40
+    ],
+    "and": [
+      41,
+      70,
+      83,
+      90,
+      97,
+      107,
+      114,
+      128,
+      146
+    ],
+    "proportionate": [
+      43
+    ],
+    "sampling": [
+      44
+    ],
+    "technique": [
+      45
+    ],
+    "used": [
+      47
+    ],
+    "to": [
+      48
+    ],
+    "select": [
+      49
+    ],
+    "398": [
+      50
+    ],
+    "respondents.": [
+      51
+    ],
+    "anchored": [
+      55
+    ],
+    "on": [
+      56
+    ],
+    "Technology": [
+      58
+    ],
+    "Acceptance": [
+      59
+    ],
+    "Model": [
+      60
+    ],
+    "TAM.": [
+      61
+    ],
+    "results": [
+      63
+    ],
+    "indicate": [
+      64
+    ],
+    "widespread": [
+      65
+    ],
+    "adoption": [
+      66
+    ],
+    "video": [
+      68
+    ],
+    "conferencing": [
+      69
+    ],
+    "collaboration": [
+      71
+    ],
+    "tools": [
+      72,
+      92,
+      95
+    ],
+    "(97%),": [
+      73,
+      80
+    ],
+    "virtual": [
+      74
+    ],
+    "meeting": [
+      75
+    ],
+    "rooms": [
+      76
+    ],
+    "(98.5%),": [
+      77,
+      86
+    ],
+    "cloud-based": [
+      78
+    ],
+    "storage": [
+      79
+    ],
+    "secure": [
+      81
+    ],
+    "messaging": [
+      82
+    ],
+    "communication": [
+      84
+    ],
+    "platforms": [
+      85
+    ],
+    "document": [
+      88
+    ],
+    "signing": [
+      89
+    ],
+    "workflow": [
+      91
+    ],
+    "(96%),": [
+      93
+    ],
+    "cybersecurity": [
+      94,
+      144
+    ],
+    "(98%),": [
+      96
+    ],
+    "remote": [
+      98
+    ],
+    "access": [
+      99
+    ],
+    "solutions": [
+      100
+    ],
+    "(97%).": [
+      101
+    ],
+    "findings": [
+      103
+    ],
+    "revealed": [
+      104
+    ],
+    "positive": [
+      106
+    ],
+    "significant": [
+      108
+    ],
+    "relationship": [
+      109
+    ],
+    "between": [
+      110
+    ],
+    "rotational": [
+      112
+    ],
+    "model": [
+      113,
+      123,
+      131
+    ],
+    "technology": [
+      116,
+      142
+    ],
+    "(t=3.179,": [
+      117
+    ],
+    "p": [
+      118,
+      125,
+      133
+    ],
+    "<": [
+      119,
+      126,
+      134
+    ],
+    "0.02),": [
+      120
+    ],
+    "project-based": [
+      122
+    ],
+    "(t=14.531,": [
+      124
+    ],
+    "0.00),": [
+      127
+    ],
+    "flexible": [
+      130
+    ],
+    "(t=1.361,": [
+      132
+    ],
+    "0.17).": [
+      135
+    ],
+    "Digital": [
+      136
+    ],
+    "mechanisms,": [
+      138
+    ],
+    "such": [
+      139
+    ],
+    "as": [
+      140
+    ],
+    "board-level": [
+      141
+    ],
+    "committees,": [
+      143
+    ],
+    "policies,": [
+      145
+    ],
+    "data": [
+      147
+    ],
+    "protection": [
+      148
+    ],
+    "protocols,": [
+      149
+    ],
+    "were": [
+      150
+    ],
+    "prevalent": [
+      151
+    ],
+    "across": [
+      152
+    ],
+    "banks.": [
+      154
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-10T1240Z",
+    "discovered_on": "2026-12-10",
+    "source": "openalex",
+    "facet": "F4",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22information+overload%22+OR+%22techno-overload%22+OR+%22techno-invasion%22+OR+%22virtual+meetings%22+OR+videoconferencing+OR+%22digital+interruptions%22+OR+%22constant+connectivity%22+OR+%22digital+fatigue%22+OR+%22collaboration+tools%22+OR+Informations%C3%BCberflutung+OR+%22virtuelle+Meetings%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-12%2Cto_publication_date%3A2026-12-10%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "met",
+      "facet": "met",
+      "impact": "unclear",
+      "digital_lever": "not_met"
+    },
+    "exclusion_signals": [],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

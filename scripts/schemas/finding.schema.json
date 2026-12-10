@@ -1,0 +1,54 @@
+{
+  "title": "Finding record",
+  "description": "One finding of an approved source, taken from its abstract. Lives in corpus/findings/<id>.json. A field the abstract says nothing about is null.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id", "record_type", "schema_version", "source_id", "research_question",
+    "claim", "method", "sample", "region", "context", "facet", "impact_type",
+    "lever_type", "direction", "limitations", "agent_note", "quote",
+    "cross_check", "extraction"
+  ],
+  "properties": {
+    "id": {"type": "string", "pattern": "F-W[0-9]+-[0-9]{2}"},
+    "record_type": {"const": "finding"},
+    "schema_version": {"const": "1"},
+    "source_id": {"type": "string", "pattern": "S-W[0-9]+"},
+    "research_question": {"type": ["string", "null"]},
+    "claim": {"description": "The central finding, in the agent's words.", "type": "string", "minLength": 1},
+    "method": {"type": ["string", "null"]},
+    "sample": {"description": "Sample or population.", "type": ["string", "null"]},
+    "region": {"description": "Country or region.", "type": ["string", "null"]},
+    "context": {"type": ["string", "null"]},
+    "facet": {"enum": ["F1", "F2", "F3", "F4", "F5"]},
+    "impact_type": {"enum": ["Belastung", "Positiv", "Organisational", "Nutzung"]},
+    "lever_type": {"enum": ["Werkzeug", "Gerät", "Software", "Informationsfluss", "Befähigung", "Wissensmanagement"]},
+    "direction": {"description": "Direction of the result.", "type": ["string", "null"]},
+    "limitations": {"type": ["string", "null"]},
+    "agent_note": {"description": "Classification remarks written by the agent. Never a statement of the source.", "type": ["string", "null"]},
+    "quote": {
+      "description": "Word-for-word quote from the abstract of the source that supports the claim.",
+      "type": "string",
+      "minLength": 1
+    },
+    "cross_check": {
+      "description": "Result of the second model pass: does the claim reflect the abstract correctly?",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["result", "note"],
+      "properties": {
+        "result": {"enum": ["agrees", "disputed"]},
+        "note": {"type": ["string", "null"]}
+      }
+    },
+    "extraction": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["run_id", "extracted_on"],
+      "properties": {
+        "run_id": {"type": "string", "minLength": 1},
+        "extracted_on": {"type": "string", "pattern": "[0-9]{4}-[0-9]{2}-[0-9]{2}"}
+      }
+    }
+  }
+}

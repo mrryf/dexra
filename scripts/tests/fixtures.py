@@ -4,6 +4,7 @@ from __future__ import annotations
 import copy
 import json
 import shutil
+import subprocess
 import sys
 import tempfile
 import unittest
@@ -155,3 +156,21 @@ class RepoCase(unittest.TestCase):
         found = self.violations()
         self.assertTrue(any(fragment in line for line in found),
                         f"expected a violation containing {fragment!r}, got {found}")
+
+
+class GitCase(RepoCase):
+    def git(self, *args: str) -> str:
+        result = subprocess.run(
+            ["git", "-C", str(self.root), "-c", "user.name=Test", "-c", "user.email=test@example.invalid",
+             "-c", "commit.gpgsign=false", *args],
+            capture_output=True, text=True, check=True)
+        return result.stdout.strip()
+
+    def setUp(self):
+        super().setUp()
+        self.git("init", "-q", "-b", "main")
+        self.commit("start")
+
+    def commit(self, message: str) -> None:
+        self.git("add", "-A")
+        self.git("commit", "-q", "--allow-empty", "-m", message)

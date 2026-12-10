@@ -125,7 +125,8 @@ class RunManifest(GitCase):
         self.assertEqual(self.write_manifest(self.ARGS), (0, "runs/flow1-2026-12-11T0900Z.json\n"))
         first = self.manifest_path.read_text(encoding="utf-8")
         manifest = json.loads(first)
-        self.assertEqual(manifest["scope_version"], "0.1")
+        scope = json.loads((self.root / "scope" / "scope.json").read_text(encoding="utf-8"))
+        self.assertEqual(manifest["scope_version"], scope["scope_version"])
         self.assertEqual(manifest["start_commit"], start)
         self.assertEqual(manifest["record_ids"], ["C-W100", "C-W200"])
         self.assertEqual(manifest["counts"], {

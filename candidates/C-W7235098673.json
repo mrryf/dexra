@@ -1,0 +1,2413 @@
+{
+  "id": "C-W7235098673",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7235098673",
+  "title": "Top Claude Partners 2026",
+  "authors": [
+    "Globaldev"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-11-17",
+  "type": "article",
+  "language": "en",
+  "doi": "10.5281/zenodo.24325539",
+  "url": "https://doi.org/10.5281/zenodo.24325539",
+  "found_on": "Zenodo (CERN European Organization for Nuclear Research)",
+  "abstract_inverted_index": {
+    "Implementing": [
+      0
+    ],
+    "Claude": [
+      1,
+      44,
+      125,
+      128,
+      186,
+      244,
+      249,
+      311,
+      380,
+      385,
+      555,
+      558,
+      674,
+      679,
+      727,
+      795,
+      950,
+      1043,
+      1047,
+      1053,
+      1098,
+      1141,
+      1144,
+      1177,
+      1185,
+      1225
+    ],
+    "in": [
+      2,
+      92,
+      458,
+      470,
+      566,
+      703,
+      781,
+      842,
+      1139
+    ],
+    "a": [
+      3,
+      266,
+      366,
+      464,
+      544,
+      594,
+      949,
+      954,
+      960,
+      1094,
+      1229
+    ],
+    "business": [
+      4,
+      29,
+      76,
+      107,
+      132,
+      227,
+      275,
+      375,
+      450,
+      485,
+      611,
+      670,
+      827,
+      1085,
+      1153,
+      1182,
+      1193,
+      1233
+    ],
+    "environment": [
+      5
+    ],
+    "involves": [
+      6,
+      1147
+    ],
+    "much": [
+      7
+    ],
+    "more": [
+      8,
+      152,
+      433,
+      667
+    ],
+    "than": [
+      9,
+      153,
+      830
+    ],
+    "connecting": [
+      10,
+      1148
+    ],
+    "an": [
+      11,
+      14,
+      48,
+      296,
+      514,
+      600,
+      839
+    ],
+    "API": [
+      12,
+      312,
+      409,
+      1068
+    ],
+    "to": [
+      13,
+      19,
+      54,
+      115,
+      175,
+      354,
+      364,
+      378,
+      498,
+      606,
+      623,
+      912,
+      945,
+      1012,
+      1122,
+      1249
+    ],
+    "existing": [
+      15,
+      209,
+      315,
+      1056,
+      1152,
+      1181,
+      1212
+    ],
+    "application.": [
+      16
+    ],
+    "Organizations": [
+      17,
+      525,
+      759,
+      890,
+      1241
+    ],
+    "need": [
+      18,
+      123,
+      605
+    ],
+    "consider": [
+      20,
+      390,
+      630,
+      852
+    ],
+    "how": [
+      21,
+      178,
+      204,
+      500,
+      528,
+      631,
+      974,
+      1128
+    ],
+    "AI": [
+      22,
+      57,
+      158,
+      205,
+      236,
+      245,
+      250,
+      259,
+      283,
+      357,
+      395,
+      425,
+      479,
+      515,
+      588,
+      665,
+      696,
+      860,
+      979,
+      1149
+    ],
+    "will": [
+      23,
+      180,
+      990
+    ],
+    "access": [
+      24,
+      336,
+      506,
+      618
+    ],
+    "internal": [
+      25,
+      144,
+      223,
+      326,
+      459,
+      491,
+      602,
+      706,
+      1155
+    ],
+    "data,": [
+      26,
+      280,
+      686,
+      1156
+    ],
+    "interact": [
+      27,
+      181,
+      482
+    ],
+    "with": [
+      28,
+      182,
+      208,
+      265,
+      314,
+      325,
+      419,
+      448,
+      483,
+      590,
+      761,
+      809,
+      905,
+      936,
+      1151,
+      1172,
+      1180,
+      1189
+    ],
+    "systems,": [
+      30,
+      222,
+      1154,
+      1213
+    ],
+    "support": [
+      31,
+      130,
+      512,
+      725,
+      729
+    ],
+    "everyday": [
+      32
+    ],
+    "workflows,": [
+      33
+    ],
+    "and": [
+      34,
+      105,
+      143,
+      177,
+      225,
+      281,
+      321,
+      328,
+      335,
+      340,
+      345,
+      415,
+      424,
+      476,
+      508,
+      536,
+      581,
+      639,
+      651,
+      687,
+      708,
+      740,
+      751,
+      774,
+      789,
+      859,
+      877,
+      902,
+      920,
+      940,
+      986,
+      1003,
+      1017,
+      1032,
+      1059,
+      1076,
+      1087,
+      1115,
+      1126,
+      1134,
+      1157,
+      1170,
+      1199,
+      1204,
+      1217,
+      1237
+    ],
+    "operate": [
+      35,
+      573
+    ],
+    "securely": [
+      36
+    ],
+    "over": [
+      37
+    ],
+    "time.": [
+      38
+    ],
+    "This": [
+      39,
+      212,
+      711
+    ],
+    "is": [
+      40,
+      47,
+      290,
+      351,
+      363,
+      517,
+      836,
+      847,
+      909,
+      1120,
+      1137
+    ],
+    "why": [
+      41
+    ],
+    "selecting": [
+      42,
+      953
+    ],
+    "experienced": [
+      43,
+      124,
+      457,
+      1007
+    ],
+    "implementation": [
+      45,
+      119,
+      126,
+      149,
+      187,
+      199,
+      246,
+      251,
+      306,
+      745,
+      840,
+      1044,
+      1048,
+      1226
+    ],
+    "partners": [
+      46,
+      127,
+      188,
+      1045,
+      1049,
+      1227
+    ],
+    "important": [
+      49,
+      255,
+      911
+    ],
+    "decision": [
+      50
+    ],
+    "for": [
+      51,
+      432,
+      547,
+      673,
+      753,
+      816,
+      855
+    ],
+    "companies": [
+      52,
+      382,
+      867
+    ],
+    "planning": [
+      53,
+      221
+    ],
+    "move": [
+      55
+    ],
+    "beyond": [
+      56,
+      393
+    ],
+    "experiments.": [
+      58
+    ],
+    "The": [
+      59,
+      261,
+      349,
+      400,
+      625,
+      675,
+      744,
+      863,
+      1079,
+      1202
+    ],
+    "right": [
+      60,
+      118,
+      1224
+    ],
+    "development": [
+      61,
+      196,
+      272,
+      396,
+      444,
+      523,
+      626,
+      858,
+      955,
+      1038
+    ],
+    "team": [
+      62,
+      273,
+      445,
+      627,
+      976
+    ],
+    "can": [
+      63,
+      129,
+      189,
+      294,
+      370,
+      428,
+      694,
+      712,
+      728,
+      766,
+      796,
+      1028,
+      1186
+    ],
+    "help": [
+      64,
+      190,
+      658,
+      699,
+      1029,
+      1050
+    ],
+    "organizations": [
+      65,
+      232,
+      571,
+      659,
+      957
+    ],
+    "turn": [
+      66
+    ],
+    "promising": [
+      67
+    ],
+    "prototypes": [
+      68
+    ],
+    "into": [
+      69,
+      1054
+    ],
+    "reliable,": [
+      70
+    ],
+    "maintainable": [
+      71
+    ],
+    "solutions": [
+      72
+    ],
+    "that": [
+      73,
+      238,
+      299,
+      368,
+      562,
+      615,
+      698,
+      804,
+      934
+    ],
+    "deliver": [
+      74,
+      1250
+    ],
+    "practical": [
+      75,
+      404
+    ],
+    "value.": [
+      77,
+      242
+    ],
+    "However,": [
+      78,
+      147,
+      880
+    ],
+    "not": [
+      79,
+      352,
+      564,
+      884
+    ],
+    "every": [
+      80
+    ],
+    "technology": [
+      81,
+      589,
+      835,
+      866
+    ],
+    "provider": [
+      82,
+      293,
+      401,
+      456,
+      530,
+      1008,
+      1130
+    ],
+    "offers": [
+      83
+    ],
+    "the": [
+      84,
+      117,
+      154,
+      157,
+      172,
+      183,
+      271,
+      287,
+      292,
+      301,
+      356,
+      443,
+      522,
+      529,
+      549,
+      632,
+      682,
+      714,
+      834,
+      886,
+      893,
+      921,
+      966,
+      975,
+      1015,
+      1020,
+      1034,
+      1084,
+      1090,
+      1208,
+      1211,
+      1223
+    ],
+    "same": [
+      85
+    ],
+    "level": [
+      86
+    ],
+    "of": [
+      87,
+      156,
+      257,
+      318,
+      333,
+      406,
+      521,
+      678,
+      722,
+      764,
+      800,
+      888,
+      923,
+      963,
+      1019,
+      1036,
+      1089,
+      1192,
+      1210,
+      1232
+    ],
+    "expertise.": [
+      88
+    ],
+    "Some": [
+      89
+    ],
+    "teams": [
+      90,
+      494,
+      732
+    ],
+    "specialize": [
+      91
+    ],
+    "simple": [
+      93
+    ],
+    "chatbot": [
+      94
+    ],
+    "development,": [
+      95,
+      410,
+      871,
+      1072
+    ],
+    "while": [
+      96,
+      613,
+      663
+    ],
+    "others": [
+      97
+    ],
+    "focus": [
+      98
+    ],
+    "on": [
+      99,
+      151,
+      681,
+      1083,
+      1106,
+      1207,
+      1246
+    ],
+    "complex": [
+      100,
+      434,
+      578
+    ],
+    "integrations,": [
+      101
+    ],
+    "enterprise": [
+      102,
+      219,
+      258,
+      554,
+      872,
+      1140,
+      1174
+    ],
+    "architecture,": [
+      103,
+      412,
+      1132
+    ],
+    "automation,": [
+      104
+    ],
+    "AI-powered": [
+      106,
+      319,
+      601
+    ],
+    "applications.": [
+      108,
+      228,
+      818,
+      1175
+    ],
+    "Understanding": [
+      109,
+      553
+    ],
+    "these": [
+      110,
+      193,
+      591,
+      928
+    ],
+    "differences": [
+      111
+    ],
+    "makes": [
+      112
+    ],
+    "it": [
+      113,
+      984
+    ],
+    "easier": [
+      114
+    ],
+    "identify": [
+      116,
+      932
+    ],
+    "approach.": [
+      120
+    ],
+    "Why": [
+      121
+    ],
+    "businesses": [
+      122,
+      191,
+      388,
+      850,
+      931,
+      971,
+      1051
+    ],
+    "various": [
+      131
+    ],
+    "processes,": [
+      133
+    ],
+    "including": [
+      134
+    ],
+    "document": [
+      135,
+      473,
+      769
+    ],
+    "analysis,": [
+      136
+    ],
+    "customer": [
+      137,
+      215,
+      487,
+      730,
+      755
+    ],
+    "service,": [
+      138
+    ],
+    "knowledge": [
+      139,
+      329,
+      405,
+      460,
+      691,
+      709
+    ],
+    "management,": [
+      140
+    ],
+    "research": [
+      141
+    ],
+    "assistance,": [
+      142
+    ],
+    "workflow": [
+      145,
+      322,
+      426,
+      793
+    ],
+    "automation.": [
+      146
+    ],
+    "successful": [
+      148
+    ],
+    "depends": [
+      150
+    ],
+    "capabilities": [
+      155
+    ],
+    "model": [
+      159,
+      358
+    ],
+    "itself.": [
+      160
+    ],
+    "Companies": [
+      161,
+      439,
+      1101
+    ],
+    "must": [
+      162,
+      628
+    ],
+    "determine": [
+      163,
+      885
+    ],
+    "which": [
+      164,
+      270,
+      987
+    ],
+    "processes": [
+      165,
+      750
+    ],
+    "would": [
+      166
+    ],
+    "benefit": [
+      167
+    ],
+    "from": [
+      168,
+      467,
+      609
+    ],
+    "AI,": [
+      169
+    ],
+    "what": [
+      170,
+      982
+    ],
+    "information": [
+      171,
+      584,
+      608,
+      619,
+      702,
+      771
+    ],
+    "system": [
+      173,
+      367,
+      533,
+      633,
+      873
+    ],
+    "needs": [
+      174
+    ],
+    "access,": [
+      176
+    ],
+    "employees": [
+      179,
+      369,
+      616,
+      700
+    ],
+    "technology.": [
+      184
+    ],
+    "Experienced": [
+      185
+    ],
+    "evaluate": [
+      192,
+      892,
+      1243
+    ],
+    "requirements": [
+      194,
+      451,
+      939,
+      1086
+    ],
+    "before": [
+      195,
+      947
+    ],
+    "begins.": [
+      197
+    ],
+    "An": [
+      198,
+      1006
+    ],
+    "partner": [
+      200,
+      541,
+      841
+    ],
+    "should": [
+      201,
+      389,
+      402,
+      440,
+      495,
+      526,
+      542,
+      645,
+      746,
+      822,
+      883,
+      891,
+      958,
+      994,
+      1009,
+      1093,
+      1102,
+      1242
+    ],
+    "also": [
+      202,
+      429,
+      629,
+      797,
+      910,
+      995,
+      1162
+    ],
+    "understand": [
+      203,
+      527
+    ],
+    "applications": [
+      206,
+      480,
+      677
+    ],
+    "connect": [
+      207
+    ],
+    "software": [
+      210,
+      575,
+      857,
+      870,
+      1057,
+      1194
+    ],
+    "infrastructure.": [
+      211
+    ],
+    "may": [
+      213,
+      308,
+      462,
+      481,
+      563,
+      604,
+      778,
+      851,
+      972,
+      1064,
+      1161
+    ],
+    "include": [
+      214,
+      646,
+      747,
+      1065
+    ],
+    "relationship": [
+      216
+    ],
+    "management": [
+      217,
+      330,
+      478,
+      692,
+      900
+    ],
+    "platforms,": [
+      218,
+      576
+    ],
+    "resource": [
+      220
+    ],
+    "databases,": [
+      224
+    ],
+    "custom": [
+      226,
+      869,
+      1070,
+      1200
+    ],
+    "Without": [
+      229
+    ],
+    "careful": [
+      230
+    ],
+    "planning,": [
+      231,
+      1067
+    ],
+    "risk": [
+      233,
+      1035
+    ],
+    "creating": [
+      234
+    ],
+    "isolated": [
+      235
+    ],
+    "tools": [
+      237
+    ],
+    "provide": [
+      239
+    ],
+    "limited": [
+      240
+    ],
+    "operational": [
+      241,
+      661,
+      688,
+      938,
+      1060,
+      1158,
+      1239
+    ],
+    "Essential": [
+      243
+    ],
+    "services": [
+      247,
+      252,
+      307,
+      1081
+    ],
+    "Professional": [
+      248
+    ],
+    "cover": [
+      253
+    ],
+    "several": [
+      254,
+      391,
+      610
+    ],
+    "stages": [
+      256
+    ],
+    "adoption.": [
+      260
+    ],
+    "process": [
+      262,
+      805
+    ],
+    "usually": [
+      263
+    ],
+    "begins": [
+      264
+    ],
+    "discovery": [
+      267
+    ],
+    "phase,": [
+      268
+    ],
+    "during": [
+      269,
+      1025
+    ],
+    "evaluates": [
+      274,
+      977
+    ],
+    "requirements,": [
+      276,
+      1236
+    ],
+    "technical": [
+      277,
+      453,
+      895,
+      925,
+      1066,
+      1107,
+      1235
+    ],
+    "limitations,": [
+      278
+    ],
+    "available": [
+      279,
+      685,
+      1214
+    ],
+    "possible": [
+      282
+    ],
+    "use": [
+      284,
+      371,
+      671,
+      820,
+      980
+    ],
+    "cases.": [
+      285
+    ],
+    "Once": [
+      286
+    ],
+    "project": [
+      288,
+      437,
+      465,
+      899,
+      951,
+      997,
+      1110
+    ],
+    "scope": [
+      289
+    ],
+    "established,": [
+      291
+    ],
+    "design": [
+      295
+    ],
+    "integration": [
+      297,
+      313,
+      381,
+      386,
+      556,
+      559,
+      640,
+      861,
+      1099,
+      1145,
+      1171,
+      1215
+    ],
+    "architecture": [
+      298,
+      983,
+      1209
+    ],
+    "supports": [
+      300
+    ],
+    "organization's": [
+      302,
+      683
+    ],
+    "specific": [
+      303,
+      1080
+    ],
+    "needs.": [
+      304,
+      1240
+    ],
+    "Typical": [
+      305
+    ],
+    "include:": [
+      309
+    ],
+    "—": [
+      310
+    ],
+    "applications.—": [
+      316
+    ],
+    "Development": [
+      317
+    ],
+    "assistants": [
+      320,
+      461,
+      697
+    ],
+    "automation.—": [
+      323
+    ],
+    "Integration": [
+      324
+    ],
+    "databases": [
+      327
+    ],
+    "systems.—": [
+      331
+    ],
+    "Implementation": [
+      332,
+      493
+    ],
+    "authentication": [
+      334
+    ],
+    "permissions.—": [
+      337
+    ],
+    "Monitoring,": [
+      338
+    ],
+    "testing,": [
+      339,
+      1075,
+      1133
+    ],
+    "performance": [
+      341,
+      1001
+    ],
+    "optimization.—": [
+      342
+    ],
+    "Ongoing": [
+      343
+    ],
+    "maintenance": [
+      344,
+      1117
+    ],
+    "improvements": [
+      346
+    ],
+    "after": [
+      347,
+      551
+    ],
+    "deployment.": [
+      348,
+      552,
+      1135
+    ],
+    "objective": [
+      350
+    ],
+    "simply": [
+      353,
+      832
+    ],
+    "make": [
+      355
+    ],
+    "generate": [
+      359
+    ],
+    "useful": [
+      360,
+      780
+    ],
+    "responses.": [
+      361,
+      743
+    ],
+    "It": [
+      362,
+      908,
+      1119,
+      1160
+    ],
+    "create": [
+      365
+    ],
+    "consistently": [
+      372
+    ],
+    "within": [
+      373
+    ],
+    "established": [
+      374,
+      583
+    ],
+    "processes.": [
+      376,
+      1159
+    ],
+    "How": [
+      377,
+      1092
+    ],
+    "compare": [
+      379,
+      1103
+    ],
+    "When": [
+      383
+    ],
+    "evaluating": [
+      384
+    ],
+    "companies,": [
+      387
+    ],
+    "factors": [
+      392,
+      929
+    ],
+    "general": [
+      394
+    ],
+    "experience.": [
+      397
+    ],
+    "Technical": [
+      398
+    ],
+    "expertise": [
+      399
+    ],
+    "demonstrate": [
+      403
+    ],
+    "LLM": [
+      407
+    ],
+    "integration,": [
+      408,
+      874,
+      1069
+    ],
+    "backend": [
+      411
+    ],
+    "cloud": [
+      413,
+      875
+    ],
+    "infrastructure,": [
+      414
+    ],
+    "data": [
+      416,
+      477,
+      509
+    ],
+    "processing.": [
+      417,
+      474
+    ],
+    "Experience": [
+      418
+    ],
+    "retrieval-augmented": [
+      420
+    ],
+    "generation,": [
+      421
+    ],
+    "structured": [
+      422,
+      814
+    ],
+    "outputs,": [
+      423
+    ],
+    "automation": [
+      427,
+      794,
+      802
+    ],
+    "be": [
+      430,
+      496,
+      779,
+      823,
+      991,
+      1010,
+      1178,
+      1187
+    ],
+    "valuable": [
+      431
+    ],
+    "projects.": [
+      435,
+      569
+    ],
+    "Relevant": [
+      436
+    ],
+    "experience": [
+      438,
+      903
+    ],
+    "examine": [
+      441
+    ],
+    "whether": [
+      442
+    ],
+    "has": [
+      446
+    ],
+    "worked": [
+      447
+    ],
+    "similar": [
+      449
+    ],
+    "or": [
+      452,
+      489,
+      812
+    ],
+    "environments.": [
+      454
+    ],
+    "A": [
+      455,
+      539,
+      642
+    ],
+    "approach": [
+      463
+    ],
+    "differently": [
+      466
+    ],
+    "one": [
+      468,
+      519,
+      848
+    ],
+    "specializing": [
+      469
+    ],
+    "automated": [
+      471
+    ],
+    "financial": [
+      472
+    ],
+    "Security": [
+      475
+    ],
+    "confidential": [
+      484
+    ],
+    "information,": [
+      486,
+      505,
+      636,
+      739,
+      807
+    ],
+    "records,": [
+      488
+    ],
+    "proprietary": [
+      490
+    ],
+    "documents.": [
+      492,
+      723
+    ],
+    "able": [
+      497,
+      1011
+    ],
+    "explain": [
+      499,
+      1013
+    ],
+    "they": [
+      501,
+      620
+    ],
+    "handle": [
+      502
+    ],
+    "permissions,": [
+      503,
+      1166
+    ],
+    "sensitive": [
+      504,
+      754
+    ],
+    "control,": [
+      507
+    ],
+    "protection.": [
+      510
+    ],
+    "Long-term": [
+      511
+    ],
+    "Launching": [
+      513
+    ],
+    "application": [
+      516,
+      1071
+    ],
+    "only": [
+      518,
+      617
+    ],
+    "stage": [
+      520,
+      1027
+    ],
+    "process.": [
+      524
+    ],
+    "handles": [
+      531,
+      634
+    ],
+    "updates,": [
+      532
+    ],
+    "monitoring,": [
+      534,
+      648,
+      1002,
+      1167
+    ],
+    "troubleshooting,": [
+      535
+    ],
+    "future": [
+      537
+    ],
+    "improvements.": [
+      538
+    ],
+    "reliable": [
+      540
+    ],
+    "offer": [
+      543
+    ],
+    "clear": [
+      545,
+      961,
+      1230
+    ],
+    "plan": [
+      546
+    ],
+    "maintaining": [
+      548
+    ],
+    "solution": [
+      550,
+      644
+    ],
+    "Enterprise": [
+      557,
+      1143
+    ],
+    "introduces": [
+      560
+    ],
+    "challenges": [
+      561
+    ],
+    "appear": [
+      565
+    ],
+    "smaller": [
+      567
+    ],
+    "experimental": [
+      568
+    ],
+    "Large": [
+      570
+    ],
+    "often": [
+      572
+    ],
+    "multiple": [
+      574
+    ],
+    "maintain": [
+      577
+    ],
+    "permission": [
+      579
+    ],
+    "structures,": [
+      580
+    ],
+    "follow": [
+      582
+    ],
+    "security": [
+      585,
+      988,
+      1073,
+      1112,
+      1168,
+      1218
+    ],
+    "policies.": [
+      586
+    ],
+    "Connecting": [
+      587
+    ],
+    "environments": [
+      592
+    ],
+    "requires": [
+      593,
+      1228
+    ],
+    "carefully": [
+      595
+    ],
+    "designed": [
+      596
+    ],
+    "architecture.": [
+      597
+    ],
+    "For": [
+      598,
+      969
+    ],
+    "example,": [
+      599,
+      970
+    ],
+    "assistant": [
+      603
+    ],
+    "retrieve": [
+      607,
+      737
+    ],
+    "systems": [
+      612,
+      803,
+      1058
+    ],
+    "ensuring": [
+      614
+    ],
+    "are": [
+      621
+    ],
+    "authorized": [
+      622
+    ],
+    "view.": [
+      624
+    ],
+    "incomplete": [
+      635
+    ],
+    "unexpected": [
+      637
+    ],
+    "responses,": [
+      638
+    ],
+    "failures.": [
+      641
+    ],
+    "production-ready": [
+      643
+    ],
+    "appropriate": [
+      647,
+      748,
+      1196
+    ],
+    "error": [
+      649
+    ],
+    "handling,": [
+      650
+    ],
+    "human": [
+      652
+    ],
+    "oversight": [
+      653
+    ],
+    "where": [
+      654
+    ],
+    "necessary.": [
+      655
+    ],
+    "These": [
+      656,
+      776
+    ],
+    "measures": [
+      657
+    ],
+    "reduce": [
+      660,
+      713,
+      1033
+    ],
+    "risks": [
+      662
+    ],
+    "making": [
+      664
+    ],
+    "functionality": [
+      666,
+      1150
+    ],
+    "dependable.": [
+      668
+    ],
+    "Common": [
+      669
+    ],
+    "cases": [
+      672
+    ],
+    "potential": [
+      676,
+      978
+    ],
+    "depend": [
+      680,
+      1082,
+      1206
+    ],
+    "industry,": [
+      684
+    ],
+    "requirements.": [
+      689,
+      1219
+    ],
+    "Internal": [
+      690
+    ],
+    "Businesses": [
+      693
+    ],
+    "develop": [
+      695
+    ],
+    "find": [
+      701
+    ],
+    "company": [
+      704,
+      1095
+    ],
+    "documentation,": [
+      705
+    ],
+    "policies,": [
+      707
+    ],
+    "bases.": [
+      710
+    ],
+    "time": [
+      715
+    ],
+    "spent": [
+      716
+    ],
+    "manually": [
+      717
+    ],
+    "searching": [
+      718,
+      854
+    ],
+    "through": [
+      719,
+      1195
+    ],
+    "large": [
+      720,
+      762
+    ],
+    "collections": [
+      721
+    ],
+    "Customer": [
+      724
+    ],
+    "assistance": [
+      726
+    ],
+    "service": [
+      731
+    ],
+    "by": [
+      733
+    ],
+    "helping": [
+      734
+    ],
+    "summarize": [
+      735
+    ],
+    "conversations,": [
+      736
+    ],
+    "relevant": [
+      738,
+      1109
+    ],
+    "prepare": [
+      741,
+      813,
+      959
+    ],
+    "suggested": [
+      742
+    ],
+    "review": [
+      749,
+      1123
+    ],
+    "safeguards": [
+      752
+    ],
+    "information.": [
+      756
+    ],
+    "Document": [
+      757
+    ],
+    "processing": [
+      758
+    ],
+    "working": [
+      760,
+      904
+    ],
+    "volumes": [
+      763
+    ],
+    "text": [
+      765
+    ],
+    "explore": [
+      767
+    ],
+    "AI-assisted": [
+      768
+    ],
+    "classification,": [
+      770
+    ],
+    "extraction,": [
+      772
+    ],
+    "summarization,": [
+      773
+    ],
+    "analysis.": [
+      775
+    ],
+    "workflows": [
+      777
+    ],
+    "industries": [
+      782
+    ],
+    "such": [
+      783
+    ],
+    "as": [
+      784
+    ],
+    "finance,": [
+      785
+    ],
+    "legal": [
+      786
+    ],
+    "services,": [
+      787
+    ],
+    "logistics,": [
+      788
+    ],
+    "professional": [
+      790
+    ],
+    "consulting.": [
+      791
+    ],
+    "Business": [
+      792
+    ],
+    "become": [
+      798
+    ],
+    "part": [
+      799
+    ],
+    "broader": [
+      801
+    ],
+    "incoming": [
+      806
+    ],
+    "assist": [
+      808
+    ],
+    "routine": [
+      810
+    ],
+    "decisions,": [
+      811
+    ],
+    "outputs": [
+      815
+    ],
+    "other": [
+      817,
+      1173
+    ],
+    "Each": [
+      819
+    ],
+    "case": [
+      821
+    ],
+    "evaluated": [
+      824
+    ],
+    "against": [
+      825
+    ],
+    "measurable": [
+      826
+    ],
+    "objectives": [
+      828
+    ],
+    "rather": [
+      829
+    ],
+    "implemented": [
+      831
+    ],
+    "because": [
+      833
+    ],
+    "available.": [
+      837
+    ],
+    "Choosing": [
+      838,
+      1222
+    ],
+    "Eastern": [
+      843,
+      845
+    ],
+    "Europe": [
+      844,
+      846
+    ],
+    "region": [
+      849,
+      864
+    ],
+    "when": [
+      853
+    ],
+    "external": [
+      856
+    ],
+    "teams.": [
+      862
+    ],
+    "includes": [
+      865
+    ],
+    "offering": [
+      868
+    ],
+    "engineering,": [
+      876
+    ],
+    "AI-related": [
+      878
+    ],
+    "services.": [
+      879
+    ],
+    "location": [
+      881
+    ],
+    "alone": [
+      882
+    ],
+    "choice": [
+      887
+    ],
+    "provider.": [
+      889
+    ],
+    "team's": [
+      894
+    ],
+    "qualifications,": [
+      896
+    ],
+    "communication": [
+      897,
+      1024
+    ],
+    "practices,": [
+      898,
+      1113
+    ],
+    "approach,": [
+      901
+    ],
+    "international": [
+      906
+    ],
+    "clients.": [
+      907
+    ],
+    "discuss": [
+      913,
+      996,
+      1127
+    ],
+    "delivery": [
+      914
+    ],
+    "expectations,": [
+      915
+    ],
+    "collaboration": [
+      916,
+      942
+    ],
+    "tools,": [
+      917
+    ],
+    "documentation": [
+      918
+    ],
+    "standards,": [
+      919
+    ],
+    "availability": [
+      922
+    ],
+    "ongoing": [
+      924,
+      1077
+    ],
+    "support.": [
+      926,
+      1078
+    ],
+    "Comparing": [
+      927
+    ],
+    "helps": [
+      930
+    ],
+    "providers": [
+      933,
+      1104,
+      1244
+    ],
+    "align": [
+      935
+    ],
+    "their": [
+      937,
+      1055,
+      1247
+    ],
+    "preferred": [
+      941
+    ],
+    "model.": [
+      943
+    ],
+    "Questions": [
+      944
+    ],
+    "ask": [
+      946,
+      973
+    ],
+    "starting": [
+      948
+    ],
+    "Before": [
+      952
+    ],
+    "partner,": [
+      956
+    ],
+    "set": [
+      962
+    ],
+    "questions": [
+      964
+    ],
+    "about": [
+      965
+    ],
+    "planned": [
+      967
+    ],
+    "implementation.": [
+      968
+    ],
+    "cases,": [
+      981
+    ],
+    "recommends,": [
+      985
+    ],
+    "controls": [
+      989
+    ],
+    "included.": [
+      992
+    ],
+    "They": [
+      993
+    ],
+    "milestones,": [
+      998
+    ],
+    "testing": [
+      999
+    ],
+    "procedures,": [
+      1000
+    ],
+    "post-launch": [
+      1004
+    ],
+    "responsibilities.": [
+      1005
+    ],
+    "both": [
+      1014
+    ],
+    "benefits": [
+      1016
+    ],
+    "limitations": [
+      1018
+    ],
+    "proposed": [
+      1021
+    ],
+    "solution.": [
+      1022
+    ],
+    "Clear": [
+      1023
+    ],
+    "this": [
+      1026
+    ],
+    "prevent": [
+      1030
+    ],
+    "misunderstandings": [
+      1031
+    ],
+    "unnecessary": [
+      1037
+    ],
+    "costs.": [
+      1039
+    ],
+    "FAQ": [
+      1040
+    ],
+    "What": [
+      1041,
+      1136
+    ],
+    "do": [
+      1042
+    ],
+    "do?": [
+      1046
+    ],
+    "integrate": [
+      1052
+    ],
+    "workflows.": [
+      1061
+    ],
+    "Their": [
+      1062
+    ],
+    "responsibilities": [
+      1063
+    ],
+    "configuration,": [
+      1074
+    ],
+    "complexity": [
+      1088,
+      1205
+    ],
+    "project.": [
+      1091
+    ],
+    "choose": [
+      1096
+    ],
+    "between": [
+      1097
+    ],
+    "companies?": [
+      1100
+    ],
+    "based": [
+      1105,
+      1245
+    ],
+    "expertise,": [
+      1108
+    ],
+    "experience,": [
+      1111
+    ],
+    "communication,": [
+      1114
+    ],
+    "long-term": [
+      1116,
+      1238
+    ],
+    "capabilities.": [
+      1118
+    ],
+    "helpful": [
+      1121
+    ],
+    "previous": [
+      1124
+    ],
+    "projects": [
+      1125
+    ],
+    "each": [
+      1129
+    ],
+    "approaches": [
+      1131
+    ],
+    "involved": [
+      1138
+    ],
+    "integration?": [
+      1142
+    ],
+    "typically": [
+      1146
+    ],
+    "require": [
+      1163
+    ],
+    "authentication,": [
+      1164
+    ],
+    "role-based": [
+      1165
+    ],
+    "controls,": [
+      1169
+    ],
+    "Can": [
+      1176
+    ],
+    "integrated": [
+      1179,
+      1188
+    ],
+    "software?": [
+      1183
+    ],
+    "Yes,": [
+      1184
+    ],
+    "many": [
+      1190
+    ],
+    "types": [
+      1191
+    ],
+    "APIs,": [
+      1197
+    ],
+    "middleware,": [
+      1198
+    ],
+    "development.": [
+      1201
+    ],
+    "feasibility": [
+      1203
+    ],
+    "interfaces,": [
+      1216
+    ],
+    "Final": [
+      1220
+    ],
+    "thoughts": [
+      1221
+    ],
+    "understanding": [
+      1231
+    ],
+    "goals,": [
+      1234
+    ],
+    "ability": [
+      1248
+    ],
+    "secur": [
+      1251
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-10T1240Z",
+    "discovered_on": "2026-12-10",
+    "source": "openalex",
+    "facet": "F4",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22information+overload%22+OR+%22techno-overload%22+OR+%22techno-invasion%22+OR+%22virtual+meetings%22+OR+videoconferencing+OR+%22digital+interruptions%22+OR+%22constant+connectivity%22+OR+%22digital+fatigue%22+OR+%22collaboration+tools%22+OR+Informations%C3%BCberflutung+OR+%22virtuelle+Meetings%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-12%2Cto_publication_date%3A2026-12-10%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "not_met",
+      "facet": "unclear",
+      "impact": "not_met",
+      "digital_lever": "not_met"
+    },
+    "exclusion_signals": [],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

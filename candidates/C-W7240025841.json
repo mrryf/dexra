@@ -1,0 +1,1005 @@
+{
+  "id": "C-W7240025841",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7240025841",
+  "title": "Digital obesity and the sustainability paradox: a socio-technical framework for understanding hyperconnectivity and information overload",
+  "authors": [
+    "Rana Özyurt Kaptanoğlu"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-11-27",
+  "type": "article",
+  "language": "en",
+  "doi": "10.1108/jices-06-2026-0309",
+  "url": "https://doi.org/10.1108/jices-06-2026-0309",
+  "found_on": "Journal of Information Communication and Ethics in Society",
+  "abstract_inverted_index": {
+    "Purpose": [
+      0
+    ],
+    "This": [
+      1
+    ],
+    "study": [
+      2,
+      157,
+      399
+    ],
+    "aims": [
+      3
+    ],
+    "to": [
+      4,
+      19,
+      49,
+      79,
+      160,
+      176,
+      201,
+      316,
+      334,
+      348,
+      386,
+      425
+    ],
+    "examine": [
+      5
+    ],
+    "the": [
+      6,
+      10,
+      34,
+      75,
+      80,
+      123,
+      130,
+      177,
+      195,
+      217,
+      239,
+      269,
+      275,
+      286,
+      305,
+      331,
+      361,
+      365,
+      426
+    ],
+    "fragmented": [
+      7,
+      419
+    ],
+    "literature": [
+      8
+    ],
+    "on": [
+      9
+    ],
+    "cognitive,": [
+      11
+    ],
+    "behavioural": [
+      12
+    ],
+    "and": [
+      13,
+      18,
+      30,
+      33,
+      44,
+      56,
+      66,
+      74,
+      98,
+      110,
+      113,
+      117,
+      135,
+      142,
+      150,
+      162,
+      173,
+      188,
+      223,
+      230,
+      233,
+      257,
+      265,
+      278,
+      282,
+      298,
+      310,
+      341,
+      391,
+      422
+    ],
+    "environmental": [
+      14,
+      100,
+      362
+    ],
+    "consequences": [
+      15
+    ],
+    "of": [
+      16,
+      54,
+      120,
+      166,
+      171,
+      180,
+      307,
+      364,
+      381,
+      429
+    ],
+    "digitalisation": [
+      17,
+      114,
+      390
+    ],
+    "develop": [
+      20,
+      234
+    ],
+    "a": [
+      21,
+      70,
+      88,
+      139,
+      181,
+      379,
+      410,
+      433
+    ],
+    "socio-technical": [
+      22,
+      406
+    ],
+    "framework": [
+      23,
+      128
+    ],
+    "that": [
+      24,
+      367,
+      374,
+      417
+    ],
+    "integrates": [
+      25
+    ],
+    "digital": [
+      26,
+      106,
+      133,
+      199,
+      246,
+      262,
+      296,
+      317,
+      349,
+      356,
+      375,
+      382,
+      401,
+      434
+    ],
+    "obesity": [
+      27,
+      103,
+      134,
+      200,
+      402
+    ],
+    "(physical,": [
+      28
+    ],
+    "cognitive": [
+      29,
+      65,
+      109,
+      187
+    ],
+    "sociotechnical": [
+      31,
+      67,
+      111,
+      189
+    ],
+    "levels)": [
+      32
+    ],
+    "sustainability": [
+      35,
+      376
+    ],
+    "paradox.": [
+      36
+    ],
+    "Design/methodology/approach": [
+      37
+    ],
+    "A": [
+      38
+    ],
+    "hybrid": [
+      39
+    ],
+    "approach": [
+      40
+    ],
+    "combining": [
+      41
+    ],
+    "bibliometric": [
+      42,
+      161
+    ],
+    "analysis": [
+      43,
+      76
+    ],
+    "topic": [
+      45,
+      163
+    ],
+    "modelling": [
+      46,
+      164
+    ],
+    "was": [
+      47,
+      61,
+      77
+    ],
+    "applied": [
+      48
+    ],
+    "publications": [
+      50,
+      167
+    ],
+    "retrieved": [
+      51
+    ],
+    "from": [
+      52,
+      389
+    ],
+    "Web": [
+      53,
+      170
+    ],
+    "Science": [
+      55,
+      172
+    ],
+    "Scopus.": [
+      57
+    ],
+    "The": [
+      58,
+      126,
+      156,
+      191,
+      398
+    ],
+    "data": [
+      59,
+      182
+    ],
+    "set": [
+      60,
+      183
+    ],
+    "classified": [
+      62
+    ],
+    "into": [
+      63,
+      185
+    ],
+    "physical,": [
+      64,
+      186
+    ],
+    "levels": [
+      68
+    ],
+    "through": [
+      69,
+      432
+    ],
+    "content": [
+      71
+    ],
+    "screening": [
+      72
+    ],
+    "process": [
+      73
+    ],
+    "limited": [
+      78,
+      159
+    ],
+    "cognitive-sociotechnical": [
+      81,
+      178
+    ],
+    "subset.": [
+      82
+    ],
+    "Findings": [
+      83
+    ],
+    "Digital": [
+      84,
+      102,
+      321
+    ],
+    "life": [
+      85
+    ],
+    "has": [
+      86,
+      208
+    ],
+    "become": [
+      87
+    ],
+    "multidimensional": [
+      89,
+      235
+    ],
+    "phenomenon": [
+      90
+    ],
+    "characterised": [
+      91
+    ],
+    "by": [
+      92,
+      414
+    ],
+    "information": [
+      93,
+      254
+    ],
+    "overload,": [
+      94,
+      255
+    ],
+    "technostress,": [
+      95
+    ],
+    "AI-driven": [
+      96,
+      258
+    ],
+    "overconsumption": [
+      97
+    ],
+    "invisible": [
+      99
+    ],
+    "burdens.": [
+      101
+    ],
+    "emerges": [
+      104
+    ],
+    "when": [
+      105
+    ],
+    "inputs": [
+      107
+    ],
+    "exceed": [
+      108
+    ],
+    "capacities,": [
+      112
+    ],
+    "produces": [
+      115,
+      368
+    ],
+    "efficiency": [
+      116
+    ],
+    "new": [
+      118
+    ],
+    "forms": [
+      119
+    ],
+    "unsustainability": [
+      121
+    ],
+    "at": [
+      122,
+      268,
+      274,
+      285
+    ],
+    "same": [
+      124
+    ],
+    "time.": [
+      125
+    ],
+    "proposed": [
+      127,
+      192,
+      218
+    ],
+    "treats": [
+      129
+    ],
+    "relationship": [
+      131
+    ],
+    "between": [
+      132
+    ],
+    "labour": [
+      136,
+      202
+    ],
+    "productivity": [
+      137
+    ],
+    "as": [
+      138,
+      292,
+      403
+    ],
+    "mediated": [
+      140,
+      196
+    ],
+    "pathway": [
+      141,
+      197
+    ],
+    "proposes": [
+      143
+    ],
+    "concrete": [
+      144,
+      250
+    ],
+    "governance": [
+      145,
+      251,
+      281
+    ],
+    "mechanisms,": [
+      146
+    ],
+    "including": [
+      147,
+      194
+    ],
+    "algorithmic": [
+      148,
+      272,
+      335
+    ],
+    "accountability": [
+      149,
+      273
+    ],
+    "AI": [
+      151,
+      280
+    ],
+    "impact": [
+      152,
+      283
+    ],
+    "assessments.": [
+      153
+    ],
+    "Research": [
+      154
+    ],
+    "limitations/implications": [
+      155
+    ],
+    "is": [
+      158,
+      204,
+      377
+    ],
+    "analyses": [
+      165
+    ],
+    "indexed": [
+      168
+    ],
+    "in": [
+      169
+    ],
+    "Scopus,": [
+      174
+    ],
+    "restricted": [
+      175
+    ],
+    "subset": [
+      179
+    ],
+    "screened": [
+      184
+    ],
+    "categories.": [
+      190
+    ],
+    "framework,": [
+      193,
+      412
+    ],
+    "linking": [
+      198
+    ],
+    "productivity,": [
+      203
+    ],
+    "theoretically": [
+      205
+    ],
+    "grounded": [
+      206
+    ],
+    "but": [
+      207
+    ],
+    "not": [
+      209
+    ],
+    "been": [
+      210
+    ],
+    "tested": [
+      211
+    ],
+    "empirically.": [
+      212
+    ],
+    "Future": [
+      213
+    ],
+    "research": [
+      214,
+      420
+    ],
+    "should": [
+      215,
+      244
+    ],
+    "validate": [
+      216
+    ],
+    "causal": [
+      219
+    ],
+    "chain,": [
+      220
+    ],
+    "feedback": [
+      221
+    ],
+    "loops": [
+      222
+    ],
+    "multilevel": [
+      224,
+      411
+    ],
+    "dynamics": [
+      225
+    ],
+    "across": [
+      226
+    ],
+    "different": [
+      227
+    ],
+    "samples,": [
+      228
+    ],
+    "sectors": [
+      229
+    ],
+    "user": [
+      231
+    ],
+    "groups": [
+      232
+    ],
+    "measurement": [
+      236
+    ],
+    "tools": [
+      237
+    ],
+    "for": [
+      238
+    ],
+    "concept.": [
+      240,
+      407
+    ],
+    "Practical": [
+      241
+    ],
+    "implications": [
+      242,
+      320
+    ],
+    "Organisations": [
+      243
+    ],
+    "complement": [
+      245
+    ],
+    "transformation": [
+      247
+    ],
+    "initiatives": [
+      248
+    ],
+    "with": [
+      249,
+      343
+    ],
+    "mechanisms": [
+      252
+    ],
+    "addressing": [
+      253
+    ],
+    "technostress": [
+      256
+    ],
+    "overconsumption.": [
+      259
+    ],
+    "These": [
+      260,
+      370
+    ],
+    "include": [
+      261
+    ],
+    "wellbeing": [
+      263
+    ],
+    "policies": [
+      264
+    ],
+    "right-to-disconnect": [
+      266
+    ],
+    "practices": [
+      267
+    ],
+    "individual": [
+      270
+    ],
+    "level,": [
+      271
+    ],
+    "organisational": [
+      276
+    ],
+    "level": [
+      277
+    ],
+    "human-centred": [
+      279
+    ],
+    "assessments": [
+      284
+    ],
+    "policy": [
+      287
+    ],
+    "level.": [
+      288
+    ],
+    "Monitoring": [
+      289
+    ],
+    "indicators": [
+      290
+    ],
+    "such": [
+      291
+    ],
+    "notification": [
+      293
+    ],
+    "intensity,": [
+      294
+    ],
+    "out-of-hours": [
+      295
+    ],
+    "access": [
+      297
+    ],
+    "infrastructure": [
+      299,
+      366
+    ],
+    "energy": [
+      300
+    ],
+    "intensity": [
+      301
+    ],
+    "can": [
+      302
+    ],
+    "help": [
+      303
+    ],
+    "track": [
+      304
+    ],
+    "effectiveness": [
+      306
+    ],
+    "these": [
+      308
+    ],
+    "measures": [
+      309
+    ],
+    "guide": [
+      311
+    ],
+    "more": [
+      312
+    ],
+    "critical,": [
+      313
+    ],
+    "digital-sufficiency-oriented": [
+      314
+    ],
+    "approaches": [
+      315
+    ],
+    "transformation.": [
+      318
+    ],
+    "Social": [
+      319
+    ],
+    "obesity’s": [
+      322
+    ],
+    "societal": [
+      323,
+      430
+    ],
+    "effects": [
+      324
+    ],
+    "are": [
+      325,
+      345
+    ],
+    "unevenly": [
+      326
+    ],
+    "distributed.": [
+      327
+    ],
+    "Platform-based": [
+      328
+    ],
+    "workers": [
+      329
+    ],
+    "face": [
+      330
+    ],
+    "heaviest": [
+      332
+    ],
+    "exposure": [
+      333
+    ],
+    "insecurity,": [
+      336
+    ],
+    "while": [
+      337,
+      358
+    ],
+    "children,": [
+      338
+    ],
+    "older": [
+      339
+    ],
+    "adults": [
+      340
+    ],
+    "users": [
+      342
+    ],
+    "disabilities": [
+      344
+    ],
+    "disproportionately": [
+      346
+    ],
+    "vulnerable": [
+      347
+    ],
+    "overload.": [
+      350
+    ],
+    "Digitally": [
+      351
+    ],
+    "excluded": [
+      352
+    ],
+    "communities": [
+      353
+    ],
+    "remain": [
+      354
+    ],
+    "outside": [
+      355
+    ],
+    "overload": [
+      357
+    ],
+    "still": [
+      359
+    ],
+    "bearing": [
+      360
+    ],
+    "costs": [
+      363
+    ],
+    "it.": [
+      369
+    ],
+    "differentiated": [
+      371
+    ],
+    "impacts": [
+      372,
+      431
+    ],
+    "show": [
+      373
+    ],
+    "also": [
+      378
+    ],
+    "matter": [
+      380
+    ],
+    "justice,": [
+      383
+    ],
+    "requiring": [
+      384
+    ],
+    "attention": [
+      385,
+      424
+    ],
+    "who": [
+      387,
+      392
+    ],
+    "benefits": [
+      388
+    ],
+    "bears": [
+      393
+    ],
+    "its": [
+      394
+    ],
+    "hidden": [
+      395
+    ],
+    "costs.": [
+      396
+    ],
+    "Originality/value": [
+      397
+    ],
+    "reconceptualises": [
+      400
+    ],
+    "an": [
+      404
+    ],
+    "integrative": [
+      405
+    ],
+    "It": [
+      408
+    ],
+    "offers": [
+      409
+    ],
+    "supported": [
+      413
+    ],
+    "methodological": [
+      415
+    ],
+    "transparency,": [
+      416
+    ],
+    "connects": [
+      418
+    ],
+    "streams": [
+      421
+    ],
+    "draws": [
+      423
+    ],
+    "unequal": [
+      427
+    ],
+    "distribution": [
+      428
+    ],
+    "justice": [
+      435
+    ],
+    "lens.": [
+      436
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-10T1240Z",
+    "discovered_on": "2026-12-10",
+    "source": "openalex",
+    "facet": "F4",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22information+overload%22+OR+%22techno-overload%22+OR+%22techno-invasion%22+OR+%22virtual+meetings%22+OR+videoconferencing+OR+%22digital+interruptions%22+OR+%22constant+connectivity%22+OR+%22digital+fatigue%22+OR+%22collaboration+tools%22+OR+Informations%C3%BCberflutung+OR+%22virtuelle+Meetings%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-12%2Cto_publication_date%3A2026-12-10%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "unclear",
+      "facet": "unclear",
+      "impact": "met",
+      "digital_lever": "met"
+    },
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Consider inclusion",
+    "reason": "This is a bibliometric and topic-modelling review that builds a theoretical framework. It links information overload and technostress, which the abstract calls \"digital obesity\", to labour productivity and to environmental costs. Impact (technostress, productivity) and digital lever (information flow, notifications, AI tools) are met. The work context stays open, because the frame is digital life in general and covers children, older adults and excluded communities. Employees appear only through the productivity pathway, platform workers and the organisational recommendations. The facet is also only partly F4, since the sustainability and digital-justice angle is broad and the part on private-life overload is not core. The framework is untested, and the reviewer should check whether the work-related content is substantial enough to count."
+  },
+  "decision": {
+    "status": "Approved",
+    "decided_by": "mrryf",
+    "decided_on": "2026-12-10",
+    "note": "Approved in the checklist of pull request #12."
+  }
+}

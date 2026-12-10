@@ -1,0 +1,566 @@
+{
+  "id": "C-W7241955997",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7241955997",
+  "title": "The relationship between employees’ perceptions of artificial intelligence use in human resource management and turnover intention: the mediating role of technostress",
+  "authors": [
+    "LUTFIYE HAKTANIR",
+    "Dilaver Tengilimoğlu"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-11-30",
+  "type": "article",
+  "language": "en",
+  "doi": "10.18282/hrms6592",
+  "url": "https://doi.org/10.18282/hrms6592",
+  "found_on": "Human Resources Management and Services",
+  "abstract_inverted_index": {
+    "This": [
+      0
+    ],
+    "study": [
+      1,
+      220,
+      244
+    ],
+    "aims": [
+      2
+    ],
+    "to": [
+      3,
+      78,
+      87,
+      128,
+      159,
+      169,
+      173,
+      188,
+      246,
+      258
+    ],
+    "examine": [
+      4
+    ],
+    "the": [
+      5,
+      11,
+      42,
+      92,
+      109,
+      118,
+      138,
+      151,
+      174,
+      191,
+      213,
+      219,
+      223,
+      243
+    ],
+    "mediating": [
+      6
+    ],
+    "role": [
+      7
+    ],
+    "of": [
+      8,
+      16,
+      37,
+      70,
+      97,
+      111,
+      113,
+      153,
+      196,
+      251
+    ],
+    "technostress": [
+      9,
+      81,
+      185,
+      210,
+      238
+    ],
+    "in": [
+      10,
+      21,
+      41,
+      49,
+      73,
+      100,
+      116,
+      199
+    ],
+    "relationship": [
+      12,
+      94,
+      179,
+      192
+    ],
+    "between": [
+      13,
+      95,
+      193,
+      225
+    ],
+    "employees’": [
+      14,
+      68,
+      194
+    ],
+    "perceptions": [
+      15,
+      69,
+      96,
+      112,
+      195
+    ],
+    "artificial": [
+      17
+    ],
+    "intelligence": [
+      18
+    ],
+    "(AI)": [
+      19
+    ],
+    "use": [
+      20,
+      72,
+      99,
+      115,
+      198
+    ],
+    "human": [
+      22
+    ],
+    "resource": [
+      23
+    ],
+    "management": [
+      24
+    ],
+    "(HRM)": [
+      25
+    ],
+    "and": [
+      26,
+      44,
+      84,
+      102,
+      120,
+      125,
+      140,
+      143,
+      146,
+      166,
+      201,
+      209,
+      216,
+      229,
+      237
+    ],
+    "turnover": [
+      27,
+      88,
+      103,
+      129,
+      160,
+      170,
+      202
+    ],
+    "intention.": [
+      28,
+      89,
+      203
+    ],
+    "The": [
+      29,
+      51,
+      64
+    ],
+    "data": [
+      30
+    ],
+    "were": [
+      31,
+      75,
+      135
+    ],
+    "collected": [
+      32
+    ],
+    "through": [
+      33
+    ],
+    "an": [
+      34
+    ],
+    "online": [
+      35
+    ],
+    "survey": [
+      36
+    ],
+    "387": [
+      38
+    ],
+    "participants": [
+      39
+    ],
+    "working": [
+      40
+    ],
+    "information": [
+      43
+    ],
+    "communication": [
+      45
+    ],
+    "technology": [
+      46
+    ],
+    "(ICT)": [
+      47
+    ],
+    "sector": [
+      48
+    ],
+    "Türkiye.": [
+      50
+    ],
+    "research": [
+      52
+    ],
+    "model": [
+      53
+    ],
+    "was": [
+      54,
+      82,
+      105,
+      123,
+      156,
+      164,
+      180,
+      186
+    ],
+    "tested": [
+      55
+    ],
+    "using": [
+      56
+    ],
+    "partial": [
+      57
+    ],
+    "least": [
+      58
+    ],
+    "squares": [
+      59
+    ],
+    "structural": [
+      60
+    ],
+    "equation": [
+      61
+    ],
+    "modeling": [
+      62
+    ],
+    "(PLS-SEM).": [
+      63
+    ],
+    "findings": [
+      65
+    ],
+    "revealed": [
+      66
+    ],
+    "that": [
+      67,
+      222
+    ],
+    "AI": [
+      71,
+      98,
+      114,
+      197
+    ],
+    "HRM": [
+      74,
+      101,
+      200,
+      207,
+      227,
+      235,
+      254
+    ],
+    "negatively": [
+      76,
+      124,
+      165
+    ],
+    "related": [
+      77,
+      86,
+      127,
+      158,
+      168,
+      257
+    ],
+    "technostress,": [
+      79,
+      154
+    ],
+    "whereas": [
+      80,
+      131,
+      162
+    ],
+    "positively": [
+      83,
+      157
+    ],
+    "significantly": [
+      85,
+      126,
+      167
+    ],
+    "In": [
+      90,
+      240
+    ],
+    "contrast,": [
+      91
+    ],
+    "direct": [
+      93
+    ],
+    "intention": [
+      104
+    ],
+    "not": [
+      106
+    ],
+    "significant.": [
+      107
+    ],
+    "Considering": [
+      108
+    ],
+    "dimensions": [
+      110,
+      152
+    ],
+    "HRM,": [
+      117
+    ],
+    "recruitment": [
+      119
+    ],
+    "selection": [
+      121
+    ],
+    "dimension": [
+      122,
+      217
+    ],
+    "intention,": [
+      130,
+      161,
+      171
+    ],
+    "no": [
+      132,
+      177
+    ],
+    "significant": [
+      133,
+      178
+    ],
+    "relationships": [
+      134,
+      224
+    ],
+    "found": [
+      136,
+      181,
+      187
+    ],
+    "for": [
+      137,
+      182
+    ],
+    "training": [
+      139
+    ],
+    "development,": [
+      141
+    ],
+    "compensation": [
+      142
+    ],
+    "career": [
+      144
+    ],
+    "management,": [
+      145
+    ],
+    "performance": [
+      147
+    ],
+    "appraisal": [
+      148
+    ],
+    "dimensions.": [
+      149,
+      239
+    ],
+    "Among": [
+      150
+    ],
+    "techno-complexity": [
+      155
+    ],
+    "techno-uncertainty": [
+      163
+    ],
+    "contrary": [
+      172
+    ],
+    "hypothesized": [
+      175
+    ],
+    "direction;": [
+      176
+    ],
+    "techno-overload.": [
+      183
+    ],
+    "Furthermore,": [
+      184
+    ],
+    "fully": [
+      189
+    ],
+    "mediate": [
+      190
+    ],
+    "By": [
+      204
+    ],
+    "examining": [
+      205
+    ],
+    "AI-enabled": [
+      206,
+      226,
+      253
+    ],
+    "practices": [
+      208,
+      228,
+      255
+    ],
+    "at": [
+      211
+    ],
+    "both": [
+      212
+    ],
+    "overall": [
+      214
+    ],
+    "construct": [
+      215
+    ],
+    "levels,": [
+      218
+    ],
+    "shows": [
+      221
+    ],
+    "employee": [
+      230,
+      259
+    ],
+    "outcomes": [
+      231
+    ],
+    "may": [
+      232
+    ],
+    "vary": [
+      233
+    ],
+    "across": [
+      234
+    ],
+    "functions": [
+      236
+    ],
+    "this": [
+      241
+    ],
+    "respect,": [
+      242
+    ],
+    "contributes": [
+      245
+    ],
+    "a": [
+      247
+    ],
+    "more": [
+      248
+    ],
+    "detailed": [
+      249
+    ],
+    "understanding": [
+      250
+    ],
+    "how": [
+      252
+    ],
+    "are": [
+      256
+    ],
+    "outcomes.": [
+      260
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-10T1240Z",
+    "discovered_on": "2026-12-10",
+    "source": "openalex",
+    "facet": "F4",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22information+overload%22+OR+%22techno-overload%22+OR+%22techno-invasion%22+OR+%22virtual+meetings%22+OR+videoconferencing+OR+%22digital+interruptions%22+OR+%22constant+connectivity%22+OR+%22digital+fatigue%22+OR+%22collaboration+tools%22+OR+Informations%C3%BCberflutung+OR+%22virtuelle+Meetings%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-12%2Cto_publication_date%3A2026-12-10%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "met",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "met"
+    },
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Consider inclusion",
+    "reason": "The study is a survey of 387 ICT-sector employees in Türkiye. It tests whether technostress explains the link between how employees perceive AI use in HR processes and their intention to leave. Work context and impact (technostress, turnover intention) are clearly met, and the technostress dimensions it reports (techno-complexity, techno-overload) fit facets F3 and F4. Two points are open for the reviewer. The first is the digital_lever criterion: the cause is AI-enabled HR practices such as recruitment, appraisal and career management, which is software, but it is also an HR function and not clearly a digitally shapeable feature of everyday work. The second is whether AI-based appraisal sits too close to the people analytics and digital monitoring that the scope excludes for now. The abstract does not say which of these the AI applications are, so I rate this as probably in scope but at the edge."
+  },
+  "decision": {
+    "status": "Rejected",
+    "decided_by": "mrryf",
+    "decided_on": "2026-12-10",
+    "note": "Not approved in the checklist of pull request #12."
+  }
+}

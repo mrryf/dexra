@@ -1,0 +1,901 @@
+{
+  "id": "C-W7223980752",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7223980752",
+  "title": "The Hidden Cost of Decision Fatigue: A Study of Managerial Judgement and Workplace Efficiency",
+  "authors": [
+    "Sharadha Gachinmath"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-11-18",
+  "type": "article",
+  "language": "en",
+  "doi": "10.5281/zenodo.24339799",
+  "url": "https://doi.org/10.5281/zenodo.24339799",
+  "found_on": "Zenodo (CERN European Organization for Nuclear Research)",
+  "abstract_inverted_index": {
+    "Managerial": [
+      0
+    ],
+    "decision-making": [
+      1,
+      45,
+      75
+    ],
+    "is": [
+      2,
+      46,
+      66,
+      113,
+      252
+    ],
+    "central": [
+      3
+    ],
+    "to": [
+      4,
+      27,
+      69,
+      130,
+      149,
+      167,
+      354,
+      362
+    ],
+    "organisational": [
+      5,
+      178,
+      223,
+      260,
+      299
+    ],
+    "effectiveness": [
+      6,
+      314
+    ],
+    "because": [
+      7
+    ],
+    "it": [
+      8
+    ],
+    "influences": [
+      9
+    ],
+    "resource": [
+      10
+    ],
+    "allocation,": [
+      11
+    ],
+    "employee": [
+      12,
+      225
+    ],
+    "supervision,": [
+      13
+    ],
+    "operational": [
+      14
+    ],
+    "planning,": [
+      15
+    ],
+    "conflict": [
+      16
+    ],
+    "resolution,": [
+      17
+    ],
+    "and": [
+      18,
+      39,
+      104,
+      125,
+      152,
+      159,
+      177,
+      202,
+      227,
+      264,
+      295,
+      332,
+      365
+    ],
+    "strategic": [
+      19
+    ],
+    "development.": [
+      20
+    ],
+    "In": [
+      21
+    ],
+    "contemporary": [
+      22
+    ],
+    "workplaces,": [
+      23
+    ],
+    "managers": [
+      24
+    ],
+    "are": [
+      25,
+      303
+    ],
+    "expected": [
+      26
+    ],
+    "make": [
+      28
+    ],
+    "numerous": [
+      29
+    ],
+    "decisions": [
+      30,
+      59,
+      336
+    ],
+    "while": [
+      31
+    ],
+    "handling": [
+      32
+    ],
+    "competing": [
+      33
+    ],
+    "priorities,": [
+      34
+    ],
+    "digital": [
+      35
+    ],
+    "communications,": [
+      36
+    ],
+    "administrative": [
+      37
+    ],
+    "responsibilities,": [
+      38,
+      199
+    ],
+    "rapidly": [
+      40
+    ],
+    "changing": [
+      41
+    ],
+    "business": [
+      42
+    ],
+    "conditions.": [
+      43
+    ],
+    "Although": [
+      44
+    ],
+    "commonly": [
+      47
+    ],
+    "regarded": [
+      48
+    ],
+    "as": [
+      49,
+      193,
+      243,
+      305,
+      311
+    ],
+    "a": [
+      50,
+      71,
+      115,
+      157,
+      274
+    ],
+    "managerial": [
+      51,
+      144,
+      150,
+      218,
+      335
+    ],
+    "competency,": [
+      52
+    ],
+    "the": [
+      53,
+      99,
+      137,
+      215,
+      220,
+      228,
+      244,
+      265,
+      330
+    ],
+    "cumulative": [
+      54
+    ],
+    "demands": [
+      55,
+      186,
+      360
+    ],
+    "associated": [
+      56
+    ],
+    "with": [
+      57,
+      146,
+      189
+    ],
+    "repeated": [
+      58,
+      184
+    ],
+    "may": [
+      60,
+      187,
+      213
+    ],
+    "receive": [
+      61
+    ],
+    "insufficient": [
+      62
+    ],
+    "attention.": [
+      63,
+      109
+    ],
+    "Decision": [
+      64
+    ],
+    "fatigue": [
+      65,
+      112,
+      142
+    ],
+    "generally": [
+      67
+    ],
+    "used": [
+      68
+    ],
+    "describe": [
+      70
+    ],
+    "perceived": [
+      72
+    ],
+    "decline": [
+      73
+    ],
+    "in": [
+      74,
+      122,
+      143
+    ],
+    "quality,": [
+      76,
+      259
+    ],
+    "consistency,": [
+      77
+    ],
+    "or": [
+      78,
+      82,
+      344
+    ],
+    "willingness": [
+      79
+    ],
+    "following": [
+      80
+    ],
+    "prolonged": [
+      81
+    ],
+    "demanding": [
+      83
+    ],
+    "decision": [
+      84,
+      111,
+      123,
+      141,
+      185,
+      237,
+      268,
+      278,
+      342,
+      359
+    ],
+    "activity.": [
+      85
+    ],
+    "Its": [
+      86
+    ],
+    "possible": [
+      87
+    ],
+    "manifestations": [
+      88
+    ],
+    "include": [
+      89
+    ],
+    "postponing": [
+      90
+    ],
+    "difficult": [
+      91
+    ],
+    "choices,": [
+      92
+    ],
+    "relying": [
+      93,
+      339
+    ],
+    "excessively": [
+      94
+    ],
+    "on": [
+      95,
+      163,
+      341
+    ],
+    "familiar": [
+      96
+    ],
+    "alternatives,": [
+      97
+    ],
+    "reducing": [
+      98
+    ],
+    "consideration": [
+      100
+    ],
+    "of": [
+      101,
+      140,
+      217,
+      222,
+      230,
+      246,
+      267,
+      293,
+      298,
+      334,
+      338
+    ],
+    "available": [
+      102
+    ],
+    "options,": [
+      103
+    ],
+    "experiencing": [
+      105
+    ],
+    "increased": [
+      106
+    ],
+    "difficulty": [
+      107
+    ],
+    "maintaining": [
+      108
+    ],
+    "However,": [
+      110
+    ],
+    "not": [
+      114,
+      240
+    ],
+    "universally": [
+      116
+    ],
+    "established": [
+      117,
+      318
+    ],
+    "explanation": [
+      118
+    ],
+    "for": [
+      119,
+      350
+    ],
+    "all": [
+      120
+    ],
+    "changes": [
+      121
+    ],
+    "performance,": [
+      124
+    ],
+    "its": [
+      126
+    ],
+    "mechanisms": [
+      127
+    ],
+    "remain": [
+      128
+    ],
+    "subject": [
+      129
+    ],
+    "scientific": [
+      131
+    ],
+    "debate.": [
+      132
+    ],
+    "The": [
+      133,
+      180,
+      232,
+      270,
+      322
+    ],
+    "present": [
+      134
+    ],
+    "study": [
+      135,
+      271,
+      323
+    ],
+    "examines": [
+      136
+    ],
+    "hidden": [
+      138
+    ],
+    "costs": [
+      139
+    ],
+    "work,": [
+      145
+    ],
+    "particular": [
+      147
+    ],
+    "attention": [
+      148
+    ],
+    "judgement": [
+      151,
+      363
+    ],
+    "workplace": [
+      153,
+      190,
+      366
+    ],
+    "efficiency.": [
+      154
+    ],
+    "It": [
+      155,
+      207,
+      251,
+      346
+    ],
+    "adopts": [
+      156
+    ],
+    "descriptive": [
+      158
+    ],
+    "analytical": [
+      160
+    ],
+    "approach": [
+      161,
+      276
+    ],
+    "based": [
+      162
+    ],
+    "secondary": [
+      164
+    ],
+    "literature": [
+      165
+    ],
+    "relating": [
+      166
+    ],
+    "bounded": [
+      168
+    ],
+    "rationality,": [
+      169
+    ],
+    "cognitive": [
+      170
+    ],
+    "workload,": [
+      171
+    ],
+    "selfregulation,": [
+      172
+    ],
+    "information": [
+      173,
+      258,
+      289
+    ],
+    "overload,": [
+      174
+    ],
+    "task": [
+      175,
+      262
+    ],
+    "switching,": [
+      176
+    ],
+    "decision-making.": [
+      179
+    ],
+    "analysis": [
+      181,
+      234
+    ],
+    "explores": [
+      182
+    ],
+    "how": [
+      183,
+      210,
+      358
+    ],
+    "interact": [
+      188
+    ],
+    "conditions": [
+      191
+    ],
+    "such": [
+      192
+    ],
+    "time": [
+      194
+    ],
+    "pressure,": [
+      195
+    ],
+    "frequent": [
+      196
+    ],
+    "interruptions,": [
+      197
+    ],
+    "unclear": [
+      198
+    ],
+    "excessive": [
+      200
+    ],
+    "reporting,": [
+      201
+    ],
+    "poorly": [
+      203
+    ],
+    "structured": [
+      204,
+      282
+    ],
+    "approval": [
+      205
+    ],
+    "procedures.": [
+      206,
+      300
+    ],
+    "also": [
+      208,
+      253,
+      347
+    ],
+    "considers": [
+      209
+    ],
+    "decision-related": [
+      211
+    ],
+    "difficulties": [
+      212
+    ],
+    "influence": [
+      214
+    ],
+    "consistency": [
+      216
+    ],
+    "evaluations,": [
+      219
+    ],
+    "timeliness": [
+      221
+    ],
+    "responses,": [
+      224
+    ],
+    "coordination,": [
+      226
+    ],
+    "use": [
+      229,
+      292
+    ],
+    "resources.": [
+      231
+    ],
+    "literature-based": [
+      233
+    ],
+    "indicates": [
+      235
+    ],
+    "that": [
+      236,
+      325
+    ],
+    "quality": [
+      238,
+      364
+    ],
+    "should": [
+      239,
+      327
+    ],
+    "be": [
+      241
+    ],
+    "understood": [
+      242
+    ],
+    "product": [
+      245
+    ],
+    "individual": [
+      247
+    ],
+    "mental": [
+      248
+    ],
+    "capacity": [
+      249
+    ],
+    "alone.": [
+      250
+    ],
+    "influenced": [
+      254
+    ],
+    "by": [
+      255,
+      319
+    ],
+    "expertise,": [
+      256
+    ],
+    "motivation,": [
+      257
+    ],
+    "culture,": [
+      261
+    ],
+    "complexity,": [
+      263
+    ],
+    "design": [
+      266
+    ],
+    "processes.": [
+      269
+    ],
+    "therefore": [
+      272
+    ],
+    "recommends": [
+      273
+    ],
+    "balanced": [
+      275
+    ],
+    "involving": [
+      277
+    ],
+    "classification,": [
+      279
+    ],
+    "appropriate": [
+      280
+    ],
+    "delegation,": [
+      281
+    ],
+    "evaluation": [
+      283
+    ],
+    "criteria,": [
+      284
+    ],
+    "protected": [
+      285
+    ],
+    "concentration": [
+      286
+    ],
+    "time,": [
+      287
+    ],
+    "better": [
+      288
+    ],
+    "management,": [
+      290
+    ],
+    "proportionate": [
+      291
+    ],
+    "technology,": [
+      294
+    ],
+    "periodic": [
+      296
+    ],
+    "review": [
+      297
+    ],
+    "These": [
+      301
+    ],
+    "measures": [
+      302
+    ],
+    "proposed": [
+      304
+    ],
+    "practical": [
+      306
+    ],
+    "management": [
+      307
+    ],
+    "interventions": [
+      308,
+      312
+    ],
+    "rather": [
+      309
+    ],
+    "than": [
+      310
+    ],
+    "whose": [
+      313
+    ],
+    "has": [
+      315
+    ],
+    "been": [
+      316
+    ],
+    "experimentally": [
+      317
+    ],
+    "this": [
+      320
+    ],
+    "paper.": [
+      321
+    ],
+    "concludes": [
+      324
+    ],
+    "organisations": [
+      326
+    ],
+    "evaluate": [
+      328
+    ],
+    "both": [
+      329
+    ],
+    "excellence": [
+      331
+    ],
+    "efficiency": [
+      333
+    ],
+    "instead": [
+      337
+    ],
+    "exclusively": [
+      340
+    ],
+    "speed": [
+      343
+    ],
+    "volume.": [
+      345
+    ],
+    "identifies": [
+      348
+    ],
+    "opportunities": [
+      349
+    ],
+    "future": [
+      351
+    ],
+    "empirical": [
+      352
+    ],
+    "research": [
+      353
+    ],
+    "establish": [
+      355
+    ],
+    "more": [
+      356
+    ],
+    "precisely": [
+      357
+    ],
+    "relate": [
+      361
+    ],
+    "outcomes.": [
+      367
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-10T1240Z",
+    "discovered_on": "2026-12-10",
+    "source": "openalex",
+    "facet": "F4",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22information+overload%22+OR+%22techno-overload%22+OR+%22techno-invasion%22+OR+%22virtual+meetings%22+OR+videoconferencing+OR+%22digital+interruptions%22+OR+%22constant+connectivity%22+OR+%22digital+fatigue%22+OR+%22collaboration+tools%22+OR+Informations%C3%BCberflutung+OR+%22virtuelle+Meetings%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-12%2Cto_publication_date%3A2026-12-10%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "met",
+      "facet": "unclear",
+      "impact": "met",
+      "digital_lever": "not_met"
+    },
+    "exclusion_signals": [],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

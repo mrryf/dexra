@@ -1,0 +1,479 @@
+{
+  "id": "C-W7235769106",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7235769106",
+  "title": "Human–AI Collaboration and Adaptive Performance: Leadership and Decision Autonomy",
+  "authors": [
+    "Tseng-Chung Tang",
+    "Li-Chiu Chi",
+    "Chun-Hsiang Liu"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-11-16",
+  "type": "article",
+  "language": "en",
+  "doi": null,
+  "url": "https://al-kindipublisher.com/index.php/jbms/article/view/13895",
+  "found_on": "Journal of Business and Management Studies",
+  "abstract_inverted_index": {
+    "The": [
+      0,
+      56,
+      148,
+      167
+    ],
+    "growing": [
+      1
+    ],
+    "integration": [
+      2
+    ],
+    "of": [
+      3,
+      123,
+      161
+    ],
+    "artificial": [
+      4
+    ],
+    "intelligence": [
+      5
+    ],
+    "(AI)": [
+      6
+    ],
+    "into": [
+      7
+    ],
+    "organizational": [
+      8,
+      175
+    ],
+    "work": [
+      9,
+      178
+    ],
+    "has": [
+      10
+    ],
+    "implications": [
+      11
+    ],
+    "for": [
+      12,
+      186
+    ],
+    "employee": [
+      13,
+      165,
+      188
+    ],
+    "collaboration,": [
+      14,
+      31
+    ],
+    "technological": [
+      15
+    ],
+    "demands,": [
+      16
+    ],
+    "decision": [
+      17,
+      35,
+      69,
+      79,
+      129,
+      146,
+      162
+    ],
+    "autonomy,": [
+      18,
+      36,
+      80
+    ],
+    "and": [
+      19,
+      37,
+      68,
+      81,
+      102,
+      114,
+      125,
+      142,
+      157,
+      180,
+      190
+    ],
+    "adaptive": [
+      20,
+      38,
+      82,
+      100,
+      115,
+      143,
+      181
+    ],
+    "performance.": [
+      21,
+      39,
+      116
+    ],
+    "This": [
+      22
+    ],
+    "study": [
+      23,
+      168
+    ],
+    "examines": [
+      24
+    ],
+    "the": [
+      25,
+      95,
+      109,
+      119,
+      136,
+      159,
+      172
+    ],
+    "relationships": [
+      26,
+      122,
+      173
+    ],
+    "among": [
+      27,
+      174
+    ],
+    "leadership": [
+      28,
+      60
+    ],
+    "vision,": [
+      29
+    ],
+    "employee-AI": [
+      30,
+      66,
+      112
+    ],
+    "techno-overload,": [
+      32
+    ],
+    "AI": [
+      33,
+      77,
+      90,
+      126,
+      152,
+      192
+    ],
+    "overreliance,": [
+      34,
+      78
+    ],
+    "Cross-sectional": [
+      40
+    ],
+    "survey": [
+      41
+    ],
+    "data": [
+      42
+    ],
+    "from": [
+      43,
+      154
+    ],
+    "424": [
+      44
+    ],
+    "respondents": [
+      45
+    ],
+    "were": [
+      46
+    ],
+    "analyzed": [
+      47
+    ],
+    "using": [
+      48
+    ],
+    "partial": [
+      49
+    ],
+    "least": [
+      50
+    ],
+    "squares": [
+      51
+    ],
+    "structural": [
+      52
+    ],
+    "equation": [
+      53
+    ],
+    "modeling": [
+      54
+    ],
+    "(PLS-SEM).": [
+      55
+    ],
+    "results": [
+      57
+    ],
+    "show": [
+      58
+    ],
+    "that": [
+      59
+    ],
+    "vision": [
+      61
+    ],
+    "is": [
+      62,
+      73,
+      86,
+      135
+    ],
+    "positively": [
+      63,
+      74
+    ],
+    "associated": [
+      64,
+      75,
+      88
+    ],
+    "with": [
+      65,
+      76,
+      89,
+      99,
+      128
+    ],
+    "collaboration": [
+      67,
+      72,
+      113
+    ],
+    "autonomy.": [
+      70,
+      147
+    ],
+    "Employee-AI": [
+      71
+    ],
+    "performance,": [
+      83,
+      182
+    ],
+    "while": [
+      84
+    ],
+    "techno-overload": [
+      85,
+      124,
+      141
+    ],
+    "strongly": [
+      87
+    ],
+    "overreliance.": [
+      91
+    ],
+    "Decision": [
+      92
+    ],
+    "autonomy": [
+      93,
+      130,
+      163
+    ],
+    "exhibits": [
+      94
+    ],
+    "strongest": [
+      96
+    ],
+    "direct": [
+      97
+    ],
+    "association": [
+      98
+    ],
+    "performance": [
+      101,
+      144
+    ],
+    "a": [
+      103
+    ],
+    "significant": [
+      104
+    ],
+    "positive": [
+      105
+    ],
+    "indirect": [
+      106,
+      138
+    ],
+    "role": [
+      107
+    ],
+    "in": [
+      108,
+      194
+    ],
+    "relationship": [
+      110,
+      139
+    ],
+    "between": [
+      111,
+      140
+    ],
+    "In": [
+      117
+    ],
+    "contrast,": [
+      118
+    ],
+    "hypothesized": [
+      120
+    ],
+    "negative": [
+      121
+    ],
+    "overreliance": [
+      127
+    ],
+    "are": [
+      131
+    ],
+    "not": [
+      132
+    ],
+    "supported,": [
+      133
+    ],
+    "nor": [
+      134
+    ],
+    "proposed": [
+      137
+    ],
+    "through": [
+      145
+    ],
+    "findings": [
+      149
+    ],
+    "distinguish": [
+      150
+    ],
+    "collaborative": [
+      151
+    ],
+    "engagement": [
+      153
+    ],
+    "reliance-related": [
+      155
+    ],
+    "concerns": [
+      156
+    ],
+    "highlight": [
+      158
+    ],
+    "relevance": [
+      160
+    ],
+    "to": [
+      164,
+      170
+    ],
+    "adaptability.": [
+      166
+    ],
+    "contributes": [
+      169
+    ],
+    "understanding": [
+      171
+    ],
+    "leadership,": [
+      176
+    ],
+    "AI-related": [
+      177
+    ],
+    "experiences,": [
+      179
+    ],
+    "offering": [
+      183
+    ],
+    "practical": [
+      184
+    ],
+    "considerations": [
+      185
+    ],
+    "maintaining": [
+      187
+    ],
+    "discretion": [
+      189
+    ],
+    "responsible": [
+      191
+    ],
+    "use": [
+      193
+    ],
+    "AI-enabled": [
+      195
+    ],
+    "workplaces.": [
+      196
+    ]
+  },
+  "no_doi": true,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-10T1240Z",
+    "discovered_on": "2026-12-10",
+    "source": "openalex",
+    "facet": "F4",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22information+overload%22+OR+%22techno-overload%22+OR+%22techno-invasion%22+OR+%22virtual+meetings%22+OR+videoconferencing+OR+%22digital+interruptions%22+OR+%22constant+connectivity%22+OR+%22digital+fatigue%22+OR+%22collaboration+tools%22+OR+Informations%C3%BCberflutung+OR+%22virtuelle+Meetings%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-12%2Cto_publication_date%3A2026-12-10%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "met",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "met"
+    },
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Consider inclusion",
+    "reason": "The study is a cross-sectional survey of 424 respondents. It tests how leadership vision, working with AI, techno-overload and AI overreliance relate to decision autonomy and adaptive performance. Work context, facet (human-AI collaboration and techno-overload, F2/F4) and impact (performance) fit the scope. Two points are open. The digital_lever criterion is partly at the edge: the digital causes (AI collaboration, techno-overload) are examined, but leadership vision is a main driver in the model, and the scope excludes leadership as a lever. The mixed-case rule (digital cause, organisational remedy) probably lets it through. The abstract also does not say who the respondents are, so the white-collar and knowledge-work population cannot be confirmed. The reviewer should weigh these two points."
+  },
+  "decision": {
+    "status": "Rejected",
+    "decided_by": "mrryf",
+    "decided_on": "2026-12-10",
+    "note": "Not approved in the checklist of pull request #12."
+  }
+}

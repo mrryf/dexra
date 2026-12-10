@@ -1,0 +1,648 @@
+{
+  "id": "C-W7236674553",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7236674553",
+  "title": "Present but absent: workplace phubbing, relational resources and burnout-related states",
+  "authors": [
+    "Nirit Toshav-Eichner"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-11-23",
+  "type": "article",
+  "language": "en",
+  "doi": "10.1108/ijoa-04-2026-6861",
+  "url": "https://doi.org/10.1108/ijoa-04-2026-6861",
+  "found_on": "International journal of organizational analysis",
+  "abstract_inverted_index": {
+    "Purpose": [
+      0
+    ],
+    "Phubbing": [
+      1,
+      88,
+      99
+    ],
+    "(snubbing": [
+      2
+    ],
+    "a": [
+      3,
+      59,
+      71,
+      143,
+      169,
+      244
+    ],
+    "conversational": [
+      4
+    ],
+    "partner": [
+      5
+    ],
+    "by": [
+      6
+    ],
+    "attending": [
+      7
+    ],
+    "to": [
+      8,
+      35,
+      228
+    ],
+    "one’s": [
+      9
+    ],
+    "smartphone)": [
+      10
+    ],
+    "is": [
+      11,
+      43,
+      224
+    ],
+    "prevalent": [
+      12
+    ],
+    "in": [
+      13,
+      40,
+      91,
+      243
+    ],
+    "workplace": [
+      14,
+      41,
+      74,
+      238
+    ],
+    "interactions,": [
+      15
+    ],
+    "yet": [
+      16
+    ],
+    "its": [
+      17
+    ],
+    "organisational": [
+      18,
+      54
+    ],
+    "correlates": [
+      19
+    ],
+    "remain": [
+      20
+    ],
+    "underexplored.": [
+      21
+    ],
+    "Drawing": [
+      22
+    ],
+    "on": [
+      23
+    ],
+    "social": [
+      24
+    ],
+    "exchange": [
+      25
+    ],
+    "theory": [
+      26
+    ],
+    "and": [
+      27,
+      52,
+      163,
+      191,
+      232,
+      240
+    ],
+    "the": [
+      28,
+      152,
+      208,
+      217,
+      220,
+      225
+    ],
+    "job": [
+      29
+    ],
+    "demands-resources": [
+      30
+    ],
+    "model,": [
+      31
+    ],
+    "this": [
+      32,
+      223
+    ],
+    "study": [
+      33,
+      227
+    ],
+    "aims": [
+      34
+    ],
+    "examine": [
+      36
+    ],
+    "whether": [
+      37
+    ],
+    "being": [
+      38
+    ],
+    "phubbed": [
+      39
+    ],
+    "meetings": [
+      42
+    ],
+    "indirectly": [
+      44
+    ],
+    "associated": [
+      45,
+      101,
+      112,
+      121
+    ],
+    "with": [
+      46,
+      80,
+      102,
+      113,
+      122
+    ],
+    "burnout-related": [
+      47,
+      123,
+      166,
+      241
+    ],
+    "states": [
+      48,
+      124,
+      167,
+      242
+    ],
+    "through": [
+      49
+    ],
+    "participative": [
+      50,
+      104,
+      230
+    ],
+    "safety": [
+      51,
+      105,
+      231
+    ],
+    "perceived": [
+      53
+    ],
+    "support": [
+      55
+    ],
+    "(POS).": [
+      56
+    ],
+    "Design/methodology/approach": [
+      57
+    ],
+    "In": [
+      58
+    ],
+    "naturalistic,": [
+      60
+    ],
+    "time-proximal": [
+      61
+    ],
+    "field": [
+      62
+    ],
+    "survey,": [
+      63
+    ],
+    "373": [
+      64
+    ],
+    "employees": [
+      65
+    ],
+    "completed": [
+      66
+    ],
+    "validated": [
+      67
+    ],
+    "measures": [
+      68
+    ],
+    "immediately": [
+      69
+    ],
+    "after": [
+      70
+    ],
+    "real": [
+      72
+    ],
+    "30-minute": [
+      73
+    ],
+    "meeting.": [
+      75
+    ],
+    "Serial": [
+      76
+    ],
+    "mediation": [
+      77
+    ],
+    "was": [
+      78,
+      89,
+      100,
+      110,
+      119,
+      132
+    ],
+    "tested": [
+      79
+    ],
+    "PROCESS": [
+      81
+    ],
+    "Model": [
+      82
+    ],
+    "6": [
+      83
+    ],
+    "(10,000": [
+      84
+    ],
+    "bootstrap": [
+      85
+    ],
+    "samples).": [
+      86
+    ],
+    "Findings": [
+      87
+    ],
+    "reported": [
+      90
+    ],
+    "84.2%": [
+      92
+    ],
+    "of": [
+      93,
+      96,
+      151,
+      186,
+      211,
+      219
+    ],
+    "meetings,": [
+      94
+    ],
+    "regardless": [
+      95
+    ],
+    "hierarchical": [
+      97
+    ],
+    "relationship.": [
+      98
+    ],
+    "lower": [
+      103
+    ],
+    "(β": [
+      106,
+      115,
+      125
+    ],
+    "=": [
+      107,
+      116,
+      126,
+      137
+    ],
+    "−0.16),": [
+      108
+    ],
+    "which": [
+      109
+    ],
+    "positively": [
+      111
+    ],
+    "POS": [
+      114,
+      118,
+      233
+    ],
+    "0.55);": [
+      117
+    ],
+    "negatively": [
+      120
+    ],
+    "−0.39).": [
+      127
+    ],
+    "The": [
+      128,
+      147,
+      156,
+      200
+    ],
+    "serial": [
+      129,
+      235
+    ],
+    "indirect": [
+      130
+    ],
+    "association": [
+      131,
+      145
+    ],
+    "significant": [
+      133
+    ],
+    "but": [
+      134
+    ],
+    "small": [
+      135
+    ],
+    "(b": [
+      136
+    ],
+    "0.03,": [
+      138
+    ],
+    "95%": [
+      139
+    ],
+    "CI": [
+      140
+    ],
+    "[0.01,": [
+      141
+    ],
+    "0.05]);": [
+      142
+    ],
+    "direct": [
+      144
+    ],
+    "remained.": [
+      146
+    ],
+    "model": [
+      148
+    ],
+    "explained": [
+      149
+    ],
+    "36.1%": [
+      150
+    ],
+    "variance.": [
+      153
+    ],
+    "Research": [
+      154
+    ],
+    "limitations/implications": [
+      155
+    ],
+    "cross-sectional,": [
+      157
+    ],
+    "single-source": [
+      158
+    ],
+    "design": [
+      159
+    ],
+    "precludes": [
+      160
+    ],
+    "causal": [
+      161
+    ],
+    "inference,": [
+      162
+    ],
+    "scores": [
+      164
+    ],
+    "reflect": [
+      165
+    ],
+    "following": [
+      168
+    ],
+    "single": [
+      170
+    ],
+    "meeting": [
+      171,
+      246
+    ],
+    "rather": [
+      172
+    ],
+    "than": [
+      173
+    ],
+    "chronic": [
+      174
+    ],
+    "burnout.": [
+      175
+    ],
+    "Practical": [
+      176
+    ],
+    "implications": [
+      177,
+      199
+    ],
+    "Organisations": [
+      178
+    ],
+    "can": [
+      179
+    ],
+    "establish": [
+      180
+    ],
+    "meeting-specific": [
+      181
+    ],
+    "attention": [
+      182
+    ],
+    "norms,": [
+      183
+    ],
+    "leader": [
+      184
+    ],
+    "modelling": [
+      185
+    ],
+    "device": [
+      187,
+      196
+    ],
+    "use,": [
+      188
+    ],
+    "technology-check": [
+      189
+    ],
+    "intervals": [
+      190
+    ],
+    "explicit": [
+      192
+    ],
+    "exceptions": [
+      193
+    ],
+    "for": [
+      194
+    ],
+    "legitimate": [
+      195
+    ],
+    "use.": [
+      197
+    ],
+    "Social": [
+      198
+    ],
+    "findings": [
+      201
+    ],
+    "show": [
+      202
+    ],
+    "how": [
+      203
+    ],
+    "constant": [
+      204
+    ],
+    "connectivity": [
+      205
+    ],
+    "may": [
+      206
+    ],
+    "erode": [
+      207
+    ],
+    "relational": [
+      209
+    ],
+    "quality": [
+      210
+    ],
+    "everyday": [
+      212
+    ],
+    "work": [
+      213
+    ],
+    "interactions.": [
+      214
+    ],
+    "Originality/value": [
+      215
+    ],
+    "To": [
+      216
+    ],
+    "best": [
+      218
+    ],
+    "author’s": [
+      221
+    ],
+    "knowledge,": [
+      222
+    ],
+    "first": [
+      226
+    ],
+    "test": [
+      229
+    ],
+    "as": [
+      234
+    ],
+    "mediators": [
+      236
+    ],
+    "between": [
+      237
+    ],
+    "phubbing": [
+      239
+    ],
+    "naturalistic": [
+      245
+    ],
+    "context.": [
+      247
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-10T1240Z",
+    "discovered_on": "2026-12-10",
+    "source": "openalex",
+    "facet": "F4",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22information+overload%22+OR+%22techno-overload%22+OR+%22techno-invasion%22+OR+%22virtual+meetings%22+OR+videoconferencing+OR+%22digital+interruptions%22+OR+%22constant+connectivity%22+OR+%22digital+fatigue%22+OR+%22collaboration+tools%22+OR+Informations%C3%BCberflutung+OR+%22virtuelle+Meetings%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-12%2Cto_publication_date%3A2026-12-10%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "met",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "unclear"
+    },
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Consider inclusion",
+    "reason": "The study surveys 373 employees right after a real workplace meeting. It tests whether being phubbed (a colleague attending to a smartphone during the meeting) is linked to short-term burnout-related states, through participative safety and perceived organisational support. Work context, facet (meetings and constant connectivity, F4) and impact (burnout-related strain) are met. The open point is digital_lever, which screening left unclear. The cause is device use in meetings, which is a digital-work characteristic, but it is a social behaviour. The remedies the abstract names are attention norms, leader modelling and technology-check intervals, and these are organisational rather than digital design. This looks like the mixed case that the scope includes for now, with a digital cause and an organisational remedy, so the reviewer should confirm that device-related behaviour counts as a digitally shapeable cause. The cross-sectional design and the focus on states after one meeting rather than chronic burnout limit the evidence, but they are not scope reasons."
+  },
+  "decision": {
+    "status": "Rejected",
+    "decided_by": "mrryf",
+    "decided_on": "2026-12-10",
+    "note": "Not approved in the checklist of pull request #12."
+  }
+}

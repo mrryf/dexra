@@ -1,0 +1,552 @@
+{
+  "id": "C-W7239808317",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7239808317",
+  "title": "Critical Success Factors for Online Collaboration Tools and the Moderating Effects of Personality Traits on Operational Performance of SMEs in the Klang Valley",
+  "authors": [
+    "Leong Choon Hang",
+    "Kan Wen Huey"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-11-20",
+  "type": "article",
+  "language": "en",
+  "doi": "10.6007/ijarbss/v16-i11/29476",
+  "url": "https://doi.org/10.6007/ijarbss/v16-i11/29476",
+  "found_on": "International Journal of Academic Research in Business and Social Sciences",
+  "abstract_inverted_index": {
+    "This": [
+      0,
+      181
+    ],
+    "study": [
+      1,
+      69,
+      182
+    ],
+    "examines": [
+      2
+    ],
+    "the": [
+      3,
+      26,
+      38,
+      50,
+      68,
+      129,
+      147,
+      186,
+      198
+    ],
+    "critical": [
+      4
+    ],
+    "success": [
+      5
+    ],
+    "factors": [
+      6
+    ],
+    "(CSFs)": [
+      7
+    ],
+    "and": [
+      8,
+      21,
+      94,
+      102,
+      118,
+      123,
+      137,
+      146,
+      164,
+      174
+    ],
+    "aims": [
+      9
+    ],
+    "to": [
+      10,
+      154,
+      184,
+      189
+    ],
+    "help": [
+      11
+    ],
+    "adoption": [
+      12,
+      65
+    ],
+    "successfully": [
+      13
+    ],
+    "for": [
+      14
+    ],
+    "online": [
+      15,
+      190
+    ],
+    "collaboration": [
+      16,
+      191
+    ],
+    "tools": [
+      17,
+      192
+    ],
+    "among": [
+      18
+    ],
+    "Malaysian": [
+      19
+    ],
+    "small": [
+      20
+    ],
+    "medium": [
+      22
+    ],
+    "enterprises": [
+      23
+    ],
+    "(SMEs)": [
+      24
+    ],
+    "in": [
+      25,
+      49,
+      63,
+      110,
+      193
+    ],
+    "Klang": [
+      27,
+      56
+    ],
+    "Valley.": [
+      28
+    ],
+    "Then,": [
+      29
+    ],
+    "further": [
+      30
+    ],
+    "investigates": [
+      31
+    ],
+    "whether": [
+      32
+    ],
+    "Big": [
+      33
+    ],
+    "Five": [
+      34,
+      91
+    ],
+    "personality": [
+      35,
+      204
+    ],
+    "traits": [
+      36,
+      176,
+      205
+    ],
+    "moderate": [
+      37
+    ],
+    "CSF-operational": [
+      39
+    ],
+    "performance": [
+      40,
+      112
+    ],
+    "relationship.": [
+      41
+    ],
+    "A": [
+      42
+    ],
+    "quantitative": [
+      43
+    ],
+    "by": [
+      44,
+      168
+    ],
+    "using": [
+      45,
+      81
+    ],
+    "cross-sectional": [
+      46
+    ],
+    "design": [
+      47
+    ],
+    "grounded": [
+      48
+    ],
+    "IT": [
+      51,
+      96,
+      124,
+      199
+    ],
+    "Interaction": [
+      52,
+      200
+    ],
+    "Model": [
+      53,
+      201
+    ],
+    "was": [
+      54
+    ],
+    "adopted.": [
+      55
+    ],
+    "Valley": [
+      57
+    ],
+    "SME": [
+      58,
+      195
+    ],
+    "employees": [
+      59,
+      177
+    ],
+    "who": [
+      60
+    ],
+    "are": [
+      61,
+      67
+    ],
+    "eligible": [
+      62
+    ],
+    "technology": [
+      64
+    ],
+    "process": [
+      66
+    ],
+    "subject,": [
+      70
+    ],
+    "of": [
+      71,
+      108
+    ],
+    "224": [
+      72
+    ],
+    "usable": [
+      73
+    ],
+    "responses": [
+      74
+    ],
+    "(70.0%": [
+      75
+    ],
+    "valid": [
+      76
+    ],
+    "response": [
+      77
+    ],
+    "rate)": [
+      78
+    ],
+    "were": [
+      79
+    ],
+    "analyzed": [
+      80
+    ],
+    "partial": [
+      82
+    ],
+    "least": [
+      83
+    ],
+    "squares": [
+      84
+    ],
+    "structural": [
+      85
+    ],
+    "equation": [
+      86
+    ],
+    "modeling": [
+      87
+    ],
+    "via": [
+      88
+    ],
+    "SmartPLS": [
+      89
+    ],
+    "v4.": [
+      90
+    ],
+    "CSFs,": [
+      92
+    ],
+    "structure": [
+      93,
+      117
+    ],
+    "culture,": [
+      95
+    ],
+    "infrastructure,": [
+      97
+    ],
+    "business": [
+      98
+    ],
+    "processes,": [
+      99
+    ],
+    "external": [
+      100
+    ],
+    "environment,": [
+      101
+    ],
+    "firm": [
+      103
+    ],
+    "strategy,": [
+      104
+    ],
+    "collectively": [
+      105
+    ],
+    "explained": [
+      106,
+      152
+    ],
+    "66.6%": [
+      107
+    ],
+    "variance": [
+      109,
+      153
+    ],
+    "operational": [
+      111
+    ],
+    "(R²": [
+      113
+    ],
+    "=": [
+      114,
+      121,
+      127,
+      135,
+      140,
+      156
+    ],
+    "0.666),": [
+      115
+    ],
+    "with": [
+      116,
+      202
+    ],
+    "culture": [
+      119
+    ],
+    "(?": [
+      120,
+      126,
+      134,
+      139
+    ],
+    "0.806)": [
+      122
+    ],
+    "infrastructure": [
+      125,
+      162
+    ],
+    "0.621)": [
+      128
+    ],
+    "strongest": [
+      130
+    ],
+    "predictors.": [
+      131
+    ],
+    "While": [
+      132
+    ],
+    "conscientiousness": [
+      133
+    ],
+    "0.239)": [
+      136
+    ],
+    "extraversion": [
+      138
+    ],
+    "0.236)": [
+      141
+    ],
+    "produced": [
+      142
+    ],
+    "significant": [
+      143
+    ],
+    "moderating": [
+      144
+    ],
+    "effects,": [
+      145
+    ],
+    "combined": [
+      148
+    ],
+    "five-trait": [
+      149
+    ],
+    "model": [
+      150
+    ],
+    "raised": [
+      151
+    ],
+    "R²": [
+      155
+    ],
+    "0.732.": [
+      157
+    ],
+    "Thus,": [
+      158
+    ],
+    "SMEs": [
+      159
+    ],
+    "should": [
+      160
+    ],
+    "prioritize": [
+      161
+    ],
+    "investment": [
+      163
+    ],
+    "collaborative": [
+      165
+    ],
+    "culture-building,": [
+      166
+    ],
+    "supported": [
+      167
+    ],
+    "personality-aware": [
+      169
+    ],
+    "onboarding,": [
+      170
+    ],
+    "particularly": [
+      171
+    ],
+    "positioning": [
+      172
+    ],
+    "conscientious": [
+      173
+    ],
+    "extraverted": [
+      175
+    ],
+    "as": [
+      178,
+      206
+    ],
+    "early": [
+      179
+    ],
+    "adopters.": [
+      180
+    ],
+    "serves": [
+      183
+    ],
+    "apply": [
+      185
+    ],
+    "CSF": [
+      187
+    ],
+    "framework": [
+      188
+    ],
+    "an": [
+      194
+    ],
+    "context,": [
+      196
+    ],
+    "extending": [
+      197
+    ],
+    "validated": [
+      203
+    ],
+    "moderator": [
+      207
+    ],
+    "effects.": [
+      208
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-10T1240Z",
+    "discovered_on": "2026-12-10",
+    "source": "openalex",
+    "facet": "F4",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22information+overload%22+OR+%22techno-overload%22+OR+%22techno-invasion%22+OR+%22virtual+meetings%22+OR+videoconferencing+OR+%22digital+interruptions%22+OR+%22constant+connectivity%22+OR+%22digital+fatigue%22+OR+%22collaboration+tools%22+OR+Informations%C3%BCberflutung+OR+%22virtuelle+Meetings%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-12%2Cto_publication_date%3A2026-12-10%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "unclear",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "met"
+    },
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Consider inclusion",
+    "reason": "The study surveys employees of Malaysian SMEs to find which organisational and technical success factors drive operational performance when online collaboration tools are adopted. It also tests whether personality traits change that link. It fits facet F4 (collaboration tools) and a performance and adoption impact, and IT infrastructure is a digitally shapeable cause, so those criteria look met. Two points stay open. Screening left work_context as unclear, because the respondents are SME employees involved in technology adoption and the abstract never says they are white-collar or knowledge workers. The lever criterion is also mixed, because the strongest predictor is structure and culture and the practical advice centres on culture-building and personality-aware onboarding, which are organisational. The scope's rule for mixed cases lets a digital cause with an organisational remedy in for now, so this is probably in scope, but the reviewer should check the population and the lever balance."
+  },
+  "decision": {
+    "status": "Rejected",
+    "decided_by": "mrryf",
+    "decided_on": "2026-12-10",
+    "note": "Not approved in the checklist of pull request #12."
+  }
+}

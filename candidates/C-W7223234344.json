@@ -1,0 +1,675 @@
+{
+  "id": "C-W7223234344",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7223234344",
+  "title": "The Impact of Job Well-Being on Burnout among Knowledge Economy Workers: The Mediating Role of Digital Disconnection and the Influence of Techno strain",
+  "authors": [
+    "Basma Tolba"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-08",
+  "type": "article",
+  "language": "en",
+  "doi": "10.54878/afez7v10",
+  "url": "https://doi.org/10.54878/afez7v10",
+  "found_on": "Emirati Journal of Applied Psychology",
+  "abstract_inverted_index": {
+    "The": [
+      0,
+      120,
+      165,
+      178,
+      214
+    ],
+    "rapid": [
+      1
+    ],
+    "digital": [
+      2,
+      26,
+      55,
+      83,
+      138,
+      163,
+      193,
+      206,
+      227,
+      246
+    ],
+    "transformation": [
+      3
+    ],
+    "of": [
+      4,
+      12,
+      161,
+      244
+    ],
+    "modern": [
+      5
+    ],
+    "workplaces": [
+      6
+    ],
+    "has": [
+      7
+    ],
+    "fundamentally": [
+      8
+    ],
+    "changed": [
+      9
+    ],
+    "the": [
+      10,
+      48,
+      158,
+      185,
+      192,
+      239,
+      242,
+      262
+    ],
+    "nature": [
+      11
+    ],
+    "work,": [
+      13
+    ],
+    "creating": [
+      14
+    ],
+    "new": [
+      15
+    ],
+    "opportunities": [
+      16
+    ],
+    "for": [
+      17,
+      219
+    ],
+    "flexibility,": [
+      18
+    ],
+    "collaboration,": [
+      19
+    ],
+    "and": [
+      20,
+      28,
+      57,
+      88,
+      99,
+      115,
+      156,
+      170,
+      208,
+      229,
+      257
+    ],
+    "productivity.": [
+      21
+    ],
+    "However,": [
+      22
+    ],
+    "continuous": [
+      23,
+      162
+    ],
+    "connectivity,": [
+      24
+    ],
+    "frequent": [
+      25
+    ],
+    "interruptions,": [
+      27
+    ],
+    "increased": [
+      29
+    ],
+    "reliance": [
+      30
+    ],
+    "on": [
+      31,
+      188
+    ],
+    "technology": [
+      32
+    ],
+    "have": [
+      33
+    ],
+    "also": [
+      34,
+      167
+    ],
+    "introduced": [
+      35
+    ],
+    "significant": [
+      36
+    ],
+    "psychological": [
+      37,
+      249
+    ],
+    "challenges,": [
+      38
+    ],
+    "particularly": [
+      39
+    ],
+    "burnout": [
+      40,
+      58,
+      135,
+      174,
+      209
+    ],
+    "among": [
+      41,
+      50,
+      74,
+      176
+    ],
+    "knowledge": [
+      42,
+      263
+    ],
+    "economy": [
+      43
+    ],
+    "workers.": [
+      44
+    ],
+    "This": [
+      45
+    ],
+    "study": [
+      46,
+      121,
+      215
+    ],
+    "examines": [
+      47
+    ],
+    "relationships": [
+      49,
+      73
+    ],
+    "job": [
+      51,
+      124,
+      202
+    ],
+    "well-being,": [
+      52,
+      203,
+      225
+    ],
+    "techno": [
+      53,
+      130,
+      204
+    ],
+    "strain,": [
+      54,
+      205
+    ],
+    "disconnection,": [
+      56,
+      207
+    ],
+    "within": [
+      59,
+      210
+    ],
+    "technology-intensive": [
+      60
+    ],
+    "work": [
+      61,
+      232
+    ],
+    "environments.": [
+      62,
+      237
+    ],
+    "A": [
+      63
+    ],
+    "quantitative": [
+      64
+    ],
+    "descriptive-analytical": [
+      65
+    ],
+    "research": [
+      66,
+      166,
+      240
+    ],
+    "design": [
+      67
+    ],
+    "was": [
+      68
+    ],
+    "adopted": [
+      69
+    ],
+    "to": [
+      70,
+      134,
+      142,
+      150,
+      182,
+      184,
+      222,
+      251
+    ],
+    "investigate": [
+      71
+    ],
+    "these": [
+      72
+    ],
+    "employees": [
+      75,
+      149
+    ],
+    "working": [
+      76
+    ],
+    "in": [
+      77,
+      173,
+      191,
+      234,
+      261
+    ],
+    "knowledge-based": [
+      78
+    ],
+    "sectors,": [
+      79
+    ],
+    "including": [
+      80
+    ],
+    "information": [
+      81
+    ],
+    "technology,": [
+      82
+    ],
+    "marketing,": [
+      84
+    ],
+    "e-learning,": [
+      85
+    ],
+    "financial": [
+      86
+    ],
+    "services,": [
+      87
+    ],
+    "remote": [
+      89
+    ],
+    "administrative": [
+      90
+    ],
+    "work.": [
+      91
+    ],
+    "Data": [
+      92
+    ],
+    "were": [
+      93
+    ],
+    "collected": [
+      94
+    ],
+    "using": [
+      95
+    ],
+    "a": [
+      96,
+      144,
+      211
+    ],
+    "structured": [
+      97
+    ],
+    "questionnaire": [
+      98
+    ],
+    "analysed": [
+      100
+    ],
+    "through": [
+      101
+    ],
+    "statistical": [
+      102
+    ],
+    "techniques": [
+      103
+    ],
+    "such": [
+      104
+    ],
+    "as": [
+      105
+    ],
+    "descriptive": [
+      106
+    ],
+    "statistics,": [
+      107
+    ],
+    "correlation": [
+      108
+    ],
+    "analysis,": [
+      109,
+      112,
+      114
+    ],
+    "multiple": [
+      110
+    ],
+    "regression": [
+      111
+    ],
+    "mediation": [
+      113
+    ],
+    "Structural": [
+      116
+    ],
+    "Equation": [
+      117
+    ],
+    "Modeling": [
+      118
+    ],
+    "(SEM).": [
+      119
+    ],
+    "proposes": [
+      122
+    ],
+    "that": [
+      123,
+      200
+    ],
+    "well-being": [
+      125,
+      190
+    ],
+    "negatively": [
+      126
+    ],
+    "influences": [
+      127
+    ],
+    "burnout,": [
+      128
+    ],
+    "while": [
+      129
+    ],
+    "strain": [
+      131
+    ],
+    "positively": [
+      132
+    ],
+    "contributes": [
+      133
+    ],
+    "levels.": [
+      136
+    ],
+    "Furthermore,": [
+      137
+    ],
+    "disconnection": [
+      139
+    ],
+    "is": [
+      140
+    ],
+    "expected": [
+      141,
+      181
+    ],
+    "play": [
+      143
+    ],
+    "mediating": [
+      145
+    ],
+    "role": [
+      146
+    ],
+    "by": [
+      147,
+      195
+    ],
+    "enabling": [
+      148
+    ],
+    "recover": [
+      151
+    ],
+    "psychologically": [
+      152
+    ],
+    "from": [
+      153
+    ],
+    "work-related": [
+      154
+    ],
+    "demands": [
+      155
+    ],
+    "reducing": [
+      157
+    ],
+    "negative": [
+      159
+    ],
+    "effects": [
+      160
+    ],
+    "connectivity.": [
+      164
+    ],
+    "explores": [
+      168
+    ],
+    "demographic": [
+      169
+    ],
+    "occupational": [
+      171,
+      189
+    ],
+    "differences": [
+      172
+    ],
+    "levels": [
+      175
+    ],
+    "employees.": [
+      177
+    ],
+    "findings": [
+      179
+    ],
+    "are": [
+      180
+    ],
+    "contribute": [
+      183
+    ],
+    "growing": [
+      186
+    ],
+    "literature": [
+      187
+    ],
+    "age": [
+      194
+    ],
+    "providing": [
+      196
+    ],
+    "an": [
+      197
+    ],
+    "integrated": [
+      198
+    ],
+    "framework": [
+      199
+    ],
+    "combines": [
+      201
+    ],
+    "single": [
+      212
+    ],
+    "model.": [
+      213
+    ],
+    "offers": [
+      216
+    ],
+    "practical": [
+      217
+    ],
+    "implications": [
+      218
+    ],
+    "organizations": [
+      220
+    ],
+    "seeking": [
+      221
+    ],
+    "improve": [
+      223
+    ],
+    "employee": [
+      224,
+      253
+    ],
+    "reduce": [
+      226
+    ],
+    "stress,": [
+      228
+    ],
+    "promote": [
+      230
+    ],
+    "sustainable": [
+      231
+    ],
+    "practices": [
+      233
+    ],
+    "increasingly": [
+      235
+    ],
+    "technology-driven": [
+      236
+    ],
+    "Ultimately,": [
+      238
+    ],
+    "highlights": [
+      241
+    ],
+    "importance": [
+      243
+    ],
+    "balancing": [
+      245
+    ],
+    "engagement": [
+      247
+    ],
+    "with": [
+      248
+    ],
+    "recovery": [
+      250
+    ],
+    "maintain": [
+      252
+    ],
+    "performance,": [
+      254
+    ],
+    "mental": [
+      255
+    ],
+    "health,": [
+      256
+    ],
+    "long-term": [
+      258
+    ],
+    "organizational": [
+      259
+    ],
+    "effectiveness": [
+      260
+    ],
+    "economy.": [
+      264
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-10T1240Z",
+    "discovered_on": "2026-12-10",
+    "source": "openalex",
+    "facet": "F4",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22information+overload%22+OR+%22techno-overload%22+OR+%22techno-invasion%22+OR+%22virtual+meetings%22+OR+videoconferencing+OR+%22digital+interruptions%22+OR+%22constant+connectivity%22+OR+%22digital+fatigue%22+OR+%22collaboration+tools%22+OR+Informations%C3%BCberflutung+OR+%22virtuelle+Meetings%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-12%2Cto_publication_date%3A2026-12-10%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "met",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "met"
+    },
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Consider inclusion",
+    "reason": "The study surveys knowledge-sector employees (IT, digital marketing, financial services, remote administrative work) and tests a model of burnout. Techno strain and digital disconnection mediate the link between job well-being and burnout. Work context, facet (constant connectivity and interruptions, F4) and impact (burnout) are met, and techno strain is a digital cause, so digital_lever is arguably met. Three points stay open for the reviewer. The model centres on general job well-being, which is not a digital cause. Disconnection is closer to an organisational or behavioural remedy, which the mixed-case rule includes for now. The abstract words its findings as proposals and expectations, so it is unclear whether results are reported."
+  },
+  "decision": {
+    "status": "Rejected",
+    "decided_by": "mrryf",
+    "decided_on": "2026-12-10",
+    "note": "Not approved in the checklist of pull request #12."
+  }
+}

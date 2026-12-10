@@ -1,0 +1,363 @@
+{
+  "id": "C-W7226016579",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7226016579",
+  "title": "Understanding Stress and Strain in the Digital Workplace",
+  "authors": [
+    "Sónia P. Gonçalves",
+    "Joana Vieira dos Santos"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-11-13",
+  "type": "book-chapter",
+  "language": "en",
+  "doi": "10.4018/979-8-3373-7739-1.ch001",
+  "url": "https://doi.org/10.4018/979-8-3373-7739-1.ch001",
+  "found_on": "IGI Global eBooks",
+  "abstract_inverted_index": {
+    "The": [
+      0
+    ],
+    "digital": [
+      1,
+      58,
+      103
+    ],
+    "transformation": [
+      2
+    ],
+    "of": [
+      3,
+      10,
+      35,
+      42,
+      65,
+      82,
+      97
+    ],
+    "work": [
+      4,
+      77,
+      104
+    ],
+    "has": [
+      5
+    ],
+    "fundamentally": [
+      6
+    ],
+    "reshaped": [
+      7
+    ],
+    "the": [
+      8,
+      39,
+      46,
+      51,
+      57,
+      80,
+      107,
+      115
+    ],
+    "nature": [
+      9
+    ],
+    "occupational": [
+      11,
+      36
+    ],
+    "stress,": [
+      12
+    ],
+    "altering": [
+      13
+    ],
+    "how": [
+      14,
+      18,
+      23
+    ],
+    "demands": [
+      15
+    ],
+    "are": [
+      16,
+      20
+    ],
+    "experienced,": [
+      17
+    ],
+    "resources": [
+      19
+    ],
+    "mobilised,": [
+      21
+    ],
+    "and": [
+      22,
+      29,
+      44,
+      50,
+      79,
+      86,
+      94,
+      99,
+      113,
+      123
+    ],
+    "strain": [
+      24,
+      100
+    ],
+    "manifests": [
+      25
+    ],
+    "at": [
+      26
+    ],
+    "individual,": [
+      27
+    ],
+    "team,": [
+      28
+    ],
+    "organizational": [
+      30
+    ],
+    "levels.": [
+      31
+    ],
+    "While": [
+      32
+    ],
+    "classic": [
+      33
+    ],
+    "models": [
+      34
+    ],
+    "stress—such": [
+      37
+    ],
+    "as": [
+      38
+    ],
+    "Transactional": [
+      40
+    ],
+    "Model": [
+      41
+    ],
+    "Stress": [
+      43
+    ],
+    "Coping,": [
+      45
+    ],
+    "Job": [
+      47
+    ],
+    "Demands–Resources": [
+      48
+    ],
+    "Theory,": [
+      49
+    ],
+    "Person–Environment": [
+      52
+    ],
+    "Fit": [
+      53
+    ],
+    "framework—remain": [
+      54
+    ],
+    "conceptually": [
+      55
+    ],
+    "robust,": [
+      56
+    ],
+    "workplace": [
+      59
+    ],
+    "introduces": [
+      60
+    ],
+    "a": [
+      61,
+      92
+    ],
+    "qualitatively": [
+      62
+    ],
+    "distinct": [
+      63
+    ],
+    "ecology": [
+      64
+    ],
+    "stressors.": [
+      66
+    ],
+    "These": [
+      67
+    ],
+    "include": [
+      68
+    ],
+    "intensified": [
+      69
+    ],
+    "cognitive": [
+      70
+    ],
+    "load,": [
+      71
+    ],
+    "information": [
+      72
+    ],
+    "fragmentation,": [
+      73
+    ],
+    "constant": [
+      74
+    ],
+    "connectivity,": [
+      75
+    ],
+    "accelerated": [
+      76
+    ],
+    "cycles,": [
+      78
+    ],
+    "erosion": [
+      81
+    ],
+    "boundaries": [
+      83
+    ],
+    "between": [
+      84
+    ],
+    "professional": [
+      85
+    ],
+    "personal": [
+      87
+    ],
+    "spheres.": [
+      88
+    ],
+    "This": [
+      89
+    ],
+    "chapter": [
+      90
+    ],
+    "provides": [
+      91
+    ],
+    "comprehensive": [
+      93
+    ],
+    "integrative": [
+      95
+    ],
+    "examination": [
+      96
+    ],
+    "stress": [
+      98
+    ],
+    "in": [
+      101
+    ],
+    "contemporary": [
+      102
+    ],
+    "environments,": [
+      105
+    ],
+    "clarifying": [
+      106
+    ],
+    "conceptual": [
+      108
+    ],
+    "terrain,": [
+      109
+    ],
+    "reviewing": [
+      110
+    ],
+    "cross-disciplinary": [
+      111
+    ],
+    "evidence,": [
+      112
+    ],
+    "articulating": [
+      114
+    ],
+    "mechanisms": [
+      116
+    ],
+    "through": [
+      117
+    ],
+    "which": [
+      118
+    ],
+    "digitalisation": [
+      119
+    ],
+    "contributes": [
+      120
+    ],
+    "to": [
+      121
+    ],
+    "maladaptive": [
+      122
+    ],
+    "adaptive": [
+      124
+    ],
+    "outcomes.": [
+      125
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-10T1240Z",
+    "discovered_on": "2026-12-10",
+    "source": "openalex",
+    "facet": "F4",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22information+overload%22+OR+%22techno-overload%22+OR+%22techno-invasion%22+OR+%22virtual+meetings%22+OR+videoconferencing+OR+%22digital+interruptions%22+OR+%22constant+connectivity%22+OR+%22digital+fatigue%22+OR+%22collaboration+tools%22+OR+Informations%C3%BCberflutung+OR+%22virtuelle+Meetings%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-12%2Cto_publication_date%3A2026-12-10%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "unclear",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "met"
+    },
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Consider inclusion",
+    "reason": "The chapter is a conceptual and integrative review of how digital work shapes occupational stress. It covers cognitive load, information fragmentation, constant connectivity and blurred work-private boundaries, and it draws on stress models such as JD-R. This fits facet F4 (information load and connectivity in the work context) and the Belastung impact. The digital cause is a tool-shaped characteristic of work, so the digital_lever criterion looks met. The open point is work_context, which screening left unclear. The abstract refers to digital work environments and organisational levels, but it never names employees or a white-collar or knowledge-work population. It also gives no sign of an exclusion such as remote work, monitoring or digital treatment. The reviewer should check that the chapter's population is working people and that the boundary-erosion theme is not mainly about private life."
+  },
+  "decision": {
+    "status": "Approved",
+    "decided_by": "mrryf",
+    "decided_on": "2026-12-10",
+    "note": "Approved in the checklist of pull request #12."
+  }
+}

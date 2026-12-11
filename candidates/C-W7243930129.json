@@ -1,0 +1,619 @@
+{
+  "id": "C-W7243930129",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7243930129",
+  "title": "Technostress and job satisfaction among healthcare workers: Implications for health service delivery in the digital era",
+  "authors": [
+    "Serpil Çelik Durmuş",
+    "Beyza Türkcan",
+    "Merve Akıncı"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-05",
+  "type": "article",
+  "language": "en",
+  "doi": "10.1177/10519815261509547",
+  "url": "https://doi.org/10.1177/10519815261509547",
+  "found_on": "Work",
+  "abstract_inverted_index": {
+    "Background": [
+      0
+    ],
+    "Healthcare": [
+      1,
+      239
+    ],
+    "workers": [
+      2,
+      49,
+      76,
+      98,
+      233
+    ],
+    "in": [
+      3,
+      208,
+      252
+    ],
+    "the": [
+      4,
+      71,
+      111,
+      136,
+      162,
+      185
+    ],
+    "digital": [
+      5,
+      250
+    ],
+    "era": [
+      6
+    ],
+    "frequently": [
+      7
+    ],
+    "encounter": [
+      8
+    ],
+    "technological": [
+      9
+    ],
+    "demands": [
+      10
+    ],
+    "that": [
+      11,
+      161
+    ],
+    "contribute": [
+      12
+    ],
+    "to": [
+      13,
+      33,
+      101,
+      146,
+      150,
+      245
+    ],
+    "technostress,": [
+      14
+    ],
+    "which": [
+      15
+    ],
+    "is": [
+      16,
+      32
+    ],
+    "subsequently": [
+      17
+    ],
+    "associated": [
+      18,
+      134,
+      167,
+      235
+    ],
+    "with": [
+      19,
+      41,
+      121,
+      135,
+      168,
+      236
+    ],
+    "their": [
+      20
+    ],
+    "overall": [
+      21,
+      163
+    ],
+    "job": [
+      22,
+      45,
+      114,
+      141,
+      169,
+      211,
+      237
+    ],
+    "satisfaction": [
+      23,
+      46,
+      115,
+      138,
+      170,
+      212
+    ],
+    "and": [
+      24,
+      43,
+      50,
+      59,
+      67,
+      87,
+      127,
+      210,
+      221,
+      248
+    ],
+    "well-being.": [
+      25
+    ],
+    "Objective": [
+      26
+    ],
+    "The": [
+      27,
+      93,
+      113
+    ],
+    "aim": [
+      28
+    ],
+    "of": [
+      29,
+      96,
+      140,
+      184,
+      229
+    ],
+    "this": [
+      30
+    ],
+    "study": [
+      31,
+      72
+    ],
+    "analytically": [
+      34
+    ],
+    "evaluate": [
+      35
+    ],
+    "how": [
+      36
+    ],
+    "specific": [
+      37
+    ],
+    "technostress": [
+      38,
+      94,
+      209,
+      230,
+      247
+    ],
+    "dimensions": [
+      39
+    ],
+    "associate": [
+      40
+    ],
+    "intrinsic": [
+      42,
+      126,
+      137
+    ],
+    "extrinsic": [
+      44,
+      128,
+      151
+    ],
+    "among": [
+      47,
+      110,
+      231
+    ],
+    "healthcare": [
+      48,
+      75,
+      97,
+      232
+    ],
+    "identify": [
+      51
+    ],
+    "key": [
+      52
+    ],
+    "explanatory": [
+      53,
+      194
+    ],
+    "subdimensions": [
+      54
+    ],
+    "while": [
+      55
+    ],
+    "controlling": [
+      56
+    ],
+    "for": [
+      57
+    ],
+    "demographic": [
+      58
+    ],
+    "professional": [
+      60
+    ],
+    "characteristics.": [
+      61
+    ],
+    "Methods": [
+      62
+    ],
+    "Conducted": [
+      63
+    ],
+    "using": [
+      64,
+      82
+    ],
+    "a": [
+      65,
+      122,
+      191
+    ],
+    "descriptive": [
+      66,
+      83
+    ],
+    "correlational": [
+      68
+    ],
+    "research": [
+      69
+    ],
+    "design,": [
+      70
+    ],
+    "included": [
+      73
+    ],
+    "188": [
+      74
+    ],
+    "as": [
+      77,
+      190
+    ],
+    "participants.": [
+      78
+    ],
+    "Data": [
+      79
+    ],
+    "were": [
+      80,
+      108,
+      213
+    ],
+    "evaluated": [
+      81
+    ],
+    "statistics,": [
+      84
+    ],
+    "correlation": [
+      85
+    ],
+    "analysis,": [
+      86
+    ],
+    "multivariable": [
+      88
+    ],
+    "linear": [
+      89
+    ],
+    "regression": [
+      90,
+      154
+    ],
+    "methods.": [
+      91
+    ],
+    "Results": [
+      92
+    ],
+    "level": [
+      95,
+      116
+    ],
+    "was": [
+      99,
+      117,
+      132,
+      144,
+      165
+    ],
+    "found": [
+      100,
+      145
+    ],
+    "be": [
+      102,
+      147
+    ],
+    "above": [
+      103,
+      119
+    ],
+    "average.": [
+      104
+    ],
+    "Significant": [
+      105
+    ],
+    "positive": [
+      106,
+      123
+    ],
+    "relationships": [
+      107
+    ],
+    "identified": [
+      109,
+      214
+    ],
+    "sub-dimensions.": [
+      112
+    ],
+    "also": [
+      118
+    ],
+    "average,": [
+      120
+    ],
+    "relationship": [
+      124
+    ],
+    "between": [
+      125
+    ],
+    "satisfaction.": [
+      129,
+      152,
+      238
+    ],
+    "While": [
+      130
+    ],
+    "techno-complexity": [
+      131,
+      188
+    ],
+    "negatively": [
+      133,
+      234
+    ],
+    "sub-dimension": [
+      139
+    ],
+    "satisfaction,": [
+      142
+    ],
+    "techno-uncertainty": [
+      143
+    ],
+    "positively": [
+      148
+    ],
+    "related": [
+      149
+    ],
+    "Multivariable": [
+      153
+    ],
+    "analysis": [
+      155
+    ],
+    "incorporating": [
+      156
+    ],
+    "control": [
+      157
+    ],
+    "variables": [
+      158,
+      159
+    ],
+    "revealed": [
+      160
+    ],
+    "model": [
+      164
+    ],
+    "significantly": [
+      166
+    ],
+    "(R2": [
+      171
+    ],
+    "=": [
+      172,
+      177,
+      180,
+      198
+    ],
+    ".129,": [
+      173
+    ],
+    "F": [
+      174
+    ],
+    "(7,": [
+      175
+    ],
+    "180)": [
+      176
+    ],
+    "3.82,": [
+      178
+    ],
+    "p": [
+      179,
+      197
+    ],
+    ".001),": [
+      181
+    ],
+    "explaining": [
+      182
+    ],
+    "12.9%": [
+      183
+    ],
+    "variance.": [
+      186
+    ],
+    "Specifically,": [
+      187
+    ],
+    "emerged": [
+      189
+    ],
+    "significant": [
+      192,
+      206
+    ],
+    "negative": [
+      193
+    ],
+    "variable": [
+      195
+    ],
+    "(β=-0.215,": [
+      196
+    ],
+    ".012),": [
+      199
+    ],
+    "highlighting": [
+      200
+    ],
+    "its": [
+      201
+    ],
+    "unique": [
+      202
+    ],
+    "detrimental": [
+      203
+    ],
+    "role.": [
+      204
+    ],
+    "Additionally,": [
+      205
+    ],
+    "differences": [
+      207
+    ],
+    "based": [
+      215
+    ],
+    "on": [
+      216
+    ],
+    "participants'": [
+      217
+    ],
+    "education": [
+      218
+    ],
+    "levels,": [
+      219
+    ],
+    "professions,": [
+      220
+    ],
+    "gender": [
+      222
+    ],
+    "(p": [
+      223
+    ],
+    "<": [
+      224
+    ],
+    ".05).": [
+      225
+    ],
+    "Conclusions": [
+      226
+    ],
+    "High": [
+      227
+    ],
+    "levels": [
+      228
+    ],
+    "institutions": [
+      240
+    ],
+    "should": [
+      241
+    ],
+    "implement": [
+      242
+    ],
+    "targeted": [
+      243
+    ],
+    "interventions": [
+      244
+    ],
+    "mitigate": [
+      246
+    ],
+    "enhance": [
+      249
+    ],
+    "well-being": [
+      251
+    ],
+    "clinical": [
+      253
+    ],
+    "settings.": [
+      254
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-11T1116Z",
+    "discovered_on": "2026-12-11",
+    "source": "openalex",
+    "facet": "F3",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22techno-unreliability%22+OR+%22techno-complexity%22+OR+%22technology+hassles%22+OR+%22technical+difficulties%22+OR+%22technical+problems%22+OR+%22system+usability%22+OR+%22enterprise+software%22+OR+%22IT+support%22+OR+%22technische+St%C3%B6rungen%22+OR+%22IT-Support%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-13%2Cto_publication_date%3A2026-12-11%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "unclear",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "met"
+    },
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Consider inclusion",
+    "reason": "The study surveys 188 healthcare workers and relates technostress dimensions, such as techno-complexity and techno-uncertainty, to intrinsic and extrinsic job satisfaction. Three criteria are met: it addresses the system and usability facet (F3), it examines a satisfaction effect, and its cause is a design-related feature of digital work. The criterion that tips the recommendation is work context, which screening left unclear. These are employees examined in their work, not patients or students, but the scope limits the population to white-collar and knowledge work. The abstract names no specific roles beyond 'professions', so it is unclear whether clinical staff fall inside that limit. The reviewer should decide whether this population is acceptable. The abstract's closing call for interventions is not what the study examines, so it does not count against inclusion."
+  },
+  "decision": {
+    "status": "Rejected",
+    "decided_by": "mrryf",
+    "decided_on": "2026-12-11",
+    "note": "Not approved in the checklist of pull request #17."
+  }
+}

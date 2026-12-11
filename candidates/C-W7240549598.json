@@ -1,0 +1,555 @@
+{
+  "id": "C-W7240549598",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7240549598",
+  "title": "A Safety Management and Hazard Identification in Mivan Aluminium Formwork Operations: A Qualitative Hira-Based Case Study",
+  "authors": [
+    "Saravanan R Bishnu Prasad Nayak"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-11-28",
+  "type": "article",
+  "language": "en",
+  "doi": "10.5281/zenodo.24618448",
+  "url": "https://doi.org/10.5281/zenodo.24618448",
+  "found_on": "Zenodo (CERN European Organization for Nuclear Research)",
+  "abstract_inverted_index": {
+    "Mivan": [
+      0,
+      47,
+      189
+    ],
+    "aluminium": [
+      1
+    ],
+    "formwork": [
+      2,
+      48,
+      190
+    ],
+    "is": [
+      3
+    ],
+    "a": [
+      4,
+      51,
+      161
+    ],
+    "repetitive": [
+      5
+    ],
+    "construction": [
+      6
+    ],
+    "system": [
+      7
+    ],
+    "used": [
+      8
+    ],
+    "for": [
+      9,
+      46,
+      184
+    ],
+    "casting": [
+      10
+    ],
+    "walls,": [
+      11
+    ],
+    "slabs": [
+      12
+    ],
+    "and": [
+      13,
+      20,
+      27,
+      33,
+      43,
+      63,
+      80,
+      83,
+      87,
+      103,
+      109,
+      124,
+      142,
+      148
+    ],
+    "other": [
+      14
+    ],
+    "structuralelements.": [
+      15
+    ],
+    "Its": [
+      16
+    ],
+    "installation,": [
+      17
+    ],
+    "alignment,": [
+      18
+    ],
+    "concreting": [
+      19
+    ],
+    "dismantling": [
+      21
+    ],
+    "involve": [
+      22
+    ],
+    "work": [
+      23
+    ],
+    "at": [
+      24
+    ],
+    "height,": [
+      25
+    ],
+    "manual": [
+      26
+    ],
+    "mechanical": [
+      28
+    ],
+    "handling,temporary": [
+      29
+    ],
+    "platforms,": [
+      30
+    ],
+    "lifting": [
+      31
+    ],
+    "operations": [
+      32,
+      49
+    ],
+    "portable": [
+      34,
+      88
+    ],
+    "power": [
+      35
+    ],
+    "tools.": [
+      36
+    ],
+    "This": [
+      37
+    ],
+    "paper": [
+      38,
+      130
+    ],
+    "examines": [
+      39
+    ],
+    "the": [
+      40,
+      58
+    ],
+    "occupational": [
+      41
+    ],
+    "health": [
+      42
+    ],
+    "safetyarrangements": [
+      44
+    ],
+    "documented": [
+      45
+    ],
+    "through": [
+      50
+    ],
+    "descriptive": [
+      52
+    ],
+    "qualitative": [
+      53
+    ],
+    "case-study": [
+      54
+    ],
+    "approach.": [
+      55
+    ],
+    "Theanalysis": [
+      56
+    ],
+    "draws": [
+      57
+    ],
+    "operational": [
+      59
+    ],
+    "procedures,": [
+      60
+    ],
+    "hazard": [
+      61
+    ],
+    "identification": [
+      62
+    ],
+    "risk": [
+      64,
+      172
+    ],
+    "assessment": [
+      65
+    ],
+    "(HIRA)": [
+      66
+    ],
+    "entries,": [
+      67
+    ],
+    "inspection": [
+      68
+    ],
+    "observationsand": [
+      69
+    ],
+    "checklists": [
+      70
+    ],
+    "reproduced": [
+      71
+    ],
+    "therein.": [
+      72
+    ],
+    "The": [
+      73,
+      129,
+      178
+    ],
+    "HIRA": [
+      74
+    ],
+    "identifies": [
+      75
+    ],
+    "external": [
+      76
+    ],
+    "walkway-bracket": [
+      77
+    ],
+    "erection,": [
+      78
+    ],
+    "wall": [
+      79
+    ],
+    "slab": [
+      81
+    ],
+    "shuttering": [
+      82
+    ],
+    "deshuttering,": [
+      84
+    ],
+    "edge-protection": [
+      85
+    ],
+    "installation": [
+      86
+    ],
+    "power-tool": [
+      89
+    ],
+    "use": [
+      90,
+      100
+    ],
+    "as": [
+      91
+    ],
+    "activities": [
+      92
+    ],
+    "requiring": [
+      93
+    ],
+    "planned": [
+      94
+    ],
+    "controls.": [
+      95
+    ],
+    "Reported": [
+      96
+    ],
+    "siteobservations": [
+      97
+    ],
+    "include": [
+      98
+    ],
+    "inconsistent": [
+      99
+    ],
+    "of": [
+      101,
+      126
+    ],
+    "helmets": [
+      102
+    ],
+    "eye": [
+      104
+    ],
+    "protection,": [
+      105,
+      145
+    ],
+    "compressed-air": [
+      106
+    ],
+    "cleaning,": [
+      107
+    ],
+    "oil": [
+      108
+    ],
+    "coolant": [
+      110
+    ],
+    "leakage,": [
+      111
+    ],
+    "metalchip": [
+      112
+    ],
+    "accumulation,": [
+      113
+    ],
+    "defective": [
+      114
+    ],
+    "grinder": [
+      115
+    ],
+    "tool": [
+      116
+    ],
+    "rests,": [
+      117
+    ],
+    "unsecured": [
+      118
+    ],
+    "gas": [
+      119
+    ],
+    "cylinders,": [
+      120
+    ],
+    "unsafe": [
+      121
+    ],
+    "electrical": [
+      122
+    ],
+    "connections": [
+      123
+    ],
+    "deterioration": [
+      125
+    ],
+    "5S": [
+      127
+    ],
+    "housekeeping.": [
+      128
+    ],
+    "synthesizes": [
+      131
+    ],
+    "these": [
+      132
+    ],
+    "findings": [
+      133,
+      179
+    ],
+    "into": [
+      134
+    ],
+    "an": [
+      135
+    ],
+    "integrated": [
+      136
+    ],
+    "framework": [
+      137
+    ],
+    "combining": [
+      138
+    ],
+    "engineered": [
+      139
+    ],
+    "temporary": [
+      140
+    ],
+    "works": [
+      141
+    ],
+    "collective": [
+      143
+    ],
+    "fall": [
+      144
+    ],
+    "task": [
+      146
+    ],
+    "planning": [
+      147
+    ],
+    "permit": [
+      149
+    ],
+    "controls,": [
+      150
+    ],
+    "worker": [
+      151
+    ],
+    "competence,": [
+      152
+    ],
+    "equipment": [
+      153
+    ],
+    "inspection,": [
+      154
+    ],
+    "PPE,": [
+      155
+    ],
+    "housekeepingand": [
+      156
+    ],
+    "corrective-action": [
+      157
+    ],
+    "assurance.": [
+      158
+    ],
+    "It": [
+      159
+    ],
+    "provides": [
+      160
+    ],
+    "complete": [
+      162
+    ],
+    "accident": [
+      163
+    ],
+    "dataset,": [
+      164
+    ],
+    "workforce": [
+      165
+    ],
+    "exposure": [
+      166
+    ],
+    "hours": [
+      167
+    ],
+    "or": [
+      168,
+      174
+    ],
+    "before-and-aftermeasurements;": [
+      169
+    ],
+    "therefore,": [
+      170
+    ],
+    "statistical": [
+      171
+    ],
+    "reduction": [
+      173
+    ],
+    "measured": [
+      175
+    ],
+    "safety-performance": [
+      176
+    ],
+    "improvement.": [
+      177
+    ],
+    "provide": [
+      180
+    ],
+    "atraceable,": [
+      181
+    ],
+    "practice-oriented": [
+      182
+    ],
+    "basis": [
+      183
+    ],
+    "strengthening": [
+      185
+    ],
+    "HSE": [
+      186
+    ],
+    "implementation": [
+      187
+    ],
+    "in": [
+      188
+    ],
+    "projects.": [
+      191
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-11T1116Z",
+    "discovered_on": "2026-12-11",
+    "source": "openalex",
+    "facet": "F3",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22techno-unreliability%22+OR+%22techno-complexity%22+OR+%22technology+hassles%22+OR+%22technical+difficulties%22+OR+%22technical+problems%22+OR+%22system+usability%22+OR+%22enterprise+software%22+OR+%22IT+support%22+OR+%22technische+St%C3%B6rungen%22+OR+%22IT-Support%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-13%2Cto_publication_date%3A2026-12-11%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "not_met",
+      "facet": "not_met",
+      "impact": "not_met",
+      "digital_lever": "not_met"
+    },
+    "exclusion_signals": [],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

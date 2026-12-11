@@ -1,0 +1,655 @@
+{
+  "id": "C-W7250252730",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7250252730",
+  "title": "AI-supported virtual scenarios in tourism education: a quasi-experimental study of students’ adaptation to artificial ıntelligence and foreign language engagement",
+  "authors": [
+    "Yetkin Bulut",
+    "Esen GENÇ",
+    "Ahmet Aycan",
+    "Özlem Dönmez Bulut"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-11",
+  "type": "article",
+  "language": "en",
+  "doi": "10.1108/jhtt-07-2026-0958",
+  "url": "https://doi.org/10.1108/jhtt-07-2026-0958",
+  "found_on": "Journal of Hospitality and Tourism Technology",
+  "abstract_inverted_index": {
+    "Purpose": [
+      0
+    ],
+    "This": [
+      1
+    ],
+    "study": [
+      2,
+      214
+    ],
+    "aims": [
+      3
+    ],
+    "to": [
+      4,
+      22
+    ],
+    "examine": [
+      5
+    ],
+    "whether": [
+      6
+    ],
+    "an": [
+      7,
+      236
+    ],
+    "artificial": [
+      8
+    ],
+    "intelligence": [
+      9
+    ],
+    "(AI)-supported": [
+      10
+    ],
+    "virtual": [
+      11,
+      69
+    ],
+    "scenario": [
+      12
+    ],
+    "intervention": [
+      13,
+      243
+    ],
+    "is": [
+      14
+    ],
+    "associated": [
+      15
+    ],
+    "with": [
+      16,
+      28,
+      45,
+      223
+    ],
+    "gains": [
+      17,
+      199
+    ],
+    "in": [
+      18,
+      25,
+      102,
+      190
+    ],
+    "tourism": [
+      19,
+      52,
+      70
+    ],
+    "students’": [
+      20
+    ],
+    "adaptation": [
+      21,
+      119,
+      220
+    ],
+    "AI": [
+      23,
+      118,
+      184
+    ],
+    "and": [
+      24,
+      72,
+      90,
+      96,
+      120,
+      136,
+      149,
+      160,
+      165,
+      173,
+      186,
+      203,
+      221,
+      234
+    ],
+    "their": [
+      26
+    ],
+    "engagement": [
+      27,
+      123,
+      222
+    ],
+    "English": [
+      29,
+      121,
+      188
+    ],
+    "language": [
+      30,
+      122
+    ],
+    "learning,": [
+      31
+    ],
+    "two": [
+      32,
+      98
+    ],
+    "capacities": [
+      33
+    ],
+    "usually": [
+      34
+    ],
+    "developed": [
+      35
+    ],
+    "separately.": [
+      36
+    ],
+    "Design/methodology/approach": [
+      37
+    ],
+    "A": [
+      38
+    ],
+    "quasi-experimental": [
+      39
+    ],
+    "pretest–posttest": [
+      40
+    ],
+    "control-group": [
+      41
+    ],
+    "design": [
+      42,
+      233
+    ],
+    "was": [
+      43
+    ],
+    "combined": [
+      44
+    ],
+    "a": [
+      46,
+      103,
+      137,
+      144,
+      241
+    ],
+    "qualitative": [
+      47
+    ],
+    "strand.": [
+      48
+    ],
+    "Data": [
+      49
+    ],
+    "from": [
+      50
+    ],
+    "67": [
+      51
+    ],
+    "undergraduates": [
+      53
+    ],
+    "were": [
+      54,
+      94,
+      100,
+      115
+    ],
+    "analysed.": [
+      55
+    ],
+    "The": [
+      56,
+      154,
+      198,
+      213
+    ],
+    "experimental": [
+      57
+    ],
+    "group": [
+      58,
+      75
+    ],
+    "(n": [
+      59,
+      76
+    ],
+    "=": [
+      60,
+      77,
+      125
+    ],
+    "35)": [
+      61
+    ],
+    "completed": [
+      62
+    ],
+    "four": [
+      63
+    ],
+    "weekly": [
+      64
+    ],
+    "90-minute": [
+      65
+    ],
+    "sessions": [
+      66
+    ],
+    "of": [
+      67,
+      88,
+      112,
+      140
+    ],
+    "AI-supported": [
+      68
+    ],
+    "scenarios,": [
+      71
+    ],
+    "the": [
+      73,
+      80,
+      97,
+      167,
+      191
+    ],
+    "control": [
+      74
+    ],
+    "32)": [
+      78
+    ],
+    "covered": [
+      79
+    ],
+    "same": [
+      81,
+      192
+    ],
+    "topics": [
+      82
+    ],
+    "through": [
+      83,
+      239
+    ],
+    "conventional": [
+      84
+    ],
+    "instruction.": [
+      85
+    ],
+    "Mixed": [
+      86
+    ],
+    "analysis": [
+      87,
+      93
+    ],
+    "variance": [
+      89
+    ],
+    "inductive": [
+      91
+    ],
+    "thematic": [
+      92
+    ],
+    "used,": [
+      95
+    ],
+    "strands": [
+      99
+    ],
+    "integrated": [
+      101
+    ],
+    "joint": [
+      104
+    ],
+    "display.": [
+      105
+    ],
+    "Findings": [
+      106
+    ],
+    "Significant": [
+      107
+    ],
+    "Group": [
+      108
+    ],
+    "×": [
+      109
+    ],
+    "Time": [
+      110
+    ],
+    "interactions": [
+      111
+    ],
+    "similar": [
+      113
+    ],
+    "size": [
+      114
+    ],
+    "found": [
+      116
+    ],
+    "for": [
+      117,
+      127
+    ],
+    "(ηp2": [
+      124
+    ],
+    "0.22": [
+      126
+    ],
+    "each).": [
+      128
+    ],
+    "Students": [
+      129
+    ],
+    "reported": [
+      130
+    ],
+    "reduced": [
+      131
+    ],
+    "speaking": [
+      132
+    ],
+    "anxiety,": [
+      133
+    ],
+    "increased": [
+      134
+    ],
+    "motivation": [
+      135
+    ],
+    "stronger": [
+      138
+    ],
+    "sense": [
+      139
+    ],
+    "professional": [
+      141,
+      187,
+      224
+    ],
+    "preparation,": [
+      142
+    ],
+    "while": [
+      143
+    ],
+    "minority": [
+      145
+    ],
+    "noted": [
+      146
+    ],
+    "limited": [
+      147
+    ],
+    "realism": [
+      148
+    ],
+    "technical": [
+      150
+    ],
+    "problems.": [
+      151
+    ],
+    "Research": [
+      152
+    ],
+    "limitations/implications": [
+      153
+    ],
+    "small": [
+      155
+    ],
+    "single-institution": [
+      156
+    ],
+    "sample,": [
+      157
+    ],
+    "intact": [
+      158
+    ],
+    "classes": [
+      159
+    ],
+    "self-report": [
+      161
+    ],
+    "measures": [
+      162,
+      172
+    ],
+    "limit": [
+      163
+    ],
+    "generalisability": [
+      164
+    ],
+    "make": [
+      166
+    ],
+    "findings": [
+      168
+    ],
+    "associational.": [
+      169
+    ],
+    "Objective": [
+      170
+    ],
+    "performance": [
+      171,
+      209
+    ],
+    "longitudinal": [
+      174
+    ],
+    "designs": [
+      175
+    ],
+    "are": [
+      176
+    ],
+    "needed.": [
+      177
+    ],
+    "Practical": [
+      178
+    ],
+    "implications": [
+      179
+    ],
+    "Tourism": [
+      180
+    ],
+    "educators": [
+      181
+    ],
+    "can": [
+      182,
+      226
+    ],
+    "embed": [
+      183
+    ],
+    "interaction": [
+      185
+    ],
+    "practice": [
+      189
+    ],
+    "role-based": [
+      193
+    ],
+    "task": [
+      194
+    ],
+    "within": [
+      195,
+      230
+    ],
+    "existing": [
+      196
+    ],
+    "courses.": [
+      197
+    ],
+    "concern": [
+      200
+    ],
+    "classroom": [
+      201
+    ],
+    "dispositions": [
+      202
+    ],
+    "carry": [
+      204
+    ],
+    "no": [
+      205
+    ],
+    "evidence": [
+      206,
+      217
+    ],
+    "about": [
+      207
+    ],
+    "workplace": [
+      208
+    ],
+    "or": [
+      210
+    ],
+    "employability.": [
+      211
+    ],
+    "Originality/value": [
+      212
+    ],
+    "provides": [
+      215
+    ],
+    "initial": [
+      216
+    ],
+    "that": [
+      218
+    ],
+    "technological": [
+      219
+    ],
+    "communication": [
+      225
+    ],
+    "be": [
+      227
+    ],
+    "fostered": [
+      228
+    ],
+    "jointly": [
+      229
+    ],
+    "one": [
+      231
+    ],
+    "instructional": [
+      232
+    ],
+    "proposes": [
+      235
+    ],
+    "experiential": [
+      237
+    ],
+    "mechanism": [
+      238
+    ],
+    "which": [
+      240
+    ],
+    "single": [
+      242
+    ],
+    "may": [
+      244
+    ],
+    "act": [
+      245
+    ],
+    "on": [
+      246
+    ],
+    "both.": [
+      247
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-11T1116Z",
+    "discovered_on": "2026-12-11",
+    "source": "openalex",
+    "facet": "F3",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22techno-unreliability%22+OR+%22techno-complexity%22+OR+%22technology+hassles%22+OR+%22technical+difficulties%22+OR+%22technical+problems%22+OR+%22system+usability%22+OR+%22enterprise+software%22+OR+%22IT+support%22+OR+%22technische+St%C3%B6rungen%22+OR+%22IT-Support%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-13%2Cto_publication_date%3A2026-12-11%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "not_met",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "not_met"
+    },
+    "exclusion_signals": [
+      "wrong_population",
+      "digital_as_treatment"
+    ],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

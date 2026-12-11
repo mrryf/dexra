@@ -1,0 +1,710 @@
+{
+  "id": "C-W7247807654",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7247807654",
+  "title": "SMART CONTRACT-BASED EDUCATIONAL FUND MANAGEMENT AND MONITORING SYSTEM",
+  "authors": [
+    "JANAPATI NEERAJ",
+    "M.NARASIMHA YADAV"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-07",
+  "type": "article",
+  "language": "en",
+  "doi": "10.64751/ijdim.2026.v5.n4.1518",
+  "url": "https://doi.org/10.64751/ijdim.2026.v5.n4.1518",
+  "found_on": "International Journal of Data Science and IoT Management System",
+  "abstract_inverted_index": {
+    "Colleges": [
+      0
+    ],
+    "and": [
+      1,
+      6,
+      40,
+      42,
+      46,
+      70,
+      74,
+      83,
+      97,
+      122,
+      144,
+      146,
+      175,
+      203,
+      211,
+      225,
+      232,
+      243,
+      269,
+      278
+    ],
+    "universities": [
+      2
+    ],
+    "have": [
+      3,
+      11,
+      21
+    ],
+    "numerous": [
+      4,
+      22
+    ],
+    "academic": [
+      5,
+      56
+    ],
+    "operational": [
+      7
+    ],
+    "activities": [
+      8
+    ],
+    "that": [
+      9,
+      19,
+      50,
+      60,
+      271
+    ],
+    "they": [
+      10,
+      20
+    ],
+    "to": [
+      12,
+      24,
+      44,
+      79,
+      133,
+      163,
+      183,
+      275
+    ],
+    "run.": [
+      13
+    ],
+    "Their": [
+      14
+    ],
+    "financial": [
+      15
+    ],
+    "operations": [
+      16
+    ],
+    "are": [
+      17,
+      61
+    ],
+    "such": [
+      18,
+      220
+    ],
+    "transactions": [
+      23,
+      136,
+      193
+    ],
+    "facilitate": [
+      25
+    ],
+    "the": [
+      26,
+      86,
+      126,
+      139,
+      165,
+      168,
+      192,
+      196,
+      218,
+      237,
+      248,
+      257,
+      280
+    ],
+    "development": [
+      27
+    ],
+    "of": [
+      28,
+      37,
+      72,
+      81,
+      141,
+      148,
+      167,
+      198,
+      208,
+      217,
+      239,
+      259
+    ],
+    "infrastructure,": [
+      29
+    ],
+    "scholarships,": [
+      30
+    ],
+    "research": [
+      31
+    ],
+    "funding,": [
+      32
+    ],
+    "student": [
+      33,
+      98
+    ],
+    "welfare": [
+      34
+    ],
+    "programs,": [
+      35
+    ],
+    "maintenance": [
+      36
+    ],
+    "campus": [
+      38
+    ],
+    "facilities,": [
+      39
+    ],
+    "salaries": [
+      41
+    ],
+    "payments": [
+      43
+    ],
+    "employees": [
+      45
+    ],
+    "vendors.": [
+      47
+    ],
+    "Another": [
+      48
+    ],
+    "issue": [
+      49
+    ],
+    "has": [
+      51
+    ],
+    "recurrently": [
+      52
+    ],
+    "been": [
+      53
+    ],
+    "experienced": [
+      54
+    ],
+    "in": [
+      55,
+      85,
+      119,
+      138,
+      161,
+      195
+    ],
+    "institutions": [
+      57
+    ],
+    "particularly": [
+      58
+    ],
+    "those": [
+      59
+    ],
+    "either": [
+      62
+    ],
+    "government": [
+      63
+    ],
+    "or": [
+      64
+    ],
+    "privately": [
+      65
+    ],
+    "funded": [
+      66
+    ],
+    "is": [
+      67,
+      76,
+      171
+    ],
+    "poor": [
+      68
+    ],
+    "tracking": [
+      69
+    ],
+    "misappropriation": [
+      71
+    ],
+    "funds": [
+      73,
+      115,
+      149,
+      242,
+      249
+    ],
+    "this": [
+      75
+    ],
+    "usually": [
+      77
+    ],
+    "attributed": [
+      78
+    ],
+    "lack": [
+      80
+    ],
+    "transparency": [
+      82
+    ],
+    "accountability": [
+      84,
+      268
+    ],
+    "existing": [
+      87
+    ],
+    "system.": [
+      88
+    ],
+    "These": [
+      89
+    ],
+    "issues": [
+      90
+    ],
+    "may": [
+      91
+    ],
+    "postpone": [
+      92
+    ],
+    "progress,": [
+      93
+    ],
+    "slow": [
+      94
+    ],
+    "down": [
+      95
+    ],
+    "research,": [
+      96
+    ],
+    "performance.": [
+      99
+    ],
+    "To": [
+      100
+    ],
+    "deal": [
+      101
+    ],
+    "with": [
+      102
+    ],
+    "this,": [
+      103
+    ],
+    "we": [
+      104
+    ],
+    "would": [
+      105
+    ],
+    "suggest": [
+      106
+    ],
+    "a": [
+      107,
+      120,
+      156
+    ],
+    "smart": [
+      108
+    ],
+    "College": [
+      109,
+      157
+    ],
+    "Fund": [
+      110,
+      158
+    ],
+    "Utilization": [
+      111,
+      159
+    ],
+    "Tracker": [
+      112,
+      160
+    ],
+    "through": [
+      113
+    ],
+    "which": [
+      114,
+      189
+    ],
+    "could": [
+      116
+    ],
+    "be": [
+      117,
+      251
+    ],
+    "managed": [
+      118
+    ],
+    "safe": [
+      121
+    ],
+    "transparent": [
+      123
+    ],
+    "manner": [
+      124
+    ],
+    "within": [
+      125
+    ],
+    "institution.": [
+      127
+    ],
+    "This": [
+      128,
+      153
+    ],
+    "system": [
+      129,
+      178
+    ],
+    "uses": [
+      130
+    ],
+    "blockchain": [
+      131,
+      181
+    ],
+    "technology": [
+      132,
+      182
+    ],
+    "trace": [
+      134
+    ],
+    "all": [
+      135,
+      191
+    ],
+    "involved": [
+      137,
+      194
+    ],
+    "process": [
+      140,
+      238
+    ],
+    "distributing,": [
+      142
+    ],
+    "approving,": [
+      143
+    ],
+    "disbursing": [
+      145
+    ],
+    "utilization": [
+      147
+    ],
+    "at": [
+      150
+    ],
+    "each": [
+      151
+    ],
+    "point.": [
+      152
+    ],
+    "project": [
+      154
+    ],
+    "proposes": [
+      155
+    ],
+    "order": [
+      162
+    ],
+    "ensure": [
+      164
+    ],
+    "administration": [
+      166
+    ],
+    "institutional": [
+      169
+    ],
+    "money": [
+      170
+    ],
+    "done": [
+      172
+    ],
+    "safely,": [
+      173
+    ],
+    "openly,": [
+      174
+    ],
+    "effectively.": [
+      176
+    ],
+    "The": [
+      177,
+      253
+    ],
+    "relies": [
+      179
+    ],
+    "on": [
+      180,
+      246
+    ],
+    "establish": [
+      184
+    ],
+    "an": [
+      185
+    ],
+    "impervious,": [
+      186
+    ],
+    "indisputable": [
+      187
+    ],
+    "registry": [
+      188
+    ],
+    "records": [
+      190
+    ],
+    "allocation": [
+      197
+    ],
+    "funds,": [
+      199
+    ],
+    "their": [
+      200
+    ],
+    "approval,": [
+      201
+    ],
+    "payout,": [
+      202
+    ],
+    "usage.": [
+      204
+    ],
+    "By": [
+      205
+    ],
+    "eliminating": [
+      206
+    ],
+    "chances": [
+      207
+    ],
+    "human": [
+      209
+    ],
+    "error": [
+      210
+    ],
+    "unauthorized": [
+      212
+    ],
+    "usage,": [
+      213
+    ],
+    "it": [
+      214
+    ],
+    "enhances": [
+      215
+    ],
+    "confidence": [
+      216
+    ],
+    "stakeholders,": [
+      219
+    ],
+    "as": [
+      221
+    ],
+    "administrators,": [
+      222
+    ],
+    "auditors,": [
+      223
+    ],
+    "sponsors,": [
+      224
+    ],
+    "governmental": [
+      226
+    ],
+    "bodies.": [
+      227
+    ],
+    "Smart": [
+      228
+    ],
+    "contracts": [
+      229
+    ],
+    "reduce": [
+      230
+    ],
+    "delays": [
+      231
+    ],
+    "increase": [
+      233
+    ],
+    "productivity": [
+      234
+    ],
+    "by": [
+      235,
+      264
+    ],
+    "automating": [
+      236
+    ],
+    "paying": [
+      240
+    ],
+    "out": [
+      241
+    ],
+    "imposing": [
+      244
+    ],
+    "limits": [
+      245
+    ],
+    "how": [
+      247
+    ],
+    "can": [
+      250
+    ],
+    "utilized.": [
+      252
+    ],
+    "proposed": [
+      254
+    ],
+    "strategy": [
+      255
+    ],
+    "addresses": [
+      256
+    ],
+    "limitations": [
+      258
+    ],
+    "traditional": [
+      260
+    ],
+    "fund": [
+      261
+    ],
+    "management": [
+      262
+    ],
+    "systems": [
+      263
+    ],
+    "ensuring": [
+      265
+    ],
+    "real-time": [
+      266
+    ],
+    "visibility,": [
+      267
+    ],
+    "scalability": [
+      270
+    ],
+    "will": [
+      272
+    ],
+    "ultimately": [
+      273,
+      279
+    ],
+    "lead": [
+      274
+    ],
+    "improved": [
+      276,
+      281
+    ],
+    "decision-making": [
+      277
+    ],
+    "educational": [
+      282
+    ],
+    "outcomes.": [
+      283
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-11T1116Z",
+    "discovered_on": "2026-12-11",
+    "source": "openalex",
+    "facet": "F3",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22techno-unreliability%22+OR+%22techno-complexity%22+OR+%22technology+hassles%22+OR+%22technical+difficulties%22+OR+%22technical+problems%22+OR+%22system+usability%22+OR+%22enterprise+software%22+OR+%22IT+support%22+OR+%22technische+St%C3%B6rungen%22+OR+%22IT-Support%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-13%2Cto_publication_date%3A2026-12-11%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "not_met",
+      "facet": "not_met",
+      "impact": "not_met",
+      "digital_lever": "unclear"
+    },
+    "exclusion_signals": [
+      "wrong_population"
+    ],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

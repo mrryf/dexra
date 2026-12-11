@@ -1,0 +1,527 @@
+{
+  "id": "C-W7234706461",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7234706461",
+  "title": "Impact of Artificial Intelligence on IT Jobs: Opportunities, Displacement Risks, and Skill Transformation",
+  "authors": [
+    "Zaid Kamboo",
+    "Muaz Shaikh",
+    "Shinde Mayur",
+    "Vishwas Khamkar",
+    "Pranita Manjare"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-11-17",
+  "type": "article",
+  "language": "en",
+  "doi": "10.17148/imrjr.2026.031105",
+  "url": "https://doi.org/10.17148/imrjr.2026.031105",
+  "found_on": "IMRJR",
+  "abstract_inverted_index": {
+    "Artificial": [
+      0
+    ],
+    "intelligence": [
+      1
+    ],
+    "(AI),": [
+      2
+    ],
+    "particularly": [
+      3
+    ],
+    "generative": [
+      4
+    ],
+    "AI,": [
+      5
+    ],
+    "is": [
+      6,
+      12,
+      124,
+      164
+    ],
+    "changing": [
+      7
+    ],
+    "the": [
+      8,
+      22,
+      37,
+      46
+    ],
+    "way": [
+      9
+    ],
+    "information-technology": [
+      10
+    ],
+    "work": [
+      11
+    ],
+    "planned,": [
+      13
+    ],
+    "performed,": [
+      14
+    ],
+    "reviewed,": [
+      15
+    ],
+    "and": [
+      16,
+      36,
+      60,
+      74,
+      78,
+      118,
+      128,
+      144,
+      153,
+      159
+    ],
+    "delivered.": [
+      17
+    ],
+    "Its": [
+      18
+    ],
+    "influence": [
+      19
+    ],
+    "extends": [
+      20
+    ],
+    "beyond": [
+      21
+    ],
+    "automation": [
+      23
+    ],
+    "of": [
+      24,
+      48,
+      57,
+      96,
+      121
+    ],
+    "repetitive": [
+      25
+    ],
+    "activities": [
+      26
+    ],
+    "to": [
+      27,
+      86,
+      137,
+      174
+    ],
+    "include": [
+      28
+    ],
+    "task": [
+      29
+    ],
+    "redistribution,": [
+      30
+    ],
+    "productivity,": [
+      31
+    ],
+    "software": [
+      32,
+      67,
+      69
+    ],
+    "quality,": [
+      33
+    ],
+    "recruitment": [
+      34
+    ],
+    "expectations,": [
+      35
+    ],
+    "skills": [
+      38
+    ],
+    "required": [
+      39
+    ],
+    "across": [
+      40
+    ],
+    "technical": [
+      41
+    ],
+    "occupations.": [
+      42
+    ],
+    "This": [
+      43
+    ],
+    "paper": [
+      44,
+      141
+    ],
+    "examines": [
+      45
+    ],
+    "impact": [
+      47
+    ],
+    "AI": [
+      49,
+      87,
+      108
+    ],
+    "on": [
+      50,
+      66,
+      167
+    ],
+    "IT": [
+      51,
+      71
+    ],
+    "jobs": [
+      52
+    ],
+    "through": [
+      53
+    ],
+    "a": [
+      54,
+      177
+    ],
+    "narrative": [
+      55
+    ],
+    "review": [
+      56,
+      82
+    ],
+    "institutional": [
+      58
+    ],
+    "reports": [
+      59
+    ],
+    "selected": [
+      61
+    ],
+    "empirical": [
+      62
+    ],
+    "studies.": [
+      63
+    ],
+    "It": [
+      64
+    ],
+    "focuses": [
+      65
+    ],
+    "development,": [
+      68
+    ],
+    "testing,": [
+      70
+    ],
+    "support,": [
+      72
+    ],
+    "data": [
+      73
+    ],
+    "cloud": [
+      75
+    ],
+    "operations,": [
+      76
+    ],
+    "cybersecurity,": [
+      77
+    ],
+    "entry-level": [
+      79
+    ],
+    "employment.": [
+      80
+    ],
+    "The": [
+      81,
+      140,
+      162
+    ],
+    "indicates": [
+      83
+    ],
+    "that": [
+      84,
+      103,
+      149
+    ],
+    "exposure": [
+      85
+    ],
+    "should": [
+      88
+    ],
+    "not": [
+      89,
+      172
+    ],
+    "be": [
+      90,
+      105,
+      135
+    ],
+    "interpreted": [
+      91
+    ],
+    "as": [
+      92
+    ],
+    "an": [
+      93
+    ],
+    "equivalent": [
+      94
+    ],
+    "probability": [
+      95
+    ],
+    "job": [
+      97
+    ],
+    "loss.": [
+      98
+    ],
+    "Many": [
+      99
+    ],
+    "occupations": [
+      100
+    ],
+    "contain": [
+      101
+    ],
+    "tasks": [
+      102,
+      132
+    ],
+    "can": [
+      104
+    ],
+    "assisted": [
+      106
+    ],
+    "by": [
+      107
+    ],
+    "while": [
+      109
+    ],
+    "still": [
+      110
+    ],
+    "requiring": [
+      111
+    ],
+    "human": [
+      112
+    ],
+    "judgement,": [
+      113
+    ],
+    "domain": [
+      114
+    ],
+    "understanding,": [
+      115
+    ],
+    "verification,": [
+      116
+    ],
+    "communication,": [
+      117
+    ],
+    "accountability.": [
+      119
+    ],
+    "Evidence": [
+      120
+    ],
+    "productivity": [
+      122
+    ],
+    "improvement": [
+      123
+    ],
+    "promising": [
+      125
+    ],
+    "but": [
+      126
+    ],
+    "context-dependent,": [
+      127
+    ],
+    "results": [
+      129
+    ],
+    "from": [
+      130
+    ],
+    "controlled": [
+      131
+    ],
+    "cannot": [
+      133
+    ],
+    "automatically": [
+      134
+    ],
+    "generalised": [
+      136
+    ],
+    "every": [
+      138
+    ],
+    "workplace.": [
+      139
+    ],
+    "analyses": [
+      142
+    ],
+    "opportunities": [
+      143
+    ],
+    "displacement": [
+      145
+    ],
+    "risks,": [
+      146
+    ],
+    "identifies": [
+      147
+    ],
+    "capabilities": [
+      148
+    ],
+    "complement": [
+      150
+    ],
+    "AI-assisted": [
+      151
+    ],
+    "work,": [
+      152
+    ],
+    "presents": [
+      154
+    ],
+    "recommendations": [
+      155
+    ],
+    "for": [
+      156
+    ],
+    "students,": [
+      157
+    ],
+    "employers,": [
+      158
+    ],
+    "educational": [
+      160
+    ],
+    "institutions.": [
+      161
+    ],
+    "study": [
+      163
+    ],
+    "based": [
+      165
+    ],
+    "entirely": [
+      166
+    ],
+    "secondary": [
+      168
+    ],
+    "sources;": [
+      169
+    ],
+    "it": [
+      170
+    ],
+    "does": [
+      171
+    ],
+    "claim": [
+      173
+    ],
+    "have": [
+      175
+    ],
+    "conducted": [
+      176
+    ],
+    "primary": [
+      178
+    ],
+    "survey": [
+      179
+    ],
+    "or": [
+      180
+    ],
+    "generated": [
+      181
+    ],
+    "original": [
+      182
+    ],
+    "respondent": [
+      183
+    ],
+    "statistics.": [
+      184
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-11T1116Z",
+    "discovered_on": "2026-12-11",
+    "source": "openalex",
+    "facet": "F3",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22techno-unreliability%22+OR+%22techno-complexity%22+OR+%22technology+hassles%22+OR+%22technical+difficulties%22+OR+%22technical+problems%22+OR+%22system+usability%22+OR+%22enterprise+software%22+OR+%22IT+support%22+OR+%22technische+St%C3%B6rungen%22+OR+%22IT-Support%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-13%2Cto_publication_date%3A2026-12-11%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "met",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "met"
+    },
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Consider inclusion",
+    "reason": "This is a narrative review, which the scope allows, of how generative AI changes IT work: task redistribution, productivity, displacement risk and skill needs in software development, testing, IT support and related roles. Work context (IT employees, a knowledge-work population), facet F2 (AI tools that change the work) and digital lever (AI tooling) are met. The criterion that tips it to Consider is impact. The abstract treats productivity, which is a performance-related effect, but its main concern is labour-market outcomes such as job loss, hiring and skills, with no psychological outcome. That sits at the edge of a core defined as psychological effects on employees. It is also entirely secondary-source and gives recommendations for students and educational institutions, so the reviewer should decide whether this labour-market framing is close enough to the scope."
+  },
+  "decision": {
+    "status": "Approved",
+    "decided_by": "mrryf",
+    "decided_on": "2026-12-11",
+    "note": "Approved in the checklist of pull request #17."
+  }
+}

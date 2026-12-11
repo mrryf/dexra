@@ -1,0 +1,601 @@
+{
+  "id": "C-W7234710243",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7234710243",
+  "title": "Identifying Assembly Operations Suitable for Augmented Reality Support: A Human Capability-Based Framework",
+  "authors": [
+    "Marco Lanzone",
+    "Carlo Iob",
+    "Niloofar Katiraee",
+    "Patrick Dallasega"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-11-17",
+  "type": "preprint",
+  "language": "en",
+  "doi": "10.21203/rs.3.rs-11564304/v1",
+  "url": "https://doi.org/10.21203/rs.3.rs-11564304/v1",
+  "found_on": "Research Square",
+  "abstract_inverted_index": {
+    "Manufacturing": [
+      0
+    ],
+    "companies": [
+      1
+    ],
+    "increasingly": [
+      2
+    ],
+    "face": [
+      3
+    ],
+    "shortages": [
+      4
+    ],
+    "of": [
+      5,
+      92,
+      116,
+      157
+    ],
+    "skilled": [
+      6
+    ],
+    "workers,": [
+      7
+    ],
+    "creating": [
+      8
+    ],
+    "a": [
+      9,
+      32,
+      89
+    ],
+    "need": [
+      10
+    ],
+    "for": [
+      11,
+      35,
+      184
+    ],
+    "technologies": [
+      12
+    ],
+    "that": [
+      13,
+      109
+    ],
+    "enable": [
+      14
+    ],
+    "unskilled": [
+      15,
+      97,
+      144
+    ],
+    "operators": [
+      16,
+      98,
+      101,
+      120,
+      145
+    ],
+    "to": [
+      17,
+      60,
+      73,
+      77
+    ],
+    "perform": [
+      18
+    ],
+    "complex": [
+      19
+    ],
+    "assembly": [
+      20,
+      55,
+      218
+    ],
+    "tasks": [
+      21,
+      56,
+      75,
+      129
+    ],
+    "while": [
+      22
+    ],
+    "maintaining": [
+      23
+    ],
+    "acceptable": [
+      24
+    ],
+    "performance": [
+      25,
+      66,
+      169
+    ],
+    "and": [
+      26,
+      57,
+      63,
+      81,
+      130,
+      148,
+      175,
+      202,
+      213,
+      220
+    ],
+    "quality": [
+      27
+    ],
+    "levels.": [
+      28
+    ],
+    "This": [
+      29
+    ],
+    "study": [
+      30,
+      91
+    ],
+    "proposes": [
+      31
+    ],
+    "capability-oriented": [
+      33
+    ],
+    "framework": [
+      34,
+      47,
+      85
+    ],
+    "evaluating": [
+      36
+    ],
+    "where": [
+      37,
+      187
+    ],
+    "Augmented": [
+      38
+    ],
+    "Reality": [
+      39
+    ],
+    "(AR)": [
+      40
+    ],
+    "can": [
+      41
+    ],
+    "effectively": [
+      42
+    ],
+    "support": [
+      43,
+      166
+    ],
+    "industrial": [
+      44
+    ],
+    "assembly.": [
+      45
+    ],
+    "The": [
+      46,
+      84,
+      106
+    ],
+    "first": [
+      48
+    ],
+    "identifies": [
+      49
+    ],
+    "the": [
+      50,
+      114,
+      136,
+      140,
+      158,
+      210
+    ],
+    "human": [
+      51
+    ],
+    "capabilities": [
+      52
+    ],
+    "required": [
+      53
+    ],
+    "by": [
+      54
+    ],
+    "links": [
+      58
+    ],
+    "them": [
+      59
+    ],
+    "performance-,": [
+      61
+    ],
+    "quality-,": [
+      62
+    ],
+    "wellbeing-related": [
+      64
+    ],
+    "key": [
+      65
+    ],
+    "indicators.": [
+      67
+    ],
+    "These": [
+      68
+    ],
+    "measures": [
+      69
+    ],
+    "are": [
+      70
+    ],
+    "then": [
+      71
+    ],
+    "used": [
+      72
+    ],
+    "classify": [
+      74
+    ],
+    "according": [
+      76
+    ],
+    "their": [
+      78,
+      123
+    ],
+    "cognitive": [
+      79,
+      195
+    ],
+    "demand": [
+      80
+    ],
+    "operational": [
+      82
+    ],
+    "difficulty.": [
+      83
+    ],
+    "was": [
+      86
+    ],
+    "evaluated": [
+      87
+    ],
+    "through": [
+      88
+    ],
+    "benchmark": [
+      90
+    ],
+    "electrical-panel": [
+      93
+    ],
+    "assembly,": [
+      94
+    ],
+    "comparing": [
+      95
+    ],
+    "AR-assisted": [
+      96,
+      143
+    ],
+    "with": [
+      99,
+      189
+    ],
+    "expert": [
+      100,
+      137,
+      159
+    ],
+    "using": [
+      102
+    ],
+    "conventional": [
+      103
+    ],
+    "paper-based": [
+      104
+    ],
+    "instructions.": [
+      105
+    ],
+    "results": [
+      107
+    ],
+    "show": [
+      108
+    ],
+    "AR": [
+      110,
+      162
+    ],
+    "effectiveness": [
+      111
+    ],
+    "depend": [
+      112
+    ],
+    "on": [
+      113,
+      172
+    ],
+    "requirements": [
+      115
+    ],
+    "each": [
+      117
+    ],
+    "task.": [
+      118
+    ],
+    "ARassisted": [
+      119
+    ],
+    "progressively": [
+      121
+    ],
+    "reduced": [
+      122
+    ],
+    "understanding-time": [
+      124
+    ],
+    "gap": [
+      125
+    ],
+    "across": [
+      126,
+      216
+    ],
+    "comparable": [
+      127,
+      151
+    ],
+    "component-positioning": [
+      128
+    ],
+    "committed": [
+      131
+    ],
+    "fewer": [
+      132
+    ],
+    "positioning": [
+      133
+    ],
+    "errors": [
+      134
+    ],
+    "than": [
+      135
+    ],
+    "group.": [
+      138
+    ],
+    "During": [
+      139
+    ],
+    "wiring": [
+      141
+    ],
+    "tasks,": [
+      142,
+      186
+    ],
+    "achieved": [
+      146
+    ],
+    "understanding": [
+      147
+    ],
+    "execution": [
+      149
+    ],
+    "times": [
+      150
+    ],
+    "to,": [
+      152
+    ],
+    "or": [
+      153
+    ],
+    "shorter": [
+      154
+    ],
+    "than,": [
+      155
+    ],
+    "those": [
+      156
+    ],
+    "benchmark.": [
+      160
+    ],
+    "However,": [
+      161
+    ],
+    "provided": [
+      163
+    ],
+    "more": [
+      164
+    ],
+    "limited": [
+      165,
+      181
+    ],
+    "when": [
+      167
+    ],
+    "task": [
+      168
+    ],
+    "depended": [
+      170
+    ],
+    "primarily": [
+      171
+    ],
+    "manual": [
+      173
+    ],
+    "dexterity": [
+      174
+    ],
+    "practical": [
+      176
+    ],
+    "experience.": [
+      177
+    ],
+    "It": [
+      178
+    ],
+    "also": [
+      179,
+      198
+    ],
+    "offered": [
+      180
+    ],
+    "added": [
+      182
+    ],
+    "value": [
+      183
+    ],
+    "simple": [
+      185
+    ],
+    "interacting": [
+      188
+    ],
+    "detailed": [
+      190
+    ],
+    "digital": [
+      191
+    ],
+    "instructions": [
+      192
+    ],
+    "could": [
+      193
+    ],
+    "increase": [
+      194
+    ],
+    "demand.": [
+      196
+    ],
+    "Participants": [
+      197
+    ],
+    "reported": [
+      199
+    ],
+    "manageable": [
+      200
+    ],
+    "workload": [
+      201
+    ],
+    "positive": [
+      203
+    ],
+    "system": [
+      204
+    ],
+    "usability.": [
+      205
+    ],
+    "Future": [
+      206
+    ],
+    "research": [
+      207
+    ],
+    "should": [
+      208
+    ],
+    "validate": [
+      209
+    ],
+    "framework,": [
+      211
+    ],
+    "indicators,": [
+      212
+    ],
+    "classification": [
+      214
+    ],
+    "thresholds": [
+      215
+    ],
+    "different": [
+      217
+    ],
+    "processes": [
+      219
+    ],
+    "training": [
+      221
+    ],
+    "scenarios.": [
+      222
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-11T1116Z",
+    "discovered_on": "2026-12-11",
+    "source": "openalex",
+    "facet": "F3",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22techno-unreliability%22+OR+%22techno-complexity%22+OR+%22technology+hassles%22+OR+%22technical+difficulties%22+OR+%22technical+problems%22+OR+%22system+usability%22+OR+%22enterprise+software%22+OR+%22IT+support%22+OR+%22technische+St%C3%B6rungen%22+OR+%22IT-Support%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-13%2Cto_publication_date%3A2026-12-11%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "not_met",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "met"
+    },
+    "exclusion_signals": [],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

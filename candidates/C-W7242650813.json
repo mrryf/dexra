@@ -1,0 +1,545 @@
+{
+  "id": "C-W7242650813",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7242650813",
+  "title": "Integrating Formal and Informal Support Systems for Child Mental Health and Well-Being in Hakodate, Japan",
+  "authors": [
+    "Naoki Nakamura"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-02",
+  "type": "article",
+  "language": "en",
+  "doi": "10.17576/ebangi.2026.2304.12",
+  "url": "https://doi.org/10.17576/ebangi.2026.2304.12",
+  "found_on": "Jurnal e-Bangi/e-Bangi",
+  "abstract_inverted_index": {
+    "This": [
+      0
+    ],
+    "study": [
+      1,
+      89,
+      163
+    ],
+    "investigates": [
+      2
+    ],
+    "the": [
+      3,
+      55,
+      80,
+      113,
+      157
+    ],
+    "complex": [
+      4
+    ],
+    "ecosystem": [
+      5
+    ],
+    "of": [
+      6,
+      35,
+      57,
+      82
+    ],
+    "child": [
+      7,
+      36,
+      167
+    ],
+    "mental": [
+      8,
+      160
+    ],
+    "health": [
+      9
+    ],
+    "support": [
+      10
+    ],
+    "in": [
+      11,
+      174
+    ],
+    "Hakodate,": [
+      12
+    ],
+    "Japan,": [
+      13
+    ],
+    "a": [
+      14,
+      86,
+      105,
+      135,
+      184
+    ],
+    "regional": [
+      15
+    ],
+    "city": [
+      16
+    ],
+    "where": [
+      17,
+      138
+    ],
+    "national": [
+      18
+    ],
+    "policy": [
+      19
+    ],
+    "ambitions": [
+      20
+    ],
+    "are": [
+      21
+    ],
+    "often": [
+      22,
+      141
+    ],
+    "constrained": [
+      23
+    ],
+    "by": [
+      24,
+      117,
+      147
+    ],
+    "local": [
+      25
+    ],
+    "structural": [
+      26
+    ],
+    "limitations.": [
+      27
+    ],
+    "Although": [
+      28
+    ],
+    "formal": [
+      29,
+      70,
+      139
+    ],
+    "clinical": [
+      30
+    ],
+    "services": [
+      31,
+      73
+    ],
+    "exist,": [
+      32
+    ],
+    "severe": [
+      33
+    ],
+    "shortages": [
+      34
+    ],
+    "psychiatrists": [
+      37
+    ],
+    "and": [
+      38,
+      46,
+      51,
+      61,
+      71,
+      100,
+      112,
+      134,
+      156,
+      187
+    ],
+    "fragmented": [
+      39
+    ],
+    "inter": [
+      40
+    ],
+    "institutional": [
+      41,
+      110
+    ],
+    "communication": [
+      42
+    ],
+    "frequently": [
+      43
+    ],
+    "hinder": [
+      44
+    ],
+    "children": [
+      45,
+      76
+    ],
+    "families": [
+      47
+    ],
+    "from": [
+      48,
+      94
+    ],
+    "receiving": [
+      49
+    ],
+    "timely": [
+      50
+    ],
+    "appropriate": [
+      52
+    ],
+    "care.": [
+      53
+    ],
+    "Within": [
+      54
+    ],
+    "context": [
+      56
+    ],
+    "hikikomori": [
+      58
+    ],
+    "(social": [
+      59
+    ],
+    "withdrawal)": [
+      60
+    ],
+    "futsuko": [
+      62
+    ],
+    "(school": [
+      63
+    ],
+    "refusal),": [
+      64
+    ],
+    "this": [
+      65
+    ],
+    "research": [
+      66
+    ],
+    "examines": [
+      67
+    ],
+    "how": [
+      68
+    ],
+    "both": [
+      69
+    ],
+    "informal": [
+      72
+    ],
+    "respond": [
+      74
+    ],
+    "to": [
+      75,
+      182
+    ],
+    "who": [
+      77
+    ],
+    "fall": [
+      78
+    ],
+    "outside": [
+      79
+    ],
+    "reach": [
+      81
+    ],
+    "conventional": [
+      83
+    ],
+    "systems.": [
+      84
+    ],
+    "Using": [
+      85
+    ],
+    "qualitative": [
+      87
+    ],
+    "case": [
+      88
+    ],
+    "approach,": [
+      90
+    ],
+    "insights": [
+      91
+    ],
+    "were": [
+      92
+    ],
+    "drawn": [
+      93
+    ],
+    "eight": [
+      95
+    ],
+    "key": [
+      96
+    ],
+    "informants,": [
+      97
+    ],
+    "including": [
+      98
+    ],
+    "paediatricians": [
+      99
+    ],
+    "community": [
+      101,
+      122
+    ],
+    "coordinators.": [
+      102
+    ],
+    "Findings": [
+      103
+    ],
+    "highlight": [
+      104
+    ],
+    "persistent": [
+      106
+    ],
+    "misalignment": [
+      107
+    ],
+    "between": [
+      108
+    ],
+    "rigid": [
+      109
+    ],
+    "protocols": [
+      111
+    ],
+    "emotional": [
+      114
+    ],
+    "realities": [
+      115
+    ],
+    "faced": [
+      116
+    ],
+    "distressed": [
+      118
+    ],
+    "children.": [
+      119
+    ],
+    "In": [
+      120
+    ],
+    "contrast,": [
+      121
+    ],
+    "based": [
+      123
+    ],
+    "Ibasho": [
+      124
+    ],
+    "emerge": [
+      125
+    ],
+    "as": [
+      126,
+      179
+    ],
+    "essential": [
+      127
+    ],
+    "environments": [
+      128
+    ],
+    "offering": [
+      129
+    ],
+    "psychological": [
+      130
+    ],
+    "safety,": [
+      131
+    ],
+    "unconditional": [
+      132
+    ],
+    "acceptance": [
+      133
+    ],
+    "“secure": [
+      136
+    ],
+    "base”": [
+      137
+    ],
+    "systems": [
+      140
+    ],
+    "struggle.": [
+      142
+    ],
+    "Nonetheless,": [
+      143
+    ],
+    "recovery": [
+      144
+    ],
+    "is": [
+      145
+    ],
+    "complicated": [
+      146
+    ],
+    "cultural": [
+      148
+    ],
+    "expectations,": [
+      149
+    ],
+    "particularly": [
+      150
+    ],
+    "parental": [
+      151
+    ],
+    "emphasis": [
+      152
+    ],
+    "on": [
+      153
+    ],
+    "academic": [
+      154
+    ],
+    "conformity": [
+      155
+    ],
+    "stigma": [
+      158
+    ],
+    "surrounding": [
+      159
+    ],
+    "illness.": [
+      161
+    ],
+    "The": [
+      162
+    ],
+    "concludes": [
+      164
+    ],
+    "that": [
+      165
+    ],
+    "strengthening": [
+      166
+    ],
+    "resilience": [
+      168
+    ],
+    "requires": [
+      169
+    ],
+    "an": [
+      170
+    ],
+    "integrated,": [
+      171
+    ],
+    "holistic": [
+      172
+    ],
+    "model": [
+      173
+    ],
+    "which": [
+      175
+    ],
+    "social": [
+      176
+    ],
+    "workers": [
+      177
+    ],
+    "act": [
+      178
+    ],
+    "bridging": [
+      180
+    ],
+    "agents": [
+      181
+    ],
+    "cultivate": [
+      183
+    ],
+    "more": [
+      185
+    ],
+    "compassionate": [
+      186
+    ],
+    "culturally": [
+      188
+    ],
+    "responsive": [
+      189
+    ],
+    "care": [
+      190
+    ],
+    "landscape.": [
+      191
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-11T1116Z",
+    "discovered_on": "2026-12-11",
+    "source": "openalex",
+    "facet": "F3",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22techno-unreliability%22+OR+%22techno-complexity%22+OR+%22technology+hassles%22+OR+%22technical+difficulties%22+OR+%22technical+problems%22+OR+%22system+usability%22+OR+%22enterprise+software%22+OR+%22IT+support%22+OR+%22technische+St%C3%B6rungen%22+OR+%22IT-Support%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-13%2Cto_publication_date%3A2026-12-11%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "not_met",
+      "facet": "not_met",
+      "impact": "unclear",
+      "digital_lever": "not_met"
+    },
+    "exclusion_signals": [
+      "wrong_population"
+    ],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

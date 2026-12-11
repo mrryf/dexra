@@ -1,0 +1,526 @@
+{
+  "id": "C-W7238867877",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7238867877",
+  "title": "Determinants of Perceived Accounting Information System Use Success in Village Credit Institutions: Evidence from a Full-Adoption Setting",
+  "authors": [
+    "Anak Agung Ngurah Mayun NARINDRA",
+    "A.A. Ayu Erna Trisnadewi",
+    "Kadek Indah Kusuma Dewi"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-11-20",
+  "type": "article",
+  "language": "en",
+  "doi": "10.61255/jeemba.v4i6.1833",
+  "url": "https://doi.org/10.61255/jeemba.v4i6.1833",
+  "found_on": "Journal of Economics Entrepreneurship Management Business and Accounting",
+  "abstract_inverted_index": {
+    "Purpose": [
+      0
+    ],
+    "–": [
+      1,
+      35,
+      65
+    ],
+    "This": [
+      2,
+      152
+    ],
+    "study": [
+      3,
+      153
+    ],
+    "examines": [
+      4
+    ],
+    "factors": [
+      5
+    ],
+    "associated": [
+      6
+    ],
+    "with": [
+      7,
+      52,
+      91
+    ],
+    "Perceived": [
+      8,
+      66,
+      78
+    ],
+    "Accounting": [
+      9
+    ],
+    "Information": [
+      10
+    ],
+    "System": [
+      11
+    ],
+    "Use": [
+      12,
+      69
+    ],
+    "Success": [
+      13
+    ],
+    "(AISS)": [
+      14
+    ],
+    "among": [
+      15
+    ],
+    "Village": [
+      16
+    ],
+    "Credit": [
+      17
+    ],
+    "Institution": [
+      18
+    ],
+    "(LPD)": [
+      19
+    ],
+    "employees": [
+      20
+    ],
+    "in": [
+      21,
+      33,
+      148
+    ],
+    "Denpasar,": [
+      22
+    ],
+    "Bali,": [
+      23
+    ],
+    "focusing": [
+      24
+    ],
+    "on": [
+      25
+    ],
+    "perceived": [
+      26,
+      159,
+      168
+    ],
+    "post-adoption": [
+      27,
+      160
+    ],
+    "outcomes": [
+      28
+    ],
+    "following": [
+      29
+    ],
+    "universal": [
+      30
+    ],
+    "AIS": [
+      31,
+      39,
+      156
+    ],
+    "implementation": [
+      32
+    ],
+    "2025.Design/methodology/approach": [
+      34
+    ],
+    "Data": [
+      36
+    ],
+    "from": [
+      37,
+      158,
+      179
+    ],
+    "397": [
+      38
+    ],
+    "users": [
+      40
+    ],
+    "were": [
+      41,
+      101
+    ],
+    "collected": [
+      42
+    ],
+    "using": [
+      43
+    ],
+    "a": [
+      44
+    ],
+    "seven-point": [
+      45
+    ],
+    "Likert": [
+      46
+    ],
+    "questionnaire": [
+      47
+    ],
+    "and": [
+      48,
+      62,
+      77,
+      96,
+      134,
+      150,
+      172,
+      181
+    ],
+    "analyzed": [
+      49
+    ],
+    "through": [
+      50
+    ],
+    "PLS-SEM": [
+      51
+    ],
+    "5,000": [
+      53
+    ],
+    "bootstrap": [
+      54
+    ],
+    "resamples,": [
+      55
+    ],
+    "supplemented": [
+      56
+    ],
+    "by": [
+      57
+    ],
+    "predictive,": [
+      58
+    ],
+    "non-linear,": [
+      59
+    ],
+    "heterogeneity,": [
+      60
+    ],
+    "clustering,": [
+      61
+    ],
+    "endogeneity": [
+      63,
+      147
+    ],
+    "diagnostics.Finding/Results": [
+      64
+    ],
+    "Ease": [
+      67
+    ],
+    "of": [
+      68,
+      107,
+      167,
+      170
+    ],
+    "(PEOU;": [
+      70
+    ],
+    "β": [
+      71,
+      81
+    ],
+    "=": [
+      72,
+      82,
+      111,
+      115,
+      124,
+      127
+    ],
+    "0.693,": [
+      73
+    ],
+    "p": [
+      74,
+      84,
+      126
+    ],
+    "<": [
+      75,
+      85
+    ],
+    "0.001)": [
+      76,
+      86
+    ],
+    "Usefulness": [
+      79
+    ],
+    "(PU;": [
+      80
+    ],
+    "0.326,": [
+      83
+    ],
+    "showed": [
+      87
+    ],
+    "significant": [
+      88,
+      119
+    ],
+    "positive": [
+      89,
+      120,
+      132
+    ],
+    "associations": [
+      90,
+      187
+    ],
+    "AISS.": [
+      92
+    ],
+    "ATC,": [
+      93
+    ],
+    "Firm": [
+      94,
+      182
+    ],
+    "Size,": [
+      95
+    ],
+    "all": [
+      97
+    ],
+    "hypothesized": [
+      98
+    ],
+    "moderation": [
+      99
+    ],
+    "effects": [
+      100
+    ],
+    "insignificant.": [
+      102
+    ],
+    "The": [
+      103
+    ],
+    "model": [
+      104
+    ],
+    "explained": [
+      105
+    ],
+    "79.6%": [
+      106
+    ],
+    "AISS": [
+      108
+    ],
+    "variance": [
+      109
+    ],
+    "(R²": [
+      110
+    ],
+    "0.796;": [
+      112
+    ],
+    "adjusted": [
+      113
+    ],
+    "R²": [
+      114
+    ],
+    "0.792).": [
+      116
+    ],
+    "PU": [
+      117,
+      135
+    ],
+    "exhibited": [
+      118
+    ],
+    "quadratic": [
+      121
+    ],
+    "curvature": [
+      122
+    ],
+    "(β": [
+      123
+    ],
+    "0.059,": [
+      125
+    ],
+    "0.014).": [
+      128
+    ],
+    "Cluster-aware": [
+      129
+    ],
+    "analyses": [
+      130
+    ],
+    "confirmed": [
+      131
+    ],
+    "PEOU": [
+      133,
+      149
+    ],
+    "associations,": [
+      136
+    ],
+    "while": [
+      137,
+      174
+    ],
+    "ATC": [
+      138,
+      180
+    ],
+    "inference": [
+      139
+    ],
+    "remained": [
+      140
+    ],
+    "clustering-sensitive.": [
+      141
+    ],
+    "Gaussian": [
+      142
+    ],
+    "Copula": [
+      143
+    ],
+    "diagnostics": [
+      144
+    ],
+    "indicated": [
+      145
+    ],
+    "potential": [
+      146
+    ],
+    "PU.Originality/Value–": [
+      151
+    ],
+    "distinguishes": [
+      154
+    ],
+    "organizational": [
+      155
+    ],
+    "adoption": [
+      157
+    ],
+    "use": [
+      161,
+      171
+    ],
+    "success.": [
+      162
+    ],
+    "It": [
+      163
+    ],
+    "highlights": [
+      164
+    ],
+    "the": [
+      165
+    ],
+    "importance": [
+      166
+    ],
+    "ease": [
+      169
+    ],
+    "usefulness,": [
+      173
+    ],
+    "demonstrating": [
+      175
+    ],
+    "limited": [
+      176
+    ],
+    "incremental": [
+      177
+    ],
+    "contributions": [
+      178
+    ],
+    "Size.": [
+      183
+    ],
+    "Findings": [
+      184
+    ],
+    "represent": [
+      185
+    ],
+    "statistical": [
+      186
+    ],
+    "rather": [
+      188
+    ],
+    "than": [
+      189
+    ],
+    "causal": [
+      190
+    ],
+    "effects.": [
+      191
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-11T1116Z",
+    "discovered_on": "2026-12-11",
+    "source": "openalex",
+    "facet": "F3",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22techno-unreliability%22+OR+%22techno-complexity%22+OR+%22technology+hassles%22+OR+%22technical+difficulties%22+OR+%22technical+problems%22+OR+%22system+usability%22+OR+%22enterprise+software%22+OR+%22IT+support%22+OR+%22technische+St%C3%B6rungen%22+OR+%22IT-Support%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-13%2Cto_publication_date%3A2026-12-11%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "met",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "met"
+    },
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Consider inclusion",
+    "reason": "The study surveys 397 employees of village credit institutions in Bali who use a newly introduced accounting information system. It tests whether perceived ease of use and perceived usefulness go with perceived success of using the system. This fits the work-context criterion, the F3 and F5 facets (software usability and acceptance), and the usage-related impact type. The digital-lever criterion also holds, because the cause is a feature of the software itself. Two points stay open. The abstract does not say that these staff are white-collar or knowledge workers, which the scope requires. The outcome is perceived system success, a technology-acceptance measure, and the abstract names no psychological effect on employees. The reviewer should confirm that this usage-type outcome and this accounting-staff population are close enough to the core."
+  },
+  "decision": {
+    "status": "Rejected",
+    "decided_by": "mrryf",
+    "decided_on": "2026-12-11",
+    "note": "Not approved in the checklist of pull request #17."
+  }
+}

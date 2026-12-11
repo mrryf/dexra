@@ -1,0 +1,629 @@
+{
+  "id": "C-W7241629136",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7241629136",
+  "title": "Sistem Pendukung Keputusan Penentuan Wilayah Prioritas Sosialisasi BPJS Ketenagakerjaan Berbasis Metode Analytical Hierarchy Process",
+  "authors": [
+    "Azwar Rijali Nuhrintama",
+    "Sulistiawati Ahmad",
+    "Ali Asgar Zainal Abidin"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-11-30",
+  "type": "article",
+  "language": "en",
+  "doi": "10.67366/lopiselayar.v2i2.117",
+  "url": "https://doi.org/10.67366/lopiselayar.v2i2.117",
+  "found_on": "LOPI SELAYAR - TECHNO-SOSIOPRENEUR",
+  "abstract_inverted_index": {
+    "The": [
+      0,
+      150,
+      226
+    ],
+    "Selayar": [
+      1
+    ],
+    "Islands": [
+      2
+    ],
+    "Branch": [
+      3
+    ],
+    "Office": [
+      4
+    ],
+    "of": [
+      5,
+      20,
+      76,
+      163,
+      214,
+      220,
+      224
+    ],
+    "BPJS": [
+      6
+    ],
+    "Ketenagakerjaan": [
+      7
+    ],
+    "recorded": [
+      8
+    ],
+    "a": [
+      9,
+      65,
+      95,
+      159,
+      209,
+      216
+    ],
+    "46.2%": [
+      10
+    ],
+    "decline": [
+      11
+    ],
+    "in": [
+      12,
+      15,
+      23
+    ],
+    "active": [
+      13
+    ],
+    "membership": [
+      14
+    ],
+    "2025,": [
+      16
+    ],
+    "while": [
+      17
+    ],
+    "the": [
+      18,
+      24,
+      59,
+      82,
+      86,
+      104,
+      109,
+      115,
+      147,
+      168,
+      194,
+      229
+    ],
+    "number": [
+      19
+    ],
+    "employed": [
+      21
+    ],
+    "workers": [
+      22
+    ],
+    "same": [
+      25
+    ],
+    "region": [
+      26
+    ],
+    "increased": [
+      27
+    ],
+    "by": [
+      28,
+      135,
+      173
+    ],
+    "1.2%.": [
+      29
+    ],
+    "One": [
+      30
+    ],
+    "contributing": [
+      31
+    ],
+    "factor": [
+      32
+    ],
+    "is": [
+      33
+    ],
+    "that": [
+      34,
+      71,
+      153
+    ],
+    "priority": [
+      35,
+      77,
+      196
+    ],
+    "areas": [
+      36
+    ],
+    "for": [
+      37,
+      206
+    ],
+    "socialization": [
+      38,
+      234
+    ],
+    "are": [
+      39,
+      47
+    ],
+    "still": [
+      40
+    ],
+    "determined": [
+      41
+    ],
+    "manually": [
+      42
+    ],
+    "and": [
+      43,
+      49,
+      79,
+      91,
+      103,
+      120,
+      131,
+      144,
+      176,
+      188,
+      222
+    ],
+    "subjectively,": [
+      44
+    ],
+    "so": [
+      45
+    ],
+    "decisions": [
+      46
+    ],
+    "inconsistent": [
+      48
+    ],
+    "prone": [
+      50
+    ],
+    "to": [
+      51,
+      57,
+      80
+    ],
+    "budget": [
+      52,
+      235
+    ],
+    "inefficiency.": [
+      53
+    ],
+    "This": [
+      54
+    ],
+    "study": [
+      55
+    ],
+    "aims": [
+      56
+    ],
+    "implement": [
+      58
+    ],
+    "Analytical": [
+      60
+    ],
+    "Hierarchy": [
+      61
+    ],
+    "Process": [
+      62
+    ],
+    "(AHP)": [
+      63
+    ],
+    "within": [
+      64
+    ],
+    "web-based": [
+      66
+    ],
+    "Decision": [
+      67
+    ],
+    "Support": [
+      68
+    ],
+    "System": [
+      69,
+      210
+    ],
+    "(DSS)": [
+      70
+    ],
+    "produces": [
+      72
+    ],
+    "an": [
+      73
+    ],
+    "objective": [
+      74
+    ],
+    "ranking": [
+      75
+    ],
+    "areas,": [
+      78
+    ],
+    "analyze": [
+      81
+    ],
+    "results": [
+      83,
+      151
+    ],
+    "based": [
+      84,
+      200
+    ],
+    "on": [
+      85,
+      201
+    ],
+    "Consistency": [
+      87,
+      161
+    ],
+    "Ratio.": [
+      88
+    ],
+    "A": [
+      89
+    ],
+    "Research": [
+      90
+    ],
+    "Development": [
+      92,
+      112
+    ],
+    "approach": [
+      93
+    ],
+    "with": [
+      94,
+      146,
+      158
+    ],
+    "sequential": [
+      96
+    ],
+    "exploratory": [
+      97
+    ],
+    "mixed": [
+      98
+    ],
+    "methods": [
+      99
+    ],
+    "design": [
+      100
+    ],
+    "was": [
+      101,
+      106
+    ],
+    "applied,": [
+      102
+    ],
+    "system": [
+      105,
+      227
+    ],
+    "developed": [
+      107
+    ],
+    "using": [
+      108,
+      139
+    ],
+    "Rapid": [
+      110
+    ],
+    "Application": [
+      111
+    ],
+    "model": [
+      113
+    ],
+    "through": [
+      114
+    ],
+    "Analysis,": [
+      116
+    ],
+    "Design,": [
+      117
+    ],
+    "Coding,": [
+      118
+    ],
+    "Implementation,": [
+      119
+    ],
+    "Evaluation": [
+      121
+    ],
+    "stages.": [
+      122
+    ],
+    "Three": [
+      123
+    ],
+    "criteria": [
+      124
+    ],
+    "were": [
+      125,
+      156,
+      191
+    ],
+    "used,": [
+      126
+    ],
+    "namely": [
+      127
+    ],
+    "Active": [
+      128,
+      165
+    ],
+    "Membership,": [
+      129
+    ],
+    "Population,": [
+      130
+    ],
+    "Transportation": [
+      132,
+      177
+    ],
+    "Cost,": [
+      133
+    ],
+    "assessed": [
+      134
+    ],
+    "five": [
+      136
+    ],
+    "expert": [
+      137
+    ],
+    "respondents": [
+      138
+    ],
+    "Saaty's": [
+      140
+    ],
+    "pairwise": [
+      141
+    ],
+    "comparison": [
+      142
+    ],
+    "scale": [
+      143
+    ],
+    "aggregated": [
+      145
+    ],
+    "geometric": [
+      148
+    ],
+    "mean.": [
+      149
+    ],
+    "show": [
+      152
+    ],
+    "all": [
+      154
+    ],
+    "assessments": [
+      155
+    ],
+    "consistent,": [
+      157
+    ],
+    "combined": [
+      160
+    ],
+    "Ratio": [
+      162
+    ],
+    "0.000068.": [
+      164
+    ],
+    "Membership": [
+      166
+    ],
+    "obtained": [
+      167
+    ],
+    "highest": [
+      169,
+      195
+    ],
+    "weight": [
+      170
+    ],
+    "(46.86%),": [
+      171
+    ],
+    "followed": [
+      172
+    ],
+    "Population": [
+      174
+    ],
+    "(46.44%)": [
+      175
+    ],
+    "Cost": [
+      178
+    ],
+    "(6.70%).": [
+      179
+    ],
+    "Among": [
+      180
+    ],
+    "eleven": [
+      181
+    ],
+    "sub-districts,": [
+      182
+    ],
+    "Benteng": [
+      183
+    ],
+    "(0.693558),": [
+      184
+    ],
+    "Pasimasunggu": [
+      185,
+      189
+    ],
+    "Timur": [
+      186
+    ],
+    "(0.634661),": [
+      187
+    ],
+    "(0.626432)": [
+      190
+    ],
+    "classified": [
+      192
+    ],
+    "as": [
+      193
+    ],
+    "areas.": [
+      197
+    ],
+    "Quality": [
+      198
+    ],
+    "testing": [
+      199
+    ],
+    "ISO/IEC": [
+      202
+    ],
+    "25010": [
+      203
+    ],
+    "produced": [
+      204
+    ],
+    "85.71%": [
+      205
+    ],
+    "black-box": [
+      207
+    ],
+    "testing,": [
+      208
+    ],
+    "Usability": [
+      211
+    ],
+    "Scale": [
+      212
+    ],
+    "score": [
+      213,
+      219
+    ],
+    "80.00,": [
+      215
+    ],
+    "performance": [
+      217
+    ],
+    "efficiency": [
+      218
+    ],
+    "96–100,": [
+      221
+    ],
+    "reliability": [
+      223
+    ],
+    "87.50%.": [
+      225
+    ],
+    "helps": [
+      228
+    ],
+    "branch": [
+      230
+    ],
+    "office": [
+      231
+    ],
+    "allocate": [
+      232
+    ],
+    "its": [
+      233
+    ],
+    "more": [
+      236
+    ],
+    "accurately.": [
+      237
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-11T1116Z",
+    "discovered_on": "2026-12-11",
+    "source": "openalex",
+    "facet": "F3",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22techno-unreliability%22+OR+%22techno-complexity%22+OR+%22technology+hassles%22+OR+%22technical+difficulties%22+OR+%22technical+problems%22+OR+%22system+usability%22+OR+%22enterprise+software%22+OR+%22IT+support%22+OR+%22technische+St%C3%B6rungen%22+OR+%22IT-Support%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-13%2Cto_publication_date%3A2026-12-11%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "not_met",
+      "facet": "not_met",
+      "impact": "not_met",
+      "digital_lever": "not_met"
+    },
+    "exclusion_signals": [],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

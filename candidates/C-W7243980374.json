@@ -1,0 +1,641 @@
+{
+  "id": "C-W7243980374",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7243980374",
+  "title": "An explainable AI and machine learning-based framework for predictive analytics and operational decision support in healthcare management",
+  "authors": [
+    "Meera Sahu",
+    "NK Singh",
+    "Abrar Ahmad"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-01",
+  "type": "article",
+  "language": "en",
+  "doi": "10.33545/27076571.2026.v7.i12a.93629",
+  "url": "https://doi.org/10.33545/27076571.2026.v7.i12a.93629",
+  "found_on": "International Journal of Computing and Artificial Intelligence",
+  "abstract_inverted_index": {
+    "As": [
+      0
+    ],
+    "healthcare": [
+      1,
+      104
+    ],
+    "systems": [
+      2,
+      26
+    ],
+    "grow,": [
+      3
+    ],
+    "they": [
+      4
+    ],
+    "are": [
+      5,
+      37
+    ],
+    "increasingly": [
+      6
+    ],
+    "under": [
+      7,
+      162
+    ],
+    "operational": [
+      8,
+      165
+    ],
+    "stress": [
+      9
+    ],
+    "from": [
+      10
+    ],
+    "increased": [
+      11
+    ],
+    "patient": [
+      12,
+      118
+    ],
+    "numbers,": [
+      13
+    ],
+    "rising": [
+      14
+    ],
+    "administrative": [
+      15,
+      69,
+      186
+    ],
+    "costs,": [
+      16
+    ],
+    "health": [
+      17
+    ],
+    "worker": [
+      18
+    ],
+    "shortages,": [
+      19
+    ],
+    "and": [
+      20,
+      31,
+      47,
+      58,
+      70,
+      77,
+      117,
+      135,
+      143,
+      152,
+      184,
+      203,
+      231,
+      244
+    ],
+    "siloed": [
+      21
+    ],
+    "resources.": [
+      22
+    ],
+    "Traditional": [
+      23
+    ],
+    "hospital": [
+      24,
+      34,
+      110,
+      164,
+      212,
+      223
+    ],
+    "management": [
+      25,
+      105
+    ],
+    "use": [
+      27
+    ],
+    "mostly": [
+      28
+    ],
+    "backward": [
+      29
+    ],
+    "reporting": [
+      30
+    ],
+    "static": [
+      32
+    ],
+    "rule-based": [
+      33
+    ],
+    "workflows": [
+      35
+    ],
+    "that": [
+      36,
+      168,
+      196,
+      239
+    ],
+    "not": [
+      38
+    ],
+    "responsive": [
+      39
+    ],
+    "to": [
+      40,
+      68,
+      98,
+      107,
+      182,
+      206,
+      217,
+      235
+    ],
+    "dynamic": [
+      41
+    ],
+    "capacity": [
+      42,
+      113
+    ],
+    "planning.": [
+      43
+    ],
+    "Artificial": [
+      44,
+      136
+    ],
+    "Intelligence": [
+      45
+    ],
+    "(AI)": [
+      46
+    ],
+    "Machine": [
+      48
+    ],
+    "Learning": [
+      49
+    ],
+    "(ML)": [
+      50
+    ],
+    "have": [
+      51
+    ],
+    "been": [
+      52,
+      74
+    ],
+    "fairly": [
+      53
+    ],
+    "developed": [
+      54
+    ],
+    "in": [
+      55
+    ],
+    "clinical": [
+      56
+    ],
+    "diagnostics": [
+      57
+    ],
+    "medical": [
+      59
+    ],
+    "imaging,": [
+      60
+    ],
+    "whereas": [
+      61
+    ],
+    "a": [
+      62,
+      139,
+      193,
+      208,
+      236
+    ],
+    "systematic": [
+      63
+    ],
+    "adoption": [
+      64
+    ],
+    "of": [
+      65,
+      84,
+      86,
+      94,
+      179
+    ],
+    "these": [
+      66
+    ],
+    "technologies": [
+      67
+    ],
+    "managerial": [
+      71
+    ],
+    "processes": [
+      72
+    ],
+    "has": [
+      73
+    ],
+    "poorly": [
+      75
+    ],
+    "explored": [
+      76
+    ],
+    "is": [
+      78,
+      97,
+      122
+    ],
+    "often": [
+      79
+    ],
+    "hampered": [
+      80
+    ],
+    "by": [
+      81,
+      188,
+      225
+    ],
+    "the": [
+      82,
+      87,
+      156,
+      169,
+      177,
+      219
+    ],
+    "lack": [
+      83
+    ],
+    "transparency": [
+      85,
+      158
+    ],
+    "AI/ML": [
+      88
+    ],
+    "black": [
+      89
+    ],
+    "box": [
+      90
+    ],
+    "architectures.": [
+      91
+    ],
+    "The": [
+      92,
+      120
+    ],
+    "aim": [
+      93
+    ],
+    "this": [
+      95
+    ],
+    "research": [
+      96,
+      215,
+      243
+    ],
+    "provide": [
+      99
+    ],
+    "an": [
+      100
+    ],
+    "integrated,": [
+      101
+    ],
+    "explainable": [
+      102
+    ],
+    "AI-based": [
+      103
+    ],
+    "system": [
+      106
+    ],
+    "ensure": [
+      108
+    ],
+    "optimizing": [
+      109
+    ],
+    "operations,": [
+      111
+    ],
+    "bed": [
+      112
+    ],
+    "forecasting,": [
+      114
+    ],
+    "staff": [
+      115
+    ],
+    "scheduling": [
+      116
+    ],
+    "flow.": [
+      119
+    ],
+    "methodology": [
+      121
+    ],
+    "based": [
+      123
+    ],
+    "on": [
+      124
+    ],
+    "supervised": [
+      125
+    ],
+    "predictive": [
+      126,
+      198,
+      227
+    ],
+    "modelling": [
+      127
+    ],
+    "(regularized": [
+      128
+    ],
+    "regression,": [
+      129
+    ],
+    "Random": [
+      130
+    ],
+    "Forests,": [
+      131
+    ],
+    "Support": [
+      132
+    ],
+    "Vector": [
+      133
+    ],
+    "Machines,": [
+      134
+    ],
+    "Neural": [
+      137
+    ],
+    "Networks),": [
+      138
+    ],
+    "discrete": [
+      140
+    ],
+    "event": [
+      141
+    ],
+    "simulation": [
+      142
+    ],
+    "post": [
+      144
+    ],
+    "hoc": [
+      145
+    ],
+    "Explainable": [
+      146
+    ],
+    "AI": [
+      147
+    ],
+    "(XAI)": [
+      148
+    ],
+    "attribution.": [
+      149
+    ],
+    "Cross": [
+      150
+    ],
+    "validation": [
+      151
+    ],
+    "perturbation": [
+      153
+    ],
+    "testing": [
+      154
+    ],
+    "validates": [
+      155
+    ],
+    "decision": [
+      157
+    ],
+    "while": [
+      159,
+      233
+    ],
+    "experimental": [
+      160
+    ],
+    "validations": [
+      161
+    ],
+    "simulated": [
+      163
+    ],
+    "scenarios": [
+      166
+    ],
+    "show": [
+      167
+    ],
+    "proposed": [
+      170
+    ],
+    "approach": [
+      171
+    ],
+    "minimizes": [
+      172
+    ],
+    "bed-demand": [
+      173
+    ],
+    "forecasting": [
+      174
+    ],
+    "error,": [
+      175
+    ],
+    "increases": [
+      176
+    ],
+    "efficiency": [
+      178
+    ],
+    "resource": [
+      180
+    ],
+    "utilization": [
+      181
+    ],
+    "89.4%,": [
+      183
+    ],
+    "reduces": [
+      185
+    ],
+    "overhead": [
+      187
+    ],
+    "31.8%.": [
+      189
+    ],
+    "This": [
+      190,
+      214
+    ],
+    "study": [
+      191
+    ],
+    "provides": [
+      192
+    ],
+    "scalable": [
+      194,
+      237
+    ],
+    "platform": [
+      195,
+      238
+    ],
+    "combines": [
+      197
+    ],
+    "analytics": [
+      199
+    ],
+    "with": [
+      200
+    ],
+    "ethical": [
+      201,
+      229
+    ],
+    "governance": [
+      202,
+      224
+    ],
+    "interpretability,": [
+      204,
+      232
+    ],
+    "aiming": [
+      205
+    ],
+    "create": [
+      207
+    ],
+    "foundation": [
+      209
+    ],
+    "for": [
+      210,
+      221
+    ],
+    "evidence-based": [
+      211,
+      222
+    ],
+    "governance.": [
+      213
+    ],
+    "aims": [
+      216
+    ],
+    "lay": [
+      218
+    ],
+    "groundwork": [
+      220
+    ],
+    "integrating": [
+      226
+    ],
+    "analytics,": [
+      228
+    ],
+    "governance,": [
+      230
+    ],
+    "contributing": [
+      234
+    ],
+    "can": [
+      240
+    ],
+    "support": [
+      241
+    ],
+    "future": [
+      242
+    ],
+    "applications.": [
+      245
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-11T1116Z",
+    "discovered_on": "2026-12-11",
+    "source": "openalex",
+    "facet": "F3",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22techno-unreliability%22+OR+%22techno-complexity%22+OR+%22technology+hassles%22+OR+%22technical+difficulties%22+OR+%22technical+problems%22+OR+%22system+usability%22+OR+%22enterprise+software%22+OR+%22IT+support%22+OR+%22technische+St%C3%B6rungen%22+OR+%22IT-Support%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-13%2Cto_publication_date%3A2026-12-11%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "not_met",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "met"
+    },
+    "exclusion_signals": [],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

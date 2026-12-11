@@ -1,0 +1,27 @@
+{
+  "id": "F-W7233587568-01",
+  "record_type": "finding",
+  "schema_version": "1",
+  "source_id": "S-W7233587568",
+  "research_question": "How are employees' attitudes toward AI, their feelings of job insecurity and their workplace identity interconnected?",
+  "claim": "Employees are ambivalent about AI at work: some experience it as a tool that augments their work, while others worry about being monitored, deskilled and displaced. Fear of job loss can arise even when the number of jobs does not decrease.",
+  "method": "Qualitative, interpretive documentary study; reflexive thematic analysis of secondary data",
+  "sample": "Peer-reviewed studies, systematic reviews and reports of international organisations such as ILO and OECD; number of documents not stated",
+  "region": null,
+  "context": "AI integration in organisations; no sector specified",
+  "facet": "F2",
+  "impact_type": "Belastung",
+  "lever_type": "Werkzeug",
+  "direction": "AI use at work: ambivalent attitudes; anticipatory fear of job loss even without actual job reduction",
+  "limitations": null,
+  "agent_note": "Themes 1 and 2 of the five themes are combined, because both concern attitudes toward AI and job insecurity. The worry about being monitored touches the scope exclusion on digital monitoring, but it is only one element of the ambivalence theme. Lever 'Werkzeug' is chosen because the cause is the AI tool itself; the abstract names no specific tool.",
+  "quote": "(1) Ambivalence about the use of AI: some experiences it as a tool to augment their work while others worry about being monitored, deskilled, and displaced; (2) Anticipatory fear of loss: fear of job loss can occur even if the number of jobs does not decrease",
+  "cross_check": {
+    "result": "agrees",
+    "note": null
+  },
+  "extraction": {
+    "run_id": "flow2-2026-12-11T1329Z",
+    "extracted_on": "2026-12-11"
+  }
+}

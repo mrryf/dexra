@@ -1,0 +1,27 @@
+{
+  "id": "F-W7233587568-02",
+  "record_type": "finding",
+  "schema_version": "1",
+  "source_id": "S-W7233587568",
+  "research_question": "How are employees' attitudes toward AI, their feelings of job insecurity and their workplace identity interconnected?",
+  "claim": "The effect of AI on professional identity depends on how it is used: when AI complements the job it enhances employees' sense of competence, and when it digitises the core of the job it threatens that sense.",
+  "method": "Qualitative, interpretive documentary study; reflexive thematic analysis of secondary data",
+  "sample": "Peer-reviewed studies, systematic reviews and reports of international organisations such as ILO and OECD; number of documents not stated",
+  "region": null,
+  "context": "AI integration in organisations; no sector specified",
+  "facet": "F2",
+  "impact_type": "Positiv",
+  "lever_type": "Werkzeug",
+  "direction": "AI complementing the job: stronger sense of competence; AI digitising the core job: threatened sense of competence",
+  "limitations": null,
+  "agent_note": "The result runs in both directions (enhancement and threat). 'Positiv' is chosen because the outcome, sense of competence and professional identity, is a psychological resource; 'Belastung' would also be defensible for the threat side.",
+  "quote": "when AI is used to complement their job, it enhances their sense of competence, while when it digitises their core job, it threatens it",
+  "cross_check": {
+    "result": "agrees",
+    "note": null
+  },
+  "extraction": {
+    "run_id": "flow2-2026-12-11T1329Z",
+    "extracted_on": "2026-12-11"
+  }
+}

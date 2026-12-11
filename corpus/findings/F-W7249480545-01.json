@@ -1,0 +1,27 @@
+{
+  "id": "F-W7249480545-01",
+  "record_type": "finding",
+  "schema_version": "1",
+  "source_id": "S-W7249480545",
+  "research_question": "What is the relationship between the digital workplace, technostress, employee well-being and work-life balance?",
+  "claim": "According to the literature synthesised, digital technology has no single fixed effect on employees: its consequences depend on how it is designed, introduced, managed and experienced. It may act as a resource when it improves autonomy, access to information, collaboration and flexibility, and as a demand when it increases workload, interruptions, monitoring, uncertainty or after-hours contact.",
+  "method": "Conceptual article based on an integrative synthesis of established theories and published research (the title also calls it a systematic review)",
+  "sample": null,
+  "region": null,
+  "context": null,
+  "facet": "F1",
+  "impact_type": "Belastung",
+  "lever_type": "Werkzeug",
+  "direction": "mixed: technology as a resource or as a demand, depending on design, introduction and management",
+  "limitations": null,
+  "agent_note": "The finding is two-sided (resource and demand). I chose Belastung because the article is framed around technostress; Positiv would also be defensible. F1 because the abstract treats the digital workplace as a whole, not one tool class. The title says 'systematic review', but the abstract describes a conceptual synthesis and gives no search procedure or number of studies. The demand side includes monitoring and after-hours contact, which touch scope exclusions.",
+  "quote": "The literature indicates that digital technology does not have one fixed effect: its consequences depend on how it is designed, introduced, managed and experienced.",
+  "cross_check": {
+    "result": "agrees",
+    "note": null
+  },
+  "extraction": {
+    "run_id": "flow2-2026-12-11T1329Z",
+    "extracted_on": "2026-12-11"
+  }
+}

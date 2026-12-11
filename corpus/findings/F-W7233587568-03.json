@@ -1,0 +1,27 @@
+{
+  "id": "F-W7233587568-03",
+  "record_type": "finding",
+  "schema_version": "1",
+  "source_id": "S-W7233587568",
+  "research_question": "How are employees' attitudes toward AI, their feelings of job insecurity and their workplace identity interconnected?",
+  "claim": "Algorithmic management reconfigures employees' autonomy: autonomy is reassigned when parts of the job are automated, and some is lost when parts are coded into algorithms. How employees experience algorithmic management depends on organisational support, transparent communication, participation and reskilling.",
+  "method": "Qualitative, interpretive documentary study; reflexive thematic analysis of secondary data",
+  "sample": "Peer-reviewed studies, systematic reviews and reports of international organisations such as ILO and OECD; number of documents not stated",
+  "region": null,
+  "context": "Algorithmic management and AI integration in organisations; no sector specified",
+  "facet": "F2",
+  "impact_type": "Belastung",
+  "lever_type": "Befähigung",
+  "direction": "Algorithmic management: autonomy reassigned or partly lost; experience depends on organisational support, transparency, participation and reskilling",
+  "limitations": null,
+  "agent_note": "Themes 4 and 5 are combined. The abstract's wording on autonomy is unclear, so the claim stays close to it. Autonomy is listed under 'Positiv' in the scope, but the direction here is a loss, so 'Belastung' is chosen. 'Befähigung' reflects reskilling; the other conditions named (organisational support, transparent communication, participation) are organisational and lie partly outside digital design.",
+  "quote": "Algorithmic management reconfigures autonomy: when automating parts of their job, employees' autonomy is reassigned, while when parts of their job are kept by humans and coded into algorithms, they lose some autonomy; (5) Algorithmic management experiences depend on the organizational support, the transparency of communication, participation, and reskilling",
+  "cross_check": {
+    "result": "agrees",
+    "note": null
+  },
+  "extraction": {
+    "run_id": "flow2-2026-12-11T1329Z",
+    "extracted_on": "2026-12-11"
+  }
+}

@@ -1,0 +1,509 @@
+{
+  "id": "S-W7234706461",
+  "record_type": "source",
+  "schema_version": "1",
+  "candidate_id": "C-W7234706461",
+  "openalex_id": "W7234706461",
+  "title": "Impact of Artificial Intelligence on IT Jobs: Opportunities, Displacement Risks, and Skill Transformation",
+  "authors": [
+    "Zaid Kamboo",
+    "Muaz Shaikh",
+    "Shinde Mayur",
+    "Vishwas Khamkar",
+    "Pranita Manjare"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-11-17",
+  "type": "article",
+  "language": "en",
+  "doi": "10.17148/imrjr.2026.031105",
+  "no_doi": false,
+  "url": "https://doi.org/10.17148/imrjr.2026.031105",
+  "found_on": "IMRJR",
+  "research_tier": 1,
+  "abstract_inverted_index": {
+    "Artificial": [
+      0
+    ],
+    "intelligence": [
+      1
+    ],
+    "(AI),": [
+      2
+    ],
+    "particularly": [
+      3
+    ],
+    "generative": [
+      4
+    ],
+    "AI,": [
+      5
+    ],
+    "is": [
+      6,
+      12,
+      124,
+      164
+    ],
+    "changing": [
+      7
+    ],
+    "the": [
+      8,
+      22,
+      37,
+      46
+    ],
+    "way": [
+      9
+    ],
+    "information-technology": [
+      10
+    ],
+    "work": [
+      11
+    ],
+    "planned,": [
+      13
+    ],
+    "performed,": [
+      14
+    ],
+    "reviewed,": [
+      15
+    ],
+    "and": [
+      16,
+      36,
+      60,
+      74,
+      78,
+      118,
+      128,
+      144,
+      153,
+      159
+    ],
+    "delivered.": [
+      17
+    ],
+    "Its": [
+      18
+    ],
+    "influence": [
+      19
+    ],
+    "extends": [
+      20
+    ],
+    "beyond": [
+      21
+    ],
+    "automation": [
+      23
+    ],
+    "of": [
+      24,
+      48,
+      57,
+      96,
+      121
+    ],
+    "repetitive": [
+      25
+    ],
+    "activities": [
+      26
+    ],
+    "to": [
+      27,
+      86,
+      137,
+      174
+    ],
+    "include": [
+      28
+    ],
+    "task": [
+      29
+    ],
+    "redistribution,": [
+      30
+    ],
+    "productivity,": [
+      31
+    ],
+    "software": [
+      32,
+      67,
+      69
+    ],
+    "quality,": [
+      33
+    ],
+    "recruitment": [
+      34
+    ],
+    "expectations,": [
+      35
+    ],
+    "skills": [
+      38
+    ],
+    "required": [
+      39
+    ],
+    "across": [
+      40
+    ],
+    "technical": [
+      41
+    ],
+    "occupations.": [
+      42
+    ],
+    "This": [
+      43
+    ],
+    "paper": [
+      44,
+      141
+    ],
+    "examines": [
+      45
+    ],
+    "impact": [
+      47
+    ],
+    "AI": [
+      49,
+      87,
+      108
+    ],
+    "on": [
+      50,
+      66,
+      167
+    ],
+    "IT": [
+      51,
+      71
+    ],
+    "jobs": [
+      52
+    ],
+    "through": [
+      53
+    ],
+    "a": [
+      54,
+      177
+    ],
+    "narrative": [
+      55
+    ],
+    "review": [
+      56,
+      82
+    ],
+    "institutional": [
+      58
+    ],
+    "reports": [
+      59
+    ],
+    "selected": [
+      61
+    ],
+    "empirical": [
+      62
+    ],
+    "studies.": [
+      63
+    ],
+    "It": [
+      64
+    ],
+    "focuses": [
+      65
+    ],
+    "development,": [
+      68
+    ],
+    "testing,": [
+      70
+    ],
+    "support,": [
+      72
+    ],
+    "data": [
+      73
+    ],
+    "cloud": [
+      75
+    ],
+    "operations,": [
+      76
+    ],
+    "cybersecurity,": [
+      77
+    ],
+    "entry-level": [
+      79
+    ],
+    "employment.": [
+      80
+    ],
+    "The": [
+      81,
+      140,
+      162
+    ],
+    "indicates": [
+      83
+    ],
+    "that": [
+      84,
+      103,
+      149
+    ],
+    "exposure": [
+      85
+    ],
+    "should": [
+      88
+    ],
+    "not": [
+      89,
+      172
+    ],
+    "be": [
+      90,
+      105,
+      135
+    ],
+    "interpreted": [
+      91
+    ],
+    "as": [
+      92
+    ],
+    "an": [
+      93
+    ],
+    "equivalent": [
+      94
+    ],
+    "probability": [
+      95
+    ],
+    "job": [
+      97
+    ],
+    "loss.": [
+      98
+    ],
+    "Many": [
+      99
+    ],
+    "occupations": [
+      100
+    ],
+    "contain": [
+      101
+    ],
+    "tasks": [
+      102,
+      132
+    ],
+    "can": [
+      104
+    ],
+    "assisted": [
+      106
+    ],
+    "by": [
+      107
+    ],
+    "while": [
+      109
+    ],
+    "still": [
+      110
+    ],
+    "requiring": [
+      111
+    ],
+    "human": [
+      112
+    ],
+    "judgement,": [
+      113
+    ],
+    "domain": [
+      114
+    ],
+    "understanding,": [
+      115
+    ],
+    "verification,": [
+      116
+    ],
+    "communication,": [
+      117
+    ],
+    "accountability.": [
+      119
+    ],
+    "Evidence": [
+      120
+    ],
+    "productivity": [
+      122
+    ],
+    "improvement": [
+      123
+    ],
+    "promising": [
+      125
+    ],
+    "but": [
+      126
+    ],
+    "context-dependent,": [
+      127
+    ],
+    "results": [
+      129
+    ],
+    "from": [
+      130
+    ],
+    "controlled": [
+      131
+    ],
+    "cannot": [
+      133
+    ],
+    "automatically": [
+      134
+    ],
+    "generalised": [
+      136
+    ],
+    "every": [
+      138
+    ],
+    "workplace.": [
+      139
+    ],
+    "analyses": [
+      142
+    ],
+    "opportunities": [
+      143
+    ],
+    "displacement": [
+      145
+    ],
+    "risks,": [
+      146
+    ],
+    "identifies": [
+      147
+    ],
+    "capabilities": [
+      148
+    ],
+    "complement": [
+      150
+    ],
+    "AI-assisted": [
+      151
+    ],
+    "work,": [
+      152
+    ],
+    "presents": [
+      154
+    ],
+    "recommendations": [
+      155
+    ],
+    "for": [
+      156
+    ],
+    "students,": [
+      157
+    ],
+    "employers,": [
+      158
+    ],
+    "educational": [
+      160
+    ],
+    "institutions.": [
+      161
+    ],
+    "study": [
+      163
+    ],
+    "based": [
+      165
+    ],
+    "entirely": [
+      166
+    ],
+    "secondary": [
+      168
+    ],
+    "sources;": [
+      169
+    ],
+    "it": [
+      170
+    ],
+    "does": [
+      171
+    ],
+    "claim": [
+      173
+    ],
+    "have": [
+      175
+    ],
+    "conducted": [
+      176
+    ],
+    "primary": [
+      178
+    ],
+    "survey": [
+      179
+    ],
+    "or": [
+      180
+    ],
+    "generated": [
+      181
+    ],
+    "original": [
+      182
+    ],
+    "respondent": [
+      183
+    ],
+    "statistics.": [
+      184
+    ]
+  },
+  "discovered_on": "2026-12-11",
+  "status": "Approved",
+  "approved_by": "mrryf",
+  "approved_on": "2026-12-11",
+  "integration": {
+    "run_id": "flow2-2026-12-11T1329Z",
+    "integrated_on": "2026-12-11"
+  }
+}

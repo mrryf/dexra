@@ -1,0 +1,27 @@
+{
+  "id": "F-W7234706461-01",
+  "record_type": "finding",
+  "schema_version": "1",
+  "source_id": "S-W7234706461",
+  "research_question": "What is the impact of AI, particularly generative AI, on IT jobs?",
+  "claim": "The review concludes that exposure of an IT occupation to AI should not be read as an equal probability of job loss. Many occupations contain tasks that AI can assist while they still require human judgement, domain understanding, verification, communication and accountability.",
+  "method": "narrative review",
+  "sample": "institutional reports and selected empirical studies (number not stated)",
+  "region": null,
+  "context": "IT occupations: software development, software testing, IT support, data and cloud operations, cybersecurity, and entry-level employment",
+  "facet": "F2",
+  "impact_type": "Organisational",
+  "lever_type": "Werkzeug",
+  "direction": "AI exposure is not the same as job-loss probability; AI assists tasks, human capabilities remain required",
+  "limitations": "Based entirely on secondary sources; no primary survey and no original respondent statistics.",
+  "agent_note": "No impact type fits well. The finding is about job displacement risk and task redistribution, not a psychological effect measured on employees; 'Organisational' is the nearest value. The abstract reports no psychological outcome such as stress or anxiety.",
+  "quote": "The review indicates that exposure to AI should not be interpreted as an equivalent probability of job loss. Many occupations contain tasks that can be assisted by AI while still requiring human judgement, domain understanding, verification, communication, and accountability.",
+  "cross_check": {
+    "result": "agrees",
+    "note": null
+  },
+  "extraction": {
+    "run_id": "flow2-2026-12-11T1329Z",
+    "extracted_on": "2026-12-11"
+  }
+}

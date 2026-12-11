@@ -1,0 +1,478 @@
+{
+  "id": "S-W7243488722",
+  "record_type": "source",
+  "schema_version": "1",
+  "candidate_id": "C-W7243488722",
+  "openalex_id": "W7243488722",
+  "title": "Internal social media and work engagement in the digital workplace: the mediating role of four employee perceptions",
+  "authors": [
+    "Thuy-Dzung T. Pham",
+    "Trinh Thi Thuy"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-04",
+  "type": "article",
+  "language": "en",
+  "doi": "10.1142/s3082896126500073",
+  "no_doi": false,
+  "url": "https://doi.org/10.1142/s3082896126500073",
+  "found_on": "International Journal of Business and Sustainable Economics",
+  "research_tier": 1,
+  "abstract_inverted_index": {
+    "Purpose:": [
+      0
+    ],
+    "This": [
+      1,
+      140
+    ],
+    "study": [
+      2,
+      44,
+      141
+    ],
+    "examines": [
+      3
+    ],
+    "the": [
+      4,
+      18,
+      35,
+      104,
+      121,
+      143
+    ],
+    "psychological": [
+      5
+    ],
+    "mechanisms": [
+      6,
+      147
+    ],
+    "that": [
+      7,
+      173
+    ],
+    "link": [
+      8
+    ],
+    "internal": [
+      9
+    ],
+    "social": [
+      10
+    ],
+    "media": [
+      11
+    ],
+    "(ISM)": [
+      12
+    ],
+    "use": [
+      13,
+      88,
+      93,
+      176
+    ],
+    "to": [
+      14,
+      89
+    ],
+    "work": [
+      15,
+      97
+    ],
+    "engagement": [
+      16,
+      98
+    ],
+    "in": [
+      17,
+      29,
+      149
+    ],
+    "Vietnamese": [
+      19,
+      69
+    ],
+    "digital": [
+      20
+    ],
+    "workplace,": [
+      21
+    ],
+    "where": [
+      22
+    ],
+    "enterprise": [
+      23
+    ],
+    "platforms": [
+      24,
+      28
+    ],
+    "operate": [
+      25
+    ],
+    "alongside": [
+      26
+    ],
+    "consumer": [
+      27
+    ],
+    "daily": [
+      30
+    ],
+    "work.": [
+      31
+    ],
+    "Design/methodology/approach:": [
+      32
+    ],
+    "Drawing": [
+      33
+    ],
+    "on": [
+      34
+    ],
+    "communication": [
+      36
+    ],
+    "visibility": [
+      37
+    ],
+    "affordance": [
+      38
+    ],
+    "perspective": [
+      39
+    ],
+    "and": [
+      40,
+      61,
+      81,
+      101,
+      113,
+      145,
+      153,
+      160,
+      187
+    ],
+    "self-determination": [
+      41
+    ],
+    "theory,": [
+      42
+    ],
+    "this": [
+      43
+    ],
+    "tests": [
+      45
+    ],
+    "a": [
+      46,
+      83,
+      179
+    ],
+    "parallel": [
+      47
+    ],
+    "mediation": [
+      48
+    ],
+    "model": [
+      49
+    ],
+    "with": [
+      50,
+      73,
+      80,
+      96,
+      156
+    ],
+    "four": [
+      51,
+      166
+    ],
+    "mediators:": [
+      52
+    ],
+    "perceived": [
+      53,
+      58,
+      62,
+      109,
+      114,
+      124,
+      157,
+      161
+    ],
+    "organizational": [
+      54,
+      56,
+      111
+    ],
+    "transparency,": [
+      55,
+      110
+    ],
+    "identification,": [
+      57
+    ],
+    "job": [
+      59,
+      115,
+      158
+    ],
+    "competence": [
+      60,
+      116,
+      159
+    ],
+    "knowledge-sharing": [
+      63,
+      125,
+      162
+    ],
+    "climate.": [
+      64
+    ],
+    "Survey": [
+      65
+    ],
+    "data": [
+      66
+    ],
+    "from": [
+      67,
+      86,
+      136
+    ],
+    "320": [
+      68
+    ],
+    "employees": [
+      70
+    ],
+    "were": [
+      71
+    ],
+    "analyzed": [
+      72
+    ],
+    "partial": [
+      74
+    ],
+    "least": [
+      75
+    ],
+    "squares": [
+      76
+    ],
+    "structural": [
+      77
+    ],
+    "equation": [
+      78
+    ],
+    "modeling,": [
+      79
+    ],
+    "without": [
+      82
+    ],
+    "direct": [
+      84,
+      105
+    ],
+    "path": [
+      85,
+      106,
+      122
+    ],
+    "ISM": [
+      87,
+      92,
+      151,
+      177
+    ],
+    "engagement.": [
+      90
+    ],
+    "Findings:": [
+      91
+    ],
+    "is": [
+      94,
+      107
+    ],
+    "associated": [
+      95
+    ],
+    "both": [
+      99
+    ],
+    "directly": [
+      100
+    ],
+    "indirectly.": [
+      102
+    ],
+    "Once": [
+      103
+    ],
+    "estimated,": [
+      108
+    ],
+    "identification": [
+      112,
+      146
+    ],
+    "remain": [
+      117
+    ],
+    "significant": [
+      118
+    ],
+    "mediators,": [
+      119
+    ],
+    "whereas": [
+      120
+    ],
+    "through": [
+      123
+    ],
+    "climate": [
+      126
+    ],
+    "loses": [
+      127
+    ],
+    "significance.": [
+      128
+    ],
+    "The": [
+      129,
+      170
+    ],
+    "indirect": [
+      130
+    ],
+    "effects": [
+      131
+    ],
+    "do": [
+      132
+    ],
+    "not": [
+      133
+    ],
+    "differ": [
+      134
+    ],
+    "significantly": [
+      135
+    ],
+    "one": [
+      137,
+      168
+    ],
+    "another.": [
+      138
+    ],
+    "Originality/value:": [
+      139
+    ],
+    "re-tests": [
+      142
+    ],
+    "transparency": [
+      144
+    ],
+    "established": [
+      148
+    ],
+    "prior": [
+      150
+    ],
+    "research": [
+      152
+    ],
+    "extends": [
+      154
+    ],
+    "them": [
+      155
+    ],
+    "climate,": [
+      163
+    ],
+    "comparing": [
+      164
+    ],
+    "all": [
+      165
+    ],
+    "within": [
+      167
+    ],
+    "model.": [
+      169
+    ],
+    "findings": [
+      171
+    ],
+    "suggest": [
+      172
+    ],
+    "organizations": [
+      174
+    ],
+    "may": [
+      175
+    ],
+    "as": [
+      178
+    ],
+    "channel": [
+      180
+    ],
+    "for": [
+      181
+    ],
+    "peer": [
+      182
+    ],
+    "learning,": [
+      183
+    ],
+    "recognition": [
+      184
+    ],
+    "of": [
+      185
+    ],
+    "expertise": [
+      186
+    ],
+    "searchable": [
+      188
+    ],
+    "policy": [
+      189
+    ],
+    "information.": [
+      190
+    ]
+  },
+  "discovered_on": "2026-12-11",
+  "status": "Approved",
+  "approved_by": "mrryf",
+  "approved_on": "2026-12-11",
+  "integration": {
+    "run_id": "flow2-2026-12-11T1329Z",
+    "integrated_on": "2026-12-11"
+  }
+}

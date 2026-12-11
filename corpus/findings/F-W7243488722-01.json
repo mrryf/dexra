@@ -1,0 +1,27 @@
+{
+  "id": "F-W7243488722-01",
+  "record_type": "finding",
+  "schema_version": "1",
+  "source_id": "S-W7243488722",
+  "research_question": "Which psychological mechanisms link internal social media (ISM) use to work engagement in the Vietnamese digital workplace?",
+  "claim": "Internal social media use is associated with employees' work engagement, both directly and indirectly through employee perceptions.",
+  "method": "Survey analysed with partial least squares structural equation modeling (parallel mediation model with four mediators, estimated with and without a direct path)",
+  "sample": "320 Vietnamese employees",
+  "region": "Vietnam",
+  "context": "Digital workplace in which enterprise platforms operate alongside consumer platforms in daily work; sector not stated",
+  "facet": "F4",
+  "impact_type": "Positiv",
+  "lever_type": "Werkzeug",
+  "direction": "ISM use associated with work engagement, directly and indirectly; sign not stated explicitly, implied positive",
+  "limitations": null,
+  "agent_note": "The abstract says 'associated with' and does not state the sign; a positive association is implied by its closing recommendation only. F4 was chosen because ISM is a communication and collaboration tool; F5 (knowledge management, intranet) is a plausible alternative. Lever type 'Werkzeug' because the cause studied is use of the ISM platform; 'Software' would also fit, as the scope file does not define the values.",
+  "quote": "ISM use is associated with work engagement both directly and indirectly.",
+  "cross_check": {
+    "result": "agrees",
+    "note": null
+  },
+  "extraction": {
+    "run_id": "flow2-2026-12-11T1329Z",
+    "extracted_on": "2026-12-11"
+  }
+}

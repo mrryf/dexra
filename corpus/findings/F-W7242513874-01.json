@@ -1,0 +1,27 @@
+{
+  "id": "F-W7242513874-01",
+  "record_type": "finding",
+  "schema_version": "1",
+  "source_id": "S-W7242513874",
+  "research_question": "How does the usage of AI communication technologies (AI CommTech) moderate the associations between perceived information overload and employee well-being (occupational stress and burnout)?",
+  "claim": "Perceived information overload was associated with occupational stress, and indirectly with burnout via stress, only among employees with low AI CommTech usage; at moderate and high usage the indirect effect was nonsignificant. Averaged across the observed range of usage, the association between overload and stress was not statistically significant.",
+  "method": "Cross-sectional online survey; moderated mediation analysis (PROCESS Model 7) with conditional indirect effects at low, moderate and high AI CommTech usage",
+  "sample": "429 employed participants across diverse organizational settings",
+  "region": null,
+  "context": "Strategic internal communication in organizations",
+  "facet": "F4",
+  "impact_type": "Belastung",
+  "lever_type": "Werkzeug",
+  "direction": "Information overload linked to more stress and, via stress, burnout only at low AI CommTech usage; no significant link at moderate and high usage",
+  "limitations": "The cross-sectional design does not establish causal effects.",
+  "agent_note": "Facet F4 chosen because the cause under study is information overload; F2 is the alternative, since the moderator is an AI tool. Lever set to Werkzeug because AI CommTech usage is the shapeable element; Informationsfluss would also be defensible. The abstract's two results sentences each cover both pathways; the findings are split by pathway (well-being here, performance in the second finding) so that each has one impact type.",
+  "quote": "Perceived information overload was associated with occupational stress and with job satisfaction only at low levels of AI CommTech usage; averaged across the observed range of usage, neither association was statistically significant",
+  "cross_check": {
+    "result": "disputed",
+    "note": "The `direction` field says overload was linked to \"more stress\" and, via stress, to burnout. The abstract does not give the sign of these associations. It says only that overload was \"associated with\" stress and that the indirect effects were significant at low usage. The quote also covers only the stress and job satisfaction part, not the burnout indirect effect that the claim includes."
+  },
+  "extraction": {
+    "run_id": "flow2-2026-12-10T1332Z",
+    "extracted_on": "2026-12-10"
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "id": "flow2-2026-12-10T1332Z",
+  "record_type": "run",
+  "schema_version": "1",
+  "flow": "flow2",
+  "started_at": "2026-12-10T13:32:37Z",
+  "ended_at": "2026-12-10T13:46:06Z",
+  "scope_version": "0.2",
+  "limits": {
+    "facet": null,
+    "published_from": null,
+    "published_to": null
+  },
+  "query": null,
+  "counts": {
+    "hits": 0,
+    "duplicates": 0,
+    "candidates": 0,
+    "without_doi": 0,
+    "without_abstract": 0,
+    "screened": 0,
+    "passed_screening": 0,
+    "sources": 6,
+    "findings": 10
+  },
+  "record_ids": [
+    "S-W7226016579",
+    "S-W7236808616",
+    "S-W7240025841",
+    "S-W7242513874",
+    "S-W7243962869",
+    "S-W7247509791",
+    "F-W7226016579-01",
+    "F-W7236808616-01",
+    "F-W7240025841-01",
+    "F-W7240025841-02",
+    "F-W7242513874-01",
+    "F-W7242513874-02",
+    "F-W7243962869-01",
+    "F-W7243962869-02",
+    "F-W7247509791-01",
+    "F-W7247509791-02"
+  ],
+  "start_commit": "93fcd81f68ffec8dccf146513d518e11bf686f4a",
+  "models": [
+    {
+      "subagent": "dex-cross-checker",
+      "model": "claude-sonnet-5-5",
+      "effort": "high"
+    },
+    {
+      "subagent": "dex-finding-extractor",
+      "model": "claude-fable-5-2",
+      "effort": "high"
+    },
+    {
+      "subagent": "dex-recommender",
+      "model": "claude-sonnet-5-5",
+      "effort": "medium"
+    },
+    {
+      "subagent": "dex-screener",
+      "model": "claude-haiku-5-5",
+      "effort": "medium"
+    }
+  ],
+  "errors": []
+}

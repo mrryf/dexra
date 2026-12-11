@@ -1,0 +1,27 @@
+{
+  "id": "F-W7236808616-01",
+  "record_type": "finding",
+  "schema_version": "1",
+  "source_id": "S-W7236808616",
+  "research_question": "What is the impact of techno-invasion on employee well-being?",
+  "claim": "The abstract reports no empirical result: it proposes a study of techno-invasion and employee well-being. As its premise it argues that work-related calls, messages and emails outside regular working hours may limit opportunities for rest, family interaction and personal activities, and may influence employees' psychological and overall well-being.",
+  "method": "Study proposal: planned quantitative design with a structured questionnaire; analysis planned with descriptive statistics, reliability, correlation and regression analysis and SEM/PLS-SEM. No data collected yet.",
+  "sample": "Planned: employees working in different organizations; no sample size given.",
+  "region": null,
+  "context": "Work-related digital contact (calls, messages, emails) outside regular working hours.",
+  "facet": "F4",
+  "impact_type": "Positiv",
+  "lever_type": "Informationsfluss",
+  "direction": "No result reported; the abstract expects that techno-invasion may limit rest and may influence well-being, without stating a direction for well-being.",
+  "limitations": null,
+  "agent_note": "This source is a study proposal. The abstract contains no results and no conclusions, only the stated aim, the planned method and a premise worded with 'may'. The single finding records that premise so that the output has the required one finding; it is not evidence, and the reviewer may want to reconsider whether the source belongs in the corpus. Impact type 'Positiv' was chosen because the outcome variable is well-being, although the expected effect is a strain; 'Belastung' would also be defensible. The abstract writes 'employees?' with a question mark in place of the apostrophe, so the quote stops before that word.",
+  "quote": "Such interruptions may limit opportunities for rest, family interaction and personal activities",
+  "cross_check": {
+    "result": "agrees",
+    "note": null
+  },
+  "extraction": {
+    "run_id": "flow2-2026-12-10T1332Z",
+    "extracted_on": "2026-12-10"
+  }
+}

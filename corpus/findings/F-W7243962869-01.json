@@ -1,0 +1,27 @@
+{
+  "id": "F-W7243962869-01",
+  "record_type": "finding",
+  "schema_version": "1",
+  "source_id": "S-W7243962869",
+  "research_question": "How do workplace flexibility and the digital environment jointly affect work-life balance, with technostress as a mediating mechanism?",
+  "claim": "Among IT personnel, the digital workplace is associated with higher levels of technostress, and technostress has a significant negative effect on work-life balance. Technostress, exemplified by techno-overload, techno-invasion and techno-complexity, is linked to a weaker psychological barrier between work and home life.",
+  "method": "Survey, analysed with partial least squares structural equation modelling (PLS-SEM)",
+  "sample": "320 IT personnel",
+  "region": null,
+  "context": "Information technology (IT) sector",
+  "facet": "F1",
+  "impact_type": "Belastung",
+  "lever_type": "Informationsfluss",
+  "direction": "digital workplace: more technostress; more technostress: lower work-life balance",
+  "limitations": null,
+  "agent_note": "Facet F1 chosen because the abstract names the digital workplace itself as the cause. The technostress creators it lists belong to F4 (techno-overload, techno-invasion) and F3 (techno-complexity). Lever type Informationsfluss follows overload and invasion; the abstract also names technology training, which would be Befähigung. The abstract frames technostress as a mediating mechanism but does not report a mediation test result, so the claim states the two links separately. The abstract does not say whether the survey is cross-sectional.",
+  "quote": "the digital workplace itself is a double-edged sword: it creates flexibility but is also associated with higher levels of technostress, which has a significant negative effect on work-life balance",
+  "cross_check": {
+    "result": "agrees",
+    "note": null
+  },
+  "extraction": {
+    "run_id": "flow2-2026-12-10T1332Z",
+    "extracted_on": "2026-12-10"
+  }
+}

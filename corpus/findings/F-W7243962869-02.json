@@ -1,0 +1,27 @@
+{
+  "id": "F-W7243962869-02",
+  "record_type": "finding",
+  "schema_version": "1",
+  "source_id": "S-W7243962869",
+  "research_question": "How do workplace flexibility and the digital environment jointly affect work-life balance, with technostress as a mediating mechanism?",
+  "claim": "Among IT personnel, workplace flexibility is associated with better work-life balance for employees.",
+  "method": "Survey, analysed with partial least squares structural equation modelling (PLS-SEM)",
+  "sample": "320 IT personnel",
+  "region": null,
+  "context": "Information technology (IT) sector",
+  "facet": "F1",
+  "impact_type": "Positiv",
+  "lever_type": "Werkzeug",
+  "direction": "more workplace flexibility, better work-life balance",
+  "limitations": null,
+  "agent_note": "Weak fit to the scope. The abstract does not define workplace flexibility; it may mean flexible or remote working as a form of work, which the scope excludes for now. F1 is chosen only because the abstract says the digital workplace creates flexibility. Lever type Werkzeug is a forced choice, since the abstract names no digital lever for flexibility. Impact type Positiv is the nearest value; work-life balance is not among its listed terms.",
+  "quote": "Workplace flexibility has been associated with enhanced work-life balance for employees.",
+  "cross_check": {
+    "result": "agrees",
+    "note": null
+  },
+  "extraction": {
+    "run_id": "flow2-2026-12-10T1332Z",
+    "extracted_on": "2026-12-10"
+  }
+}

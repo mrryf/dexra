@@ -1,0 +1,27 @@
+{
+  "id": "F-W7240025841-01",
+  "record_type": "finding",
+  "schema_version": "1",
+  "source_id": "S-W7240025841",
+  "research_question": "What are the cognitive, behavioural and environmental consequences of digitalisation described in the fragmented literature, and how can digital obesity and the sustainability paradox be integrated into one socio-technical framework?",
+  "claim": "Based on a bibliometric and topic-modelling analysis of the literature, the study concludes that digital obesity emerges when digital inputs exceed cognitive and sociotechnical capacities. It characterises digital life by information overload, technostress, AI-driven overconsumption and invisible environmental burdens, and concludes that digitalisation produces efficiency and new forms of unsustainability at the same time.",
+  "method": "Bibliometric analysis combined with topic modelling of the literature, used to develop a conceptual framework",
+  "sample": "Publications retrieved from Web of Science and Scopus, limited to the cognitive-sociotechnical subset after content screening; number of publications not stated",
+  "region": null,
+  "context": "Digital life and digitalisation in general; no specific sector or kind of work",
+  "facet": "F4",
+  "impact_type": "Belastung",
+  "lever_type": "Informationsfluss",
+  "direction": "digital inputs beyond cognitive and sociotechnical capacity, more overload and technostress; efficiency and unsustainability together",
+  "limitations": "Limited to bibliometric and topic modelling analyses of publications indexed in Web of Science and Scopus, restricted to the cognitive-sociotechnical subset. The framework has not been tested empirically.",
+  "agent_note": "F4 chosen over F1 because information overload and hyperconnectivity are the centre of the concept, although the paper treats digitalisation broadly. The abstract speaks of digital life in general and not specifically of employees; the work context appears only through labour productivity, organisations and platform-based workers. The environmental part of the conclusion lies outside the psychological core. The abstract also states that societal effects are unevenly distributed (platform-based workers, children, older adults, users with disabilities); this was not extracted as a finding of its own because it is mostly not about employees.",
+  "quote": "Digital obesity emerges when digital inputs exceed cognitive and sociotechnical capacities, and digitalisation produces efficiency and new forms of unsustainability at the same time.",
+  "cross_check": {
+    "result": "agrees",
+    "note": null
+  },
+  "extraction": {
+    "run_id": "flow2-2026-12-10T1332Z",
+    "extracted_on": "2026-12-10"
+  }
+}

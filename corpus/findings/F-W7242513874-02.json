@@ -1,0 +1,27 @@
+{
+  "id": "F-W7242513874-02",
+  "record_type": "finding",
+  "schema_version": "1",
+  "source_id": "S-W7242513874",
+  "research_question": "How does the usage of AI communication technologies (AI CommTech) moderate the associations between perceived information overload and performance outcomes (job satisfaction and perceived work performance)?",
+  "claim": "Perceived information overload was associated with job satisfaction, and indirectly with perceived work performance via job satisfaction, only among employees with low AI CommTech usage; at moderate and high usage the indirect effect was nonsignificant. Averaged across the observed range of usage, the association between overload and job satisfaction was not statistically significant.",
+  "method": "Cross-sectional online survey; moderated mediation analysis (PROCESS Model 7) with conditional indirect effects at low, moderate and high AI CommTech usage",
+  "sample": "429 employed participants across diverse organizational settings",
+  "region": null,
+  "context": "Strategic internal communication in organizations",
+  "facet": "F4",
+  "impact_type": "Organisational",
+  "lever_type": "Werkzeug",
+  "direction": "Information overload linked to job satisfaction and, via job satisfaction, work performance only at low AI CommTech usage; no significant link at moderate and high usage",
+  "limitations": "The cross-sectional design does not establish causal effects.",
+  "agent_note": "The abstract does not state the sign of the associations with job satisfaction and work performance, so the direction field names the pattern only. Impact type set to Organisational because the abstract labels this pathway 'performance outcomes' and its end point is work performance; the mediator, job satisfaction, would fall under Positiv. Work performance is self-reported ('perceived'). Facet and lever chosen as in the first finding.",
+  "quote": "the indirect effects of information overload on burnout (via stress) and on work performance (via job satisfaction) were significant only at low AI CommTech usage and nonsignificant at moderate and high usage",
+  "cross_check": {
+    "result": "agrees",
+    "note": null
+  },
+  "extraction": {
+    "run_id": "flow2-2026-12-10T1332Z",
+    "extracted_on": "2026-12-10"
+  }
+}

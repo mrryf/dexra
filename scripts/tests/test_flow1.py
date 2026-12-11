@@ -68,6 +68,8 @@ class Flow1(GitCase):
 
         args = argparse.Namespace(facet="F4", weeks=4, run_id=None, dry_run=dry_run)
         with mock.patch.dict(os.environ, {"OPENALEX_API_KEY": KEY}):
+            # A cloud environment sets the switch; the test must not depend on where it runs.
+            os.environ.pop(openalex_search.PROXY_SWITCH, None)
             return openalex_search.run(args, root=self.root, fetch=fetch, now=now)
 
     def record(self, number: int) -> dict:

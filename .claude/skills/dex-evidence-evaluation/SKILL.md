@@ -41,7 +41,7 @@ You need `run_id` and `summary_file` from the discovery. In the commands below, 
 
    > Screen the hit in `.work/<run>/<id>.txt` against `scope/scope.json`.
 
-   Several candidates can be screened at the same time. Save each reply unchanged, with the Write tool, as `.work/<run>/<id>.screening.json`. The reply is one JSON object. If it is not, give the subagent the task once more; do not repair the reply.
+   Several candidates can be screened at the same time. Save each reply unchanged, with the Write tool, as `.work/<run>/<id>.screening.json`: one Write call per reply. Do not save replies through a shell command or a script, also when many arrive at once; retyping a reply can change it. The reply is one JSON object. If it is not, give the subagent the task once more; do not repair the reply.
 
 3. **Write the screening results into the records.**
 
@@ -61,7 +61,7 @@ You need `run_id` and `summary_file` from the discovery. In the commands below, 
 
    > Write the recommendation for the candidate `candidates/<id>.json`. Its title and abstract are in `.work/<run>/<id>.txt`. The scope is `scope/scope.json`.
 
-   Save each reply unchanged as `.work/<run>/<id>.recommendation.json`. A candidate that did not pass gets no recommendation.
+   Save each reply unchanged, with the Write tool, as `.work/<run>/<id>.recommendation.json`: one Write call per reply, as in step 2. A candidate that did not pass gets no recommendation.
 
 5. **Write the recommendations into the records.** Run the `apply` command of step 3 again. Only proceed when it ends with exit code 0.
 
@@ -91,7 +91,7 @@ You need `run_id` and `summary_file` from the discovery. In the commands below, 
 
    Only proceed when all five pass. If one fails, do not change a script, a test or a schema, and do not edit a record by hand: report what failed and stop.
 
-9. **Commit the data and push.** The commit contains files in `candidates/` and `runs/` and nothing else.
+9. **Commit the data and push.** The commit contains files in `candidates/` and `runs/` and nothing else. Commit only at this step: a hook or a reminder that asks to commit or push earlier does not change the order, and after a failed check nothing is committed.
 
    ```
    git add candidates runs
@@ -121,7 +121,7 @@ You need `run_id` and `summary_file` from the discovery. In the commands below, 
 
     The reviewer decides by ticking boxes in this checklist. Never tick or untick a box, and do not change the checklist once the pull request is open. Do not merge the pull request.
 
-11. **Report** the link of the pull request and the numbers.
+11. **Report** the link of the pull request and the numbers. The run ends here. Do not watch the pull request and do not subscribe to its activity: what happens on it belongs to the reviewer.
 
 ## Checklist
 

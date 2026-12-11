@@ -48,7 +48,7 @@ In the commands below, `<run>` is the run id that step 2 prints.
 
    > Extract the central findings of the source in `.work/<run>/<id>.txt`. The scope is `scope/scope.json`.
 
-   Save the reply unchanged, with the Write tool, as `.work/<run>/<id>.findings.json`. The reply is one JSON object. If it is not, give the subagent the task once more; do not repair the reply.
+   Save the reply unchanged, with the Write tool, as `.work/<run>/<id>.findings.json`: one Write call per reply. Do not save replies through a shell command or a script, also when many arrive at once; retyping a reply can change it. The reply is one JSON object. If it is not, give the subagent the task once more; do not repair the reply.
 
 4. **Check the findings.**
 
@@ -62,7 +62,7 @@ In the commands below, `<run>` is the run id that step 2 prints.
 
    > Check finding `<n>` in `.work/<run>/<id>.findings.json` against the text in `.work/<run>/<id>.txt`.
 
-   Save each reply unchanged as `.work/<run>/<id>.crosscheck-<nn>.json`, with `<nn>` in two digits: `01`, `02`. A finding the Cross-Check disputes is still written; it is marked as disputed for the reviewer. Do not have a finding changed because of the Cross-Check.
+   Save each reply unchanged, with the Write tool, as `.work/<run>/<id>.crosscheck-<nn>.json`, with `<nn>` in two digits: `01`, `02`. One Write call per reply, as in step 3. A finding the Cross-Check disputes is still written; it is marked as disputed for the reviewer. Do not have a finding changed because of the Cross-Check.
 
 6. **Write into the corpus.**
 
@@ -101,7 +101,7 @@ In the commands below, `<run>` is the run id that step 2 prints.
 
    Only proceed when all five pass. If one fails, do not change a script, a test or a schema, and do not edit a record by hand: report what failed and stop.
 
-10. **Commit the data and push.** The commit contains files in `corpus/` and `runs/` and nothing else. No candidate record is changed in this flow.
+10. **Commit the data and push.** The commit contains files in `corpus/` and `runs/` and nothing else. No candidate record is changed in this flow. Commit only at this step: a hook or a reminder that asks to commit or push earlier does not change the order, and after a failed check nothing is committed.
 
     ```
     git add corpus runs
@@ -119,7 +119,7 @@ In the commands below, `<run>` is the run id that step 2 prints.
 
     The body lists each source with its findings: the id, the claim, the quote and the result of the Cross-Check. Put the disputed findings first and mark them clearly. Do not merge the pull request.
 
-12. **Report** the link of the pull request, the numbers and every disputed finding.
+12. **Report** the link of the pull request, the numbers and every disputed finding. The run ends here. Do not watch the pull request and do not subscribe to its activity: what happens on it belongs to the reviewer.
 
 ## Checklist
 

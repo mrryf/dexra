@@ -17,7 +17,8 @@ allowed-tools:
   - Bash(git add corpus runs)
   - Bash(git commit -m *)
   - Bash(git push -u origin HEAD)
-  - Bash(gh pr create *)
+  - Bash(git branch --show-current)
+  - Bash(gh api repos/mrryf/dexra/pulls *)
 disallowed-tools: WebSearch, WebFetch
 ---
 
@@ -108,7 +109,15 @@ In the commands below, `<run>` is the run id that step 2 prints.
     git push -u origin HEAD
     ```
 
-11. **Open the pull request** against `main` with `gh pr create`. Title: `Flow 2 run <run>: integration`. The body lists each source with its findings: the id, the claim, the quote and the result of the Cross-Check. Put the disputed findings first and mark them clearly. Do not merge the pull request.
+11. **Open the pull request** against `main`:
+
+    ```
+    gh api repos/mrryf/dexra/pulls -f title="Flow 2 run <run>: integration" -f head="<branch>" -f base=main -F body=@<body file> --jq .html_url
+    ```
+
+    `<branch>` is the branch of the run, as `git branch --show-current` prints it. The command prints the link of the pull request. Do not use `gh pr create`: a cloud session cannot run it. Build the body in a file and pass it as `<body file>`.
+
+    The body lists each source with its findings: the id, the claim, the quote and the result of the Cross-Check. Put the disputed findings first and mark them clearly. Do not merge the pull request.
 
 12. **Report** the link of the pull request, the numbers and every disputed finding.
 

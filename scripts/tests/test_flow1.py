@@ -116,6 +116,24 @@ class Flow1(GitCase):
         self.assertEqual((manifest["query"], manifest["counts"]["hits"], manifest["counts"]["duplicates"]), (query, 3, 1))
         self.assertEqual(validate.validate(self.root), [])
 
+    def test_key_comes_from_the_environment_or_the_proxy_adds_it(self):
+        cases = [
+            ({"OPENALEX_API_KEY": KEY}, KEY),
+            ({"OPENALEX_KEY_FROM_PROXY": "1"}, None),
+            ({"OPENALEX_KEY_FROM_PROXY": "1", "OPENALEX_API_KEY": KEY}, None),  # the switch wins
+        ]
+        with mock.patch.object(openalex_search, "KEY_FILE", self.root / "no-key-file"):
+            for environment, key in cases:
+                with self.subTest(environment=sorted(environment)), mock.patch.dict(os.environ, environment, clear=True):
+                    self.assertEqual(openalex_search.read_key(), key)
+            # Neither a key nor the switch: the search does not start.
+            with mock.patch.dict(os.environ, {}, clear=True), self.assertRaises(openalex_search.CannotStart):
+                openalex_search.read_key()
+
+        # Without a key the script sends no header of its own; the proxy adds it.
+        self.assertEqual(openalex_search.request_headers(KEY)["Authorization"], f"Bearer {KEY}")
+        self.assertNotIn("Authorization", openalex_search.request_headers(None))
+
     def test_results_of_the_subagents_are_applied_without_touching_the_decision(self):
         self.search()
         code, out = quiet(candidates.main, ["work-files", "--run-id", RUN, "--root", str(self.root)])

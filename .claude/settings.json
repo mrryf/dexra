@@ -1,7 +1,11 @@
 {
+  "attribution": {
+    "sessionUrl": false
+  },
   "permissions": {
     "deny": [
-      "Edit(/corpus/**)"
+      "Edit(/corpus/**)",
+      "mcp__*"
     ]
   }
 }

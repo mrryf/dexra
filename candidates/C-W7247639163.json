@@ -1,0 +1,616 @@
+{
+  "id": "C-W7247639163",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7247639163",
+  "title": "Organisational Culture as a Moderator of the Human Resource Capacity Building and Employee Productivity Relationship: Evidence from Cormart Nigeria Limited and Chi Limited",
+  "authors": [
+    "Emmaunel Oluwafemi ABURO",
+    "Modupe T. G. Onibon",
+    "Aanuoluwapo Aina Aburo",
+    "Temidayo Ayokunle Adewale"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-07",
+  "type": "article",
+  "language": "en",
+  "doi": "10.53982/ijerse.2026.0102.15-j",
+  "url": "https://doi.org/10.53982/ijerse.2026.0102.15-j",
+  "found_on": "International Journal of Energy Research Science and Engineering",
+  "abstract_inverted_index": {
+    "Human": [
+      0
+    ],
+    "resource": [
+      1
+    ],
+    "capacity": [
+      2,
+      159
+    ],
+    "building": [
+      3,
+      160
+    ],
+    "is": [
+      4
+    ],
+    "widely": [
+      5
+    ],
+    "promoted": [
+      6
+    ],
+    "as": [
+      7,
+      201,
+      210
+    ],
+    "a": [
+      8,
+      89,
+      185,
+      202,
+      211
+    ],
+    "route": [
+      9
+    ],
+    "to": [
+      10,
+      88,
+      99,
+      136,
+      206
+    ],
+    "higher": [
+      11
+    ],
+    "productivity": [
+      12,
+      74,
+      131,
+      207
+    ],
+    "in": [
+      13,
+      29,
+      188,
+      195
+    ],
+    "Nigerian": [
+      14
+    ],
+    "manufacturing,": [
+      15
+    ],
+    "yet": [
+      16
+    ],
+    "the": [
+      17,
+      30,
+      45,
+      55,
+      101,
+      174,
+      215,
+      219
+    ],
+    "cultural": [
+      18
+    ],
+    "conditions": [
+      19
+    ],
+    "under": [
+      20
+    ],
+    "which": [
+      21
+    ],
+    "it": [
+      22
+    ],
+    "pays": [
+      23
+    ],
+    "off": [
+      24
+    ],
+    "remain": [
+      25
+    ],
+    "poorly": [
+      26
+    ],
+    "understood,": [
+      27
+    ],
+    "particularly": [
+      28
+    ],
+    "fast-moving": [
+      31
+    ],
+    "consumer": [
+      32
+    ],
+    "goods": [
+      33
+    ],
+    "(FMCG)": [
+      34
+    ],
+    "segment.": [
+      35
+    ],
+    "Drawing": [
+      36
+    ],
+    "on": [
+      37
+    ],
+    "human": [
+      38
+    ],
+    "capital": [
+      39
+    ],
+    "theory,": [
+      40,
+      43
+    ],
+    "social": [
+      41
+    ],
+    "exchange": [
+      42
+    ],
+    "and": [
+      44,
+      62,
+      65,
+      69,
+      72,
+      79,
+      116,
+      127,
+      171,
+      223
+    ],
+    "resource-based": [
+      46
+    ],
+    "view,": [
+      47
+    ],
+    "this": [
+      48
+    ],
+    "study": [
+      49
+    ],
+    "examines": [
+      50
+    ],
+    "whether": [
+      51
+    ],
+    "organizational": [
+      52,
+      144
+    ],
+    "culture": [
+      53,
+      145,
+      158
+    ],
+    "moderates": [
+      54
+    ],
+    "relationship": [
+      56
+    ],
+    "between": [
+      57
+    ],
+    "four": [
+      58,
+      123,
+      175
+    ],
+    "capacity-building": [
+      59
+    ],
+    "dimensions": [
+      60,
+      124
+    ],
+    "(training": [
+      61
+    ],
+    "development,": [
+      63
+    ],
+    "monitoring": [
+      64
+    ],
+    "coaching,": [
+      66
+    ],
+    "employee": [
+      67,
+      73
+    ],
+    "empowerment,": [
+      68
+    ],
+    "workplace": [
+      70
+    ],
+    "digitalization)": [
+      71
+    ],
+    "at": [
+      75
+    ],
+    "Cormart": [
+      76,
+      189
+    ],
+    "Nigeria": [
+      77
+    ],
+    "Limited": [
+      78
+    ],
+    "Chi": [
+      80
+    ],
+    "Limited.": [
+      81
+    ],
+    "A": [
+      82
+    ],
+    "cross-sectional": [
+      83
+    ],
+    "survey": [
+      84
+    ],
+    "design": [
+      85
+    ],
+    "was": [
+      86,
+      162
+    ],
+    "applied": [
+      87
+    ],
+    "pilot": [
+      90
+    ],
+    "dataset": [
+      91
+    ],
+    "of": [
+      92,
+      154,
+      173
+    ],
+    "300": [
+      93
+    ],
+    "responses": [
+      94
+    ],
+    "(150": [
+      95
+    ],
+    "per": [
+      96
+    ],
+    "firm),": [
+      97
+    ],
+    "generated": [
+      98
+    ],
+    "test": [
+      100
+    ],
+    "analysis": [
+      102,
+      183
+    ],
+    "procedure,": [
+      103
+    ],
+    "using": [
+      104
+    ],
+    "six-item,": [
+      105
+    ],
+    "five-point": [
+      106
+    ],
+    "Likert": [
+      107
+    ],
+    "scales": [
+      108
+    ],
+    "(Cronbach’s": [
+      109
+    ],
+    "α": [
+      110
+    ],
+    "=": [
+      111,
+      134,
+      147,
+      150,
+      166,
+      169,
+      191
+    ],
+    ".68–.77).": [
+      112
+    ],
+    "Correlation,": [
+      113
+    ],
+    "multiple": [
+      114
+    ],
+    "regression,": [
+      115
+    ],
+    "hierarchical": [
+      117
+    ],
+    "moderated": [
+      118
+    ],
+    "regression": [
+      119
+    ],
+    "were": [
+      120,
+      125
+    ],
+    "used.": [
+      121
+    ],
+    "All": [
+      122
+    ],
+    "positively": [
+      126
+    ],
+    "significantly": [
+      128
+    ],
+    "associated": [
+      129
+    ],
+    "with": [
+      130,
+      143,
+      226
+    ],
+    "(standardized": [
+      132
+    ],
+    "β": [
+      133
+    ],
+    ".14": [
+      135
+    ],
+    ".27,": [
+      137
+    ],
+    "p": [
+      138,
+      149,
+      168
+    ],
+    "≤": [
+      139
+    ],
+    ".003)": [
+      140
+    ],
+    "and,": [
+      141
+    ],
+    "together": [
+      142
+    ],
+    "(β": [
+      146
+    ],
+    ".15,": [
+      148
+    ],
+    ".002),": [
+      151
+    ],
+    "explained": [
+      152
+    ],
+    "53.3%": [
+      153
+    ],
+    "its": [
+      155
+    ],
+    "variance.": [
+      156
+    ],
+    "The": [
+      157
+    ],
+    "interaction": [
+      161,
+      187
+    ],
+    "not": [
+      163,
+      194
+    ],
+    "significant": [
+      164
+    ],
+    "(B": [
+      165
+    ],
+    "−0.14,": [
+      167
+    ],
+    ".105),": [
+      170
+    ],
+    "none": [
+      172
+    ],
+    "dimension-specific": [
+      176
+    ],
+    "interactions": [
+      177
+    ],
+    "reached": [
+      178
+    ],
+    "significance.": [
+      179
+    ],
+    "An": [
+      180
+    ],
+    "exploratory": [
+      181
+    ],
+    "firm-level": [
+      182
+    ],
+    "indicated": [
+      184
+    ],
+    "negative": [
+      186
+    ],
+    "(p": [
+      190
+    ],
+    ".006)": [
+      192
+    ],
+    "but": [
+      193
+    ],
+    "Chi.": [
+      196
+    ],
+    "Culture": [
+      197
+    ],
+    "therefore": [
+      198
+    ],
+    "operated": [
+      199
+    ],
+    "mainly": [
+      200
+    ],
+    "direct,": [
+      203
+    ],
+    "parallel": [
+      204
+    ],
+    "contributor": [
+      205
+    ],
+    "rather": [
+      208
+    ],
+    "than": [
+      209
+    ],
+    "conditioning": [
+      212
+    ],
+    "moderator.": [
+      213
+    ],
+    "Because": [
+      214
+    ],
+    "data": [
+      216
+    ],
+    "are": [
+      217,
+      221
+    ],
+    "simulated,": [
+      218
+    ],
+    "findings": [
+      220
+    ],
+    "procedural": [
+      222
+    ],
+    "await": [
+      224
+    ],
+    "replication": [
+      225
+    ],
+    "field": [
+      227
+    ],
+    "data.": [
+      228
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-11T1227Z",
+    "discovered_on": "2026-12-11",
+    "source": "openalex",
+    "facet": "F1",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22digital+workplace%22+OR+%22digital+work%22+OR+%22digitalization+of+work%22+OR+%22workplace+digitalization%22+OR+%22workplace+digitization%22+OR+%22digital+transformation%22+OR+%22digital+employee+experience%22+OR+%22digitaler+Arbeitsplatz%22+OR+%22digitale+Arbeit%22+OR+%22Digitalisierung+der+Arbeit%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-12-04%2Cto_publication_date%3A2026-12-11%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "unclear",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "unclear"
+    },
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Recommend rejection",
+    "reason": "The study tests whether organisational culture changes the link between HR capacity building and employee productivity in two Nigerian FMCG manufacturing firms. Workplace digitalization is only one of four capacity-building dimensions, alongside training, coaching and empowerment. The cause under study is therefore mostly HR programmes and culture, which the scope excludes, so digital_lever fails, and screening had left it unclear. The work_context criterion, also unclear at screening, is not met either. The data are simulated, so no real employees were studied, and the manufacturing setting does not clearly fit the white-collar and knowledge-work population. Productivity is a valid impact type, but it cannot make up for these gaps."
+  },
+  "decision": {
+    "status": "Rejected",
+    "decided_by": "mrryf",
+    "decided_on": "2026-12-11",
+    "note": "Not approved in the checklist of pull request #19."
+  }
+}

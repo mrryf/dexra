@@ -1,0 +1,620 @@
+{
+  "id": "C-W7250242250",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7250242250",
+  "title": "A STUDY ON THE CHALLENGES FACED BY LOGISTICS COMPANIES IN ADOPTING WAREHOUSE MANAGEMENT SYSTEMS IN THE MUMBAI METROPOLITAN REGION",
+  "authors": [
+    "Hema Mehta",
+    "Priya Nadar"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-10",
+  "type": "article",
+  "language": "en",
+  "doi": "10.5281/zenodo.25047031",
+  "url": "https://doi.org/10.5281/zenodo.25047031",
+  "found_on": "Zenodo (CERN European Organization for Nuclear Research)",
+  "abstract_inverted_index": {
+    "Warehouse": [
+      0,
+      233
+    ],
+    "Management": [
+      1,
+      234,
+      248
+    ],
+    "Systems": [
+      2
+    ],
+    "(WMS)": [
+      3
+    ],
+    "have": [
+      4
+    ],
+    "become": [
+      5
+    ],
+    "a": [
+      6,
+      23,
+      112,
+      117,
+      206
+    ],
+    "significant": [
+      7
+    ],
+    "tool": [
+      8
+    ],
+    "for": [
+      9,
+      175,
+      185
+    ],
+    "logistics": [
+      10,
+      38,
+      69,
+      126,
+      176,
+      197,
+      222
+    ],
+    "companies": [
+      11,
+      39,
+      70,
+      127,
+      157,
+      177,
+      223
+    ],
+    "looking": [
+      12
+    ],
+    "to": [
+      13,
+      47,
+      61,
+      90,
+      121,
+      141,
+      150,
+      171,
+      179,
+      191,
+      203,
+      205,
+      212,
+      216
+    ],
+    "improve": [
+      14
+    ],
+    "inventory": [
+      15
+    ],
+    "accuracy,": [
+      16
+    ],
+    "streamline": [
+      17
+    ],
+    "operations,": [
+      18
+    ],
+    "and": [
+      19,
+      27,
+      53,
+      63,
+      101,
+      123,
+      149,
+      161,
+      188,
+      215
+    ],
+    "stay": [
+      20
+    ],
+    "competitive": [
+      21
+    ],
+    "in": [
+      22,
+      40,
+      50,
+      71,
+      195,
+      224
+    ],
+    "rapidly": [
+      24
+    ],
+    "growing": [
+      25
+    ],
+    "e-commerce": [
+      26
+    ],
+    "supply": [
+      28
+    ],
+    "chain": [
+      29
+    ],
+    "environment.": [
+      30
+    ],
+    "Despite": [
+      31
+    ],
+    "the": [
+      32,
+      41,
+      65,
+      72,
+      130,
+      143,
+      196,
+      210,
+      225
+    ],
+    "recognized": [
+      33
+    ],
+    "advantages": [
+      34
+    ],
+    "of": [
+      35,
+      86,
+      104,
+      125,
+      146,
+      158,
+      166,
+      209
+    ],
+    "WMS,": [
+      36,
+      77,
+      181
+    ],
+    "many": [
+      37
+    ],
+    "Mumbai": [
+      42,
+      241
+    ],
+    "Metropolitan": [
+      43,
+      242
+    ],
+    "Region": [
+      44
+    ],
+    "(MMR)": [
+      45
+    ],
+    "continue": [
+      46
+    ],
+    "face": [
+      48
+    ],
+    "difficulties": [
+      49
+    ],
+    "successfully": [
+      51
+    ],
+    "adopting": [
+      52,
+      76
+    ],
+    "implementing": [
+      54
+    ],
+    "these": [
+      55,
+      153,
+      228
+    ],
+    "systems.": [
+      56
+    ],
+    "This": [
+      57
+    ],
+    "research": [
+      58,
+      114,
+      201
+    ],
+    "study": [
+      59,
+      109,
+      168
+    ],
+    "aims": [
+      60,
+      202
+    ],
+    "identify": [
+      62
+    ],
+    "examine": [
+      64
+    ],
+    "key": [
+      66
+    ],
+    "challenges": [
+      67,
+      154,
+      211,
+      229
+    ],
+    "that": [
+      68,
+      219
+    ],
+    "MMR": [
+      73,
+      226
+    ],
+    "encounter": [
+      74
+    ],
+    "when": [
+      75
+    ],
+    "including": [
+      78
+    ],
+    "factors": [
+      79
+    ],
+    "such": [
+      80
+    ],
+    "as": [
+      81,
+      182,
+      184
+    ],
+    "high": [
+      82
+    ],
+    "implementation": [
+      83
+    ],
+    "costs,": [
+      84
+    ],
+    "lack": [
+      85
+    ],
+    "technical": [
+      87
+    ],
+    "expertise,": [
+      88
+    ],
+    "resistance": [
+      89
+    ],
+    "change": [
+      91
+    ],
+    "among": [
+      92
+    ],
+    "employees,": [
+      93
+    ],
+    "inadequate": [
+      94
+    ],
+    "infrastructure,": [
+      95
+    ],
+    "integration": [
+      96
+    ],
+    "issues": [
+      97
+    ],
+    "with": [
+      98
+    ],
+    "existing": [
+      99
+    ],
+    "systems,": [
+      100
+    ],
+    "limited": [
+      102
+    ],
+    "awareness": [
+      103
+    ],
+    "available": [
+      105
+    ],
+    "WMS": [
+      106,
+      213
+    ],
+    "solutions.": [
+      107
+    ],
+    "The": [
+      108,
+      164
+    ],
+    "will": [
+      110,
+      134
+    ],
+    "adopt": [
+      111,
+      180
+    ],
+    "descriptive": [
+      113
+    ],
+    "design,": [
+      115
+    ],
+    "using": [
+      116,
+      137
+    ],
+    "structured": [
+      118
+    ],
+    "questionnaire": [
+      119
+    ],
+    "administered": [
+      120
+    ],
+    "employees": [
+      122
+    ],
+    "managers": [
+      124
+    ],
+    "operating": [
+      128
+    ],
+    "within": [
+      129
+    ],
+    "MMR.": [
+      131
+    ],
+    "Data": [
+      132
+    ],
+    "collected": [
+      133
+    ],
+    "be": [
+      135
+    ],
+    "analyzed": [
+      136
+    ],
+    "appropriate": [
+      138
+    ],
+    "statistical": [
+      139
+    ],
+    "tools": [
+      140
+    ],
+    "determine": [
+      142
+    ],
+    "relative": [
+      144
+    ],
+    "importance": [
+      145
+    ],
+    "each": [
+      147
+    ],
+    "challenge": [
+      148
+    ],
+    "understand": [
+      151
+    ],
+    "how": [
+      152
+    ],
+    "vary": [
+      155
+    ],
+    "across": [
+      156
+    ],
+    "different": [
+      159
+    ],
+    "sizes": [
+      160
+    ],
+    "operational": [
+      162
+    ],
+    "scales.": [
+      163
+    ],
+    "findings": [
+      165
+    ],
+    "this": [
+      167,
+      200
+    ],
+    "are": [
+      169
+    ],
+    "expected": [
+      170
+    ],
+    "provide": [
+      172
+    ],
+    "practical": [
+      173
+    ],
+    "insights": [
+      174
+    ],
+    "planning": [
+      178
+    ],
+    "well": [
+      183
+    ],
+    "technology": [
+      186
+    ],
+    "vendors": [
+      187
+    ],
+    "policymakers": [
+      189
+    ],
+    "seeking": [
+      190
+    ],
+    "support": [
+      192
+    ],
+    "digital": [
+      193
+    ],
+    "transformation": [
+      194
+    ],
+    "sector.": [
+      198
+    ],
+    "Ultimately,": [
+      199
+    ],
+    "contribute": [
+      204
+    ],
+    "better": [
+      207
+    ],
+    "understanding": [
+      208
+    ],
+    "adoption": [
+      214
+    ],
+    "offer": [
+      217
+    ],
+    "recommendations": [
+      218
+    ],
+    "can": [
+      220
+    ],
+    "help": [
+      221
+    ],
+    "overcome": [
+      227
+    ],
+    "more": [
+      230
+    ],
+    "effectively.": [
+      231
+    ],
+    "Keywords:": [
+      232
+    ],
+    "System": [
+      235
+    ],
+    "(WMS),": [
+      236
+    ],
+    "Adoption": [
+      237
+    ],
+    "Challenges,": [
+      238
+    ],
+    "Logistics": [
+      239
+    ],
+    "Companies,": [
+      240
+    ],
+    "Region,": [
+      243
+    ],
+    "Technology": [
+      244
+    ],
+    "Implementation,": [
+      245
+    ],
+    "Supply": [
+      246
+    ],
+    "Chain": [
+      247
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-11T1227Z",
+    "discovered_on": "2026-12-11",
+    "source": "openalex",
+    "facet": "F1",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22digital+workplace%22+OR+%22digital+work%22+OR+%22digitalization+of+work%22+OR+%22workplace+digitalization%22+OR+%22workplace+digitization%22+OR+%22digital+transformation%22+OR+%22digital+employee+experience%22+OR+%22digitaler+Arbeitsplatz%22+OR+%22digitale+Arbeit%22+OR+%22Digitalisierung+der+Arbeit%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-12-04%2Cto_publication_date%3A2026-12-11%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "met",
+      "facet": "met",
+      "impact": "unclear",
+      "digital_lever": "met"
+    },
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Recommend rejection",
+    "reason": "The study is a planned questionnaire survey of logistics firms in the Mumbai region. It asks which obstacles, such as cost, missing expertise, weak infrastructure and integration problems, hinder their adoption of warehouse management systems. Employees and managers are only the respondents. The study does not examine the digital work environment's psychological, performance or usage effects on them, so the impact criterion, which screening left unclear, is not met. Adoption here is a company-level implementation question, not employee technology acceptance. The warehouse and logistics setting also lies outside the white-collar and knowledge-work population, and the abstract mentions employee resistance to change only as one of several listed barriers. Screening marked work context and facet as met, but on a closer reading the study sits outside the core."
+  },
+  "decision": {
+    "status": "Rejected",
+    "decided_by": "mrryf",
+    "decided_on": "2026-12-11",
+    "note": "Not approved in the checklist of pull request #19."
+  }
+}

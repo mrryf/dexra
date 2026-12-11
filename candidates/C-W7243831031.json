@@ -1,0 +1,496 @@
+{
+  "id": "C-W7243831031",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7243831031",
+  "title": "Technological Change and Persistence of the Peter Principle and Dunning–Kruger Effect: Implications for Institutional Productivity in the Digital Era",
+  "authors": [
+    "Peter Ndiang’ui"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-04",
+  "type": "article",
+  "language": "en",
+  "doi": "10.46303/repam.2026.12",
+  "url": "https://doi.org/10.46303/repam.2026.12",
+  "found_on": "Research in Educational Policy and Management",
+  "abstract_inverted_index": {
+    "Rapid": [
+      0
+    ],
+    "advances": [
+      1
+    ],
+    "in": [
+      2,
+      87,
+      134,
+      179
+    ],
+    "automation,": [
+      3
+    ],
+    "digital": [
+      4,
+      88,
+      107,
+      146,
+      181
+    ],
+    "technologies,": [
+      5
+    ],
+    "and": [
+      6,
+      16,
+      33,
+      40,
+      102,
+      113,
+      166,
+      176
+    ],
+    "artificial": [
+      7
+    ],
+    "intelligence": [
+      8
+    ],
+    "(AI),": [
+      9
+    ],
+    "are": [
+      10,
+      59
+    ],
+    "transforming": [
+      11
+    ],
+    "organizational": [
+      12,
+      172
+    ],
+    "structures,": [
+      13
+    ],
+    "leadership": [
+      14,
+      85,
+      111,
+      132,
+      155,
+      174
+    ],
+    "requirements,": [
+      15
+    ],
+    "workforce": [
+      17
+    ],
+    "dynamics.": [
+      18
+    ],
+    "However,": [
+      19
+    ],
+    "many": [
+      20
+    ],
+    "institutions": [
+      21
+    ],
+    "continue": [
+      22
+    ],
+    "to": [
+      23,
+      47,
+      62,
+      109,
+      158,
+      160,
+      170
+    ],
+    "rely": [
+      24
+    ],
+    "on": [
+      25,
+      121
+    ],
+    "traditional": [
+      26
+    ],
+    "hierarchical": [
+      27
+    ],
+    "promotion": [
+      28,
+      100,
+      119,
+      152
+    ],
+    "systems": [
+      29,
+      101
+    ],
+    "that": [
+      30,
+      57,
+      118
+    ],
+    "emphasize": [
+      31
+    ],
+    "tenure": [
+      32
+    ],
+    "past": [
+      34
+    ],
+    "performance": [
+      35
+    ],
+    "rather": [
+      36
+    ],
+    "than": [
+      37
+    ],
+    "technological": [
+      38
+    ],
+    "competence": [
+      39
+    ],
+    "adaptability.": [
+      41
+    ],
+    "This": [
+      42,
+      67
+    ],
+    "disconnect": [
+      43
+    ],
+    "has": [
+      44
+    ],
+    "renewed": [
+      45
+    ],
+    "attention": [
+      46
+    ],
+    "the": [
+      48,
+      71,
+      76,
+      95,
+      142,
+      180
+    ],
+    "Peter": [
+      49,
+      72
+    ],
+    "Principle": [
+      50,
+      73
+    ],
+    "(Peter": [
+      51
+    ],
+    "&": [
+      52
+    ],
+    "Hull,": [
+      53
+    ],
+    "1969),": [
+      54
+    ],
+    "which": [
+      55
+    ],
+    "argues": [
+      56
+    ],
+    "employees": [
+      58
+    ],
+    "often": [
+      60
+    ],
+    "promoted": [
+      61
+    ],
+    "positions": [
+      63
+    ],
+    "beyond": [
+      64
+    ],
+    "their": [
+      65
+    ],
+    "competence.": [
+      66
+    ],
+    "conceptual": [
+      68
+    ],
+    "study": [
+      69,
+      96,
+      149
+    ],
+    "extends": [
+      70
+    ],
+    "by": [
+      74
+    ],
+    "integrating": [
+      75
+    ],
+    "Dunning–Kruger": [
+      77
+    ],
+    "Effect": [
+      78
+    ],
+    "as": [
+      79
+    ],
+    "a": [
+      80
+    ],
+    "complementary": [
+      81
+    ],
+    "cognitive": [
+      82,
+      103
+    ],
+    "mechanism": [
+      83
+    ],
+    "explaining": [
+      84
+    ],
+    "misalignment": [
+      86
+    ],
+    "organizations.": [
+      89
+    ],
+    "Using": [
+      90
+    ],
+    "an": [
+      91
+    ],
+    "integrative": [
+      92
+    ],
+    "literature": [
+      93
+    ],
+    "review,": [
+      94
+    ],
+    "examines": [
+      97
+    ],
+    "how": [
+      98
+    ],
+    "structural": [
+      99
+    ],
+    "bias": [
+      104
+    ],
+    "interact": [
+      105
+    ],
+    "with": [
+      106,
+      125
+    ],
+    "transformation": [
+      108
+    ],
+    "influence": [
+      110
+    ],
+    "effectiveness": [
+      112
+    ],
+    "institutional": [
+      114,
+      177
+    ],
+    "productivity.": [
+      115
+    ],
+    "Findings": [
+      116
+    ],
+    "suggest": [
+      117
+    ],
+    "based": [
+      120
+    ],
+    "historical": [
+      122
+    ],
+    "performance,": [
+      123
+    ],
+    "combined": [
+      124
+    ],
+    "inaccurate": [
+      126
+    ],
+    "self-assessment": [
+      127
+    ],
+    "of": [
+      128,
+      145
+    ],
+    "competence,": [
+      129
+    ],
+    "produces": [
+      130
+    ],
+    "compounded": [
+      131
+    ],
+    "misallocation": [
+      133
+    ],
+    "technologically": [
+      135
+    ],
+    "complex": [
+      136
+    ],
+    "environments.": [
+      137
+    ],
+    "Organizational": [
+      138
+    ],
+    "inertia": [
+      139
+    ],
+    "further": [
+      140
+    ],
+    "limits": [
+      141
+    ],
+    "productivity": [
+      143,
+      178
+    ],
+    "gains": [
+      144
+    ],
+    "investment.": [
+      147
+    ],
+    "The": [
+      148
+    ],
+    "recommends": [
+      150
+    ],
+    "competency-based": [
+      151
+    ],
+    "systems,": [
+      153
+    ],
+    "hybrid": [
+      154
+    ],
+    "models,": [
+      156
+    ],
+    "ability": [
+      157
+    ],
+    "adapt": [
+      159
+    ],
+    "new": [
+      161
+    ],
+    "innovations,": [
+      162
+    ],
+    "continuous": [
+      163
+    ],
+    "professional": [
+      164
+    ],
+    "development,": [
+      165
+    ],
+    "bias-aware": [
+      167
+    ],
+    "evaluation": [
+      168
+    ],
+    "frameworks": [
+      169
+    ],
+    "enhance": [
+      171
+    ],
+    "adaptability,": [
+      173
+    ],
+    "effectiveness,": [
+      175
+    ],
+    "economy.": [
+      182
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-11T1227Z",
+    "discovered_on": "2026-12-11",
+    "source": "openalex",
+    "facet": "F1",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22digital+workplace%22+OR+%22digital+work%22+OR+%22digitalization+of+work%22+OR+%22workplace+digitalization%22+OR+%22workplace+digitization%22+OR+%22digital+transformation%22+OR+%22digital+employee+experience%22+OR+%22digitaler+Arbeitsplatz%22+OR+%22digitale+Arbeit%22+OR+%22Digitalisierung+der+Arbeit%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-12-04%2Cto_publication_date%3A2026-12-11%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "met",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "not_met"
+    },
+    "exclusion_signals": [],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

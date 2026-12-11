@@ -1,0 +1,441 @@
+{
+  "id": "C-W7247623898",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7247623898",
+  "title": "Motivation Mediating Digital Leadership and Performance at the National Archives of the Republic of Indonesia",
+  "authors": [
+    "Debora Valentina",
+    "Herry Krisnandi"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-06",
+  "type": "article",
+  "language": "en",
+  "doi": "10.62337/jsse.v4i2.126",
+  "url": "https://doi.org/10.62337/jsse.v4i2.126",
+  "found_on": "Journal of Sustainability and Science Economics",
+  "abstract_inverted_index": {
+    "Digital": [
+      0,
+      114
+    ],
+    "transformation": [
+      1
+    ],
+    "in": [
+      2,
+      11,
+      157
+    ],
+    "archival": [
+      3,
+      158
+    ],
+    "management": [
+      4
+    ],
+    "requires": [
+      5
+    ],
+    "leaders": [
+      6
+    ],
+    "who": [
+      7
+    ],
+    "can": [
+      8
+    ],
+    "mobilise": [
+      9
+    ],
+    "employees": [
+      10
+    ],
+    "a": [
+      12,
+      40,
+      53,
+      94,
+      106,
+      119,
+      129
+    ],
+    "technology-based": [
+      13
+    ],
+    "work": [
+      14
+    ],
+    "environment.": [
+      15
+    ],
+    "This": [
+      16
+    ],
+    "study": [
+      17
+    ],
+    "examined": [
+      18
+    ],
+    "the": [
+      19,
+      28,
+      32,
+      78,
+      84
+    ],
+    "effect": [
+      20,
+      80,
+      98,
+      110,
+      122,
+      134
+    ],
+    "of": [
+      21,
+      31,
+      34,
+      61
+    ],
+    "digital": [
+      22,
+      91,
+      145,
+      163
+    ],
+    "leadership": [
+      23,
+      92,
+      115,
+      146
+    ],
+    "on": [
+      24,
+      99,
+      111,
+      123
+    ],
+    "employee": [
+      25,
+      37,
+      100,
+      103,
+      112,
+      124,
+      136,
+      148,
+      153
+    ],
+    "performance": [
+      26,
+      149
+    ],
+    "at": [
+      27
+    ],
+    "National": [
+      29
+    ],
+    "Archives": [
+      30
+    ],
+    "Republic": [
+      33
+    ],
+    "Indonesia,": [
+      35
+    ],
+    "with": [
+      36,
+      83
+    ],
+    "motivation": [
+      38,
+      104
+    ],
+    "as": [
+      39
+    ],
+    "mediating": [
+      41
+    ],
+    "variable.": [
+      42
+    ],
+    "A": [
+      43
+    ],
+    "quantitative": [
+      44
+    ],
+    "causal": [
+      45
+    ],
+    "design": [
+      46
+    ],
+    "was": [
+      47,
+      81
+    ],
+    "applied.": [
+      48
+    ],
+    "Data": [
+      49
+    ],
+    "were": [
+      50,
+      71
+    ],
+    "collected": [
+      51
+    ],
+    "through": [
+      52,
+      135
+    ],
+    "five-point": [
+      54
+    ],
+    "Likert": [
+      55
+    ],
+    "questionnaire": [
+      56
+    ],
+    "from": [
+      57
+    ],
+    "115": [
+      58
+    ],
+    "civil": [
+      59
+    ],
+    "servants": [
+      60
+    ],
+    "grades": [
+      62
+    ],
+    "III-A": [
+      63
+    ],
+    "to": [
+      64
+    ],
+    "IV-D": [
+      65
+    ],
+    "selected": [
+      66
+    ],
+    "by": [
+      67,
+      151
+    ],
+    "purposive": [
+      68
+    ],
+    "sampling,": [
+      69
+    ],
+    "and": [
+      70,
+      96,
+      102,
+      108,
+      131,
+      167
+    ],
+    "analysed": [
+      72
+    ],
+    "using": [
+      73
+    ],
+    "Structural": [
+      74
+    ],
+    "Equation": [
+      75
+    ],
+    "Modeling,": [
+      76
+    ],
+    "while": [
+      77
+    ],
+    "indirect": [
+      79,
+      133
+    ],
+    "tested": [
+      82
+    ],
+    "Sobel": [
+      85
+    ],
+    "test.": [
+      86
+    ],
+    "The": [
+      87
+    ],
+    "results": [
+      88
+    ],
+    "showed": [
+      89
+    ],
+    "that": [
+      90,
+      144,
+      170
+    ],
+    "had": [
+      93,
+      105,
+      128
+    ],
+    "positive": [
+      95,
+      107,
+      130
+    ],
+    "significant": [
+      97,
+      109,
+      120,
+      132
+    ],
+    "motivation,": [
+      101,
+      137
+    ],
+    "performance.": [
+      113
+    ],
+    "did": [
+      116
+    ],
+    "not": [
+      117
+    ],
+    "have": [
+      118
+    ],
+    "direct": [
+      121
+    ],
+    "performance,": [
+      125
+    ],
+    "but": [
+      126
+    ],
+    "it": [
+      127
+    ],
+    "indicating": [
+      138
+    ],
+    "full": [
+      139
+    ],
+    "mediation.": [
+      140
+    ],
+    "These": [
+      141
+    ],
+    "findings": [
+      142
+    ],
+    "suggested": [
+      143
+    ],
+    "improved": [
+      147
+    ],
+    "mainly": [
+      150
+    ],
+    "strengthening": [
+      152
+    ],
+    "motivation.": [
+      154
+    ],
+    "Leadership": [
+      155
+    ],
+    "development": [
+      156
+    ],
+    "institutions": [
+      159
+    ],
+    "should": [
+      160
+    ],
+    "therefore": [
+      161
+    ],
+    "emphasise": [
+      162
+    ],
+    "communication,": [
+      164
+    ],
+    "team": [
+      165
+    ],
+    "building": [
+      166
+    ],
+    "technological": [
+      168
+    ],
+    "skills": [
+      169
+    ],
+    "motivate": [
+      171
+    ],
+    "employees.": [
+      172
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-11T1227Z",
+    "discovered_on": "2026-12-11",
+    "source": "openalex",
+    "facet": "F1",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22digital+workplace%22+OR+%22digital+work%22+OR+%22digitalization+of+work%22+OR+%22workplace+digitalization%22+OR+%22workplace+digitization%22+OR+%22digital+transformation%22+OR+%22digital+employee+experience%22+OR+%22digitaler+Arbeitsplatz%22+OR+%22digitale+Arbeit%22+OR+%22Digitalisierung+der+Arbeit%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-12-04%2Cto_publication_date%3A2026-12-11%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "met",
+      "facet": "unclear",
+      "impact": "met",
+      "digital_lever": "not_met"
+    },
+    "exclusion_signals": [],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

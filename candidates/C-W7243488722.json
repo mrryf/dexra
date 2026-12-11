@@ -1,0 +1,496 @@
+{
+  "id": "C-W7243488722",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7243488722",
+  "title": "Internal social media and work engagement in the digital workplace: the mediating role of four employee perceptions",
+  "authors": [
+    "Thuy-Dzung T. Pham",
+    "Trinh Thi Thuy"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-04",
+  "type": "article",
+  "language": "en",
+  "doi": "10.1142/s3082896126500073",
+  "url": "https://doi.org/10.1142/s3082896126500073",
+  "found_on": "International Journal of Business and Sustainable Economics",
+  "abstract_inverted_index": {
+    "Purpose:": [
+      0
+    ],
+    "This": [
+      1,
+      140
+    ],
+    "study": [
+      2,
+      44,
+      141
+    ],
+    "examines": [
+      3
+    ],
+    "the": [
+      4,
+      18,
+      35,
+      104,
+      121,
+      143
+    ],
+    "psychological": [
+      5
+    ],
+    "mechanisms": [
+      6,
+      147
+    ],
+    "that": [
+      7,
+      173
+    ],
+    "link": [
+      8
+    ],
+    "internal": [
+      9
+    ],
+    "social": [
+      10
+    ],
+    "media": [
+      11
+    ],
+    "(ISM)": [
+      12
+    ],
+    "use": [
+      13,
+      88,
+      93,
+      176
+    ],
+    "to": [
+      14,
+      89
+    ],
+    "work": [
+      15,
+      97
+    ],
+    "engagement": [
+      16,
+      98
+    ],
+    "in": [
+      17,
+      29,
+      149
+    ],
+    "Vietnamese": [
+      19,
+      69
+    ],
+    "digital": [
+      20
+    ],
+    "workplace,": [
+      21
+    ],
+    "where": [
+      22
+    ],
+    "enterprise": [
+      23
+    ],
+    "platforms": [
+      24,
+      28
+    ],
+    "operate": [
+      25
+    ],
+    "alongside": [
+      26
+    ],
+    "consumer": [
+      27
+    ],
+    "daily": [
+      30
+    ],
+    "work.": [
+      31
+    ],
+    "Design/methodology/approach:": [
+      32
+    ],
+    "Drawing": [
+      33
+    ],
+    "on": [
+      34
+    ],
+    "communication": [
+      36
+    ],
+    "visibility": [
+      37
+    ],
+    "affordance": [
+      38
+    ],
+    "perspective": [
+      39
+    ],
+    "and": [
+      40,
+      61,
+      81,
+      101,
+      113,
+      145,
+      153,
+      160,
+      187
+    ],
+    "self-determination": [
+      41
+    ],
+    "theory,": [
+      42
+    ],
+    "this": [
+      43
+    ],
+    "tests": [
+      45
+    ],
+    "a": [
+      46,
+      83,
+      179
+    ],
+    "parallel": [
+      47
+    ],
+    "mediation": [
+      48
+    ],
+    "model": [
+      49
+    ],
+    "with": [
+      50,
+      73,
+      80,
+      96,
+      156
+    ],
+    "four": [
+      51,
+      166
+    ],
+    "mediators:": [
+      52
+    ],
+    "perceived": [
+      53,
+      58,
+      62,
+      109,
+      114,
+      124,
+      157,
+      161
+    ],
+    "organizational": [
+      54,
+      56,
+      111
+    ],
+    "transparency,": [
+      55,
+      110
+    ],
+    "identification,": [
+      57
+    ],
+    "job": [
+      59,
+      115,
+      158
+    ],
+    "competence": [
+      60,
+      116,
+      159
+    ],
+    "knowledge-sharing": [
+      63,
+      125,
+      162
+    ],
+    "climate.": [
+      64
+    ],
+    "Survey": [
+      65
+    ],
+    "data": [
+      66
+    ],
+    "from": [
+      67,
+      86,
+      136
+    ],
+    "320": [
+      68
+    ],
+    "employees": [
+      70
+    ],
+    "were": [
+      71
+    ],
+    "analyzed": [
+      72
+    ],
+    "partial": [
+      74
+    ],
+    "least": [
+      75
+    ],
+    "squares": [
+      76
+    ],
+    "structural": [
+      77
+    ],
+    "equation": [
+      78
+    ],
+    "modeling,": [
+      79
+    ],
+    "without": [
+      82
+    ],
+    "direct": [
+      84,
+      105
+    ],
+    "path": [
+      85,
+      106,
+      122
+    ],
+    "ISM": [
+      87,
+      92,
+      151,
+      177
+    ],
+    "engagement.": [
+      90
+    ],
+    "Findings:": [
+      91
+    ],
+    "is": [
+      94,
+      107
+    ],
+    "associated": [
+      95
+    ],
+    "both": [
+      99
+    ],
+    "directly": [
+      100
+    ],
+    "indirectly.": [
+      102
+    ],
+    "Once": [
+      103
+    ],
+    "estimated,": [
+      108
+    ],
+    "identification": [
+      112,
+      146
+    ],
+    "remain": [
+      117
+    ],
+    "significant": [
+      118
+    ],
+    "mediators,": [
+      119
+    ],
+    "whereas": [
+      120
+    ],
+    "through": [
+      123
+    ],
+    "climate": [
+      126
+    ],
+    "loses": [
+      127
+    ],
+    "significance.": [
+      128
+    ],
+    "The": [
+      129,
+      170
+    ],
+    "indirect": [
+      130
+    ],
+    "effects": [
+      131
+    ],
+    "do": [
+      132
+    ],
+    "not": [
+      133
+    ],
+    "differ": [
+      134
+    ],
+    "significantly": [
+      135
+    ],
+    "one": [
+      137,
+      168
+    ],
+    "another.": [
+      138
+    ],
+    "Originality/value:": [
+      139
+    ],
+    "re-tests": [
+      142
+    ],
+    "transparency": [
+      144
+    ],
+    "established": [
+      148
+    ],
+    "prior": [
+      150
+    ],
+    "research": [
+      152
+    ],
+    "extends": [
+      154
+    ],
+    "them": [
+      155
+    ],
+    "climate,": [
+      163
+    ],
+    "comparing": [
+      164
+    ],
+    "all": [
+      165
+    ],
+    "within": [
+      167
+    ],
+    "model.": [
+      169
+    ],
+    "findings": [
+      171
+    ],
+    "suggest": [
+      172
+    ],
+    "organizations": [
+      174
+    ],
+    "may": [
+      175
+    ],
+    "as": [
+      178
+    ],
+    "channel": [
+      180
+    ],
+    "for": [
+      181
+    ],
+    "peer": [
+      182
+    ],
+    "learning,": [
+      183
+    ],
+    "recognition": [
+      184
+    ],
+    "of": [
+      185
+    ],
+    "expertise": [
+      186
+    ],
+    "searchable": [
+      188
+    ],
+    "policy": [
+      189
+    ],
+    "information.": [
+      190
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-11T1227Z",
+    "discovered_on": "2026-12-11",
+    "source": "openalex",
+    "facet": "F1",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22digital+workplace%22+OR+%22digital+work%22+OR+%22digitalization+of+work%22+OR+%22workplace+digitalization%22+OR+%22workplace+digitization%22+OR+%22digital+transformation%22+OR+%22digital+employee+experience%22+OR+%22digitaler+Arbeitsplatz%22+OR+%22digitale+Arbeit%22+OR+%22Digitalisierung+der+Arbeit%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-12-04%2Cto_publication_date%3A2026-12-11%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "met",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "met"
+    },
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Recommend inclusion",
+    "reason": "The study surveys 320 Vietnamese employees. It tests how using internal social media at work relates to work engagement, and it looks at four mediating perceptions: transparency, organizational identification, job competence and knowledge-sharing climate. All four criteria are met. It is a work context, it falls under the collaboration-tool and knowledge-sharing facets (F4/F5), and the effect is a positive one (engagement). The cause is an enterprise software tool and information channel, which can be shaped digitally. No exclusion signal applies. The abstract does not name the occupations or sectors, so the white-collar population is inferred from the digital-workplace setting and not stated. The reviewer may want to check that point."
+  },
+  "decision": {
+    "status": "Approved",
+    "decided_by": "mrryf",
+    "decided_on": "2026-12-11",
+    "note": "Approved in the checklist of pull request #19."
+  }
+}

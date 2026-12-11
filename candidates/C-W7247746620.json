@@ -1,0 +1,655 @@
+{
+  "id": "C-W7247746620",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7247746620",
+  "title": "DIGITAL TRANSFORMATION OF MANAGEMENT ACCOUNTING: FROM ACCOUNTING PROCESS AUTOMATION TO INTELLIGENT SUPPORT FOR MANAGERIAL DECISION-MAKING",
+  "authors": [
+    "Serhii Harkusha"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-07",
+  "type": "article",
+  "language": "en",
+  "doi": "10.32782/2312-7872.4.2026.4",
+  "url": "https://doi.org/10.32782/2312-7872.4.2026.4",
+  "found_on": "Economics and Management",
+  "abstract_inverted_index": {
+    "The": [
+      0,
+      25,
+      54,
+      92,
+      168,
+      242,
+      263
+    ],
+    "article": [
+      1
+    ],
+    "examines": [
+      2
+    ],
+    "the": [
+      3,
+      9,
+      16,
+      19,
+      22,
+      30,
+      37,
+      73,
+      83,
+      95,
+      114,
+      132,
+      139,
+      145,
+      150,
+      157,
+      163,
+      172,
+      175,
+      182,
+      224,
+      257,
+      267,
+      271,
+      275,
+      292
+    ],
+    "theoretical": [
+      4
+    ],
+    "and": [
+      5,
+      46,
+      59,
+      79,
+      89,
+      109,
+      123,
+      141,
+      156,
+      208,
+      238,
+      240,
+      256,
+      278,
+      287,
+      290
+    ],
+    "methodological": [
+      6
+    ],
+    "foundations": [
+      7
+    ],
+    "of": [
+      8,
+      12,
+      18,
+      21,
+      27,
+      32,
+      40,
+      62,
+      76,
+      85,
+      98,
+      116,
+      125,
+      134,
+      143,
+      147,
+      152,
+      160,
+      165,
+      171,
+      177,
+      181,
+      185,
+      193,
+      197,
+      210,
+      220,
+      226,
+      259,
+      266,
+      273,
+      294
+    ],
+    "digital": [
+      10,
+      23,
+      41,
+      60,
+      135,
+      154,
+      183,
+      227
+    ],
+    "transformation": [
+      11,
+      61,
+      136,
+      184,
+      228
+    ],
+    "management": [
+      13,
+      63,
+      186,
+      216
+    ],
+    "accounting": [
+      14,
+      34,
+      64,
+      77,
+      88,
+      194
+    ],
+    "in": [
+      15,
+      82,
+      270
+    ],
+    "context": [
+      17
+    ],
+    "development": [
+      20,
+      176
+    ],
+    "economy.": [
+      24
+    ],
+    "relevance": [
+      26
+    ],
+    "transitioning": [
+      28
+    ],
+    "from": [
+      29
+    ],
+    "automation": [
+      31,
+      192
+    ],
+    "individual": [
+      33
+    ],
+    "operations": [
+      35
+    ],
+    "to": [
+      36,
+      43,
+      70,
+      112,
+      215,
+      281
+    ],
+    "comprehensive": [
+      38
+    ],
+    "use": [
+      39,
+      164
+    ],
+    "technologies": [
+      42
+    ],
+    "provide": [
+      44
+    ],
+    "information": [
+      45,
+      117,
+      148,
+      198,
+      253,
+      286
+    ],
+    "analytical": [
+      47,
+      90,
+      200,
+      288
+    ],
+    "support": [
+      48,
+      204
+    ],
+    "for": [
+      49,
+      205,
+      222
+    ],
+    "managerial": [
+      50,
+      206,
+      295
+    ],
+    "decision-making": [
+      51
+    ],
+    "is": [
+      52,
+      129,
+      174,
+      229
+    ],
+    "substantiated.": [
+      53
+    ],
+    "distinctions": [
+      55
+    ],
+    "between": [
+      56,
+      72
+    ],
+    "automation,": [
+      57
+    ],
+    "digitalization,": [
+      58
+    ],
+    "are": [
+      65,
+      248
+    ],
+    "identified,": [
+      66
+    ],
+    "making": [
+      67
+    ],
+    "it": [
+      68
+    ],
+    "possible": [
+      69
+    ],
+    "differentiate": [
+      71
+    ],
+    "technological": [
+      74
+    ],
+    "improvement": [
+      75
+    ],
+    "procedures": [
+      78
+    ],
+    "systemic": [
+      80
+    ],
+    "changes": [
+      81
+    ],
+    "organization": [
+      84,
+      159
+    ],
+    "a": [
+      86,
+      178
+    ],
+    "company's": [
+      87
+    ],
+    "processes.": [
+      91
+    ],
+    "study": [
+      93,
+      173
+    ],
+    "explores": [
+      94
+    ],
+    "potential": [
+      96
+    ],
+    "application": [
+      97
+    ],
+    "integrated": [
+      99
+    ],
+    "enterprise": [
+      100
+    ],
+    "resource": [
+      101
+    ],
+    "planning": [
+      102
+    ],
+    "systems,": [
+      103
+    ],
+    "business": [
+      104,
+      126
+    ],
+    "intelligence": [
+      105,
+      111
+    ],
+    "technologies,": [
+      106
+    ],
+    "predictive": [
+      107
+    ],
+    "modeling,": [
+      108
+    ],
+    "artificial": [
+      110
+    ],
+    "improve": [
+      113,
+      285
+    ],
+    "timeliness": [
+      115
+    ],
+    "processing,": [
+      118,
+      202
+    ],
+    "cost": [
+      119
+    ],
+    "control,": [
+      120
+    ],
+    "performance": [
+      121
+    ],
+    "evaluation,": [
+      122
+    ],
+    "forecasting": [
+      124
+    ],
+    "indicators.": [
+      127
+    ],
+    "It": [
+      128
+    ],
+    "established": [
+      130
+    ],
+    "that": [
+      131
+    ],
+    "effectiveness": [
+      133,
+      225
+    ],
+    "depends": [
+      137
+    ],
+    "on": [
+      138
+    ],
+    "accuracy": [
+      140
+    ],
+    "completeness": [
+      142
+    ],
+    "data,": [
+      144
+    ],
+    "consistency": [
+      146
+    ],
+    "flows,": [
+      149
+    ],
+    "level": [
+      151
+    ],
+    "employees'": [
+      153
+    ],
+    "competencies,": [
+      155
+    ],
+    "proper": [
+      158
+    ],
+    "oversight": [
+      161
+    ],
+    "over": [
+      162
+    ],
+    "intelligent": [
+      166,
+      203,
+      260
+    ],
+    "technologies.": [
+      167
+    ],
+    "main": [
+      169,
+      243
+    ],
+    "result": [
+      170
+    ],
+    "conceptual": [
+      179
+    ],
+    "model": [
+      180,
+      277
+    ],
+    "accounting,": [
+      187
+    ],
+    "comprising": [
+      188
+    ],
+    "five": [
+      189,
+      232
+    ],
+    "interrelated": [
+      190
+    ],
+    "stages:": [
+      191
+    ],
+    "processes,": [
+      195,
+      289
+    ],
+    "integration": [
+      196
+    ],
+    "resources,": [
+      199
+    ],
+    "data": [
+      201,
+      251
+    ],
+    "decision-making,": [
+      207
+    ],
+    "evaluation": [
+      209
+    ],
+    "results": [
+      211
+    ],
+    "followed": [
+      212
+    ],
+    "by": [
+      213
+    ],
+    "adjustments": [
+      214
+    ],
+    "actions.": [
+      217
+    ],
+    "A": [
+      218
+    ],
+    "system": [
+      219,
+      280
+    ],
+    "indicators": [
+      221
+    ],
+    "assessing": [
+      223
+    ],
+    "proposed": [
+      230,
+      276
+    ],
+    "across": [
+      231
+    ],
+    "dimensions:": [
+      233
+    ],
+    "operational,": [
+      234
+    ],
+    "informational,": [
+      235
+    ],
+    "analytical,": [
+      236
+    ],
+    "managerial,": [
+      237
+    ],
+    "organizational": [
+      239
+    ],
+    "security-related.": [
+      241
+    ],
+    "risks": [
+      244
+    ],
+    "associated": [
+      245
+    ],
+    "with": [
+      246
+    ],
+    "digitalization": [
+      247,
+      283
+    ],
+    "outlined,": [
+      249
+    ],
+    "including": [
+      250
+    ],
+    "quality,": [
+      252
+    ],
+    "security,": [
+      254
+    ],
+    "staffing,": [
+      255
+    ],
+    "reliability": [
+      258
+    ],
+    "analysis": [
+      261
+    ],
+    "results.": [
+      262
+    ],
+    "practical": [
+      264
+    ],
+    "significance": [
+      265
+    ],
+    "findings": [
+      268
+    ],
+    "lies": [
+      269
+    ],
+    "possibility": [
+      272
+    ],
+    "using": [
+      274
+    ],
+    "indicator": [
+      279
+    ],
+    "identify": [
+      282
+    ],
+    "priorities,": [
+      284
+    ],
+    "enhance": [
+      291
+    ],
+    "soundness": [
+      293
+    ],
+    "decisions.": [
+      296
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-11T1227Z",
+    "discovered_on": "2026-12-11",
+    "source": "openalex",
+    "facet": "F1",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22digital+workplace%22+OR+%22digital+work%22+OR+%22digitalization+of+work%22+OR+%22workplace+digitalization%22+OR+%22workplace+digitization%22+OR+%22digital+transformation%22+OR+%22digital+employee+experience%22+OR+%22digitaler+Arbeitsplatz%22+OR+%22digitale+Arbeit%22+OR+%22Digitalisierung+der+Arbeit%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-12-04%2Cto_publication_date%3A2026-12-11%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "unclear",
+      "facet": "met",
+      "impact": "unclear",
+      "digital_lever": "met"
+    },
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Recommend rejection",
+    "reason": "The paper is a conceptual study of how management accounting moves from automating routine tasks to AI-supported decision-making. It proposes a five-stage model and a set of indicators for judging how well the transformation works. The impact criterion fails. The outcomes are information timeliness, cost control and the quality of managerial decisions. They are not psychological, performance-related or usage-related effects on employees. The work_context criterion, which screening left unclear, also fails. Employees appear only as one success factor (digital competencies), and the study does not examine them in their work. The core of the scope is the psychological effects of the digital workplace on employees, and the abstract does not address that."
+  },
+  "decision": {
+    "status": "Rejected",
+    "decided_by": "mrryf",
+    "decided_on": "2026-12-11",
+    "note": "Not approved in the checklist of pull request #19."
+  }
+}

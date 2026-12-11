@@ -1,0 +1,646 @@
+{
+  "id": "C-W7248824363",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7248824363",
+  "title": "Emerging Performance Enhancement Strategies for Frontline Banking Personnel in India",
+  "authors": [
+    "Anjali Singh",
+    "Priyanshi Tomer",
+    "Simran Dev Arora",
+    "Tanvi Mittal MIT"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-08",
+  "type": "article",
+  "language": "en",
+  "doi": "10.64643/jatir.141632",
+  "url": "https://doi.org/10.64643/jatir.141632",
+  "found_on": null,
+  "abstract_inverted_index": {
+    "The": [
+      0,
+      55,
+      86,
+      116,
+      126,
+      159,
+      177,
+      221,
+      245
+    ],
+    "Indian": [
+      1,
+      131
+    ],
+    "banking": [
+      2,
+      35,
+      52,
+      66,
+      71,
+      79,
+      110,
+      157,
+      162,
+      175,
+      215,
+      219,
+      226,
+      250
+    ],
+    "sector": [
+      3
+    ],
+    "is": [
+      4,
+      128
+    ],
+    "experiencing": [
+      5
+    ],
+    "substantial": [
+      6
+    ],
+    "transformation": [
+      7
+    ],
+    "due": [
+      8
+    ],
+    "to": [
+      9,
+      76
+    ],
+    "technological": [
+      10,
+      235
+    ],
+    "advancements,": [
+      11
+    ],
+    "digital": [
+      12,
+      95,
+      191
+    ],
+    "financial": [
+      13,
+      49
+    ],
+    "services,": [
+      14
+    ],
+    "regulatory": [
+      15
+    ],
+    "developments,": [
+      16
+    ],
+    "changing": [
+      17
+    ],
+    "customer": [
+      18,
+      43,
+      103,
+      243
+    ],
+    "expectations": [
+      19
+    ],
+    "and": [
+      20,
+      30,
+      51,
+      108,
+      122,
+      147,
+      151,
+      156,
+      197,
+      217,
+      242,
+      255
+    ],
+    "increasing": [
+      21
+    ],
+    "competition.": [
+      22
+    ],
+    "These": [
+      23
+    ],
+    "developments": [
+      24
+    ],
+    "have": [
+      25
+    ],
+    "significantly": [
+      26
+    ],
+    "influenced": [
+      27
+    ],
+    "the": [
+      28,
+      77,
+      89,
+      170,
+      207
+    ],
+    "responsibilities": [
+      29
+    ],
+    "performance": [
+      31,
+      61,
+      101,
+      155,
+      182,
+      195,
+      208,
+      227,
+      262
+    ],
+    "requirements": [
+      32,
+      172
+    ],
+    "of": [
+      33,
+      81,
+      91,
+      140,
+      173,
+      210
+    ],
+    "frontline": [
+      34,
+      65
+    ],
+    "personnel,": [
+      36
+    ],
+    "who": [
+      37
+    ],
+    "play": [
+      38
+    ],
+    "an": [
+      39,
+      180,
+      229
+    ],
+    "important": [
+      40
+    ],
+    "role": [
+      41
+    ],
+    "in": [
+      42,
+      68,
+      213,
+      258
+    ],
+    "service,": [
+      44
+    ],
+    "transaction": [
+      45
+    ],
+    "processing,": [
+      46
+    ],
+    "operational": [
+      47,
+      171
+    ],
+    "administration,": [
+      48
+    ],
+    "inclusion": [
+      50
+    ],
+    "service": [
+      53,
+      199
+    ],
+    "delivery.": [
+      54,
+      200
+    ],
+    "present": [
+      56
+    ],
+    "review": [
+      57,
+      124,
+      178
+    ],
+    "paper": [
+      58,
+      117
+    ],
+    "examines": [
+      59
+    ],
+    "emerging": [
+      60
+    ],
+    "enhancement": [
+      62,
+      183,
+      263
+    ],
+    "strategies": [
+      63
+    ],
+    "for": [
+      64,
+      145,
+      168
+    ],
+    "personnel": [
+      67
+    ],
+    "India's": [
+      69
+    ],
+    "non-scheduled": [
+      70
+    ],
+    "sector,": [
+      72
+    ],
+    "with": [
+      73
+    ],
+    "special": [
+      74
+    ],
+    "reference": [
+      75
+    ],
+    "cooperative": [
+      78,
+      218
+    ],
+    "environment": [
+      80
+    ],
+    "Meerut": [
+      82,
+      160
+    ],
+    "District,": [
+      83
+    ],
+    "Uttar": [
+      84
+    ],
+    "Pradesh.": [
+      85
+    ],
+    "study": [
+      87,
+      222
+    ],
+    "explores": [
+      88
+    ],
+    "contribution": [
+      90
+    ],
+    "human": [
+      92,
+      134,
+      252
+    ],
+    "resource": [
+      93,
+      135,
+      253
+    ],
+    "development,": [
+      94,
+      190,
+      234
+    ],
+    "competency,": [
+      96
+    ],
+    "employee": [
+      97,
+      114,
+      154,
+      193,
+      233,
+      261
+    ],
+    "motivation,": [
+      98,
+      194
+    ],
+    "leadership": [
+      99
+    ],
+    "support,": [
+      100
+    ],
+    "appraisal,": [
+      102
+    ],
+    "relationship": [
+      104
+    ],
+    "management,": [
+      105,
+      251
+    ],
+    "workplace": [
+      106
+    ],
+    "learning": [
+      107
+    ],
+    "technology-enabled": [
+      109
+    ],
+    "operations": [
+      111
+    ],
+    "towards": [
+      112
+    ],
+    "improving": [
+      113
+    ],
+    "effectiveness.": [
+      115
+    ],
+    "adopts": [
+      118
+    ],
+    "a": [
+      119,
+      165
+    ],
+    "secondary-data-based": [
+      120
+    ],
+    "descriptive": [
+      121
+    ],
+    "analytical": [
+      123
+    ],
+    "methodology.": [
+      125
+    ],
+    "literature": [
+      127
+    ],
+    "drawn": [
+      129
+    ],
+    "from": [
+      130
+    ],
+    "academic": [
+      132,
+      256
+    ],
+    "publications,": [
+      133
+    ],
+    "management": [
+      136,
+      196
+    ],
+    "books,": [
+      137
+    ],
+    "Reserve": [
+      138
+    ],
+    "Bank": [
+      139,
+      144
+    ],
+    "India": [
+      141
+    ],
+    "reports,": [
+      142
+    ],
+    "National": [
+      143
+    ],
+    "Agriculture": [
+      146
+    ],
+    "Rural": [
+      148
+    ],
+    "Development": [
+      149
+    ],
+    "publications": [
+      150
+    ],
+    "research": [
+      152,
+      204
+    ],
+    "concerning": [
+      153,
+      206
+    ],
+    "operations.": [
+      158
+    ],
+    "district": [
+      161
+    ],
+    "profile": [
+      163
+    ],
+    "provides": [
+      164
+    ],
+    "regional": [
+      166
+    ],
+    "context": [
+      167
+    ],
+    "examining": [
+      169
+    ],
+    "different": [
+      174
+    ],
+    "institutions.": [
+      176
+    ],
+    "proposes": [
+      179
+    ],
+    "integrated": [
+      181,
+      230
+    ],
+    "framework": [
+      184,
+      247
+    ],
+    "comprising": [
+      185
+    ],
+    "five": [
+      186
+    ],
+    "major": [
+      187
+    ],
+    "dimensions:": [
+      188
+    ],
+    "competency": [
+      189
+    ],
+    "transformation,": [
+      192
+    ],
+    "customer-oriented": [
+      198
+    ],
+    "It": [
+      201
+    ],
+    "further": [
+      202
+    ],
+    "identifies": [
+      203
+    ],
+    "gaps": [
+      205
+    ],
+    "challenges": [
+      209
+    ],
+    "employees": [
+      211
+    ],
+    "working": [
+      212
+    ],
+    "smaller": [
+      214
+    ],
+    "institutions": [
+      216
+    ],
+    "organisations.": [
+      220
+    ],
+    "concludes": [
+      223
+    ],
+    "that": [
+      224
+    ],
+    "sustainable": [
+      225
+    ],
+    "requires": [
+      228
+    ],
+    "approach": [
+      231
+    ],
+    "combining": [
+      232
+    ],
+    "readiness,": [
+      236
+    ],
+    "transparent": [
+      237
+    ],
+    "appraisal": [
+      238
+    ],
+    "systems,": [
+      239
+    ],
+    "organisational": [
+      240
+    ],
+    "support": [
+      241
+    ],
+    "satisfaction.": [
+      244
+    ],
+    "proposed": [
+      246
+    ],
+    "may": [
+      248
+    ],
+    "assist": [
+      249
+    ],
+    "professionals": [
+      254
+    ],
+    "researchers": [
+      257
+    ],
+    "developing": [
+      259
+    ],
+    "practical": [
+      260
+    ],
+    "strategies.": [
+      264
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-11T1227Z",
+    "discovered_on": "2026-12-11",
+    "source": "openalex",
+    "facet": "F1",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22digital+workplace%22+OR+%22digital+work%22+OR+%22digitalization+of+work%22+OR+%22workplace+digitalization%22+OR+%22workplace+digitization%22+OR+%22digital+transformation%22+OR+%22digital+employee+experience%22+OR+%22digitaler+Arbeitsplatz%22+OR+%22digitale+Arbeit%22+OR+%22Digitalisierung+der+Arbeit%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-12-04%2Cto_publication_date%3A2026-12-11%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "met",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "unclear"
+    },
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Recommend rejection",
+    "reason": "This is a secondary-data review of ways to raise the performance of frontline staff in Indian cooperative banks. It proposes a five-part framework: competency development, digital transformation, motivation, performance management and customer-oriented service. The digital_lever criterion tips the recommendation. Most of the levers are HR and organisational (development programmes, motivation, appraisal, leadership support), which the scope excludes. Digital transformation is only one dimension among five, and the abstract does not examine a digital characteristic of work as a cause of any effect. It also reports no psychological effects, and the abstract does not show that the population is white-collar or knowledge work, though bank staff may count as such. A reviewer could still read the digital competency and technology-enabled operations parts as enough, but the abstract does not support that."
+  },
+  "decision": {
+    "status": "Rejected",
+    "decided_by": "mrryf",
+    "decided_on": "2026-12-11",
+    "note": "Not approved in the checklist of pull request #19."
+  }
+}

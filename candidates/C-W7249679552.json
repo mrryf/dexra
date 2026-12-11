@@ -1,0 +1,546 @@
+{
+  "id": "C-W7249679552",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7249679552",
+  "title": "ARTIFICIAL INTELLIGENCE APPLICATION IN FOSTERING INNOVATION AND BUSINESS DIGITALIZATION",
+  "authors": [
+    "Mirzat Ullah"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-09",
+  "type": "article",
+  "language": "en",
+  "doi": "10.34028/ry2aq250",
+  "url": "https://doi.org/10.34028/ry2aq250",
+  "found_on": null,
+  "abstract_inverted_index": {
+    "Purpose:": [
+      0
+    ],
+    "This": [
+      1,
+      140,
+      186
+    ],
+    "study": [
+      2,
+      187
+    ],
+    "seeks": [
+      3
+    ],
+    "to": [
+      4,
+      63,
+      67,
+      169,
+      207
+    ],
+    "investigate": [
+      5
+    ],
+    "the": [
+      6,
+      17,
+      24,
+      35,
+      69,
+      76,
+      101,
+      117,
+      143,
+      149,
+      189,
+      198
+    ],
+    "relationship": [
+      7,
+      118
+    ],
+    "between": [
+      8,
+      119
+    ],
+    "artificial": [
+      9,
+      120
+    ],
+    "intelligence": [
+      10,
+      121
+    ],
+    "(AI)": [
+      11
+    ],
+    "knowledge": [
+      12,
+      85,
+      167
+    ],
+    "and": [
+      13,
+      23,
+      59,
+      72,
+      123,
+      166,
+      175,
+      180,
+      204,
+      210
+    ],
+    "innovative": [
+      14,
+      91,
+      124
+    ],
+    "work": [
+      15,
+      92,
+      125
+    ],
+    "behavior,": [
+      16
+    ],
+    "mediating": [
+      18
+    ],
+    "role": [
+      19,
+      26,
+      152
+    ],
+    "of": [
+      20,
+      27,
+      44,
+      103,
+      153,
+      191
+    ],
+    "AI": [
+      21,
+      29,
+      84,
+      104,
+      137,
+      154,
+      160,
+      183
+    ],
+    "adoption,": [
+      22
+    ],
+    "moderating": [
+      25,
+      73
+    ],
+    "digital": [
+      28,
+      32,
+      136,
+      195,
+      216
+    ],
+    "transformation": [
+      30
+    ],
+    "within": [
+      31
+    ],
+    "companies": [
+      33
+    ],
+    "in": [
+      34,
+      193
+    ],
+    "United": [
+      36
+    ],
+    "Arab": [
+      37
+    ],
+    "Emirates.": [
+      38
+    ],
+    "Design/methodology/approach:": [
+      39
+    ],
+    "Data": [
+      40
+    ],
+    "from": [
+      41
+    ],
+    "300": [
+      42
+    ],
+    "respondents,": [
+      43
+    ],
+    "whom": [
+      45
+    ],
+    "177": [
+      46
+    ],
+    "valid": [
+      47
+    ],
+    "responses": [
+      48
+    ],
+    "were": [
+      49,
+      51,
+      61
+    ],
+    "obtained,": [
+      50
+    ],
+    "collected": [
+      52
+    ],
+    "using": [
+      53
+    ],
+    "a": [
+      54,
+      87,
+      113
+    ],
+    "quantitative": [
+      55
+    ],
+    "online": [
+      56
+    ],
+    "survey.": [
+      57
+    ],
+    "SPSS": [
+      58
+    ],
+    "PLS-SEM": [
+      60
+    ],
+    "used": [
+      62
+    ],
+    "conduct": [
+      64
+    ],
+    "statistical": [
+      65
+    ],
+    "analysis": [
+      66
+    ],
+    "determine": [
+      68
+    ],
+    "direct,": [
+      70
+    ],
+    "indirect,": [
+      71
+    ],
+    "relationships": [
+      74
+    ],
+    "among": [
+      75
+    ],
+    "hypothesized": [
+      77
+    ],
+    "variables.": [
+      78
+    ],
+    "Results:": [
+      79
+    ],
+    "The": [
+      80
+    ],
+    "results": [
+      81
+    ],
+    "indicate": [
+      82
+    ],
+    "that": [
+      83,
+      200
+    ],
+    "has": [
+      86
+    ],
+    "strong": [
+      88
+    ],
+    "impact": [
+      89
+    ],
+    "on": [
+      90,
+      163
+    ],
+    "behavior": [
+      93,
+      126
+    ],
+    "(β": [
+      94,
+      105,
+      129
+    ],
+    "=": [
+      95,
+      106,
+      130
+    ],
+    "0.347,": [
+      96
+    ],
+    "p": [
+      97,
+      108,
+      132
+    ],
+    "<": [
+      98,
+      109,
+      133
+    ],
+    "0.001),": [
+      99
+    ],
+    "where": [
+      100
+    ],
+    "adoption": [
+      102,
+      122
+    ],
+    "0.116,": [
+      107
+    ],
+    "0.001)": [
+      110,
+      134
+    ],
+    "serves": [
+      111
+    ],
+    "as": [
+      112
+    ],
+    "significant": [
+      114
+    ],
+    "mediator.": [
+      115
+    ],
+    "Furthermore,": [
+      116
+    ],
+    "is": [
+      127
+    ],
+    "moderated": [
+      128
+    ],
+    "-0.238,": [
+      131
+    ],
+    "by": [
+      135,
+      159
+    ],
+    "transformation.": [
+      138,
+      217
+    ],
+    "Discussion:": [
+      139
+    ],
+    "research": [
+      141
+    ],
+    "extends": [
+      142
+    ],
+    "Technology": [
+      144
+    ],
+    "Acceptance": [
+      145
+    ],
+    "Model": [
+      146
+    ],
+    "(TAM),": [
+      147
+    ],
+    "highlighting": [
+      148
+    ],
+    "potentially": [
+      150
+    ],
+    "beneficial": [
+      151
+    ],
+    "knowledge.": [
+      155
+    ],
+    "Digital": [
+      156
+    ],
+    "transformations": [
+      157
+    ],
+    "facilitated": [
+      158
+    ],
+    "must": [
+      161
+    ],
+    "focus": [
+      162
+    ],
+    "skill": [
+      164
+    ],
+    "development": [
+      165
+    ],
+    "sharing": [
+      168
+    ],
+    "make": [
+      170
+    ],
+    "employees": [
+      171,
+      203
+    ],
+    "more": [
+      172
+    ],
+    "adaptive,": [
+      173
+    ],
+    "engaged,": [
+      174
+    ],
+    "proactive,": [
+      176
+    ],
+    "thereby": [
+      177
+    ],
+    "facilitating": [
+      178
+    ],
+    "change": [
+      179,
+      209
+    ],
+    "maximizing": [
+      181
+    ],
+    "organizational": [
+      182
+    ],
+    "adoption.": [
+      184
+    ],
+    "Originality/value:": [
+      185
+    ],
+    "advances": [
+      188
+    ],
+    "application": [
+      190
+    ],
+    "TAM": [
+      192
+    ],
+    "AI-driven": [
+      194
+    ],
+    "transformation,": [
+      196
+    ],
+    "elucidating": [
+      197
+    ],
+    "mechanisms": [
+      199
+    ],
+    "explain": [
+      201
+    ],
+    "how": [
+      202
+    ],
+    "managers": [
+      205
+    ],
+    "respond": [
+      206
+    ],
+    "technological": [
+      208
+    ],
+    "offering": [
+      211
+    ],
+    "practical": [
+      212
+    ],
+    "insights": [
+      213
+    ],
+    "for": [
+      214
+    ],
+    "sustainable": [
+      215
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-11T1227Z",
+    "discovered_on": "2026-12-11",
+    "source": "openalex",
+    "facet": "F1",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22digital+workplace%22+OR+%22digital+work%22+OR+%22digitalization+of+work%22+OR+%22workplace+digitalization%22+OR+%22workplace+digitization%22+OR+%22digital+transformation%22+OR+%22digital+employee+experience%22+OR+%22digitaler+Arbeitsplatz%22+OR+%22digitale+Arbeit%22+OR+%22Digitalisierung+der+Arbeit%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-12-04%2Cto_publication_date%3A2026-12-11%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "met",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "met"
+    },
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Recommend inclusion",
+    "reason": "The study surveys employees of digital companies in the UAE. It tests whether their knowledge of AI raises innovative work behavior, with AI adoption as a mediator and AI-driven digital transformation as a moderator. All four criteria are met. The work context is employees at work. The facet is AI in knowledge work, with AI knowledge and adoption also touching the enablement facet. The effects are performance-related (innovative work behavior) and usage-related (adoption). The cause, AI knowledge and adoption, is shaped through digital tools and enablement, so the digital lever criterion holds. No exclusion signal applies. One point is open: the abstract does not describe the sample's occupations, so the white-collar and knowledge-work population is inferred from the digital-company setting. The study also has no psychological outcome, but the scope accepts performance and usage effects."
+  },
+  "decision": {
+    "status": "Rejected",
+    "decided_by": "mrryf",
+    "decided_on": "2026-12-11",
+    "note": "Not approved in the checklist of pull request #19."
+  }
+}

@@ -1,0 +1,535 @@
+{
+  "id": "C-W7247745133",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7247745133",
+  "title": "The Effects of Customer Analytics Capability, Service Innovation Culture, and Adaptive Leadership on Digital Service Innovation Performance in the Travel Agency Industry",
+  "authors": [
+    "Muhammad Shafiy Neezhad Rifai",
+    "Sofia Maulida",
+    "Joni Wilson Sitopu",
+    "Anton Nurcahyo",
+    "Sonya Sidjabat",
+    "Tri Yusnanto"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-07",
+  "type": "article",
+  "language": "en",
+  "doi": "10.56403/bejam.v5i2.602",
+  "url": "https://doi.org/10.56403/bejam.v5i2.602",
+  "found_on": "Best Journal of Administration and Management",
+  "abstract_inverted_index": {
+    "This": [
+      0
+    ],
+    "study": [
+      1,
+      28,
+      100,
+      121
+    ],
+    "aims": [
+      2
+    ],
+    "to": [
+      3,
+      68,
+      168
+    ],
+    "investigate": [
+      4
+    ],
+    "the": [
+      5,
+      69,
+      151,
+      180,
+      189,
+      201
+    ],
+    "influence": [
+      6
+    ],
+    "of": [
+      7,
+      52,
+      71,
+      140,
+      153,
+      174,
+      182,
+      192
+    ],
+    "Customer": [
+      8,
+      111
+    ],
+    "Analytics": [
+      9,
+      112
+    ],
+    "Capability,": [
+      10,
+      113
+    ],
+    "Service": [
+      11,
+      19,
+      104,
+      114
+    ],
+    "Innovation": [
+      12,
+      20,
+      105,
+      115
+    ],
+    "Culture,": [
+      13,
+      116
+    ],
+    "and": [
+      14,
+      37,
+      62,
+      117,
+      143,
+      160,
+      165,
+      188
+    ],
+    "Adaptive": [
+      15,
+      118
+    ],
+    "Leadership": [
+      16
+    ],
+    "on": [
+      17
+    ],
+    "Digital": [
+      18,
+      103
+    ],
+    "Performance": [
+      21,
+      106
+    ],
+    "within": [
+      22,
+      200
+    ],
+    "travel": [
+      23,
+      44,
+      126,
+      193
+    ],
+    "agencies": [
+      24,
+      45,
+      194
+    ],
+    "in": [
+      25,
+      58
+    ],
+    "Indonesia.": [
+      26
+    ],
+    "The": [
+      27,
+      120,
+      172
+    ],
+    "employs": [
+      29
+    ],
+    "a": [
+      30,
+      34,
+      86,
+      138
+    ],
+    "quantitative": [
+      31
+    ],
+    "approach": [
+      32
+    ],
+    "using": [
+      33,
+      94
+    ],
+    "survey": [
+      35
+    ],
+    "method": [
+      36
+    ],
+    "purposive": [
+      38
+    ],
+    "sampling,": [
+      39
+    ],
+    "targeting": [
+      40
+    ],
+    "active": [
+      41
+    ],
+    "employees": [
+      42
+    ],
+    "at": [
+      43,
+      48
+    ],
+    "who": [
+      46
+    ],
+    "possess": [
+      47
+    ],
+    "least": [
+      49
+    ],
+    "one": [
+      50
+    ],
+    "year": [
+      51
+    ],
+    "work": [
+      53
+    ],
+    "experience,": [
+      54,
+      164
+    ],
+    "utilize": [
+      55
+    ],
+    "digital": [
+      56,
+      72,
+      155,
+      183,
+      198
+    ],
+    "technology": [
+      57
+    ],
+    "their": [
+      59
+    ],
+    "daily": [
+      60
+    ],
+    "tasks,": [
+      61
+    ],
+    "have": [
+      63
+    ],
+    "knowledge": [
+      64
+    ],
+    "or": [
+      65
+    ],
+    "experience": [
+      66
+    ],
+    "related": [
+      67
+    ],
+    "development": [
+      70
+    ],
+    "services.": [
+      73
+    ],
+    "Data": [
+      74,
+      90
+    ],
+    "were": [
+      75
+    ],
+    "collected": [
+      76
+    ],
+    "via": [
+      77
+    ],
+    "an": [
+      78
+    ],
+    "online": [
+      79
+    ],
+    "questionnaire": [
+      80
+    ],
+    "distributed": [
+      81
+    ],
+    "through": [
+      82
+    ],
+    "Google": [
+      83
+    ],
+    "Forms,": [
+      84
+    ],
+    "utilizing": [
+      85
+    ],
+    "five-point": [
+      87
+    ],
+    "Likert": [
+      88
+    ],
+    "scale.": [
+      89
+    ],
+    "analysis": [
+      91
+    ],
+    "was": [
+      92
+    ],
+    "conducted": [
+      93
+    ],
+    "multiple": [
+      95
+    ],
+    "linear": [
+      96
+    ],
+    "regression.": [
+      97
+    ],
+    "Conceptually,": [
+      98
+    ],
+    "this": [
+      99
+    ],
+    "hypothesizes": [
+      101
+    ],
+    "that": [
+      102,
+      129
+    ],
+    "is": [
+      107
+    ],
+    "positively": [
+      108
+    ],
+    "associated": [
+      109
+    ],
+    "with": [
+      110
+    ],
+    "Leadership.": [
+      119
+    ],
+    "offers": [
+      122
+    ],
+    "practical": [
+      123
+    ],
+    "implications": [
+      124
+    ],
+    "for": [
+      125
+    ],
+    "agencies,": [
+      127
+    ],
+    "suggesting": [
+      128
+    ],
+    "they": [
+      130,
+      196
+    ],
+    "should": [
+      131
+    ],
+    "build": [
+      132
+    ],
+    "customer": [
+      133,
+      163
+    ],
+    "data": [
+      134
+    ],
+    "analytics": [
+      135
+    ],
+    "capabilities,": [
+      136
+    ],
+    "foster": [
+      137
+    ],
+    "culture": [
+      139
+    ],
+    "service": [
+      141,
+      158,
+      184
+    ],
+    "innovation,": [
+      142,
+      185
+    ],
+    "strengthen": [
+      144
+    ],
+    "adaptive": [
+      145
+    ],
+    "leadership.": [
+      146
+    ],
+    "These": [
+      147
+    ],
+    "efforts": [
+      148
+    ],
+    "can": [
+      149,
+      178
+    ],
+    "enhance": [
+      150
+    ],
+    "creation": [
+      152
+    ],
+    "new": [
+      154
+    ],
+    "services,": [
+      156
+    ],
+    "improve": [
+      157
+    ],
+    "quality": [
+      159
+    ],
+    "efficiency,": [
+      161,
+      187
+    ],
+    "elevate": [
+      162
+    ],
+    "increase": [
+      166
+    ],
+    "responsiveness": [
+      167
+    ],
+    "changing": [
+      169
+    ],
+    "market": [
+      170
+    ],
+    "needs.": [
+      171
+    ],
+    "combination": [
+      173
+    ],
+    "these": [
+      175
+    ],
+    "three": [
+      176
+    ],
+    "variables": [
+      177
+    ],
+    "drive": [
+      179
+    ],
+    "success": [
+      181
+    ],
+    "operational": [
+      186
+    ],
+    "long-term": [
+      190
+    ],
+    "competitiveness": [
+      191
+    ],
+    "as": [
+      195
+    ],
+    "navigate": [
+      197
+    ],
+    "transformation": [
+      199
+    ],
+    "tourism": [
+      202
+    ],
+    "sector.": [
+      203
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-11T1227Z",
+    "discovered_on": "2026-12-11",
+    "source": "openalex",
+    "facet": "F1",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22digital+workplace%22+OR+%22digital+work%22+OR+%22digitalization+of+work%22+OR+%22workplace+digitalization%22+OR+%22workplace+digitization%22+OR+%22digital+transformation%22+OR+%22digital+employee+experience%22+OR+%22digitaler+Arbeitsplatz%22+OR+%22digitale+Arbeit%22+OR+%22Digitalisierung+der+Arbeit%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-12-04%2Cto_publication_date%3A2026-12-11%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "met",
+      "facet": "unclear",
+      "impact": "met",
+      "digital_lever": "unclear"
+    },
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Recommend rejection",
+    "reason": "The study surveys travel-agency employees in Indonesia. It tests whether customer analytics capability, a culture of service innovation and adaptive leadership are associated with how well the firm performs at digital service innovation. The digital_lever criterion tips it out. The causes are organisational and managerial (culture, leadership, analytics as a firm capability), not characteristics of digital work that can be shaped by digital means, and the scope excludes leadership levers. The facet criterion, which screening left unclear, is also not met. Digital transformation appears only as the business setting, not as the employee's digital work environment. The outcome is firm-level service innovation performance, with no psychological, employee-level or technology-usage effect on employees. The population is employees, so the work-context criterion holds, but that does not offset the other two."
+  },
+  "decision": {
+    "status": "Rejected",
+    "decided_by": "mrryf",
+    "decided_on": "2026-12-11",
+    "note": "Not approved in the checklist of pull request #19."
+  }
+}

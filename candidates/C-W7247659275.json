@@ -1,0 +1,450 @@
+{
+  "id": "C-W7247659275",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7247659275",
+  "title": "Pengaruh Beban Kerja dan Stres Kerja terhadap Kinerja Tenaga Kesehatan dalam Perspektif Manajemen Sumber Daya Manusia di Era Transformasi Digital",
+  "authors": [
+    "Fardhoni",
+    "Andinna Ananda Yusuff"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-07",
+  "type": "article",
+  "language": "en",
+  "doi": "10.30640/akuntansi45.v7i2.8352",
+  "url": "https://doi.org/10.30640/akuntansi45.v7i2.8352",
+  "found_on": "AKUNTANSI 45",
+  "abstract_inverted_index": {
+    "This": [
+      0
+    ],
+    "study": [
+      1
+    ],
+    "examines": [
+      2
+    ],
+    "the": [
+      3,
+      11,
+      23,
+      74,
+      123,
+      157,
+      161
+    ],
+    "associations": [
+      4,
+      167
+    ],
+    "of": [
+      5,
+      13,
+      25,
+      80,
+      122
+    ],
+    "workload": [
+      6
+    ],
+    "and": [
+      7,
+      43,
+      60,
+      69,
+      83,
+      89,
+      119,
+      137
+    ],
+    "work": [
+      8,
+      67,
+      103,
+      139
+    ],
+    "stress": [
+      9,
+      104,
+      135
+    ],
+    "with": [
+      10,
+      55,
+      77,
+      93
+    ],
+    "performance": [
+      12,
+      70,
+      94,
+      126
+    ],
+    "healthcare": [
+      14,
+      36
+    ],
+    "workers": [
+      15,
+      37
+    ],
+    "from": [
+      16
+    ],
+    "a": [
+      17,
+      56,
+      87
+    ],
+    "human": [
+      18,
+      149
+    ],
+    "resource": [
+      19,
+      150
+    ],
+    "management": [
+      20,
+      151
+    ],
+    "perspective": [
+      21
+    ],
+    "in": [
+      22,
+      73,
+      125,
+      148,
+      153
+    ],
+    "era": [
+      24
+    ],
+    "digital": [
+      26,
+      138
+    ],
+    "transformation.": [
+      27
+    ],
+    "A": [
+      28
+    ],
+    "quantitative": [
+      29
+    ],
+    "cross-sectional": [
+      30
+    ],
+    "design": [
+      31,
+      158
+    ],
+    "was": [
+      32,
+      116
+    ],
+    "applied": [
+      33
+    ],
+    "to": [
+      34
+    ],
+    "120": [
+      35
+    ],
+    "(nurses,": [
+      38
+    ],
+    "midwives,": [
+      39
+    ],
+    "medical": [
+      40
+    ],
+    "record": [
+      41
+    ],
+    "officers,": [
+      42
+    ],
+    "other": [
+      44
+    ],
+    "health": [
+      45,
+      154
+    ],
+    "personnel)": [
+      46
+    ],
+    "selected": [
+      47
+    ],
+    "by": [
+      48
+    ],
+    "stratified": [
+      49
+    ],
+    "random": [
+      50
+    ],
+    "sampling.": [
+      51
+    ],
+    "Data": [
+      52
+    ],
+    "were": [
+      53,
+      71
+    ],
+    "collected": [
+      54
+    ],
+    "five-point": [
+      57
+    ],
+    "Likert": [
+      58
+    ],
+    "questionnaire": [
+      59
+    ],
+    "analyzed": [
+      61
+    ],
+    "using": [
+      62
+    ],
+    "multiple": [
+      63
+    ],
+    "linear": [
+      64
+    ],
+    "regression.": [
+      65
+    ],
+    "Workload,": [
+      66
+    ],
+    "stress,": [
+      68
+    ],
+    "all": [
+      72
+    ],
+    "high": [
+      75
+    ],
+    "category,": [
+      76
+    ],
+    "mean": [
+      78
+    ],
+    "scores": [
+      79
+    ],
+    "3.78,": [
+      81
+    ],
+    "3.42,": [
+      82
+    ],
+    "3.65.": [
+      84
+    ],
+    "Workload": [
+      85,
+      133
+    ],
+    "showed": [
+      86
+    ],
+    "negative": [
+      88
+    ],
+    "significant": [
+      90,
+      118
+    ],
+    "partial": [
+      91
+    ],
+    "coefficient": [
+      92
+    ],
+    "(β": [
+      95,
+      105
+    ],
+    "=": [
+      96,
+      99,
+      106,
+      128
+    ],
+    "-0.206;": [
+      97
+    ],
+    "p": [
+      98,
+      108,
+      130
+    ],
+    "0.032),": [
+      100
+    ],
+    "as": [
+      101,
+      165
+    ],
+    "did": [
+      102
+    ],
+    "-0.443;": [
+      107
+    ],
+    "<": [
+      109,
+      131
+    ],
+    "0.001).": [
+      110,
+      132
+    ],
+    "The": [
+      111
+    ],
+    "model": [
+      112
+    ],
+    "containing": [
+      113
+    ],
+    "both": [
+      114
+    ],
+    "predictors": [
+      115
+    ],
+    "jointly": [
+      117
+    ],
+    "explained": [
+      120
+    ],
+    "35.1%": [
+      121
+    ],
+    "variation": [
+      124
+    ],
+    "(F(2,117)": [
+      127
+    ],
+    "31.64;": [
+      129
+    ],
+    "management,": [
+      134
+    ],
+    "mitigation,": [
+      136
+    ],
+    "systems": [
+      140
+    ],
+    "that": [
+      141
+    ],
+    "reduce": [
+      142
+    ],
+    "administrative": [
+      143
+    ],
+    "burden": [
+      144
+    ],
+    "should": [
+      145
+    ],
+    "be": [
+      146
+    ],
+    "considered": [
+      147
+    ],
+    "policies": [
+      152
+    ],
+    "facilities.": [
+      155
+    ],
+    "Because": [
+      156
+    ],
+    "is": [
+      159
+    ],
+    "cross-sectional,": [
+      160
+    ],
+    "findings": [
+      162
+    ],
+    "are": [
+      163
+    ],
+    "interpreted": [
+      164
+    ],
+    "statistical": [
+      166
+    ],
+    "rather": [
+      168
+    ],
+    "than": [
+      169
+    ],
+    "causal": [
+      170
+    ],
+    "effects.": [
+      171
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-11T1227Z",
+    "discovered_on": "2026-12-11",
+    "source": "openalex",
+    "facet": "F1",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22digital+workplace%22+OR+%22digital+work%22+OR+%22digitalization+of+work%22+OR+%22workplace+digitalization%22+OR+%22workplace+digitization%22+OR+%22digital+transformation%22+OR+%22digital+employee+experience%22+OR+%22digitaler+Arbeitsplatz%22+OR+%22digitale+Arbeit%22+OR+%22Digitalisierung+der+Arbeit%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-12-04%2Cto_publication_date%3A2026-12-11%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "not_met",
+      "facet": "unclear",
+      "impact": "met",
+      "digital_lever": "not_met"
+    },
+    "exclusion_signals": [],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

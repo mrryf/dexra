@@ -1,0 +1,844 @@
+{
+  "id": "C-W7250112862",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7250112862",
+  "title": "Employee behavioral responses to digital transformation in hospitality",
+  "authors": [
+    "Evangelia Z. Mavraki",
+    "Irini Dimou"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-11",
+  "type": "article",
+  "language": "en",
+  "doi": "10.1108/ihr-06-2026-0056",
+  "url": "https://doi.org/10.1108/ihr-06-2026-0056",
+  "found_on": "International Hospitality Review",
+  "abstract_inverted_index": {
+    "Purpose": [
+      0
+    ],
+    "This": [
+      1,
+      163,
+      203,
+      309
+    ],
+    "study": [
+      2,
+      33,
+      204,
+      238,
+      256
+    ],
+    "examines": [
+      3,
+      34,
+      239
+    ],
+    "how": [
+      4,
+      215
+    ],
+    "employees'": [
+      5,
+      180,
+      216
+    ],
+    "perceived": [
+      6,
+      42,
+      72,
+      123,
+      140,
+      150,
+      345,
+      376
+    ],
+    "personal": [
+      7,
+      73,
+      91,
+      124,
+      141,
+      151,
+      184,
+      317,
+      358
+    ],
+    "benefit": [
+      8,
+      74,
+      92,
+      125,
+      142,
+      152,
+      359
+    ],
+    "from": [
+      9,
+      51
+    ],
+    "digital": [
+      10,
+      61,
+      187,
+      207,
+      219,
+      274,
+      288,
+      295,
+      301,
+      306
+    ],
+    "transformation": [
+      11,
+      208,
+      275,
+      289
+    ],
+    "relates": [
+      12
+    ],
+    "to": [
+      13,
+      159,
+      222,
+      273,
+      287,
+      311
+    ],
+    "supportive": [
+      14,
+      224,
+      325,
+      364
+    ],
+    "and": [
+      15,
+      27,
+      41,
+      65,
+      75,
+      85,
+      98,
+      100,
+      105,
+      143,
+      153,
+      194,
+      225,
+      243,
+      257,
+      304,
+      329,
+      333,
+      338,
+      350,
+      365,
+      379
+    ],
+    "unsupportive": [
+      16,
+      226,
+      334,
+      367
+    ],
+    "behavioral": [
+      17,
+      77,
+      86,
+      106,
+      156,
+      227,
+      271,
+      285,
+      339
+    ],
+    "responses": [
+      18,
+      117,
+      272,
+      286,
+      320
+    ],
+    "in": [
+      19,
+      57,
+      263,
+      276,
+      290
+    ],
+    "hospitality": [
+      20,
+      206
+    ],
+    "organizations.": [
+      21
+    ],
+    "Drawing": [
+      22
+    ],
+    "on": [
+      23
+    ],
+    "organizational": [
+      24,
+      43,
+      62,
+      80,
+      172,
+      190,
+      244,
+      330,
+      346,
+      377
+    ],
+    "change": [
+      25,
+      37,
+      220,
+      351
+    ],
+    "research": [
+      26,
+      209
+    ],
+    "the": [
+      28,
+      32,
+      119,
+      136,
+      147,
+      160,
+      183,
+      230,
+      237,
+      255,
+      264,
+      281,
+      383
+    ],
+    "Context-Content-Process": [
+      29
+    ],
+    "(CCP)": [
+      30
+    ],
+    "framework,": [
+      31
+    ],
+    "moderation": [
+      35
+    ],
+    "by": [
+      36
+    ],
+    "self-efficacy,": [
+      38
+    ],
+    "intragroup": [
+      39,
+      196,
+      348,
+      380
+    ],
+    "conflict,": [
+      40,
+      349
+    ],
+    "support": [
+      44,
+      191,
+      378
+    ],
+    "(POS).": [
+      45
+    ],
+    "Design/methodology/approach": [
+      46
+    ],
+    "Survey": [
+      47
+    ],
+    "data": [
+      48
+    ],
+    "were": [
+      49
+    ],
+    "collected": [
+      50
+    ],
+    "406": [
+      52
+    ],
+    "employees": [
+      53,
+      315
+    ],
+    "across": [
+      54
+    ],
+    "eight": [
+      55
+    ],
+    "hotels": [
+      56
+    ],
+    "Greece": [
+      58
+    ],
+    "who": [
+      59
+    ],
+    "experienced": [
+      60
+    ],
+    "change.": [
+      63
+    ],
+    "Hierarchical": [
+      64
+    ],
+    "moderated": [
+      66
+    ],
+    "regression": [
+      67
+    ],
+    "analyses": [
+      68
+    ],
+    "examined": [
+      69
+    ],
+    "associations": [
+      70,
+      148,
+      371
+    ],
+    "between": [
+      71,
+      139,
+      149
+    ],
+    "four": [
+      76,
+      155
+    ],
+    "responses:": [
+      78
+    ],
+    "cooperation,": [
+      79
+    ],
+    "citizenship": [
+      81,
+      331
+    ],
+    "behavior": [
+      82
+    ],
+    "(OCB),": [
+      83
+    ],
+    "silence,": [
+      84
+    ],
+    "work": [
+      87,
+      107,
+      307,
+      340
+    ],
+    "resistance.": [
+      88,
+      108,
+      341
+    ],
+    "Findings": [
+      89
+    ],
+    "Perceived": [
+      90
+    ],
+    "was": [
+      93,
+      111,
+      164
+    ],
+    "positively": [
+      94
+    ],
+    "associated": [
+      95,
+      102,
+      113,
+      361
+    ],
+    "with": [
+      96,
+      103,
+      114,
+      166,
+      233,
+      294,
+      362,
+      369,
+      385
+    ],
+    "cooperation": [
+      97,
+      328
+    ],
+    "OCB": [
+      99
+    ],
+    "negatively": [
+      101
+    ],
+    "silence": [
+      104,
+      337
+    ],
+    "Change": [
+      109
+    ],
+    "self-efficacy": [
+      110
+    ],
+    "significantly": [
+      112,
+      129
+    ],
+    "more": [
+      115,
+      363
+    ],
+    "constructive": [
+      116
+    ],
+    "at": [
+      118,
+      374
+    ],
+    "mean": [
+      120
+    ],
+    "level": [
+      121
+    ],
+    "of": [
+      122,
+      171,
+      182,
+      186,
+      218,
+      254,
+      283
+    ],
+    "but": [
+      126
+    ],
+    "did": [
+      127
+    ],
+    "not": [
+      128
+    ],
+    "moderate": [
+      130,
+      246
+    ],
+    "these": [
+      131,
+      370
+    ],
+    "relationships.": [
+      132
+    ],
+    "Intragroup": [
+      133
+    ],
+    "conflict": [
+      134,
+      197,
+      381
+    ],
+    "weakened": [
+      135,
+      146
+    ],
+    "positive": [
+      137
+    ],
+    "relationship": [
+      138
+    ],
+    "cooperation.": [
+      144,
+      201,
+      386
+    ],
+    "POS": [
+      145
+    ],
+    "all": [
+      154
+    ],
+    "outcomes,": [
+      157
+    ],
+    "contrary": [
+      158
+    ],
+    "hypothesized": [
+      161
+    ],
+    "directions.": [
+      162
+    ],
+    "consistent": [
+      165
+    ],
+    "a": [
+      167,
+      234
+    ],
+    "possible": [
+      168
+    ],
+    "compensatory": [
+      169
+    ],
+    "role": [
+      170
+    ],
+    "support.": [
+      173
+    ],
+    "Practical": [
+      174
+    ],
+    "implications": [
+      175
+    ],
+    "Hospitality": [
+      176
+    ],
+    "organizations": [
+      177
+    ],
+    "should": [
+      178
+    ],
+    "monitor": [
+      179
+    ],
+    "perceptions": [
+      181
+    ],
+    "consequences": [
+      185
+    ],
+    "change,": [
+      188
+    ],
+    "provide": [
+      189
+    ],
+    "during": [
+      192
+    ],
+    "implementation,": [
+      193
+    ],
+    "address": [
+      195
+    ],
+    "that": [
+      198,
+      357
+    ],
+    "may": [
+      199
+    ],
+    "constrain": [
+      200
+    ],
+    "Originality/value": [
+      202
+    ],
+    "advances": [
+      205
+    ],
+    "beyond": [
+      210
+    ],
+    "technology": [
+      211
+    ],
+    "adoption": [
+      212
+    ],
+    "perspectives,": [
+      213
+    ],
+    "examining": [
+      214
+    ],
+    "evaluations": [
+      217
+    ],
+    "relate": [
+      221
+    ],
+    "distinct": [
+      223
+    ],
+    "responses.": [
+      228
+    ],
+    "Integrating": [
+      229
+    ],
+    "CCP": [
+      231
+    ],
+    "framework": [
+      232
+    ],
+    "valence-activation": [
+      235
+    ],
+    "perspective,": [
+      236
+    ],
+    "whether": [
+      240
+    ],
+    "personal,": [
+      241
+    ],
+    "relational,": [
+      242
+    ],
+    "conditions": [
+      245
+    ],
+    "appraisal–behavior": [
+      247
+    ],
+    "associations.": [
+      248
+    ],
+    "Graphical": [
+      249
+    ],
+    "abstract": [
+      250,
+      266
+    ],
+    "A": [
+      251,
+      267
+    ],
+    "visual": [
+      252
+    ],
+    "summary": [
+      253
+    ],
+    "its": [
+      258
+    ],
+    "main": [
+      259
+    ],
+    "findings": [
+      260,
+      343
+    ],
+    "is": [
+      261,
+      356,
+      360
+    ],
+    "provided": [
+      262
+    ],
+    "graphical": [
+      265
+    ],
+    "diagram": [
+      268,
+      279
+    ],
+    "showing": [
+      269
+    ],
+    "employee": [
+      270,
+      284,
+      312
+    ],
+    "hospitality.": [
+      277,
+      291
+    ],
+    "The": [
+      278,
+      353
+    ],
+    "outlines": [
+      280
+    ],
+    "process": [
+      282
+    ],
+    "It": [
+      292
+    ],
+    "starts": [
+      293
+    ],
+    "transformation,": [
+      296
+    ],
+    "which": [
+      297
+    ],
+    "includes": [
+      298
+    ],
+    "AI-enabled": [
+      299
+    ],
+    "systems,": [
+      300
+    ],
+    "service": [
+      302
+    ],
+    "technologies,": [
+      303
+    ],
+    "new": [
+      305
+    ],
+    "processes.": [
+      308
+    ],
+    "leads": [
+      310
+    ],
+    "appraisal,": [
+      313
+    ],
+    "where": [
+      314
+    ],
+    "perceive": [
+      316
+    ],
+    "benefits.": [
+      318
+    ],
+    "Behavioral": [
+      319
+    ],
+    "are": [
+      321
+    ],
+    "then": [
+      322
+    ],
+    "categorized": [
+      323
+    ],
+    "into": [
+      324
+    ],
+    "behaviors": [
+      326,
+      335
+    ],
+    "like": [
+      327,
+      336
+    ],
+    "behavior,": [
+      332
+    ],
+    "Moderator": [
+      342
+    ],
+    "include": [
+      344
+    ],
+    "support,": [
+      347
+    ],
+    "self-efficacy.": [
+      352
+    ],
+    "key": [
+      354
+    ],
+    "insight": [
+      355
+    ],
+    "fewer": [
+      366
+    ],
+    "behaviors,": [
+      368
+    ],
+    "being": [
+      372
+    ],
+    "weaker": [
+      373
+    ],
+    "higher": [
+      375
+    ],
+    "weakening": [
+      382
+    ],
+    "association": [
+      384
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-11T1227Z",
+    "discovered_on": "2026-12-11",
+    "source": "openalex",
+    "facet": "F1",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22digital+workplace%22+OR+%22digital+work%22+OR+%22digitalization+of+work%22+OR+%22workplace+digitalization%22+OR+%22workplace+digitization%22+OR+%22digital+transformation%22+OR+%22digital+employee+experience%22+OR+%22digitaler+Arbeitsplatz%22+OR+%22digitale+Arbeit%22+OR+%22Digitalisierung+der+Arbeit%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-12-04%2Cto_publication_date%3A2026-12-11%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "unclear",
+      "facet": "met",
+      "impact": "unclear",
+      "digital_lever": "unclear"
+    },
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Consider inclusion",
+    "reason": "The study surveys 406 hotel employees in Greece. It asks whether they see personal benefit in digital transformation (AI-enabled systems, digital service technologies, new digital work processes), and how that relates to cooperation, citizenship behavior, silence and work resistance. It also tests moderation by self-efficacy, group conflict and perceived organizational support. Facet F1 is met. Three points are open, as screening also left them unclear. First, the impact criterion is borderline, because the outcomes are change-related behaviors that are only loosely performance-related, not stress, well-being or technology use. Second, the digital lever is a general transformation, judged through employees' appraisal and not through a specific design feature, although the mixed-case rule on organisational remedies would allow it for now. Third, hotel staff may fall outside the white-collar and knowledge-work population, and the abstract does not describe their roles. The reviewer should decide mainly on the population and impact questions."
+  },
+  "decision": {
+    "status": "Rejected",
+    "decided_by": "mrryf",
+    "decided_on": "2026-12-11",
+    "note": "Not approved in the checklist of pull request #19."
+  }
+}

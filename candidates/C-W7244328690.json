@@ -1,0 +1,501 @@
+{
+  "id": "C-W7244328690",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7244328690",
+  "title": "Turismo e COVID-19: uma análise bibliométrica da produção científica",
+  "authors": [
+    "Robson Bruno Kronbauer",
+    "Nândri Cândida Strassburger"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-05",
+  "type": "article",
+  "language": "en",
+  "doi": "10.69849/bht60k39",
+  "url": "https://doi.org/10.69849/bht60k39",
+  "found_on": "Revista fisio&terapia.",
+  "abstract_inverted_index": {
+    "The": [
+      0,
+      41,
+      87,
+      144,
+      156
+    ],
+    "COVID-19": [
+      1,
+      28
+    ],
+    "pandemic": [
+      2,
+      65
+    ],
+    "immediately": [
+      3
+    ],
+    "changed": [
+      4
+    ],
+    "tourism": [
+      5,
+      26
+    ],
+    "flows,": [
+      6
+    ],
+    "international": [
+      7
+    ],
+    "mobility,": [
+      8
+    ],
+    "business": [
+      9
+    ],
+    "operations,": [
+      10
+    ],
+    "and": [
+      11,
+      27,
+      39,
+      58,
+      66,
+      84,
+      97,
+      108,
+      127,
+      142,
+      153,
+      170
+    ],
+    "research": [
+      12,
+      115,
+      132
+    ],
+    "agendas": [
+      13
+    ],
+    "related": [
+      14
+    ],
+    "to": [
+      15,
+      44,
+      151,
+      166
+    ],
+    "tourism.": [
+      16
+    ],
+    "This": [
+      17
+    ],
+    "article": [
+      18
+    ],
+    "examines": [
+      19
+    ],
+    "the": [
+      20,
+      46,
+      51,
+      61,
+      78
+    ],
+    "evolution": [
+      21
+    ],
+    "of": [
+      22,
+      34,
+      48,
+      94,
+      99,
+      114
+    ],
+    "scientific": [
+      23,
+      62
+    ],
+    "production": [
+      24
+    ],
+    "on": [
+      25,
+      92,
+      120
+    ],
+    "through": [
+      29
+    ],
+    "a": [
+      30,
+      112
+    ],
+    "comparative": [
+      31
+    ],
+    "bibliometric": [
+      32,
+      70,
+      179
+    ],
+    "synthesis": [
+      33
+    ],
+    "studies": [
+      35,
+      71,
+      90,
+      118
+    ],
+    "published": [
+      36
+    ],
+    "between": [
+      37
+    ],
+    "2021": [
+      38
+    ],
+    "2026.": [
+      40
+    ],
+    "objective": [
+      42
+    ],
+    "is": [
+      43
+    ],
+    "compare": [
+      45
+    ],
+    "size": [
+      47
+    ],
+    "publication": [
+      49
+    ],
+    "datasets,": [
+      50
+    ],
+    "main": [
+      52
+    ],
+    "methodological": [
+      53
+    ],
+    "procedures,": [
+      54
+    ],
+    "recurring": [
+      55
+    ],
+    "thematic": [
+      56
+    ],
+    "axes,": [
+      57
+    ],
+    "changes": [
+      59
+    ],
+    "in": [
+      60
+    ],
+    "agenda": [
+      63
+    ],
+    "across": [
+      64
+    ],
+    "post-pandemic": [
+      67,
+      145
+    ],
+    "phases.": [
+      68
+    ],
+    "Methodologically,": [
+      69
+    ],
+    "were": [
+      72
+    ],
+    "selected": [
+      73
+    ],
+    "when": [
+      74,
+      176
+    ],
+    "they": [
+      75
+    ],
+    "explicitly": [
+      76
+    ],
+    "reported": [
+      77
+    ],
+    "database,": [
+      79,
+      167
+    ],
+    "collection": [
+      80
+    ],
+    "period,": [
+      81
+    ],
+    "corpus": [
+      82
+    ],
+    "size,": [
+      83
+    ],
+    "science-mapping": [
+      85
+    ],
+    "procedures.": [
+      86
+    ],
+    "analysis": [
+      88
+    ],
+    "covers": [
+      89
+    ],
+    "based": [
+      91
+    ],
+    "Web": [
+      93
+    ],
+    "Science,": [
+      95
+    ],
+    "Scopus,": [
+      96
+    ],
+    "combinations": [
+      98
+    ],
+    "both": [
+      100
+    ],
+    "databases,": [
+      101
+    ],
+    "using": [
+      102
+    ],
+    "tools": [
+      103
+    ],
+    "such": [
+      104
+    ],
+    "as": [
+      105
+    ],
+    "VOSviewer,": [
+      106
+    ],
+    "CiteSpace,": [
+      107
+    ],
+    "SciMAT.": [
+      109
+    ],
+    "Results": [
+      110
+    ],
+    "indicate": [
+      111
+    ],
+    "diversification": [
+      113
+    ],
+    "themes.": [
+      116
+    ],
+    "Early": [
+      117
+    ],
+    "focused": [
+      119
+    ],
+    "economic": [
+      121
+    ],
+    "impacts,": [
+      122
+    ],
+    "perceived": [
+      123
+    ],
+    "risk,": [
+      124
+    ],
+    "travel": [
+      125
+    ],
+    "intentions,": [
+      126
+    ],
+    "crisis": [
+      128
+    ],
+    "management,": [
+      129
+    ],
+    "whereas": [
+      130
+    ],
+    "later": [
+      131
+    ],
+    "incorporated": [
+      133
+    ],
+    "resilience,": [
+      134
+    ],
+    "sustainability,": [
+      135
+    ],
+    "smart": [
+      136
+    ],
+    "tourism,": [
+      137
+    ],
+    "digital": [
+      138
+    ],
+    "transformation,": [
+      139
+    ],
+    "employee": [
+      140
+    ],
+    "well-being,": [
+      141
+    ],
+    "innovation.": [
+      143
+    ],
+    "contextual": [
+      146
+    ],
+    "study": [
+      147
+    ],
+    "indicates": [
+      148
+    ],
+    "greater": [
+      149
+    ],
+    "attention": [
+      150
+    ],
+    "technology": [
+      152
+    ],
+    "artificial": [
+      154
+    ],
+    "intelligence.": [
+      155
+    ],
+    "comparison": [
+      157
+    ],
+    "also": [
+      158
+    ],
+    "shows": [
+      159
+    ],
+    "that": [
+      160
+    ],
+    "document": [
+      161
+    ],
+    "counts": [
+      162
+    ],
+    "vary": [
+      163
+    ],
+    "considerably": [
+      164
+    ],
+    "according": [
+      165
+    ],
+    "search": [
+      168
+    ],
+    "strategy,": [
+      169
+    ],
+    "inclusion": [
+      171
+    ],
+    "criteria,": [
+      172
+    ],
+    "which": [
+      173
+    ],
+    "requires": [
+      174
+    ],
+    "caution": [
+      175
+    ],
+    "directly": [
+      177
+    ],
+    "interpreting": [
+      178
+    ],
+    "indicators.": [
+      180
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-11T1227Z",
+    "discovered_on": "2026-12-11",
+    "source": "openalex",
+    "facet": "F1",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22digital+workplace%22+OR+%22digital+work%22+OR+%22digitalization+of+work%22+OR+%22workplace+digitalization%22+OR+%22workplace+digitization%22+OR+%22digital+transformation%22+OR+%22digital+employee+experience%22+OR+%22digitaler+Arbeitsplatz%22+OR+%22digitale+Arbeit%22+OR+%22Digitalisierung+der+Arbeit%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-12-04%2Cto_publication_date%3A2026-12-11%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "not_met",
+      "facet": "not_met",
+      "impact": "not_met",
+      "digital_lever": "not_met"
+    },
+    "exclusion_signals": [],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

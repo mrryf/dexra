@@ -1,0 +1,382 @@
+{
+  "id": "C-W7250226163",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7250226163",
+  "title": "Building Trust and Cultural Resilience in the Era of Artificial Intelligence Integration",
+  "authors": [
+    "Tejavath Nithin Nayak",
+    "Muddasani Rajya Laxmi",
+    "Ghousia Jabeen",
+    "Rakesh Kumar",
+    "Shruti Sharma",
+    "Kittisak Wongmahesak"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-10",
+  "type": "book-chapter",
+  "language": "en",
+  "doi": "10.4018/979-8-2600-1538-4.ch003",
+  "url": "https://doi.org/10.4018/979-8-2600-1538-4.ch003",
+  "found_on": "Advances in computational intelligence and robotics book series",
+  "abstract_inverted_index": {
+    "Artificial": [
+      0
+    ],
+    "intelligence": [
+      1
+    ],
+    "(AI)": [
+      2
+    ],
+    "is": [
+      3
+    ],
+    "reshaping": [
+      4
+    ],
+    "the": [
+      5,
+      39,
+      58,
+      67,
+      86,
+      109
+    ],
+    "organizational": [
+      6,
+      61,
+      71,
+      104,
+      118
+    ],
+    "structures,": [
+      7
+    ],
+    "work": [
+      8
+    ],
+    "practices,": [
+      9
+    ],
+    "and": [
+      10,
+      25,
+      60,
+      74,
+      101,
+      124
+    ],
+    "decision-making": [
+      11
+    ],
+    "processes": [
+      12
+    ],
+    "across": [
+      13
+    ],
+    "all": [
+      14,
+      29
+    ],
+    "industries,": [
+      15
+    ],
+    "injecting": [
+      16
+    ],
+    "core": [
+      17,
+      88
+    ],
+    "momentum": [
+      18
+    ],
+    "into": [
+      19
+    ],
+    "innovation": [
+      20
+    ],
+    "breakthroughs,": [
+      21
+    ],
+    "operational": [
+      22
+    ],
+    "efficiency": [
+      23
+    ],
+    "improvements,": [
+      24
+    ],
+    "digital": [
+      26
+    ],
+    "transformation": [
+      27
+    ],
+    "for": [
+      28
+    ],
+    "types": [
+      30
+    ],
+    "of": [
+      31,
+      42,
+      70,
+      93
+    ],
+    "entities.": [
+      32
+    ],
+    "However,": [
+      33
+    ],
+    "extensive": [
+      34
+    ],
+    "industry": [
+      35
+    ],
+    "practices": [
+      36
+    ],
+    "show": [
+      37
+    ],
+    "that": [
+      38,
+      112
+    ],
+    "successful": [
+      40
+    ],
+    "implementation": [
+      41
+    ],
+    "AI": [
+      43,
+      72,
+      91,
+      99
+    ],
+    "cannot": [
+      44
+    ],
+    "be": [
+      45
+    ],
+    "achieved": [
+      46
+    ],
+    "through": [
+      47
+    ],
+    "technological": [
+      48
+    ],
+    "iteration": [
+      49
+    ],
+    "alone;": [
+      50
+    ],
+    "it": [
+      51,
+      84,
+      107
+    ],
+    "also": [
+      52
+    ],
+    "requires": [
+      53
+    ],
+    "solid": [
+      54
+    ],
+    "supporting": [
+      55
+    ],
+    "conditions": [
+      56
+    ],
+    "at": [
+      57
+    ],
+    "individual": [
+      59
+    ],
+    "levels.": [
+      62
+    ],
+    "This": [
+      63
+    ],
+    "chapter": [
+      64
+    ],
+    "focuses": [
+      65
+    ],
+    "on": [
+      66
+    ],
+    "people-centered": [
+      68
+    ],
+    "topic": [
+      69
+    ],
+    "transformation,": [
+      73
+    ],
+    "lays": [
+      75
+    ],
+    "out": [
+      76
+    ],
+    "a": [
+      77
+    ],
+    "complete": [
+      78
+    ],
+    "research": [
+      79
+    ],
+    "sequence": [
+      80
+    ],
+    "as": [
+      81
+    ],
+    "follows:": [
+      82
+    ],
+    "first,": [
+      83
+    ],
+    "dissects": [
+      85
+    ],
+    "four": [
+      87,
+      110
+    ],
+    "barriers": [
+      89
+    ],
+    "hindering": [
+      90
+    ],
+    "adoption—fear": [
+      92
+    ],
+    "job": [
+      94
+    ],
+    "displacement,": [
+      95
+    ],
+    "ethical": [
+      96
+    ],
+    "concerns,": [
+      97
+    ],
+    "insufficient": [
+      98
+    ],
+    "transparency,": [
+      100
+    ],
+    "resistance": [
+      102
+    ],
+    "to": [
+      103
+    ],
+    "change.": [
+      105
+    ],
+    "Next,": [
+      106
+    ],
+    "explains": [
+      108
+    ],
+    "elements": [
+      111
+    ],
+    "underpin": [
+      113
+    ],
+    "an": [
+      114
+    ],
+    "AI-ready": [
+      115
+    ],
+    "workplace:": [
+      116
+    ],
+    "adaptive": [
+      117
+    ],
+    "culture,": [
+      119
+    ],
+    "transformational": [
+      120
+    ],
+    "leadership,": [
+      121
+    ],
+    "employee": [
+      122
+    ],
+    "empowerment,": [
+      123
+    ],
+    "continuous": [
+      125
+    ],
+    "learning.": [
+      126
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-11T1227Z",
+    "discovered_on": "2026-12-11",
+    "source": "openalex",
+    "facet": "F1",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22digital+workplace%22+OR+%22digital+work%22+OR+%22digitalization+of+work%22+OR+%22workplace+digitalization%22+OR+%22workplace+digitization%22+OR+%22digital+transformation%22+OR+%22digital+employee+experience%22+OR+%22digitaler+Arbeitsplatz%22+OR+%22digitale+Arbeit%22+OR+%22Digitalisierung+der+Arbeit%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-12-04%2Cto_publication_date%3A2026-12-11%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "met",
+      "facet": "met",
+      "impact": "unclear",
+      "digital_lever": "unclear"
+    },
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Consider inclusion",
+    "reason": "This book chapter looks at what holds back AI adoption among employees (fear of job loss, ethical worries, opaque AI, resistance to change). It also looks at the organisational conditions for an AI-ready workplace: culture, transformational leadership, empowerment and continuous learning. Work context and facet (organisational AI transformation) are met. The impact criterion is probably met as adoption (usage), though the abstract names no psychological or performance outcome. The digital-lever criterion tips the recommendation. The cause is the introduction of AI, which is digital, but the conditions it discusses lie mostly in leadership and culture, which the scope excludes as levers. The mixed-case rule (digital cause, organisational remedy, included for now) puts it at the edge of the scope. Also open: the abstract is conceptual, with no stated method, and it gives no clear white-collar or knowledge-work population. The reviewer should weigh these points."
+  },
+  "decision": {
+    "status": "Rejected",
+    "decided_by": "mrryf",
+    "decided_on": "2026-12-11",
+    "note": "Not approved in the checklist of pull request #19."
+  }
+}

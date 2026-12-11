@@ -1,0 +1,647 @@
+{
+  "id": "C-W7250256111",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7250256111",
+  "title": "Quiet cracking: a qualitative analysis of digital communication, psychological distance and organizational silence in remote work",
+  "authors": [
+    "Berk Özçınar"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-11",
+  "type": "article",
+  "language": "en",
+  "doi": "10.1108/ijoa-03-2026-6615",
+  "url": "https://doi.org/10.1108/ijoa-03-2026-6615",
+  "found_on": "International journal of organizational analysis",
+  "abstract_inverted_index": {
+    "Purpose": [
+      0
+    ],
+    "This": [
+      1,
+      170
+    ],
+    "study": [
+      2,
+      171
+    ],
+    "aims": [
+      3
+    ],
+    "to": [
+      4,
+      100,
+      182,
+      212
+    ],
+    "examine": [
+      5
+    ],
+    "how": [
+      6,
+      173,
+      242
+    ],
+    "digital": [
+      7,
+      147,
+      174,
+      203,
+      249
+    ],
+    "communication": [
+      8,
+      154
+    ],
+    "and": [
+      9,
+      20,
+      57,
+      73,
+      81,
+      88,
+      104,
+      116,
+      133,
+      136,
+      139,
+      158,
+      209,
+      246
+    ],
+    "psychological": [
+      10,
+      84,
+      210
+    ],
+    "distance": [
+      11,
+      85
+    ],
+    "shape": [
+      12
+    ],
+    "organizational": [
+      13,
+      237
+    ],
+    "silence": [
+      14,
+      238,
+      243
+    ],
+    "among": [
+      15
+    ],
+    "remote": [
+      16,
+      51
+    ],
+    "call": [
+      17,
+      52
+    ],
+    "center": [
+      18,
+      53
+    ],
+    "employees": [
+      19,
+      54
+    ],
+    "theorizes": [
+      21
+    ],
+    "quiet": [
+      22
+    ],
+    "cracking": [
+      23,
+      222
+    ],
+    "as": [
+      24,
+      76,
+      163,
+      226,
+      231
+    ],
+    "a": [
+      25,
+      106,
+      130,
+      227,
+      232
+    ],
+    "process": [
+      26,
+      122
+    ],
+    "through": [
+      27,
+      59,
+      110
+    ],
+    "which": [
+      28
+    ],
+    "withheld": [
+      29
+    ],
+    "voice": [
+      30,
+      161
+    ],
+    "becomes": [
+      31,
+      244
+    ],
+    "progressively": [
+      32
+    ],
+    "entrenched": [
+      33,
+      245
+    ],
+    "in": [
+      34,
+      55,
+      129
+    ],
+    "digitally": [
+      35
+    ],
+    "mediated": [
+      36
+    ],
+    "work.": [
+      37
+    ],
+    "Design/methodology/approach": [
+      38
+    ],
+    "An": [
+      39
+    ],
+    "interpretivist": [
+      40
+    ],
+    "qualitative": [
+      41
+    ],
+    "design": [
+      42,
+      146
+    ],
+    "was": [
+      43
+    ],
+    "adopted.": [
+      44
+    ],
+    "Semi-structured": [
+      45
+    ],
+    "interviews": [
+      46
+    ],
+    "were": [
+      47
+    ],
+    "conducted": [
+      48
+    ],
+    "with": [
+      49,
+      96
+    ],
+    "22": [
+      50
+    ],
+    "Turkey": [
+      56
+    ],
+    "analyzed": [
+      58
+    ],
+    "reflexive": [
+      60
+    ],
+    "thematic": [
+      61
+    ],
+    "analysis": [
+      62
+    ],
+    "following": [
+      63
+    ],
+    "an": [
+      64,
+      164
+    ],
+    "abductive,": [
+      65
+    ],
+    "theory-informed": [
+      66
+    ],
+    "logic.": [
+      67
+    ],
+    "Findings": [
+      68
+    ],
+    "Participants": [
+      69
+    ],
+    "experienced": [
+      70
+    ],
+    "written,": [
+      71
+    ],
+    "recorded": [
+      72
+    ],
+    "monitored": [
+      74
+    ],
+    "channels": [
+      75,
+      148
+    ],
+    "risky": [
+      77
+    ],
+    "for": [
+      78,
+      149
+    ],
+    "raising": [
+      79,
+      150
+    ],
+    "problems": [
+      80
+    ],
+    "described": [
+      82
+    ],
+    "growing": [
+      83
+    ],
+    "from": [
+      86,
+      126,
+      155
+    ],
+    "managers": [
+      87
+    ],
+    "colleagues.": [
+      89
+    ],
+    "Their": [
+      90
+    ],
+    "accounts": [
+      91,
+      128
+    ],
+    "suggest": [
+      92
+    ],
+    "that": [
+      93,
+      205,
+      240
+    ],
+    "withholding": [
+      94
+    ],
+    "began": [
+      95
+    ],
+    "minor": [
+      97
+    ],
+    "issues,": [
+      98
+    ],
+    "generalized": [
+      99
+    ],
+    "more": [
+      101
+    ],
+    "fundamental": [
+      102
+    ],
+    "concerns": [
+      103
+    ],
+    "became": [
+      105
+    ],
+    "shared": [
+      107,
+      247
+    ],
+    "team": [
+      108
+    ],
+    "norm": [
+      109,
+      117
+    ],
+    "social": [
+      111,
+      186
+    ],
+    "proof,": [
+      112
+    ],
+    "fear": [
+      113
+    ],
+    "of": [
+      114,
+      166,
+      185,
+      201,
+      216,
+      236
+    ],
+    "deviance": [
+      115
+    ],
+    "reproduction.": [
+      118
+    ],
+    "Research": [
+      119
+    ],
+    "limitations/implications": [
+      120
+    ],
+    "The": [
+      121
+    ],
+    "model": [
+      123
+    ],
+    "is": [
+      124,
+      223
+    ],
+    "reconstructed": [
+      125
+    ],
+    "retrospective": [
+      127
+    ],
+    "single": [
+      131
+    ],
+    "occupational": [
+      132
+    ],
+    "national": [
+      134
+    ],
+    "context": [
+      135
+    ],
+    "requires": [
+      137
+    ],
+    "longitudinal": [
+      138
+    ],
+    "comparative": [
+      140
+    ],
+    "testing.": [
+      141
+    ],
+    "Practical": [
+      142
+    ],
+    "implications": [
+      143,
+      169
+    ],
+    "Organizations": [
+      144
+    ],
+    "can": [
+      145,
+      176
+    ],
+    "problems,": [
+      151
+    ],
+    "separate": [
+      152
+    ],
+    "routine": [
+      153
+    ],
+    "performance": [
+      156
+    ],
+    "monitoring": [
+      157
+    ],
+    "treat": [
+      159
+    ],
+    "team-level": [
+      160
+    ],
+    "norms": [
+      162
+    ],
+    "object": [
+      165
+    ],
+    "management.": [
+      167
+    ],
+    "Social": [
+      168
+    ],
+    "highlights": [
+      172
+    ],
+    "transformation": [
+      175
+    ],
+    "inadvertently": [
+      177
+    ],
+    "isolate": [
+      178
+    ],
+    "employees,": [
+      179
+    ],
+    "potentially": [
+      180
+    ],
+    "leading": [
+      181
+    ],
+    "long-term": [
+      183
+    ],
+    "erosion": [
+      184
+    ],
+    "capital": [
+      187
+    ],
+    "within": [
+      188
+    ],
+    "the": [
+      189,
+      196,
+      199,
+      214
+    ],
+    "workforce.": [
+      190
+    ],
+    "By": [
+      191
+    ],
+    "rendering": [
+      192
+    ],
+    "“quiet": [
+      193
+    ],
+    "cracking”": [
+      194
+    ],
+    "visible,": [
+      195
+    ],
+    "research": [
+      197
+    ],
+    "underscores": [
+      198
+    ],
+    "necessity": [
+      200
+    ],
+    "designing": [
+      202
+    ],
+    "workplaces": [
+      204
+    ],
+    "prioritize": [
+      206
+    ],
+    "human": [
+      207
+    ],
+    "connection": [
+      208
+    ],
+    "well-being": [
+      211
+    ],
+    "prevent": [
+      213
+    ],
+    "chronicization": [
+      215
+    ],
+    "manageable": [
+      217
+    ],
+    "workplace": [
+      218
+    ],
+    "tensions.": [
+      219
+    ],
+    "Originality/value": [
+      220
+    ],
+    "Quiet": [
+      221
+    ],
+    "positioned": [
+      224
+    ],
+    "not": [
+      225
+    ],
+    "new": [
+      228
+    ],
+    "construct": [
+      229
+    ],
+    "but": [
+      230
+    ],
+    "process-oriented,": [
+      233
+    ],
+    "mechanism-level": [
+      234
+    ],
+    "extension": [
+      235
+    ],
+    "theory": [
+      239
+    ],
+    "specifies": [
+      241
+    ],
+    "under": [
+      248
+    ],
+    "mediation.": [
+      250
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-11T1227Z",
+    "discovered_on": "2026-12-11",
+    "source": "openalex",
+    "facet": "F1",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22digital+workplace%22+OR+%22digital+work%22+OR+%22digitalization+of+work%22+OR+%22workplace+digitalization%22+OR+%22workplace+digitization%22+OR+%22digital+transformation%22+OR+%22digital+employee+experience%22+OR+%22digitaler+Arbeitsplatz%22+OR+%22digitale+Arbeit%22+OR+%22Digitalisierung+der+Arbeit%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-12-04%2Cto_publication_date%3A2026-12-11%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "met",
+      "facet": "met",
+      "impact": "unclear",
+      "digital_lever": "met"
+    },
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Consider inclusion",
+    "reason": "The study interviews 22 remote call center employees in Turkey. It asks how digital communication channels and felt psychological distance lead staff to withhold voice, and it describes how that silence spreads into a team norm. Work context, the communication facet (F4) and a digital cause (written, recorded and monitored channels that feel risky) look met. The open point is the impact criterion, which screening left unclear. Organizational silence and voice norms are behavioral and psychological outcomes, but they do not clearly match a stress, well-being, performance or usage effect. A second edge is the exclusion of remote work as a form of work and of digital monitoring. Both appear here, though the object of study is digital communication and not remote work or monitoring as such. The call center population is also a borderline fit with the white-collar and knowledge work focus. The reviewer should decide on the impact criterion and on how far these exclusions reach."
+  },
+  "decision": {
+    "status": "Rejected",
+    "decided_by": "mrryf",
+    "decided_on": "2026-12-11",
+    "note": "Not approved in the checklist of pull request #19."
+  }
+}

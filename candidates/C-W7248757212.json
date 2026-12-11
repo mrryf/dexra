@@ -1,0 +1,559 @@
+{
+  "id": "C-W7248757212",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7248757212",
+  "title": "THE IMPACT OF THE DIGITAL ECONOMY AND ARTIFICIAL INTELLIGENCE ON THE MODERN LABOR MARKET",
+  "authors": [
+    "Shahzoda Abdumalikova"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-08",
+  "type": "article",
+  "language": "en",
+  "doi": "10.5281/zenodo.24976734",
+  "url": "https://doi.org/10.5281/zenodo.24976734",
+  "found_on": "Zenodo (CERN European Organization for Nuclear Research)",
+  "abstract_inverted_index": {
+    "Rapid": [
+      0
+    ],
+    "digital": [
+      1,
+      34,
+      78,
+      146,
+      197
+    ],
+    "transformation": [
+      2
+    ],
+    "and": [
+      3,
+      15,
+      39,
+      53,
+      74,
+      92,
+      107,
+      117,
+      125,
+      137,
+      148,
+      165,
+      175,
+      199
+    ],
+    "the": [
+      4,
+      97,
+      145,
+      152,
+      192
+    ],
+    "integration": [
+      5
+    ],
+    "of": [
+      6,
+      30,
+      71,
+      194
+    ],
+    "artificial": [
+      7,
+      149
+    ],
+    "intelligence": [
+      8,
+      150
+    ],
+    "(AI)": [
+      9
+    ],
+    "across": [
+      10,
+      59
+    ],
+    "production,": [
+      11
+    ],
+    "finance,": [
+      12
+    ],
+    "commerce,": [
+      13
+    ],
+    "education,": [
+      14
+    ],
+    "public": [
+      16
+    ],
+    "services": [
+      17
+    ],
+    "are": [
+      18,
+      43
+    ],
+    "fundamentally": [
+      19
+    ],
+    "reshaping": [
+      20
+    ],
+    "modern": [
+      21
+    ],
+    "economies.": [
+      22
+    ],
+    "Rather": [
+      23
+    ],
+    "than": [
+      24
+    ],
+    "acting": [
+      25
+    ],
+    "merely": [
+      26
+    ],
+    "as": [
+      27
+    ],
+    "a": [
+      28,
+      62,
+      68
+    ],
+    "set": [
+      29
+    ],
+    "auxiliary": [
+      31
+    ],
+    "software": [
+      32
+    ],
+    "tools,": [
+      33
+    ],
+    "platforms,": [
+      35
+    ],
+    "big": [
+      36
+    ],
+    "data": [
+      37
+    ],
+    "analytics,": [
+      38
+    ],
+    "machine": [
+      40
+    ],
+    "learning": [
+      41
+    ],
+    "systems": [
+      42,
+      127
+    ],
+    "altering": [
+      44
+    ],
+    "how": [
+      45,
+      49,
+      54,
+      144
+    ],
+    "value": [
+      46,
+      193
+    ],
+    "is": [
+      47,
+      57,
+      67,
+      172
+    ],
+    "created,": [
+      48
+    ],
+    "firms": [
+      50
+    ],
+    "organize": [
+      51
+    ],
+    "workflows,": [
+      52
+    ],
+    "labor": [
+      55,
+      154,
+      181
+    ],
+    "demand": [
+      56
+    ],
+    "distributed": [
+      58
+    ],
+    "occupations.": [
+      60
+    ],
+    "From": [
+      61
+    ],
+    "macroeconomic": [
+      63
+    ],
+    "perspective,": [
+      64
+    ],
+    "technological": [
+      65,
+      101,
+      130
+    ],
+    "progress": [
+      66
+    ],
+    "primary": [
+      69
+    ],
+    "driver": [
+      70
+    ],
+    "long-term": [
+      72
+    ],
+    "productivity": [
+      73,
+      163
+    ],
+    "economic": [
+      75
+    ],
+    "growth.": [
+      76
+    ],
+    "When": [
+      77
+    ],
+    "adoption": [
+      79
+    ],
+    "raises": [
+      80
+    ],
+    "output": [
+      81
+    ],
+    "per": [
+      82
+    ],
+    "worker,": [
+      83
+    ],
+    "economies": [
+      84,
+      132
+    ],
+    "can": [
+      85
+    ],
+    "expand": [
+      86
+    ],
+    "production": [
+      87
+    ],
+    "while": [
+      88,
+      190
+    ],
+    "reducing": [
+      89
+    ],
+    "unit": [
+      90
+    ],
+    "costs": [
+      91
+    ],
+    "improving": [
+      93
+    ],
+    "service": [
+      94
+    ],
+    "delivery.": [
+      95
+    ],
+    "At": [
+      96
+    ],
+    "same": [
+      98
+    ],
+    "time,": [
+      99
+    ],
+    "rapid": [
+      100
+    ],
+    "change": [
+      102
+    ],
+    "creates": [
+      103
+    ],
+    "transition": [
+      104
+    ],
+    "challenges:": [
+      105
+    ],
+    "routine": [
+      106,
+      188
+    ],
+    "codifiable": [
+      108
+    ],
+    "tasks": [
+      109,
+      189
+    ],
+    "face": [
+      110
+    ],
+    "higher": [
+      111
+    ],
+    "automation": [
+      112
+    ],
+    "exposure,": [
+      113
+    ],
+    "whereas": [
+      114
+    ],
+    "analytical,": [
+      115
+    ],
+    "digital,": [
+      116
+    ],
+    "adaptive": [
+      118
+    ],
+    "skills": [
+      119
+    ],
+    "command": [
+      120
+    ],
+    "growing": [
+      121
+    ],
+    "premiums.": [
+      122
+    ],
+    "If": [
+      123
+    ],
+    "education": [
+      124
+    ],
+    "reskilling": [
+      126
+    ],
+    "lag": [
+      128
+    ],
+    "behind": [
+      129
+    ],
+    "change,": [
+      131
+    ],
+    "risk": [
+      133
+    ],
+    "structural": [
+      134
+    ],
+    "skill": [
+      135,
+      201
+    ],
+    "mismatches": [
+      136
+    ],
+    "wider": [
+      138
+    ],
+    "wage": [
+      139
+    ],
+    "dispersion.": [
+      140
+    ],
+    "This": [
+      141
+    ],
+    "paper": [
+      142
+    ],
+    "examines": [
+      143
+    ],
+    "economy": [
+      147
+    ],
+    "reshape": [
+      151
+    ],
+    "contemporary": [
+      153
+    ],
+    "market,": [
+      155
+    ],
+    "focusing": [
+      156
+    ],
+    "on": [
+      157
+    ],
+    "occupational": [
+      158
+    ],
+    "reallocation,": [
+      159
+    ],
+    "flexible": [
+      160
+    ],
+    "employment": [
+      161
+    ],
+    "models,": [
+      162
+    ],
+    "dynamics,": [
+      164
+    ],
+    "human": [
+      166,
+      180
+    ],
+    "capital": [
+      167
+    ],
+    "requirements.": [
+      168
+    ],
+    "Its": [
+      169
+    ],
+    "central": [
+      170
+    ],
+    "thesis": [
+      171
+    ],
+    "that": [
+      173
+    ],
+    "AI": [
+      174
+    ],
+    "digitalization": [
+      176
+    ],
+    "do": [
+      177
+    ],
+    "not": [
+      178
+    ],
+    "eliminate": [
+      179
+    ],
+    "wholesale,": [
+      182
+    ],
+    "but": [
+      183
+    ],
+    "reconfigure": [
+      184
+    ],
+    "job": [
+      185
+    ],
+    "structures—shrinking": [
+      186
+    ],
+    "purely": [
+      187
+    ],
+    "increasing": [
+      191
+    ],
+    "analytical": [
+      195
+    ],
+    "judgment,": [
+      196
+    ],
+    "fluency,": [
+      198
+    ],
+    "continuous": [
+      200
+    ],
+    "adaptation.": [
+      202
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-11T1227Z",
+    "discovered_on": "2026-12-11",
+    "source": "openalex",
+    "facet": "F1",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22digital+workplace%22+OR+%22digital+work%22+OR+%22digitalization+of+work%22+OR+%22workplace+digitalization%22+OR+%22workplace+digitization%22+OR+%22digital+transformation%22+OR+%22digital+employee+experience%22+OR+%22digitaler+Arbeitsplatz%22+OR+%22digitale+Arbeit%22+OR+%22Digitalisierung+der+Arbeit%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-12-04%2Cto_publication_date%3A2026-12-11%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "unclear",
+      "facet": "met",
+      "impact": "unclear",
+      "digital_lever": "unclear"
+    },
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Recommend rejection",
+    "reason": "The paper is a macroeconomic discussion of how digitalization and AI change the labor market. Its themes are occupational reallocation, flexible employment models, productivity, wage dispersion and skill requirements. It does not study employees in their own work environment, so work_context is not met. The effects it covers are economic and structural, not psychological, performance-related or usage-related effects on employees (impact). The digital cause is a general economy-wide trend, not a shapeable feature of the digital workplace such as a tool, software or information flow (digital_lever). Screening left these three criteria unclear, and the abstract's facet match (F1) rests only on the general phrase 'digital transformation'. The paper falls outside the core scope, which is the digital workplace and its psychological effects on employees."
+  },
+  "decision": {
+    "status": "Rejected",
+    "decided_by": "mrryf",
+    "decided_on": "2026-12-11",
+    "note": "Not approved in the checklist of pull request #19."
+  }
+}

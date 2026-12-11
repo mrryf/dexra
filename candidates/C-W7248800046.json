@@ -1,0 +1,664 @@
+{
+  "id": "C-W7248800046",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7248800046",
+  "title": "Employee digital well-being in HRM ecosystem development: Foundations and assessment approach",
+  "authors": [
+    "Oksana I. Kravchuk"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-08",
+  "type": "article",
+  "language": "en",
+  "doi": "10.56318/eem2026.02.093",
+  "url": "https://doi.org/10.56318/eem2026.02.093",
+  "found_on": "Economics Entrepreneurship Management",
+  "abstract_inverted_index": {
+    "Digital": [
+      0,
+      69
+    ],
+    "integration": [
+      1
+    ],
+    "in": [
+      2,
+      242
+    ],
+    "human": [
+      3,
+      48
+    ],
+    "resource": [
+      4,
+      49
+    ],
+    "management": [
+      5
+    ],
+    "can": [
+      6
+    ],
+    "improve": [
+      7
+    ],
+    "coordination": [
+      8
+    ],
+    "while": [
+      9
+    ],
+    "increasing": [
+      10
+    ],
+    "demands": [
+      11,
+      107
+    ],
+    "on": [
+      12,
+      64
+    ],
+    "employees,": [
+      13
+    ],
+    "making": [
+      14
+    ],
+    "technical": [
+      15
+    ],
+    "performance": [
+      16
+    ],
+    "an": [
+      17,
+      34,
+      208
+    ],
+    "incomplete": [
+      18
+    ],
+    "criterion": [
+      19
+    ],
+    "for": [
+      20,
+      36,
+      96,
+      178,
+      201
+    ],
+    "organisational": [
+      21,
+      104,
+      166,
+      248
+    ],
+    "development.": [
+      22,
+      99
+    ],
+    "The": [
+      23,
+      51,
+      100,
+      190,
+      225
+    ],
+    "purpose": [
+      24
+    ],
+    "of": [
+      25,
+      41,
+      47,
+      57,
+      76,
+      88,
+      130,
+      176,
+      183,
+      185,
+      214,
+      219
+    ],
+    "this": [
+      26
+    ],
+    "article": [
+      27
+    ],
+    "was": [
+      28
+    ],
+    "to": [
+      29
+    ],
+    "develop": [
+      30
+    ],
+    "conceptual": [
+      31,
+      61,
+      232
+    ],
+    "foundations": [
+      32
+    ],
+    "and": [
+      33,
+      60,
+      93,
+      98,
+      108,
+      112,
+      121,
+      146,
+      151,
+      153,
+      156,
+      170,
+      182,
+      198,
+      222,
+      228,
+      246
+    ],
+    "approach": [
+      35,
+      191
+    ],
+    "assessing": [
+      37
+    ],
+    "the": [
+      38,
+      44,
+      74,
+      212,
+      217,
+      251,
+      255
+    ],
+    "digital": [
+      39,
+      106,
+      140,
+      215
+    ],
+    "well-being": [
+      40,
+      70
+    ],
+    "employees": [
+      42,
+      80
+    ],
+    "within": [
+      43
+    ],
+    "interconnected": [
+      45
+    ],
+    "context": [
+      46
+    ],
+    "management.": [
+      50
+    ],
+    "study": [
+      52
+    ],
+    "combines": [
+      53
+    ],
+    "theory": [
+      54
+    ],
+    "synthesis,": [
+      55
+    ],
+    "comparison": [
+      56,
+      169
+    ],
+    "construct": [
+      58
+    ],
+    "boundaries": [
+      59
+    ],
+    "modelling,": [
+      62
+    ],
+    "drawing": [
+      63
+    ],
+    "purposively": [
+      65
+    ],
+    "selected": [
+      66
+    ],
+    "scholarly": [
+      67
+    ],
+    "literature.": [
+      68
+    ],
+    "is": [
+      71,
+      207
+    ],
+    "defined": [
+      72
+    ],
+    "as": [
+      73,
+      127
+    ],
+    "quality": [
+      75
+    ],
+    "engagement": [
+      77
+    ],
+    "through": [
+      78
+    ],
+    "which": [
+      79
+    ],
+    "accomplish": [
+      81
+    ],
+    "meaningful": [
+      82
+    ],
+    "work,": [
+      83,
+      216
+    ],
+    "maintain": [
+      84
+    ],
+    "a": [
+      85,
+      131,
+      231,
+      236
+    ],
+    "workable": [
+      86
+    ],
+    "level": [
+      87
+    ],
+    "control,": [
+      89
+    ],
+    "sustain": [
+      90
+    ],
+    "social": [
+      91
+    ],
+    "connection,": [
+      92
+    ],
+    "preserve": [
+      94
+    ],
+    "opportunities": [
+      95
+    ],
+    "recovery": [
+      97,
+      147
+    ],
+    "proposed": [
+      101
+    ],
+    "architecture": [
+      102
+    ],
+    "separates": [
+      103
+    ],
+    "conditions,": [
+      105
+    ],
+    "resources,": [
+      109
+    ],
+    "employee": [
+      110,
+      188,
+      220,
+      256
+    ],
+    "experiences,": [
+      111
+    ],
+    "potential": [
+      113
+    ],
+    "consequences.": [
+      114
+    ],
+    "This": [
+      115
+    ],
+    "separation": [
+      116
+    ],
+    "prevents": [
+      117
+    ],
+    "policies,": [
+      118
+    ],
+    "exposure": [
+      119
+    ],
+    "indicators": [
+      120
+    ],
+    "subjective": [
+      122
+    ],
+    "outcomes": [
+      123
+    ],
+    "from": [
+      124,
+      195
+    ],
+    "being": [
+      125
+    ],
+    "treated": [
+      126
+    ],
+    "interchangeable": [
+      128
+    ],
+    "elements": [
+      129
+    ],
+    "single": [
+      132
+    ],
+    "score.": [
+      133
+    ],
+    "Five": [
+      134
+    ],
+    "experience": [
+      135,
+      221,
+      257
+    ],
+    "domains": [
+      136,
+      227
+    ],
+    "are": [
+      137
+    ],
+    "proposed:": [
+      138
+    ],
+    "manageable": [
+      139
+    ],
+    "engagement,": [
+      141
+    ],
+    "experienced": [
+      142
+    ],
+    "agency,": [
+      143
+    ],
+    "boundary": [
+      144
+    ],
+    "integrity": [
+      145
+    ],
+    "opportunity,": [
+      148
+    ],
+    "supported": [
+      149
+    ],
+    "participation": [
+      150
+    ],
+    "development,": [
+      152
+    ],
+    "relational": [
+      154
+    ],
+    "safety": [
+      155
+    ],
+    "confidence.": [
+      157
+    ],
+    "A": [
+      158
+    ],
+    "profile-based": [
+      159
+    ],
+    "assessment": [
+      160
+    ],
+    "procedure": [
+      161
+    ],
+    "connects": [
+      162
+    ],
+    "baseline": [
+      163
+    ],
+    "evidence,": [
+      164
+    ],
+    "documented": [
+      165
+    ],
+    "changes,": [
+      167
+    ],
+    "follow-up": [
+      168
+    ],
+    "accountable": [
+      171
+    ],
+    "decisions.": [
+      172,
+      224
+    ],
+    "Interpretation": [
+      173
+    ],
+    "follows": [
+      174
+    ],
+    "principles": [
+      175
+    ],
+    "non-compensation": [
+      177
+    ],
+    "serious": [
+      179
+    ],
+    "adverse": [
+      180
+    ],
+    "conditions": [
+      181,
+      252
+    ],
+    "visibility": [
+      184
+    ],
+    "differences": [
+      186
+    ],
+    "between": [
+      187,
+      211
+    ],
+    "groups.": [
+      189
+    ],
+    "distinguishes": [
+      192
+    ],
+    "diagnostic": [
+      193
+    ],
+    "usefulness": [
+      194
+    ],
+    "causal": [
+      196
+    ],
+    "evidence": [
+      197
+    ],
+    "specifies": [
+      199
+    ],
+    "safeguards": [
+      200
+    ],
+    "proportionate": [
+      202
+    ],
+    "data": [
+      203
+    ],
+    "collection.": [
+      204
+    ],
+    "Its": [
+      205
+    ],
+    "contribution": [
+      206
+    ],
+    "explicit": [
+      209
+    ],
+    "connection": [
+      210
+    ],
+    "organisation": [
+      213
+    ],
+    "interpretation": [
+      218
+    ],
+    "development": [
+      223
+    ],
+    "resulting": [
+      226
+    ],
+    "questions": [
+      229
+    ],
+    "constitute": [
+      230
+    ],
+    "proposal": [
+      233
+    ],
+    "rather": [
+      234
+    ],
+    "than": [
+      235
+    ],
+    "validated": [
+      237
+    ],
+    "instrument.": [
+      238
+    ],
+    "Practical": [
+      239
+    ],
+    "value": [
+      240
+    ],
+    "lies": [
+      241
+    ],
+    "identifying": [
+      243
+    ],
+    "responsibility": [
+      244
+    ],
+    "gaps": [
+      245
+    ],
+    "directing": [
+      247
+    ],
+    "action": [
+      249
+    ],
+    "towards": [
+      250
+    ],
+    "that": [
+      253
+    ],
+    "shape": [
+      254
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-11T1227Z",
+    "discovered_on": "2026-12-11",
+    "source": "openalex",
+    "facet": "F1",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22digital+workplace%22+OR+%22digital+work%22+OR+%22digitalization+of+work%22+OR+%22workplace+digitalization%22+OR+%22workplace+digitization%22+OR+%22digital+transformation%22+OR+%22digital+employee+experience%22+OR+%22digitaler+Arbeitsplatz%22+OR+%22digitale+Arbeit%22+OR+%22Digitalisierung+der+Arbeit%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-12-04%2Cto_publication_date%3A2026-12-11%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "unclear",
+      "facet": "met",
+      "impact": "unclear",
+      "digital_lever": "met"
+    },
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Consider inclusion",
+    "reason": "This is a conceptual contribution, not an empirical study. It builds a framework and a profile-based assessment approach for employees' digital well-being in HR management, separating organisational conditions, digital demands and resources, employee experience and consequences. The facet (the digital work environment as a whole) and the digital cause (digital demands and resources) are met, and theory contributions are in scope. The impact criterion is open. Well-being is the central concept, but the abstract tests no effects, and it says the proposal is not a validated instrument. The work context is also open. The abstract names employees but not a white-collar or knowledge-work population. The practical focus on organisational action is a mixed case, which the scope includes for now. A reviewer should confirm the population and whether a framework with no tested effect counts as examining an impact."
+  },
+  "decision": {
+    "status": "Rejected",
+    "decided_by": "mrryf",
+    "decided_on": "2026-12-11",
+    "note": "Not approved in the checklist of pull request #19."
+  }
+}

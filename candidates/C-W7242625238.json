@@ -1,0 +1,515 @@
+{
+  "id": "C-W7242625238",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7242625238",
+  "title": "Generative AI-driven uncertainty and employee AI use anxiety: a three-wave study",
+  "authors": [
+    "Xiaokai Li",
+    "Yuhan Gu",
+    "Juntao Wei"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-04",
+  "type": "article",
+  "language": "en",
+  "doi": "10.3389/fpsyt.2026.1984684",
+  "url": "https://doi.org/10.3389/fpsyt.2026.1984684",
+  "found_on": "Frontiers in Psychiatry",
+  "abstract_inverted_index": {
+    "Background": [
+      0
+    ],
+    "Workplace": [
+      1
+    ],
+    "adoption": [
+      2
+    ],
+    "of": [
+      3,
+      81,
+      147,
+      152,
+      189
+    ],
+    "generative": [
+      4,
+      46
+    ],
+    "artificial": [
+      5
+    ],
+    "intelligence": [
+      6
+    ],
+    "(GenAI)": [
+      7
+    ],
+    "can": [
+      8
+    ],
+    "create": [
+      9
+    ],
+    "uncertainty": [
+      10,
+      48,
+      108,
+      164
+    ],
+    "about": [
+      11,
+      26
+    ],
+    "tasks,": [
+      12
+    ],
+    "skill": [
+      13
+    ],
+    "requirements,": [
+      14
+    ],
+    "and": [
+      15,
+      59,
+      62,
+      99,
+      116,
+      132,
+      177,
+      201
+    ],
+    "job": [
+      16
+    ],
+    "continuity.": [
+      17
+    ],
+    "AI": [
+      18,
+      28,
+      53,
+      65,
+      125,
+      139,
+      149,
+      171,
+      191
+    ],
+    "use": [
+      19,
+      54,
+      94,
+      126,
+      140,
+      172
+    ],
+    "anxiety": [
+      20,
+      55,
+      141,
+      173
+    ],
+    "refers": [
+      21
+    ],
+    "here": [
+      22
+    ],
+    "to": [
+      23,
+      208
+    ],
+    "technology-specific": [
+      24,
+      196
+    ],
+    "apprehension": [
+      25,
+      197
+    ],
+    "using": [
+      27,
+      76
+    ],
+    "at": [
+      29,
+      144,
+      186
+    ],
+    "work;": [
+      30
+    ],
+    "its": [
+      31
+    ],
+    "clinical": [
+      32
+    ],
+    "significance": [
+      33
+    ],
+    "was": [
+      34,
+      95,
+      109,
+      157,
+      184
+    ],
+    "not": [
+      35,
+      158,
+      203
+    ],
+    "assessed.": [
+      36
+    ],
+    "Drawing": [
+      37
+    ],
+    "on": [
+      38,
+      102
+    ],
+    "transactional": [
+      39
+    ],
+    "stress": [
+      40
+    ],
+    "theory,": [
+      41
+    ],
+    "this": [
+      42,
+      199
+    ],
+    "study": [
+      43
+    ],
+    "examines": [
+      44
+    ],
+    "whether": [
+      45,
+      63
+    ],
+    "AI-driven": [
+      47,
+      107,
+      163
+    ],
+    "is": [
+      49
+    ],
+    "associated": [
+      50,
+      111,
+      123
+    ],
+    "with": [
+      51,
+      86,
+      112,
+      124,
+      138,
+      169
+    ],
+    "subsequent": [
+      52
+    ],
+    "through": [
+      56,
+      174
+    ],
+    "technology": [
+      57,
+      60,
+      114,
+      117,
+      154,
+      175,
+      178
+    ],
+    "complexity": [
+      58,
+      115,
+      130,
+      176,
+      182
+    ],
+    "insecurity": [
+      61,
+      155
+    ],
+    "self-assessed": [
+      64,
+      148,
+      190
+    ],
+    "knowledge": [
+      66
+    ],
+    "conditions": [
+      67
+    ],
+    "these": [
+      68
+    ],
+    "associations.": [
+      69
+    ],
+    "Methods": [
+      70
+    ],
+    "We": [
+      71
+    ],
+    "tested": [
+      72
+    ],
+    "the": [
+      73,
+      133,
+      153
+    ],
+    "proposed": [
+      74
+    ],
+    "model": [
+      75
+    ],
+    "a": [
+      77,
+      209
+    ],
+    "three-wave,": [
+      78
+    ],
+    "time-lagged": [
+      79
+    ],
+    "survey": [
+      80
+    ],
+    "765": [
+      82
+    ],
+    "employees": [
+      83
+    ],
+    "in": [
+      84,
+      198
+    ],
+    "China,": [
+      85
+    ],
+    "15-day": [
+      87
+    ],
+    "intervals": [
+      88
+    ],
+    "between": [
+      89
+    ],
+    "waves.": [
+      90
+    ],
+    "Prior": [
+      91
+    ],
+    "work-related": [
+      92
+    ],
+    "GenAI": [
+      93
+    ],
+    "an": [
+      96
+    ],
+    "eligibility": [
+      97,
+      100
+    ],
+    "criterion,": [
+      98
+    ],
+    "relied": [
+      101
+    ],
+    "unverified": [
+      103
+    ],
+    "self-selection.": [
+      104
+    ],
+    "Results": [
+      105
+    ],
+    "Generative": [
+      106,
+      162
+    ],
+    "positively": [
+      110,
+      122
+    ],
+    "both": [
+      113
+    ],
+    "insecurity,": [
+      118
+    ],
+    "which": [
+      119
+    ],
+    "were": [
+      120,
+      142
+    ],
+    "subsequently": [
+      121
+    ],
+    "anxiety.": [
+      127
+    ],
+    "The": [
+      128,
+      180
+    ],
+    "uncertainty–technology": [
+      129,
+      181
+    ],
+    "association": [
+      131,
+      137,
+      183
+    ],
+    "corresponding": [
+      134
+    ],
+    "conditional": [
+      135
+    ],
+    "indirect": [
+      136,
+      167
+    ],
+    "stronger": [
+      143,
+      185
+    ],
+    "higher": [
+      145,
+      187
+    ],
+    "levels": [
+      146,
+      188
+    ],
+    "knowledge.": [
+      150,
+      192
+    ],
+    "Moderation": [
+      151
+    ],
+    "pathway": [
+      156
+    ],
+    "statistically": [
+      159
+    ],
+    "significant.": [
+      160
+    ],
+    "Conclusion": [
+      161
+    ],
+    "showed": [
+      165
+    ],
+    "positive": [
+      166
+    ],
+    "associations": [
+      168
+    ],
+    "later": [
+      170
+    ],
+    "insecurity.": [
+      179
+    ],
+    "These": [
+      193
+    ],
+    "findings": [
+      194
+    ],
+    "concern": [
+      195
+    ],
+    "sample": [
+      200
+    ],
+    "should": [
+      202
+    ],
+    "be": [
+      204
+    ],
+    "interpreted": [
+      205
+    ],
+    "as": [
+      206
+    ],
+    "responses": [
+      207
+    ],
+    "documented": [
+      210
+    ],
+    "organizational": [
+      211
+    ],
+    "implementation.": [
+      212
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-11T1935Z",
+    "discovered_on": "2026-12-11",
+    "source": "openalex",
+    "facet": "F2",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22generative+AI%22+OR+%22generative+artificial+intelligence%22+OR+%22AI+assistant%22+OR+%22AI+adoption%22+OR+%22human-AI+collaboration%22+OR+%22AI+anxiety%22+OR+%22AI+awareness%22+OR+%22algorithmic+management%22+OR+%22generative+KI%22+OR+%22k%C3%BCnstliche+Intelligenz%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-12-04%2Cto_publication_date%3A2026-12-11%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "unclear",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "met"
+    },
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Consider inclusion",
+    "reason": "The study uses a three-wave survey of 765 employees in China who already use generative AI at work. It tests whether uncertainty brought on by generative AI predicts later AI use anxiety, through perceived technology complexity and insecurity, and whether self-assessed AI knowledge changes this. The facet (AI in knowledge work), the impact (anxiety, a strain outcome) and the digital lever (the AI tool and its complexity) fit the scope. The open point is the work_context criterion, which screening left unclear. The abstract names no occupations or sectors, so it does not confirm the white-collar or knowledge-work population the scope requires. The abstract also says the anxiety is technology-specific and was not clinically assessed, and that the sample was self-selected and unverified. The reviewer should check the sample's occupational make-up before approving."
+  },
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

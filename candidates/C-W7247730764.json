@@ -1,0 +1,604 @@
+{
+  "id": "C-W7247730764",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7247730764",
+  "title": "AI awareness and older workers’ workplace ostracism of younger colleagues: the roles of envy and AI usage",
+  "authors": [
+    "Jia Li",
+    "Xiangyu Gao",
+    "Boao Fu"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-08",
+  "type": "article",
+  "language": "en",
+  "doi": "10.1108/jhtt-01-2026-0054",
+  "url": "https://doi.org/10.1108/jhtt-01-2026-0054",
+  "found_on": "Journal of Hospitality and Tourism Technology",
+  "abstract_inverted_index": {
+    "Purpose": [
+      0
+    ],
+    "This": [
+      1,
+      140
+    ],
+    "study": [
+      2,
+      141
+    ],
+    "aims": [
+      3
+    ],
+    "to": [
+      4,
+      161,
+      181
+    ],
+    "examine": [
+      5
+    ],
+    "how": [
+      6,
+      27,
+      214
+    ],
+    "artificial": [
+      7
+    ],
+    "intelligence": [
+      8
+    ],
+    "(AI)": [
+      9
+    ],
+    "awareness": [
+      10,
+      31,
+      98,
+      157,
+      180
+    ],
+    "disrupts": [
+      11
+    ],
+    "intergenerational": [
+      12
+    ],
+    "dynamics": [
+      13
+    ],
+    "within": [
+      14
+    ],
+    "an": [
+      15
+    ],
+    "increasingly": [
+      16
+    ],
+    "age-diverse": [
+      17
+    ],
+    "hospitality": [
+      18,
+      76,
+      149
+    ],
+    "workforce.": [
+      19
+    ],
+    "From": [
+      20
+    ],
+    "a": [
+      21,
+      46,
+      56,
+      68,
+      172,
+      193
+    ],
+    "social": [
+      22
+    ],
+    "comparison": [
+      23
+    ],
+    "perspective,": [
+      24
+    ],
+    "it": [
+      25,
+      185
+    ],
+    "investigates": [
+      26
+    ],
+    "older": [
+      28,
+      50,
+      111,
+      128
+    ],
+    "workers’": [
+      29,
+      51,
+      129
+    ],
+    "AI": [
+      30,
+      53,
+      97,
+      132,
+      156,
+      179,
+      216
+    ],
+    "triggers": [
+      32
+    ],
+    "workplace": [
+      33,
+      182
+    ],
+    "ostracism": [
+      34,
+      118
+    ],
+    "toward": [
+      35,
+      104
+    ],
+    "their": [
+      36,
+      117
+    ],
+    "younger": [
+      37,
+      105,
+      121
+    ],
+    "colleagues": [
+      38,
+      106
+    ],
+    "and": [
+      39,
+      49,
+      88,
+      90
+    ],
+    "tests": [
+      40
+    ],
+    "the": [
+      41,
+      65,
+      108,
+      143,
+      148,
+      153,
+      187,
+      198,
+      205
+    ],
+    "roles": [
+      42
+    ],
+    "of": [
+      43,
+      110,
+      119,
+      131,
+      155,
+      201,
+      208
+    ],
+    "envy": [
+      44,
+      103
+    ],
+    "as": [
+      45,
+      55
+    ],
+    "mediating": [
+      47
+    ],
+    "mechanism": [
+      48,
+      175
+    ],
+    "actual": [
+      52
+    ],
+    "usage": [
+      54,
+      217
+    ],
+    "boundary": [
+      57
+    ],
+    "condition": [
+      58
+    ],
+    "in": [
+      59,
+      114,
+      147
+    ],
+    "this": [
+      60,
+      136,
+      211
+    ],
+    "context.": [
+      61
+    ],
+    "Design/methodology/approach": [
+      62
+    ],
+    "To": [
+      63
+    ],
+    "test": [
+      64
+    ],
+    "proposed": [
+      66
+    ],
+    "model,": [
+      67
+    ],
+    "three-wave,": [
+      69
+    ],
+    "time-lagged": [
+      70
+    ],
+    "survey": [
+      71
+    ],
+    "was": [
+      72,
+      99
+    ],
+    "conducted": [
+      73
+    ],
+    "among": [
+      74
+    ],
+    "216": [
+      75
+    ],
+    "employees": [
+      77
+    ],
+    "who": [
+      78
+    ],
+    "were": [
+      79,
+      94
+    ],
+    "recruited": [
+      80
+    ],
+    "via": [
+      81
+    ],
+    "Prolific.": [
+      82
+    ],
+    "Descriptive": [
+      83
+    ],
+    "analyses,": [
+      84
+    ],
+    "confirmatory": [
+      85
+    ],
+    "factor": [
+      86
+    ],
+    "analyses": [
+      87,
+      93
+    ],
+    "mediation": [
+      89,
+      92
+    ],
+    "moderated": [
+      91
+    ],
+    "performed.": [
+      95
+    ],
+    "Findings": [
+      96
+    ],
+    "positively": [
+      100
+    ],
+    "associated": [
+      101
+    ],
+    "with": [
+      102
+    ],
+    "on": [
+      107,
+      145
+    ],
+    "part": [
+      109
+    ],
+    "workers,": [
+      112
+    ],
+    "which": [
+      113
+    ],
+    "turn": [
+      115
+    ],
+    "predicted": [
+      116
+    ],
+    "those": [
+      120
+    ],
+    "colleagues.": [
+      122
+    ],
+    "The": [
+      123
+    ],
+    "authors": [
+      124
+    ],
+    "further": [
+      125
+    ],
+    "observed": [
+      126
+    ],
+    "that": [
+      127,
+      177
+    ],
+    "use": [
+      130
+    ],
+    "at": [
+      133
+    ],
+    "work": [
+      134
+    ],
+    "buffers": [
+      135
+    ],
+    "indirect": [
+      137
+    ],
+    "relationship.": [
+      138
+    ],
+    "Originality/value": [
+      139
+    ],
+    "extends": [
+      142
+    ],
+    "research": [
+      144,
+      212
+    ],
+    "technology": [
+      146
+    ],
+    "industry": [
+      150
+    ],
+    "by": [
+      151,
+      170
+    ],
+    "shifting": [
+      152
+    ],
+    "focus": [
+      154
+    ],
+    "from": [
+      158,
+      192,
+      204
+    ],
+    "individual": [
+      159
+    ],
+    "stress": [
+      160
+    ],
+    "interpersonal": [
+      162
+    ],
+    "dynamics.": [
+      163
+    ],
+    "It": [
+      164
+    ],
+    "progresses": [
+      165
+    ],
+    "beyond": [
+      166
+    ],
+    "generic": [
+      167
+    ],
+    "age": [
+      168,
+      228
+    ],
+    "stereotypes": [
+      169
+    ],
+    "identifying": [
+      171
+    ],
+    "theory-driven": [
+      173
+    ],
+    "emotional": [
+      174
+    ],
+    "(envy)": [
+      176
+    ],
+    "links": [
+      178
+    ],
+    "ostracism.": [
+      183
+    ],
+    "Furthermore,": [
+      184
+    ],
+    "addresses": [
+      186
+    ],
+    "automation": [
+      188,
+      202
+    ],
+    "vs": [
+      189
+    ],
+    "augmentation": [
+      190,
+      209
+    ],
+    "debate": [
+      191
+    ],
+    "relational": [
+      194
+    ],
+    "perspective.": [
+      195
+    ],
+    "By": [
+      196
+    ],
+    "disentangling": [
+      197
+    ],
+    "psychological": [
+      199
+    ],
+    "fear": [
+      200
+    ],
+    "(awareness)": [
+      203
+    ],
+    "behavioral": [
+      206
+    ],
+    "reality": [
+      207
+    ],
+    "(usage),": [
+      210
+    ],
+    "demonstrates": [
+      213
+    ],
+    "hands-on": [
+      215
+    ],
+    "can": [
+      218
+    ],
+    "mitigate": [
+      219
+    ],
+    "awareness-driven": [
+      220
+    ],
+    "exclusion,": [
+      221
+    ],
+    "thereby": [
+      222
+    ],
+    "offering": [
+      223
+    ],
+    "actionable": [
+      224
+    ],
+    "guidance": [
+      225
+    ],
+    "for": [
+      226
+    ],
+    "managing": [
+      227
+    ],
+    "diversity": [
+      229
+    ],
+    "during": [
+      230
+    ],
+    "AI-driven": [
+      231
+    ],
+    "service": [
+      232
+    ],
+    "transformation.": [
+      233
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-11T1935Z",
+    "discovered_on": "2026-12-11",
+    "source": "openalex",
+    "facet": "F2",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22generative+AI%22+OR+%22generative+artificial+intelligence%22+OR+%22AI+assistant%22+OR+%22AI+adoption%22+OR+%22human-AI+collaboration%22+OR+%22AI+anxiety%22+OR+%22AI+awareness%22+OR+%22algorithmic+management%22+OR+%22generative+KI%22+OR+%22k%C3%BCnstliche+Intelligenz%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-12-04%2Cto_publication_date%3A2026-12-11%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "unclear",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "met"
+    },
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Consider inclusion",
+    "reason": "The study uses a three-wave survey of 216 hospitality employees. It examines whether older workers' awareness of AI leads them to envy and then to ostracise younger colleagues, and whether their own AI use weakens that path. AI awareness is a named F2 term, and the outcomes (envy, ostracism) are psychological effects on employees, so the facet and impact criteria look met. The criterion that tips it is work_context, which screening left unclear. The sample is hospitality and service staff recruited through Prolific, and the scope limits the population to white-collar and knowledge work. The abstract does not say whether these employees do knowledge work. A smaller doubt is the digital lever. The cause is AI awareness, which is a perception, and AI usage appears only as a moderator. The reviewer should decide whether this counts as a digitally shapeable cause."
+  },
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

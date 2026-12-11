@@ -1,0 +1,2696 @@
+{
+  "id": "C-W7248773783",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7248773783",
+  "title": "How to Scope a Generative AI Project Before You Hire Anyone",
+  "authors": [
+    "Sanskar Thapa"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-08",
+  "type": "article",
+  "language": "en",
+  "doi": "10.5281/zenodo.24964335",
+  "url": "https://doi.org/10.5281/zenodo.24964335",
+  "found_on": "Zenodo (CERN European Organization for Nuclear Research)",
+  "abstract_inverted_index": {
+    "New": [
+      0
+    ],
+    "year,": [
+      1
+    ],
+    "new": [
+      2
+    ],
+    "budget,": [
+      3
+    ],
+    "and": [
+      4,
+      26,
+      73,
+      119,
+      168,
+      216,
+      281,
+      336,
+      432,
+      512,
+      532,
+      586,
+      625,
+      660,
+      685,
+      702,
+      742,
+      780,
+      814,
+      917,
+      925,
+      945,
+      958,
+      978,
+      988,
+      1028,
+      1044,
+      1117,
+      1140,
+      1199,
+      1216
+    ],
+    "somewhere": [
+      5
+    ],
+    "on": [
+      6,
+      357,
+      496,
+      834,
+      1111
+    ],
+    "the": [
+      7,
+      47,
+      74,
+      87,
+      108,
+      161,
+      174,
+      177,
+      196,
+      203,
+      233,
+      243,
+      333,
+      373,
+      376,
+      384,
+      415,
+      434,
+      439,
+      454,
+      463,
+      467,
+      470,
+      477,
+      481,
+      541,
+      554,
+      605,
+      693,
+      704,
+      720,
+      733,
+      745,
+      762,
+      766,
+      791,
+      866,
+      874,
+      907,
+      923,
+      980,
+      1006,
+      1009,
+      1041,
+      1045,
+      1055,
+      1112,
+      1114,
+      1118,
+      1125,
+      1138,
+      1174,
+      1210,
+      1225,
+      1253
+    ],
+    "list": [
+      8
+    ],
+    "is": [
+      9,
+      134,
+      441,
+      577,
+      642,
+      706,
+      722,
+      735,
+      816,
+      927,
+      1124,
+      1165
+    ],
+    "\"do": [
+      10
+    ],
+    "something": [
+      11
+    ],
+    "with": [
+      12,
+      49,
+      146,
+      905
+    ],
+    "generative": [
+      13,
+      97,
+      148,
+      157,
+      353,
+      566,
+      666,
+      1000,
+      1074,
+      1105,
+      1186,
+      1229
+    ],
+    "AI.\"": [
+      14
+    ],
+    "The": [
+      15,
+      68,
+      367,
+      575,
+      636,
+      853
+    ],
+    "next": [
+      16
+    ],
+    "step": [
+      17,
+      795
+    ],
+    "usually": [
+      18,
+      539,
+      788,
+      1092
+    ],
+    "feels": [
+      19
+    ],
+    "obvious:": [
+      20
+    ],
+    "talk": [
+      21
+    ],
+    "to": [
+      22,
+      154,
+      181,
+      251,
+      271,
+      298,
+      341,
+      469,
+      475,
+      524,
+      553,
+      658,
+      662,
+      698,
+      708,
+      850,
+      910,
+      932,
+      974,
+      986,
+      994,
+      1051,
+      1071,
+      1088,
+      1128,
+      1135,
+      1157,
+      1213,
+      1248
+    ],
+    "a": [
+      23,
+      41,
+      55,
+      59,
+      62,
+      64,
+      129,
+      147,
+      156,
+      185,
+      264,
+      305,
+      310,
+      325,
+      328,
+      388,
+      390,
+      549,
+      596,
+      643,
+      736,
+      756,
+      785,
+      817,
+      824,
+      845,
+      929,
+      948,
+      999,
+      1029,
+      1073,
+      1078,
+      1082,
+      1104,
+      1185,
+      1192,
+      1207,
+      1240,
+      1244
+    ],
+    "few": [
+      24,
+      1083
+    ],
+    "vendors": [
+      25,
+      488,
+      1134
+    ],
+    "see": [
+      27,
+      412,
+      920
+    ],
+    "what": [
+      28,
+      86,
+      205,
+      221,
+      487,
+      587,
+      604,
+      800,
+      859,
+      1159
+    ],
+    "they": [
+      29,
+      38
+    ],
+    "suggest.": [
+      30
+    ],
+    "That's": [
+      31,
+      456
+    ],
+    "where": [
+      32,
+      433,
+      595,
+      744
+    ],
+    "many": [
+      33,
+      676
+    ],
+    "projects": [
+      34,
+      99,
+      355,
+      1095,
+      1231
+    ],
+    "go": [
+      35
+    ],
+    "wrong": [
+      36,
+      223,
+      402,
+      571
+    ],
+    "before": [
+      37,
+      128,
+      600,
+      1149
+    ],
+    "start.": [
+      39
+    ],
+    "Without": [
+      40,
+      327
+    ],
+    "clear": [
+      42,
+      797,
+      1019,
+      1122
+    ],
+    "scope,": [
+      43
+    ],
+    "every": [
+      44,
+      277,
+      665,
+      911
+    ],
+    "vendor": [
+      45,
+      550,
+      1038
+    ],
+    "fills": [
+      46
+    ],
+    "gaps": [
+      48
+    ],
+    "their": [
+      50,
+      962
+    ],
+    "own": [
+      51,
+      359,
+      510,
+      700
+    ],
+    "assumptions.": [
+      52
+    ],
+    "One": [
+      53,
+      835
+    ],
+    "quotes": [
+      54,
+      69
+    ],
+    "simple": [
+      56
+    ],
+    "chatbot,": [
+      57
+    ],
+    "another": [
+      58
+    ],
+    "custom": [
+      60,
+      671
+    ],
+    "model,": [
+      61
+    ],
+    "third": [
+      63
+    ],
+    "six-month": [
+      65
+    ],
+    "platform": [
+      66
+    ],
+    "build.": [
+      67
+    ],
+    "can't": [
+      70,
+      241,
+      331,
+      338,
+      713
+    ],
+    "be": [
+      71,
+      101,
+      272,
+      450,
+      1049,
+      1054
+    ],
+    "compared,": [
+      72
+    ],
+    "project": [
+      75,
+      159,
+      334,
+      826,
+      1002,
+      1010,
+      1175,
+      1212
+    ],
+    "ends": [
+      76
+    ],
+    "up": [
+      77,
+      274,
+      593
+    ],
+    "shaped": [
+      78
+    ],
+    "by": [
+      79,
+      85,
+      107
+    ],
+    "whoever": [
+      80
+    ],
+    "pitched": [
+      81
+    ],
+    "best": [
+      82
+    ],
+    "rather": [
+      83,
+      1176,
+      1242
+    ],
+    "than": [
+      84,
+      823,
+      1036,
+      1177,
+      1243
+    ],
+    "business": [
+      88,
+      117,
+      710,
+      1234
+    ],
+    "needs.": [
+      89
+    ],
+    "Gartner": [
+      90,
+      1260
+    ],
+    "predicted": [
+      91
+    ],
+    "that": [
+      92,
+      163,
+      370,
+      544,
+      580,
+      769,
+      811,
+      827,
+      1011,
+      1237
+    ],
+    "at": [
+      93
+    ],
+    "least": [
+      94
+    ],
+    "30%": [
+      95,
+      1262
+    ],
+    "of": [
+      96,
+      105,
+      110,
+      123,
+      132,
+      192,
+      301,
+      312,
+      369,
+      422,
+      445,
+      453,
+      724,
+      783,
+      961,
+      1008,
+      1062,
+      1173,
+      1263,
+      1272,
+      1276
+    ],
+    "AI": [
+      98,
+      149,
+      158,
+      209,
+      261,
+      354,
+      526,
+      567,
+      638,
+      667,
+      694,
+      721,
+      746,
+      1001,
+      1075,
+      1106,
+      1187,
+      1197,
+      1230,
+      1254,
+      1265,
+      1280
+    ],
+    "would": [
+      100,
+      942
+    ],
+    "abandoned": [
+      102
+    ],
+    "after": [
+      103,
+      979,
+      990,
+      1015
+    ],
+    "proof": [
+      104
+    ],
+    "concept": [
+      106
+    ],
+    "end": [
+      109
+    ],
+    "2025,": [
+      111
+    ],
+    "citing": [
+      112
+    ],
+    "poor": [
+      113
+    ],
+    "data": [
+      114,
+      371,
+      385,
+      429,
+      440,
+      513,
+      620,
+      703,
+      976,
+      1027,
+      1115,
+      1148,
+      1163
+    ],
+    "quality,": [
+      115,
+      879
+    ],
+    "unclear": [
+      116
+    ],
+    "value": [
+      118
+    ],
+    "rising": [
+      120
+    ],
+    "costs.": [
+      121,
+      1143
+    ],
+    "Most": [
+      122,
+      352
+    ],
+    "those": [
+      124
+    ],
+    "problems": [
+      125
+    ],
+    "are": [
+      126,
+      165,
+      623,
+      1091
+    ],
+    "visible": [
+      127
+    ],
+    "single": [
+      130,
+      1079
+    ],
+    "line": [
+      131
+    ],
+    "code": [
+      133
+    ],
+    "written,": [
+      135
+    ],
+    "if": [
+      136
+    ],
+    "you": [
+      137,
+      141,
+      240,
+      330,
+      337,
+      485,
+      838,
+      943,
+      953,
+      966,
+      1155,
+      1160,
+      1195
+    ],
+    "scope": [
+      138,
+      155,
+      252,
+      761,
+      891,
+      1072
+    ],
+    "properly.": [
+      139
+    ],
+    "Whether": [
+      140
+    ],
+    "build": [
+      142,
+      743,
+      1184,
+      1219
+    ],
+    "in-house": [
+      143,
+      1189,
+      1201
+    ],
+    "or": [
+      144,
+      237,
+      287,
+      427,
+      443,
+      520,
+      572,
+      617,
+      633,
+      717,
+      751,
+      807,
+      1190
+    ],
+    "work": [
+      145,
+      207,
+      689,
+      904,
+      1116
+    ],
+    "development": [
+      150
+    ],
+    "company,": [
+      151
+    ],
+    "here's": [
+      152
+    ],
+    "how": [
+      153,
+      217,
+      431,
+      578,
+      621,
+      959
+    ],
+    "so": [
+      160,
+      268,
+      1132
+    ],
+    "conversations": [
+      162
+    ],
+    "follow": [
+      164
+    ],
+    "faster,": [
+      166
+    ],
+    "cheaper": [
+      167
+    ],
+    "more": [
+      169,
+      1034
+    ],
+    "honest.": [
+      170
+    ],
+    "1.": [
+      171
+    ],
+    "Start": [
+      172
+    ],
+    "With": [
+      173
+    ],
+    "Problem,": [
+      175
+    ],
+    "Not": [
+      176,
+      664,
+      1151
+    ],
+    "Model": [
+      178
+    ],
+    "\"We": [
+      179
+    ],
+    "want": [
+      180
+    ],
+    "use": [
+      182,
+      232,
+      584,
+      778,
+      865,
+      1080
+    ],
+    "GPT\"": [
+      183
+    ],
+    "isn't": [
+      184,
+      249,
+      1003
+    ],
+    "project.": [
+      186,
+      378,
+      455
+    ],
+    "\"Our": [
+      187
+    ],
+    "support": [
+      188,
+      364
+    ],
+    "team": [
+      189
+    ],
+    "spends": [
+      190
+    ],
+    "40%": [
+      191
+    ],
+    "its": [
+      193
+    ],
+    "time": [
+      194,
+      294,
+      315
+    ],
+    "answering": [
+      195
+    ],
+    "same": [
+      197,
+      908
+    ],
+    "50": [
+      198
+    ],
+    "questions\"": [
+      199
+    ],
+    "is.": [
+      200
+    ],
+    "Write": [
+      201
+    ],
+    "down:": [
+      202
+    ],
+    "task:": [
+      204
+    ],
+    "specific": [
+      206,
+      707
+    ],
+    "should": [
+      208
+    ],
+    "help": [
+      210
+    ],
+    "with?": [
+      211
+    ],
+    "who": [
+      212,
+      230,
+      855,
+      921,
+      926,
+      1057
+    ],
+    "does": [
+      213,
+      383,
+      856,
+      983,
+      1068,
+      1103
+    ],
+    "it": [
+      214,
+      219,
+      248,
+      396,
+      423,
+      448,
+      590,
+      601,
+      857,
+      860,
+      902,
+      984,
+      1016,
+      1069,
+      1168,
+      1179
+    ],
+    "today,": [
+      215
+    ],
+    "long": [
+      218,
+      459,
+      1067
+    ],
+    "takes": [
+      220
+    ],
+    "goes": [
+      222
+    ],
+    "now:": [
+      224
+    ],
+    "delays,": [
+      225
+    ],
+    "errors,": [
+      226
+    ],
+    "cost,": [
+      227
+    ],
+    "missed": [
+      228
+    ],
+    "opportunities": [
+      229
+    ],
+    "will": [
+      231,
+      538,
+      864,
+      952,
+      965,
+      1032,
+      1048
+    ],
+    "result:": [
+      234
+    ],
+    "customers,": [
+      235
+    ],
+    "staff": [
+      236
+    ],
+    "both": [
+      238,
+      1137
+    ],
+    "If": [
+      239,
+      408,
+      438,
+      548,
+      1162,
+      1194
+    ],
+    "describe": [
+      242
+    ],
+    "problem": [
+      244,
+      924,
+      1246
+    ],
+    "without": [
+      245,
+      304
+    ],
+    "mentioning": [
+      246
+    ],
+    "AI,": [
+      247
+    ],
+    "ready": [
+      250
+    ],
+    "yet.": [
+      253
+    ],
+    "2.": [
+      254
+    ],
+    "Define": [
+      255
+    ],
+    "What": [
+      256,
+      657,
+      661,
+      849,
+      951,
+      972,
+      982
+    ],
+    "\"Good\"": [
+      257
+    ],
+    "Looks": [
+      258
+    ],
+    "Like": [
+      259
+    ],
+    "Generative": [
+      260,
+      1264
+    ],
+    "rarely": [
+      262
+    ],
+    "gives": [
+      263
+    ],
+    "clean": [
+      265,
+      1147
+    ],
+    "right-or-wrong": [
+      266
+    ],
+    "answer,": [
+      267
+    ],
+    "success": [
+      269,
+      792
+    ],
+    "has": [
+      270
+    ],
+    "defined": [
+      273
+    ],
+    "front.": [
+      275
+    ],
+    "Otherwise,": [
+      276
+    ],
+    "demo": [
+      278
+    ],
+    "looks": [
+      279
+    ],
+    "impressive,": [
+      280
+    ],
+    "nothing": [
+      282
+    ],
+    "gets": [
+      283
+    ],
+    "measured.": [
+      284
+    ],
+    "Set": [
+      285
+    ],
+    "two": [
+      286
+    ],
+    "three": [
+      288,
+      1089
+    ],
+    "measurable": [
+      289,
+      871,
+      1021,
+      1245
+    ],
+    "targets,": [
+      290,
+      1022
+    ],
+    "such": [
+      291,
+      610,
+      630
+    ],
+    "as:": [
+      292
+    ],
+    "response": [
+      293
+    ],
+    "cut": [
+      295
+    ],
+    "from": [
+      296,
+      508,
+      794,
+      955,
+      1239
+    ],
+    "hours": [
+      297
+    ],
+    "minutes": [
+      299
+    ],
+    "share": [
+      300,
+      618
+    ],
+    "queries": [
+      302
+    ],
+    "resolved": [
+      303
+    ],
+    "human": [
+      306,
+      597
+    ],
+    "accuracy": [
+      307,
+      968
+    ],
+    "checked": [
+      308
+    ],
+    "against": [
+      309,
+      969
+    ],
+    "sample": [
+      311
+    ],
+    "real": [
+      313
+    ],
+    "cases": [
+      314
+    ],
+    "saved": [
+      316
+    ],
+    "per": [
+      317,
+      319
+    ],
+    "employee": [
+      318
+    ],
+    "week": [
+      320
+    ],
+    "Record": [
+      321
+    ],
+    "today's": [
+      322
+    ],
+    "numbers": [
+      323
+    ],
+    "as": [
+      324,
+      458,
+      460,
+      611,
+      631,
+      1169
+    ],
+    "baseline.": [
+      326
+    ],
+    "baseline,": [
+      329
+    ],
+    "prove": [
+      332,
+      771
+    ],
+    "worked,": [
+      335
+    ],
+    "decide": [
+      339
+    ],
+    "whether": [
+      340,
+      1013
+    ],
+    "scale": [
+      342
+    ],
+    "it.": [
+      343,
+      1064
+    ],
+    "3.": [
+      344
+    ],
+    "Check": [
+      345
+    ],
+    "Your": [
+      346,
+      938
+    ],
+    "Data": [
+      347,
+      877
+    ],
+    "Before": [
+      348,
+      837
+    ],
+    "Anyone": [
+      349
+    ],
+    "Else": [
+      350
+    ],
+    "Does": [
+      351
+    ],
+    "depend": [
+      356
+    ],
+    "your": [
+      358,
+      509,
+      546,
+      583,
+      699,
+      709,
+      715,
+      725,
+      748,
+      752,
+      842,
+      1026,
+      1059
+    ],
+    "information:": [
+      360
+    ],
+    "documents,": [
+      361
+    ],
+    "product": [
+      362
+    ],
+    "data,": [
+      363,
+      414,
+      1153
+    ],
+    "tickets,": [
+      365
+    ],
+    "policies.": [
+      366
+    ],
+    "quality": [
+      368
+    ],
+    "sets": [
+      372
+    ],
+    "ceiling": [
+      374
+    ],
+    "for": [
+      375,
+      492,
+      562,
+      582,
+      647,
+      652,
+      670,
+      739,
+      1209
+    ],
+    "whole": [
+      377,
+      763
+    ],
+    "Answer": [
+      379
+    ],
+    "these": [
+      380
+    ],
+    "honestly:": [
+      381
+    ],
+    "Where": [
+      382
+    ],
+    "live?": [
+      386
+    ],
+    "Drives,": [
+      387
+    ],
+    "CRM,": [
+      389
+    ],
+    "helpdesk,": [
+      391
+    ],
+    "PDFs,": [
+      392
+    ],
+    "people's": [
+      393
+    ],
+    "heads?": [
+      394
+    ],
+    "Is": [
+      395,
+      420
+    ],
+    "current?": [
+      397
+    ],
+    "Outdated": [
+      398
+    ],
+    "policies": [
+      399
+    ],
+    "produce": [
+      400,
+      570
+    ],
+    "confidently": [
+      401
+    ],
+    "answers.": [
+      403
+    ],
+    "Who": [
+      404,
+      863
+    ],
+    "can": [
+      405,
+      436,
+      569,
+      770,
+      1202
+    ],
+    "access": [
+      406,
+      697,
+      880
+    ],
+    "what?": [
+      407
+    ],
+    "some": [
+      409
+    ],
+    "users": [
+      410,
+      784
+    ],
+    "shouldn't": [
+      411
+    ],
+    "certain": [
+      413
+    ],
+    "system": [
+      416,
+      435,
+      568,
+      606
+    ],
+    "must": [
+      417,
+      607,
+      903
+    ],
+    "respect": [
+      418
+    ],
+    "that.": [
+      419
+    ],
+    "any": [
+      421,
+      1037
+    ],
+    "sensitive?": [
+      424
+    ],
+    "Personal,": [
+      425
+    ],
+    "financial": [
+      426
+    ],
+    "health": [
+      428
+    ],
+    "changes": [
+      430
+    ],
+    "run.": [
+      437
+    ],
+    "scattered": [
+      442
+    ],
+    "out": [
+      444
+    ],
+    "date,": [
+      446
+    ],
+    "cleaning": [
+      447
+    ],
+    "may": [
+      449
+    ],
+    "phase": [
+      451,
+      1172
+    ],
+    "one": [
+      452,
+      777,
+      781,
+      1056,
+      1087
+    ],
+    "fine,": [
+      457
+    ],
+    "it's": [
+      461
+    ],
+    "in": [
+      462
+    ],
+    "plan.": [
+      464
+    ],
+    "4.": [
+      465
+    ],
+    "Match": [
+      466
+    ],
+    "Approach": [
+      468,
+      490
+    ],
+    "Problem": [
+      471,
+      852
+    ],
+    "You": [
+      472
+    ],
+    "don't": [
+      473
+    ],
+    "need": [
+      474,
+      668,
+      954,
+      1146,
+      1156
+    ],
+    "choose": [
+      476
+    ],
+    "technology,": [
+      478
+    ],
+    "but": [
+      479,
+      1154
+    ],
+    "knowing": [
+      480
+    ],
+    "main": [
+      482
+    ],
+    "options": [
+      483
+    ],
+    "helps": [
+      484
+    ],
+    "judge": [
+      486
+    ],
+    "propose:": [
+      489
+    ],
+    "Good": [
+      491
+    ],
+    "Effort": [
+      493
+    ],
+    "Better": [
+      494
+    ],
+    "prompting": [
+      495
+    ],
+    "an": [
+      497,
+      729,
+      1170
+    ],
+    "existing": [
+      498
+    ],
+    "model": [
+      499
+    ],
+    "Simple": [
+      500
+    ],
+    "drafting,": [
+      501
+    ],
+    "summarizing,": [
+      502
+    ],
+    "classifying": [
+      503
+    ],
+    "Low": [
+      504
+    ],
+    "Retrieval": [
+      505
+    ],
+    "(RAG)": [
+      506
+    ],
+    "Answering": [
+      507
+    ],
+    "documents": [
+      511
+    ],
+    "Medium": [
+      514,
+      523
+    ],
+    "Fine-tuning": [
+      515
+    ],
+    "A": [
+      516,
+      535,
+      773,
+      809,
+      1018,
+      1121
+    ],
+    "consistent": [
+      517
+    ],
+    "tone,": [
+      518
+    ],
+    "format": [
+      519
+    ],
+    "specialized": [
+      521
+    ],
+    "language": [
+      522
+    ],
+    "high": [
+      525
+    ],
+    "agents": [
+      527
+    ],
+    "Multi-step": [
+      528
+    ],
+    "tasks": [
+      529,
+      678
+    ],
+    "across": [
+      530,
+      1096
+    ],
+    "tools": [
+      531,
+      674,
+      712
+    ],
+    "systems": [
+      533,
+      701,
+      901
+    ],
+    "High": [
+      534
+    ],
+    "good": [
+      536,
+      774,
+      818
+    ],
+    "partner": [
+      537,
+      1047,
+      1208
+    ],
+    "suggest": [
+      540
+    ],
+    "simplest": [
+      542
+    ],
+    "approach": [
+      543,
+      941
+    ],
+    "meets": [
+      545
+    ],
+    "targets.": [
+      547
+    ],
+    "jumps": [
+      551
+    ],
+    "straight": [
+      552
+    ],
+    "most": [
+      555,
+      1226
+    ],
+    "complex": [
+      556
+    ],
+    "option,": [
+      557
+    ],
+    "ask": [
+      558,
+      1133
+    ],
+    "why.": [
+      559
+    ],
+    "5.": [
+      560
+    ],
+    "Plan": [
+      561
+    ],
+    "Risks": [
+      563,
+      883
+    ],
+    "Early": [
+      564
+    ],
+    "Every": [
+      565
+    ],
+    "inappropriate": [
+      573
+    ],
+    "output.": [
+      574
+    ],
+    "question": [
+      576
+    ],
+    "much": [
+      579,
+      960,
+      1102
+    ],
+    "matters": [
+      581
+    ],
+    "case,": [
+      585,
+      893,
+      1081
+    ],
+    "happens": [
+      588,
+      973
+    ],
+    "when": [
+      589,
+      1252
+    ],
+    "occurs.": [
+      591
+    ],
+    "Decide": [
+      592,
+      656
+    ],
+    "front:": [
+      594
+    ],
+    "reviews": [
+      598
+    ],
+    "output": [
+      599,
+      867
+    ],
+    "reaches": [
+      602
+    ],
+    "customers": [
+      603
+    ],
+    "never": [
+      608
+    ],
+    "do,": [
+      609
+    ],
+    "give": [
+      612
+    ],
+    "legal": [
+      613
+    ],
+    "advice,": [
+      614
+    ],
+    "quote": [
+      615
+    ],
+    "prices": [
+      616
+    ],
+    "personal": [
+      619
+    ],
+    "errors": [
+      622
+    ],
+    "reported": [
+      624
+    ],
+    "fixed": [
+      626,
+      786
+    ],
+    "which": [
+      627
+    ],
+    "regulations": [
+      628,
+      889
+    ],
+    "apply,": [
+      629
+    ],
+    "GDPR": [
+      632
+    ],
+    "industry-specific": [
+      634
+    ],
+    "rules": [
+      635
+    ],
+    "NIST": [
+      637
+    ],
+    "Risk": [
+      639,
+      1281
+    ],
+    "Management": [
+      640,
+      1282
+    ],
+    "Framework": [
+      641
+    ],
+    "useful": [
+      644
+    ],
+    "free": [
+      645
+    ],
+    "reference": [
+      646
+    ],
+    "structuring": [
+      648
+    ],
+    "this": [
+      649
+    ],
+    "conversation,": [
+      650
+    ],
+    "even": [
+      651,
+      1251
+    ],
+    "smaller": [
+      653
+    ],
+    "teams.": [
+      654
+    ],
+    "6.": [
+      655
+    ],
+    "Buy": [
+      659
+    ],
+    "Build": [
+      663
+    ],
+    "calls": [
+      669
+    ],
+    "development.": [
+      672
+    ],
+    "Off-the-shelf": [
+      673
+    ],
+    "handle": [
+      675
+    ],
+    "common": [
+      677,
+      1227
+    ],
+    "well,": [
+      679
+    ],
+    "like": [
+      680
+    ],
+    "writing": [
+      681
+    ],
+    "assistants,": [
+      682
+    ],
+    "meeting": [
+      683
+    ],
+    "notes": [
+      684
+    ],
+    "basic": [
+      686
+    ],
+    "chatbots.": [
+      687
+    ],
+    "Custom": [
+      688
+    ],
+    "makes": [
+      690
+    ],
+    "sense": [
+      691
+    ],
+    "when:": [
+      692
+    ],
+    "needs": [
+      695,
+      719
+    ],
+    "deep": [
+      696
+    ],
+    "workflow": [
+      705
+    ],
+    "off-the-shelf": [
+      711
+    ],
+    "meet": [
+      714
+    ],
+    "security": [
+      716
+    ],
+    "compliance": [
+      718
+    ],
+    "part": [
+      723,
+      1007
+    ],
+    "product,": [
+      726
+    ],
+    "not": [
+      727,
+      947,
+      992
+    ],
+    "just": [
+      728,
+      993
+    ],
+    "internal": [
+      730,
+      1220
+    ],
+    "tool": [
+      731
+    ],
+    "Often": [
+      732
+    ],
+    "answer": [
+      734
+    ],
+    "mix:": [
+      737
+    ],
+    "buy": [
+      738
+    ],
+    "general": [
+      740
+    ],
+    "productivity,": [
+      741
+    ],
+    "touches": [
+      747
+    ],
+    "core": [
+      749
+    ],
+    "process": [
+      750
+    ],
+    "customers.": [
+      753
+    ],
+    "7.": [
+      754
+    ],
+    "Scope": [
+      755,
+      765
+    ],
+    "Small": [
+      757
+    ],
+    "Pilot": [
+      758,
+      890
+    ],
+    "First": [
+      759
+    ],
+    "Don't": [
+      760
+    ],
+    "vision.": [
+      764
+    ],
+    "smallest": [
+      767
+    ],
+    "version": [
+      768
+    ],
+    "value.": [
+      772,
+      1235
+    ],
+    "pilot": [
+      775,
+      810,
+      1031,
+      1107,
+      1139
+    ],
+    "has:": [
+      776
+    ],
+    "case": [
+      779
+    ],
+    "group": [
+      782
+    ],
+    "timeline,": [
+      787,
+      894
+    ],
+    "6–12": [
+      789
+    ],
+    "weeks": [
+      790,
+      1090
+    ],
+    "targets": [
+      793,
+      869
+    ],
+    "2": [
+      796
+    ],
+    "exit": [
+      798,
+      895
+    ],
+    "criteria:": [
+      799
+    ],
+    "result": [
+      801
+    ],
+    "means": [
+      802
+    ],
+    "\"scale": [
+      803
+    ],
+    "it,\"": [
+      804
+    ],
+    "\"change": [
+      805
+    ],
+    "it\"": [
+      806
+    ],
+    "\"stop\"": [
+      808
+    ],
+    "fails": [
+      812,
+      828
+    ],
+    "quickly": [
+      813,
+      919
+    ],
+    "cheaply": [
+      815
+    ],
+    "outcome.": [
+      819
+    ],
+    "It's": [
+      820,
+      1005
+    ],
+    "far": [
+      821
+    ],
+    "better": [
+      822
+    ],
+    "large": [
+      825
+    ],
+    "slowly.": [
+      829
+    ],
+    "8.": [
+      830
+    ],
+    "Put": [
+      831
+    ],
+    "It": [
+      832,
+      1109
+    ],
+    "All": [
+      833
+    ],
+    "Page": [
+      836
+    ],
+    "contact": [
+      839
+    ],
+    "anyone,": [
+      840
+    ],
+    "turn": [
+      841
+    ],
+    "answers": [
+      843,
+      1024
+    ],
+    "into": [
+      844
+    ],
+    "one-page": [
+      846
+    ],
+    "brief:": [
+      847
+    ],
+    "Section": [
+      848
+    ],
+    "include": [
+      851,
+      1167
+    ],
+    "task,": [
+      854
+    ],
+    "now,": [
+      858
+    ],
+    "costs": [
+      861
+    ],
+    "Users": [
+      862
+    ],
+    "Success": [
+      868
+    ],
+    "2–3": [
+      870
+    ],
+    "goals": [
+      872
+    ],
+    "plus": [
+      873
+    ],
+    "current": [
+      875
+    ],
+    "baseline": [
+      876
+    ],
+    "Sources,": [
+      878
+    ],
+    "rules,": [
+      881
+    ],
+    "sensitivity": [
+      882
+    ],
+    "Human": [
+      884
+    ],
+    "review": [
+      885
+    ],
+    "points,": [
+      886
+    ],
+    "red": [
+      887
+    ],
+    "lines,": [
+      888
+    ],
+    "Use": [
+      892
+    ],
+    "criteria": [
+      896
+    ],
+    "Constraints": [
+      897
+    ],
+    "Budget": [
+      898
+    ],
+    "range,": [
+      899
+    ],
+    "deadlines,": [
+      900
+    ],
+    "Send": [
+      906
+    ],
+    "brief": [
+      909,
+      1060,
+      1123
+    ],
+    "vendor.": [
+      912
+    ],
+    "Their": [
+      913
+    ],
+    "proposals": [
+      914
+    ],
+    "become": [
+      915
+    ],
+    "comparable,": [
+      916
+    ],
+    "you'll": [
+      918
+    ],
+    "understood": [
+      922
+    ],
+    "selling": [
+      928
+    ],
+    "product.": [
+      930
+    ],
+    "Questions": [
+      931
+    ],
+    "Ask": [
+      933
+    ],
+    "Vendors": [
+      934
+    ],
+    "After": [
+      935,
+      1270
+    ],
+    "They": [
+      936
+    ],
+    "See": [
+      937
+    ],
+    "Brief": [
+      939
+    ],
+    "Which": [
+      940
+    ],
+    "use,": [
+      944
+    ],
+    "why": [
+      946
+    ],
+    "simpler": [
+      949
+    ],
+    "one?": [
+      950
+    ],
+    "our": [
+      956,
+      970,
+      975
+    ],
+    "team,": [
+      957
+    ],
+    "time?": [
+      963
+    ],
+    "How": [
+      964,
+      1066,
+      1101
+    ],
+    "measure": [
+      967
+    ],
+    "targets?": [
+      971
+    ],
+    "during": [
+      977
+    ],
+    "project?": [
+      981,
+      1076
+    ],
+    "cost": [
+      985
+    ],
+    "run": [
+      987
+    ],
+    "maintain": [
+      989
+    ],
+    "launch,": [
+      991
+    ],
+    "build?": [
+      995
+    ],
+    "Final": [
+      996
+    ],
+    "Thoughts": [
+      997
+    ],
+    "Scoping": [
+      998
+    ],
+    "paperwork.": [
+      1004
+    ],
+    "decides": [
+      1012
+    ],
+    "everything": [
+      1014
+    ],
+    "works.": [
+      1017
+    ],
+    "problem,": [
+      1020
+    ],
+    "honest": [
+      1023
+    ],
+    "about": [
+      1025
+    ],
+    "small": [
+      1030
+    ],
+    "save": [
+      1033
+    ],
+    "money": [
+      1035
+    ],
+    "discount.": [
+      1039
+    ],
+    "Do": [
+      1040,
+      1144
+    ],
+    "thinking": [
+      1042
+    ],
+    "first,": [
+      1043
+    ],
+    "right": [
+      1046
+    ],
+    "easy": [
+      1050
+    ],
+    "recognize:": [
+      1052
+    ],
+    "they'll": [
+      1053
+    ],
+    "improves": [
+      1058
+    ],
+    "instead": [
+      1061
+    ],
+    "ignoring": [
+      1063
+    ],
+    "FAQs": [
+      1065
+    ],
+    "take": [
+      1070,
+      1099
+    ],
+    "For": [
+      1077
+    ],
+    "focused": [
+      1084
+    ],
+    "workshops": [
+      1085
+    ],
+    "over": [
+      1086,
+      1222
+    ],
+    "enough.": [
+      1093
+    ],
+    "Complex": [
+      1094
+    ],
+    "several": [
+      1097
+    ],
+    "departments": [
+      1098
+    ],
+    "longer.": [
+      1100
+    ],
+    "cost?": [
+      1108
+    ],
+    "depends": [
+      1110
+    ],
+    "approach,": [
+      1113
+    ],
+    "integrations": [
+      1119
+    ],
+    "involved.": [
+      1120
+    ],
+    "fastest": [
+      1126
+    ],
+    "way": [
+      1127
+    ],
+    "get": [
+      1129
+    ],
+    "accurate": [
+      1130
+    ],
+    "quotes,": [
+      1131
+    ],
+    "price": [
+      1136
+    ],
+    "ongoing": [
+      1141
+    ],
+    "running": [
+      1142
+    ],
+    "I": [
+      1145,
+      1183
+    ],
+    "starting?": [
+      1150
+    ],
+    "perfect": [
+      1152
+    ],
+    "know": [
+      1158
+    ],
+    "have.": [
+      1161
+    ],
+    "cleanup": [
+      1164
+    ],
+    "needed,": [
+      1166
+    ],
+    "early": [
+      1171
+    ],
+    "discovering": [
+      1178
+    ],
+    "halfway": [
+      1180
+    ],
+    "through.": [
+      1181
+    ],
+    "Should": [
+      1182
+    ],
+    "solution": [
+      1188
+    ],
+    "hire": [
+      1191,
+      1206
+    ],
+    "partner?": [
+      1193
+    ],
+    "have": [
+      1196
+    ],
+    "engineers": [
+      1198
+    ],
+    "time,": [
+      1200
+    ],
+    "work.": [
+      1203
+    ],
+    "Many": [
+      1204
+    ],
+    "businesses": [
+      1205
+    ],
+    "first": [
+      1211
+    ],
+    "move": [
+      1214
+    ],
+    "faster": [
+      1215
+    ],
+    "learn,": [
+      1217
+    ],
+    "then": [
+      1218
+    ],
+    "skills": [
+      1221
+    ],
+    "time.": [
+      1223
+    ],
+    "What's": [
+      1224
+    ],
+    "reason": [
+      1228
+    ],
+    "fail?": [
+      1232
+    ],
+    "Unclear": [
+      1233
+    ],
+    "Projects": [
+      1236,
+      1266
+    ],
+    "start": [
+      1238
+    ],
+    "technology": [
+      1241
+    ],
+    "struggle": [
+      1247
+    ],
+    "show": [
+      1249
+    ],
+    "results,": [
+      1250
+    ],
+    "itself": [
+      1255
+    ],
+    "works": [
+      1256
+    ],
+    "well.": [
+      1257
+    ],
+    "Sources": [
+      1258
+    ],
+    "Gartner,": [
+      1259
+    ],
+    "Predicts": [
+      1261
+    ],
+    "Will": [
+      1267
+    ],
+    "Be": [
+      1268
+    ],
+    "Abandoned": [
+      1269
+    ],
+    "Proof": [
+      1271
+    ],
+    "Concept": [
+      1273
+    ],
+    "By": [
+      1274
+    ],
+    "End": [
+      1275
+    ],
+    "2025:": [
+      1277
+    ],
+    "https://www.gartner.com/en/newsroom/press-releases/2024-07-29-gartner-predicts-30-percent-of-generative-ai-projects-will-be-abandoned-after-proof-of-concept-by-end-of-2025.": [
+      1278
+    ],
+    "NIST,": [
+      1279
+    ],
+    "Framework:": [
+      1283
+    ],
+    "https://www.nist.gov/itl/ai-risk-management-framework": [
+      1284
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-11T1935Z",
+    "discovered_on": "2026-12-11",
+    "source": "openalex",
+    "facet": "F2",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22generative+AI%22+OR+%22generative+artificial+intelligence%22+OR+%22AI+assistant%22+OR+%22AI+adoption%22+OR+%22human-AI+collaboration%22+OR+%22AI+anxiety%22+OR+%22AI+awareness%22+OR+%22algorithmic+management%22+OR+%22generative+KI%22+OR+%22k%C3%BCnstliche+Intelligenz%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-12-04%2Cto_publication_date%3A2026-12-11%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "not_met",
+      "facet": "met",
+      "impact": "not_met",
+      "digital_lever": "not_met"
+    },
+    "exclusion_signals": [],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

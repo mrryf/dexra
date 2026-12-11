@@ -1,0 +1,583 @@
+{
+  "id": "C-W7248763631",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7248763631",
+  "title": "Participant-reported outcomes from a multinational generative AI professional development programme in healthcare: a cross-sectional mixed-methods evaluation",
+  "authors": [
+    "Vaikunthan Rajaratnam",
+    "Usama Farghaly Omar",
+    "Ee Xion Tan",
+    "Chaoyan Dong"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-08",
+  "type": "preprint",
+  "language": "en",
+  "doi": "10.21203/rs.3.rs-11313278/v1",
+  "url": "https://doi.org/10.21203/rs.3.rs-11313278/v1",
+  "found_on": "Research Square",
+  "abstract_inverted_index": {
+    "Background": [
+      0
+    ],
+    "Generative": [
+      1
+    ],
+    "AI": [
+      2
+    ],
+    "professional": [
+      3
+    ],
+    "development": [
+      4
+    ],
+    "requires": [
+      5
+    ],
+    "evaluation": [
+      6,
+      30
+    ],
+    "beyond": [
+      7
+    ],
+    "enthusiasm": [
+      8
+    ],
+    "for": [
+      9
+    ],
+    "new": [
+      10
+    ],
+    "tools.": [
+      11,
+      143
+    ],
+    "We": [
+      12
+    ],
+    "examined": [
+      13
+    ],
+    "immediate": [
+      14,
+      169
+    ],
+    "participant-reported": [
+      15
+    ],
+    "outcomes": [
+      16
+    ],
+    "and": [
+      17,
+      47,
+      58,
+      71,
+      81,
+      131,
+      134,
+      141,
+      157,
+      173,
+      192
+    ],
+    "refinement": [
+      18
+    ],
+    "priorities": [
+      19
+    ],
+    "in": [
+      20,
+      92,
+      150
+    ],
+    "a": [
+      21
+    ],
+    "multinational": [
+      22
+    ],
+    "workshop": [
+      23,
+      158
+    ],
+    "programme.": [
+      24
+    ],
+    "Methods": [
+      25
+    ],
+    "A": [
+      26
+    ],
+    "cross-sectional": [
+      27
+    ],
+    "convergent": [
+      28
+    ],
+    "mixed-methods": [
+      29
+    ],
+    "analysed": [
+      31
+    ],
+    "1,012": [
+      32
+    ],
+    "post-workshop": [
+      33
+    ],
+    "records": [
+      34,
+      94,
+      152
+    ],
+    "collected": [
+      35
+    ],
+    "during": [
+      36
+    ],
+    "March": [
+      37
+    ],
+    "2025–February": [
+      38
+    ],
+    "2026.": [
+      39
+    ],
+    "Five": [
+      40
+    ],
+    "scored": [
+      41
+    ],
+    "items": [
+      42
+    ],
+    "were": [
+      43,
+      50,
+      72,
+      153
+    ],
+    "summarised": [
+      44
+    ],
+    "separately.": [
+      45
+    ],
+    "Singapore": [
+      46,
+      116
+    ],
+    "overseas": [
+      48,
+      112
+    ],
+    "affiliations": [
+      49
+    ],
+    "compared": [
+      51
+    ],
+    "using": [
+      52
+    ],
+    "independent-samples": [
+      53
+    ],
+    "t-tests,": [
+      54
+    ],
+    "95%": [
+      55
+    ],
+    "confidence": [
+      56
+    ],
+    "intervals": [
+      57
+    ],
+    "Holm": [
+      59
+    ],
+    "adjustment": [
+      60
+    ],
+    "across": [
+      61
+    ],
+    "five": [
+      62
+    ],
+    "comparisons.": [
+      63
+    ],
+    "Free-text": [
+      64
+    ],
+    "responses": [
+      65
+    ],
+    "underwent": [
+      66
+    ],
+    "descriptive": [
+      67
+    ],
+    "qualitative": [
+      68
+    ],
+    "content": [
+      69
+    ],
+    "analysis": [
+      70
+    ],
+    "integrated": [
+      73
+    ],
+    "with": [
+      74
+    ],
+    "ratings.": [
+      75
+    ],
+    "Results": [
+      76
+    ],
+    "Records": [
+      77
+    ],
+    "represented": [
+      78
+    ],
+    "11": [
+      79
+    ],
+    "countries": [
+      80
+    ],
+    "seven": [
+      82
+    ],
+    "professional-role": [
+      83
+    ],
+    "categories.": [
+      84
+    ],
+    "Content": [
+      85
+    ],
+    "was": [
+      86
+    ],
+    "rated": [
+      87
+    ],
+    "very": [
+      88,
+      101
+    ],
+    "or": [
+      89,
+      100,
+      183
+    ],
+    "extremely": [
+      90
+    ],
+    "useful": [
+      91
+    ],
+    "952/1,012": [
+      93
+    ],
+    "(94.1%);": [
+      95
+    ],
+    "938/992": [
+      96
+    ],
+    "(94.6%)": [
+      97
+    ],
+    "indicated": [
+      98
+    ],
+    "likely": [
+      99,
+      102
+    ],
+    "application.": [
+      103
+    ],
+    "Only": [
+      104
+    ],
+    "intention": [
+      105
+    ],
+    "differed": [
+      106
+    ],
+    "significantly": [
+      107
+    ],
+    "by": [
+      108
+    ],
+    "affiliation": [
+      109
+    ],
+    "after": [
+      110
+    ],
+    "adjustment:": [
+      111
+    ],
+    "mean": [
+      113
+    ],
+    "4.66": [
+      114
+    ],
+    "versus": [
+      115
+    ],
+    "4.46,": [
+      117
+    ],
+    "difference": [
+      118
+    ],
+    "0.20": [
+      119
+    ],
+    "(95%": [
+      120
+    ],
+    "CI": [
+      121
+    ],
+    "0.12–0.28;": [
+      122
+    ],
+    "adjusted": [
+      123
+    ],
+    "p": [
+      124
+    ],
+    "<": [
+      125
+    ],
+    ".001).": [
+      126
+    ],
+    "Comments": [
+      127
+    ],
+    "valued": [
+      128
+    ],
+    "research,": [
+      129
+    ],
+    "teaching": [
+      130
+    ],
+    "workflow": [
+      132
+    ],
+    "applications": [
+      133
+    ],
+    "requested": [
+      135
+    ],
+    "clearer": [
+      136
+    ],
+    "guidance,": [
+      137
+    ],
+    "practice,": [
+      138
+    ],
+    "appropriate": [
+      139
+    ],
+    "pacing": [
+      140
+    ],
+    "accessible": [
+      142
+    ],
+    "Duration": [
+      144
+    ],
+    "preferences": [
+      145
+    ],
+    "varied.": [
+      146
+    ],
+    "Invalid": [
+      147
+    ],
+    "later-item": [
+      148
+    ],
+    "values": [
+      149
+    ],
+    "20": [
+      151
+    ],
+    "excluded;": [
+      154
+    ],
+    "repeated": [
+      155
+    ],
+    "attendance": [
+      156
+    ],
+    "clustering": [
+      159
+    ],
+    "could": [
+      160
+    ],
+    "not": [
+      161,
+      179
+    ],
+    "be": [
+      162
+    ],
+    "identified.": [
+      163
+    ],
+    "Conclusions": [
+      164
+    ],
+    "The": [
+      165
+    ],
+    "programme": [
+      166
+    ],
+    "received": [
+      167
+    ],
+    "favourable": [
+      168
+    ],
+    "evaluations": [
+      170
+    ],
+    "indicating": [
+      171
+    ],
+    "acceptability": [
+      172
+    ],
+    "perceived": [
+      174
+    ],
+    "relevance.": [
+      175
+    ],
+    "These": [
+      176
+    ],
+    "findings": [
+      177
+    ],
+    "do": [
+      178
+    ],
+    "establish": [
+      180
+    ],
+    "competence": [
+      181
+    ],
+    "gains": [
+      182
+    ],
+    "subsequent": [
+      184
+    ],
+    "adoption.": [
+      185
+    ],
+    "Evaluation": [
+      186
+    ],
+    "should": [
+      187
+    ],
+    "assess": [
+      188
+    ],
+    "responsible": [
+      189
+    ],
+    "workplace": [
+      190
+    ],
+    "application": [
+      191
+    ],
+    "contextual": [
+      193
+    ],
+    "conditions": [
+      194
+    ],
+    "prospectively.": [
+      195
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-11T1935Z",
+    "discovered_on": "2026-12-11",
+    "source": "openalex",
+    "facet": "F2",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22generative+AI%22+OR+%22generative+artificial+intelligence%22+OR+%22AI+assistant%22+OR+%22AI+adoption%22+OR+%22human-AI+collaboration%22+OR+%22AI+anxiety%22+OR+%22AI+awareness%22+OR+%22algorithmic+management%22+OR+%22generative+KI%22+OR+%22k%C3%BCnstliche+Intelligenz%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-12-04%2Cto_publication_date%3A2026-12-11%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "unclear",
+      "facet": "met",
+      "impact": "unclear",
+      "digital_lever": "unclear"
+    },
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Recommend rejection",
+    "reason": "The study collects post-workshop ratings and comments from about 1,000 mostly healthcare participants in 11 countries. It asks how useful they found a generative AI training programme and whether they intend to apply it. The digital_lever criterion tips the recommendation. The object of study is the quality and acceptability of a professional development programme, which is an HR or training measure. It is not a characteristic of digital work that affects employees, and the abstract itself says it does not show competence gains or later adoption. The impact criterion is also weak, because the only usage-related outcome is stated intention after a workshop, not a psychological, performance or usage effect of working with AI. Open points: the abstract does not say whether participants are employed white-collar or knowledge workers or include trainees, and it says only 'seven professional-role categories'. Even if the work context were confirmed, the lever and impact problems would remain, so a reviewer who reads 'enablement' broadly could reconsider."
+  },
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

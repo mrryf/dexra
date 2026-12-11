@@ -1,0 +1,491 @@
+{
+  "id": "C-W7249665124",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7249665124",
+  "title": "Decoupling Performance from Competence: A Configurational Theory of Generative AI use in Early-Career Professionals' Learning",
+  "authors": [
+    "Michal Hron",
+    "Emmanuelle Vaast"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-09",
+  "type": "article",
+  "language": "en",
+  "doi": "10.1177/02683962261518215",
+  "url": "https://doi.org/10.1177/02683962261518215",
+  "found_on": "Journal of Information Technology",
+  "abstract_inverted_index": {
+    "In": [
+      0
+    ],
+    "professional": [
+      1,
+      45
+    ],
+    "knowledge": [
+      2,
+      29
+    ],
+    "work,": [
+      3
+    ],
+    "learning": [
+      4,
+      66
+    ],
+    "and": [
+      5,
+      94,
+      134
+    ],
+    "doing": [
+      6
+    ],
+    "are": [
+      7,
+      67
+    ],
+    "traditionally": [
+      8
+    ],
+    "tightly": [
+      9
+    ],
+    "coupled.": [
+      10
+    ],
+    "Early-career": [
+      11
+    ],
+    "professionals": [
+      12
+    ],
+    "develop": [
+      13,
+      78
+    ],
+    "expertise": [
+      14
+    ],
+    "through": [
+      15
+    ],
+    "the": [
+      16,
+      129
+    ],
+    "situated": [
+      17
+    ],
+    "struggle": [
+      18
+    ],
+    "of": [
+      19,
+      89,
+      99,
+      131
+    ],
+    "producing": [
+      20
+    ],
+    "work": [
+      21
+    ],
+    "artifacts,": [
+      22
+    ],
+    "where": [
+      23
+    ],
+    "contributing": [
+      24
+    ],
+    "to": [
+      25,
+      151
+    ],
+    "productivity": [
+      26
+    ],
+    "also": [
+      27
+    ],
+    "drives": [
+      28
+    ],
+    "internalization.": [
+      30
+    ],
+    "Generative": [
+      31
+    ],
+    "AI": [
+      32
+    ],
+    "(GenAI)": [
+      33
+    ],
+    "disrupts": [
+      34
+    ],
+    "this": [
+      35
+    ],
+    "connection": [
+      36
+    ],
+    "by": [
+      37
+    ],
+    "enabling": [
+      38
+    ],
+    "rhetorically": [
+      39
+    ],
+    "polished": [
+      40
+    ],
+    "outputs": [
+      41
+    ],
+    "that": [
+      42,
+      82
+    ],
+    "can": [
+      43,
+      58
+    ],
+    "meet": [
+      44
+    ],
+    "expectations": [
+      46
+    ],
+    "even": [
+      47
+    ],
+    "when": [
+      48
+    ],
+    "underlying": [
+      49
+    ],
+    "understanding": [
+      50
+    ],
+    "is": [
+      51,
+      75,
+      159
+    ],
+    "limited.": [
+      52
+    ],
+    "As": [
+      53
+    ],
+    "a": [
+      54,
+      79,
+      152,
+      162
+    ],
+    "result,": [
+      55
+    ],
+    "immediate": [
+      56,
+      132
+    ],
+    "performance": [
+      57,
+      142
+    ],
+    "come": [
+      59
+    ],
+    "apart": [
+      60
+    ],
+    "from": [
+      61,
+      87,
+      107
+    ],
+    "competence.": [
+      62,
+      167
+    ],
+    "GenAI's": [
+      63
+    ],
+    "effects": [
+      64
+    ],
+    "on": [
+      65,
+      72,
+      102
+    ],
+    "not": [
+      68
+    ],
+    "uniform;": [
+      69
+    ],
+    "they": [
+      70
+    ],
+    "depend": [
+      71
+    ],
+    "how": [
+      73,
+      84
+    ],
+    "it": [
+      74
+    ],
+    "used.": [
+      76
+    ],
+    "We": [
+      77
+    ],
+    "configurational": [
+      80
+    ],
+    "theory": [
+      81
+    ],
+    "explains": [
+      83
+    ],
+    "outcomes": [
+      85
+    ],
+    "emerge": [
+      86
+    ],
+    "bundles": [
+      88
+    ],
+    "task": [
+      90
+    ],
+    "constraints,": [
+      91
+    ],
+    "situational": [
+      92
+    ],
+    "pressures,": [
+      93
+    ],
+    "user": [
+      95
+    ],
+    "practices": [
+      96
+    ],
+    "within": [
+      97
+    ],
+    "episodes": [
+      98,
+      106
+    ],
+    "use.": [
+      100
+    ],
+    "Drawing": [
+      101
+    ],
+    "234": [
+      103
+    ],
+    "GenAI": [
+      104
+    ],
+    "use": [
+      105
+    ],
+    "30": [
+      108
+    ],
+    "junior": [
+      109
+    ],
+    "management": [
+      110
+    ],
+    "consultants,": [
+      111
+    ],
+    "we": [
+      112
+    ],
+    "identify": [
+      113
+    ],
+    "three": [
+      114
+    ],
+    "recurring": [
+      115
+    ],
+    "configurations.": [
+      116
+    ],
+    "Unexamined": [
+      117
+    ],
+    "Delegation": [
+      118
+    ],
+    "prioritizes": [
+      119,
+      126
+    ],
+    "speed": [
+      120
+    ],
+    "while": [
+      121,
+      144
+    ],
+    "bypassing": [
+      122
+    ],
+    "internalization;": [
+      123
+    ],
+    "Reflective": [
+      124
+    ],
+    "Sensemaking": [
+      125
+    ],
+    "internalization": [
+      127,
+      145
+    ],
+    "at": [
+      128
+    ],
+    "cost": [
+      130
+    ],
+    "speed;": [
+      133
+    ],
+    "Assisted": [
+      135
+    ],
+    "Execution,": [
+      136
+    ],
+    "our": [
+      137
+    ],
+    "primary": [
+      138
+    ],
+    "theoretical": [
+      139
+    ],
+    "anomaly,": [
+      140
+    ],
+    "keeps": [
+      141
+    ],
+    "visible": [
+      143
+    ],
+    "remains": [
+      146
+    ],
+    "partial.": [
+      147
+    ],
+    "These": [
+      148
+    ],
+    "configurations": [
+      149
+    ],
+    "point": [
+      150
+    ],
+    "dual-track": [
+      153
+    ],
+    "apprenticeship": [
+      154
+    ],
+    "in": [
+      155
+    ],
+    "which": [
+      156
+    ],
+    "artifact": [
+      157
+    ],
+    "quality": [
+      158
+    ],
+    "no": [
+      160
+    ],
+    "longer": [
+      161
+    ],
+    "reliable": [
+      163
+    ],
+    "proxy": [
+      164
+    ],
+    "for": [
+      165
+    ],
+    "individual": [
+      166
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-11T1935Z",
+    "discovered_on": "2026-12-11",
+    "source": "openalex",
+    "facet": "F2",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22generative+AI%22+OR+%22generative+artificial+intelligence%22+OR+%22AI+assistant%22+OR+%22AI+adoption%22+OR+%22human-AI+collaboration%22+OR+%22AI+anxiety%22+OR+%22AI+awareness%22+OR+%22algorithmic+management%22+OR+%22generative+KI%22+OR+%22k%C3%BCnstliche+Intelligenz%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-12-04%2Cto_publication_date%3A2026-12-11%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "met",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "met"
+    },
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Recommend inclusion",
+    "reason": "The study draws on 234 episodes of generative AI use by 30 junior management consultants. It asks how different patterns of use separate immediate work performance from the learning and competence that develop through doing the work. Work context (white-collar knowledge workers), facet F2 (AI in knowledge work) and the digital lever (GenAI as a tool, with the use practices under study) are all met. The impact criterion is met through the performance-related effect, though the focus on learning and competence rather than well-being sits slightly at the edge of that criterion. No exclusion or exclusion signal applies, because the population is employed professionals and not students, and the study is not about treatment, monitoring or remote work."
+  },
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

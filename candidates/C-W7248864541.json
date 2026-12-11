@@ -1,0 +1,368 @@
+{
+  "id": "C-W7248864541",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7248864541",
+  "title": "From AI Adoption to Organizational Assimilation: An Exploratory Study of Organizations in the United Arab Emirates",
+  "authors": [
+    "Stefano Pelle",
+    "Sarah Mohamed Abdoh Mohamed Abdan",
+    "Aisha Khamis Sulaiman Barghash Alnaqbi"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-08",
+  "type": "article",
+  "language": "en",
+  "doi": "10.63029/zff76k27",
+  "url": "https://doi.org/10.63029/zff76k27",
+  "found_on": "Management Research Quarterly",
+  "abstract_inverted_index": {
+    "Despite": [
+      0
+    ],
+    "institutional": [
+      1
+    ],
+    "support": [
+      2
+    ],
+    "for": [
+      3
+    ],
+    "artificial": [
+      4
+    ],
+    "intelligence": [
+      5
+    ],
+    "(AI)": [
+      6
+    ],
+    "in": [
+      7,
+      15,
+      21,
+      43
+    ],
+    "the": [
+      8,
+      53,
+      60,
+      107
+    ],
+    "United": [
+      9
+    ],
+    "Arab": [
+      10
+    ],
+    "Emirates": [
+      11
+    ],
+    "(UAE),": [
+      12
+    ],
+    "organizations": [
+      13
+    ],
+    "vary": [
+      14
+    ],
+    "their": [
+      16
+    ],
+    "ability": [
+      17
+    ],
+    "to": [
+      18,
+      109
+    ],
+    "embed": [
+      19
+    ],
+    "it": [
+      20
+    ],
+    "everyday": [
+      22
+    ],
+    "practices.": [
+      23
+    ],
+    "This": [
+      24
+    ],
+    "study": [
+      25,
+      105
+    ],
+    "explores": [
+      26
+    ],
+    "technological,": [
+      27
+    ],
+    "organizational,": [
+      28
+    ],
+    "and": [
+      29,
+      35,
+      49,
+      56,
+      71,
+      79,
+      100,
+      117
+    ],
+    "environmental": [
+      30,
+      72
+    ],
+    "conditions": [
+      31
+    ],
+    "shaping": [
+      32
+    ],
+    "AI": [
+      33,
+      111
+    ],
+    "adoption": [
+      34,
+      78
+    ],
+    "implementation": [
+      36
+    ],
+    "through": [
+      37
+    ],
+    "six": [
+      38,
+      44
+    ],
+    "semi-structured": [
+      39
+    ],
+    "interviews": [
+      40
+    ],
+    "with": [
+      41
+    ],
+    "managers": [
+      42
+    ],
+    "organizations,": [
+      45
+    ],
+    "complemented": [
+      46
+    ],
+    "by": [
+      47
+    ],
+    "corporate": [
+      48
+    ],
+    "policy": [
+      50
+    ],
+    "documents.": [
+      51
+    ],
+    "Using": [
+      52
+    ],
+    "Technology–Organization–Environment": [
+      54
+    ],
+    "framework": [
+      55
+    ],
+    "Technology": [
+      57
+    ],
+    "Acceptance": [
+      58
+    ],
+    "Model,": [
+      59
+    ],
+    "findings": [
+      61
+    ],
+    "identify": [
+      62
+    ],
+    "perceived": [
+      63
+    ],
+    "usefulness,": [
+      64
+    ],
+    "leadership": [
+      65
+    ],
+    "commitment,": [
+      66
+    ],
+    "employee": [
+      67
+    ],
+    "capabilities,": [
+      68,
+      114
+    ],
+    "data": [
+      69,
+      115
+    ],
+    "readiness,": [
+      70
+    ],
+    "pressures": [
+      73
+    ],
+    "as": [
+      74
+    ],
+    "relevant": [
+      75
+    ],
+    "conditions.": [
+      76
+    ],
+    "Initial": [
+      77
+    ],
+    "experimentation": [
+      80
+    ],
+    "do": [
+      81
+    ],
+    "not": [
+      82
+    ],
+    "necessarily": [
+      83
+    ],
+    "produce": [
+      84
+    ],
+    "sustained": [
+      85
+    ],
+    "organizational": [
+      86
+    ],
+    "assimilation.": [
+      87
+    ],
+    "Readiness": [
+      88
+    ],
+    "requirements": [
+      89
+    ],
+    "differ": [
+      90
+    ],
+    "across": [
+      91
+    ],
+    "applications,": [
+      92
+    ],
+    "while": [
+      93
+    ],
+    "skills": [
+      94
+    ],
+    "gaps,": [
+      95
+    ],
+    "fragmented": [
+      96
+    ],
+    "systems,": [
+      97
+    ],
+    "information": [
+      98
+    ],
+    "security,": [
+      99
+    ],
+    "regulation": [
+      101
+    ],
+    "remain": [
+      102
+    ],
+    "challenges.": [
+      103
+    ],
+    "The": [
+      104
+    ],
+    "highlights": [
+      106
+    ],
+    "need": [
+      108
+    ],
+    "align": [
+      110
+    ],
+    "investment,": [
+      112
+    ],
+    "workforce": [
+      113
+    ],
+    "governance,": [
+      116
+    ],
+    "operational": [
+      118
+    ],
+    "priorities.": [
+      119
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-11T1935Z",
+    "discovered_on": "2026-12-11",
+    "source": "openalex",
+    "facet": "F2",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22generative+AI%22+OR+%22generative+artificial+intelligence%22+OR+%22AI+assistant%22+OR+%22AI+adoption%22+OR+%22human-AI+collaboration%22+OR+%22AI+anxiety%22+OR+%22AI+awareness%22+OR+%22algorithmic+management%22+OR+%22generative+KI%22+OR+%22k%C3%BCnstliche+Intelligenz%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-12-04%2Cto_publication_date%3A2026-12-11%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "unclear",
+      "facet": "met",
+      "impact": "unclear",
+      "digital_lever": "met"
+    },
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Consider inclusion",
+    "reason": "The study uses interviews with managers in six UAE organizations, plus policy documents, to ask which technological, organizational and environmental conditions move AI tools from first adoption to lasting use in everyday work. It fits the AI facet (F2) and the digital lever criterion, because the cause is AI tooling. Adoption is also a listed usage-type effect. Two criteria stay open, as screening found. The work context is organization-level and based on managers, with employees appearing only as a capability factor. The impact is adoption at the organizational level, not an effect on employees. It also names leadership commitment and skills gaps as conditions, which sit near the leadership and HR exclusion. The reviewer should decide whether this organization-level adoption study counts as inside the scope."
+  },
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

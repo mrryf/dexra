@@ -1,0 +1,674 @@
+{
+  "id": "C-W7242563676",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7242563676",
+  "title": "Barriers and pathways to AI adoption in small and medium-sized information systems development companies: evidence from two Tokyo wards",
+  "authors": [
+    "Junichi Sakata"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-08",
+  "type": "article",
+  "language": "en",
+  "doi": "10.1108/jeim-05-2026-0846",
+  "url": "https://doi.org/10.1108/jeim-05-2026-0846",
+  "found_on": "Journal of Enterprise Information Management",
+  "abstract_inverted_index": {
+    "Purpose": [
+      0
+    ],
+    "This": [
+      1
+    ],
+    "study": [
+      2,
+      54,
+      227
+    ],
+    "examines": [
+      3
+    ],
+    "why": [
+      4
+    ],
+    "some": [
+      5
+    ],
+    "small": [
+      6,
+      213
+    ],
+    "and": [
+      7,
+      48,
+      112,
+      130,
+      144,
+      150,
+      166,
+      173,
+      190,
+      214,
+      238
+    ],
+    "medium-sized": [
+      8,
+      215
+    ],
+    "information": [
+      9
+    ],
+    "systems": [
+      10
+    ],
+    "development": [
+      11
+    ],
+    "companies": [
+      12
+    ],
+    "(SMISDs)": [
+      13
+    ],
+    "in": [
+      14,
+      17,
+      62,
+      234
+    ],
+    "Japan": [
+      15
+    ],
+    "progress": [
+      16
+    ],
+    "AI": [
+      18,
+      50,
+      83,
+      121,
+      208,
+      232
+    ],
+    "adoption": [
+      19,
+      70,
+      90,
+      104,
+      138,
+      209,
+      233
+    ],
+    "while": [
+      20
+    ],
+    "others": [
+      21
+    ],
+    "remain": [
+      22
+    ],
+    "at": [
+      23
+    ],
+    "a": [
+      24,
+      72,
+      244
+    ],
+    "pre-adoption": [
+      25
+    ],
+    "stage.": [
+      26,
+      139
+    ],
+    "It": [
+      27
+    ],
+    "focuses": [
+      28
+    ],
+    "on": [
+      29,
+      231
+    ],
+    "three": [
+      30
+    ],
+    "barriers:": [
+      31
+    ],
+    "limited": [
+      32
+    ],
+    "access": [
+      33
+    ],
+    "to": [
+      34,
+      119
+    ],
+    "AI-capable": [
+      35
+    ],
+    "talent,": [
+      36
+    ],
+    "the": [
+      37,
+      77,
+      86,
+      126,
+      170,
+      200,
+      247,
+      251
+    ],
+    "weak": [
+      38
+    ],
+    "investment": [
+      39
+    ],
+    "incentive": [
+      40
+    ],
+    "created": [
+      41
+    ],
+    "by": [
+      42
+    ],
+    "Japan's": [
+      43,
+      220
+    ],
+    "layered": [
+      44
+    ],
+    "software": [
+      45,
+      212,
+      236
+    ],
+    "subcontracting": [
+      46,
+      222,
+      241
+    ],
+    "structure": [
+      47
+    ],
+    "informal": [
+      49
+    ],
+    "governance.": [
+      51
+    ],
+    "Design/methodology/approach": [
+      52
+    ],
+    "The": [
+      53,
+      155,
+      226
+    ],
+    "analyses": [
+      55
+    ],
+    "an": [
+      56
+    ],
+    "exploratory": [
+      57
+    ],
+    "survey": [
+      58
+    ],
+    "of": [
+      59,
+      89,
+      246,
+      250
+    ],
+    "43": [
+      60
+    ],
+    "SMISDs": [
+      61
+    ],
+    "two": [
+      63
+    ],
+    "Tokyo": [
+      64
+    ],
+    "wards": [
+      65
+    ],
+    "using": [
+      66
+    ],
+    "non-parametric": [
+      67
+    ],
+    "tests,": [
+      68
+    ],
+    "treating": [
+      69,
+      240
+    ],
+    "as": [
+      71,
+      243
+    ],
+    "four-stage": [
+      73
+    ],
+    "process.": [
+      74
+    ],
+    "Findings": [
+      75
+    ],
+    "Among": [
+      76
+    ],
+    "34": [
+      78
+    ],
+    "firms": [
+      79,
+      115
+    ],
+    "engaged": [
+      80,
+      179
+    ],
+    "with": [
+      81,
+      103,
+      116,
+      137
+    ],
+    "AI,": [
+      82
+    ],
+    "talent": [
+      84,
+      174
+    ],
+    "is": [
+      85,
+      100,
+      141
+    ],
+    "strongest": [
+      87
+    ],
+    "correlate": [
+      88
+    ],
+    "stage": [
+      91,
+      105
+    ],
+    "(ρ": [
+      92,
+      106
+    ],
+    "=": [
+      93,
+      107,
+      110
+    ],
+    "0.554,": [
+      94
+    ],
+    "p": [
+      95,
+      109
+    ],
+    "<": [
+      96
+    ],
+    "0.001).": [
+      97
+    ],
+    "Contract-development": [
+      98
+    ],
+    "orientation": [
+      99
+    ],
+    "negatively": [
+      101
+    ],
+    "associated": [
+      102
+    ],
+    "−0.432,": [
+      108
+    ],
+    "0.004),": [
+      111
+    ],
+    "all": [
+      113
+    ],
+    "nine": [
+      114
+    ],
+    "no": [
+      117
+    ],
+    "plan": [
+      118
+    ],
+    "adopt": [
+      120
+    ],
+    "were": [
+      122
+    ],
+    "contract": [
+      123,
+      194
+    ],
+    "developers.": [
+      124
+    ],
+    "In": [
+      125
+    ],
+    "full": [
+      127
+    ],
+    "sample,": [
+      128
+    ],
+    "revenue": [
+      129
+    ],
+    "employee": [
+      131
+    ],
+    "size": [
+      132
+    ],
+    "show": [
+      133
+    ],
+    "weaker,": [
+      134
+    ],
+    "non-significant": [
+      135
+    ],
+    "associations": [
+      136
+    ],
+    "Governance": [
+      140
+    ],
+    "largely": [
+      142
+    ],
+    "informal,": [
+      143
+    ],
+    "natural": [
+      145
+    ],
+    "language": [
+      146
+    ],
+    "processing": [
+      147
+    ],
+    "dominates": [
+      148
+    ],
+    "current": [
+      149
+    ],
+    "planned": [
+      151
+    ],
+    "use.": [
+      152
+    ],
+    "Research": [
+      153
+    ],
+    "limitations/implications": [
+      154
+    ],
+    "small,": [
+      156
+    ],
+    "geographically": [
+      157
+    ],
+    "concentrated": [
+      158
+    ],
+    "sample": [
+      159
+    ],
+    "(response": [
+      160
+    ],
+    "rate": [
+      161
+    ],
+    "7.8%),": [
+      162
+    ],
+    "cross-sectional": [
+      163
+    ],
+    "single-respondent": [
+      164
+    ],
+    "data": [
+      165
+    ],
+    "single-item": [
+      167
+    ],
+    "measures": [
+      168
+    ],
+    "make": [
+      169
+    ],
+    "findings": [
+      171
+    ],
+    "exploratory,": [
+      172
+    ],
+    "was": [
+      175
+    ],
+    "measured": [
+      176
+    ],
+    "only": [
+      177
+    ],
+    "among": [
+      178,
+      211
+    ],
+    "firms.": [
+      180
+    ],
+    "Practical": [
+      181
+    ],
+    "implications": [
+      182,
+      206
+    ],
+    "Support": [
+      183
+    ],
+    "should": [
+      184
+    ],
+    "combine": [
+      185
+    ],
+    "first-deployment": [
+      186
+    ],
+    "funding,": [
+      187
+    ],
+    "specialist": [
+      188
+    ],
+    "expertise": [
+      189
+    ],
+    "governance": [
+      191
+    ],
+    "templates.": [
+      192
+    ],
+    "For": [
+      193
+    ],
+    "developers,": [
+      195
+    ],
+    "internal": [
+      196
+    ],
+    "workflow": [
+      197
+    ],
+    "uses": [
+      198
+    ],
+    "are": [
+      199
+    ],
+    "most": [
+      201
+    ],
+    "realistic": [
+      202
+    ],
+    "entry": [
+      203
+    ],
+    "point.": [
+      204
+    ],
+    "Social": [
+      205
+    ],
+    "Narrowing": [
+      207
+    ],
+    "gaps": [
+      210
+    ],
+    "enterprises": [
+      216
+    ],
+    "(SMEs)": [
+      217
+    ],
+    "may": [
+      218
+    ],
+    "strengthen": [
+      219
+    ],
+    "IT": [
+      221
+    ],
+    "supply": [
+      223
+    ],
+    "chain.": [
+      224
+    ],
+    "Originality/value": [
+      225
+    ],
+    "provides": [
+      228
+    ],
+    "sector-specific": [
+      229
+    ],
+    "evidence": [
+      230
+    ],
+    "Japanese": [
+      235
+    ],
+    "SMEs": [
+      237
+    ],
+    "proposes": [
+      239
+    ],
+    "arrangements": [
+      242
+    ],
+    "sub-dimension": [
+      245
+    ],
+    "environmental": [
+      248
+    ],
+    "component": [
+      249
+    ],
+    "technology–organisation–environment": [
+      252
+    ],
+    "framework.": [
+      253
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-11T1935Z",
+    "discovered_on": "2026-12-11",
+    "source": "openalex",
+    "facet": "F2",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22generative+AI%22+OR+%22generative+artificial+intelligence%22+OR+%22AI+assistant%22+OR+%22AI+adoption%22+OR+%22human-AI+collaboration%22+OR+%22AI+anxiety%22+OR+%22AI+awareness%22+OR+%22algorithmic+management%22+OR+%22generative+KI%22+OR+%22k%C3%BCnstliche+Intelligenz%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-12-04%2Cto_publication_date%3A2026-12-11%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "unclear",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "unclear"
+    },
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Recommend rejection",
+    "reason": "The study surveys 43 small Japanese software firms. It asks which firm-level factors (access to AI talent, subcontracting structure, informal AI governance) go with how far a firm has progressed in adopting AI. The unit of analysis is the company, not employees at work, and the abstract reports no employee-level psychological, performance or usage effect, so work_context, which screening left unclear, is not met. The causes it examines are labour-market access, supply-chain structure and governance. They lie outside digital design, so digital_lever, also unclear in screening, is not met either. The F2 facet and the adoption impact type match only on the surface. The study is therefore outside the scope's focus on the digital workplace and its psychological effects on employees."
+  },
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

@@ -1,0 +1,519 @@
+{
+  "id": "C-W7249373586",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7249373586",
+  "title": "Examines How Three Algorithmic Management Practices Influence Employee Job Performance Through Technostress in Bangladesh's Ready-Made Garment Sector",
+  "authors": [
+    "Md Dulal Hossain Mia"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-07",
+  "type": "article",
+  "language": "en",
+  "doi": "10.53623/aibm.v2i1.1544",
+  "url": "https://doi.org/10.53623/aibm.v2i1.1544",
+  "found_on": "Advanced Industrial and Business Management",
+  "abstract_inverted_index": {
+    "The": [
+      0,
+      106,
+      175
+    ],
+    "increasing": [
+      1
+    ],
+    "adoption": [
+      2
+    ],
+    "of": [
+      3,
+      31,
+      171,
+      180
+    ],
+    "algorithmic": [
+      4,
+      32,
+      34,
+      37,
+      103,
+      139,
+      172,
+      182
+    ],
+    "management": [
+      5,
+      11,
+      62,
+      104,
+      140,
+      173,
+      183
+    ],
+    "systems": [
+      6
+    ],
+    "has": [
+      7
+    ],
+    "transformed": [
+      8
+    ],
+    "human": [
+      9,
+      160
+    ],
+    "resource": [
+      10,
+      161
+    ],
+    "practices,": [
+      12,
+      141,
+      184
+    ],
+    "particularly": [
+      13
+    ],
+    "in": [
+      14,
+      52,
+      87,
+      102,
+      193
+    ],
+    "labor-intensive": [
+      15
+    ],
+    "industries": [
+      16
+    ],
+    "such": [
+      17
+    ],
+    "as": [
+      18,
+      47
+    ],
+    "Bangladesh’s": [
+      19,
+      88,
+      199
+    ],
+    "ready-made": [
+      20
+    ],
+    "garment": [
+      21,
+      89
+    ],
+    "(RMG)": [
+      22
+    ],
+    "sector.": [
+      23,
+      201
+    ],
+    "This": [
+      24,
+      130
+    ],
+    "study": [
+      25,
+      58,
+      131,
+      176
+    ],
+    "aims": [
+      26
+    ],
+    "to": [
+      27,
+      82,
+      96,
+      122,
+      133,
+      155
+    ],
+    "examine": [
+      28,
+      123
+    ],
+    "the": [
+      29,
+      124,
+      168,
+      178
+    ],
+    "influence": [
+      30,
+      64
+    ],
+    "monitoring,": [
+      33
+    ],
+    "decision-making,": [
+      35
+    ],
+    "and": [
+      36,
+      70,
+      127,
+      143,
+      165,
+      190
+    ],
+    "work": [
+      38
+    ],
+    "allocation": [
+      39
+    ],
+    "on": [
+      40
+    ],
+    "employee": [
+      41,
+      144,
+      191
+    ],
+    "job": [
+      42,
+      71,
+      145
+    ],
+    "performance,": [
+      43
+    ],
+    "with": [
+      44,
+      99,
+      119
+    ],
+    "technostress": [
+      45
+    ],
+    "serving": [
+      46
+    ],
+    "a": [
+      48,
+      148
+    ],
+    "mediating": [
+      49,
+      128
+    ],
+    "variable.": [
+      50
+    ],
+    "Grounded": [
+      51
+    ],
+    "Job": [
+      53
+    ],
+    "Demands–Resources": [
+      54
+    ],
+    "(JD-R)": [
+      55
+    ],
+    "Theory,": [
+      56
+    ],
+    "this": [
+      57
+    ],
+    "explores": [
+      59
+    ],
+    "how": [
+      60
+    ],
+    "algorithm-driven": [
+      61
+    ],
+    "practices": [
+      63
+    ],
+    "employees’": [
+      65
+    ],
+    "psychological": [
+      66
+    ],
+    "experiences,": [
+      67
+    ],
+    "workplace": [
+      68
+    ],
+    "efficiency,": [
+      69
+    ],
+    "performance.": [
+      72
+    ],
+    "A": [
+      73
+    ],
+    "quantitative": [
+      74
+    ],
+    "research": [
+      75
+    ],
+    "approach": [
+      76
+    ],
+    "is": [
+      77,
+      94
+    ],
+    "adopted,": [
+      78
+    ],
+    "using": [
+      79,
+      111
+    ],
+    "structured": [
+      80
+    ],
+    "questionnaires": [
+      81
+    ],
+    "collect": [
+      83
+    ],
+    "data": [
+      84,
+      108
+    ],
+    "from": [
+      85
+    ],
+    "employees": [
+      86
+    ],
+    "manufacturing": [
+      90
+    ],
+    "industry.": [
+      91
+    ],
+    "Purposive": [
+      92
+    ],
+    "sampling": [
+      93
+    ],
+    "employed": [
+      95
+    ],
+    "select": [
+      97
+    ],
+    "respondents": [
+      98
+    ],
+    "relevant": [
+      100
+    ],
+    "experience": [
+      101
+    ],
+    "systems.": [
+      105,
+      174
+    ],
+    "collected": [
+      107
+    ],
+    "are": [
+      109
+    ],
+    "analyzed": [
+      110
+    ],
+    "Partial": [
+      112
+    ],
+    "Least": [
+      113
+    ],
+    "Squares": [
+      114
+    ],
+    "Structural": [
+      115
+    ],
+    "Equation": [
+      116
+    ],
+    "Modeling": [
+      117
+    ],
+    "(PLS-SEM)": [
+      118
+    ],
+    "SmartPLS": [
+      120
+    ],
+    "4": [
+      121
+    ],
+    "proposed": [
+      125
+    ],
+    "relationships": [
+      126
+    ],
+    "effects.": [
+      129
+    ],
+    "seeks": [
+      132,
+      154
+    ],
+    "advance": [
+      134
+    ],
+    "theoretical": [
+      135
+    ],
+    "understanding": [
+      136
+    ],
+    "by": [
+      137
+    ],
+    "integrating": [
+      138
+    ],
+    "technostress,": [
+      142
+    ],
+    "performance": [
+      146,
+      197
+    ],
+    "within": [
+      147,
+      198
+    ],
+    "comprehensive": [
+      149
+    ],
+    "conceptual": [
+      150
+    ],
+    "framework.": [
+      151
+    ],
+    "Furthermore,": [
+      152
+    ],
+    "it": [
+      153
+    ],
+    "provide": [
+      156
+    ],
+    "practical": [
+      157
+    ],
+    "insights": [
+      158
+    ],
+    "for": [
+      159
+    ],
+    "managers,": [
+      162
+    ],
+    "organizational": [
+      163,
+      196
+    ],
+    "leaders,": [
+      164
+    ],
+    "policymakers": [
+      166
+    ],
+    "regarding": [
+      167
+    ],
+    "responsible": [
+      169
+    ],
+    "implementation": [
+      170
+    ],
+    "emphasizes": [
+      177
+    ],
+    "importance": [
+      179
+    ],
+    "transparent": [
+      181
+    ],
+    "equitable": [
+      185
+    ],
+    "workload": [
+      186
+    ],
+    "distribution,": [
+      187
+    ],
+    "technological": [
+      188
+    ],
+    "adaptability,": [
+      189
+    ],
+    "well-being": [
+      192
+    ],
+    "promoting": [
+      194
+    ],
+    "sustainable": [
+      195
+    ],
+    "RMG": [
+      200
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-11T1935Z",
+    "discovered_on": "2026-12-11",
+    "source": "openalex",
+    "facet": "F2",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22generative+AI%22+OR+%22generative+artificial+intelligence%22+OR+%22AI+assistant%22+OR+%22AI+adoption%22+OR+%22human-AI+collaboration%22+OR+%22AI+anxiety%22+OR+%22AI+awareness%22+OR+%22algorithmic+management%22+OR+%22generative+KI%22+OR+%22k%C3%BCnstliche+Intelligenz%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-12-04%2Cto_publication_date%3A2026-12-11%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "not_met",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "not_met"
+    },
+    "exclusion_signals": [],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

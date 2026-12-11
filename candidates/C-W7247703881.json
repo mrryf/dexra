@@ -1,0 +1,511 @@
+{
+  "id": "C-W7247703881",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7247703881",
+  "title": "I Use AI, But I Don’t Trust You To: Double Standards in Generative AI Usage in Collaboration",
+  "authors": [
+    "Hui Li",
+    "Jie Gu",
+    "Jian Mou"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-06",
+  "type": "article",
+  "language": "en",
+  "doi": "10.1080/10447318.2026.2762419",
+  "url": "https://doi.org/10.1080/10447318.2026.2762419",
+  "found_on": "International Journal of Human-Computer Interaction",
+  "abstract_inverted_index": {
+    "Generative": [
+      0
+    ],
+    "AI": [
+      1
+    ],
+    "(GenAI)": [
+      2
+    ],
+    "has": [
+      3
+    ],
+    "rapidly": [
+      4
+    ],
+    "diffused": [
+      5
+    ],
+    "into": [
+      6
+    ],
+    "knowledge": [
+      7
+    ],
+    "work,": [
+      8
+    ],
+    "introducing": [
+      9
+    ],
+    "a": [
+      10,
+      69
+    ],
+    "new": [
+      11
+    ],
+    "basis": [
+      12
+    ],
+    "on": [
+      13,
+      41
+    ],
+    "which": [
+      14
+    ],
+    "individuals": [
+      15,
+      89
+    ],
+    "may": [
+      16,
+      22
+    ],
+    "evaluate": [
+      17
+    ],
+    "potential": [
+      18
+    ],
+    "collaborators.": [
+      19,
+      111
+    ],
+    "GenAI": [
+      20,
+      36,
+      49,
+      65,
+      181
+    ],
+    "use": [
+      21,
+      37,
+      95
+    ],
+    "signal": [
+      23
+    ],
+    "enhanced": [
+      24
+    ],
+    "capability": [
+      25,
+      51,
+      101
+    ],
+    "while": [
+      26
+    ],
+    "evoking": [
+      27
+    ],
+    "concerns": [
+      28
+    ],
+    "about": [
+      29,
+      34
+    ],
+    "reduced": [
+      30
+    ],
+    "control,": [
+      31
+    ],
+    "raising": [
+      32
+    ],
+    "questions": [
+      33
+    ],
+    "how": [
+      35,
+      48
+    ],
+    "reshapes": [
+      38
+    ],
+    "collaboration.": [
+      39
+    ],
+    "Drawing": [
+      40
+    ],
+    "optimistic": [
+      42
+    ],
+    "bias": [
+      43
+    ],
+    "theory,": [
+      44
+    ],
+    "this": [
+      45,
+      130
+    ],
+    "study": [
+      46,
+      171
+    ],
+    "examines": [
+      47
+    ],
+    "agentic": [
+      50,
+      100
+    ],
+    "and": [
+      52,
+      78,
+      117,
+      159,
+      163
+    ],
+    "controllability": [
+      53,
+      113
+    ],
+    "loss": [
+      54,
+      114
+    ],
+    "perceptions": [
+      55
+    ],
+    "shape": [
+      56
+    ],
+    "individuals’": [
+      57
+    ],
+    "divergent": [
+      58
+    ],
+    "evaluations": [
+      59
+    ],
+    "of": [
+      60,
+      96,
+      109,
+      123,
+      141,
+      180
+    ],
+    "their": [
+      61,
+      103
+    ],
+    "own": [
+      62,
+      104
+    ],
+    "versus": [
+      63
+    ],
+    "others’": [
+      64
+    ],
+    "use.": [
+      66,
+      182
+    ],
+    "We": [
+      67
+    ],
+    "conducted": [
+      68
+    ],
+    "2": [
+      70,
+      72
+    ],
+    "×": [
+      71
+    ],
+    "between-subject": [
+      73
+    ],
+    "experiment": [
+      74
+    ],
+    "with": [
+      75,
+      156
+    ],
+    "245": [
+      76
+    ],
+    "participants": [
+      77
+    ],
+    "analyzed": [
+      79
+    ],
+    "the": [
+      80,
+      94,
+      138,
+      167,
+      177
+    ],
+    "data": [
+      81
+    ],
+    "using": [
+      82
+    ],
+    "structural": [
+      83
+    ],
+    "equation": [
+      84
+    ],
+    "modeling.": [
+      85
+    ],
+    "Results": [
+      86
+    ],
+    "reveal": [
+      87
+    ],
+    "that": [
+      88,
+      147
+    ],
+    "exhibit": [
+      90
+    ],
+    "double": [
+      91,
+      149
+    ],
+    "standards": [
+      92,
+      150
+    ],
+    "regarding": [
+      93
+    ],
+    "GenAI.": [
+      97
+    ],
+    "Individuals’": [
+      98
+    ],
+    "perceived": [
+      99
+    ],
+    "drives": [
+      102
+    ],
+    "adoption": [
+      105
+    ],
+    "but": [
+      106
+    ],
+    "not": [
+      107
+    ],
+    "acceptance": [
+      108
+    ],
+    "GenAI-using": [
+      110,
+      124
+    ],
+    "Perceived": [
+      112
+    ],
+    "triggers": [
+      115
+    ],
+    "emotional": [
+      116
+    ],
+    "cognitive": [
+      118
+    ],
+    "distrust,": [
+      119
+    ],
+    "leading": [
+      120
+    ],
+    "to": [
+      121,
+      176
+    ],
+    "avoidance": [
+      122
+    ],
+    "collaborators,": [
+      125
+    ],
+    "though": [
+      126
+    ],
+    "self-adoption": [
+      127
+    ],
+    "intention": [
+      128
+    ],
+    "mitigates": [
+      129
+    ],
+    "distrust.": [
+      131
+    ],
+    "Using": [
+      132
+    ],
+    "agent-based": [
+      133
+    ],
+    "modeling,": [
+      134
+    ],
+    "we": [
+      135
+    ],
+    "further": [
+      136
+    ],
+    "simulated": [
+      137
+    ],
+    "dynamic": [
+      139
+    ],
+    "evolution": [
+      140
+    ],
+    "organizational": [
+      142
+    ],
+    "collaboration": [
+      143,
+      152
+    ],
+    "networks.": [
+      144
+    ],
+    "Simulations": [
+      145
+    ],
+    "show": [
+      146
+    ],
+    "these": [
+      148
+    ],
+    "erode": [
+      151
+    ],
+    "networks": [
+      153
+    ],
+    "over": [
+      154
+    ],
+    "time,": [
+      155
+    ],
+    "network": [
+      157
+    ],
+    "density": [
+      158
+    ],
+    "clustering": [
+      160
+    ],
+    "coefficient": [
+      161
+    ],
+    "declining": [
+      162
+    ],
+    "assortativity": [
+      164
+    ],
+    "increasing,": [
+      165
+    ],
+    "deepening": [
+      166
+    ],
+    "user/non-user": [
+      168
+    ],
+    "divide.": [
+      169
+    ],
+    "This": [
+      170
+    ],
+    "extends": [
+      172
+    ],
+    "human-AI": [
+      173
+    ],
+    "interaction": [
+      174
+    ],
+    "research": [
+      175
+    ],
+    "social": [
+      178
+    ],
+    "consequences": [
+      179
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-11T1935Z",
+    "discovered_on": "2026-12-11",
+    "source": "openalex",
+    "facet": "F2",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22generative+AI%22+OR+%22generative+artificial+intelligence%22+OR+%22AI+assistant%22+OR+%22AI+adoption%22+OR+%22human-AI+collaboration%22+OR+%22AI+anxiety%22+OR+%22AI+awareness%22+OR+%22algorithmic+management%22+OR+%22generative+KI%22+OR+%22k%C3%BCnstliche+Intelligenz%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-12-04%2Cto_publication_date%3A2026-12-11%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "met",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "met"
+    },
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Consider inclusion",
+    "reason": "The study is a 2x2 experiment (245 participants) plus an agent-based simulation. It looks at why people adopt GenAI themselves but distrust and avoid collaborators who use it, and how this erodes organizational collaboration networks. It fits facet F2 (AI in knowledge work) and the usage and organisational impact types. The tool-related cause (perceived agentic capability and controllability loss) is a plausible digital lever. The criterion that tips it to Consider is work_context. The abstract frames the topic as knowledge work and organizational collaboration but never says who the participants were. They could be students or a general online sample, which would fall under the wrong-population signal. The reviewer should check the sample before approving. The psychological outcomes (distrust, avoidance) are about collaborators rather than employee strain, which sits at the edge of the impact criterion."
+  },
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

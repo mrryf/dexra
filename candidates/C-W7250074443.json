@@ -1,0 +1,548 @@
+{
+  "id": "C-W7250074443",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7250074443",
+  "title": "From risk lists to answerable decisions: a mechanism–institution–control framework for generative AI in employment and public administration",
+  "authors": [
+    "Sushanta Paul"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-09",
+  "type": "article",
+  "language": "en",
+  "doi": "10.1038/s44573-026-00053-7",
+  "url": "https://doi.org/10.1038/s44573-026-00053-7",
+  "found_on": "Scientific Reviews",
+  "abstract_inverted_index": {
+    "Generative": [
+      0
+    ],
+    "artificial": [
+      1,
+      128
+    ],
+    "intelligence": [
+      2,
+      129
+    ],
+    "(GenAI)": [
+      3
+    ],
+    "is": [
+      4,
+      124,
+      138,
+      163,
+      168,
+      175,
+      180
+    ],
+    "entering": [
+      5
+    ],
+    "employment": [
+      6,
+      108
+    ],
+    "and": [
+      7,
+      19,
+      34,
+      53,
+      71,
+      76,
+      79,
+      83,
+      88,
+      91,
+      94,
+      109,
+      112,
+      120,
+      150,
+      153,
+      165,
+      186,
+      196
+    ],
+    "public-administration": [
+      8
+    ],
+    "decisions": [
+      9
+    ],
+    "while": [
+      10
+    ],
+    "governance": [
+      11,
+      134
+    ],
+    "often": [
+      12
+    ],
+    "remains": [
+      13
+    ],
+    "organised": [
+      14
+    ],
+    "around": [
+      15
+    ],
+    "broad": [
+      16
+    ],
+    "risk": [
+      17
+    ],
+    "lists": [
+      18
+    ],
+    "generic": [
+      20
+    ],
+    "safeguards.": [
+      21
+    ],
+    "This": [
+      22,
+      173
+    ],
+    "narrative": [
+      23
+    ],
+    "review": [
+      24
+    ],
+    "offers": [
+      25
+    ],
+    "a": [
+      26,
+      154
+    ],
+    "mechanism-centred": [
+      27
+    ],
+    "synthesis": [
+      28,
+      174
+    ],
+    "of": [
+      29
+    ],
+    "69": [
+      30
+    ],
+    "scholarly,": [
+      31
+    ],
+    "methodological,": [
+      32
+    ],
+    "legal": [
+      33
+    ],
+    "institutional": [
+      35
+    ],
+    "sources,": [
+      36
+    ],
+    "asking": [
+      37
+    ],
+    "not": [
+      38,
+      169
+    ],
+    "only": [
+      39,
+      142
+    ],
+    "what": [
+      40
+    ],
+    "can": [
+      41,
+      50,
+      56
+    ],
+    "go": [
+      42
+    ],
+    "wrong": [
+      43
+    ],
+    "but": [
+      44
+    ],
+    "who": [
+      45
+    ],
+    "exercises": [
+      46
+    ],
+    "authority,": [
+      47,
+      146
+    ],
+    "which": [
+      48,
+      54
+    ],
+    "forum": [
+      49
+    ],
+    "demand": [
+      51
+    ],
+    "reasons,": [
+      52
+    ],
+    "control": [
+      55
+    ],
+    "interrupt": [
+      57
+    ],
+    "the": [
+      58,
+      166
+    ],
+    "pathway": [
+      59
+    ],
+    "to": [
+      60,
+      103,
+      113,
+      125,
+      157
+    ],
+    "harm.": [
+      61
+    ],
+    "It": [
+      62
+    ],
+    "identifies": [
+      63
+    ],
+    "eight": [
+      64
+    ],
+    "mechanisms:": [
+      65
+    ],
+    "unequal": [
+      66
+    ],
+    "treatment;": [
+      67
+    ],
+    "epistemic": [
+      68
+    ],
+    "unreliability;": [
+      69
+    ],
+    "opacity": [
+      70
+    ],
+    "explanation": [
+      72
+    ],
+    "failure;": [
+      73
+    ],
+    "fragmented": [
+      74
+    ],
+    "responsibility": [
+      75
+    ],
+    "answerability;": [
+      77
+    ],
+    "privacy": [
+      78
+    ],
+    "surveillance": [
+      80
+    ],
+    "intrusion;": [
+      81
+    ],
+    "security": [
+      82
+    ],
+    "system-integrity": [
+      84
+    ],
+    "compromise;": [
+      85
+    ],
+    "autonomy,": [
+      86
+    ],
+    "dignity": [
+      87
+    ],
+    "participation": [
+      89
+    ],
+    "erosion;": [
+      90
+    ],
+    "capability": [
+      92
+    ],
+    "erosion": [
+      93
+    ],
+    "displacement.": [
+      95
+    ],
+    "The": [
+      96
+    ],
+    "resulting": [
+      97
+    ],
+    "Mechanism–Institution–Control": [
+      98
+    ],
+    "framework": [
+      99,
+      167
+    ],
+    "links": [
+      100
+    ],
+    "these": [
+      101
+    ],
+    "mechanisms": [
+      102
+    ],
+    "distinct": [
+      104
+    ],
+    "accountability": [
+      105,
+      185
+    ],
+    "orders": [
+      106
+    ],
+    "in": [
+      107
+    ],
+    "public": [
+      110
+    ],
+    "administration": [
+      111
+    ],
+    "controls": [
+      114
+    ],
+    "across": [
+      115
+    ],
+    "anticipation,": [
+      116
+    ],
+    "in-use": [
+      117
+    ],
+    "verification,": [
+      118
+    ],
+    "contestation": [
+      119
+    ],
+    "remedy.": [
+      121
+    ],
+    "Its": [
+      122
+    ],
+    "contribution": [
+      123
+    ],
+    "turn": [
+      126
+    ],
+    "responsible": [
+      127
+    ],
+    "principles": [
+      130
+    ],
+    "into": [
+      131
+    ],
+    "operationalisable,": [
+      132
+    ],
+    "auditable": [
+      133
+    ],
+    "claims:": [
+      135
+    ],
+    "human": [
+      136
+    ],
+    "oversight": [
+      137
+    ],
+    "treated": [
+      139
+    ],
+    "as": [
+      140
+    ],
+    "meaningful": [
+      141
+    ],
+    "when": [
+      143
+    ],
+    "reviewers": [
+      144
+    ],
+    "have": [
+      145
+    ],
+    "evidence": [
+      147,
+      162,
+      183
+    ],
+    "access,": [
+      148
+    ],
+    "competence": [
+      149
+    ],
+    "time,": [
+      151
+    ],
+    "independence,": [
+      152
+    ],
+    "traceable": [
+      155
+    ],
+    "capacity": [
+      156
+    ],
+    "correct": [
+      158
+    ],
+    "decisions.": [
+      159
+    ],
+    "Direct": [
+      160
+    ],
+    "GenAI": [
+      161,
+      178
+    ],
+    "uneven,": [
+      164
+    ],
+    "yet": [
+      170
+    ],
+    "empirically": [
+      171
+    ],
+    "validated.": [
+      172
+    ],
+    "timely": [
+      176
+    ],
+    "because": [
+      177
+    ],
+    "adoption": [
+      179
+    ],
+    "outpacing": [
+      181
+    ],
+    "institution-specific": [
+      182
+    ],
+    "on": [
+      184
+    ],
+    "remedy,": [
+      187
+    ],
+    "with": [
+      188
+    ],
+    "direct": [
+      189
+    ],
+    "implications": [
+      190
+    ],
+    "for": [
+      191
+    ],
+    "workers,": [
+      192
+    ],
+    "applicants,": [
+      193
+    ],
+    "civil": [
+      194
+    ],
+    "servants": [
+      195
+    ],
+    "citizens.": [
+      197
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-11T1935Z",
+    "discovered_on": "2026-12-11",
+    "source": "openalex",
+    "facet": "F2",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22generative+AI%22+OR+%22generative+artificial+intelligence%22+OR+%22AI+assistant%22+OR+%22AI+adoption%22+OR+%22human-AI+collaboration%22+OR+%22AI+anxiety%22+OR+%22AI+awareness%22+OR+%22algorithmic+management%22+OR+%22generative+KI%22+OR+%22k%C3%BCnstliche+Intelligenz%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-12-04%2Cto_publication_date%3A2026-12-11%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "unclear",
+      "facet": "met",
+      "impact": "unclear",
+      "digital_lever": "met"
+    },
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Recommend rejection",
+    "reason": "This narrative review builds a governance and accountability framework for generative AI in hiring and public-administration decisions. It sorts eight harm mechanisms, such as unequal treatment, opacity and surveillance, and links them to oversight controls. The impact criterion tips it. It does not examine a psychological, performance-related or usage-related effect on employees, and the harms it names are legal and institutional, not employee outcomes. The work context is also weak. Applicants, civil servants and citizens are covered alongside workers, and the focus is public administration, not white-collar or knowledge work. The generative AI facet and the digital lever are met, but screening left work context and impact as unclear, and a closer reading resolves both against the scope. The framework has not been tested empirically."
+  },
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

@@ -1,0 +1,586 @@
+{
+  "id": "C-W7248771447",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7248771447",
+  "title": "From AI Adoption to Organisational Transformation: A Systematic Review of Artificial Intelligence-Enabled Human Resource Management, Performance, Decision Quality and Responsible Adoption",
+  "authors": [
+    "Fiacre Habimana",
+    "Kalulu Ronald",
+    "Oyyappan Duraipandi"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-09",
+  "type": "review",
+  "language": "en",
+  "doi": "10.37284/eajbe.9.4.6523",
+  "url": "https://doi.org/10.37284/eajbe.9.4.6523",
+  "found_on": "East African Journal of Business and Economics",
+  "abstract_inverted_index": {
+    "Background:": [
+      0
+    ],
+    "Artificial": [
+      1
+    ],
+    "intelligence-enabled": [
+      2
+    ],
+    "human": [
+      3,
+      93,
+      184
+    ],
+    "resource": [
+      4
+    ],
+    "management": [
+      5
+    ],
+    "(AI-HRM)": [
+      6
+    ],
+    "is": [
+      7
+    ],
+    "increasingly": [
+      8
+    ],
+    "used": [
+      9
+    ],
+    "to": [
+      10,
+      150,
+      158,
+      189
+    ],
+    "improve": [
+      11
+    ],
+    "organisational": [
+      12,
+      111
+    ],
+    "outcomes,": [
+      13,
+      54
+    ],
+    "yet": [
+      14
+    ],
+    "research": [
+      15
+    ],
+    "often": [
+      16
+    ],
+    "assumes": [
+      17
+    ],
+    "that": [
+      18
+    ],
+    "technological": [
+      19
+    ],
+    "adoption": [
+      20,
+      129
+    ],
+    "automatically": [
+      21
+    ],
+    "generates": [
+      22
+    ],
+    "performance": [
+      23,
+      75
+    ],
+    "gains.": [
+      24
+    ],
+    "Evidence": [
+      25
+    ],
+    "remains": [
+      26
+    ],
+    "limited,": [
+      27
+    ],
+    "particularly": [
+      28
+    ],
+    "in": [
+      29,
+      162
+    ],
+    "developing-country": [
+      30
+    ],
+    "public": [
+      31
+    ],
+    "sectors.": [
+      32
+    ],
+    "Methodology:": [
+      33
+    ],
+    "This": [
+      34
+    ],
+    "systematic": [
+      35
+    ],
+    "review": [
+      36,
+      139
+    ],
+    "synthesised": [
+      37
+    ],
+    "20": [
+      38
+    ],
+    "studies": [
+      39
+    ],
+    "from": [
+      40
+    ],
+    "Europe,": [
+      41
+    ],
+    "Asia,": [
+      42
+    ],
+    "the": [
+      43
+    ],
+    "Middle": [
+      44
+    ],
+    "East,": [
+      45
+    ],
+    "and": [
+      46,
+      55,
+      67,
+      91,
+      102,
+      113,
+      124,
+      166,
+      186,
+      195
+    ],
+    "Africa.": [
+      47
+    ],
+    "Data": [
+      48,
+      107
+    ],
+    "on": [
+      49,
+      84
+    ],
+    "contexts,": [
+      50
+    ],
+    "theories,": [
+      51
+    ],
+    "AI": [
+      52
+    ],
+    "applications,": [
+      53
+    ],
+    "implementation": [
+      56
+    ],
+    "conditions": [
+      57
+    ],
+    "were": [
+      58
+    ],
+    "analysed": [
+      59
+    ],
+    "using": [
+      60
+    ],
+    "Technology–Organisation–Environment": [
+      61
+    ],
+    "(TOE),": [
+      62
+    ],
+    "Ability–Motivation–Opportunity": [
+      63
+    ],
+    "(AMO),": [
+      64
+    ],
+    "Institutional": [
+      65
+    ],
+    "Theory,": [
+      66
+    ],
+    "Socio-Technical": [
+      68
+    ],
+    "Systems": [
+      69
+    ],
+    "(STS)": [
+      70
+    ],
+    "Theory.": [
+      71
+    ],
+    "Findings:": [
+      72
+    ],
+    "AI-HRM": [
+      73,
+      160
+    ],
+    "creates": [
+      74
+    ],
+    "potential": [
+      76
+    ],
+    "rather": [
+      77
+    ],
+    "than": [
+      78
+    ],
+    "guaranteed": [
+      79
+    ],
+    "value.": [
+      80
+    ],
+    "Its": [
+      81
+    ],
+    "effects": [
+      82
+    ],
+    "depend": [
+      83
+    ],
+    "digital": [
+      85,
+      109
+    ],
+    "ability,": [
+      86
+    ],
+    "trust,": [
+      87
+    ],
+    "motivation,": [
+      88
+    ],
+    "employee": [
+      89,
+      187
+    ],
+    "voice,": [
+      90
+    ],
+    "meaningful": [
+      92,
+      183
+    ],
+    "oversight.": [
+      94
+    ],
+    "Decision": [
+      95
+    ],
+    "quality": [
+      96
+    ],
+    "encompasses": [
+      97
+    ],
+    "contextual": [
+      98
+    ],
+    "appropriateness,": [
+      99
+    ],
+    "fairness,": [
+      100
+    ],
+    "transparency,": [
+      101
+    ],
+    "accountability": [
+      103
+    ],
+    "beyond": [
+      104
+    ],
+    "algorithmic": [
+      105
+    ],
+    "accuracy.": [
+      106
+    ],
+    "quality,": [
+      108
+    ],
+    "skills,": [
+      110
+    ],
+    "readiness,": [
+      112
+    ],
+    "institutional": [
+      114,
+      125,
+      193
+    ],
+    "context": [
+      115
+    ],
+    "shape": [
+      116
+    ],
+    "outcomes.": [
+      117
+    ],
+    "Limited": [
+      118
+    ],
+    "readiness": [
+      119
+    ],
+    "can": [
+      120
+    ],
+    "generate": [
+      121
+    ],
+    "socio-technical": [
+      122,
+      143
+    ],
+    "friction": [
+      123
+    ],
+    "decoupling;": [
+      126
+    ],
+    "whereby": [
+      127
+    ],
+    "formal": [
+      128
+    ],
+    "coexists": [
+      130
+    ],
+    "with": [
+      131
+    ],
+    "managerial": [
+      132
+    ],
+    "overrides": [
+      133
+    ],
+    "or": [
+      134
+    ],
+    "system": [
+      135
+    ],
+    "underutilisation.": [
+      136
+    ],
+    "Originality:": [
+      137
+    ],
+    "The": [
+      138
+    ],
+    "advances": [
+      140
+    ],
+    "a": [
+      141
+    ],
+    "conditional": [
+      142
+    ],
+    "model": [
+      144
+    ],
+    "positioning": [
+      145
+    ],
+    "responsible-AI": [
+      146
+    ],
+    "governance": [
+      147
+    ],
+    "as": [
+      148
+    ],
+    "integral": [
+      149
+    ],
+    "value": [
+      151
+    ],
+    "creation.": [
+      152
+    ],
+    "It": [
+      153
+    ],
+    "integrates": [
+      154
+    ],
+    "four": [
+      155
+    ],
+    "theoretical": [
+      156
+    ],
+    "perspectives": [
+      157
+    ],
+    "explain": [
+      159
+    ],
+    "outcomes": [
+      161
+    ],
+    "public-sector": [
+      163
+    ],
+    "contexts.": [
+      164
+    ],
+    "Practical": [
+      165
+    ],
+    "Policy": [
+      167
+    ],
+    "Implications:": [
+      168
+    ],
+    "Public": [
+      169
+    ],
+    "institutions": [
+      170
+    ],
+    "should": [
+      171
+    ],
+    "adopt": [
+      172
+    ],
+    "phased,": [
+      173
+    ],
+    "capability-focused": [
+      174
+    ],
+    "implementation,": [
+      175
+    ],
+    "supported": [
+      176
+    ],
+    "by": [
+      177
+    ],
+    "AI-literacy": [
+      178
+    ],
+    "training,": [
+      179
+    ],
+    "robust": [
+      180
+    ],
+    "data": [
+      181
+    ],
+    "governance,": [
+      182
+    ],
+    "oversight,": [
+      185
+    ],
+    "participation": [
+      188
+    ],
+    "promote": [
+      190
+    ],
+    "ethical": [
+      191
+    ],
+    "decisions,": [
+      192
+    ],
+    "legitimacy,": [
+      194
+    ],
+    "sustainable": [
+      196
+    ],
+    "utilisation.": [
+      197
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-11T1935Z",
+    "discovered_on": "2026-12-11",
+    "source": "openalex",
+    "facet": "F2",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22generative+AI%22+OR+%22generative+artificial+intelligence%22+OR+%22AI+assistant%22+OR+%22AI+adoption%22+OR+%22human-AI+collaboration%22+OR+%22AI+anxiety%22+OR+%22AI+awareness%22+OR+%22algorithmic+management%22+OR+%22generative+KI%22+OR+%22k%C3%BCnstliche+Intelligenz%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-12-04%2Cto_publication_date%3A2026-12-11%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "met",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "met"
+    },
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Consider inclusion",
+    "reason": "This systematic review of 20 studies asks when AI-enabled HR management tools produce performance gains and good decisions in organisations, mainly public-sector ones. It tests whether adoption alone is enough. Screening marked all four criteria as met, and the F2 facet, the performance and usage outcomes and the digital tool as cause fit the scope. Three points stay open. First, AI-HRM is largely people analytics and algorithmic HR decision-making, which the scope excludes for now, so the digital_lever criterion is at the edge. Second, the outcomes are organisational performance and decision quality, not employees' psychological experience. Employee trust, motivation and voice appear only as conditions. Third, the abstract does not say whether the population is white-collar or knowledge workers. The reviewer should decide whether this counts as a mixed case (digital cause, organisational remedy) or falls under the people-analytics exclusion."
+  },
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

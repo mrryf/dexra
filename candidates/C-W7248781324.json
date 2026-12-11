@@ -1,0 +1,495 @@
+{
+  "id": "C-W7248781324",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7248781324",
+  "title": "Artificial Intelligence and Employees’ Psychological Well-being in the Workplace: A Systematic Review",
+  "authors": [
+    "Moch Athallah Aldiansyah Aldiansyah",
+    "Olievia Prabandini Mulyana"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-07",
+  "type": "review",
+  "language": "en",
+  "doi": "10.12928/jehcp.vi.33010",
+  "url": "https://doi.org/10.12928/jehcp.vi.33010",
+  "found_on": "Journal of Educational Health and Community Psychology",
+  "abstract_inverted_index": {
+    "The": [
+      0
+    ],
+    "integration": [
+      1
+    ],
+    "of": [
+      2,
+      85,
+      110,
+      166,
+      172
+    ],
+    "artificial": [
+      3
+    ],
+    "intelligence": [
+      4
+    ],
+    "(AI)": [
+      5
+    ],
+    "into": [
+      6
+    ],
+    "the": [
+      7,
+      52,
+      159,
+      163,
+      180
+    ],
+    "workplace": [
+      8,
+      26,
+      95,
+      140,
+      167
+    ],
+    "raises": [
+      9
+    ],
+    "questions": [
+      10
+    ],
+    "about": [
+      11
+    ],
+    "its": [
+      12
+    ],
+    "implications": [
+      13,
+      165
+    ],
+    "for": [
+      14,
+      128
+    ],
+    "employee": [
+      15,
+      174
+    ],
+    "psychological": [
+      16,
+      30,
+      164
+    ],
+    "well-being.": [
+      17,
+      141
+    ],
+    "This": [
+      18
+    ],
+    "systematic": [
+      19
+    ],
+    "review": [
+      20,
+      53,
+      71
+    ],
+    "synthesized": [
+      21,
+      66
+    ],
+    "evidence": [
+      22
+    ],
+    "on": [
+      23,
+      46
+    ],
+    "associations": [
+      24,
+      125
+    ],
+    "between": [
+      25
+    ],
+    "AI": [
+      27,
+      80,
+      86,
+      105,
+      133,
+      145,
+      150,
+      168
+    ],
+    "and": [
+      28,
+      32,
+      42,
+      51,
+      82,
+      94,
+      96,
+      108,
+      122,
+      154,
+      176
+    ],
+    "employees’": [
+      29
+    ],
+    "outcomes": [
+      31
+    ],
+    "examined": [
+      33,
+      73
+    ],
+    "factors": [
+      34
+    ],
+    "associated": [
+      35,
+      88,
+      115,
+      138
+    ],
+    "with": [
+      36,
+      58,
+      89,
+      116,
+      139
+    ],
+    "variation": [
+      37
+    ],
+    "in": [
+      38,
+      56,
+      99
+    ],
+    "these": [
+      39
+    ],
+    "relationships.": [
+      40
+    ],
+    "Scopus": [
+      41
+    ],
+    "PubMed": [
+      43
+    ],
+    "were": [
+      44,
+      65,
+      87,
+      114,
+      126
+    ],
+    "searched": [
+      45
+    ],
+    "[insert": [
+      47
+    ],
+    "final": [
+      48
+    ],
+    "search": [
+      49
+    ],
+    "date],": [
+      50
+    ],
+    "was": [
+      54,
+      72,
+      135
+    ],
+    "reported": [
+      55
+    ],
+    "accordance": [
+      57
+    ],
+    "PRISMA": [
+      59
+    ],
+    "2020.": [
+      60
+    ],
+    "Eleven": [
+      61
+    ],
+    "primary": [
+      62
+    ],
+    "quantitative": [
+      63
+    ],
+    "studies": [
+      64
+    ],
+    "narratively,": [
+      67
+    ],
+    "while": [
+      68
+    ],
+    "one": [
+      69
+    ],
+    "scoping": [
+      70
+    ],
+    "separately.": [
+      74
+    ],
+    "Findings": [
+      75
+    ],
+    "varied": [
+      76
+    ],
+    "across": [
+      77,
+      170
+    ],
+    "studies.": [
+      78
+    ],
+    "Actual": [
+      79
+    ],
+    "use": [
+      81,
+      134,
+      146
+    ],
+    "personalized": [
+      83
+    ],
+    "appropriation": [
+      84
+    ],
+    "greater": [
+      90
+    ],
+    "work": [
+      91
+    ],
+    "meaningfulness,": [
+      92
+    ],
+    "engagement,": [
+      93
+    ],
+    "social": [
+      97
+    ],
+    "well-being": [
+      98
+    ],
+    "several": [
+      100
+    ],
+    "samples.": [
+      101
+    ],
+    "AI-related": [
+      102
+    ],
+    "job": [
+      103,
+      152
+    ],
+    "insecurity,": [
+      104
+    ],
+    "awareness,": [
+      106
+    ],
+    "technostress,": [
+      107
+    ],
+    "fear": [
+      109
+    ],
+    "being": [
+      111
+    ],
+    "left": [
+      112
+    ],
+    "behind": [
+      113
+    ],
+    "adverse": [
+      117
+    ],
+    "outcomes,": [
+      118
+    ],
+    "including": [
+      119
+    ],
+    "anxiety,": [
+      120,
+      147
+    ],
+    "exhaustion,": [
+      121
+    ],
+    "burnout.": [
+      123
+    ],
+    "Some": [
+      124
+    ],
+    "nonsignificant;": [
+      127
+    ],
+    "example,": [
+      129
+    ],
+    "need": [
+      130
+    ],
+    "satisfaction": [
+      131
+    ],
+    "during": [
+      132
+    ],
+    "not": [
+      136
+    ],
+    "significantly": [
+      137
+    ],
+    "Examined": [
+      142
+    ],
+    "moderators": [
+      143
+    ],
+    "included": [
+      144
+    ],
+    "technological": [
+      148
+    ],
+    "or": [
+      149,
+      183
+    ],
+    "self-efficacy,": [
+      151
+    ],
+    "crafting,": [
+      153
+    ],
+    "human–AI": [
+      155
+    ],
+    "collaboration": [
+      156
+    ],
+    "quality.": [
+      157
+    ],
+    "Overall,": [
+      158
+    ],
+    "findings": [
+      160
+    ],
+    "suggest": [
+      161
+    ],
+    "that": [
+      162
+    ],
+    "vary": [
+      169
+    ],
+    "forms": [
+      171
+    ],
+    "use,": [
+      173
+    ],
+    "experiences,": [
+      175
+    ],
+    "contextual": [
+      177
+    ],
+    "conditions.": [
+      178
+    ],
+    "However,": [
+      179
+    ],
+    "predominantly": [
+      181
+    ],
+    "cross-sectional": [
+      182
+    ],
+    "short-lagged": [
+      184
+    ],
+    "self-report": [
+      185
+    ],
+    "designs": [
+      186
+    ],
+    "limit": [
+      187
+    ],
+    "causal": [
+      188
+    ],
+    "inference.": [
+      189
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-11T1935Z",
+    "discovered_on": "2026-12-11",
+    "source": "openalex",
+    "facet": "F2",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22generative+AI%22+OR+%22generative+artificial+intelligence%22+OR+%22AI+assistant%22+OR+%22AI+adoption%22+OR+%22human-AI+collaboration%22+OR+%22AI+anxiety%22+OR+%22AI+awareness%22+OR+%22algorithmic+management%22+OR+%22generative+KI%22+OR+%22k%C3%BCnstliche+Intelligenz%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-12-04%2Cto_publication_date%3A2026-12-11%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "unclear",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "met"
+    },
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Consider inclusion",
+    "reason": "This systematic review pulls together 11 quantitative studies on how AI use at work relates to employees' psychological outcomes. Positive outcomes include meaningfulness, engagement and well-being. Adverse ones include AI-related job insecurity, technostress, anxiety and burnout. The facet (AI in knowledge work), the impact (psychological) and the digital lever (AI tools) all fit the scope. The work_context criterion that screening left unclear tips the recommendation. The abstract speaks of employees and the workplace, but it never says whether the samples are white-collar or knowledge workers, which the scope requires. The reviewer should check that, and should also note that the abstract still contains the unfilled placeholder '[insert final search date]'."
+  },
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

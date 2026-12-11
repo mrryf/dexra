@@ -1,0 +1,402 @@
+{
+  "id": "C-W7250210105",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7250210105",
+  "title": "Study of Gig Workers and Hybrid Work Culture in India's IT Sector Via AI-Driven Algorithmic Management",
+  "authors": [
+    "Rupa Majumdar",
+    "Anshika Gupta",
+    "Shine David"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-10",
+  "type": "article",
+  "language": "en",
+  "doi": "10.38124/ijisrt/26dec312",
+  "url": "https://doi.org/10.38124/ijisrt/26dec312",
+  "found_on": "International Journal of Innovative Science and Research Technology (IJISRT)",
+  "abstract_inverted_index": {
+    "The": [
+      0,
+      64,
+      101,
+      130
+    ],
+    "paper": [
+      1,
+      132
+    ],
+    "examines": [
+      2
+    ],
+    "how": [
+      3
+    ],
+    "AI-powered": [
+      4
+    ],
+    "algorithmic": [
+      5,
+      49,
+      72
+    ],
+    "management": [
+      6
+    ],
+    "can": [
+      7,
+      108
+    ],
+    "influence": [
+      8
+    ],
+    "the": [
+      9,
+      12,
+      19,
+      34,
+      45,
+      55,
+      59,
+      62,
+      137,
+      144
+    ],
+    "formation": [
+      10
+    ],
+    "of": [
+      11,
+      28,
+      48,
+      61,
+      67,
+      95,
+      128,
+      139,
+      148
+    ],
+    "gig": [
+      13
+    ],
+    "and": [
+      14,
+      41,
+      71,
+      84,
+      98,
+      125
+    ],
+    "hybrid": [
+      15
+    ],
+    "worker": [
+      16,
+      42,
+      123
+    ],
+    "cultures": [
+      17
+    ],
+    "in": [
+      18,
+      75,
+      86,
+      111,
+      115,
+      143,
+      150
+    ],
+    "Indian": [
+      20
+    ],
+    "IT": [
+      21,
+      30,
+      146
+    ],
+    "industry.": [
+      22
+    ],
+    "Based": [
+      23
+    ],
+    "on": [
+      24,
+      82
+    ],
+    "a": [
+      25,
+      78,
+      113
+    ],
+    "quantitative": [
+      26
+    ],
+    "survey": [
+      27
+    ],
+    "159": [
+      29
+    ],
+    "professionals": [
+      31
+    ],
+    "(conducted": [
+      32
+    ],
+    "crosssectionally),": [
+      33
+    ],
+    "study": [
+      35
+    ],
+    "investigates": [
+      36
+    ],
+    "operational": [
+      37
+    ],
+    "efficiency,": [
+      38,
+      116
+    ],
+    "surveillance": [
+      39,
+      96
+    ],
+    "mechanisms,": [
+      40
+    ],
+    "well-being": [
+      43,
+      60,
+      68
+    ],
+    "as": [
+      44
+    ],
+    "main": [
+      46
+    ],
+    "aspects": [
+      47
+    ],
+    "management.": [
+      50
+    ],
+    "Path": [
+      51
+    ],
+    "analysis": [
+      52
+    ],
+    "showed": [
+      53
+    ],
+    "that": [
+      54,
+      104
+    ],
+    "central": [
+      56
+    ],
+    "mediator": [
+      57
+    ],
+    "is": [
+      58,
+      119
+    ],
+    "workers.": [
+      63
+    ],
+    "strongest": [
+      65
+    ],
+    "predictors": [
+      66
+    ],
+    "became": [
+      69
+    ],
+    "autonomy": [
+      70,
+      124
+    ],
+    "transparency": [
+      73,
+      126
+    ],
+    "that,": [
+      74
+    ],
+    "turn,": [
+      76
+    ],
+    "had": [
+      77
+    ],
+    "considerable": [
+      79
+    ],
+    "positive": [
+      80
+    ],
+    "impact": [
+      81
+    ],
+    "productivity": [
+      83
+    ],
+    "trust": [
+      85
+    ],
+    "AI": [
+      87,
+      106,
+      142
+    ],
+    "systems.": [
+      88
+    ],
+    "Conversely,": [
+      89
+    ],
+    "there": [
+      90
+    ],
+    "was": [
+      91
+    ],
+    "low": [
+      92
+    ],
+    "direct": [
+      93
+    ],
+    "effect": [
+      94
+    ],
+    "intensity": [
+      97
+    ],
+    "income": [
+      99
+    ],
+    "precarity.": [
+      100
+    ],
+    "results": [
+      102
+    ],
+    "suggest": [
+      103
+    ],
+    "although": [
+      105
+    ],
+    "tools": [
+      107
+    ],
+    "be": [
+      109
+    ],
+    "effective": [
+      110
+    ],
+    "providing": [
+      112
+    ],
+    "gain": [
+      114
+    ],
+    "their": [
+      117
+    ],
+    "effectiveness": [
+      118
+    ],
+    "conditional": [
+      120
+    ],
+    "upon": [
+      121
+    ],
+    "encouraging": [
+      122
+    ],
+    "instead": [
+      127
+    ],
+    "control.": [
+      129
+    ],
+    "research": [
+      131
+    ],
+    "adds": [
+      133
+    ],
+    "empirical": [
+      134
+    ],
+    "data": [
+      135
+    ],
+    "towards": [
+      136
+    ],
+    "establishment": [
+      138
+    ],
+    "human-centred,": [
+      140
+    ],
+    "ethical": [
+      141
+    ],
+    "expanding": [
+      145
+    ],
+    "workforce": [
+      147
+    ],
+    "gig-hybrids": [
+      149
+    ],
+    "India.": [
+      151
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-11T1935Z",
+    "discovered_on": "2026-12-11",
+    "source": "openalex",
+    "facet": "F2",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22generative+AI%22+OR+%22generative+artificial+intelligence%22+OR+%22AI+assistant%22+OR+%22AI+adoption%22+OR+%22human-AI+collaboration%22+OR+%22AI+anxiety%22+OR+%22AI+awareness%22+OR+%22algorithmic+management%22+OR+%22generative+KI%22+OR+%22k%C3%BCnstliche+Intelligenz%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-12-04%2Cto_publication_date%3A2026-12-11%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "met",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "unclear"
+    },
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Consider inclusion",
+    "reason": "The study surveys 159 IT professionals in India on AI-driven algorithmic management. It tests whether worker well-being mediates the link from autonomy and algorithmic transparency to productivity and trust in AI systems. Work context, facet F2 (algorithmic management is a listed F2 term) and impact (well-being, productivity, trust) fit the scope. Screening left digital_lever as unclear. The cause looks digital, since it concerns the design of AI systems, transparency and autonomy, but the abstract does not say how far these can be shaped by digital means. Two exclusions touch the study. Surveillance is one of its three measured aspects, and the title frames the sample as gig and hybrid workers. Digital monitoring and hybrid work as a form of work are both excluded for now. The lever criterion and these exclusion edges need the reviewer's judgement. The gig-worker element may also put part of the population outside white-collar knowledge work, although the sample is IT professionals."
+  },
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

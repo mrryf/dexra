@@ -1,0 +1,323 @@
+{
+  "id": "C-W7247105166",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7247105166",
+  "title": "Machine Learning Applications for Workforce Performance Evaluation in Public Procurement and Supply Chains",
+  "authors": [
+    "Mussavir Mustafa Shaikh"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-06",
+  "type": "article",
+  "language": "en",
+  "doi": "10.70445/gtst.2.6.2026.21-44",
+  "url": "https://doi.org/10.70445/gtst.2.6.2026.21-44",
+  "found_on": "Global Trends in Science and Technology",
+  "abstract_inverted_index": {
+    "Data": [
+      0
+    ],
+    "analysis": [
+      1
+    ],
+    "and": [
+      2,
+      20,
+      24,
+      47,
+      58,
+      68,
+      78,
+      95,
+      98,
+      111
+    ],
+    "predictive": [
+      3
+    ],
+    "decision": [
+      4
+    ],
+    "making": [
+      5
+    ],
+    "are": [
+      6,
+      81
+    ],
+    "essential": [
+      7
+    ],
+    "for": [
+      8,
+      50
+    ],
+    "today": [
+      9
+    ],
+    "to": [
+      10,
+      90,
+      104
+    ],
+    "optimize": [
+      11
+    ],
+    "the": [
+      12,
+      15,
+      38
+    ],
+    "performance": [
+      13,
+      57,
+      64
+    ],
+    "of": [
+      14,
+      40
+    ],
+    "workforce": [
+      16,
+      96
+    ],
+    "in": [
+      17,
+      25,
+      107
+    ],
+    "public": [
+      18
+    ],
+    "procurement": [
+      19,
+      54
+    ],
+    "supply": [
+      21
+    ],
+    "chain": [
+      22
+    ],
+    "management,": [
+      23,
+      97
+    ],
+    "this": [
+      26
+    ],
+    "context": [
+      27
+    ],
+    "machine": [
+      28
+    ],
+    "learning": [
+      29,
+      49,
+      77
+    ],
+    "(ML)": [
+      30
+    ],
+    "is": [
+      31
+    ],
+    "an": [
+      32,
+      108
+    ],
+    "important": [
+      33
+    ],
+    "technology.": [
+      34
+    ],
+    "This": [
+      35
+    ],
+    "review": [
+      36,
+      85
+    ],
+    "covers": [
+      37
+    ],
+    "use": [
+      39
+    ],
+    "ML": [
+      41,
+      88,
+      106
+    ],
+    "methods": [
+      42
+    ],
+    "such": [
+      43
+    ],
+    "as": [
+      44
+    ],
+    "supervised,": [
+      45
+    ],
+    "unsupervised,": [
+      46
+    ],
+    "deep": [
+      48
+    ],
+    "assessing": [
+      51
+    ],
+    "employee": [
+      52
+    ],
+    "productivity,": [
+      53
+    ],
+    "efficiency,": [
+      55,
+      93
+    ],
+    "supplier": [
+      56
+    ],
+    "logistics": [
+      59
+    ],
+    "operations.": [
+      60
+    ],
+    "Major": [
+      61
+    ],
+    "data": [
+      62
+    ],
+    "sources,": [
+      63
+    ],
+    "metrics,": [
+      65
+    ],
+    "benefits,": [
+      66
+    ],
+    "challenges,": [
+      67
+    ],
+    "emerging": [
+      69
+    ],
+    "trends": [
+      70
+    ],
+    "like": [
+      71
+    ],
+    "Explainable": [
+      72
+    ],
+    "AI,": [
+      73,
+      75
+    ],
+    "Generative": [
+      74
+    ],
+    "federated": [
+      76
+    ],
+    "digital": [
+      79
+    ],
+    "twins": [
+      80
+    ],
+    "also": [
+      82
+    ],
+    "discussed.": [
+      83
+    ],
+    "The": [
+      84
+    ],
+    "concludes": [
+      86
+    ],
+    "that": [
+      87,
+      99
+    ],
+    "helps": [
+      89
+    ],
+    "enhance": [
+      91
+    ],
+    "operational": [
+      92
+    ],
+    "transparency,": [
+      94
+    ],
+    "attention": [
+      100
+    ],
+    "must": [
+      101
+    ],
+    "be": [
+      102
+    ],
+    "paid": [
+      103
+    ],
+    "implementing": [
+      105
+    ],
+    "ethical,": [
+      109
+    ],
+    "interpretable,": [
+      110
+    ],
+    "sustainable": [
+      112
+    ],
+    "way.": [
+      113
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-11T1935Z",
+    "discovered_on": "2026-12-11",
+    "source": "openalex",
+    "facet": "F2",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22generative+AI%22+OR+%22generative+artificial+intelligence%22+OR+%22AI+assistant%22+OR+%22AI+adoption%22+OR+%22human-AI+collaboration%22+OR+%22AI+anxiety%22+OR+%22AI+awareness%22+OR+%22algorithmic+management%22+OR+%22generative+KI%22+OR+%22k%C3%BCnstliche+Intelligenz%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-12-04%2Cto_publication_date%3A2026-12-11%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "unclear",
+      "facet": "met",
+      "impact": "unclear",
+      "digital_lever": "not_met"
+    },
+    "exclusion_signals": [],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

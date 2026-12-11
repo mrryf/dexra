@@ -1,0 +1,419 @@
+{
+  "id": "C-W7250248655",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7250248655",
+  "title": "AI acceptance and application needs in social work: a TAM perspective",
+  "authors": [
+    "Yu-Hsien Chiang",
+    "He-chiun Liou"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-10",
+  "type": "article",
+  "language": "en",
+  "doi": "10.1080/02650533.2026.2773025",
+  "url": "https://doi.org/10.1080/02650533.2026.2773025",
+  "found_on": "Journal of Social Work Practice",
+  "abstract_inverted_index": {
+    "Artificial": [
+      0
+    ],
+    "intelligence": [
+      1
+    ],
+    "(AI)": [
+      2
+    ],
+    "adoption": [
+      3
+    ],
+    "in": [
+      4,
+      24,
+      47,
+      77
+    ],
+    "social": [
+      5,
+      45,
+      111
+    ],
+    "work": [
+      6
+    ],
+    "remains": [
+      7
+    ],
+    "underexamined,": [
+      8
+    ],
+    "particularly": [
+      9
+    ],
+    "outside": [
+      10
+    ],
+    "Western": [
+      11
+    ],
+    "contexts": [
+      12
+    ],
+    "and": [
+      13,
+      21,
+      39,
+      55,
+      64,
+      73,
+      118,
+      134,
+      139,
+      147
+    ],
+    "within": [
+      14
+    ],
+    "debates": [
+      15
+    ],
+    "on": [
+      16
+    ],
+    "professional": [
+      17
+    ],
+    "well-being,": [
+      18
+    ],
+    "participatory": [
+      19
+    ],
+    "governance,": [
+      20
+    ],
+    "power": [
+      22
+    ],
+    "dynamics": [
+      23
+    ],
+    "digital": [
+      25,
+      135
+    ],
+    "welfare.": [
+      26
+    ],
+    "Guided": [
+      27
+    ],
+    "by": [
+      28
+    ],
+    "the": [
+      29,
+      84,
+      122,
+      143
+    ],
+    "Technology": [
+      30
+    ],
+    "Acceptance": [
+      31
+    ],
+    "Model": [
+      32
+    ],
+    "(TAM),": [
+      33
+    ],
+    "this": [
+      34
+    ],
+    "study": [
+      35
+    ],
+    "examined": [
+      36
+    ],
+    "AI": [
+      37,
+      62,
+      71,
+      80,
+      88,
+      100,
+      114,
+      137
+    ],
+    "acceptance": [
+      38
+    ],
+    "practice": [
+      40,
+      89,
+      141
+    ],
+    "application": [
+      41,
+      90,
+      103
+    ],
+    "needs": [
+      42,
+      82,
+      91,
+      104
+    ],
+    "among": [
+      43
+    ],
+    "392": [
+      44
+    ],
+    "workers": [
+      46,
+      112
+    ],
+    "Taiwan.": [
+      48
+    ],
+    "Analyses": [
+      49
+    ],
+    "included": [
+      50
+    ],
+    "descriptive": [
+      51
+    ],
+    "statistics,": [
+      52
+    ],
+    "correlation": [
+      53
+    ],
+    "analysis,": [
+      54
+    ],
+    "hierarchical": [
+      56
+    ],
+    "multiple": [
+      57
+    ],
+    "regression.": [
+      58
+    ],
+    "Participants": [
+      59
+    ],
+    "reported": [
+      60
+    ],
+    "moderate": [
+      61
+    ],
+    "awareness": [
+      63,
+      101,
+      130
+    ],
+    "use": [
+      65
+    ],
+    "experience": [
+      66
+    ],
+    "but": [
+      67
+    ],
+    "high": [
+      68
+    ],
+    "recognition": [
+      69
+    ],
+    "of": [
+      70,
+      87,
+      124,
+      131,
+      145
+    ],
+    "learning": [
+      72
+    ],
+    "willingness": [
+      74
+    ],
+    "to": [
+      75
+    ],
+    "participate": [
+      76
+    ],
+    "AI-related": [
+      78
+    ],
+    "training.": [
+      79
+    ],
+    "functional": [
+      81
+    ],
+    "were": [
+      83
+    ],
+    "strongest": [
+      85
+    ],
+    "predictor": [
+      86
+    ],
+    "(β": [
+      92
+    ],
+    "=": [
+      93
+    ],
+    ".606,": [
+      94
+    ],
+    "p": [
+      95
+    ],
+    "<": [
+      96
+    ],
+    ".001),": [
+      97
+    ],
+    "whereas": [
+      98
+    ],
+    "greater": [
+      99
+    ],
+    "predicted": [
+      102
+    ],
+    "after": [
+      105
+    ],
+    "controlling": [
+      106
+    ],
+    "for": [
+      107,
+      115
+    ],
+    "variables.": [
+      108
+    ],
+    "Findings": [
+      109
+    ],
+    "show": [
+      110
+    ],
+    "value": [
+      113
+    ],
+    "administrative": [
+      116
+    ],
+    "efficiency": [
+      117
+    ],
+    "decision": [
+      119
+    ],
+    "support,": [
+      120
+    ],
+    "highlighting": [
+      121
+    ],
+    "importance": [
+      123
+    ],
+    "function-oriented": [
+      125
+    ],
+    "implementation,": [
+      126
+    ],
+    "stakeholder": [
+      127
+    ],
+    "co-design,": [
+      128
+    ],
+    "critical": [
+      129
+    ],
+    "technological": [
+      132
+    ],
+    "coercion": [
+      133
+    ],
+    "vulnerability,": [
+      136
+    ],
+    "education,": [
+      138
+    ],
+    "ethical": [
+      140
+    ],
+    "promotes": [
+      142
+    ],
+    "well-being": [
+      144
+    ],
+    "practitioners": [
+      146
+    ],
+    "service": [
+      148
+    ],
+    "users.": [
+      149
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-11T1935Z",
+    "discovered_on": "2026-12-11",
+    "source": "openalex",
+    "facet": "F2",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22generative+AI%22+OR+%22generative+artificial+intelligence%22+OR+%22AI+assistant%22+OR+%22AI+adoption%22+OR+%22human-AI+collaboration%22+OR+%22AI+anxiety%22+OR+%22AI+awareness%22+OR+%22algorithmic+management%22+OR+%22generative+KI%22+OR+%22k%C3%BCnstliche+Intelligenz%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-12-04%2Cto_publication_date%3A2026-12-11%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "unclear",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "met"
+    },
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Consider inclusion",
+    "reason": "The study uses the Technology Acceptance Model to look at how 392 social workers in Taiwan accept AI tools and what they need from them in practice. The facet (AI in work, with an adoption and training angle), the impact (usage and acceptance) and the digital lever (AI tools and AI education) are met. The work_context criterion stays open, as screening also found. The sample is practising professionals, but the abstract does not say whether they are employees or whether social work counts as white-collar or knowledge work, which the scope requires. The well-being wording refers to practitioners and service users in general. It is not a measured outcome, so the main effect under study is acceptance. A reviewer should decide whether this population fits the scope."
+  },
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

@@ -12,7 +12,8 @@ allowed-tools:
   - Bash(git add candidates runs)
   - Bash(git commit -m *)
   - Bash(git push -u origin HEAD)
-  - Bash(gh pr create *)
+  - Bash(git branch --show-current)
+  - Bash(gh api repos/mrryf/dexra/pulls *)
 disallowed-tools: WebSearch, WebFetch
 ---
 
@@ -98,7 +99,15 @@ You need `run_id` and `summary_file` from the discovery. In the commands below, 
    git push -u origin HEAD
    ```
 
-10. **Open the pull request** against `main` with `gh pr create`. Title: `Flow 1 run <run>: candidate queue`. The body holds:
+10. **Open the pull request** against `main`:
+
+    ```
+    gh api repos/mrryf/dexra/pulls -f title="Flow 1 run <run>: candidate queue" -f head="<branch>" -f base=main -F body=@<body file> --jq .html_url
+    ```
+
+    `<branch>` is the branch of the run, as `git branch --show-current` prints it. The command prints the link of the pull request. Do not use `gh pr create`: a cloud session cannot run it.
+
+    The body holds:
 
     - the facet and the time window of the run;
     - the numbers from the run manifest: hits, duplicates, candidates, without DOI, without abstract, screened, passed screening;
@@ -108,7 +117,7 @@ You need `run_id` and `summary_file` from the discovery. In the commands below, 
       python3 "${CLAUDE_PROJECT_DIR}/scripts/decisions.py" checklist --run-id <run>
       ```
 
-    Build the body in a file and pass it with `--body-file`, so that the checklist arrives unchanged; do not retype it.
+    Build the body in a file and pass it as `<body file>`, so that the checklist arrives unchanged; do not retype it.
 
     The reviewer decides by ticking boxes in this checklist. Never tick or untick a box, and do not change the checklist once the pull request is open. Do not merge the pull request.
 

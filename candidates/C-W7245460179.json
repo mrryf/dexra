@@ -1,0 +1,509 @@
+{
+  "id": "C-W7245460179",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7245460179",
+  "title": "Balancing Engagement and Escapement - A Qualitative Study of Emotions Among Call Center Workers",
+  "authors": [
+    "Beatrice Almroth"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-04",
+  "type": "article",
+  "language": "en",
+  "doi": null,
+  "url": "https://hdl.handle.net/2077/93805",
+  "found_on": "Gothenburg University Publications Electronic Archive (Gothenburg University)",
+  "abstract_inverted_index": {
+    "This": [
+      0
+    ],
+    "study": [
+      1,
+      99,
+      160
+    ],
+    "explores": [
+      2
+    ],
+    "how": [
+      3,
+      18,
+      61,
+      139
+    ],
+    "digitalized": [
+      4
+    ],
+    "remote": [
+      5,
+      27,
+      105,
+      143
+    ],
+    "work": [
+      6
+    ],
+    "in": [
+      7,
+      54,
+      126,
+      142,
+      170
+    ],
+    "call": [
+      8,
+      19,
+      55,
+      106
+    ],
+    "centers": [
+      9
+    ],
+    "reshapes": [
+      10
+    ],
+    "emotional": [
+      11,
+      24,
+      114,
+      131,
+      140,
+      157,
+      168,
+      187
+    ],
+    "labor.": [
+      12,
+      135
+    ],
+    "The": [
+      13,
+      41,
+      109,
+      159
+    ],
+    "aim": [
+      14
+    ],
+    "is": [
+      15,
+      43,
+      145
+    ],
+    "to": [
+      16,
+      162
+    ],
+    "investigate": [
+      17
+    ],
+    "center": [
+      20,
+      56,
+      107
+    ],
+    "workers": [
+      21,
+      123
+    ],
+    "navigate": [
+      22
+    ],
+    "the": [
+      23,
+      69,
+      98,
+      130,
+      181,
+      184,
+      190
+    ],
+    "demands": [
+      25,
+      132
+    ],
+    "of": [
+      26,
+      71,
+      86,
+      133,
+      167,
+      186,
+      192
+    ],
+    "customer": [
+      28
+    ],
+    "service": [
+      29
+    ],
+    "under": [
+      30
+    ],
+    "conditions": [
+      31
+    ],
+    "shaped": [
+      32
+    ],
+    "by": [
+      33,
+      45
+    ],
+    "algorithmic": [
+      34
+    ],
+    "monitoring,": [
+      35
+    ],
+    "AI": [
+      36
+    ],
+    "tools,": [
+      37
+    ],
+    "and": [
+      38,
+      60,
+      93,
+      118,
+      156,
+      189
+    ],
+    "performance": [
+      39
+    ],
+    "metrics.": [
+      40
+    ],
+    "research": [
+      42,
+      179
+    ],
+    "guided": [
+      44
+    ],
+    "two": [
+      46,
+      112
+    ],
+    "questions:": [
+      47
+    ],
+    "(1)": [
+      48
+    ],
+    "What": [
+      49,
+      67
+    ],
+    "emotions": [
+      50,
+      64
+    ],
+    "are": [
+      51,
+      62,
+      68
+    ],
+    "most": [
+      52
+    ],
+    "prevalent": [
+      53
+    ],
+    "workers’": [
+      57
+    ],
+    "social": [
+      58
+    ],
+    "interactions,": [
+      59
+    ],
+    "these": [
+      63
+    ],
+    "managed?": [
+      65
+    ],
+    "(2)": [
+      66
+    ],
+    "consequences": [
+      70
+    ],
+    "their": [
+      72,
+      134
+    ],
+    "emotion": [
+      73,
+      87
+    ],
+    "labor": [
+      74,
+      141,
+      169
+    ],
+    "for": [
+      75,
+      153,
+      177
+    ],
+    "meaningful": [
+      76
+    ],
+    "activity?": [
+      77
+    ],
+    "Drawing": [
+      78
+    ],
+    "on": [
+      79
+    ],
+    "a": [
+      80,
+      163
+    ],
+    "theoretical": [
+      81
+    ],
+    "framework": [
+      82
+    ],
+    "that": [
+      83
+    ],
+    "combines": [
+      84
+    ],
+    "theories": [
+      85
+    ],
+    "work,": [
+      88
+    ],
+    "Randall": [
+      89
+    ],
+    "Collins’": [
+      90
+    ],
+    "interaction": [
+      91
+    ],
+    "ritual": [
+      92
+    ],
+    "Candance": [
+      94
+    ],
+    "Clark’s": [
+      95
+    ],
+    "sympathy": [
+      96
+    ],
+    "economy,": [
+      97
+    ],
+    "analyzes": [
+      100
+    ],
+    "eight": [
+      101
+    ],
+    "in-depth": [
+      102
+    ],
+    "interviews": [
+      103
+    ],
+    "with": [
+      104
+    ],
+    "workers.": [
+      108
+    ],
+    "findings": [
+      110
+    ],
+    "identify": [
+      111
+    ],
+    "ideal-typical": [
+      113
+    ],
+    "strategies:": [
+      115
+    ],
+    "task": [
+      116,
+      119
+    ],
+    "engagement": [
+      117
+    ],
+    "escapement,": [
+      120
+    ],
+    "through": [
+      121
+    ],
+    "which": [
+      122
+    ],
+    "either": [
+      124
+    ],
+    "invest": [
+      125
+    ],
+    "or": [
+      127
+    ],
+    "withdraw": [
+      128
+    ],
+    "from": [
+      129
+    ],
+    "These": [
+      136
+    ],
+    "strategies": [
+      137
+    ],
+    "show": [
+      138
+    ],
+    "contexts": [
+      144
+    ],
+    "not": [
+      146
+    ],
+    "merely": [
+      147
+    ],
+    "alienating": [
+      148
+    ],
+    "but": [
+      149
+    ],
+    "also": [
+      150
+    ],
+    "contains": [
+      151
+    ],
+    "possibilities": [
+      152
+    ],
+    "meaning-making,": [
+      154
+    ],
+    "agency,": [
+      155
+    ],
+    "energy.": [
+      158
+    ],
+    "contributes": [
+      161
+    ],
+    "more": [
+      164
+    ],
+    "nuanced": [
+      165
+    ],
+    "understanding": [
+      166
+    ],
+    "digitally": [
+      171
+    ],
+    "mediated": [
+      172
+    ],
+    "work.": [
+      173
+    ],
+    "It": [
+      174
+    ],
+    "opens": [
+      175
+    ],
+    "up": [
+      176
+    ],
+    "future": [
+      178
+    ],
+    "into": [
+      180
+    ],
+    "customer’s": [
+      182
+    ],
+    "role,": [
+      183
+    ],
+    "ethics": [
+      185
+    ],
+    "labor,": [
+      188
+    ],
+    "design": [
+      191
+    ],
+    "emotionally": [
+      193
+    ],
+    "sustainable": [
+      194
+    ],
+    "digital": [
+      195
+    ],
+    "workplaces.": [
+      196
+    ]
+  },
+  "no_doi": true,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-11T1227Z",
+    "discovered_on": "2026-12-11",
+    "source": "openalex",
+    "facet": "F1",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22digital+workplace%22+OR+%22digital+work%22+OR+%22digitalization+of+work%22+OR+%22workplace+digitalization%22+OR+%22workplace+digitization%22+OR+%22digital+transformation%22+OR+%22digital+employee+experience%22+OR+%22digitaler+Arbeitsplatz%22+OR+%22digitale+Arbeit%22+OR+%22Digitalisierung+der+Arbeit%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-12-04%2Cto_publication_date%3A2026-12-11%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "unclear",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "unclear"
+    },
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Consider inclusion",
+    "reason": "The study interviews eight remote call center workers about how they manage emotions and find meaning under algorithmic monitoring, AI tools and performance metrics. The facet and impact criteria are met, since it examines digitally mediated work and a psychological effect. The digital_lever criterion tips it to Consider and stays open. The abstract frames the cause as remote work with monitoring, and the scope excludes both for now. It names AI tools but does not isolate them as the cause. The work_context criterion is also open. Call center service work may not count as white-collar or knowledge work, and the abstract does not say. The reviewer should decide whether this edge-of-scope population and lever are acceptable."
+  },
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

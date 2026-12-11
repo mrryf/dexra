@@ -1,0 +1,704 @@
+{
+  "id": "C-W7248287072",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7248287072",
+  "title": "Influence of Role Clarity, Physical Work Environment, and Internal Communication on Employee Retention at PT Inmas Surya Makmur Kendal",
+  "authors": [
+    "Novita Tri Agustina",
+    "Eva Purnamasari",
+    "Irawan Malebra"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-06",
+  "type": "article",
+  "language": "en",
+  "doi": null,
+  "url": "https://jurnal.polines.ac.id/index.php/jobs/article/view/8102",
+  "found_on": "JOBS (Jurnal Of Business Studies)",
+  "abstract_inverted_index": {
+    "Employee": [
+      0,
+      109
+    ],
+    "retention": [
+      1,
+      167
+    ],
+    "has": [
+      2
+    ],
+    "become": [
+      3
+    ],
+    "a": [
+      4,
+      61,
+      124,
+      159,
+      194
+    ],
+    "serious": [
+      5
+    ],
+    "challenge": [
+      6
+    ],
+    "for": [
+      7
+    ],
+    "companies": [
+      8
+    ],
+    "in": [
+      9,
+      16,
+      53,
+      218
+    ],
+    "the": [
+      10,
+      25,
+      97,
+      140,
+      187,
+      202,
+      210,
+      216,
+      246,
+      255,
+      279
+    ],
+    "era": [
+      11
+    ],
+    "of": [
+      12,
+      24,
+      46,
+      99,
+      206,
+      215,
+      248,
+      258
+    ],
+    "digital": [
+      13
+    ],
+    "transformation,": [
+      14
+    ],
+    "including": [
+      15
+    ],
+    "Indonesia’s": [
+      17
+    ],
+    "manufacturing": [
+      18,
+      65
+    ],
+    "sector,": [
+      19
+    ],
+    "which": [
+      20,
+      39
+    ],
+    "absorbs": [
+      21
+    ],
+    "approximately": [
+      22
+    ],
+    "18.7%": [
+      23
+    ],
+    "national": [
+      26
+    ],
+    "workforce.": [
+      27
+    ],
+    "This": [
+      28,
+      92,
+      121
+    ],
+    "phenomenon": [
+      29
+    ],
+    "is": [
+      30,
+      60
+    ],
+    "clearly": [
+      31
+    ],
+    "evident": [
+      32
+    ],
+    "at": [
+      33,
+      51,
+      111
+    ],
+    "PT": [
+      34,
+      55,
+      112
+    ],
+    "Inmas": [
+      35,
+      56,
+      113
+    ],
+    "Surya": [
+      36,
+      57,
+      114
+    ],
+    "Makmur": [
+      37,
+      58,
+      115
+    ],
+    "Kendal,": [
+      38,
+      116
+    ],
+    "recorded": [
+      40
+    ],
+    "an": [
+      41
+    ],
+    "average": [
+      42
+    ],
+    "monthly": [
+      43
+    ],
+    "turnover": [
+      44
+    ],
+    "rate": [
+      45
+    ],
+    "9.0%": [
+      47
+    ],
+    "throughout": [
+      48
+    ],
+    "2025,": [
+      49
+    ],
+    "peaking": [
+      50
+    ],
+    "16.1%": [
+      52
+    ],
+    "June.": [
+      54
+    ],
+    "Kendal": [
+      59
+    ],
+    "food": [
+      62
+    ],
+    "processing": [
+      63
+    ],
+    "and": [
+      64,
+      81,
+      88,
+      105,
+      119,
+      161,
+      231,
+      240,
+      268
+    ],
+    "company,": [
+      66
+    ],
+    "specifically": [
+      67
+    ],
+    "producing": [
+      68
+    ],
+    "various": [
+      69
+    ],
+    "dairy": [
+      70
+    ],
+    "products.": [
+      71
+    ],
+    "Preliminary": [
+      72
+    ],
+    "observations": [
+      73
+    ],
+    "revealed": [
+      74
+    ],
+    "employee": [
+      75,
+      134,
+      166,
+      219,
+      236,
+      274
+    ],
+    "complaints": [
+      76
+    ],
+    "regarding": [
+      77
+    ],
+    "unclear": [
+      78
+    ],
+    "job": [
+      79
+    ],
+    "descriptions": [
+      80
+    ],
+    "authority,": [
+      82
+    ],
+    "suboptimal": [
+      83
+    ],
+    "physical": [
+      84
+    ],
+    "work": [
+      85,
+      262
+    ],
+    "environment": [
+      86
+    ],
+    "conditions,": [
+      87
+    ],
+    "ineffective": [
+      89
+    ],
+    "internal": [
+      90
+    ],
+    "communication.": [
+      91
+    ],
+    "study": [
+      93,
+      122
+    ],
+    "aims": [
+      94
+    ],
+    "to": [
+      95,
+      276
+    ],
+    "analyze": [
+      96
+    ],
+    "influence": [
+      98,
+      235
+    ],
+    "Role": [
+      100,
+      226
+    ],
+    "Clarity,": [
+      101,
+      227
+    ],
+    "Physical": [
+      102,
+      171,
+      183,
+      228
+    ],
+    "Work": [
+      103,
+      172,
+      184,
+      229
+    ],
+    "Environment,": [
+      104,
+      230
+    ],
+    "Internal": [
+      106,
+      175,
+      232
+    ],
+    "Communication": [
+      107,
+      233
+    ],
+    "on": [
+      108,
+      132,
+      165
+    ],
+    "Retention": [
+      110
+    ],
+    "both": [
+      117,
+      238
+    ],
+    "partially": [
+      118,
+      239
+    ],
+    "simultaneously.": [
+      120,
+      241
+    ],
+    "employed": [
+      123
+    ],
+    "quantitative": [
+      125
+    ],
+    "method": [
+      126
+    ],
+    "using": [
+      127
+    ],
+    "multiple": [
+      128
+    ],
+    "linear": [
+      129
+    ],
+    "regression": [
+      130,
+      137
+    ],
+    "analysis": [
+      131
+    ],
+    "77": [
+      133
+    ],
+    "respondents.": [
+      135
+    ],
+    "The": [
+      136,
+      151,
+      191
+    ],
+    "results": [
+      138
+    ],
+    "produced": [
+      139
+    ],
+    "equation": [
+      141
+    ],
+    "Y": [
+      142
+    ],
+    "=": [
+      143
+    ],
+    "-703.489": [
+      144
+    ],
+    "+": [
+      145,
+      147,
+      149
+    ],
+    "0.351X1": [
+      146
+    ],
+    "0.492X2": [
+      148
+    ],
+    "0.427X3.": [
+      150
+    ],
+    "t-test": [
+      152
+    ],
+    "confirmed": [
+      153
+    ],
+    "that": [
+      154,
+      209,
+      225
+    ],
+    "all": [
+      155
+    ],
+    "three": [
+      156,
+      211
+    ],
+    "variables": [
+      157,
+      212
+    ],
+    "had": [
+      158
+    ],
+    "positive": [
+      160
+    ],
+    "significant": [
+      162,
+      195
+    ],
+    "partial": [
+      163
+    ],
+    "effect": [
+      164,
+      197
+    ],
+    "(Role": [
+      168
+    ],
+    "Clarity:": [
+      169
+    ],
+    "t=4.713;": [
+      170
+    ],
+    "Environment:": [
+      173
+    ],
+    "t=6.651;": [
+      174
+    ],
+    "Communication:": [
+      176
+    ],
+    "t=6.050;": [
+      177
+    ],
+    "each": [
+      178
+    ],
+    "with": [
+      179,
+      182,
+      278
+    ],
+    "sig.": [
+      180,
+      199
+    ],
+    "0.000<0.05),": [
+      181
+    ],
+    "Environment": [
+      185
+    ],
+    "as": [
+      186
+    ],
+    "most": [
+      188
+    ],
+    "dominant": [
+      189
+    ],
+    "variable.": [
+      190
+    ],
+    "F-test": [
+      192
+    ],
+    "showed": [
+      193
+    ],
+    "simultaneous": [
+      196,
+      256
+    ],
+    "(F=26.822;": [
+      198
+    ],
+    "0.000),": [
+      200
+    ],
+    "while": [
+      201
+    ],
+    "Adjusted": [
+      203
+    ],
+    "R": [
+      204
+    ],
+    "Square": [
+      205
+    ],
+    "0.505": [
+      207
+    ],
+    "indicated": [
+      208
+    ],
+    "explain": [
+      213
+    ],
+    "50.5%": [
+      214
+    ],
+    "variation": [
+      217
+    ],
+    "retention.": [
+      220
+    ],
+    "It": [
+      221
+    ],
+    "can": [
+      222
+    ],
+    "be": [
+      223
+    ],
+    "concluded": [
+      224
+    ],
+    "significantly": [
+      234
+    ],
+    "retention,": [
+      237
+    ],
+    "Theoretically,": [
+      242
+    ],
+    "these": [
+      243
+    ],
+    "findings": [
+      244
+    ],
+    "reinforce": [
+      245
+    ],
+    "relevance": [
+      247
+    ],
+    "ERG": [
+      249
+    ],
+    "Theory": [
+      250
+    ],
+    "(Existence,": [
+      251
+    ],
+    "Relatedness,": [
+      252
+    ],
+    "Growth),": [
+      253
+    ],
+    "whereby": [
+      254
+    ],
+    "fulfillment": [
+      257
+    ],
+    "existence": [
+      259
+    ],
+    "needs": [
+      260,
+      265,
+      270
+    ],
+    "(physical": [
+      261
+    ],
+    "environment),": [
+      263
+    ],
+    "relatedness": [
+      264
+    ],
+    "(internal": [
+      266
+    ],
+    "communication),": [
+      267
+    ],
+    "growth": [
+      269
+    ],
+    "(role": [
+      271
+    ],
+    "clarity)": [
+      272
+    ],
+    "determines": [
+      273
+    ],
+    "decisions": [
+      275
+    ],
+    "remain": [
+      277
+    ],
+    "company.": [
+      280
+    ]
+  },
+  "no_doi": true,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-11T1227Z",
+    "discovered_on": "2026-12-11",
+    "source": "openalex",
+    "facet": "F1",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22digital+workplace%22+OR+%22digital+work%22+OR+%22digitalization+of+work%22+OR+%22workplace+digitalization%22+OR+%22workplace+digitization%22+OR+%22digital+transformation%22+OR+%22digital+employee+experience%22+OR+%22digitaler+Arbeitsplatz%22+OR+%22digitale+Arbeit%22+OR+%22Digitalisierung+der+Arbeit%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-12-04%2Cto_publication_date%3A2026-12-11%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "unclear",
+      "facet": "not_met",
+      "impact": "met",
+      "digital_lever": "not_met"
+    },
+    "exclusion_signals": [],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

@@ -1,0 +1,516 @@
+{
+  "id": "C-W7242591662",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7242591662",
+  "title": "Digital Transformation and Employee Performance in Global Firms",
+  "authors": [
+    "Chyntia Chrestella Santoso",
+    "Immanuel Zai"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-04",
+  "type": "article",
+  "language": "en",
+  "doi": "10.61401/relevansi.v10i6.726",
+  "url": "https://doi.org/10.61401/relevansi.v10i6.726",
+  "found_on": "Jurnal Relevansi Ekonomi Manajemen dan Bisnis",
+  "abstract_inverted_index": {
+    "This": [
+      0
+    ],
+    "study": [
+      1,
+      159,
+      183
+    ],
+    "examined": [
+      2
+    ],
+    "the": [
+      3,
+      126,
+      172
+    ],
+    "influence": [
+      4,
+      86,
+      146
+    ],
+    "of": [
+      5,
+      35,
+      125
+    ],
+    "digital": [
+      6,
+      16,
+      38,
+      57,
+      59,
+      78,
+      81,
+      134,
+      156,
+      191,
+      199
+    ],
+    "transformation": [
+      7
+    ],
+    "factors": [
+      8,
+      145
+    ],
+    "on": [
+      9
+    ],
+    "employee": [
+      10,
+      17,
+      87,
+      112,
+      129,
+      147,
+      194
+    ],
+    "performance": [
+      11,
+      130,
+      148,
+      195
+    ],
+    "in": [
+      12,
+      40,
+      128,
+      133,
+      171
+    ],
+    "global": [
+      13
+    ],
+    "firms,": [
+      14
+    ],
+    "with": [
+      15
+    ],
+    "competence": [
+      18,
+      82,
+      192,
+      200
+    ],
+    "as": [
+      19
+    ],
+    "a": [
+      20
+    ],
+    "mediating": [
+      21,
+      92
+    ],
+    "variable.": [
+      22
+    ],
+    "A": [
+      23
+    ],
+    "quantitative": [
+      24
+    ],
+    "approach": [
+      25
+    ],
+    "was": [
+      26
+    ],
+    "employed": [
+      27
+    ],
+    "using": [
+      28,
+      45
+    ],
+    "online": [
+      29
+    ],
+    "questionnaire": [
+      30
+    ],
+    "data": [
+      31
+    ],
+    "from": [
+      32
+    ],
+    "400": [
+      33
+    ],
+    "employees": [
+      34
+    ],
+    "companies": [
+      36
+    ],
+    "utilizing": [
+      37
+    ],
+    "applications": [
+      39
+    ],
+    "Indonesia.": [
+      41
+    ],
+    "Data": [
+      42
+    ],
+    "were": [
+      43,
+      94
+    ],
+    "analyzed": [
+      44
+    ],
+    "partial": [
+      46
+    ],
+    "least": [
+      47
+    ],
+    "squares": [
+      48
+    ],
+    "structural": [
+      49
+    ],
+    "equation": [
+      50
+    ],
+    "modeling": [
+      51
+    ],
+    "(PLS-SEM).": [
+      52
+    ],
+    "The": [
+      53,
+      121,
+      158
+    ],
+    "findings": [
+      54,
+      141
+    ],
+    "revealed": [
+      55
+    ],
+    "that": [
+      56,
+      143,
+      198
+    ],
+    "leadership,": [
+      58,
+      97
+    ],
+    "technology": [
+      60,
+      98
+    ],
+    "adoption,": [
+      61,
+      99
+    ],
+    "organizational": [
+      62,
+      115,
+      144,
+      188
+    ],
+    "culture": [
+      63,
+      116
+    ],
+    "for": [
+      64,
+      117
+    ],
+    "innovation,": [
+      65
+    ],
+    "training": [
+      66,
+      100
+    ],
+    "and": [
+      67,
+      69,
+      72,
+      75,
+      89,
+      101,
+      103,
+      106,
+      109,
+      131,
+      166,
+      178,
+      193
+    ],
+    "development,": [
+      68,
+      102
+    ],
+    "knowledge": [
+      70,
+      104
+    ],
+    "sharing": [
+      71,
+      105
+    ],
+    "collaboration": [
+      73,
+      107
+    ],
+    "positively": [
+      74
+    ],
+    "significantly": [
+      76,
+      85,
+      110
+    ],
+    "influenced": [
+      77,
+      111
+    ],
+    "competence.": [
+      79,
+      157
+    ],
+    "However,": [
+      80
+    ],
+    "did": [
+      83,
+      119
+    ],
+    "not": [
+      84,
+      202
+    ],
+    "performance,": [
+      88,
+      113
+    ],
+    "no": [
+      90
+    ],
+    "significant": [
+      91
+    ],
+    "effects": [
+      93
+    ],
+    "identified.": [
+      95
+    ],
+    "Digital": [
+      96
+    ],
+    "directly": [
+      108
+    ],
+    "whereas": [
+      114
+    ],
+    "innovation": [
+      118
+    ],
+    "not.": [
+      120
+    ],
+    "model": [
+      122
+    ],
+    "explained": [
+      123
+    ],
+    "43.8%": [
+      124
+    ],
+    "variance": [
+      127
+    ],
+    "38.1%": [
+      132
+    ],
+    "competence,": [
+      135
+    ],
+    "indicating": [
+      136
+    ],
+    "moderate": [
+      137
+    ],
+    "explanatory": [
+      138
+    ],
+    "power.": [
+      139
+    ],
+    "These": [
+      140
+    ],
+    "suggest": [
+      142
+    ],
+    "primarily": [
+      149
+    ],
+    "through": [
+      150,
+      155
+    ],
+    "direct": [
+      151
+    ],
+    "relationships": [
+      152
+    ],
+    "rather": [
+      153
+    ],
+    "than": [
+      154
+    ],
+    "is": [
+      160
+    ],
+    "limited": [
+      161
+    ],
+    "by": [
+      162
+    ],
+    "its": [
+      163
+    ],
+    "cross-sectional": [
+      164
+    ],
+    "design": [
+      165
+    ],
+    "manufacturing-dominated": [
+      167
+    ],
+    "Indonesian": [
+      168
+    ],
+    "sample.": [
+      169
+    ],
+    "Grounded": [
+      170
+    ],
+    "resource-based": [
+      173
+    ],
+    "view,": [
+      174
+    ],
+    "dynamic": [
+      175
+    ],
+    "capabilities": [
+      176
+    ],
+    "theory,": [
+      177,
+      181
+    ],
+    "social": [
+      179
+    ],
+    "cognitive": [
+      180
+    ],
+    "this": [
+      182
+    ],
+    "contributes": [
+      184
+    ],
+    "to": [
+      185
+    ],
+    "understanding": [
+      186
+    ],
+    "how": [
+      187
+    ],
+    "conditions": [
+      189
+    ],
+    "enhance": [
+      190
+    ],
+    "while": [
+      196
+    ],
+    "demonstrating": [
+      197
+    ],
+    "does": [
+      201
+    ],
+    "necessarily": [
+      203
+    ],
+    "mediate": [
+      204
+    ],
+    "these": [
+      205
+    ],
+    "relationships.": [
+      206
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-11T1227Z",
+    "discovered_on": "2026-12-11",
+    "source": "openalex",
+    "facet": "F1",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22digital+workplace%22+OR+%22digital+work%22+OR+%22digitalization+of+work%22+OR+%22workplace+digitalization%22+OR+%22workplace+digitization%22+OR+%22digital+transformation%22+OR+%22digital+employee+experience%22+OR+%22digitaler+Arbeitsplatz%22+OR+%22digitale+Arbeit%22+OR+%22Digitalisierung+der+Arbeit%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-12-04%2Cto_publication_date%3A2026-12-11%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "met",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "met"
+    },
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Consider inclusion",
+    "reason": "The study surveys 400 employees of Indonesian firms that use digital applications. It tests how digital transformation factors (digital leadership, technology adoption, an innovation culture, training, and knowledge sharing) affect job performance, with digital competence as a mediator. Work context, facet (F1/F5) and impact (performance) fit the scope. The digital-lever criterion is only partly met. Technology adoption, training and knowledge sharing are digitally shapeable, but digital leadership and innovation culture are leadership or organisational levers, which the scope excludes unless the cause is digital (mixed cases are included for now). Open points for the reviewer are the manufacturing-dominated sample, which may not match the white-collar and knowledge-work population limit, and the lack of any psychological outcome beyond performance."
+  },
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

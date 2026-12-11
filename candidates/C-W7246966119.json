@@ -1,0 +1,783 @@
+{
+  "id": "C-W7246966119",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7246966119",
+  "title": "Digital Transformation and E-Learning-Based Corporate Training Practices in SMEs",
+  "authors": [
+    "Ali Emin İslamoğlu",
+    "Emine Arslan"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-06",
+  "type": "book-chapter",
+  "language": "en",
+  "doi": "10.58830/ozgur.pub1658.c7250",
+  "url": "https://doi.org/10.58830/ozgur.pub1658.c7250",
+  "found_on": "Özgür Yayınları eBooks",
+  "abstract_inverted_index": {
+    "Small": [
+      0
+    ],
+    "and": [
+      1,
+      13,
+      23,
+      40,
+      59,
+      74,
+      108,
+      117,
+      128,
+      135,
+      144,
+      155,
+      161,
+      177,
+      196,
+      204,
+      214,
+      222,
+      225,
+      232,
+      251,
+      269,
+      273,
+      281,
+      292
+    ],
+    "Medium-sized": [
+      2
+    ],
+    "Enterprises": [
+      3
+    ],
+    "(SMEs)": [
+      4
+    ],
+    "play": [
+      5
+    ],
+    "a": [
+      6,
+      260
+    ],
+    "vital": [
+      7
+    ],
+    "role": [
+      8
+    ],
+    "in": [
+      9,
+      64,
+      264
+    ],
+    "economic": [
+      10
+    ],
+    "growth,": [
+      11
+    ],
+    "employment,": [
+      12
+    ],
+    "innovation,": [
+      14
+    ],
+    "yet": [
+      15
+    ],
+    "their": [
+      16,
+      29
+    ],
+    "limited": [
+      17
+    ],
+    "financial": [
+      18
+    ],
+    "resources,": [
+      19
+    ],
+    "narrower": [
+      20
+    ],
+    "talent": [
+      21
+    ],
+    "pools,": [
+      22
+    ],
+    "vulnerability": [
+      24
+    ],
+    "to": [
+      25,
+      80,
+      119,
+      180,
+      235,
+      247
+    ],
+    "market": [
+      26
+    ],
+    "fluctuations": [
+      27
+    ],
+    "differentiate": [
+      28
+    ],
+    "digital": [
+      30,
+      44,
+      103,
+      229,
+      244,
+      271
+    ],
+    "transformation": [
+      31,
+      277
+    ],
+    "trajectories": [
+      32
+    ],
+    "from": [
+      33,
+      42,
+      77,
+      227,
+      242
+    ],
+    "those": [
+      34
+    ],
+    "of": [
+      35,
+      159,
+      163
+    ],
+    "large": [
+      36
+    ],
+    "corporations.": [
+      37
+    ],
+    "Distinguishing": [
+      38
+    ],
+    "digitization": [
+      39
+    ],
+    "digitalization": [
+      41
+    ],
+    "holistic": [
+      43
+    ],
+    "transformation,": [
+      45
+    ],
+    "this": [
+      46
+    ],
+    "chapter": [
+      47,
+      85,
+      172,
+      258
+    ],
+    "examines": [
+      48
+    ],
+    "how": [
+      49,
+      238
+    ],
+    "SMEs": [
+      50,
+      100,
+      239
+    ],
+    "navigate": [
+      51
+    ],
+    "technological": [
+      52
+    ],
+    "change": [
+      53
+    ],
+    "through": [
+      54
+    ],
+    "strategic": [
+      55
+    ],
+    "leadership,": [
+      56
+    ],
+    "organizational": [
+      57
+    ],
+    "culture,": [
+      58
+    ],
+    "human": [
+      60
+    ],
+    "capital": [
+      61
+    ],
+    "development.": [
+      62
+    ],
+    "Grounded": [
+      63
+    ],
+    "perspectives": [
+      65
+    ],
+    "such": [
+      66,
+      210
+    ],
+    "as": [
+      67,
+      167,
+      211
+    ],
+    "dynamic": [
+      68
+    ],
+    "capabilities,": [
+      69
+    ],
+    "the": [
+      70,
+      75,
+      84,
+      123,
+      150,
+      156,
+      171,
+      257
+    ],
+    "Technology–Organization–Environment": [
+      71
+    ],
+    "(TOE)": [
+      72
+    ],
+    "framework,": [
+      73
+    ],
+    "shift": [
+      76
+    ],
+    "Industry": [
+      78,
+      82
+    ],
+    "4.0": [
+      79
+    ],
+    "human-centric": [
+      81
+    ],
+    "5.0,": [
+      83
+    ],
+    "highlights": [
+      86
+    ],
+    "that": [
+      87,
+      132,
+      275
+    ],
+    "technology": [
+      88
+    ],
+    "investments": [
+      89
+    ],
+    "alone": [
+      90
+    ],
+    "do": [
+      91
+    ],
+    "not": [
+      92
+    ],
+    "guarantee": [
+      93
+    ],
+    "operational": [
+      94
+    ],
+    "performance": [
+      95
+    ],
+    "without": [
+      96
+    ],
+    "workforce": [
+      97
+    ],
+    "readiness.": [
+      98
+    ],
+    "Because": [
+      99
+    ],
+    "face": [
+      101
+    ],
+    "persistent": [
+      102
+    ],
+    "skills": [
+      104,
+      262
+    ],
+    "gaps": [
+      105
+    ],
+    "alongside": [
+      106,
+      207
+    ],
+    "time": [
+      107
+    ],
+    "budget": [
+      109
+    ],
+    "constraints,": [
+      110
+    ],
+    "traditional": [
+      111
+    ],
+    "classroom": [
+      112
+    ],
+    "training": [
+      113
+    ],
+    "often": [
+      114
+    ],
+    "proves": [
+      115
+    ],
+    "costly": [
+      116
+    ],
+    "disruptive": [
+      118
+    ],
+    "daily": [
+      120
+    ],
+    "operations,": [
+      121
+    ],
+    "underscoring": [
+      122
+    ],
+    "need": [
+      124
+    ],
+    "for": [
+      125
+    ],
+    "flexible,": [
+      126
+    ],
+    "cost-effective,": [
+      127
+    ],
+    "work-integrated": [
+      129
+    ],
+    "e-learning": [
+      130,
+      148,
+      175,
+      266
+    ],
+    "approaches": [
+      131
+    ],
+    "support": [
+      133
+    ],
+    "upskilling": [
+      134
+    ],
+    "reskilling": [
+      136
+    ],
+    "across": [
+      137
+    ],
+    "all": [
+      138
+    ],
+    "employee": [
+      139
+    ],
+    "levels.": [
+      140
+    ],
+    "Synthesizing": [
+      141
+    ],
+    "theoretical": [
+      142
+    ],
+    "models": [
+      143
+    ],
+    "empirical": [
+      145,
+      293
+    ],
+    "evidence": [
+      146
+    ],
+    "on": [
+      147,
+      216
+    ],
+    "adoption—including": [
+      149
+    ],
+    "Technology": [
+      151,
+      164
+    ],
+    "Acceptance": [
+      152,
+      160
+    ],
+    "Model": [
+      153
+    ],
+    "(TAM)": [
+      154
+    ],
+    "Unified": [
+      157
+    ],
+    "Theory": [
+      158
+    ],
+    "Use": [
+      162
+    ],
+    "(UTAUT)—as": [
+      165
+    ],
+    "well": [
+      166
+    ],
+    "learning": [
+      168,
+      230,
+      282
+    ],
+    "organization": [
+      169
+    ],
+    "principles,": [
+      170
+    ],
+    "evaluates": [
+      173
+    ],
+    "diverse": [
+      174
+    ],
+    "methods": [
+      176
+    ],
+    "infrastructures": [
+      178
+    ],
+    "tailored": [
+      179
+    ],
+    "SMEs.": [
+      181
+    ],
+    "These": [
+      182
+    ],
+    "encompass": [
+      183
+    ],
+    "Learning": [
+      184
+    ],
+    "Management": [
+      185
+    ],
+    "Systems": [
+      186
+    ],
+    "(LMS)": [
+      187
+    ],
+    "with": [
+      188,
+      284
+    ],
+    "open-source": [
+      189
+    ],
+    "versus": [
+      190
+    ],
+    "cloud/SaaS": [
+      191
+    ],
+    "trade-offs,": [
+      192
+    ],
+    "micro-learning,": [
+      193
+    ],
+    "gamification,": [
+      194
+    ],
+    "synchronous": [
+      195
+    ],
+    "asynchronous": [
+      197
+    ],
+    "formats,": [
+      198
+    ],
+    "mobile": [
+      199
+    ],
+    "learning,": [
+      200
+    ],
+    "virtual/augmented": [
+      201
+    ],
+    "reality": [
+      202
+    ],
+    "simulations,": [
+      203
+    ],
+    "hybrid": [
+      205
+    ],
+    "training,": [
+      206
+    ],
+    "evaluation": [
+      208,
+      291
+    ],
+    "frameworks": [
+      209
+    ],
+    "Kirkpatrick’s": [
+      212
+    ],
+    "model": [
+      213
+    ],
+    "Return": [
+      215
+    ],
+    "Investment": [
+      217
+    ],
+    "(ROI)": [
+      218
+    ],
+    "analysis.": [
+      219
+    ],
+    "Illustrative": [
+      220
+    ],
+    "international": [
+      221
+    ],
+    "Turkish": [
+      223
+    ],
+    "initiatives": [
+      224
+    ],
+    "cases—ranging": [
+      226
+    ],
+    "EU-supported": [
+      228
+    ],
+    "hubs": [
+      231
+    ],
+    "national": [
+      233
+    ],
+    "platforms": [
+      234
+    ],
+    "enterprise": [
+      236
+    ],
+    "examples—demonstrate": [
+      237
+    ],
+    "can": [
+      240
+    ],
+    "progress": [
+      241
+    ],
+    "basic": [
+      243
+    ],
+    "content": [
+      245
+    ],
+    "sharing": [
+      246
+    ],
+    "structured": [
+      248
+    ],
+    "LMS": [
+      249
+    ],
+    "deployment": [
+      250
+    ],
+    "needs-driven": [
+      252
+    ],
+    "learning.": [
+      253
+    ],
+    "Integrating": [
+      254
+    ],
+    "these": [
+      255
+    ],
+    "findings,": [
+      256
+    ],
+    "identifies": [
+      259
+    ],
+    "“digital": [
+      261
+    ],
+    "paradox”": [
+      263
+    ],
+    "which": [
+      265
+    ],
+    "both": [
+      267
+    ],
+    "addresses": [
+      268
+    ],
+    "presupposes": [
+      270
+    ],
+    "competence,": [
+      272
+    ],
+    "argues": [
+      274
+    ],
+    "sustainable": [
+      276
+    ],
+    "requires": [
+      278
+    ],
+    "aligning": [
+      279
+    ],
+    "leadership": [
+      280
+    ],
+    "culture": [
+      283
+    ],
+    "multi-stakeholder": [
+      285
+    ],
+    "university–industry–public": [
+      286
+    ],
+    "collaboration": [
+      287
+    ],
+    "ecosystems": [
+      288
+    ],
+    "while": [
+      289
+    ],
+    "addressing": [
+      290
+    ],
+    "research": [
+      294
+    ],
+    "gaps.": [
+      295
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-11T1227Z",
+    "discovered_on": "2026-12-11",
+    "source": "openalex",
+    "facet": "F1",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22digital+workplace%22+OR+%22digital+work%22+OR+%22digitalization+of+work%22+OR+%22workplace+digitalization%22+OR+%22workplace+digitization%22+OR+%22digital+transformation%22+OR+%22digital+employee+experience%22+OR+%22digitaler+Arbeitsplatz%22+OR+%22digitale+Arbeit%22+OR+%22Digitalisierung+der+Arbeit%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-12-04%2Cto_publication_date%3A2026-12-11%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "met",
+      "facet": "met",
+      "impact": "unclear",
+      "digital_lever": "met"
+    },
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Consider inclusion",
+    "reason": "This book chapter reviews how small and medium-sized enterprises use e-learning and learning management systems to build digital skills among their employees during digital transformation. It covers adoption models (TAM and UTAUT), training formats, and evaluation by Kirkpatrick's model and ROI. Work context, facet (F5, training and enablement) and digital lever (enablement tools) look met, and it is workplace training rather than student online learning. The open point is the impact criterion, which screening left unclear. The abstract covers e-learning adoption and training evaluation, which could count as usage or performance effects, but it names no psychological effect and gives no clear outcome for employees. A second edge issue is that the population is SME staff at all levels, not clearly white-collar or knowledge workers. The reviewer should decide whether adoption and ROI evaluation are enough for the impact criterion."
+  },
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

@@ -1,0 +1,632 @@
+{
+  "id": "C-W7248802626",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7248802626",
+  "title": "AI Adoption and Sustainable Innovative Business Performance in Cambodian Banking: Evidence from ACLEDA Bank Plc",
+  "authors": [
+    "Hul Buoy",
+    "Sarom Mok",
+    "Chantha Chea",
+    "Saphear Thai"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-08",
+  "type": "article",
+  "language": "en",
+  "doi": "10.34010/injuratech.v6i2.21804",
+  "url": "https://doi.org/10.34010/injuratech.v6i2.21804",
+  "found_on": "International Journal of Research and Applied Technology",
+  "abstract_inverted_index": {
+    "Artificial": [
+      0
+    ],
+    "Intelligence": [
+      1
+    ],
+    "(AI)": [
+      2
+    ],
+    "is": [
+      3,
+      46,
+      63,
+      163,
+      192
+    ],
+    "becoming": [
+      4
+    ],
+    "part": [
+      5
+    ],
+    "of": [
+      6,
+      136,
+      146,
+      160,
+      232
+    ],
+    "banking": [
+      7
+    ],
+    "practice,": [
+      8
+    ],
+    "but": [
+      9
+    ],
+    "technology": [
+      10
+    ],
+    "alone": [
+      11
+    ],
+    "does": [
+      12
+    ],
+    "not": [
+      13,
+      164
+    ],
+    "produce": [
+      14
+    ],
+    "better": [
+      15
+    ],
+    "performance.": [
+      16
+    ],
+    "Its": [
+      17
+    ],
+    "value": [
+      18
+    ],
+    "depends": [
+      19
+    ],
+    "on": [
+      20,
+      35
+    ],
+    "how": [
+      21
+    ],
+    "a": [
+      22,
+      54,
+      90,
+      156,
+      226
+    ],
+    "bank": [
+      23
+    ],
+    "redesigns": [
+      24
+    ],
+    "work,": [
+      25
+    ],
+    "develops": [
+      26
+    ],
+    "employee": [
+      27,
+      195
+    ],
+    "capability,": [
+      28,
+      37
+    ],
+    "governs": [
+      29
+    ],
+    "risk,": [
+      30
+    ],
+    "and": [
+      31,
+      43,
+      71,
+      79,
+      123,
+      182,
+      190,
+      198,
+      210,
+      219
+    ],
+    "measures": [
+      32
+    ],
+    "sustainability.": [
+      33
+    ],
+    "Research": [
+      34
+    ],
+    "AI": [
+      36,
+      150,
+      161,
+      169
+    ],
+    "digital": [
+      38,
+      92,
+      95,
+      129,
+      196
+    ],
+    "transformation,": [
+      39
+    ],
+    "innovation,": [
+      40
+    ],
+    "responsible": [
+      41,
+      199
+    ],
+    "governance,": [
+      42
+    ],
+    "sustainable": [
+      44
+    ],
+    "computing": [
+      45
+    ],
+    "reviewed,": [
+      47
+    ],
+    "with": [
+      48,
+      213
+    ],
+    "ACLEDA": [
+      49
+    ],
+    "Bank": [
+      50
+    ],
+    "Plc.": [
+      51
+    ],
+    "considered": [
+      52
+    ],
+    "as": [
+      53,
+      65
+    ],
+    "documentary": [
+      55
+    ],
+    "case": [
+      56
+    ],
+    "from": [
+      57,
+      98,
+      111
+    ],
+    "Cambodia.": [
+      58
+    ],
+    "Sustainable": [
+      59
+    ],
+    "innovative": [
+      60
+    ],
+    "business": [
+      61,
+      124
+    ],
+    "performance": [
+      62,
+      175
+    ],
+    "defined": [
+      64
+    ],
+    "improvement": [
+      66
+    ],
+    "in": [
+      67,
+      101,
+      106,
+      114,
+      126,
+      178,
+      207
+    ],
+    "operational,": [
+      68
+    ],
+    "financial,": [
+      69
+    ],
+    "customer,": [
+      70
+    ],
+    "strategic": [
+      72
+    ],
+    "outcomes": [
+      73
+    ],
+    "that": [
+      74
+    ],
+    "remains": [
+      75
+    ],
+    "credible": [
+      76
+    ],
+    "after": [
+      77
+    ],
+    "environmental": [
+      78
+    ],
+    "control": [
+      80,
+      220
+    ],
+    "costs": [
+      81
+    ],
+    "are": [
+      82,
+      171,
+      188
+    ],
+    "taken": [
+      83
+    ],
+    "into": [
+      84
+    ],
+    "account.": [
+      85
+    ],
+    "ACLEDA’s": [
+      86
+    ],
+    "public": [
+      87
+    ],
+    "reports": [
+      88
+    ],
+    "show": [
+      89
+    ],
+    "substantial": [
+      91
+    ],
+    "foundation.": [
+      93
+    ],
+    "Reported": [
+      94
+    ],
+    "transactions": [
+      96
+    ],
+    "rose": [
+      97
+    ],
+    "102.14": [
+      99
+    ],
+    "million": [
+      100,
+      105,
+      113,
+      120
+    ],
+    "2021": [
+      102,
+      115
+    ],
+    "to": [
+      103,
+      116,
+      134,
+      173
+    ],
+    "300.17": [
+      104
+    ],
+    "2023.": [
+      107
+    ],
+    "Mobile": [
+      108
+    ],
+    "registrations": [
+      109
+    ],
+    "increased": [
+      110
+    ],
+    "1.78": [
+      112
+    ],
+    "more": [
+      117,
+      143
+    ],
+    "than": [
+      118
+    ],
+    "4.22": [
+      119
+    ],
+    "registered": [
+      121
+    ],
+    "users": [
+      122
+    ],
+    "partners": [
+      125
+    ],
+    "2024,": [
+      127
+    ],
+    "when": [
+      128
+    ],
+    "channels": [
+      130
+    ],
+    "accounted": [
+      131
+    ],
+    "for": [
+      132,
+      142,
+      228
+    ],
+    "up": [
+      133
+    ],
+    "99%": [
+      135
+    ],
+    "transactions.": [
+      137
+    ],
+    "These": [
+      138
+    ],
+    "figures": [
+      139
+    ],
+    "indicate": [
+      140
+    ],
+    "readiness": [
+      141
+    ],
+    "advanced": [
+      144
+    ],
+    "uses": [
+      145
+    ],
+    "data,": [
+      147
+    ],
+    "although": [
+      148
+    ],
+    "an": [
+      149
+    ],
+    "effect": [
+      151
+    ],
+    "cannot": [
+      152
+    ],
+    "be": [
+      153
+    ],
+    "established": [
+      154
+    ],
+    "because": [
+      155
+    ],
+    "consistent": [
+      157
+    ],
+    "annual": [
+      158
+    ],
+    "measure": [
+      159
+    ],
+    "adoption": [
+      162
+    ],
+    "published.": [
+      165
+    ],
+    "From": [
+      166
+    ],
+    "the": [
+      167,
+      214,
+      229,
+      233
+    ],
+    "literature,": [
+      168
+    ],
+    "resources": [
+      170
+    ],
+    "expected": [
+      172
+    ],
+    "affect": [
+      174
+    ],
+    "through": [
+      176
+    ],
+    "changes": [
+      177,
+      187
+    ],
+    "automation,": [
+      179
+    ],
+    "reporting,": [
+      180
+    ],
+    "analytics,": [
+      181
+    ],
+    "decision": [
+      183
+    ],
+    "support.": [
+      184
+    ],
+    "Whether": [
+      185
+    ],
+    "those": [
+      186
+    ],
+    "useful": [
+      189
+    ],
+    "reliable": [
+      191
+    ],
+    "influenced": [
+      193
+    ],
+    "by": [
+      194
+    ],
+    "competency": [
+      197
+    ],
+    "governance.": [
+      200
+    ],
+    "Sustainability": [
+      201
+    ],
+    "assessment": [
+      202
+    ],
+    "must": [
+      203
+    ],
+    "also": [
+      204
+    ],
+    "compare": [
+      205
+    ],
+    "savings": [
+      206
+    ],
+    "paper,": [
+      208
+    ],
+    "travel,": [
+      209
+    ],
+    "processing": [
+      211
+    ],
+    "time": [
+      212
+    ],
+    "additional": [
+      215
+    ],
+    "energy,": [
+      216
+    ],
+    "computing,": [
+      217
+    ],
+    "monitoring,": [
+      218
+    ],
+    "required.": [
+      221
+    ],
+    "The": [
+      222
+    ],
+    "resulting": [
+      223
+    ],
+    "framework": [
+      224
+    ],
+    "provides": [
+      225
+    ],
+    "basis": [
+      227
+    ],
+    "empirical": [
+      230
+    ],
+    "stage": [
+      231
+    ],
+    "dissertation.": [
+      234
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-11T1227Z",
+    "discovered_on": "2026-12-11",
+    "source": "openalex",
+    "facet": "F1",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22digital+workplace%22+OR+%22digital+work%22+OR+%22digitalization+of+work%22+OR+%22workplace+digitalization%22+OR+%22workplace+digitization%22+OR+%22digital+transformation%22+OR+%22digital+employee+experience%22+OR+%22digitaler+Arbeitsplatz%22+OR+%22digitale+Arbeit%22+OR+%22Digitalisierung+der+Arbeit%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-12-04%2Cto_publication_date%3A2026-12-11%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "unclear",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "met"
+    },
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Recommend rejection",
+    "reason": "This is a conceptual, literature-based framework with a documentary case of one Cambodian bank. It asks how AI adoption might affect organisation-level operational, financial, customer and sustainability outcomes. The work_context criterion, which screening left unclear, tips it. Employees are not the object of study. Employee digital competency appears only as one possible influence on whether AI changes turn out useful. The abstract reports no employee-level psychological, performance or usage effect. It also says an AI effect cannot be established, because the bank publishes no consistent AI adoption measure. The bank's digital transaction figures describe customer channels, not the digital workplace. The facet and digital_lever criteria are therefore only loosely met, and the study lies outside the core of the digital workplace and its psychological effects on employees."
+  },
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

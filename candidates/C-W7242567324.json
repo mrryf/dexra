@@ -1,0 +1,594 @@
+{
+  "id": "C-W7242567324",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7242567324",
+  "title": "AI-Driven HRM Digitization, Compassionate Leadership, and Change Fatigue: The Mediating Role of Digital Well-Being",
+  "authors": [
+    "Mohammad Bataineh"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-04",
+  "type": "article",
+  "language": "en",
+  "doi": "10.3390/admsci16120609",
+  "url": "https://doi.org/10.3390/admsci16120609",
+  "found_on": "Administrative Sciences",
+  "abstract_inverted_index": {
+    "Digital": [
+      0
+    ],
+    "transformation": [
+      1
+    ],
+    "is": [
+      2
+    ],
+    "changing": [
+      3
+    ],
+    "human": [
+      4,
+      33
+    ],
+    "resources": [
+      5,
+      118
+    ],
+    "(HR)": [
+      6
+    ],
+    "practices": [
+      7
+    ],
+    "and": [
+      8,
+      38,
+      47,
+      84,
+      116,
+      132,
+      156,
+      167,
+      187
+    ],
+    "the": [
+      9,
+      72,
+      140,
+      143,
+      216
+    ],
+    "demands": [
+      10
+    ],
+    "employees": [
+      11,
+      62
+    ],
+    "face": [
+      12
+    ],
+    "in": [
+      13,
+      63,
+      102
+    ],
+    "their": [
+      14,
+      85
+    ],
+    "daily": [
+      15
+    ],
+    "work.": [
+      16
+    ],
+    "Drawing": [
+      17
+    ],
+    "on": [
+      18
+    ],
+    "Job": [
+      19
+    ],
+    "Demands–Resources": [
+      20
+    ],
+    "(JD–R)": [
+      21
+    ],
+    "theory,": [
+      22
+    ],
+    "this": [
+      23
+    ],
+    "study": [
+      24,
+      141
+    ],
+    "examined": [
+      25
+    ],
+    "how": [
+      26
+    ],
+    "employees’": [
+      27,
+      76,
+      152
+    ],
+    "perceptions": [
+      28,
+      77
+    ],
+    "of": [
+      29,
+      41,
+      78,
+      87,
+      90,
+      113,
+      145,
+      215
+    ],
+    "artificial": [
+      30
+    ],
+    "intelligence": [
+      31
+    ],
+    "(AI)-driven": [
+      32
+    ],
+    "resource": [
+      34
+    ],
+    "management": [
+      35
+    ],
+    "(HRM)": [
+      36
+    ],
+    "digitization": [
+      37
+    ],
+    "four": [
+      39
+    ],
+    "dimensions": [
+      40
+    ],
+    "compassionate": [
+      42,
+      91,
+      133
+    ],
+    "leadership": [
+      43,
+      92
+    ],
+    "(attending,": [
+      44
+    ],
+    "understanding,": [
+      45
+    ],
+    "empathising,": [
+      46
+    ],
+    "helping)": [
+      48
+    ],
+    "relate": [
+      49
+    ],
+    "to": [
+      50,
+      151,
+      176,
+      194,
+      218
+    ],
+    "change": [
+      51,
+      108,
+      120
+    ],
+    "fatigue": [
+      52,
+      121,
+      205
+    ],
+    "through": [
+      53,
+      122
+    ],
+    "digital": [
+      54,
+      97,
+      100,
+      123,
+      146,
+      178
+    ],
+    "well-being.": [
+      55,
+      98
+    ],
+    "We": [
+      56
+    ],
+    "analyzed": [
+      57
+    ],
+    "cross-sectional": [
+      58,
+      211
+    ],
+    "survey": [
+      59
+    ],
+    "data": [
+      60
+    ],
+    "from": [
+      61
+    ],
+    "Jordan’s": [
+      64
+    ],
+    "telecommunications": [
+      65
+    ],
+    "sector": [
+      66
+    ],
+    "using": [
+      67
+    ],
+    "structural": [
+      68
+    ],
+    "equation": [
+      69
+    ],
+    "modeling.": [
+      70
+    ],
+    "In": [
+      71
+    ],
+    "hypothesized": [
+      73
+    ],
+    "full-mediation": [
+      74
+    ],
+    "model,": [
+      75,
+      139
+    ],
+    "AI-enabled": [
+      79
+    ],
+    "HR": [
+      80,
+      158
+    ],
+    "systems": [
+      81,
+      197
+    ],
+    "as": [
+      82,
+      192
+    ],
+    "supportive": [
+      83
+    ],
+    "ratings": [
+      86
+    ],
+    "each": [
+      88
+    ],
+    "dimension": [
+      89
+    ],
+    "were": [
+      93,
+      125
+    ],
+    "positively": [
+      94
+    ],
+    "associated": [
+      95,
+      105
+    ],
+    "with": [
+      96,
+      106,
+      119
+    ],
+    "Higher": [
+      99
+    ],
+    "well-being,": [
+      101
+    ],
+    "turn,": [
+      103
+    ],
+    "was": [
+      104
+    ],
+    "lower": [
+      107
+    ],
+    "fatigue.": [
+      109
+    ],
+    "The": [
+      110,
+      210
+    ],
+    "indirect": [
+      111
+    ],
+    "associations": [
+      112
+    ],
+    "these": [
+      114
+    ],
+    "technological": [
+      115
+    ],
+    "relational": [
+      117
+    ],
+    "well-being": [
+      124
+    ],
+    "also": [
+      126
+    ],
+    "negative.": [
+      127
+    ],
+    "By": [
+      128
+    ],
+    "examining": [
+      129
+    ],
+    "algorithmic": [
+      130
+    ],
+    "HRM": [
+      131
+    ],
+    "supervision": [
+      134
+    ],
+    "within": [
+      135
+    ],
+    "a": [
+      136
+    ],
+    "single": [
+      137
+    ],
+    "JD–R": [
+      138
+    ],
+    "extends": [
+      142
+    ],
+    "analysis": [
+      144
+    ],
+    "work": [
+      147
+    ],
+    "beyond": [
+      148
+    ],
+    "administrative": [
+      149
+    ],
+    "efficiency": [
+      150
+    ],
+    "perceived": [
+      153
+    ],
+    "safety,": [
+      154
+    ],
+    "autonomy,": [
+      155
+    ],
+    "control.": [
+      157
+    ],
+    "leaders": [
+      159
+    ],
+    "introducing": [
+      160
+    ],
+    "AI": [
+      161
+    ],
+    "tools": [
+      162
+    ],
+    "should": [
+      163
+    ],
+    "prioritize": [
+      164
+    ],
+    "clear": [
+      165
+    ],
+    "feedback": [
+      166
+    ],
+    "targeted": [
+      168
+    ],
+    "training": [
+      169
+    ],
+    "while": [
+      170
+    ],
+    "limiting": [
+      171
+    ],
+    "intrusive": [
+      172
+    ],
+    "monitoring.": [
+      173
+    ],
+    "Training": [
+      174
+    ],
+    "supervisors": [
+      175
+    ],
+    "recognize": [
+      177
+    ],
+    "overload": [
+      179
+    ],
+    "early,": [
+      180
+    ],
+    "identify": [
+      181
+    ],
+    "its": [
+      182
+    ],
+    "causes,": [
+      183
+    ],
+    "acknowledge": [
+      184
+    ],
+    "employee": [
+      185
+    ],
+    "strain,": [
+      186
+    ],
+    "offer": [
+      188
+    ],
+    "practical": [
+      189
+    ],
+    "support,": [
+      190
+    ],
+    "such": [
+      191
+    ],
+    "time": [
+      193
+    ],
+    "learn": [
+      195
+    ],
+    "new": [
+      196
+    ],
+    "or": [
+      198
+    ],
+    "temporary": [
+      199
+    ],
+    "workload": [
+      200
+    ],
+    "adjustments,": [
+      201
+    ],
+    "may": [
+      202
+    ],
+    "help": [
+      203
+    ],
+    "ease": [
+      204
+    ],
+    "during": [
+      206
+    ],
+    "repeated": [
+      207
+    ],
+    "organizational": [
+      208
+    ],
+    "transitions.": [
+      209
+    ],
+    "design": [
+      212
+    ],
+    "limits": [
+      213
+    ],
+    "interpretation": [
+      214
+    ],
+    "findings": [
+      217
+    ],
+    "associations.": [
+      219
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-11T1227Z",
+    "discovered_on": "2026-12-11",
+    "source": "openalex",
+    "facet": "F1",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22digital+workplace%22+OR+%22digital+work%22+OR+%22digitalization+of+work%22+OR+%22workplace+digitalization%22+OR+%22workplace+digitization%22+OR+%22digital+transformation%22+OR+%22digital+employee+experience%22+OR+%22digitaler+Arbeitsplatz%22+OR+%22digitale+Arbeit%22+OR+%22Digitalisierung+der+Arbeit%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-12-04%2Cto_publication_date%3A2026-12-11%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "met",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "met"
+    },
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Consider inclusion",
+    "reason": "The study surveys employees in Jordan's telecommunications sector. It tests whether perceiving AI-driven HR systems as supportive, and rating supervisors as compassionate, goes with higher digital well-being and so with less change fatigue. Work context, facet (AI and algorithmic HRM) and impact (well-being and fatigue) are met. The digital_lever criterion tips it to Consider, not Recommend. The AI-enabled HR system is a digital cause, but compassionate leadership is a leadership lever, which the exclusions rule out. The mixed-case rule (digital cause, organisational remedy) admits it for now. Two further points are open. The AI HRM construct touches algorithmic supervision and monitoring, which are excluded for now. The abstract also does not say whether the sample is white-collar or knowledge workers. The design is cross-sectional, so the findings are associations only."
+  },
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

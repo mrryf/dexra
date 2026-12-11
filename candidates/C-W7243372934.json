@@ -1,0 +1,679 @@
+{
+  "id": "C-W7243372934",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7243372934",
+  "title": "Job Security as a Strategic Driver of Employee Retention and Reduced Turnover Intentions: Evidence from Zain Saudi Arabia (Zain KSA)",
+  "authors": [
+    "Fatima Abdalla Eltayeb ELmahi"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-05",
+  "type": "article",
+  "language": "en",
+  "doi": "10.32996/jbms.2026.8.12.11",
+  "url": "https://doi.org/10.32996/jbms.2026.8.12.11",
+  "found_on": "Journal of Business and Management Studies",
+  "abstract_inverted_index": {
+    "Amid": [
+      0
+    ],
+    "rapid": [
+      1
+    ],
+    "digital": [
+      2
+    ],
+    "transformation": [
+      3
+    ],
+    "and": [
+      4,
+      34,
+      53,
+      58,
+      102,
+      160,
+      186,
+      221,
+      232,
+      239
+    ],
+    "heightened": [
+      5
+    ],
+    "labor": [
+      6
+    ],
+    "market": [
+      7
+    ],
+    "competition": [
+      8
+    ],
+    "under": [
+      9
+    ],
+    "Saudi": [
+      10,
+      22,
+      64,
+      222
+    ],
+    "Vision": [
+      11
+    ],
+    "2030,": [
+      12
+    ],
+    "retaining": [
+      13
+    ],
+    "specialized": [
+      14
+    ],
+    "human": [
+      15
+    ],
+    "capital": [
+      16
+    ],
+    "is": [
+      17
+    ],
+    "a": [
+      18,
+      69,
+      78,
+      83,
+      202,
+      250
+    ],
+    "strategic": [
+      19
+    ],
+    "imperative": [
+      20
+    ],
+    "for": [
+      21
+    ],
+    "telecommunications": [
+      23
+    ],
+    "firms.": [
+      24
+    ],
+    "Grounded": [
+      25
+    ],
+    "in": [
+      26,
+      109,
+      121
+    ],
+    "Maslow’s": [
+      27
+    ],
+    "Hierarchy": [
+      28
+    ],
+    "of": [
+      29,
+      87,
+      94
+    ],
+    "Needs,": [
+      30
+    ],
+    "Social": [
+      31
+    ],
+    "Exchange": [
+      32
+    ],
+    "Theory,": [
+      33
+    ],
+    "the": [
+      35,
+      128
+    ],
+    "Job": [
+      36
+    ],
+    "Demands-Resources": [
+      37
+    ],
+    "(JD-R)": [
+      38
+    ],
+    "Model,": [
+      39
+    ],
+    "this": [
+      40
+    ],
+    "study": [
+      41
+    ],
+    "investigates": [
+      42
+    ],
+    "how": [
+      43
+    ],
+    "multidimensional": [
+      44
+    ],
+    "perceived": [
+      45
+    ],
+    "job": [
+      46,
+      171
+    ],
+    "security—comprising": [
+      47
+    ],
+    "contractual": [
+      48,
+      142
+    ],
+    "stability,": [
+      49
+    ],
+    "career": [
+      50,
+      161,
+      230
+    ],
+    "path": [
+      51,
+      162
+    ],
+    "clarity,": [
+      52
+    ],
+    "organizational": [
+      54,
+      152
+    ],
+    "justice—drives": [
+      55
+    ],
+    "employee": [
+      56,
+      175,
+      198
+    ],
+    "retention": [
+      57,
+      176
+    ],
+    "reduces": [
+      59
+    ],
+    "turnover": [
+      60,
+      189
+    ],
+    "intentions": [
+      61,
+      190
+    ],
+    "at": [
+      62,
+      218
+    ],
+    "Zain": [
+      63,
+      219
+    ],
+    "Arabia": [
+      65
+    ],
+    "(Zain": [
+      66
+    ],
+    "KSA).": [
+      67
+    ],
+    "Using": [
+      68
+    ],
+    "quantitative,": [
+      70
+    ],
+    "cross-sectional": [
+      71
+    ],
+    "design,": [
+      72
+    ],
+    "primary": [
+      73
+    ],
+    "data": [
+      74
+    ],
+    "were": [
+      75
+    ],
+    "collected": [
+      76
+    ],
+    "via": [
+      77
+    ],
+    "validated": [
+      79
+    ],
+    "bilingual": [
+      80
+    ],
+    "questionnaire": [
+      81
+    ],
+    "from": [
+      82
+    ],
+    "stratified": [
+      84
+    ],
+    "random": [
+      85
+    ],
+    "sample": [
+      86
+    ],
+    "n": [
+      88
+    ],
+    "=": [
+      89,
+      96,
+      145,
+      155,
+      165,
+      178,
+      184,
+      192,
+      207
+    ],
+    "345": [
+      90
+    ],
+    "full-time": [
+      91
+    ],
+    "employees": [
+      92
+    ],
+    "(out": [
+      93
+    ],
+    "N": [
+      95
+    ],
+    "2,400)": [
+      97
+    ],
+    "across": [
+      98
+    ],
+    "technical,": [
+      99
+    ],
+    "IT,": [
+      100
+    ],
+    "commercial,": [
+      101
+    ],
+    "administrative": [
+      103
+    ],
+    "divisions.": [
+      104
+    ],
+    "Data": [
+      105
+    ],
+    "screening": [
+      106
+    ],
+    "was": [
+      107
+    ],
+    "performed": [
+      108
+    ],
+    "IBM": [
+      110
+    ],
+    "SPSS": [
+      111
+    ],
+    "29,": [
+      112
+    ],
+    "while": [
+      113,
+      197,
+      243
+    ],
+    "Partial": [
+      114
+    ],
+    "Least": [
+      115
+    ],
+    "Squares": [
+      116
+    ],
+    "Structural": [
+      117
+    ],
+    "Equation": [
+      118
+    ],
+    "Modeling": [
+      119
+    ],
+    "(PLS-SEM)": [
+      120
+    ],
+    "SmartPLS": [
+      122
+    ],
+    "4": [
+      123
+    ],
+    "(5,000": [
+      124
+    ],
+    "bootstrap": [
+      125
+    ],
+    "subsamples)": [
+      126
+    ],
+    "tested": [
+      127
+    ],
+    "structural": [
+      129
+    ],
+    "paths.": [
+      130
+    ],
+    "Results": [
+      131
+    ],
+    "confirm": [
+      132
+    ],
+    "that": [
+      133
+    ],
+    "all": [
+      134
+    ],
+    "three": [
+      135,
+      246
+    ],
+    "dimensions": [
+      136
+    ],
+    "significantly": [
+      137
+    ],
+    "enhance": [
+      138
+    ],
+    "retention,": [
+      139
+    ],
+    "led": [
+      140
+    ],
+    "by": [
+      141,
+      151
+    ],
+    "stability": [
+      143
+    ],
+    "(β": [
+      144,
+      154,
+      164,
+      177,
+      191
+    ],
+    "0.342,": [
+      146
+    ],
+    "p": [
+      147,
+      157,
+      167,
+      180,
+      194,
+      209
+    ],
+    "<": [
+      148,
+      158,
+      168,
+      181,
+      195,
+      210
+    ],
+    "0.001),": [
+      149,
+      196
+    ],
+    "followed": [
+      150
+    ],
+    "justice": [
+      153
+    ],
+    "0.276,": [
+      156
+    ],
+    "0.001)": [
+      159
+    ],
+    "clarity": [
+      163
+    ],
+    "0.238,": [
+      166
+    ],
+    "0.001).": [
+      169,
+      211
+    ],
+    "Overall": [
+      170
+    ],
+    "security": [
+      172
+    ],
+    "strongly": [
+      173
+    ],
+    "predicts": [
+      174
+    ],
+    "0.614,": [
+      179
+    ],
+    "0.001;": [
+      182
+    ],
+    "R²": [
+      183
+    ],
+    "56.4%)": [
+      185
+    ],
+    "negatively": [
+      187
+    ],
+    "impacts": [
+      188
+    ],
+    "-0.548,": [
+      193
+    ],
+    "engagement": [
+      199
+    ],
+    "acts": [
+      200
+    ],
+    "as": [
+      201
+    ],
+    "complementary": [
+      203
+    ],
+    "partial": [
+      204
+    ],
+    "mediator": [
+      205
+    ],
+    "(β_indirect": [
+      206
+    ],
+    "0.168,": [
+      208
+    ],
+    "Practically,": [
+      212
+    ],
+    "these": [
+      213
+    ],
+    "findings": [
+      214
+    ],
+    "guide": [
+      215
+    ],
+    "HR": [
+      216
+    ],
+    "executives": [
+      217
+    ],
+    "KSA": [
+      220
+    ],
+    "enterprises": [
+      223
+    ],
+    "to": [
+      224,
+      235
+    ],
+    "establish": [
+      225
+    ],
+    "transparent": [
+      226
+    ],
+    "multi-year": [
+      227
+    ],
+    "contracts,": [
+      228
+    ],
+    "structured": [
+      229
+    ],
+    "ladders,": [
+      231
+    ],
+    "equitable": [
+      233
+    ],
+    "governance": [
+      234
+    ],
+    "curb": [
+      236
+    ],
+    "talent": [
+      237
+    ],
+    "attrition": [
+      238
+    ],
+    "advance": [
+      240
+    ],
+    "Saudization": [
+      241
+    ],
+    "goals,": [
+      242
+    ],
+    "theoretically": [
+      244
+    ],
+    "synthesizing": [
+      245
+    ],
+    "foundational": [
+      247
+    ],
+    "frameworks": [
+      248
+    ],
+    "into": [
+      249
+    ],
+    "unified": [
+      251
+    ],
+    "empirical": [
+      252
+    ],
+    "model.": [
+      253
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-11T1227Z",
+    "discovered_on": "2026-12-11",
+    "source": "openalex",
+    "facet": "F1",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22digital+workplace%22+OR+%22digital+work%22+OR+%22digitalization+of+work%22+OR+%22workplace+digitalization%22+OR+%22workplace+digitization%22+OR+%22digital+transformation%22+OR+%22digital+employee+experience%22+OR+%22digitaler+Arbeitsplatz%22+OR+%22digitale+Arbeit%22+OR+%22Digitalisierung+der+Arbeit%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-12-04%2Cto_publication_date%3A2026-12-11%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "met",
+      "facet": "not_met",
+      "impact": "met",
+      "digital_lever": "not_met"
+    },
+    "exclusion_signals": [],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

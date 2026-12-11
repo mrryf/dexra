@@ -1,0 +1,538 @@
+{
+  "id": "C-W7250202123",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7250202123",
+  "title": "EFFECTS OF DIGITAL TRANSFORMATION ON EMPLOYEE JOB SATISFACTION AMONG FEDERAL UNIVERSITIES ACADEMIC STAFF IN NORTHEASTERN NIGERIA: ROLE OF PROFESSIONAL ETHICS",
+  "authors": [
+    "ABBAH, Maryam Tijjani",
+    "Hussaini Yaro Ali",
+    "Ogundare Nathaniel Jide"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-10",
+  "type": "article",
+  "language": "en",
+  "doi": "10.5281/zenodo.25054161",
+  "url": "https://doi.org/10.5281/zenodo.25054161",
+  "found_on": "Zenodo (CERN European Organization for Nuclear Research)",
+  "abstract_inverted_index": {
+    "Objective:": [
+      0
+    ],
+    "This": [
+      1,
+      194
+    ],
+    "study": [
+      2,
+      132
+    ],
+    "examines": [
+      3
+    ],
+    "the": [
+      4,
+      27,
+      69,
+      98,
+      115,
+      122,
+      147
+    ],
+    "effects": [
+      5,
+      78
+    ],
+    "of": [
+      6,
+      30,
+      46,
+      79,
+      103,
+      117,
+      124,
+      142,
+      185
+    ],
+    "digital": [
+      7,
+      104,
+      125,
+      135,
+      175
+    ],
+    "transformation": [
+      8,
+      105,
+      136
+    ],
+    "on": [
+      9,
+      26,
+      86,
+      127
+    ],
+    "employee": [
+      10,
+      87,
+      143
+    ],
+    "job": [
+      11,
+      88,
+      107,
+      128,
+      144,
+      200
+    ],
+    "satisfaction": [
+      12,
+      145,
+      201
+    ],
+    "among": [
+      13
+    ],
+    "academic": [
+      14,
+      48,
+      148,
+      211
+    ],
+    "staff": [
+      15,
+      49
+    ],
+    "at": [
+      16
+    ],
+    "federal": [
+      17,
+      53
+    ],
+    "universities": [
+      18,
+      171
+    ],
+    "in": [
+      19,
+      120,
+      146,
+      173,
+      191
+    ],
+    "Northeastern": [
+      20
+    ],
+    "Nigeria,": [
+      21
+    ],
+    "with": [
+      22
+    ],
+    "a": [
+      23,
+      39,
+      44,
+      139,
+      162,
+      183,
+      206
+    ],
+    "specific": [
+      24
+    ],
+    "focus": [
+      25
+    ],
+    "moderating": [
+      28
+    ],
+    "role": [
+      29
+    ],
+    "professional": [
+      31,
+      91,
+      153,
+      178
+    ],
+    "ethics.": [
+      32
+    ],
+    "Methodology:": [
+      33
+    ],
+    "Primary": [
+      34
+    ],
+    "data": [
+      35,
+      56
+    ],
+    "were": [
+      36,
+      57
+    ],
+    "collected": [
+      37
+    ],
+    "through": [
+      38
+    ],
+    "structured": [
+      40
+    ],
+    "questionnaire": [
+      41
+    ],
+    "distributed": [
+      42
+    ],
+    "to": [
+      43,
+      67,
+      95,
+      205
+    ],
+    "sample": [
+      45
+    ],
+    "329": [
+      47
+    ],
+    "members": [
+      50
+    ],
+    "across": [
+      51
+    ],
+    "six": [
+      52
+    ],
+    "universities.": [
+      54
+    ],
+    "The": [
+      55,
+      73,
+      112,
+      131
+    ],
+    "analyzed": [
+      58
+    ],
+    "using": [
+      59
+    ],
+    "Partial": [
+      60
+    ],
+    "Least": [
+      61
+    ],
+    "Squares": [
+      62
+    ],
+    "Structural": [
+      63
+    ],
+    "Equation": [
+      64
+    ],
+    "Modeling": [
+      65
+    ],
+    "(PLS-SEM)": [
+      66
+    ],
+    "evaluate": [
+      68
+    ],
+    "hypothesized": [
+      70
+    ],
+    "relationships.": [
+      71
+    ],
+    "Results:": [
+      72
+    ],
+    "findings": [
+      74
+    ],
+    "indicate": [
+      75
+    ],
+    "significant": [
+      76
+    ],
+    "direct": [
+      77
+    ],
+    "technological": [
+      80
+    ],
+    "integration,": [
+      81
+    ],
+    "skill": [
+      82
+    ],
+    "development,": [
+      83
+    ],
+    "and": [
+      84,
+      106,
+      150,
+      181,
+      209
+    ],
+    "collaboration": [
+      85,
+      186
+    ],
+    "satisfaction.": [
+      89,
+      129
+    ],
+    "Additionally,": [
+      90
+    ],
+    "ethics": [
+      92,
+      154
+    ],
+    "was": [
+      93
+    ],
+    "found": [
+      94
+    ],
+    "positively": [
+      96
+    ],
+    "moderate": [
+      97
+    ],
+    "relationships": [
+      99
+    ],
+    "between": [
+      100
+    ],
+    "these": [
+      101,
+      156
+    ],
+    "components": [
+      102
+    ],
+    "satisfaction,": [
+      108
+    ],
+    "enhancing": [
+      109
+    ],
+    "their": [
+      110
+    ],
+    "effectiveness.": [
+      111
+    ],
+    "results": [
+      113
+    ],
+    "underscore": [
+      114
+    ],
+    "importance": [
+      116
+    ],
+    "ethical": [
+      118,
+      189
+    ],
+    "considerations": [
+      119
+    ],
+    "maximizing": [
+      121
+    ],
+    "benefits": [
+      123
+    ],
+    "initiatives": [
+      126,
+      157
+    ],
+    "Conclusions:": [
+      130
+    ],
+    "concludes": [
+      133
+    ],
+    "that": [
+      134,
+      151,
+      170
+    ],
+    "serves": [
+      137
+    ],
+    "as": [
+      138
+    ],
+    "crucial": [
+      140
+    ],
+    "driver": [
+      141
+    ],
+    "context,": [
+      149
+    ],
+    "integrating": [
+      152
+    ],
+    "into": [
+      155
+    ],
+    "is": [
+      158,
+      168
+    ],
+    "essential": [
+      159
+    ],
+    "for": [
+      160
+    ],
+    "fostering": [
+      161
+    ],
+    "supportive": [
+      163
+    ],
+    "work": [
+      164
+    ],
+    "environment.": [
+      165
+    ],
+    "Recommendations:": [
+      166
+    ],
+    "It": [
+      167
+    ],
+    "recommended": [
+      169
+    ],
+    "invest": [
+      172
+    ],
+    "advanced": [
+      174
+    ],
+    "tools,": [
+      176
+    ],
+    "enhance": [
+      177
+    ],
+    "development": [
+      179
+    ],
+    "programs,": [
+      180
+    ],
+    "promote": [
+      182
+    ],
+    "culture": [
+      184
+    ],
+    "while": [
+      187
+    ],
+    "embedding": [
+      188
+    ],
+    "standards": [
+      190
+    ],
+    "all": [
+      192
+    ],
+    "initiatives.": [
+      193
+    ],
+    "approach": [
+      195
+    ],
+    "will": [
+      196
+    ],
+    "not": [
+      197
+    ],
+    "only": [
+      198
+    ],
+    "improve": [
+      199
+    ],
+    "but": [
+      202
+    ],
+    "also": [
+      203
+    ],
+    "contribute": [
+      204
+    ],
+    "more": [
+      207
+    ],
+    "engaged": [
+      208
+    ],
+    "productive": [
+      210
+    ],
+    "workforce.": [
+      212
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-11T1227Z",
+    "discovered_on": "2026-12-11",
+    "source": "openalex",
+    "facet": "F1",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22digital+workplace%22+OR+%22digital+work%22+OR+%22digitalization+of+work%22+OR+%22workplace+digitalization%22+OR+%22workplace+digitization%22+OR+%22digital+transformation%22+OR+%22digital+employee+experience%22+OR+%22digitaler+Arbeitsplatz%22+OR+%22digitale+Arbeit%22+OR+%22Digitalisierung+der+Arbeit%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-12-04%2Cto_publication_date%3A2026-12-11%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "met",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "met"
+    },
+    "exclusion_signals": [
+      "wrong_population"
+    ],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

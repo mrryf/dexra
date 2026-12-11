@@ -1,0 +1,304 @@
+{
+  "id": "C-W7248841573",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7248841573",
+  "title": "Technological Unemployment Anxiety (TUA) Scale Research & Scoring Manual",
+  "authors": [
+    "Mustafa Emre Civelek",
+    "M. Çağrı Pehlivanoğlu"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-08",
+  "type": "article",
+  "language": "en",
+  "doi": "10.5281/zenodo.24978321",
+  "url": "https://doi.org/10.5281/zenodo.24978321",
+  "found_on": "Zenodo (CERN European Organization for Nuclear Research)",
+  "abstract_inverted_index": {
+    "The": [
+      0,
+      45,
+      64,
+      81
+    ],
+    "Technological": [
+      1
+    ],
+    "Unemployment": [
+      2
+    ],
+    "Anxiety": [
+      3
+    ],
+    "(TUA)": [
+      4
+    ],
+    "Scale": [
+      5
+    ],
+    "is": [
+      6,
+      30
+    ],
+    "a": [
+      7,
+      74
+    ],
+    "self-report": [
+      8
+    ],
+    "instrument": [
+      9,
+      46,
+      84
+    ],
+    "designed": [
+      10
+    ],
+    "to": [
+      11
+    ],
+    "assess": [
+      12
+    ],
+    "employees’": [
+      13
+    ],
+    "concerns": [
+      14
+    ],
+    "about": [
+      15
+    ],
+    "technological": [
+      16
+    ],
+    "change": [
+      17
+    ],
+    "and": [
+      18,
+      26,
+      42,
+      51,
+      73,
+      89
+    ],
+    "its": [
+      19
+    ],
+    "implications": [
+      20
+    ],
+    "for": [
+      21,
+      32
+    ],
+    "their": [
+      22
+    ],
+    "skills,": [
+      23
+    ],
+    "work": [
+      24
+    ],
+    "roles": [
+      25
+    ],
+    "continued": [
+      27
+    ],
+    "employment.": [
+      28
+    ],
+    "It": [
+      29,
+      54
+    ],
+    "intended": [
+      31
+    ],
+    "research": [
+      33
+    ],
+    "in": [
+      34
+    ],
+    "organizational": [
+      35
+    ],
+    "behavior,": [
+      36
+    ],
+    "human": [
+      37
+    ],
+    "resource": [
+      38
+    ],
+    "management,": [
+      39
+    ],
+    "digital": [
+      40
+    ],
+    "transformation": [
+      41
+    ],
+    "related": [
+      43,
+      57
+    ],
+    "fields.": [
+      44
+    ],
+    "was": [
+      47,
+      85
+    ],
+    "developed": [
+      48
+    ],
+    "by": [
+      49,
+      61
+    ],
+    "Civelek": [
+      50
+    ],
+    "Pehlivanoğlu": [
+      52
+    ],
+    "(2020).": [
+      53
+    ],
+    "measures": [
+      55
+    ],
+    "three": [
+      56
+    ],
+    "dimensions,": [
+      58
+    ],
+    "each": [
+      59
+    ],
+    "represented": [
+      60
+    ],
+    "four": [
+      62
+    ],
+    "items.": [
+      63
+    ],
+    "original": [
+      65
+    ],
+    "study": [
+      66
+    ],
+    "included": [
+      67
+    ],
+    "qualitative": [
+      68
+    ],
+    "consultations": [
+      69
+    ],
+    "with": [
+      70,
+      77
+    ],
+    "21": [
+      71
+    ],
+    "employees": [
+      72
+    ],
+    "quantitative": [
+      75
+    ],
+    "survey": [
+      76
+    ],
+    "520": [
+      78
+    ],
+    "valid": [
+      79
+    ],
+    "responses.": [
+      80
+    ],
+    "final": [
+      82
+    ],
+    "12-item": [
+      83
+    ],
+    "retained": [
+      86
+    ],
+    "after": [
+      87
+    ],
+    "exploratory": [
+      88
+    ],
+    "confirmatory": [
+      90
+    ],
+    "factor": [
+      91
+    ],
+    "analyses": [
+      92
+    ],
+    "(Civelek": [
+      93
+    ],
+    "&": [
+      94
+    ],
+    "Pehlivanoğlu,": [
+      95
+    ],
+    "2020).": [
+      96
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-11T1227Z",
+    "discovered_on": "2026-12-11",
+    "source": "openalex",
+    "facet": "F1",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22digital+workplace%22+OR+%22digital+work%22+OR+%22digitalization+of+work%22+OR+%22workplace+digitalization%22+OR+%22workplace+digitization%22+OR+%22digital+transformation%22+OR+%22digital+employee+experience%22+OR+%22digitaler+Arbeitsplatz%22+OR+%22digitale+Arbeit%22+OR+%22Digitalisierung+der+Arbeit%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-12-04%2Cto_publication_date%3A2026-12-11%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "met",
+      "facet": "unclear",
+      "impact": "unclear",
+      "digital_lever": "unclear"
+    },
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Consider inclusion",
+    "reason": "This is a manual for a 12-item self-report scale. The scale measures employees' anxiety about technological change and what it means for their skills, roles and continued employment. The work context is clearly met, and the construct resembles techno-insecurity, which scope lists as a technostress creator. Three criteria stay open, as screening also found. Digital transformation is mentioned only as a field of use, so it is unclear whether any facet is the object of study. The abstract examines no effect, only the measurement of anxiety. The 'technological change' behind the anxiety is not clearly a digital feature that digital design can shape, so the digital_lever criterion is doubtful. The record is a measurement instrument built on a 2020 study, not an empirical test or a review, so the reviewer should also check whether it fits the accepted publication types."
+  },
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

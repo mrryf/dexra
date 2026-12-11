@@ -1,0 +1,435 @@
+{
+  "id": "C-W7250209884",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7250209884",
+  "title": "Talent Management and Employee Agility in Local Government: The Mediating Roles of Job Satisfaction and Work Engagement",
+  "authors": [
+    "Isthofaina Astuty",
+    "Fitri Handayani"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-09",
+  "type": "article",
+  "language": "en",
+  "doi": "10.63922/ijevss.v6i01.7994",
+  "url": "https://doi.org/10.63922/ijevss.v6i01.7994",
+  "found_on": "International Journal of Education Vocational and Social Science",
+  "abstract_inverted_index": {
+    "Employee": [
+      0
+    ],
+    "agility": [
+      1
+    ],
+    "is": [
+      2,
+      128
+    ],
+    "increasingly": [
+      3
+    ],
+    "relevant": [
+      4
+    ],
+    "to": [
+      5,
+      98,
+      117
+    ],
+    "public": [
+      6,
+      147
+    ],
+    "organizations": [
+      7
+    ],
+    "facing": [
+      8
+    ],
+    "changing": [
+      9
+    ],
+    "administrative": [
+      10,
+      153
+    ],
+    "requirements": [
+      11
+    ],
+    "and": [
+      12,
+      25,
+      31,
+      42,
+      73,
+      81,
+      94
+    ],
+    "digital": [
+      13
+    ],
+    "transformation.": [
+      14
+    ],
+    "This": [
+      15
+    ],
+    "study": [
+      16,
+      108
+    ],
+    "examines": [
+      17,
+      92
+    ],
+    "the": [
+      18,
+      46,
+      70,
+      100,
+      134
+    ],
+    "relationship": [
+      19
+    ],
+    "between": [
+      20
+    ],
+    "perceived": [
+      21
+    ],
+    "talent": [
+      22,
+      114,
+      138,
+      149
+    ],
+    "management": [
+      23,
+      115
+    ],
+    "practices": [
+      24,
+      139
+    ],
+    "employee": [
+      26,
+      32,
+      141
+    ],
+    "agility,": [
+      27,
+      142
+    ],
+    "positioning": [
+      28
+    ],
+    "job": [
+      29,
+      39,
+      43
+    ],
+    "satisfaction": [
+      30,
+      54
+    ],
+    "engagement": [
+      33
+    ],
+    "as": [
+      34
+    ],
+    "parallel": [
+      35
+    ],
+    "mediators.": [
+      36
+    ],
+    "Drawing": [
+      37
+    ],
+    "on": [
+      38
+    ],
+    "demands–resources": [
+      40
+    ],
+    "theory": [
+      41
+    ],
+    "attitudes": [
+      44
+    ],
+    "research,": [
+      45
+    ],
+    "proposed": [
+      47
+    ],
+    "framework": [
+      48
+    ],
+    "distinguishes": [
+      49
+    ],
+    "an": [
+      50
+    ],
+    "evaluative": [
+      51
+    ],
+    "pathway": [
+      52,
+      58
+    ],
+    "through": [
+      53,
+      59
+    ],
+    "from": [
+      55
+    ],
+    "a": [
+      56,
+      129
+    ],
+    "motivational": [
+      57
+    ],
+    "engagement.": [
+      60
+    ],
+    "A": [
+      61
+    ],
+    "quantitative,": [
+      62
+    ],
+    "cross-sectional": [
+      63
+    ],
+    "survey": [
+      64
+    ],
+    "was": [
+      65
+    ],
+    "conducted": [
+      66
+    ],
+    "among": [
+      67
+    ],
+    "employees": [
+      68
+    ],
+    "of": [
+      69,
+      77,
+      103,
+      113,
+      133
+    ],
+    "Regional": [
+      71
+    ],
+    "Financial": [
+      72
+    ],
+    "Asset": [
+      74
+    ],
+    "Management": [
+      75
+    ],
+    "Agency": [
+      76
+    ],
+    "Yogyakarta": [
+      78
+    ],
+    "City,": [
+      79
+    ],
+    "Indonesia,": [
+      80
+    ],
+    "analysed": [
+      82
+    ],
+    "using": [
+      83
+    ],
+    "partial": [
+      84
+    ],
+    "least": [
+      85
+    ],
+    "squares": [
+      86
+    ],
+    "structural": [
+      87
+    ],
+    "equation": [
+      88
+    ],
+    "modelling.": [
+      89
+    ],
+    "The": [
+      90,
+      107
+    ],
+    "analysis": [
+      91
+    ],
+    "direct": [
+      93
+    ],
+    "specific": [
+      95
+    ],
+    "indirect": [
+      96
+    ],
+    "relationships": [
+      97
+    ],
+    "assess": [
+      99
+    ],
+    "explanatory": [
+      101
+    ],
+    "roles": [
+      102
+    ],
+    "both": [
+      104
+    ],
+    "psychological": [
+      105,
+      135
+    ],
+    "responses.": [
+      106
+    ],
+    "addresses": [
+      109
+    ],
+    "how": [
+      110
+    ],
+    "employees’": [
+      111
+    ],
+    "experiences": [
+      112
+    ],
+    "relate": [
+      116
+    ],
+    "adaptive": [
+      118
+    ],
+    "work": [
+      119
+    ],
+    "behaviour": [
+      120
+    ],
+    "within": [
+      121
+    ],
+    "local": [
+      122
+    ],
+    "government": [
+      123
+    ],
+    "administration.": [
+      124
+    ],
+    "Its": [
+      125
+    ],
+    "intended": [
+      126
+    ],
+    "contribution": [
+      127
+    ],
+    "more": [
+      130
+    ],
+    "differentiated": [
+      131
+    ],
+    "understanding": [
+      132
+    ],
+    "pathways": [
+      136
+    ],
+    "connecting": [
+      137
+    ],
+    "with": [
+      140,
+      143
+    ],
+    "implications": [
+      144
+    ],
+    "for": [
+      145
+    ],
+    "evaluating": [
+      146
+    ],
+    "sector": [
+      148
+    ],
+    "initiatives": [
+      150
+    ],
+    "beyond": [
+      151
+    ],
+    "their": [
+      152
+    ],
+    "implementation.": [
+      154
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-11T1227Z",
+    "discovered_on": "2026-12-11",
+    "source": "openalex",
+    "facet": "F1",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22digital+workplace%22+OR+%22digital+work%22+OR+%22digitalization+of+work%22+OR+%22workplace+digitalization%22+OR+%22workplace+digitization%22+OR+%22digital+transformation%22+OR+%22digital+employee+experience%22+OR+%22digitaler+Arbeitsplatz%22+OR+%22digitale+Arbeit%22+OR+%22Digitalisierung+der+Arbeit%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-12-04%2Cto_publication_date%3A2026-12-11%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "met",
+      "facet": "not_met",
+      "impact": "met",
+      "digital_lever": "not_met"
+    },
+    "exclusion_signals": [],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

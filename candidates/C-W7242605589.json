@@ -1,0 +1,553 @@
+{
+  "id": "C-W7242605589",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7242605589",
+  "title": "Lean Organizational Development and Digital Implementation Trajectories: Evidence from Electronic Health Records in Healthcare Organizations",
+  "authors": [
+    "Giuliano Marolla",
+    "Francesco Zammori"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-04",
+  "type": "article",
+  "language": "en",
+  "doi": "10.3390/admsci16120608",
+  "url": "https://doi.org/10.3390/admsci16120608",
+  "found_on": "Administrative Sciences",
+  "abstract_inverted_index": {
+    "Digital": [
+      0
+    ],
+    "transformation": [
+      1,
+      161
+    ],
+    "in": [
+      2,
+      22
+    ],
+    "healthcare": [
+      3,
+      62
+    ],
+    "depends": [
+      4
+    ],
+    "not": [
+      5,
+      115
+    ],
+    "only": [
+      6
+    ],
+    "on": [
+      7,
+      12,
+      177
+    ],
+    "technological": [
+      8
+    ],
+    "characteristics": [
+      9
+    ],
+    "but": [
+      10
+    ],
+    "also": [
+      11
+    ],
+    "the": [
+      13,
+      38,
+      42,
+      160
+    ],
+    "organizational": [
+      14,
+      93,
+      167,
+      179
+    ],
+    "conditions": [
+      15
+    ],
+    "through": [
+      16,
+      79,
+      181
+    ],
+    "which": [
+      17,
+      182
+    ],
+    "new": [
+      18
+    ],
+    "systems": [
+      19
+    ],
+    "become": [
+      20
+    ],
+    "embedded": [
+      21
+    ],
+    "practice.": [
+      23
+    ],
+    "This": [
+      24
+    ],
+    "study": [
+      25,
+      56
+    ],
+    "examines": [
+      26
+    ],
+    "how": [
+      27
+    ],
+    "different": [
+      28
+    ],
+    "pre-existing": [
+      29,
+      178
+    ],
+    "Lean": [
+      30,
+      153
+    ],
+    "Organizational": [
+      31
+    ],
+    "Development": [
+      32
+    ],
+    "(Lean-OD)": [
+      33
+    ],
+    "configurations": [
+      34,
+      98
+    ],
+    "are": [
+      35,
+      188
+    ],
+    "associated": [
+      36,
+      83,
+      130
+    ],
+    "with": [
+      37,
+      84,
+      131
+    ],
+    "implementation": [
+      39,
+      103
+    ],
+    "trajectories": [
+      40,
+      76
+    ],
+    "of": [
+      41,
+      162
+    ],
+    "Italian": [
+      43
+    ],
+    "Electronic": [
+      44
+    ],
+    "Health": [
+      45
+    ],
+    "Record": [
+      46
+    ],
+    "system": [
+      47
+    ],
+    "(Fascicolo": [
+      48
+    ],
+    "Sanitario": [
+      49
+    ],
+    "Elettronico,": [
+      50
+    ],
+    "FSE).": [
+      51
+    ],
+    "An": [
+      52
+    ],
+    "exploratory": [
+      53
+    ],
+    "longitudinal": [
+      54
+    ],
+    "multiple-case": [
+      55
+    ],
+    "was": [
+      57
+    ],
+    "conducted": [
+      58
+    ],
+    "across": [
+      59,
+      120
+    ],
+    "eleven": [
+      60
+    ],
+    "public": [
+      61
+    ],
+    "organizations,": [
+      63
+    ],
+    "including": [
+      64
+    ],
+    "hospitals": [
+      65
+    ],
+    "and": [
+      66,
+      72,
+      88,
+      92,
+      110,
+      143,
+      159,
+      185,
+      192
+    ],
+    "socio-health": [
+      67
+    ],
+    "districts,": [
+      68
+    ],
+    "between": [
+      69
+    ],
+    "December": [
+      70
+    ],
+    "2025": [
+      71
+    ],
+    "August": [
+      73
+    ],
+    "2026.": [
+      74
+    ],
+    "Implementation": [
+      75
+    ],
+    "were": [
+      77,
+      129
+    ],
+    "examined": [
+      78
+    ],
+    "six": [
+      80
+    ],
+    "operational": [
+      81
+    ],
+    "indicators": [
+      82
+    ],
+    "adoption,": [
+      85
+    ],
+    "effective": [
+      86
+    ],
+    "use,": [
+      87
+    ],
+    "normalization,": [
+      89
+    ],
+    "alongside": [
+      90
+    ],
+    "interviews": [
+      91
+    ],
+    "documentation.": [
+      94
+    ],
+    "More": [
+      95
+    ],
+    "developed": [
+      96
+    ],
+    "Lean-OD": [
+      97
+    ],
+    "generally": [
+      99
+    ],
+    "exhibited": [
+      100
+    ],
+    "more": [
+      101
+    ],
+    "favorable": [
+      102
+    ],
+    "trajectories,": [
+      104
+    ],
+    "although": [
+      105
+    ],
+    "individual": [
+      106
+    ],
+    "cases,": [
+      107
+    ],
+    "improvement": [
+      108
+    ],
+    "magnitudes,": [
+      109
+    ],
+    "attained": [
+      111
+    ],
+    "performance": [
+      112
+    ],
+    "levels": [
+      113
+    ],
+    "did": [
+      114
+    ],
+    "follow": [
+      116
+    ],
+    "a": [
+      117
+    ],
+    "uniform": [
+      118
+    ],
+    "ordering": [
+      119
+    ],
+    "all": [
+      121
+    ],
+    "indicators.": [
+      122
+    ],
+    "Qualitative": [
+      123
+    ],
+    "evidence": [
+      124
+    ],
+    "suggests": [
+      125
+    ],
+    "that": [
+      126,
+      172
+    ],
+    "these": [
+      127
+    ],
+    "differences": [
+      128
+    ],
+    "proactive": [
+      132
+    ],
+    "problem": [
+      133
+    ],
+    "anticipation,": [
+      134
+    ],
+    "employee": [
+      135
+    ],
+    "involvement,": [
+      136
+    ],
+    "supportive": [
+      137
+    ],
+    "leadership,": [
+      138
+    ],
+    "structured": [
+      139
+    ],
+    "problem-solving,": [
+      140
+    ],
+    "peer": [
+      141
+    ],
+    "learning,": [
+      142
+    ],
+    "cross-functional": [
+      144
+    ],
+    "knowledge": [
+      145
+    ],
+    "sharing.": [
+      146
+    ],
+    "These": [
+      147
+    ],
+    "practices": [
+      148
+    ],
+    "appeared": [
+      149
+    ],
+    "to": [
+      150
+    ],
+    "complement": [
+      151
+    ],
+    "technical": [
+      152
+    ],
+    "capabilities": [
+      154
+    ],
+    "by": [
+      155
+    ],
+    "supporting": [
+      156
+    ],
+    "workflow": [
+      157
+    ],
+    "adaptation": [
+      158
+    ],
+    "implementation-related": [
+      163
+    ],
+    "experiences": [
+      164
+    ],
+    "into": [
+      165,
+      190
+    ],
+    "reusable": [
+      166
+    ],
+    "knowledge.": [
+      168
+    ],
+    "The": [
+      169
+    ],
+    "findings": [
+      170
+    ],
+    "suggest": [
+      171
+    ],
+    "normalization": [
+      173
+    ],
+    "may": [
+      174
+    ],
+    "depend": [
+      175
+    ],
+    "partly": [
+      176
+    ],
+    "arrangements": [
+      180
+    ],
+    "recurring": [
+      183
+    ],
+    "problems": [
+      184
+    ],
+    "their": [
+      186
+    ],
+    "solutions": [
+      187
+    ],
+    "converted": [
+      189
+    ],
+    "shared": [
+      191
+    ],
+    "revisable": [
+      193
+    ],
+    "routines.": [
+      194
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-11T1227Z",
+    "discovered_on": "2026-12-11",
+    "source": "openalex",
+    "facet": "F1",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22digital+workplace%22+OR+%22digital+work%22+OR+%22digitalization+of+work%22+OR+%22workplace+digitalization%22+OR+%22workplace+digitization%22+OR+%22digital+transformation%22+OR+%22digital+employee+experience%22+OR+%22digitaler+Arbeitsplatz%22+OR+%22digitale+Arbeit%22+OR+%22Digitalisierung+der+Arbeit%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-12-04%2Cto_publication_date%3A2026-12-11%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "unclear",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "not_met"
+    },
+    "exclusion_signals": [],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

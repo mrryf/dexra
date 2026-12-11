@@ -1,0 +1,673 @@
+{
+  "id": "C-W7250207447",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7250207447",
+  "title": "Is user resistance to digital information systems a technical failure or policy blindness? Systematic review evidence from remote working in Tanzania’s public service",
+  "authors": [
+    "Jovin John",
+    "Benedicta Benedict"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-10",
+  "type": "review",
+  "language": "en",
+  "doi": "10.51867/aqssr.3.4.104",
+  "url": "https://doi.org/10.51867/aqssr.3.4.104",
+  "found_on": "African Quarterly Social Science Review",
+  "abstract_inverted_index": {
+    "Digital": [
+      0
+    ],
+    "transformation": [
+      1
+    ],
+    "in": [
+      2,
+      103,
+      223,
+      246
+    ],
+    "Tanzania’s": [
+      3,
+      125,
+      247
+    ],
+    "public": [
+      4,
+      50,
+      126,
+      248
+    ],
+    "service": [
+      5,
+      51
+    ],
+    "has": [
+      6
+    ],
+    "accelerated": [
+      7
+    ],
+    "through": [
+      8
+    ],
+    "the": [
+      9,
+      45,
+      128,
+      138
+    ],
+    "adoption": [
+      10
+    ],
+    "of": [
+      11,
+      62,
+      90,
+      106,
+      141,
+      154
+    ],
+    "Human": [
+      12
+    ],
+    "Resource": [
+      13
+    ],
+    "Management": [
+      14
+    ],
+    "Information": [
+      15,
+      144
+    ],
+    "System": [
+      16
+    ],
+    "[HRMIS],": [
+      17
+    ],
+    "Government": [
+      18
+    ],
+    "e-Office": [
+      19
+    ],
+    "systems,": [
+      20,
+      225
+    ],
+    "electronic": [
+      21
+    ],
+    "workflow": [
+      22
+    ],
+    "platforms,": [
+      23,
+      227
+    ],
+    "email-based": [
+      24
+    ],
+    "communication,": [
+      25
+    ],
+    "digital": [
+      26,
+      74,
+      180,
+      216,
+      229
+    ],
+    "attendance": [
+      27
+    ],
+    "systems": [
+      28,
+      34,
+      76
+    ],
+    "and": [
+      29,
+      60,
+      96,
+      98,
+      116,
+      137,
+      151,
+      164,
+      186,
+      193,
+      215,
+      235,
+      243
+    ],
+    "virtual": [
+      30
+    ],
+    "meeting": [
+      31
+    ],
+    "platforms.": [
+      32
+    ],
+    "These": [
+      33
+    ],
+    "increasingly": [
+      35
+    ],
+    "allow": [
+      36
+    ],
+    "core": [
+      37
+    ],
+    "administrative": [
+      38,
+      65
+    ],
+    "duties": [
+      39
+    ],
+    "to": [
+      40,
+      73,
+      143,
+      147,
+      168,
+      240
+    ],
+    "be": [
+      41
+    ],
+    "performed": [
+      42
+    ],
+    "remotely": [
+      43,
+      63
+    ],
+    "beyond": [
+      44
+    ],
+    "physical": [
+      46
+    ],
+    "office.": [
+      47
+    ],
+    "However,": [
+      48
+    ],
+    "existing": [
+      49
+    ],
+    "policies": [
+      52
+    ],
+    "do": [
+      53
+    ],
+    "not": [
+      54
+    ],
+    "clearly": [
+      55
+    ],
+    "regulate": [
+      56
+    ],
+    "accountability,": [
+      57
+    ],
+    "performance": [
+      58,
+      188,
+      224
+    ],
+    "measurement": [
+      59
+    ],
+    "governance": [
+      61,
+      217
+    ],
+    "executed": [
+      64
+    ],
+    "work.": [
+      66
+    ],
+    "This": [
+      67
+    ],
+    "study": [
+      68,
+      129,
+      198
+    ],
+    "examines": [
+      69
+    ],
+    "whether": [
+      70
+    ],
+    "user": [
+      71
+    ],
+    "resistance": [
+      72,
+      201,
+      245
+    ],
+    "information": [
+      75
+    ],
+    "reflects": [
+      77,
+      202
+    ],
+    "technical": [
+      78
+    ],
+    "system": [
+      79
+    ],
+    "failure": [
+      80
+    ],
+    "or": [
+      81
+    ],
+    "deeper": [
+      82
+    ],
+    "institutional": [
+      83,
+      114,
+      170,
+      203
+    ],
+    "weaknesses.": [
+      84
+    ],
+    "Drawing": [
+      85
+    ],
+    "on": [
+      86
+    ],
+    "a": [
+      87,
+      173
+    ],
+    "systematic": [
+      88
+    ],
+    "review": [
+      89
+    ],
+    "peer-reviewed": [
+      91
+    ],
+    "literature": [
+      92
+    ],
+    "published": [
+      93
+    ],
+    "between": [
+      94
+    ],
+    "2015": [
+      95
+    ],
+    "2024": [
+      97
+    ],
+    "sourced": [
+      99
+    ],
+    "from": [
+      100,
+      124
+    ],
+    "42": [
+      101
+    ],
+    "papers": [
+      102
+    ],
+    "Scopus,": [
+      104
+    ],
+    "Web": [
+      105
+    ],
+    "Science,": [
+      107
+    ],
+    "Google": [
+      108
+    ],
+    "Scholar,": [
+      109
+    ],
+    "AJOL": [
+      110
+    ],
+    "(African": [
+      111
+    ],
+    "Journals": [
+      112
+    ],
+    "Online),": [
+      113
+    ],
+    "repositories": [
+      115
+    ],
+    "relevant": [
+      117
+    ],
+    "grey": [
+      118
+    ],
+    "literature,": [
+      119
+    ],
+    "together": [
+      120
+    ],
+    "with": [
+      121
+    ],
+    "contextual": [
+      122
+    ],
+    "evidence": [
+      123
+    ],
+    "service,": [
+      127
+    ],
+    "applies": [
+      130
+    ],
+    "Technology": [
+      131,
+      145
+    ],
+    "Acceptance": [
+      132
+    ],
+    "Theory,": [
+      133
+    ],
+    "Job": [
+      134
+    ],
+    "Demands-Resources": [
+      135
+    ],
+    "Theory": [
+      136
+    ],
+    "Multilevel": [
+      139
+    ],
+    "Model": [
+      140
+    ],
+    "Resistance": [
+      142
+    ],
+    "Implementation": [
+      146
+    ],
+    "analyse": [
+      148
+    ],
+    "structural,": [
+      149
+    ],
+    "behavioural": [
+      150
+    ],
+    "organisational": [
+      152
+    ],
+    "determinants": [
+      153
+    ],
+    "resistance.": [
+      155
+    ],
+    "Findings": [
+      156
+    ],
+    "indicate": [
+      157
+    ],
+    "that": [
+      158,
+      200
+    ],
+    "although": [
+      159
+    ],
+    "usability": [
+      160
+    ],
+    "challenges,": [
+      161
+    ],
+    "connectivity": [
+      162
+    ],
+    "instability": [
+      163
+    ],
+    "interoperability": [
+      165
+    ],
+    "problems": [
+      166
+    ],
+    "contribute": [
+      167
+    ],
+    "resistance,": [
+      169
+    ],
+    "misalignment": [
+      171
+    ],
+    "plays": [
+      172
+    ],
+    "more": [
+      174,
+      206
+    ],
+    "decisive": [
+      175
+    ],
+    "role.": [
+      176
+    ],
+    "Policy": [
+      177
+    ],
+    "ambiguity,": [
+      178
+    ],
+    "inadequate": [
+      179
+    ],
+    "capacity": [
+      181,
+      230
+    ],
+    "development,": [
+      182,
+      231
+    ],
+    "weak": [
+      183
+    ],
+    "change": [
+      184
+    ],
+    "management": [
+      185
+    ],
+    "unclear": [
+      187
+    ],
+    "evaluation": [
+      189
+    ],
+    "criteria": [
+      190
+    ],
+    "generate": [
+      191
+    ],
+    "uncertainty": [
+      192
+    ],
+    "mistrust": [
+      194
+    ],
+    "among": [
+      195
+    ],
+    "users.": [
+      196
+    ],
+    "The": [
+      197
+    ],
+    "concludes": [
+      199
+    ],
+    "blind": [
+      204
+    ],
+    "spots": [
+      205
+    ],
+    "than": [
+      207
+    ],
+    "technological": [
+      208
+    ],
+    "inadequacy.": [
+      209
+    ],
+    "It": [
+      210
+    ],
+    "recommends": [
+      211
+    ],
+    "explicit": [
+      212
+    ],
+    "remote": [
+      213
+    ],
+    "work": [
+      214
+    ],
+    "policy": [
+      218
+    ],
+    "frameworks,": [
+      219
+    ],
+    "fair": [
+      220
+    ],
+    "workload": [
+      221
+    ],
+    "recognition": [
+      222
+    ],
+    "interoperable": [
+      226
+    ],
+    "continuous": [
+      228
+    ],
+    "transparent": [
+      232
+    ],
+    "monitoring": [
+      233
+    ],
+    "safeguards": [
+      234
+    ],
+    "participatory": [
+      236
+    ],
+    "employee": [
+      237
+    ],
+    "feedback": [
+      238
+    ],
+    "mechanisms": [
+      239
+    ],
+    "strengthen": [
+      241
+    ],
+    "trust": [
+      242
+    ],
+    "reduce": [
+      244
+    ],
+    "service.": [
+      249
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-11T1227Z",
+    "discovered_on": "2026-12-11",
+    "source": "openalex",
+    "facet": "F1",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22digital+workplace%22+OR+%22digital+work%22+OR+%22digitalization+of+work%22+OR+%22workplace+digitalization%22+OR+%22workplace+digitization%22+OR+%22digital+transformation%22+OR+%22digital+employee+experience%22+OR+%22digitaler+Arbeitsplatz%22+OR+%22digitale+Arbeit%22+OR+%22Digitalisierung+der+Arbeit%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-12-04%2Cto_publication_date%3A2026-12-11%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "met",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "met"
+    },
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Recommend rejection",
+    "reason": "The study is a systematic review of 42 papers on why public-service employees in Tanzania resist digital information systems, set in remote administrative work. It concludes that the main drivers are institutional: unclear remote-work policy, weak change management, and unclear performance evaluation and monitoring rules. The digital_lever criterion tips the recommendation. Screening marked it met, but the decisive causes lie in policy and organisation, not in digital design. Usability, connectivity and interoperability problems are named only as minor contributors. The framing around remote work and its governance and monitoring also touches the exclusion of remote and hybrid work as a form of work and of digital monitoring. Capacity development is the one lever that fits the scope, but it is a secondary finding. The reviewer may still weigh the adoption and resistance impact, which does fit the scope, and the mixed-case rule on organisational remedies."
+  },
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

@@ -1,0 +1,554 @@
+{
+  "id": "C-W7242615730",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7242615730",
+  "title": "The influence mechanism of star employees’ GAI usage on leaders’ informal learning behavior: a mediated moderation model",
+  "authors": [
+    "Yuqi Zhang",
+    "Longyan Guo"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-04",
+  "type": "article",
+  "language": "en",
+  "doi": "10.3389/fpsyg.2026.1976803",
+  "url": "https://doi.org/10.3389/fpsyg.2026.1976803",
+  "found_on": "Frontiers in Psychology",
+  "abstract_inverted_index": {
+    "Introduction": [
+      0
+    ],
+    "Based": [
+      1
+    ],
+    "on": [
+      2,
+      86,
+      182,
+      208
+    ],
+    "the": [
+      3,
+      51,
+      65,
+      87,
+      90,
+      99,
+      106,
+      130,
+      197,
+      220,
+      237
+    ],
+    "cognitive": [
+      4,
+      135
+    ],
+    "appraisal": [
+      5
+    ],
+    "theory": [
+      6
+    ],
+    "of": [
+      7,
+      18,
+      89,
+      133,
+      203,
+      239
+    ],
+    "stress,": [
+      8
+    ],
+    "this": [
+      9
+    ],
+    "study": [
+      10,
+      30
+    ],
+    "examines": [
+      11
+    ],
+    "when": [
+      12,
+      138,
+      165
+    ],
+    "and": [
+      13,
+      37,
+      63,
+      98,
+      113,
+      148,
+      200,
+      228
+    ],
+    "how": [
+      14
+    ],
+    "star": [
+      15,
+      75,
+      100,
+      109,
+      120,
+      149,
+      151,
+      173,
+      204
+    ],
+    "employees’": [
+      16,
+      76,
+      110,
+      152,
+      174,
+      205
+    ],
+    "use": [
+      17,
+      112
+    ],
+    "GAI": [
+      19,
+      77,
+      111,
+      153,
+      175,
+      206
+    ],
+    "may": [
+      20,
+      122
+    ],
+    "play": [
+      21
+    ],
+    "a": [
+      22,
+      32,
+      38,
+      60,
+      80,
+      83,
+      141,
+      168
+    ],
+    "role": [
+      23
+    ],
+    "in": [
+      24,
+      219,
+      234
+    ],
+    "leaders’": [
+      25,
+      114,
+      126,
+      134,
+      158,
+      162,
+      183,
+      187,
+      209
+    ],
+    "informal": [
+      26,
+      127,
+      159,
+      184,
+      210
+    ],
+    "learning.": [
+      27
+    ],
+    "Methods": [
+      28
+    ],
+    "This": [
+      29
+    ],
+    "employed": [
+      31
+    ],
+    "scenario": [
+      33
+    ],
+    "experiment": [
+      34
+    ],
+    "(Study": [
+      35,
+      46
+    ],
+    "1)": [
+      36
+    ],
+    "multi-timepoint,": [
+      39
+    ],
+    "multi-source": [
+      40
+    ],
+    "supervisor": [
+      41
+    ],
+    "-subordinate": [
+      42
+    ],
+    "paired": [
+      43
+    ],
+    "questionnaire": [
+      44
+    ],
+    "survey": [
+      45,
+      62
+    ],
+    "2).": [
+      47
+    ],
+    "Study": [
+      48,
+      68,
+      102
+    ],
+    "2": [
+      49,
+      103
+    ],
+    "extended": [
+      50
+    ],
+    "experimental": [
+      52
+    ],
+    "findings": [
+      53,
+      193
+    ],
+    "to": [
+      54,
+      125,
+      157,
+      223,
+      236
+    ],
+    "actual": [
+      55
+    ],
+    "leader": [
+      56
+    ],
+    "-member": [
+      57
+    ],
+    "dyads": [
+      58
+    ],
+    "through": [
+      59,
+      129,
+      161,
+      186
+    ],
+    "field": [
+      61
+    ],
+    "tested": [
+      64
+    ],
+    "model.": [
+      66
+    ],
+    "Results": [
+      67
+    ],
+    "1": [
+      69
+    ],
+    "indicated": [
+      70,
+      104
+    ],
+    "that": [
+      71,
+      105
+    ],
+    "whether": [
+      72
+    ],
+    "leaders": [
+      73,
+      147,
+      218
+    ],
+    "evaluate": [
+      74
+    ],
+    "usage": [
+      78,
+      154,
+      176,
+      207
+    ],
+    "as": [
+      79
+    ],
+    "challenge": [
+      81,
+      163
+    ],
+    "or": [
+      82
+    ],
+    "threat": [
+      84,
+      188
+    ],
+    "depends": [
+      85
+    ],
+    "level": [
+      88
+    ],
+    "knowledge": [
+      91,
+      116,
+      143,
+      170
+    ],
+    "potential": [
+      92,
+      117,
+      144,
+      171
+    ],
+    "difference": [
+      93,
+      118,
+      145
+    ],
+    "they": [
+      94
+    ],
+    "perceive": [
+      95
+    ],
+    "between": [
+      96,
+      108,
+      146
+    ],
+    "themselves": [
+      97
+    ],
+    "employees.": [
+      101
+    ],
+    "interaction": [
+      107
+    ],
+    "perceived": [
+      115
+    ],
+    "with": [
+      119
+    ],
+    "employees": [
+      121
+    ],
+    "differentially": [
+      123
+    ],
+    "contribute": [
+      124
+    ],
+    "learning": [
+      128,
+      160,
+      185,
+      211,
+      232
+    ],
+    "mediating": [
+      131
+    ],
+    "effect": [
+      132,
+      181
+    ],
+    "appraisal.": [
+      136,
+      189
+    ],
+    "Specifically,": [
+      137
+    ],
+    "there": [
+      139,
+      166
+    ],
+    "is": [
+      140,
+      167
+    ],
+    "high": [
+      142
+    ],
+    "employees,": [
+      150
+    ],
+    "positively": [
+      155
+    ],
+    "contributes": [
+      156
+    ],
+    "appraisal;": [
+      164
+    ],
+    "low": [
+      169
+    ],
+    "difference,": [
+      172
+    ],
+    "exerts": [
+      177
+    ],
+    "an": [
+      178,
+      230
+    ],
+    "inverted": [
+      179
+    ],
+    "U-shaped": [
+      180
+    ],
+    "Discussion": [
+      190
+    ],
+    "These": [
+      191
+    ],
+    "research": [
+      192
+    ],
+    "not": [
+      194
+    ],
+    "only": [
+      195
+    ],
+    "reveal": [
+      196
+    ],
+    "underlying": [
+      198
+    ],
+    "mechanisms": [
+      199
+    ],
+    "boundary": [
+      201
+    ],
+    "conditions": [
+      202
+    ],
+    "but": [
+      212
+    ],
+    "also": [
+      213
+    ],
+    "provide": [
+      214
+    ],
+    "practical": [
+      215
+    ],
+    "guidance": [
+      216
+    ],
+    "for": [
+      217
+    ],
+    "digital": [
+      221,
+      241
+    ],
+    "age": [
+      222
+    ],
+    "actively": [
+      224
+    ],
+    "adjust": [
+      225
+    ],
+    "their": [
+      226
+    ],
+    "self-perception": [
+      227
+    ],
+    "adopt": [
+      229
+    ],
+    "open": [
+      231
+    ],
+    "attitude": [
+      233
+    ],
+    "response": [
+      235
+    ],
+    "challenges": [
+      238
+    ],
+    "organizational": [
+      240
+    ],
+    "transformation.": [
+      242
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-11T1227Z",
+    "discovered_on": "2026-12-11",
+    "source": "openalex",
+    "facet": "F1",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22digital+workplace%22+OR+%22digital+work%22+OR+%22digitalization+of+work%22+OR+%22workplace+digitalization%22+OR+%22workplace+digitization%22+OR+%22digital+transformation%22+OR+%22digital+employee+experience%22+OR+%22digitaler+Arbeitsplatz%22+OR+%22digitale+Arbeit%22+OR+%22Digitalisierung+der+Arbeit%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-12-04%2Cto_publication_date%3A2026-12-11%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "met",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "met"
+    },
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Consider inclusion",
+    "reason": "The study looks at how a star employee's use of generative AI affects a leader's informal learning. It uses a scenario experiment and a paired supervisor-subordinate field survey. It treats the leader's challenge or threat appraisal, a stress-theory construct, as the mediator. Work context and facet (AI in knowledge work) are clearly met. Screening marked all four criteria as met, but two points stay open and tip this to Consider. First, the outcome is a learning behavior and a stress appraisal, which sit only at the edge of the psychological, performance and usage effects in scope. Second, the digital lever is a colleague's GAI use whose effect depends on perceived knowledge gaps. Whether that counts as a cause shaped by digital means is a judgment call, and the practical advice is aimed at leaders' self-perception and attitude. The reviewer should confirm both points."
+  },
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

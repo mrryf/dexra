@@ -1,0 +1,582 @@
+{
+  "id": "C-W7168135517",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7168135517",
+  "title": "Socially sustainable digital transformation in business psychology and information systems: A systematic review of variables and categories, with implications for Green HRM",
+  "authors": [
+    "Laura Sophie Aichroth",
+    "Eva Enderlein",
+    "Regina Kempen"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-04",
+  "type": "review",
+  "language": "en",
+  "doi": "10.5964/rpio.21803",
+  "url": "https://doi.org/10.5964/rpio.21803",
+  "found_on": "Research for People in Organizations",
+  "abstract_inverted_index": {
+    "In": [
+      0
+    ],
+    "the": [
+      1,
+      34,
+      136
+    ],
+    "era": [
+      2
+    ],
+    "of": [
+      3,
+      38,
+      75,
+      105
+    ],
+    "open": [
+      4
+    ],
+    "innovation": [
+      5,
+      209
+    ],
+    "and": [
+      6,
+      13,
+      24,
+      36,
+      47,
+      73,
+      77,
+      91,
+      99,
+      112,
+      118,
+      146,
+      155,
+      165,
+      178,
+      189,
+      210
+    ],
+    "sustainable": [
+      7,
+      40
+    ],
+    "organisational": [
+      8,
+      116,
+      156,
+      212
+    ],
+    "transformation,": [
+      9
+    ],
+    "integrating": [
+      10
+    ],
+    "ecological,": [
+      11,
+      188
+    ],
+    "economic,": [
+      12
+    ],
+    "social": [
+      14,
+      23,
+      114,
+      162
+    ],
+    "sustainability": [
+      15,
+      120,
+      206
+    ],
+    "into": [
+      16,
+      207
+    ],
+    "digital": [
+      17,
+      41,
+      97,
+      100,
+      208
+    ],
+    "transformation": [
+      18,
+      42
+    ],
+    "processes": [
+      19
+    ],
+    "is": [
+      20
+    ],
+    "vital.": [
+      21
+    ],
+    "However,": [
+      22
+    ],
+    "human": [
+      25
+    ],
+    "resource": [
+      26
+    ],
+    "dimensions": [
+      27
+    ],
+    "remain": [
+      28
+    ],
+    "underrepresented.": [
+      29
+    ],
+    "This": [
+      30
+    ],
+    "systematic": [
+      31
+    ],
+    "review": [
+      32,
+      137,
+      202
+    ],
+    "examines": [
+      33
+    ],
+    "prerequisites": [
+      35
+    ],
+    "outcomes": [
+      37
+    ],
+    "socially": [
+      39
+    ],
+    "(SOSDIT)": [
+      43
+    ],
+    "in": [
+      44,
+      92
+    ],
+    "business": [
+      45
+    ],
+    "psychology": [
+      46
+    ],
+    "information": [
+      48
+    ],
+    "systems.": [
+      49
+    ],
+    "Following": [
+      50
+    ],
+    "PRISMA": [
+      51
+    ],
+    "guidelines,": [
+      52
+    ],
+    "comprehensive": [
+      53
+    ],
+    "searches": [
+      54
+    ],
+    "across": [
+      55
+    ],
+    "eight": [
+      56
+    ],
+    "major": [
+      57
+    ],
+    "databases": [
+      58
+    ],
+    "(Academic": [
+      59
+    ],
+    "Search": [
+      60
+    ],
+    "Ultimate,": [
+      61,
+      66
+    ],
+    "APA": [
+      62
+    ],
+    "PsycArticles,": [
+      63
+    ],
+    "Business": [
+      64
+    ],
+    "Source": [
+      65
+    ],
+    "Google": [
+      67
+    ],
+    "Scholar,": [
+      68
+    ],
+    "Scopus,": [
+      69
+    ],
+    "ScienceDirect,": [
+      70
+    ],
+    "AIS": [
+      71
+    ],
+    "eLibrary": [
+      72
+    ],
+    "Web": [
+      74
+    ],
+    "Science)": [
+      76
+    ],
+    "an": [
+      78,
+      197
+    ],
+    "additional": [
+      79
+    ],
+    "reference": [
+      80
+    ],
+    "search": [
+      81
+    ],
+    "identified": [
+      82
+    ],
+    "ten": [
+      83
+    ],
+    "eligible": [
+      84
+    ],
+    "studies.": [
+      85
+    ],
+    "Results": [
+      86
+    ],
+    "were": [
+      87
+    ],
+    "qualitatively": [
+      88
+    ],
+    "synthesized": [
+      89
+    ],
+    "narratively": [
+      90
+    ],
+    "tables.": [
+      93
+    ],
+    "Findings": [
+      94
+    ],
+    "indicate": [
+      95
+    ],
+    "that": [
+      96
+    ],
+    "competencies": [
+      98
+    ],
+    "inclusion": [
+      101
+    ],
+    "are": [
+      102
+    ],
+    "key": [
+      103
+    ],
+    "factors": [
+      104
+    ],
+    "SOSDIT,": [
+      106
+    ],
+    "with": [
+      107
+    ],
+    "effects": [
+      108
+    ],
+    "observable": [
+      109
+    ],
+    "on": [
+      110,
+      123,
+      142
+    ],
+    "health": [
+      111
+    ],
+    "well-being,": [
+      113,
+      164
+    ],
+    "inclusion,": [
+      115,
+      163
+    ],
+    "aspects,": [
+      117
+    ],
+    "other": [
+      119
+    ],
+    "dimensions.": [
+      121
+    ],
+    "Drawing": [
+      122
+    ],
+    "Green": [
+      124,
+      193
+    ],
+    "Human": [
+      125
+    ],
+    "Resource": [
+      126
+    ],
+    "Management": [
+      127
+    ],
+    "(Green": [
+      128
+    ],
+    "HRM)": [
+      129
+    ],
+    "as": [
+      130,
+      196
+    ],
+    "a": [
+      131,
+      183,
+      201
+    ],
+    "practical": [
+      132
+    ],
+    "context": [
+      133
+    ],
+    "for": [
+      134
+    ],
+    "implications,": [
+      135
+    ],
+    "contributes": [
+      138
+    ],
+    "to": [
+      139,
+      149,
+      170,
+      204
+    ],
+    "HR": [
+      140,
+      159
+    ],
+    "strategies": [
+      141
+    ],
+    "recruitment,": [
+      143
+    ],
+    "training,": [
+      144
+    ],
+    "leadership,": [
+      145
+    ],
+    "employee": [
+      147
+    ],
+    "engagement": [
+      148
+    ],
+    "foster": [
+      150
+    ],
+    "environmental": [
+      151
+    ],
+    "awareness,": [
+      152
+    ],
+    "pro-sustainability": [
+      153
+    ],
+    "behaviours,": [
+      154
+    ],
+    "resilience.": [
+      157
+    ],
+    "These": [
+      158
+    ],
+    "levers": [
+      160
+    ],
+    "promote": [
+      161
+    ],
+    "corporate": [
+      166
+    ],
+    "responsibility,": [
+      167
+    ],
+    "linking": [
+      168
+    ],
+    "SOSDIT": [
+      169
+    ],
+    "Sustainable": [
+      171
+    ],
+    "Development": [
+      172
+    ],
+    "Goals": [
+      173
+    ],
+    "Three,": [
+      174
+    ],
+    "Four,": [
+      175
+    ],
+    "Five,": [
+      176
+    ],
+    "Eight,": [
+      177
+    ],
+    "Ten.": [
+      179
+    ],
+    "The": [
+      180
+    ],
+    "study": [
+      181
+    ],
+    "advocates": [
+      182
+    ],
+    "Triple": [
+      184
+    ],
+    "Transformation": [
+      185
+    ],
+    "encompassing": [
+      186
+    ],
+    "social,": [
+      187
+    ],
+    "economic": [
+      190
+    ],
+    "dimensions,": [
+      191
+    ],
+    "where": [
+      192
+    ],
+    "HRM": [
+      194
+    ],
+    "serves": [
+      195
+    ],
+    "interpretive": [
+      198
+    ],
+    "framework,": [
+      199
+    ],
+    "not": [
+      200
+    ],
+    "finding,": [
+      203
+    ],
+    "embed": [
+      205
+    ],
+    "human-centred": [
+      211
+    ],
+    "change.": [
+      213
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-11T1227Z",
+    "discovered_on": "2026-12-11",
+    "source": "openalex",
+    "facet": "F1",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22digital+workplace%22+OR+%22digital+work%22+OR+%22digitalization+of+work%22+OR+%22workplace+digitalization%22+OR+%22workplace+digitization%22+OR+%22digital+transformation%22+OR+%22digital+employee+experience%22+OR+%22digitaler+Arbeitsplatz%22+OR+%22digitale+Arbeit%22+OR+%22Digitalisierung+der+Arbeit%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-12-04%2Cto_publication_date%3A2026-12-11%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "unclear",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "met"
+    },
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Consider inclusion",
+    "reason": "This systematic review of ten studies looks at what leads to socially sustainable digital transformation and what follows from it. It reports digital competencies and digital inclusion as key factors, with effects on health, well-being and organisational aspects. Facet F5 (enablement and skills), a psychological or organisational impact, and a digital cause (competence and enablement) all fit. The criterion that tips it to 'consider' is work_context, which screening left unclear. The abstract also mentions social inclusion and the Sustainable Development Goals, so the reviewed studies may not all concern employees, and the abstract does not say whether the population is white-collar or knowledge workers. The Green HRM material is stated to be an interpretive framework and not a review finding, so it should not count as an HR-programme exclusion. A reviewer should check the population and whether the effects are measured on employees."
+  },
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

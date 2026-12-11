@@ -1,0 +1,436 @@
+{
+  "id": "C-W7247383056",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7247383056",
+  "title": "The Impact of Digital Technologies on Improving the Operational Performance of Industrial Companies",
+  "authors": [
+    "Wisam Ibrahim Mousa",
+    "Ahmed Ahmed"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-05",
+  "type": "article",
+  "language": "en",
+  "doi": null,
+  "url": "https://semantjournals.org/index.php/AJBP/article/view/4561",
+  "found_on": "American Journal of Business Practice",
+  "abstract_inverted_index": {
+    "Purpose:": [
+      0
+    ],
+    "This": [
+      1,
+      66,
+      121
+    ],
+    "paper": [
+      2,
+      67
+    ],
+    "examines": [
+      3
+    ],
+    "the": [
+      4,
+      11,
+      13,
+      45,
+      49,
+      63,
+      70,
+      114
+    ],
+    "relation": [
+      5
+    ],
+    "between": [
+      6
+    ],
+    "digital": [
+      7,
+      107,
+      142,
+      158
+    ],
+    "technologies": [
+      8
+    ],
+    "(DT)": [
+      9
+    ],
+    "on": [
+      10,
+      69,
+      130
+    ],
+    "improving": [
+      12
+    ],
+    "operational": [
+      14,
+      103
+    ],
+    "performance": [
+      15
+    ],
+    "(OP)": [
+      16
+    ],
+    "of": [
+      17,
+      24,
+      72,
+      111,
+      116,
+      125
+    ],
+    "Malaysian": [
+      18
+    ],
+    "industrial": [
+      19,
+      126
+    ],
+    "companies.": [
+      20
+    ],
+    "Methodology:": [
+      21
+    ],
+    "A": [
+      22,
+      53
+    ],
+    "sample": [
+      23
+    ],
+    "121": [
+      25
+    ],
+    "used": [
+      26
+    ],
+    "in": [
+      27,
+      134
+    ],
+    "this": [
+      28
+    ],
+    "study": [
+      29,
+      122
+    ],
+    "starting": [
+      30
+    ],
+    "from": [
+      31
+    ],
+    "2020": [
+      32
+    ],
+    "to": [
+      33,
+      47,
+      128
+    ],
+    "2025": [
+      34
+    ],
+    "by": [
+      35,
+      43
+    ],
+    "using": [
+      36
+    ],
+    "annual": [
+      37
+    ],
+    "reports": [
+      38
+    ],
+    "as": [
+      39
+    ],
+    "a": [
+      40,
+      92,
+      106,
+      156
+    ],
+    "secondary": [
+      41
+    ],
+    "data": [
+      42,
+      117,
+      146
+    ],
+    "employing": [
+      44
+    ],
+    "OLS": [
+      46
+    ],
+    "examine": [
+      48
+    ],
+    "regression": [
+      50
+    ],
+    "test.": [
+      51
+    ],
+    "Findings:": [
+      52
+    ],
+    "positive": [
+      54
+    ],
+    "and": [
+      55,
+      62,
+      83,
+      105,
+      119,
+      144,
+      152
+    ],
+    "important": [
+      56,
+      71
+    ],
+    "connection": [
+      57
+    ],
+    "was": [
+      58
+    ],
+    "found": [
+      59
+    ],
+    "among": [
+      60
+    ],
+    "DT": [
+      61
+    ],
+    "OP.": [
+      64
+    ],
+    "Implications:": [
+      65
+    ],
+    "concentrations": [
+      68
+    ],
+    "implementing": [
+      73
+    ],
+    "an": [
+      74
+    ],
+    "integrated": [
+      75
+    ],
+    "method": [
+      76
+    ],
+    "that": [
+      77,
+      87,
+      149
+    ],
+    "combines": [
+      78
+    ],
+    "technology": [
+      79,
+      88
+    ],
+    "with": [
+      80,
+      99
+    ],
+    "organizational": [
+      81,
+      108
+    ],
+    "capital": [
+      82
+    ],
+    "human.": [
+      84
+    ],
+    "It": [
+      85
+    ],
+    "explains": [
+      86
+    ],
+    "unique": [
+      89
+    ],
+    "cannot": [
+      90
+    ],
+    "protected": [
+      91
+    ],
+    "competitive": [
+      93
+    ],
+    "advantage": [
+      94
+    ],
+    "without": [
+      95
+    ],
+    "it": [
+      96
+    ],
+    "is": [
+      97
+    ],
+    "combined": [
+      98
+    ],
+    "dynamic": [
+      100
+    ],
+    "abilities,": [
+      101
+    ],
+    "flexible": [
+      102
+    ],
+    "practices,": [
+      104
+    ],
+    "culture,": [
+      109
+    ],
+    "all": [
+      110
+    ],
+    "which": [
+      112
+    ],
+    "enhance": [
+      113
+    ],
+    "speed": [
+      115
+    ],
+    "accuracy": [
+      118
+    ],
+    "decision-making.": [
+      120
+    ],
+    "recommends": [
+      123
+    ],
+    "managers": [
+      124
+    ],
+    "companies": [
+      127
+    ],
+    "concentration": [
+      129
+    ],
+    "aim": [
+      131
+    ],
+    "at": [
+      132
+    ],
+    "investments": [
+      133
+    ],
+    "build": [
+      135
+    ],
+    "employee": [
+      136
+    ],
+    "abilities": [
+      137
+    ],
+    "through": [
+      138
+    ],
+    "particular": [
+      139
+    ],
+    "training": [
+      140
+    ],
+    "programs,": [
+      141
+    ],
+    "infrastructure,": [
+      143
+    ],
+    "advance": [
+      145
+    ],
+    "governance": [
+      147
+    ],
+    "frameworks": [
+      148
+    ],
+    "connect": [
+      150
+    ],
+    "customers": [
+      151
+    ],
+    "suppliers,": [
+      153
+    ],
+    "thus": [
+      154
+    ],
+    "development": [
+      155
+    ],
+    "sustainable": [
+      157
+    ],
+    "transformation.": [
+      159
+    ]
+  },
+  "no_doi": true,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-11T1227Z",
+    "discovered_on": "2026-12-11",
+    "source": "openalex",
+    "facet": "F1",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22digital+workplace%22+OR+%22digital+work%22+OR+%22digitalization+of+work%22+OR+%22workplace+digitalization%22+OR+%22workplace+digitization%22+OR+%22digital+transformation%22+OR+%22digital+employee+experience%22+OR+%22digitaler+Arbeitsplatz%22+OR+%22digitale+Arbeit%22+OR+%22Digitalisierung+der+Arbeit%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-12-04%2Cto_publication_date%3A2026-12-11%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "not_met",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "met"
+    },
+    "exclusion_signals": [],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

@@ -1,0 +1,614 @@
+{
+  "id": "C-W7249267832",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7249267832",
+  "title": "Motivation and Employee Performance in India's Power Sector: A Review",
+  "authors": [
+    "Upasana Jaiswal",
+    "Rashi Kesh"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-07",
+  "type": "article",
+  "language": "en",
+  "doi": null,
+  "url": "https://urr.shodhsagar.com/index.php/j/article/view/1788",
+  "found_on": "Universal Research Reports",
+  "abstract_inverted_index": {
+    "Purpose.": [
+      0
+    ],
+    "This": [
+      1
+    ],
+    "review": [
+      2,
+      44
+    ],
+    "synthesises": [
+      3
+    ],
+    "research": [
+      4,
+      16,
+      239
+    ],
+    "on": [
+      5,
+      46,
+      104,
+      198
+    ],
+    "how": [
+      6
+    ],
+    "organisational": [
+      7
+    ],
+    "motivation": [
+      8,
+      48
+    ],
+    "factors": [
+      9,
+      207
+    ],
+    "influence": [
+      10
+    ],
+    "employee": [
+      11,
+      78
+    ],
+    "performance.": [
+      12,
+      120,
+      189
+    ],
+    "It": [
+      13,
+      61
+    ],
+    "applies": [
+      14
+    ],
+    "that": [
+      15,
+      90
+    ],
+    "to": [
+      17,
+      119,
+      156,
+      187
+    ],
+    "India's": [
+      18
+    ],
+    "power": [
+      19,
+      173
+    ],
+    "sector,": [
+      20
+    ],
+    "a": [
+      21,
+      223,
+      238
+    ],
+    "capital-intensive,": [
+      22
+    ],
+    "safety-critical": [
+      23
+    ],
+    "industry": [
+      24
+    ],
+    "undergoing": [
+      25
+    ],
+    "rapid": [
+      26
+    ],
+    "reform": [
+      27
+    ],
+    "and": [
+      28,
+      33,
+      51,
+      57,
+      66,
+      69,
+      80,
+      93,
+      117,
+      127,
+      138,
+      151,
+      180,
+      217,
+      225,
+      232,
+      237
+    ],
+    "digitalisation,": [
+      29
+    ],
+    "in": [
+      30,
+      134,
+      145,
+      176
+    ],
+    "which": [
+      31,
+      157
+    ],
+    "public": [
+      32,
+      150,
+      178
+    ],
+    "private": [
+      34,
+      152
+    ],
+    "utilities": [
+      35
+    ],
+    "operate": [
+      36
+    ],
+    "side": [
+      37
+    ],
+    "by": [
+      38,
+      162
+    ],
+    "side.": [
+      39
+    ],
+    "Approach.": [
+      40
+    ],
+    "An": [
+      41
+    ],
+    "integrative": [
+      42
+    ],
+    "narrative": [
+      43
+    ],
+    "draws": [
+      45
+    ],
+    "foundational": [
+      47
+    ],
+    "theories,": [
+      49
+    ],
+    "meta-analyses": [
+      50
+    ],
+    "systematic": [
+      52
+    ],
+    "reviews,": [
+      53
+    ],
+    "Indian": [
+      54,
+      172
+    ],
+    "empirical": [
+      55
+    ],
+    "studies,": [
+      56
+    ],
+    "official": [
+      58
+    ],
+    "sector": [
+      59,
+      163
+    ],
+    "documents.": [
+      60
+    ],
+    "covers": [
+      62
+    ],
+    "seven": [
+      63,
+      206
+    ],
+    "factors:": [
+      64
+    ],
+    "compensation": [
+      65
+    ],
+    "rewards,": [
+      67
+    ],
+    "training": [
+      68
+    ],
+    "development,": [
+      70
+    ],
+    "leadership": [
+      71,
+      95
+    ],
+    "support,": [
+      72
+    ],
+    "career": [
+      73,
+      115
+    ],
+    "growth,": [
+      74
+    ],
+    "AI-driven": [
+      75,
+      124
+    ],
+    "HR": [
+      76,
+      125
+    ],
+    "practices,": [
+      77
+    ],
+    "well-being,": [
+      79
+    ],
+    "the": [
+      81,
+      99,
+      105,
+      112,
+      128,
+      135,
+      142,
+      146,
+      154,
+      158,
+      199,
+      205
+    ],
+    "digital": [
+      82,
+      129
+    ],
+    "work": [
+      83,
+      130
+    ],
+    "environment.": [
+      84
+    ],
+    "Findings.": [
+      85
+    ],
+    "There": [
+      86,
+      107,
+      167
+    ],
+    "is": [
+      87,
+      108,
+      132,
+      164,
+      222,
+      227
+    ],
+    "strong": [
+      88
+    ],
+    "evidence": [
+      89,
+      110,
+      122
+    ],
+    "compensation,": [
+      91
+    ],
+    "training,": [
+      92
+    ],
+    "supportive": [
+      94
+    ],
+    "improve": [
+      96
+    ],
+    "performance,": [
+      97
+    ],
+    "though": [
+      98
+    ],
+    "impact": [
+      100,
+      113
+    ],
+    "of": [
+      101,
+      111,
+      114,
+      149,
+      171
+    ],
+    "each": [
+      102
+    ],
+    "depends": [
+      103
+    ],
+    "context.": [
+      106
+    ],
+    "moderate": [
+      109
+    ],
+    "growth": [
+      116
+    ],
+    "well-being": [
+      118
+    ],
+    "The": [
+      121,
+      191
+    ],
+    "surrounding": [
+      123
+    ],
+    "practices": [
+      126
+    ],
+    "environment": [
+      131
+    ],
+    "still": [
+      133
+    ],
+    "formative": [
+      136
+    ],
+    "stages": [
+      137
+    ],
+    "largely": [
+      139
+    ],
+    "conceptual.": [
+      140
+    ],
+    "Given": [
+      141
+    ],
+    "consistent": [
+      143
+    ],
+    "difference": [
+      144
+    ],
+    "motivational": [
+      147
+    ],
+    "orientation": [
+      148
+    ],
+    "employees,": [
+      153
+    ],
+    "extent": [
+      155
+    ],
+    "motivation-performance": [
+      159
+    ],
+    "relationship": [
+      160
+    ],
+    "differs": [
+      161
+    ],
+    "rarely": [
+      165
+    ],
+    "examined.": [
+      166
+    ],
+    "are": [
+      168,
+      241
+    ],
+    "few": [
+      169
+    ],
+    "studies": [
+      170
+    ],
+    "utilities,": [
+      174
+    ],
+    "all": [
+      175
+    ],
+    "single": [
+      177
+    ],
+    "undertakings,": [
+      179
+    ],
+    "studied": [
+      181
+    ],
+    "commitment": [
+      182
+    ],
+    "or": [
+      183
+    ],
+    "engagement": [
+      184,
+      216
+    ],
+    "as": [
+      185,
+      209,
+      229
+    ],
+    "opposed": [
+      186
+    ],
+    "actual": [
+      188
+    ],
+    "Contribution.": [
+      190
+    ],
+    "paper": [
+      192
+    ],
+    "proposes": [
+      193
+    ],
+    "an": [
+      194
+    ],
+    "integrated": [
+      195
+    ],
+    "framework": [
+      196
+    ],
+    "based": [
+      197
+    ],
+    "Job": [
+      200
+    ],
+    "Demands–Resources": [
+      201
+    ],
+    "model.": [
+      202
+    ],
+    "In": [
+      203
+    ],
+    "it,": [
+      204
+    ],
+    "act": [
+      208
+    ],
+    "job": [
+      210
+    ],
+    "resources,": [
+      211
+    ],
+    "operating": [
+      212
+    ],
+    "through": [
+      213
+    ],
+    "autonomous": [
+      214
+    ],
+    "motivation,": [
+      215
+    ],
+    "perceived": [
+      218
+    ],
+    "support.": [
+      219
+    ],
+    "Organisation": [
+      220
+    ],
+    "type": [
+      221
+    ],
+    "moderator,": [
+      224
+    ],
+    "performance": [
+      226
+    ],
+    "defined": [
+      228
+    ],
+    "task,": [
+      230
+    ],
+    "contextual": [
+      231
+    ],
+    "adaptive.": [
+      233
+    ],
+    "Five": [
+      234
+    ],
+    "testable": [
+      235
+    ],
+    "propositions": [
+      236
+    ],
+    "agenda": [
+      240
+    ],
+    "offered.": [
+      242
+    ]
+  },
+  "no_doi": true,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-11T1227Z",
+    "discovered_on": "2026-12-11",
+    "source": "openalex",
+    "facet": "F1",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22digital+workplace%22+OR+%22digital+work%22+OR+%22digitalization+of+work%22+OR+%22workplace+digitalization%22+OR+%22workplace+digitization%22+OR+%22digital+transformation%22+OR+%22digital+employee+experience%22+OR+%22digitaler+Arbeitsplatz%22+OR+%22digitale+Arbeit%22+OR+%22Digitalisierung+der+Arbeit%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-12-04%2Cto_publication_date%3A2026-12-11%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "unclear",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "unclear"
+    },
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Recommend rejection",
+    "reason": "This narrative review looks at how organisational motivation factors affect employee performance in India's power sector. It covers seven factors and ends with a Job Demands–Resources framework. The digital_lever criterion fails. Most of the factors it studies (pay, training, leadership support, career growth, HR practices, well-being) are leadership or HR levers, which the scope excludes. The digital work environment and AI-driven HR practices are only two of the seven factors, and the abstract calls the evidence on them largely conceptual. The work_context criterion is also open. The abstract does not say whether the employees are white-collar or knowledge workers, and the scope is limited to that group. The facet criterion is only weakly met, because digital work is a side topic and not the object of study. The study is therefore outside the scope even though it passed screening."
+  },
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

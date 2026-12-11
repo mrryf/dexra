@@ -1,0 +1,598 @@
+{
+  "id": "C-W7250256787",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7250256787",
+  "title": "Recent Advancements in Artificial Intelligence Technology: Trends and Implications",
+  "authors": [
+    "Shinde Sakshi Kisan"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-10",
+  "type": "article",
+  "language": "en",
+  "doi": "10.55041/ijcope.ngtdac.062",
+  "url": "https://doi.org/10.55041/ijcope.ngtdac.062",
+  "found_on": "International Journal of Creative and Open Research in Engineering and Management",
+  "abstract_inverted_index": {
+    "Artificial": [
+      0
+    ],
+    "Intelligence": [
+      1
+    ],
+    "(AI)": [
+      2
+    ],
+    "advanced": [
+      3
+    ],
+    "rapidly": [
+      4
+    ],
+    "in": [
+      5,
+      82,
+      86
+    ],
+    "2025–26,": [
+      6
+    ],
+    "and": [
+      7,
+      13,
+      20,
+      40,
+      49,
+      71,
+      117,
+      127,
+      186
+    ],
+    "this": [
+      8
+    ],
+    "paper": [
+      9
+    ],
+    "examines": [
+      10
+    ],
+    "what": [
+      11,
+      14
+    ],
+    "changed": [
+      12
+    ],
+    "it": [
+      15
+    ],
+    "implies": [
+      16
+    ],
+    "for": [
+      17,
+      145
+    ],
+    "organizations,": [
+      18
+    ],
+    "workers,": [
+      19
+    ],
+    "policymakers.": [
+      21
+    ],
+    "Using": [
+      22
+    ],
+    "secondary": [
+      23
+    ],
+    "data": [
+      24
+    ],
+    "from": [
+      25,
+      80,
+      100,
+      134
+    ],
+    "the": [
+      26,
+      35,
+      55,
+      140,
+      176
+    ],
+    "Stanford": [
+      27
+    ],
+    "AI": [
+      28,
+      38,
+      45,
+      65,
+      73,
+      78,
+      89,
+      112,
+      147,
+      205,
+      208
+    ],
+    "Index": [
+      29
+    ],
+    "2026,": [
+      30,
+      153
+    ],
+    "McKinsey's": [
+      31
+    ],
+    "Global": [
+      32
+    ],
+    "Surveys": [
+      33
+    ],
+    "on": [
+      34,
+      95,
+      123,
+      150
+    ],
+    "State": [
+      36
+    ],
+    "of": [
+      37,
+      51,
+      77,
+      109,
+      215
+    ],
+    "(2025": [
+      39
+    ],
+    "2026),": [
+      41
+    ],
+    "European": [
+      42
+    ],
+    "Union": [
+      43
+    ],
+    "(EU)": [
+      44
+    ],
+    "Act": [
+      46
+    ],
+    "regulatory": [
+      47
+    ],
+    "releases,": [
+      48
+    ],
+    "Government": [
+      50
+    ],
+    "India": [
+      52
+    ],
+    "policy": [
+      53
+    ],
+    "documents,": [
+      54
+    ],
+    "study": [
+      56,
+      167
+    ],
+    "analyzes": [
+      57
+    ],
+    "five": [
+      58
+    ],
+    "core": [
+      59
+    ],
+    "trends:": [
+      60
+    ],
+    "rising": [
+      61
+    ],
+    "model": [
+      62,
+      171
+    ],
+    "capability,": [
+      63
+    ],
+    "autonomous": [
+      64
+    ],
+    "agents,": [
+      66
+    ],
+    "enterprise": [
+      67
+    ],
+    "adoption,": [
+      68
+    ],
+    "enforceable": [
+      69
+    ],
+    "regulation,": [
+      70
+    ],
+    "national": [
+      72,
+      160
+    ],
+    "infrastructure.": [
+      74
+    ],
+    "Organizational": [
+      75
+    ],
+    "use": [
+      76
+    ],
+    "rose": [
+      79
+    ],
+    "55%": [
+      81
+    ],
+    "2023": [
+      83
+    ],
+    "to": [
+      84,
+      103,
+      137
+    ],
+    "88%": [
+      85
+    ],
+    "2025,": [
+      87
+    ],
+    "while": [
+      88,
+      154
+    ],
+    "agents": [
+      90
+    ],
+    "increased": [
+      91
+    ],
+    "their": [
+      92
+    ],
+    "success": [
+      93
+    ],
+    "rate": [
+      94
+    ],
+    "real-world": [
+      96
+    ],
+    "computer": [
+      97
+    ],
+    "tasks": [
+      98
+    ],
+    "(OSWorld)": [
+      99
+    ],
+    "approximately": [
+      101
+    ],
+    "12%": [
+      102
+    ],
+    "66%.": [
+      104
+    ],
+    "Yet": [
+      105
+    ],
+    "only": [
+      106
+    ],
+    "about": [
+      107
+    ],
+    "7%": [
+      108
+    ],
+    "firms": [
+      110
+    ],
+    "report": [
+      111,
+      119
+    ],
+    "fully": [
+      113
+    ],
+    "scaled": [
+      114
+    ],
+    "across": [
+      115
+    ],
+    "operations,": [
+      116
+    ],
+    "37%": [
+      118
+    ],
+    "a": [
+      120
+    ],
+    "positive": [
+      121
+    ],
+    "impact": [
+      122
+    ],
+    "earnings": [
+      124
+    ],
+    "before": [
+      125
+    ],
+    "interest": [
+      126
+    ],
+    "taxes": [
+      128
+    ],
+    "(EBIT).": [
+      129
+    ],
+    "Simultaneously,": [
+      130
+    ],
+    "governance": [
+      131,
+      188
+    ],
+    "is": [
+      132,
+      173
+    ],
+    "transitioning": [
+      133
+    ],
+    "voluntary": [
+      135
+    ],
+    "principles": [
+      136
+    ],
+    "binding": [
+      138
+    ],
+    "law:": [
+      139
+    ],
+    "EU": [
+      141,
+      207
+    ],
+    "began": [
+      142
+    ],
+    "enforcing": [
+      143
+    ],
+    "rules": [
+      144
+    ],
+    "general-purpose": [
+      146
+    ],
+    "(GPAI)": [
+      148
+    ],
+    "models": [
+      149
+    ],
+    "2": [
+      151
+    ],
+    "August": [
+      152
+    ],
+    "India's": [
+      155
+    ],
+    "IndiaAI": [
+      156,
+      210
+    ],
+    "Mission": [
+      157
+    ],
+    "expanded": [
+      158
+    ],
+    "shared": [
+      159
+    ],
+    "compute": [
+      161
+    ],
+    "capacity": [
+      162
+    ],
+    "beyond": [
+      163
+    ],
+    "58,000": [
+      164
+    ],
+    "GPUs.": [
+      165
+    ],
+    "The": [
+      166
+    ],
+    "concludes": [
+      168
+    ],
+    "that": [
+      169
+    ],
+    "raw": [
+      170
+    ],
+    "capability": [
+      172
+    ],
+    "no": [
+      174
+    ],
+    "longer": [
+      175
+    ],
+    "primary": [
+      177
+    ],
+    "bottleneck;": [
+      178
+    ],
+    "workforce": [
+      179
+    ],
+    "skills,": [
+      180
+    ],
+    "workflow": [
+      181
+    ],
+    "redesign,": [
+      182
+    ],
+    "operating": [
+      183
+    ],
+    "cost": [
+      184
+    ],
+    "control,": [
+      185
+    ],
+    "trustworthy": [
+      187
+    ],
+    "now": [
+      189
+    ],
+    "determine": [
+      190
+    ],
+    "who": [
+      191
+    ],
+    "captures": [
+      192
+    ],
+    "value.": [
+      193
+    ],
+    "Keywords—Artificial": [
+      194
+    ],
+    "Intelligence,": [
+      195
+    ],
+    "Generative": [
+      196
+    ],
+    "AI,": [
+      197,
+      199
+    ],
+    "Agentic": [
+      198
+    ],
+    "Large": [
+      200
+    ],
+    "Language": [
+      201
+    ],
+    "Models,": [
+      202
+    ],
+    "Enterprise": [
+      203
+    ],
+    "Adoption,": [
+      204
+    ],
+    "Governance,": [
+      206
+    ],
+    "Act,": [
+      209
+    ],
+    "Mission,": [
+      211
+    ],
+    "Digital": [
+      212
+    ],
+    "Transformation,": [
+      213
+    ],
+    "Future": [
+      214
+    ],
+    "Work.": [
+      216
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-11T1227Z",
+    "discovered_on": "2026-12-11",
+    "source": "openalex",
+    "facet": "F1",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22digital+workplace%22+OR+%22digital+work%22+OR+%22digitalization+of+work%22+OR+%22workplace+digitalization%22+OR+%22workplace+digitization%22+OR+%22digital+transformation%22+OR+%22digital+employee+experience%22+OR+%22digitaler+Arbeitsplatz%22+OR+%22digitale+Arbeit%22+OR+%22Digitalisierung+der+Arbeit%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-12-04%2Cto_publication_date%3A2026-12-11%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "unclear",
+      "facet": "met",
+      "impact": "not_met",
+      "digital_lever": "not_met"
+    },
+    "exclusion_signals": [],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

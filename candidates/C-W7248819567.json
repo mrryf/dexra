@@ -1,0 +1,659 @@
+{
+  "id": "C-W7248819567",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7248819567",
+  "title": "Bridging IT governance and organisational performance through digital transformation dimensions: Evidence from Indonesian state-owned insurance companies",
+  "authors": [
+    "Cheng-Wen Lee",
+    "Firza Tifany",
+    "Moch Bisyri Effendi"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-08",
+  "type": "article",
+  "language": "en",
+  "doi": "10.56318/eem2026.02.077",
+  "url": "https://doi.org/10.56318/eem2026.02.077",
+  "found_on": "Economics Entrepreneurship Management",
+  "abstract_inverted_index": {
+    "As": [
+      0
+    ],
+    "organisations": [
+      1
+    ],
+    "increasingly": [
+      2
+    ],
+    "rely": [
+      3
+    ],
+    "on": [
+      4,
+      90,
+      167
+    ],
+    "digital": [
+      5,
+      17,
+      54,
+      124,
+      233,
+      255,
+      273
+    ],
+    "technologies": [
+      6
+    ],
+    "to": [
+      7,
+      50,
+      71,
+      224,
+      267
+    ],
+    "sustain": [
+      8
+    ],
+    "competitiveness,": [
+      9
+    ],
+    "the": [
+      10,
+      33,
+      77,
+      171,
+      190,
+      251
+    ],
+    "effectiveness": [
+      11
+    ],
+    "of": [
+      12,
+      35,
+      67,
+      82,
+      111,
+      174
+    ],
+    "IT": [
+      13,
+      36,
+      84,
+      88,
+      122,
+      146,
+      150,
+      158,
+      176,
+      205,
+      213,
+      240,
+      252
+    ],
+    "governance": [
+      14,
+      46,
+      194,
+      219,
+      241,
+      253,
+      274
+    ],
+    "in": [
+      15,
+      57,
+      61,
+      121,
+      276
+    ],
+    "driving": [
+      16
+    ],
+    "transformation": [
+      18,
+      256
+    ],
+    "and": [
+      19,
+      44,
+      79,
+      86,
+      126,
+      148,
+      188,
+      196,
+      207,
+      238,
+      254,
+      264
+    ],
+    "organisational": [
+      20,
+      51,
+      197,
+      227,
+      232,
+      269
+    ],
+    "performance": [
+      21,
+      52,
+      270
+    ],
+    "has": [
+      22,
+      161
+    ],
+    "become": [
+      23
+    ],
+    "a": [
+      24,
+      99,
+      162,
+      200,
+      208,
+      244
+    ],
+    "critical": [
+      25
+    ],
+    "research": [
+      26
+    ],
+    "concern.": [
+      27
+    ],
+    "Although": [
+      28
+    ],
+    "prior": [
+      29
+    ],
+    "studies": [
+      30
+    ],
+    "have": [
+      31
+    ],
+    "examined": [
+      32
+    ],
+    "role": [
+      34
+    ],
+    "governance,": [
+      37,
+      123
+    ],
+    "limited": [
+      38
+    ],
+    "empirical": [
+      39
+    ],
+    "evidence": [
+      40
+    ],
+    "explains": [
+      41
+    ],
+    "how": [
+      42
+    ],
+    "agile": [
+      43,
+      237
+    ],
+    "traditional": [
+      45,
+      239
+    ],
+    "mechanisms": [
+      47,
+      195
+    ],
+    "jointly": [
+      48
+    ],
+    "contribute": [
+      49
+    ],
+    "through": [
+      53,
+      271
+    ],
+    "transformation,": [
+      55,
+      125
+    ],
+    "particularly": [
+      56
+    ],
+    "state-owned": [
+      58,
+      114,
+      277
+    ],
+    "enterprises": [
+      59,
+      278
+    ],
+    "operating": [
+      60
+    ],
+    "highly": [
+      62
+    ],
+    "regulated": [
+      63
+    ],
+    "environments.": [
+      64
+    ],
+    "The": [
+      65,
+      140
+    ],
+    "aim": [
+      66
+    ],
+    "this": [
+      68,
+      73,
+      248
+    ],
+    "study": [
+      69,
+      249
+    ],
+    "was": [
+      70,
+      106
+    ],
+    "address": [
+      72
+    ],
+    "gap": [
+      74
+    ],
+    "by": [
+      75
+    ],
+    "investigating": [
+      76
+    ],
+    "direct": [
+      78,
+      165,
+      172
+    ],
+    "indirect": [
+      80
+    ],
+    "effects": [
+      81
+    ],
+    "Agile": [
+      83,
+      145,
+      157,
+      204
+    ],
+    "Governance": [
+      85,
+      89,
+      147,
+      151,
+      159,
+      177,
+      206
+    ],
+    "Traditional": [
+      87,
+      149,
+      175,
+      212
+    ],
+    "Organisational": [
+      91,
+      168,
+      186
+    ],
+    "Performance,": [
+      92,
+      169
+    ],
+    "with": [
+      93
+    ],
+    "Digital": [
+      94,
+      154,
+      181
+    ],
+    "Transformation": [
+      95,
+      155,
+      182
+    ],
+    "Dimensions": [
+      96,
+      183
+    ],
+    "serving": [
+      97
+    ],
+    "as": [
+      98
+    ],
+    "mediating": [
+      100
+    ],
+    "construct.": [
+      101
+    ],
+    "A": [
+      102
+    ],
+    "quantitative": [
+      103
+    ],
+    "cross-sectional": [
+      104
+    ],
+    "survey": [
+      105
+    ],
+    "conducted": [
+      107
+    ],
+    "among": [
+      108
+    ],
+    "400": [
+      109
+    ],
+    "employees": [
+      110
+    ],
+    "an": [
+      112
+    ],
+    "Indonesian": [
+      113
+    ],
+    "insurance": [
+      115
+    ],
+    "company": [
+      116
+    ],
+    "who": [
+      117
+    ],
+    "were": [
+      118,
+      130
+    ],
+    "actively": [
+      119
+    ],
+    "involved": [
+      120
+    ],
+    "strategic": [
+      127
+    ],
+    "management.": [
+      128
+    ],
+    "Data": [
+      129
+    ],
+    "analysed": [
+      131
+    ],
+    "using": [
+      132
+    ],
+    "Partial": [
+      133
+    ],
+    "Least": [
+      134
+    ],
+    "Squares": [
+      135
+    ],
+    "Structural": [
+      136
+    ],
+    "Equation": [
+      137
+    ],
+    "Modelling": [
+      138
+    ],
+    "(PLS-SEM).": [
+      139
+    ],
+    "results": [
+      141
+    ],
+    "demonstrate": [
+      142
+    ],
+    "that": [
+      143,
+      218
+    ],
+    "both": [
+      144,
+      193
+    ],
+    "significantly": [
+      152,
+      184
+    ],
+    "enhance": [
+      153
+    ],
+    "Dimensions.": [
+      156
+    ],
+    "also": [
+      160
+    ],
+    "significant": [
+      163
+    ],
+    "positive": [
+      164
+    ],
+    "effect": [
+      166,
+      173
+    ],
+    "whereas": [
+      170
+    ],
+    "is": [
+      178
+    ],
+    "insignificant.": [
+      179
+    ],
+    "Furthermore,": [
+      180
+    ],
+    "improve": [
+      185,
+      268
+    ],
+    "Performance": [
+      187
+    ],
+    "mediate": [
+      189
+    ],
+    "relationships": [
+      191
+    ],
+    "between": [
+      192
+    ],
+    "performance,": [
+      198
+    ],
+    "indicating": [
+      199
+    ],
+    "partial": [
+      201
+    ],
+    "mediation": [
+      202,
+      210
+    ],
+    "for": [
+      203,
+      211,
+      262
+    ],
+    "full": [
+      209
+    ],
+    "Governance.": [
+      214
+    ],
+    "These": [
+      215
+    ],
+    "findings": [
+      216
+    ],
+    "suggest": [
+      217
+    ],
+    "structures": [
+      220
+    ],
+    "alone": [
+      221
+    ],
+    "are": [
+      222
+    ],
+    "insufficient": [
+      223
+    ],
+    "generate": [
+      225
+    ],
+    "superior": [
+      226
+    ],
+    "outcomes": [
+      228
+    ],
+    "unless": [
+      229
+    ],
+    "translated": [
+      230
+    ],
+    "into": [
+      231
+    ],
+    "capabilities.": [
+      234
+    ],
+    "By": [
+      235
+    ],
+    "integrating": [
+      236
+    ],
+    "perspectives": [
+      242
+    ],
+    "within": [
+      243
+    ],
+    "single": [
+      245
+    ],
+    "analytical": [
+      246
+    ],
+    "framework,": [
+      247
+    ],
+    "advances": [
+      250
+    ],
+    "literature": [
+      257
+    ],
+    "while": [
+      258
+    ],
+    "providing": [
+      259
+    ],
+    "actionable": [
+      260
+    ],
+    "insights": [
+      261
+    ],
+    "managers": [
+      263
+    ],
+    "policymakers": [
+      265
+    ],
+    "seeking": [
+      266
+    ],
+    "effective": [
+      272
+    ],
+    "strategies": [
+      275
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-11T1227Z",
+    "discovered_on": "2026-12-11",
+    "source": "openalex",
+    "facet": "F1",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22digital+workplace%22+OR+%22digital+work%22+OR+%22digitalization+of+work%22+OR+%22workplace+digitalization%22+OR+%22workplace+digitization%22+OR+%22digital+transformation%22+OR+%22digital+employee+experience%22+OR+%22digitaler+Arbeitsplatz%22+OR+%22digitale+Arbeit%22+OR+%22Digitalisierung+der+Arbeit%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-12-04%2Cto_publication_date%3A2026-12-11%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "met",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "unclear"
+    },
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Recommend rejection",
+    "reason": "The study surveys 400 employees of an Indonesian state-owned insurer who work in IT governance and strategy. It tests whether agile and traditional IT governance affect firm-level performance, with digital transformation capabilities as a mediator. The digital_lever criterion tips it out, and screening had left that criterion unclear. The cause is a governance and management mechanism, which falls under the exclusion for levers outside digital design. The outcome is organisational performance at company level, not an effect on employees, so the core (psychological effects on employees) is not touched. The employees act as informants on the organisation, not as the subject of study. The abstract has no employee-level psychological, performance or usage outcome, and its population is managerial, not white-collar or knowledge workers in general. A reviewer who reads the digital transformation dimensions as the digital work environment could still see a case for F1."
+  },
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

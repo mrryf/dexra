@@ -1,0 +1,541 @@
+{
+  "id": "C-W7242488446",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7242488446",
+  "title": "From digital leadership to taking charge behavior: chain mediation of role breadth self-efficacy and digital anxiety, moderated by digital organizational culture",
+  "authors": [
+    "Min Li",
+    "Sishi Ran",
+    "Junlin Cheng"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-04",
+  "type": "article",
+  "language": "en",
+  "doi": "10.1108/jbim-09-2025-0864",
+  "url": "https://doi.org/10.1108/jbim-09-2025-0864",
+  "found_on": "Journal of Business and Industrial Marketing",
+  "abstract_inverted_index": {
+    "Purpose": [
+      0
+    ],
+    "In": [
+      1
+    ],
+    "the": [
+      2,
+      14,
+      25,
+      52,
+      67,
+      117,
+      134,
+      149,
+      166,
+      173,
+      196,
+      208,
+      226
+    ],
+    "context": [
+      3
+    ],
+    "of": [
+      4,
+      17,
+      48,
+      54,
+      121,
+      136,
+      151,
+      168,
+      175
+    ],
+    "accelerated": [
+      5
+    ],
+    "digital": [
+      6,
+      30,
+      59,
+      87,
+      107,
+      126,
+      137,
+      144,
+      152,
+      169,
+      183,
+      198,
+      212,
+      229
+    ],
+    "transformation,": [
+      7
+    ],
+    "this": [
+      8
+    ],
+    "study": [
+      9,
+      39,
+      205
+    ],
+    "aims": [
+      10,
+      186
+    ],
+    "to": [
+      11,
+      165,
+      187,
+      190
+    ],
+    "focus": [
+      12
+    ],
+    "on": [
+      13,
+      82,
+      139,
+      154
+    ],
+    "pivotal": [
+      15
+    ],
+    "role": [
+      16,
+      97,
+      122,
+      140
+    ],
+    "employee": [
+      18
+    ],
+    "agency": [
+      19
+    ],
+    "in": [
+      20,
+      56,
+      61
+    ],
+    "transformational": [
+      21
+    ],
+    "change,": [
+      22
+    ],
+    "and": [
+      23,
+      109,
+      125,
+      143,
+      180,
+      194,
+      200,
+      231
+    ],
+    "explores": [
+      24
+    ],
+    "psychological": [
+      26
+    ],
+    "mechanism": [
+      27
+    ],
+    "by": [
+      28,
+      94,
+      104
+    ],
+    "which": [
+      29,
+      211
+    ],
+    "leadership": [
+      31,
+      76,
+      88,
+      138,
+      153,
+      213,
+      230
+    ],
+    "drives": [
+      32
+    ],
+    "employees’": [
+      33,
+      83,
+      90,
+      112,
+      155,
+      215,
+      232
+    ],
+    "taking": [
+      34,
+      84,
+      91,
+      113,
+      156,
+      216,
+      233
+    ],
+    "charge": [
+      35,
+      85,
+      92,
+      114,
+      157,
+      217,
+      234
+    ],
+    "behaviors.": [
+      36,
+      235
+    ],
+    "Design/methodology/approach": [
+      37
+    ],
+    "This": [
+      38,
+      185,
+      204
+    ],
+    "conducted": [
+      40
+    ],
+    "a": [
+      41,
+      46,
+      78,
+      220
+    ],
+    "three-round": [
+      42
+    ],
+    "questionnaire": [
+      43
+    ],
+    "survey": [
+      44
+    ],
+    "over": [
+      45
+    ],
+    "period": [
+      47
+    ],
+    "one": [
+      49
+    ],
+    "month": [
+      50
+    ],
+    "among": [
+      51
+    ],
+    "employees": [
+      53,
+      189
+    ],
+    "enterprises": [
+      55
+    ],
+    "regions": [
+      57
+    ],
+    "where": [
+      58
+    ],
+    "development": [
+      60
+    ],
+    "China": [
+      62
+    ],
+    "is": [
+      63
+    ],
+    "relatively": [
+      64
+    ],
+    "advanced.": [
+      65
+    ],
+    "Finally,": [
+      66
+    ],
+    "507": [
+      68
+    ],
+    "valid": [
+      69
+    ],
+    "questionnaires": [
+      70
+    ],
+    "collected": [
+      71
+    ],
+    "were": [
+      72
+    ],
+    "analyzed.": [
+      73
+    ],
+    "Findings": [
+      74
+    ],
+    "Digital": [
+      75,
+      128
+    ],
+    "has": [
+      77,
+      206
+    ],
+    "significant": [
+      79
+    ],
+    "positive": [
+      80
+    ],
+    "impact": [
+      81,
+      135,
+      150
+    ],
+    "behavior;": [
+      86
+    ],
+    "promotes": [
+      89
+    ],
+    "behavior": [
+      93,
+      103,
+      115
+    ],
+    "enhancing": [
+      95,
+      177
+    ],
+    "their": [
+      96,
+      106,
+      178,
+      182
+    ],
+    "breadth": [
+      98,
+      123,
+      141
+    ],
+    "self-efficacy,": [
+      99
+    ],
+    "positively": [
+      100
+    ],
+    "facilitates": [
+      101
+    ],
+    "such": [
+      102
+    ],
+    "reducing": [
+      105
+    ],
+    "anxiety,": [
+      108
+    ],
+    "also": [
+      110,
+      147
+    ],
+    "influences": [
+      111,
+      214
+    ],
+    "through": [
+      116,
+      210
+    ],
+    "chain": [
+      118
+    ],
+    "mediating": [
+      119
+    ],
+    "effect": [
+      120
+    ],
+    "self-efficacy": [
+      124,
+      142,
+      179
+    ],
+    "anxiety.": [
+      127,
+      184
+    ],
+    "organizational": [
+      129
+    ],
+    "culture": [
+      130
+    ],
+    "not": [
+      131
+    ],
+    "only": [
+      132
+    ],
+    "moderates": [
+      133,
+      148
+    ],
+    "anxiety": [
+      145
+    ],
+    "but": [
+      146
+    ],
+    "behavior.": [
+      158
+    ],
+    "Practical": [
+      159
+    ],
+    "implications": [
+      160
+    ],
+    "Enterprises": [
+      161
+    ],
+    "should": [
+      162
+    ],
+    "attach": [
+      163
+    ],
+    "importance": [
+      164
+    ],
+    "cultivation": [
+      167
+    ],
+    "leadership,": [
+      170
+    ],
+    "thereby": [
+      171
+    ],
+    "expanding": [
+      172
+    ],
+    "roles": [
+      174
+    ],
+    "employees,": [
+      176
+    ],
+    "alleviating": [
+      181
+    ],
+    "motivate": [
+      188
+    ],
+    "take": [
+      191
+    ],
+    "proactive": [
+      192
+    ],
+    "actions": [
+      193
+    ],
+    "drive": [
+      195
+    ],
+    "organization’s": [
+      197
+    ],
+    "transformation": [
+      199
+    ],
+    "sustainable": [
+      201
+    ],
+    "development.": [
+      202
+    ],
+    "Originality/value": [
+      203
+    ],
+    "expanded": [
+      207
+    ],
+    "pathways": [
+      209
+    ],
+    "behaviors,": [
+      218
+    ],
+    "providing": [
+      219
+    ],
+    "new": [
+      221
+    ],
+    "theoretical": [
+      222
+    ],
+    "framework": [
+      223
+    ],
+    "for": [
+      224
+    ],
+    "understanding": [
+      225
+    ],
+    "relationship": [
+      227
+    ],
+    "between": [
+      228
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-11T1227Z",
+    "discovered_on": "2026-12-11",
+    "source": "openalex",
+    "facet": "F1",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22digital+workplace%22+OR+%22digital+work%22+OR+%22digitalization+of+work%22+OR+%22workplace+digitalization%22+OR+%22workplace+digitization%22+OR+%22digital+transformation%22+OR+%22digital+employee+experience%22+OR+%22digitaler+Arbeitsplatz%22+OR+%22digitale+Arbeit%22+OR+%22Digitalisierung+der+Arbeit%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-12-04%2Cto_publication_date%3A2026-12-11%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "met",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "not_met"
+    },
+    "exclusion_signals": [],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

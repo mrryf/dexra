@@ -1,0 +1,731 @@
+{
+  "id": "C-W7249480545",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7249480545",
+  "title": "Digital Workplace and Employee Well-Being: A Systematic Review of the Relationship Between Digital Technology, Technostress and Work-Life Balance - A Conceptual Article Based on an Integrative Synthesis of Published Research",
+  "authors": [
+    "Shalini Kumari Rawani"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-09",
+  "type": "article",
+  "language": "en",
+  "doi": "10.55041/ijcope.ngtdac.004",
+  "url": "https://doi.org/10.55041/ijcope.ngtdac.004",
+  "found_on": "International Journal of Creative and Open Research in Engineering and Management",
+  "abstract_inverted_index": {
+    "Digital": [
+      0,
+      211,
+      263
+    ],
+    "technologies": [
+      1
+    ],
+    "have": [
+      2,
+      121
+    ],
+    "changed": [
+      3
+    ],
+    "the": [
+      4,
+      37,
+      68,
+      74,
+      77,
+      99,
+      102,
+      171
+    ],
+    "way": [
+      5
+    ],
+    "people": [
+      6
+    ],
+    "communicate,": [
+      7
+    ],
+    "coordinate": [
+      8
+    ],
+    "tasks,": [
+      9
+    ],
+    "learn,": [
+      10
+    ],
+    "and": [
+      11,
+      26,
+      33,
+      55,
+      83,
+      93,
+      109,
+      135,
+      151,
+      184,
+      186,
+      204,
+      208,
+      220
+    ],
+    "complete": [
+      12
+    ],
+    "their": [
+      13
+    ],
+    "jobs.": [
+      14
+    ],
+    "Email,": [
+      15
+    ],
+    "messaging": [
+      16
+    ],
+    "applications,": [
+      17
+    ],
+    "video": [
+      18
+    ],
+    "meetings,": [
+      19
+    ],
+    "cloud": [
+      20
+    ],
+    "platforms,": [
+      21
+    ],
+    "enterprise": [
+      22
+    ],
+    "systems,": [
+      23,
+      54
+    ],
+    "artificial": [
+      24
+    ],
+    "intelligence": [
+      25
+    ],
+    "mobile": [
+      27
+    ],
+    "devices": [
+      28
+    ],
+    "can": [
+      29
+    ],
+    "make": [
+      30
+    ],
+    "work": [
+      31
+    ],
+    "faster": [
+      32
+    ],
+    "more": [
+      34
+    ],
+    "flexible.": [
+      35
+    ],
+    "However,": [
+      36
+    ],
+    "same": [
+      38
+    ],
+    "tools": [
+      39
+    ],
+    "may": [
+      40,
+      138,
+      154,
+      231
+    ],
+    "also": [
+      41
+    ],
+    "create": [
+      42
+    ],
+    "pressure": [
+      43
+    ],
+    "to": [
+      44,
+      148,
+      258
+    ],
+    "respond": [
+      45
+    ],
+    "quickly,": [
+      46
+    ],
+    "manage": [
+      47
+    ],
+    "too": [
+      48
+    ],
+    "much": [
+      49
+    ],
+    "information,": [
+      50,
+      149
+    ],
+    "learn": [
+      51
+    ],
+    "constantly": [
+      52
+    ],
+    "changing": [
+      53
+    ],
+    "remain": [
+      56
+    ],
+    "connected": [
+      57
+    ],
+    "beyond": [
+      58
+    ],
+    "normal": [
+      59
+    ],
+    "working": [
+      60
+    ],
+    "hours.": [
+      61
+    ],
+    "These": [
+      62
+    ],
+    "pressures": [
+      63
+    ],
+    "are": [
+      64,
+      225
+    ],
+    "commonly": [
+      65
+    ],
+    "discussed": [
+      66
+    ],
+    "under": [
+      67
+    ],
+    "term": [
+      69
+    ],
+    "technostress.": [
+      70
+    ],
+    "This": [
+      71
+    ],
+    "article": [
+      72,
+      169,
+      236
+    ],
+    "examines": [
+      73
+    ],
+    "relationship": [
+      75
+    ],
+    "between": [
+      76
+    ],
+    "digital": [
+      78,
+      117,
+      176,
+      196,
+      250,
+      270
+    ],
+    "workplace,": [
+      79
+    ],
+    "technostress,": [
+      80
+    ],
+    "employee": [
+      81,
+      182,
+      200,
+      239,
+      265
+    ],
+    "well-being": [
+      82,
+      201,
+      240
+    ],
+    "work-life": [
+      84,
+      180,
+      209,
+      268
+    ],
+    "balance": [
+      85
+    ],
+    "through": [
+      86,
+      206
+    ],
+    "a": [
+      87,
+      141,
+      156,
+      191,
+      221,
+      245
+    ],
+    "conceptual": [
+      88,
+      192
+    ],
+    "synthesis": [
+      89
+    ],
+    "of": [
+      90,
+      249
+    ],
+    "established": [
+      91
+    ],
+    "theories": [
+      92
+    ],
+    "published": [
+      94
+    ],
+    "research.": [
+      95
+    ],
+    "It": [
+      96,
+      153,
+      189
+    ],
+    "draws": [
+      97
+    ],
+    "on": [
+      98,
+      128
+    ],
+    "technostress": [
+      100,
+      178,
+      207
+    ],
+    "model,": [
+      101,
+      106
+    ],
+    "Job": [
+      103
+    ],
+    "Demands–Resources": [
+      104
+    ],
+    "(JD–R)": [
+      105
+    ],
+    "boundary": [
+      107,
+      275
+    ],
+    "theory": [
+      108
+    ],
+    "work–family": [
+      110
+    ],
+    "conflict": [
+      111
+    ],
+    "theory.": [
+      112
+    ],
+    "The": [
+      113,
+      168,
+      235
+    ],
+    "literature": [
+      114
+    ],
+    "indicates": [
+      115
+    ],
+    "that": [
+      116,
+      230,
+      238
+    ],
+    "technology": [
+      118,
+      218
+    ],
+    "does": [
+      119
+    ],
+    "not": [
+      120
+    ],
+    "one": [
+      122
+    ],
+    "fixed": [
+      123
+    ],
+    "effect:": [
+      124
+    ],
+    "its": [
+      125
+    ],
+    "consequences": [
+      126
+    ],
+    "depend": [
+      127
+    ],
+    "how": [
+      129
+    ],
+    "it": [
+      130,
+      144,
+      159
+    ],
+    "is": [
+      131
+    ],
+    "designed,": [
+      132
+    ],
+    "introduced,": [
+      133
+    ],
+    "managed": [
+      134
+    ],
+    "experienced.": [
+      136
+    ],
+    "Technology": [
+      137
+    ],
+    "operate": [
+      139
+    ],
+    "as": [
+      140,
+      227,
+      244,
+      254
+    ],
+    "resource": [
+      142
+    ],
+    "when": [
+      143,
+      158
+    ],
+    "improves": [
+      145
+    ],
+    "autonomy,": [
+      146,
+      213
+    ],
+    "access": [
+      147
+    ],
+    "collaboration": [
+      150
+    ],
+    "flexibility.": [
+      152
+    ],
+    "become": [
+      155
+    ],
+    "demand": [
+      157
+    ],
+    "increases": [
+      160
+    ],
+    "workload,": [
+      161
+    ],
+    "interruptions,": [
+      162
+    ],
+    "monitoring,": [
+      163
+    ],
+    "uncertainty": [
+      164
+    ],
+    "or": [
+      165
+    ],
+    "after-hours": [
+      166
+    ],
+    "contact.": [
+      167
+    ],
+    "organises": [
+      170
+    ],
+    "evidence": [
+      172
+    ],
+    "into": [
+      173
+    ],
+    "themes": [
+      174
+    ],
+    "covering": [
+      175
+    ],
+    "benefits,": [
+      177
+    ],
+    "creators,": [
+      179
+    ],
+    "boundaries,": [
+      181
+    ],
+    "outcomes,": [
+      183
+    ],
+    "personal": [
+      185
+    ],
+    "organisational": [
+      187
+    ],
+    "resources.": [
+      188
+    ],
+    "proposes": [
+      190
+    ],
+    "framework": [
+      193
+    ],
+    "in": [
+      194
+    ],
+    "which": [
+      195
+    ],
+    "workplace": [
+      197
+    ],
+    "characteristics": [
+      198
+    ],
+    "influence": [
+      199
+    ],
+    "both": [
+      202
+    ],
+    "directly": [
+      203
+    ],
+    "indirectly": [
+      205
+    ],
+    "balance.": [
+      210
+    ],
+    "skills,": [
+      212
+    ],
+    "supportive": [
+      214
+    ],
+    "leadership,": [
+      215
+    ],
+    "training,": [
+      216
+    ],
+    "fair": [
+      217
+    ],
+    "policies": [
+      219
+    ],
+    "healthy": [
+      222
+    ],
+    "communication": [
+      223
+    ],
+    "culture": [
+      224
+    ],
+    "presented": [
+      226
+    ],
+    "important": [
+      228
+    ],
+    "resources": [
+      229
+    ],
+    "reduce": [
+      232
+    ],
+    "negative": [
+      233
+    ],
+    "effects.": [
+      234
+    ],
+    "concludes": [
+      237
+    ],
+    "should": [
+      241
+    ],
+    "be": [
+      242
+    ],
+    "treated": [
+      243
+    ],
+    "central": [
+      246
+    ],
+    "design": [
+      247
+    ],
+    "principle": [
+      248
+    ],
+    "transformation": [
+      251
+    ],
+    "rather": [
+      252
+    ],
+    "than": [
+      253
+    ],
+    "an": [
+      255
+    ],
+    "individual": [
+      256
+    ],
+    "responsibility": [
+      257
+    ],
+    "cope": [
+      259
+    ],
+    "with": [
+      260
+    ],
+    "technology.": [
+      261
+    ],
+    "Keywords:": [
+      262
+    ],
+    "workplace;": [
+      264
+    ],
+    "well-being;": [
+      266
+    ],
+    "technostress;": [
+      267
+    ],
+    "balance;": [
+      269
+    ],
+    "technology;": [
+      271
+    ],
+    "job": [
+      272
+    ],
+    "demands-resources": [
+      273
+    ],
+    "model;": [
+      274
+    ],
+    "management.": [
+      276
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-11T1227Z",
+    "discovered_on": "2026-12-11",
+    "source": "openalex",
+    "facet": "F1",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22digital+workplace%22+OR+%22digital+work%22+OR+%22digitalization+of+work%22+OR+%22workplace+digitalization%22+OR+%22workplace+digitization%22+OR+%22digital+transformation%22+OR+%22digital+employee+experience%22+OR+%22digitaler+Arbeitsplatz%22+OR+%22digitale+Arbeit%22+OR+%22Digitalisierung+der+Arbeit%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-12-04%2Cto_publication_date%3A2026-12-11%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "unclear",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "met"
+    },
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Consider inclusion",
+    "reason": "This is a conceptual review of published research on how digital workplace characteristics affect employee well-being, directly and through technostress and work-life balance. It covers the whole digital work environment (facet), psychological strain and well-being (impact), and tool-related demands such as overload, interruptions and after-hours contact (digital cause). Reviews and theory contributions are permitted. The open point is the work-context criterion, which screening left unclear: the abstract speaks of employees and jobs in general and never says the population is white-collar or knowledge workers. The resources it stresses (leadership, training, policies) are organisational, but the cause is digital, so the mixed-case rule allows it for now. After-hours contact is framed as a work matter, so it does not fall under the private-life exclusion."
+  },
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

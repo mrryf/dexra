@@ -1,0 +1,848 @@
+{
+  "id": "C-W7248760322",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7248760322",
+  "title": "Beyond Digital Transformation: AI Adoption and the Quality of Strategic Decision-Making in Emerging-Market Banks",
+  "authors": [
+    "Bahzad Taher Salim",
+    "Abdulqader Mustafa Fathi"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-08",
+  "type": "preprint",
+  "language": "en",
+  "doi": "10.21203/rs.3.rs-11833082/v1",
+  "url": "https://doi.org/10.21203/rs.3.rs-11833082/v1",
+  "found_on": "Research Square",
+  "abstract_inverted_index": {
+    "Purpose": [
+      0
+    ],
+    "The": [
+      1,
+      194,
+      219,
+      342
+    ],
+    "use": [
+      2
+    ],
+    "of": [
+      3,
+      17,
+      43,
+      49,
+      69,
+      99,
+      120,
+      133,
+      161,
+      165,
+      210,
+      222,
+      233,
+      240,
+      273,
+      329
+    ],
+    "artificial": [
+      4
+    ],
+    "intelligence": [
+      5
+    ],
+    "(AI)": [
+      6
+    ],
+    "in": [
+      7,
+      54,
+      72,
+      75,
+      107,
+      337
+    ],
+    "banking": [
+      8,
+      56,
+      323
+    ],
+    "has": [
+      9
+    ],
+    "garnered": [
+      10
+    ],
+    "increasing": [
+      11
+    ],
+    "study": [
+      12,
+      81,
+      292
+    ],
+    "interest;": [
+      13
+    ],
+    "however,": [
+      14
+    ],
+    "the": [
+      15,
+      35,
+      38,
+      47,
+      60,
+      67,
+      100,
+      108,
+      118,
+      131,
+      134,
+      138,
+      231,
+      238,
+      243,
+      281,
+      295,
+      327
+    ],
+    "majority": [
+      16
+    ],
+    "previous": [
+      18
+    ],
+    "studies": [
+      19
+    ],
+    "have": [
+      20
+    ],
+    "concentrated": [
+      21
+    ],
+    "on": [
+      22,
+      297
+    ],
+    "customer": [
+      23
+    ],
+    "service,": [
+      24
+    ],
+    "operational": [
+      25
+    ],
+    "effectiveness,": [
+      26
+    ],
+    "and": [
+      27,
+      40,
+      46,
+      66,
+      147,
+      172,
+      174,
+      177,
+      190,
+      200,
+      208,
+      227,
+      253,
+      266,
+      312,
+      325,
+      334,
+      357,
+      362
+    ],
+    "technological": [
+      28,
+      41,
+      313
+    ],
+    "applications.": [
+      29
+    ],
+    "Relatively": [
+      30
+    ],
+    "little": [
+      31
+    ],
+    "empirical": [
+      32,
+      317
+    ],
+    "data": [
+      33,
+      191,
+      318
+    ],
+    "explains": [
+      34
+    ],
+    "relationship": [
+      36,
+      303
+    ],
+    "between": [
+      37,
+      62,
+      204
+    ],
+    "organizational": [
+      39,
+      311,
+      332
+    ],
+    "aspects": [
+      42
+    ],
+    "AI": [
+      44,
+      64,
+      153,
+      162,
+      166,
+      206,
+      223,
+      241,
+      262,
+      298,
+      355
+    ],
+    "adoption": [
+      45,
+      65,
+      154,
+      175,
+      207,
+      224,
+      251,
+      263,
+      299
+    ],
+    "caliber": [
+      48,
+      68
+    ],
+    "internal": [
+      50,
+      305
+    ],
+    "strategic": [
+      51,
+      70,
+      211,
+      235,
+      274,
+      306,
+      364
+    ],
+    "decision-making,": [
+      52
+    ],
+    "especially": [
+      53
+    ],
+    "emerging": [
+      55
+    ],
+    "environments.": [
+      57
+    ],
+    "By": [
+      58
+    ],
+    "investigating": [
+      59,
+      301
+    ],
+    "link": [
+      61
+    ],
+    "multidimensional": [
+      63
+    ],
+    "decision-making": [
+      71,
+      180,
+      212,
+      275,
+      307,
+      365
+    ],
+    "private": [
+      73,
+      95,
+      103
+    ],
+    "banks": [
+      74,
+      104
+    ],
+    "Erbil,": [
+      76
+    ],
+    "Iraq's": [
+      77
+    ],
+    "Kurdistan": [
+      78
+    ],
+    "Region,": [
+      79
+    ],
+    "this": [
+      80,
+      83
+    ],
+    "fills": [
+      82
+    ],
+    "knowledge": [
+      84
+    ],
+    "gap.": [
+      85
+    ],
+    "Design/methodology/approach:": [
+      86
+    ],
+    "A": [
+      87
+    ],
+    "quantitative,": [
+      88
+    ],
+    "cross-sectional": [
+      89
+    ],
+    "survey": [
+      90
+    ],
+    "was": [
+      91,
+      128,
+      155,
+      182,
+      248,
+      264
+    ],
+    "conducted": [
+      92
+    ],
+    "among": [
+      93
+    ],
+    "Erbil's": [
+      94
+    ],
+    "bank": [
+      96
+    ],
+    "personnel.": [
+      97
+    ],
+    "Thirty": [
+      98
+    ],
+    "44": [
+      101
+    ],
+    "recognized": [
+      102
+    ],
+    "took": [
+      105
+    ],
+    "part": [
+      106
+    ],
+    "research.": [
+      109
+    ],
+    "151": [
+      110
+    ],
+    "valid": [
+      111
+    ],
+    "responses": [
+      112
+    ],
+    "for": [
+      113,
+      130,
+      250
+    ],
+    "analysis": [
+      114,
+      132
+    ],
+    "were": [
+      115,
+      151,
+      225
+    ],
+    "obtained": [
+      116
+    ],
+    "from": [
+      117,
+      308,
+      319
+    ],
+    "distribution": [
+      119
+    ],
+    "165": [
+      121
+    ],
+    "questionnaires.": [
+      122
+    ],
+    "IBM": [
+      123
+    ],
+    "SPSS": [
+      124
+    ],
+    "Statistics": [
+      125
+    ],
+    "Version": [
+      126
+    ],
+    "27": [
+      127
+    ],
+    "used": [
+      129
+    ],
+    "data.": [
+      135
+    ],
+    "To": [
+      136
+    ],
+    "investigate": [
+      137
+    ],
+    "proposed": [
+      139
+    ],
+    "relationships,": [
+      140
+    ],
+    "descriptive": [
+      141
+    ],
+    "statistics,": [
+      142
+    ],
+    "Pearson": [
+      143
+    ],
+    "correlation,": [
+      144
+    ],
+    "reliability": [
+      145
+    ],
+    "analysis,": [
+      146
+    ],
+    "simple": [
+      148
+    ],
+    "linear": [
+      149
+    ],
+    "regression": [
+      150
+    ],
+    "used.": [
+      152
+    ],
+    "assessed": [
+      156,
+      183
+    ],
+    "through": [
+      157,
+      184
+    ],
+    "five": [
+      158,
+      220,
+      271
+    ],
+    "dimensions:": [
+      159
+    ],
+    "scope": [
+      160
+    ],
+    "use,": [
+      163
+    ],
+    "depth": [
+      164
+    ],
+    "integration,": [
+      167
+    ],
+    "infrastructure": [
+      168
+    ],
+    "readiness,": [
+      169,
+      333
+    ],
+    "managerial": [
+      170,
+      335
+    ],
+    "support": [
+      171
+    ],
+    "commitment,": [
+      173
+    ],
+    "willingness": [
+      176,
+      252
+    ],
+    "attitude.": [
+      178
+    ],
+    "Strategic": [
+      179
+    ],
+    "quality": [
+      181,
+      209,
+      232
+    ],
+    "decision": [
+      185,
+      278
+    ],
+    "accuracy,": [
+      186
+    ],
+    "speed,": [
+      187
+    ],
+    "consistency,": [
+      188
+    ],
+    "adaptability,": [
+      189
+    ],
+    "usage.": [
+      192
+    ],
+    "Findings:": [
+      193
+    ],
+    "results": [
+      195
+    ],
+    "show": [
+      196
+    ],
+    "a": [
+      197
+    ],
+    "robust,": [
+      198
+    ],
+    "positive,": [
+      199
+    ],
+    "statistically": [
+      201
+    ],
+    "significant": [
+      202
+    ],
+    "association": [
+      203,
+      247
+    ],
+    "total": [
+      205
+    ],
+    "(R2": [
+      213
+    ],
+    "=": [
+      214,
+      256,
+      285
+    ],
+    "0.680,": [
+      215
+    ],
+    "p": [
+      216,
+      258,
+      287
+    ],
+    "<": [
+      217,
+      259,
+      288
+    ],
+    "0.001).": [
+      218,
+      260,
+      289
+    ],
+    "characteristics": [
+      221,
+      272
+    ],
+    "positively": [
+      226,
+      267
+    ],
+    "significantly": [
+      228,
+      265
+    ],
+    "related": [
+      229
+    ],
+    "to": [
+      230,
+      294,
+      347,
+      353
+    ],
+    "overall": [
+      234
+    ],
+    "decision-making.": [
+      236
+    ],
+    "Among": [
+      237
+    ],
+    "factors": [
+      239
+    ],
+    "adoption,": [
+      242
+    ],
+    "strongest": [
+      244
+    ],
+    "individual": [
+      245
+    ],
+    "predictive": [
+      246
+    ],
+    "found": [
+      249
+    ],
+    "attitude": [
+      254
+    ],
+    "(R²": [
+      255,
+      284
+    ],
+    "0.702,": [
+      257
+    ],
+    "Furthermore,": [
+      261
+    ],
+    "associated": [
+      268
+    ],
+    "with": [
+      269,
+      277,
+      304,
+      339
+    ],
+    "all": [
+      270
+    ],
+    "quality,": [
+      276
+    ],
+    "adaptability": [
+      279
+    ],
+    "explaining": [
+      280
+    ],
+    "largest": [
+      282
+    ],
+    "variation": [
+      283
+    ],
+    "0.631,": [
+      286
+    ],
+    "Originality/value:": [
+      290
+    ],
+    "This": [
+      291
+    ],
+    "contributes": [
+      293
+    ],
+    "literature": [
+      296
+    ],
+    "by": [
+      300
+    ],
+    "its": [
+      302
+    ],
+    "an": [
+      309,
+      320
+    ],
+    "integrated": [
+      310
+    ],
+    "perspective.": [
+      314
+    ],
+    "It": [
+      315
+    ],
+    "provides": [
+      316
+    ],
+    "under-explored": [
+      321
+    ],
+    "regional": [
+      322
+    ],
+    "sector": [
+      324
+    ],
+    "emphasizes": [
+      326
+    ],
+    "importance": [
+      328
+    ],
+    "employee": [
+      330
+    ],
+    "motivation,": [
+      331
+    ],
+    "commitment": [
+      336
+    ],
+    "conjunction": [
+      338
+    ],
+    "technology": [
+      340
+    ],
+    "integration.": [
+      341
+    ],
+    "findings": [
+      343
+    ],
+    "provide": [
+      344
+    ],
+    "practical": [
+      345
+    ],
+    "guidance": [
+      346
+    ],
+    "financial": [
+      348
+    ],
+    "organizations": [
+      349
+    ],
+    "that": [
+      350
+    ],
+    "are": [
+      351
+    ],
+    "striving": [
+      352
+    ],
+    "enhance": [
+      354
+    ],
+    "integration": [
+      356
+    ],
+    "develop": [
+      358
+    ],
+    "more": [
+      359
+    ],
+    "informed,": [
+      360
+    ],
+    "adaptable,": [
+      361
+    ],
+    "data-driven": [
+      363
+    ],
+    "practices.": [
+      366
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-11T1227Z",
+    "discovered_on": "2026-12-11",
+    "source": "openalex",
+    "facet": "F1",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22digital+workplace%22+OR+%22digital+work%22+OR+%22digitalization+of+work%22+OR+%22workplace+digitalization%22+OR+%22workplace+digitization%22+OR+%22digital+transformation%22+OR+%22digital+employee+experience%22+OR+%22digitaler+Arbeitsplatz%22+OR+%22digitale+Arbeit%22+OR+%22Digitalisierung+der+Arbeit%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-12-04%2Cto_publication_date%3A2026-12-11%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "met",
+      "facet": "met",
+      "impact": "unclear",
+      "digital_lever": "met"
+    },
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Consider inclusion",
+    "reason": "This survey of 151 private-bank staff in Erbil, Iraq, tests whether more AI adoption goes with better strategic decision-making. Adoption is measured by scope of use, integration depth, infrastructure, managerial support and staff willingness. Work context (bank personnel), facet (AI adoption, F2) and digital lever (AI tools and their integration) look met. The open point is the impact criterion, which screening left unclear. The outcome is organisational decision quality (accuracy, speed, adaptability) as the respondents rate it. It is not a psychological effect on employees, and it is only loosely a performance or usage effect. Employee attitude and willingness appear only as predictors of adoption, not as the effect studied. The reviewer should decide whether decision quality counts as a performance-related effect. The study could also be read as organisation-level strategy research that lies outside the core of psychological effects on employees."
+  },
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

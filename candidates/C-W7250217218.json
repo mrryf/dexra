@@ -1,0 +1,647 @@
+{
+  "id": "C-W7250217218",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7250217218",
+  "title": "Unlocking AI Readiness in SMEs: The Synergy of Strategy and Technology",
+  "authors": [
+    "Tri Setio Utomo Suharto",
+    "Irwan Hermawan",
+    "Hartanto Hartanto"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-10",
+  "type": "article",
+  "language": "en",
+  "doi": "10.32877/bt.v9i2.4400",
+  "url": "https://doi.org/10.32877/bt.v9i2.4400",
+  "found_on": "bit-Tech",
+  "abstract_inverted_index": {
+    "Artificial": [
+      0
+    ],
+    "Intelligence": [
+      1
+    ],
+    "(AI)": [
+      2
+    ],
+    "is": [
+      3
+    ],
+    "changing": [
+      4
+    ],
+    "how": [
+      5,
+      25,
+      51
+    ],
+    "businesses": [
+      6
+    ],
+    "manage": [
+      7
+    ],
+    "operations,": [
+      8
+    ],
+    "make": [
+      9
+    ],
+    "decisions,": [
+      10
+    ],
+    "and": [
+      11,
+      18,
+      37,
+      53,
+      70,
+      75,
+      77,
+      98,
+      105,
+      151,
+      167,
+      200,
+      219,
+      233,
+      237
+    ],
+    "respond": [
+      12
+    ],
+    "to": [
+      13,
+      26,
+      57,
+      141,
+      226
+    ],
+    "competition.": [
+      14
+    ],
+    "Yet": [
+      15
+    ],
+    "many": [
+      16
+    ],
+    "small": [
+      17
+    ],
+    "medium": [
+      19
+    ],
+    "enterprises": [
+      20
+    ],
+    "(SMEs)": [
+      21
+    ],
+    "remain": [
+      22
+    ],
+    "uncertain": [
+      23
+    ],
+    "about": [
+      24
+    ],
+    "prepare": [
+      27
+    ],
+    "for": [
+      28,
+      189
+    ],
+    "its": [
+      29
+    ],
+    "adoption,": [
+      30
+    ],
+    "particularly": [
+      31,
+      160
+    ],
+    "when": [
+      32
+    ],
+    "budgets,": [
+      33
+    ],
+    "digital": [
+      34,
+      149,
+      165,
+      239
+    ],
+    "skills,": [
+      35
+    ],
+    "infrastructure,": [
+      36,
+      150
+    ],
+    "strategic": [
+      38,
+      52,
+      100,
+      201
+    ],
+    "direction": [
+      39
+    ],
+    "are": [
+      40
+    ],
+    "limited.": [
+      41
+    ],
+    "Drawing": [
+      42
+    ],
+    "on": [
+      43,
+      186
+    ],
+    "the": [
+      44,
+      117,
+      130,
+      142,
+      180,
+      222
+    ],
+    "Technology–Organization–Environment": [
+      45
+    ],
+    "(TOE)": [
+      46
+    ],
+    "framework,": [
+      47
+    ],
+    "this": [
+      48
+    ],
+    "study": [
+      49,
+      181
+    ],
+    "examines": [
+      50
+    ],
+    "technological": [
+      54,
+      106,
+      205
+    ],
+    "capabilities": [
+      55,
+      101,
+      107,
+      134,
+      157,
+      175
+    ],
+    "relate": [
+      56
+    ],
+    "AI": [
+      58,
+      96,
+      120,
+      212
+    ],
+    "readiness": [
+      59,
+      97,
+      121,
+      232
+    ],
+    "among": [
+      60
+    ],
+    "Indonesian": [
+      61
+    ],
+    "SMEs.": [
+      62
+    ],
+    "Survey": [
+      63
+    ],
+    "responses": [
+      64
+    ],
+    "were": [
+      65
+    ],
+    "obtained": [
+      66
+    ],
+    "from": [
+      67
+    ],
+    "192": [
+      68
+    ],
+    "owners": [
+      69
+    ],
+    "managers": [
+      71
+    ],
+    "in": [
+      72,
+      119
+    ],
+    "Jakarta,": [
+      73
+    ],
+    "Surabaya,": [
+      74
+    ],
+    "Medan": [
+      76
+    ],
+    "analyzed": [
+      78
+    ],
+    "using": [
+      79
+    ],
+    "second-order": [
+      80
+    ],
+    "Partial": [
+      81
+    ],
+    "Least": [
+      82
+    ],
+    "Squares": [
+      83
+    ],
+    "Structural": [
+      84
+    ],
+    "Equation": [
+      85
+    ],
+    "Modeling": [
+      86
+    ],
+    "(PLS-SEM).": [
+      87
+    ],
+    "The": [
+      88
+    ],
+    "results": [
+      89,
+      223
+    ],
+    "indicate": [
+      90
+    ],
+    "positive,": [
+      91
+    ],
+    "statistically": [
+      92
+    ],
+    "significant": [
+      93
+    ],
+    "relationships": [
+      94
+    ],
+    "between": [
+      95
+    ],
+    "both": [
+      99
+    ],
+    "(β": [
+      102,
+      108
+    ],
+    "=": [
+      103,
+      109,
+      123
+    ],
+    "0.328)": [
+      104
+    ],
+    "0.567).": [
+      110
+    ],
+    "Together,": [
+      111
+    ],
+    "these": [
+      112,
+      174
+    ],
+    "dimensions": [
+      113
+    ],
+    "explain": [
+      114
+    ],
+    "77.0%": [
+      115
+    ],
+    "of": [
+      116,
+      144
+    ],
+    "variance": [
+      118
+    ],
+    "(R²": [
+      122
+    ],
+    "0.770),": [
+      124
+    ],
+    "suggesting": [
+      125
+    ],
+    "substantial": [
+      126
+    ],
+    "explanatory": [
+      127
+    ],
+    "power": [
+      128
+    ],
+    "within": [
+      129,
+      176
+    ],
+    "proposed": [
+      131
+    ],
+    "model.": [
+      132
+    ],
+    "Technological": [
+      133
+    ],
+    "exhibit": [
+      135
+    ],
+    "a": [
+      136,
+      177,
+      214
+    ],
+    "larger": [
+      137
+    ],
+    "estimated": [
+      138
+    ],
+    "coefficient,": [
+      139
+    ],
+    "pointing": [
+      140
+    ],
+    "importance": [
+      143
+    ],
+    "accessible,": [
+      145
+    ],
+    "reliable": [
+      146
+    ],
+    "data,": [
+      147
+    ],
+    "appropriate": [
+      148
+    ],
+    "partnerships": [
+      152
+    ],
+    "with": [
+      153
+    ],
+    "technology": [
+      154,
+      220
+    ],
+    "providers.": [
+      155
+    ],
+    "Strategic": [
+      156
+    ],
+    "also": [
+      158
+    ],
+    "matter,": [
+      159
+    ],
+    "clear": [
+      161
+    ],
+    "business": [
+      162
+    ],
+    "objectives,": [
+      163
+    ],
+    "employees'": [
+      164
+    ],
+    "literacy,": [
+      166
+    ],
+    "leadership": [
+      168
+    ],
+    "that": [
+      169,
+      194,
+      230
+    ],
+    "encourages": [
+      170
+    ],
+    "innovation.": [
+      171
+    ],
+    "By": [
+      172
+    ],
+    "examining": [
+      173
+    ],
+    "hierarchical": [
+      178
+    ],
+    "model,": [
+      179
+    ],
+    "offers": [
+      182
+    ],
+    "an": [
+      183
+    ],
+    "integrated": [
+      184
+    ],
+    "perspective": [
+      185
+    ],
+    "organizational": [
+      187
+    ],
+    "preparedness": [
+      188
+    ],
+    "AI.": [
+      190
+    ],
+    "Its": [
+      191
+    ],
+    "findings": [
+      192
+    ],
+    "suggest": [
+      193
+    ],
+    "SMEs": [
+      195
+    ],
+    "should": [
+      196
+    ],
+    "develop": [
+      197
+    ],
+    "their": [
+      198,
+      204
+    ],
+    "people": [
+      199
+    ],
+    "priorities": [
+      202
+    ],
+    "alongside": [
+      203
+    ],
+    "foundations": [
+      206
+    ],
+    "over": [
+      207
+    ],
+    "time,": [
+      208
+    ],
+    "rather": [
+      209
+    ],
+    "than": [
+      210
+    ],
+    "approaching": [
+      211
+    ],
+    "as": [
+      213
+    ],
+    "standalone": [
+      215
+    ],
+    "investment.": [
+      216
+    ],
+    "For": [
+      217
+    ],
+    "policymakers": [
+      218
+    ],
+    "providers,": [
+      221
+    ],
+    "highlight": [
+      224
+    ],
+    "opportunities": [
+      225
+    ],
+    "design": [
+      227
+    ],
+    "practical": [
+      228
+    ],
+    "support": [
+      229
+    ],
+    "strengthens": [
+      231
+    ],
+    "promotes": [
+      234
+    ],
+    "more": [
+      235
+    ],
+    "inclusive": [
+      236
+    ],
+    "sustainable": [
+      238
+    ],
+    "transformation.": [
+      240
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-11T1227Z",
+    "discovered_on": "2026-12-11",
+    "source": "openalex",
+    "facet": "F1",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22digital+workplace%22+OR+%22digital+work%22+OR+%22digitalization+of+work%22+OR+%22workplace+digitalization%22+OR+%22workplace+digitization%22+OR+%22digital+transformation%22+OR+%22digital+employee+experience%22+OR+%22digitaler+Arbeitsplatz%22+OR+%22digitale+Arbeit%22+OR+%22Digitalisierung+der+Arbeit%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-12-04%2Cto_publication_date%3A2026-12-11%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "unclear",
+      "facet": "met",
+      "impact": "unclear",
+      "digital_lever": "met"
+    },
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Recommend rejection",
+    "reason": "The study is a firm-level survey of 192 Indonesian SME owners and managers. It uses the TOE framework to test how strategic and technological capabilities relate to an organisation's readiness for AI. Two criteria that screening left unclear fail on a closer reading. The work_context criterion fails because the respondents are owners and managers describing their firms, not employees examined in their work. The impact criterion fails because organisational AI readiness is a pre-adoption state of the firm, not a psychological, performance-related or usage-related effect on employees. The facet and digital_lever criteria are met only loosely (AI adoption, digital skills and infrastructure). No exclusion signal applies, but the study does not address the scope core of psychological effects on employees."
+  },
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

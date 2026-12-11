@@ -1,0 +1,568 @@
+{
+  "id": "C-W7248786051",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7248786051",
+  "title": "Digital Transformation of Academic Service Governance: Organizational Challenges and Adaptation through ADMIFY at Universitas Jenderal Soedirman",
+  "authors": [
+    "Dyah Nur Rachmawati",
+    "Chusni Hadiati",
+    "Muslih Faozanudin"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-08",
+  "type": "article",
+  "language": "en",
+  "doi": "10.5281/zenodo.24968724",
+  "url": "https://doi.org/10.5281/zenodo.24968724",
+  "found_on": "International Journal of Social Science Humanity & Management Research",
+  "abstract_inverted_index": {
+    "Digital": [
+      0
+    ],
+    "transformation": [
+      1,
+      31,
+      169
+    ],
+    "in": [
+      2,
+      17,
+      58
+    ],
+    "higher": [
+      3
+    ],
+    "education": [
+      4
+    ],
+    "involves": [
+      5
+    ],
+    "more": [
+      6
+    ],
+    "than": [
+      7
+    ],
+    "the": [
+      8,
+      30,
+      44,
+      96,
+      125,
+      156,
+      180
+    ],
+    "adoption": [
+      9
+    ],
+    "of": [
+      10,
+      32,
+      46,
+      99,
+      159,
+      182
+    ],
+    "digital": [
+      11,
+      40,
+      167,
+      203
+    ],
+    "applications.": [
+      12
+    ],
+    "It": [
+      13,
+      52
+    ],
+    "also": [
+      14
+    ],
+    "requires": [
+      15
+    ],
+    "changes": [
+      16,
+      57
+    ],
+    "administrative": [
+      18,
+      129,
+      185
+    ],
+    "procedures,": [
+      19,
+      123
+    ],
+    "organizational": [
+      20,
+      62,
+      67
+    ],
+    "coordination,": [
+      21
+    ],
+    "employee": [
+      22,
+      187
+    ],
+    "competencies,": [
+      23,
+      188
+    ],
+    "and": [
+      24,
+      66,
+      88,
+      102,
+      109,
+      112,
+      131,
+      155,
+      189,
+      210
+    ],
+    "institutional": [
+      25,
+      81,
+      174
+    ],
+    "practices.": [
+      26
+    ],
+    "This": [
+      27
+    ],
+    "study": [
+      28,
+      70,
+      75,
+      193
+    ],
+    "examines": [
+      29
+    ],
+    "academic": [
+      33,
+      59
+    ],
+    "service": [
+      34,
+      41,
+      60,
+      83,
+      168
+    ],
+    "governance": [
+      35,
+      208
+    ],
+    "through": [
+      36
+    ],
+    "ADMIFY,": [
+      37
+    ],
+    "a": [
+      38,
+      72
+    ],
+    "faculty-initiated": [
+      39
+    ],
+    "platform": [
+      42
+    ],
+    "at": [
+      43
+    ],
+    "Faculty": [
+      45
+    ],
+    "Humanities,": [
+      47
+    ],
+    "Universitas": [
+      48
+    ],
+    "Jenderal": [
+      49
+    ],
+    "Soedirman,": [
+      50
+    ],
+    "Indonesia.": [
+      51
+    ],
+    "focuses": [
+      53
+    ],
+    "on": [
+      54,
+      179
+    ],
+    "three": [
+      55
+    ],
+    "issues:": [
+      56
+    ],
+    "governance,": [
+      61
+    ],
+    "challenges": [
+      63
+    ],
+    "during": [
+      64
+    ],
+    "implementation,": [
+      65
+    ],
+    "adaptation.": [
+      68,
+      212
+    ],
+    "The": [
+      69,
+      114,
+      192
+    ],
+    "employs": [
+      71
+    ],
+    "qualitative": [
+      73
+    ],
+    "single-case": [
+      74
+    ],
+    "design.": [
+      76
+    ],
+    "Data": [
+      77,
+      93
+    ],
+    "are": [
+      78
+    ],
+    "drawn": [
+      79
+    ],
+    "from": [
+      80
+    ],
+    "documents,": [
+      82
+    ],
+    "observations,": [
+      84
+    ],
+    "two": [
+      85
+    ],
+    "operator": [
+      86
+    ],
+    "interviews,": [
+      87
+    ],
+    "five": [
+      89
+    ],
+    "student": [
+      90
+    ],
+    "assessment": [
+      91
+    ],
+    "responses.": [
+      92
+    ],
+    "analysis": [
+      94
+    ],
+    "follows": [
+      95
+    ],
+    "interactive": [
+      97
+    ],
+    "model": [
+      98
+    ],
+    "Miles,": [
+      100
+    ],
+    "Huberman,": [
+      101
+    ],
+    "Saldaña,": [
+      103
+    ],
+    "involving": [
+      104
+    ],
+    "data": [
+      105,
+      107
+    ],
+    "condensation,": [
+      106
+    ],
+    "display,": [
+      108
+    ],
+    "conclusion": [
+      110
+    ],
+    "drawing": [
+      111
+    ],
+    "verification.": [
+      113
+    ],
+    "preliminary": [
+      115
+    ],
+    "findings": [
+      116,
+      164
+    ],
+    "indicate": [
+      117
+    ],
+    "that": [
+      118,
+      166
+    ],
+    "ADMIFY": [
+      119
+    ],
+    "has": [
+      120
+    ],
+    "simplified": [
+      121
+    ],
+    "application": [
+      122,
+      152
+    ],
+    "reduced": [
+      124
+    ],
+    "need": [
+      126
+    ],
+    "for": [
+      127
+    ],
+    "face-to-face": [
+      128
+    ],
+    "visits,": [
+      130
+    ],
+    "reportedly": [
+      132
+    ],
+    "shortened": [
+      133
+    ],
+    "document": [
+      134,
+      144
+    ],
+    "processing": [
+      135
+    ],
+    "time.": [
+      136
+    ],
+    "However,": [
+      137
+    ],
+    "its": [
+      138
+    ],
+    "implementation": [
+      139
+    ],
+    "remains": [
+      140
+    ],
+    "constrained": [
+      141
+    ],
+    "by": [
+      142,
+      199
+    ],
+    "inconsistent": [
+      143
+    ],
+    "templates,": [
+      145
+    ],
+    "incomplete": [
+      146
+    ],
+    "operational": [
+      147
+    ],
+    "understanding,": [
+      148
+    ],
+    "internet": [
+      149
+    ],
+    "connectivity": [
+      150
+    ],
+    "problems,": [
+      151
+    ],
+    "navigation": [
+      153
+    ],
+    "issues,": [
+      154
+    ],
+    "continued": [
+      157
+    ],
+    "use": [
+      158
+    ],
+    "informal": [
+      160
+    ],
+    "communication": [
+      161
+    ],
+    "channels.": [
+      162
+    ],
+    "These": [
+      163
+    ],
+    "suggest": [
+      165
+    ],
+    "does": [
+      170
+    ],
+    "not": [
+      171
+    ],
+    "automatically": [
+      172
+    ],
+    "produce": [
+      173
+    ],
+    "transformation.": [
+      175
+    ],
+    "Its": [
+      176
+    ],
+    "sustainability": [
+      177
+    ],
+    "depends": [
+      178
+    ],
+    "alignment": [
+      181
+    ],
+    "technological": [
+      183
+    ],
+    "infrastructure,": [
+      184
+    ],
+    "standardisation,": [
+      186
+    ],
+    "organisational": [
+      190,
+      211
+    ],
+    "coordination.": [
+      191
+    ],
+    "contributes": [
+      194
+    ],
+    "to": [
+      195
+    ],
+    "public": [
+      196
+    ],
+    "administration": [
+      197
+    ],
+    "scholarship": [
+      198
+    ],
+    "explaining": [
+      200
+    ],
+    "how": [
+      201
+    ],
+    "faculty-level": [
+      202
+    ],
+    "innovation": [
+      204
+    ],
+    "interacts": [
+      205
+    ],
+    "with": [
+      206
+    ],
+    "university": [
+      207
+    ],
+    "structures": [
+      209
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-11T1227Z",
+    "discovered_on": "2026-12-11",
+    "source": "openalex",
+    "facet": "F1",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22digital+workplace%22+OR+%22digital+work%22+OR+%22digitalization+of+work%22+OR+%22workplace+digitalization%22+OR+%22workplace+digitization%22+OR+%22digital+transformation%22+OR+%22digital+employee+experience%22+OR+%22digitaler+Arbeitsplatz%22+OR+%22digitale+Arbeit%22+OR+%22Digitalisierung+der+Arbeit%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-12-04%2Cto_publication_date%3A2026-12-11%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "not_met",
+      "facet": "met",
+      "impact": "unclear",
+      "digital_lever": "met"
+    },
+    "exclusion_signals": [
+      "wrong_population"
+    ],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

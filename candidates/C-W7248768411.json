@@ -1,0 +1,542 @@
+{
+  "id": "C-W7248768411",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7248768411",
+  "title": "Small and Medium-sized Enterprises in Bulgaria: Development and Challenges",
+  "authors": [
+    "Boyko Takov"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-07",
+  "type": "article",
+  "language": "en",
+  "doi": "10.1177/23939575261509814",
+  "url": "https://doi.org/10.1177/23939575261509814",
+  "found_on": "Journal of Entrepreneurship and Innovation in Emerging Economies",
+  "abstract_inverted_index": {
+    "Small": [
+      0
+    ],
+    "and": [
+      1,
+      23,
+      34,
+      43,
+      65,
+      86,
+      98,
+      140,
+      154,
+      161,
+      174,
+      194,
+      208,
+      214
+    ],
+    "medium-sized": [
+      2
+    ],
+    "enterprises": [
+      3,
+      22,
+      153
+    ],
+    "(SMEs)": [
+      4
+    ],
+    "are": [
+      5
+    ],
+    "a": [
+      6,
+      48,
+      56,
+      118,
+      132
+    ],
+    "highly": [
+      7
+    ],
+    "important": [
+      8
+    ],
+    "part": [
+      9
+    ],
+    "of": [
+      10,
+      20,
+      26,
+      68,
+      83,
+      94,
+      106,
+      109,
+      121,
+      135,
+      149,
+      152,
+      163
+    ],
+    "Bulgaria’s": [
+      11
+    ],
+    "emergent": [
+      12,
+      79
+    ],
+    "economic": [
+      13,
+      41,
+      66
+    ],
+    "structure,": [
+      14
+    ],
+    "accounting": [
+      15
+    ],
+    "in": [
+      16,
+      29,
+      100,
+      124,
+      128,
+      138,
+      141
+    ],
+    "2023": [
+      17
+    ],
+    "for": [
+      18,
+      61,
+      73,
+      199
+    ],
+    "98.80%": [
+      19
+    ],
+    "all": [
+      21,
+      27
+    ],
+    "employing": [
+      24
+    ],
+    "74.02%": [
+      25
+    ],
+    "workers": [
+      28
+    ],
+    "the": [
+      30,
+      38,
+      63,
+      75,
+      104,
+      107,
+      110,
+      122,
+      142,
+      147,
+      150,
+      180,
+      185,
+      190,
+      195
+    ],
+    "economy.": [
+      31,
+      77,
+      113
+    ],
+    "Their": [
+      32
+    ],
+    "condition": [
+      33
+    ],
+    "development": [
+      35,
+      54,
+      87,
+      137
+    ],
+    "largely": [
+      36
+    ],
+    "determine": [
+      37
+    ],
+    "country’s": [
+      39
+    ],
+    "overall": [
+      40
+    ],
+    "performance": [
+      42,
+      165
+    ],
+    "growth": [
+      44
+    ],
+    "dynamics.": [
+      45
+    ],
+    "There": [
+      46
+    ],
+    "is": [
+      47,
+      55
+    ],
+    "growing": [
+      49
+    ],
+    "recognition": [
+      50
+    ],
+    "that": [
+      51
+    ],
+    "promoting": [
+      52
+    ],
+    "SME": [
+      53,
+      84,
+      164
+    ],
+    "key": [
+      57
+    ],
+    "mechanism": [
+      58
+    ],
+    "not": [
+      59,
+      91
+    ],
+    "only": [
+      60
+    ],
+    "improving": [
+      62
+    ],
+    "competitiveness": [
+      64
+    ],
+    "success": [
+      67
+    ],
+    "individual": [
+      69
+    ],
+    "firms,": [
+      70
+    ],
+    "but": [
+      71
+    ],
+    "also": [
+      72,
+      157
+    ],
+    "strengthening": [
+      74
+    ],
+    "national": [
+      76
+    ],
+    "For": [
+      78
+    ],
+    "economies,": [
+      80
+    ],
+    "novel": [
+      81
+    ],
+    "forms": [
+      82
+    ],
+    "creation": [
+      85
+    ],
+    "acquire": [
+      88
+    ],
+    "significant": [
+      89
+    ],
+    "importance,": [
+      90
+    ],
+    "least": [
+      92
+    ],
+    "because": [
+      93
+    ],
+    "their": [
+      95,
+      136
+    ],
+    "overwhelming": [
+      96
+    ],
+    "emergence": [
+      97
+    ],
+    "presence": [
+      99
+    ],
+    "these": [
+      101
+    ],
+    "economies": [
+      102
+    ],
+    "following": [
+      103
+    ],
+    "rejection": [
+      105
+    ],
+    "limitations": [
+      108
+    ],
+    "old,": [
+      111
+    ],
+    "planned": [
+      112
+    ],
+    "This": [
+      114
+    ],
+    "article": [
+      115
+    ],
+    "begins": [
+      116
+    ],
+    "with": [
+      117,
+      179
+    ],
+    "brief": [
+      119
+    ],
+    "overview": [
+      120
+    ],
+    "environment": [
+      123
+    ],
+    "which": [
+      125
+    ],
+    "SMEs": [
+      126
+    ],
+    "operate": [
+      127
+    ],
+    "Bulgaria,": [
+      129
+    ],
+    "followed": [
+      130
+    ],
+    "by": [
+      131
+    ],
+    "comparative": [
+      133
+    ],
+    "analysis": [
+      134,
+      162
+    ],
+    "Bulgaria": [
+      139
+    ],
+    "European": [
+      143
+    ],
+    "Union-27": [
+      144
+    ],
+    "(EU-27),": [
+      145
+    ],
+    "specifically,": [
+      146
+    ],
+    "dynamics": [
+      148
+    ],
+    "number": [
+      151
+    ],
+    "employment.": [
+      155
+    ],
+    "It": [
+      156
+    ],
+    "presents": [
+      158
+    ],
+    "an": [
+      159
+    ],
+    "assessment": [
+      160
+    ],
+    "based": [
+      166
+    ],
+    "on": [
+      167
+    ],
+    "indicators": [
+      168
+    ],
+    "such": [
+      169,
+      202
+    ],
+    "as": [
+      170,
+      203
+    ],
+    "turnover,": [
+      171
+    ],
+    "value": [
+      172
+    ],
+    "added": [
+      173
+    ],
+    "labour": [
+      175,
+      207
+    ],
+    "productivity,": [
+      176
+    ],
+    "including": [
+      177,
+      189
+    ],
+    "comparisons": [
+      178
+    ],
+    "EU-27.": [
+      181
+    ],
+    "Finally,": [
+      182
+    ],
+    "it": [
+      183
+    ],
+    "examines": [
+      184
+    ],
+    "challenges": [
+      186
+    ],
+    "facing": [
+      187
+    ],
+    "SMEs,": [
+      188
+    ],
+    "difficulties": [
+      191
+    ],
+    "they": [
+      192,
+      197
+    ],
+    "pose": [
+      193
+    ],
+    "opportunities": [
+      196
+    ],
+    "offer": [
+      198
+    ],
+    "accelerated": [
+      200
+    ],
+    "development,": [
+      201
+    ],
+    "access": [
+      204
+    ],
+    "to": [
+      205
+    ],
+    "skilled": [
+      206
+    ],
+    "finance,": [
+      209
+    ],
+    "technological": [
+      210
+    ],
+    "innovation,": [
+      211
+    ],
+    "digital": [
+      212
+    ],
+    "transformation": [
+      213
+    ],
+    "business": [
+      215
+    ],
+    "internationalisation.": [
+      216
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-11T1227Z",
+    "discovered_on": "2026-12-11",
+    "source": "openalex",
+    "facet": "F1",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22digital+workplace%22+OR+%22digital+work%22+OR+%22digitalization+of+work%22+OR+%22workplace+digitalization%22+OR+%22workplace+digitization%22+OR+%22digital+transformation%22+OR+%22digital+employee+experience%22+OR+%22digitaler+Arbeitsplatz%22+OR+%22digitale+Arbeit%22+OR+%22Digitalisierung+der+Arbeit%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-12-04%2Cto_publication_date%3A2026-12-11%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "not_met",
+      "facet": "not_met",
+      "impact": "not_met",
+      "digital_lever": "not_met"
+    },
+    "exclusion_signals": [],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

@@ -1,0 +1,500 @@
+{
+  "id": "C-W7249384158",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7249384158",
+  "title": "The Role of AI-driven HR Practices in Enhancing Service Excellence: Evidence From the UAE",
+  "authors": [
+    "Saeed Yousif Alzaabi"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-09",
+  "type": "article",
+  "language": "en",
+  "doi": "10.18502/ijse.v3i3.20960",
+  "url": "https://doi.org/10.18502/ijse.v3i3.20960",
+  "found_on": null,
+  "abstract_inverted_index": {
+    "This": [
+      0
+    ],
+    "study": [
+      1,
+      56
+    ],
+    "aims": [
+      2
+    ],
+    "to": [
+      3,
+      111,
+      164,
+      173,
+      178
+    ],
+    "examine": [
+      4,
+      148
+    ],
+    "conceptually": [
+      5,
+      117
+    ],
+    "how": [
+      6,
+      44,
+      172
+    ],
+    "artificial": [
+      7
+    ],
+    "intelligence": [
+      8
+    ],
+    "(AI)-based": [
+      9
+    ],
+    "human": [
+      10,
+      79
+    ],
+    "resource": [
+      11,
+      80
+    ],
+    "(HR)": [
+      12
+    ],
+    "practices": [
+      13,
+      115,
+      177
+    ],
+    "could": [
+      14
+    ],
+    "help": [
+      15
+    ],
+    "improve": [
+      16
+    ],
+    "service": [
+      17,
+      30,
+      50,
+      84,
+      112,
+      131,
+      158,
+      180
+    ],
+    "excellence": [
+      18,
+      31,
+      132
+    ],
+    "in": [
+      19,
+      23,
+      37,
+      128
+    ],
+    "service-based": [
+      20
+    ],
+    "organizations,": [
+      21
+    ],
+    "particularly": [
+      22
+    ],
+    "the": [
+      24,
+      38,
+      70,
+      138,
+      184,
+      190
+    ],
+    "United": [
+      25
+    ],
+    "Arab": [
+      26
+    ],
+    "Emirates": [
+      27
+    ],
+    "(UAE).": [
+      28
+    ],
+    "Since": [
+      29
+    ],
+    "is": [
+      32,
+      52,
+      141
+    ],
+    "now": [
+      33
+    ],
+    "a": [
+      34,
+      58,
+      64,
+      135
+    ],
+    "strategic": [
+      35
+    ],
+    "priority": [
+      36
+    ],
+    "digital": [
+      39
+    ],
+    "transformation": [
+      40
+    ],
+    "of": [
+      41,
+      69,
+      189
+    ],
+    "economies,": [
+      42
+    ],
+    "understanding": [
+      43
+    ],
+    "AI": [
+      45
+    ],
+    "can": [
+      46
+    ],
+    "inform": [
+      47
+    ],
+    "HR": [
+      48,
+      90,
+      106,
+      165,
+      176
+    ],
+    "and": [
+      49,
+      60,
+      67,
+      74,
+      83,
+      96,
+      100,
+      105,
+      125,
+      153,
+      169
+    ],
+    "performance": [
+      51,
+      103,
+      127
+    ],
+    "increasingly": [
+      53
+    ],
+    "important.": [
+      54
+    ],
+    "The": [
+      55,
+      86,
+      160
+    ],
+    "adopts": [
+      57
+    ],
+    "conceptual": [
+      59,
+      136
+    ],
+    "analytical": [
+      61
+    ],
+    "approach,": [
+      62
+    ],
+    "incorporating": [
+      63
+    ],
+    "systematic": [
+      65
+    ],
+    "review": [
+      66
+    ],
+    "synthesis": [
+      68
+    ],
+    "existing": [
+      71
+    ],
+    "academic,": [
+      72
+    ],
+    "policy,": [
+      73
+    ],
+    "industry": [
+      75
+    ],
+    "literature": [
+      76
+    ],
+    "on": [
+      77,
+      171
+    ],
+    "AI,": [
+      78
+    ],
+    "management": [
+      81
+    ],
+    "(HRM),": [
+      82
+    ],
+    "excellence.": [
+      85,
+      113
+    ],
+    "paper": [
+      87
+    ],
+    "identifies": [
+      88
+    ],
+    "AI-focused": [
+      89
+    ],
+    "practices,": [
+      91
+    ],
+    "such": [
+      92
+    ],
+    "as": [
+      93,
+      108
+    ],
+    "AI-enabled": [
+      94
+    ],
+    "recruitment": [
+      95
+    ],
+    "selection,": [
+      97
+    ],
+    "AI-assisted": [
+      98
+    ],
+    "training": [
+      99
+    ],
+    "development,": [
+      101
+    ],
+    "AI-driven": [
+      102
+    ],
+    "management,": [
+      104
+    ],
+    "analytics,": [
+      107
+    ],
+    "potential": [
+      109
+    ],
+    "contributors": [
+      110
+    ],
+    "These": [
+      114
+    ],
+    "are": [
+      116
+    ],
+    "associated": [
+      118
+    ],
+    "with": [
+      119,
+      130
+    ],
+    "improved": [
+      120
+    ],
+    "workforce": [
+      121
+    ],
+    "quality,": [
+      122
+    ],
+    "employee": [
+      123,
+      126
+    ],
+    "engagement,": [
+      124
+    ],
+    "alignment": [
+      129
+    ],
+    "goals.": [
+      133
+    ],
+    "Being": [
+      134
+    ],
+    "study,": [
+      137
+    ],
+    "proposed": [
+      139
+    ],
+    "framework": [
+      140
+    ],
+    "not": [
+      142
+    ],
+    "tested": [
+      143
+    ],
+    "empirically.": [
+      144
+    ],
+    "Future": [
+      145
+    ],
+    "research": [
+      146,
+      161
+    ],
+    "should": [
+      147
+    ],
+    "these": [
+      149
+    ],
+    "relationships": [
+      150
+    ],
+    "using": [
+      151
+    ],
+    "quantitative": [
+      152
+    ],
+    "qualitative": [
+      154
+    ],
+    "methods": [
+      155
+    ],
+    "across": [
+      156
+    ],
+    "various": [
+      157
+    ],
+    "sectors.": [
+      159
+    ],
+    "offers": [
+      162
+    ],
+    "guidance": [
+      163
+    ],
+    "managers,": [
+      166
+    ],
+    "organizational": [
+      167
+    ],
+    "leaders,": [
+      168
+    ],
+    "policymakers": [
+      170
+    ],
+    "leverage": [
+      174
+    ],
+    "AI-based": [
+      175
+    ],
+    "enhance": [
+      179
+    ],
+    "excellence,": [
+      181
+    ],
+    "especially": [
+      182
+    ],
+    "within": [
+      183
+    ],
+    "digitally": [
+      185
+    ],
+    "orientated,": [
+      186
+    ],
+    "service-focused": [
+      187
+    ],
+    "environment": [
+      188
+    ],
+    "UAE.": [
+      191
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-11T1227Z",
+    "discovered_on": "2026-12-11",
+    "source": "openalex",
+    "facet": "F1",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22digital+workplace%22+OR+%22digital+work%22+OR+%22digitalization+of+work%22+OR+%22workplace+digitalization%22+OR+%22workplace+digitization%22+OR+%22digital+transformation%22+OR+%22digital+employee+experience%22+OR+%22digitaler+Arbeitsplatz%22+OR+%22digitale+Arbeit%22+OR+%22Digitalisierung+der+Arbeit%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-12-04%2Cto_publication_date%3A2026-12-11%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "met",
+      "facet": "met",
+      "impact": "unclear",
+      "digital_lever": "unclear"
+    },
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Recommend rejection",
+    "reason": "The study is a conceptual review. It proposes that AI-based HR practices (recruitment, training, performance management and HR analytics) improve service excellence, workforce quality and employee engagement in UAE service organisations. The digital_lever criterion tips it. The cause under study is a set of HR programmes and management practices, not a characteristic of the digital work environment that digital design can shape, and the scope excludes that kind of lever. Part of it also falls under the exclusion of people analytics. The outcomes are mostly organisational service results rather than employees' psychological experience of digital work, so screening's 'unclear' on impact and digital_lever resolves against inclusion. The framework is also untested, and the abstract does not say whether the population is white-collar or knowledge workers."
+  },
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

@@ -851,9 +851,9 @@
     "reason": "This qualitative documentary study synthesises peer-reviewed studies, reviews and ILO/OECD reports. It looks at how AI and algorithmic management at work relate to employees' job insecurity, sense of competence, autonomy and professional identity. That fits the AI-in-knowledge-work facet (F2), the work context, the psychological impact criterion and the digital lever, since AI tools are the cause under study. Three points stay open. The abstract does not limit the population to white-collar or knowledge work. Part of the algorithmic management theme touches monitoring, which the scope excludes for now. The closing emphasis on organisational support, communication and reskilling is a mixed case, which the scope includes for now. Reviews are an accepted publication type, so the review design is not a concern. The reviewer should confirm the population and the weight of the monitoring theme."
   },
   "decision": {
-    "status": "",
-    "decided_by": "",
-    "decided_on": "",
-    "note": ""
+    "status": "Approved",
+    "decided_by": "mrryf",
+    "decided_on": "2026-12-11",
+    "note": "Approved in the checklist of pull request #17."
   }
 }

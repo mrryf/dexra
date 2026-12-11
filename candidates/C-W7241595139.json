@@ -415,9 +415,9 @@
     "reason": "The study surveys 145 white-collar employees who use technology heavily. It tests whether technostress creators (techno-workload, techno-uncertainty, techno-complexity) lower their task performance, so work context, facet, impact and digital lever are all met. The cause is technology-related strain in the digital work environment, which fits the technostress creators and facets F3 and F4. The effect is performance-related, and no exclusion or exclusion signal applies. The effect found is weak, and the abstract does not say which technologies or tools cause the strain. Neither point changes the fit with the scope."
   },
   "decision": {
-    "status": "",
-    "decided_by": "",
-    "decided_on": "",
-    "note": ""
+    "status": "Approved",
+    "decided_by": "mrryf",
+    "decided_on": "2026-12-11",
+    "note": "Approved in the checklist of pull request #17."
   }
 }

@@ -611,9 +611,9 @@
     "reason": "The study surveys 188 healthcare workers and relates technostress dimensions, such as techno-complexity and techno-uncertainty, to intrinsic and extrinsic job satisfaction. Three criteria are met: it addresses the system and usability facet (F3), it examines a satisfaction effect, and its cause is a design-related feature of digital work. The criterion that tips the recommendation is work context, which screening left unclear. These are employees examined in their work, not patients or students, but the scope limits the population to white-collar and knowledge work. The abstract names no specific roles beyond 'professions', so it is unclear whether clinical staff fall inside that limit. The reviewer should decide whether this population is acceptable. The abstract's closing call for interventions is not what the study examines, so it does not count against inclusion."
   },
   "decision": {
-    "status": "",
-    "decided_by": "",
-    "decided_on": "",
-    "note": ""
+    "status": "Rejected",
+    "decided_by": "mrryf",
+    "decided_on": "2026-12-11",
+    "note": "Not approved in the checklist of pull request #17."
   }
 }

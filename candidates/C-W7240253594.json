@@ -609,9 +609,9 @@
     "reason": "The study surveys 455 employees, supervisors and managers in Tanzanian local government authorities. It tests whether system quality, information quality and infrastructure readiness are linked to employee performance and organisational effectiveness, and whether use of an e-appraisal system changes those links. The facet (system quality and reliability, F3), the effect (performance) and the digital lever (software, information and infrastructure) all fit the scope. Work context is the open point, where screening also said unclear. The sample is public-administration staff, including 'operational employees', and the abstract does not show that they are white-collar or knowledge workers, which the scope requires. The study is also about performance and system use, not psychological strain, which is at the edge of the core. A reviewer should check the population, and nothing else suggests rejection."
   },
   "decision": {
-    "status": "",
-    "decided_by": "",
-    "decided_on": "",
-    "note": ""
+    "status": "Rejected",
+    "decided_by": "mrryf",
+    "decided_on": "2026-12-11",
+    "note": "Not approved in the checklist of pull request #17."
   }
 }

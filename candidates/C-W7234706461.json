@@ -519,9 +519,9 @@
     "reason": "This is a narrative review, which the scope allows, of how generative AI changes IT work: task redistribution, productivity, displacement risk and skill needs in software development, testing, IT support and related roles. Work context (IT employees, a knowledge-work population), facet F2 (AI tools that change the work) and digital lever (AI tooling) are met. The criterion that tips it to Consider is impact. The abstract treats productivity, which is a performance-related effect, but its main concern is labour-market outcomes such as job loss, hiring and skills, with no psychological outcome. That sits at the edge of a core defined as psychological effects on employees. It is also entirely secondary-source and gives recommendations for students and educational institutions, so the reviewer should decide whether this labour-market framing is close enough to the scope."
   },
   "decision": {
-    "status": "",
-    "decided_by": "",
-    "decided_on": "",
-    "note": ""
+    "status": "Approved",
+    "decided_by": "mrryf",
+    "decided_on": "2026-12-11",
+    "note": "Approved in the checklist of pull request #17."
   }
 }

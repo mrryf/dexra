@@ -741,9 +741,9 @@
     "reason": "This is an illustrated magazine of opinion essays and visual storytelling about technology, AI and hiring. It is not an empirical study, review or theory contribution. The impact criterion tips the recommendation. It names no psychological, performance-related or usage-related effect on employees, and it does not study employees in their work. The topics are broad commentary, such as the timing of AI adoption, accessibility adjustments in hiring and enterprise software costs. Screening left the work context, impact and digital lever criteria as unclear, and the abstract does not resolve them. Only the facet is plausibly met, through AI and enterprise software as themes. The publication also documents the author's own AI-assisted creative process, which has nothing to do with the scope."
   },
   "decision": {
-    "status": "",
-    "decided_by": "",
-    "decided_on": "",
-    "note": ""
+    "status": "Rejected",
+    "decided_by": "mrryf",
+    "decided_on": "2026-12-11",
+    "note": "Not approved in the checklist of pull request #17."
   }
 }

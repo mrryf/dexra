@@ -465,9 +465,9 @@
     "reason": "This systematic literature review looks at how training for an electronic records management system is designed and evaluated for Malaysian public-sector staff. The work context and facet are met, since it covers employees using a work system and the F5 topic of training and competence. Training is also a plausible enablement lever. The `impact` criterion tips it to open. The outcomes are training effectiveness, user competency, readiness and compliance or audit readiness. It reports no psychological effect, and the performance-related or usage-related link is only indirect. The reviewer should check whether these outcomes count as an effect under the scope. They should also check whether records-management staff fit the white-collar population and whether the training design counts as a digital lever rather than an HR programme."
   },
   "decision": {
-    "status": "",
-    "decided_by": "",
-    "decided_on": "",
-    "note": ""
+    "status": "Rejected",
+    "decided_by": "mrryf",
+    "decided_on": "2026-12-11",
+    "note": "Not approved in the checklist of pull request #17."
   }
 }

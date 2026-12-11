@@ -475,9 +475,9 @@
     "reason": "The study surveys 60 active ERP users at one company branch. It tests how system complexity, compatibility, facilitating conditions, perceived usefulness, ease of use and knowledge sharing relate to self-reported user performance. Facet F3 (enterprise software), a performance and usage impact, and a software and knowledge-sharing lever all fit the scope. The work_context criterion is what keeps this from a firm recommendation. Screening left it unclear, and the abstract confirms that the respondents are employees using ERP in their jobs. It never says whether they are white-collar or knowledge workers, which the scope requires. The outcome is performance rather than psychological strain, which the scope allows, and the evidence is a small single-site, self-reported sample. The reviewer should confirm the population."
   },
   "decision": {
-    "status": "",
-    "decided_by": "",
-    "decided_on": "",
-    "note": ""
+    "status": "Rejected",
+    "decided_by": "mrryf",
+    "decided_on": "2026-12-11",
+    "note": "Not approved in the checklist of pull request #17."
   }
 }

@@ -518,9 +518,9 @@
     "reason": "The study surveys 397 employees of village credit institutions in Bali who use a newly introduced accounting information system. It tests whether perceived ease of use and perceived usefulness go with perceived success of using the system. This fits the work-context criterion, the F3 and F5 facets (software usability and acceptance), and the usage-related impact type. The digital-lever criterion also holds, because the cause is a feature of the software itself. Two points stay open. The abstract does not say that these staff are white-collar or knowledge workers, which the scope requires. The outcome is perceived system success, a technology-acceptance measure, and the abstract names no psychological effect on employees. The reviewer should confirm that this usage-type outcome and this accounting-staff population are close enough to the core."
   },
   "decision": {
-    "status": "",
-    "decided_by": "",
-    "decided_on": "",
-    "note": ""
+    "status": "Rejected",
+    "decided_by": "mrryf",
+    "decided_on": "2026-12-11",
+    "note": "Not approved in the checklist of pull request #17."
   }
 }

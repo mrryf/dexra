@@ -535,9 +535,9 @@
     "reason": "The study surveys 171 employees of a state-owned bank in Indonesia. It tests whether awareness of smart technology, AI, robotics and algorithms (STARA) relates to job insecurity, job satisfaction and organisational commitment. Work context, facet (AI awareness, F2) and impact (psychological and job outcomes) are met, and banking staff fit the white-collar population. The open point is digital_lever, which screening left unclear. The cause is employees' awareness of AI and automation arriving in their work, which is a digital characteristic. It is not clear that digital design can shape it, and the retraining moderator is organisational. The scope's mixed-case rule (digital cause, organisational remedy) favours inclusion. The reviewer should decide whether perceived AI and automation exposure counts as a digitally shapeable cause. The abstract also contradicts itself on the commitment finding, and the discovery record lists facet F3, which does not match the content."
   },
   "decision": {
-    "status": "",
-    "decided_by": "",
-    "decided_on": "",
-    "note": ""
+    "status": "Rejected",
+    "decided_by": "mrryf",
+    "decided_on": "2026-12-11",
+    "note": "Not approved in the checklist of pull request #17."
   }
 }

@@ -374,9 +374,9 @@
     "reason": "This book chapter looks at what holds back AI adoption among employees (fear of job loss, ethical worries, opaque AI, resistance to change). It also looks at the organisational conditions for an AI-ready workplace: culture, transformational leadership, empowerment and continuous learning. Work context and facet (organisational AI transformation) are met. The impact criterion is probably met as adoption (usage), though the abstract names no psychological or performance outcome. The digital-lever criterion tips the recommendation. The cause is the introduction of AI, which is digital, but the conditions it discusses lie mostly in leadership and culture, which the scope excludes as levers. The mixed-case rule (digital cause, organisational remedy, included for now) puts it at the edge of the scope. Also open: the abstract is conceptual, with no stated method, and it gives no clear white-collar or knowledge-work population. The reviewer should weigh these points."
   },
   "decision": {
-    "status": "",
-    "decided_by": "",
-    "decided_on": "",
-    "note": ""
+    "status": "Rejected",
+    "decided_by": "mrryf",
+    "decided_on": "2026-12-11",
+    "note": "Not approved in the checklist of pull request #19."
   }
 }

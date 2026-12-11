@@ -508,9 +508,9 @@
     "reason": "The study surveys 400 employees of Indonesian firms that use digital applications. It tests how digital transformation factors (digital leadership, technology adoption, an innovation culture, training, and knowledge sharing) affect job performance, with digital competence as a mediator. Work context, facet (F1/F5) and impact (performance) fit the scope. The digital-lever criterion is only partly met. Technology adoption, training and knowledge sharing are digitally shapeable, but digital leadership and innovation culture are leadership or organisational levers, which the scope excludes unless the cause is digital (mixed cases are included for now). Open points for the reviewer are the manufacturing-dominated sample, which may not match the white-collar and knowledge-work population limit, and the lack of any psychological outcome beyond performance."
   },
   "decision": {
-    "status": "",
-    "decided_by": "",
-    "decided_on": "",
-    "note": ""
+    "status": "Rejected",
+    "decided_by": "mrryf",
+    "decided_on": "2026-12-11",
+    "note": "Not approved in the checklist of pull request #19."
   }
 }

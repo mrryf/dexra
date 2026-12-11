@@ -624,9 +624,9 @@
     "reason": "This is a conceptual, literature-based framework with a documentary case of one Cambodian bank. It asks how AI adoption might affect organisation-level operational, financial, customer and sustainability outcomes. The work_context criterion, which screening left unclear, tips it. Employees are not the object of study. Employee digital competency appears only as one possible influence on whether AI changes turn out useful. The abstract reports no employee-level psychological, performance or usage effect. It also says an AI effect cannot be established, because the bank publishes no consistent AI adoption measure. The bank's digital transaction figures describe customer channels, not the digital workplace. The facet and digital_lever criteria are therefore only loosely met, and the study lies outside the core of the digital workplace and its psychological effects on employees."
   },
   "decision": {
-    "status": "",
-    "decided_by": "",
-    "decided_on": "",
-    "note": ""
+    "status": "Rejected",
+    "decided_by": "mrryf",
+    "decided_on": "2026-12-11",
+    "note": "Not approved in the checklist of pull request #19."
   }
 }

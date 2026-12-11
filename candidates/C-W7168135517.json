@@ -574,9 +574,9 @@
     "reason": "This systematic review of ten studies looks at what leads to socially sustainable digital transformation and what follows from it. It reports digital competencies and digital inclusion as key factors, with effects on health, well-being and organisational aspects. Facet F5 (enablement and skills), a psychological or organisational impact, and a digital cause (competence and enablement) all fit. The criterion that tips it to 'consider' is work_context, which screening left unclear. The abstract also mentions social inclusion and the Sustainable Development Goals, so the reviewed studies may not all concern employees, and the abstract does not say whether the population is white-collar or knowledge workers. The Green HRM material is stated to be an interpretive framework and not a review finding, so it should not count as an HR-programme exclusion. A reviewer should check the population and whether the effects are measured on employees."
   },
   "decision": {
-    "status": "",
-    "decided_by": "",
-    "decided_on": "",
-    "note": ""
+    "status": "Rejected",
+    "decided_by": "mrryf",
+    "decided_on": "2026-12-11",
+    "note": "Not approved in the checklist of pull request #19."
   }
 }

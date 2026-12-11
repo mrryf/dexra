@@ -665,9 +665,9 @@
     "reason": "The study is a systematic review of 42 papers on why public-service employees in Tanzania resist digital information systems, set in remote administrative work. It concludes that the main drivers are institutional: unclear remote-work policy, weak change management, and unclear performance evaluation and monitoring rules. The digital_lever criterion tips the recommendation. Screening marked it met, but the decisive causes lie in policy and organisation, not in digital design. Usability, connectivity and interoperability problems are named only as minor contributors. The framing around remote work and its governance and monitoring also touches the exclusion of remote and hybrid work as a form of work and of digital monitoring. Capacity development is the one lever that fits the scope, but it is a secondary finding. The reviewer may still weigh the adoption and resistance impact, which does fit the scope, and the mixed-case rule on organisational remedies."
   },
   "decision": {
-    "status": "",
-    "decided_by": "",
-    "decided_on": "",
-    "note": ""
+    "status": "Rejected",
+    "decided_by": "mrryf",
+    "decided_on": "2026-12-11",
+    "note": "Not approved in the checklist of pull request #19."
   }
 }

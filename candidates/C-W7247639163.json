@@ -608,9 +608,9 @@
     "reason": "The study tests whether organisational culture changes the link between HR capacity building and employee productivity in two Nigerian FMCG manufacturing firms. Workplace digitalization is only one of four capacity-building dimensions, alongside training, coaching and empowerment. The cause under study is therefore mostly HR programmes and culture, which the scope excludes, so digital_lever fails, and screening had left it unclear. The work_context criterion, also unclear at screening, is not met either. The data are simulated, so no real employees were studied, and the manufacturing setting does not clearly fit the white-collar and knowledge-work population. Productivity is a valid impact type, but it cannot make up for these gaps."
   },
   "decision": {
-    "status": "",
-    "decided_by": "",
-    "decided_on": "",
-    "note": ""
+    "status": "Rejected",
+    "decided_by": "mrryf",
+    "decided_on": "2026-12-11",
+    "note": "Not approved in the checklist of pull request #19."
   }
 }

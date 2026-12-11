@@ -775,9 +775,9 @@
     "reason": "This book chapter reviews how small and medium-sized enterprises use e-learning and learning management systems to build digital skills among their employees during digital transformation. It covers adoption models (TAM and UTAUT), training formats, and evaluation by Kirkpatrick's model and ROI. Work context, facet (F5, training and enablement) and digital lever (enablement tools) look met, and it is workplace training rather than student online learning. The open point is the impact criterion, which screening left unclear. The abstract covers e-learning adoption and training evaluation, which could count as usage or performance effects, but it names no psychological effect and gives no clear outcome for employees. A second edge issue is that the population is SME staff at all levels, not clearly white-collar or knowledge workers. The reviewer should decide whether adoption and ROI evaluation are enough for the impact criterion."
   },
   "decision": {
-    "status": "",
-    "decided_by": "",
-    "decided_on": "",
-    "note": ""
+    "status": "Rejected",
+    "decided_by": "mrryf",
+    "decided_on": "2026-12-11",
+    "note": "Not approved in the checklist of pull request #19."
   }
 }

@@ -501,9 +501,9 @@
     "reason": "The study interviews eight remote call center workers about how they manage emotions and find meaning under algorithmic monitoring, AI tools and performance metrics. The facet and impact criteria are met, since it examines digitally mediated work and a psychological effect. The digital_lever criterion tips it to Consider and stays open. The abstract frames the cause as remote work with monitoring, and the scope excludes both for now. It names AI tools but does not isolate them as the cause. The work_context criterion is also open. Call center service work may not count as white-collar or knowledge work, and the abstract does not say. The reviewer should decide whether this edge-of-scope population and lever are acceptable."
   },
   "decision": {
-    "status": "",
-    "decided_by": "",
-    "decided_on": "",
-    "note": ""
+    "status": "Rejected",
+    "decided_by": "mrryf",
+    "decided_on": "2026-12-11",
+    "note": "Not approved in the checklist of pull request #19."
   }
 }

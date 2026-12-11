@@ -836,9 +836,9 @@
     "reason": "The study surveys 406 hotel employees in Greece. It asks whether they see personal benefit in digital transformation (AI-enabled systems, digital service technologies, new digital work processes), and how that relates to cooperation, citizenship behavior, silence and work resistance. It also tests moderation by self-efficacy, group conflict and perceived organizational support. Facet F1 is met. Three points are open, as screening also left them unclear. First, the impact criterion is borderline, because the outcomes are change-related behaviors that are only loosely performance-related, not stress, well-being or technology use. Second, the digital lever is a general transformation, judged through employees' appraisal and not through a specific design feature, although the mixed-case rule on organisational remedies would allow it for now. Third, hotel staff may fall outside the white-collar and knowledge-work population, and the abstract does not describe their roles. The reviewer should decide mainly on the population and impact questions."
   },
   "decision": {
-    "status": "",
-    "decided_by": "",
-    "decided_on": "",
-    "note": ""
+    "status": "Rejected",
+    "decided_by": "mrryf",
+    "decided_on": "2026-12-11",
+    "note": "Not approved in the checklist of pull request #19."
   }
 }

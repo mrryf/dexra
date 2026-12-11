@@ -606,9 +606,9 @@
     "reason": "This narrative review looks at how organisational motivation factors affect employee performance in India's power sector. It covers seven factors and ends with a Job Demands–Resources framework. The digital_lever criterion fails. Most of the factors it studies (pay, training, leadership support, career growth, HR practices, well-being) are leadership or HR levers, which the scope excludes. The digital work environment and AI-driven HR practices are only two of the seven factors, and the abstract calls the evidence on them largely conceptual. The work_context criterion is also open. The abstract does not say whether the employees are white-collar or knowledge workers, and the scope is limited to that group. The facet criterion is only weakly met, because digital work is a side topic and not the object of study. The study is therefore outside the scope even though it passed screening."
   },
   "decision": {
-    "status": "",
-    "decided_by": "",
-    "decided_on": "",
-    "note": ""
+    "status": "Rejected",
+    "decided_by": "mrryf",
+    "decided_on": "2026-12-11",
+    "note": "Not approved in the checklist of pull request #19."
   }
 }

@@ -651,9 +651,9 @@
     "reason": "The study surveys 400 employees of an Indonesian state-owned insurer who work in IT governance and strategy. It tests whether agile and traditional IT governance affect firm-level performance, with digital transformation capabilities as a mediator. The digital_lever criterion tips it out, and screening had left that criterion unclear. The cause is a governance and management mechanism, which falls under the exclusion for levers outside digital design. The outcome is organisational performance at company level, not an effect on employees, so the core (psychological effects on employees) is not touched. The employees act as informants on the organisation, not as the subject of study. The abstract has no employee-level psychological, performance or usage outcome, and its population is managerial, not white-collar or knowledge workers in general. A reviewer who reads the digital transformation dimensions as the digital work environment could still see a case for F1."
   },
   "decision": {
-    "status": "",
-    "decided_by": "",
-    "decided_on": "",
-    "note": ""
+    "status": "Rejected",
+    "decided_by": "mrryf",
+    "decided_on": "2026-12-11",
+    "note": "Not approved in the checklist of pull request #19."
   }
 }

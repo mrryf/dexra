@@ -639,9 +639,9 @@
     "reason": "The study interviews 22 remote call center employees in Turkey. It asks how digital communication channels and felt psychological distance lead staff to withhold voice, and it describes how that silence spreads into a team norm. Work context, the communication facet (F4) and a digital cause (written, recorded and monitored channels that feel risky) look met. The open point is the impact criterion, which screening left unclear. Organizational silence and voice norms are behavioral and psychological outcomes, but they do not clearly match a stress, well-being, performance or usage effect. A second edge is the exclusion of remote work as a form of work and of digital monitoring. Both appear here, though the object of study is digital communication and not remote work or monitoring as such. The call center population is also a borderline fit with the white-collar and knowledge work focus. The reviewer should decide on the impact criterion and on how far these exclusions reach."
   },
   "decision": {
-    "status": "",
-    "decided_by": "",
-    "decided_on": "",
-    "note": ""
+    "status": "Rejected",
+    "decided_by": "mrryf",
+    "decided_on": "2026-12-11",
+    "note": "Not approved in the checklist of pull request #19."
   }
 }

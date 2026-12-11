@@ -656,9 +656,9 @@
     "reason": "This is a conceptual contribution, not an empirical study. It builds a framework and a profile-based assessment approach for employees' digital well-being in HR management, separating organisational conditions, digital demands and resources, employee experience and consequences. The facet (the digital work environment as a whole) and the digital cause (digital demands and resources) are met, and theory contributions are in scope. The impact criterion is open. Well-being is the central concept, but the abstract tests no effects, and it says the proposal is not a validated instrument. The work context is also open. The abstract names employees but not a white-collar or knowledge-work population. The practical focus on organisational action is a mixed case, which the scope includes for now. A reviewer should confirm the population and whether a framework with no tested effect counts as examining an impact."
   },
   "decision": {
-    "status": "",
-    "decided_by": "",
-    "decided_on": "",
-    "note": ""
+    "status": "Rejected",
+    "decided_by": "mrryf",
+    "decided_on": "2026-12-11",
+    "note": "Not approved in the checklist of pull request #19."
   }
 }

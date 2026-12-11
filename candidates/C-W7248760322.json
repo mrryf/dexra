@@ -840,9 +840,9 @@
     "reason": "This survey of 151 private-bank staff in Erbil, Iraq, tests whether more AI adoption goes with better strategic decision-making. Adoption is measured by scope of use, integration depth, infrastructure, managerial support and staff willingness. Work context (bank personnel), facet (AI adoption, F2) and digital lever (AI tools and their integration) look met. The open point is the impact criterion, which screening left unclear. The outcome is organisational decision quality (accuracy, speed, adaptability) as the respondents rate it. It is not a psychological effect on employees, and it is only loosely a performance or usage effect. Employee attitude and willingness appear only as predictors of adoption, not as the effect studied. The reviewer should decide whether decision quality counts as a performance-related effect. The study could also be read as organisation-level strategy research that lies outside the core of psychological effects on employees."
   },
   "decision": {
-    "status": "",
-    "decided_by": "",
-    "decided_on": "",
-    "note": ""
+    "status": "Rejected",
+    "decided_by": "mrryf",
+    "decided_on": "2026-12-11",
+    "note": "Not approved in the checklist of pull request #19."
   }
 }

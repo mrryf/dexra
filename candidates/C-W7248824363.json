@@ -638,9 +638,9 @@
     "reason": "This is a secondary-data review of ways to raise the performance of frontline staff in Indian cooperative banks. It proposes a five-part framework: competency development, digital transformation, motivation, performance management and customer-oriented service. The digital_lever criterion tips the recommendation. Most of the levers are HR and organisational (development programmes, motivation, appraisal, leadership support), which the scope excludes. Digital transformation is only one dimension among five, and the abstract does not examine a digital characteristic of work as a cause of any effect. It also reports no psychological effects, and the abstract does not show that the population is white-collar or knowledge work, though bank staff may count as such. A reviewer could still read the digital competency and technology-enabled operations parts as enough, but the abstract does not support that."
   },
   "decision": {
-    "status": "",
-    "decided_by": "",
-    "decided_on": "",
-    "note": ""
+    "status": "Rejected",
+    "decided_by": "mrryf",
+    "decided_on": "2026-12-11",
+    "note": "Not approved in the checklist of pull request #19."
   }
 }

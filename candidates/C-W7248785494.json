@@ -406,9 +406,9 @@
     "reason": "The study is a qualitative case study of one Ghanaian logistics firm. It interviews the CEO and managers about how far digital transformation has progressed, what helps or hinders it, and how it affects company performance. The work_context criterion tips the recommendation, because it is not met. The data come from management about the organisation, and employees' work experience is not examined. The impact is firm-level efficiency, cost and competitiveness, with no employee-level psychological, performance or usage effect. The digital_lever criterion is also doubtful. The success factors and barriers it names (leadership support, strategy, resistance to change, culture, regulation) sit mostly in leadership and organisational development, which the scope excludes. The facet is met only in the broad sense of 'digital transformation'. A reviewer who reads firm-level performance as enough for the impact criterion could treat this as borderline, but it lies outside the core of the digital workplace and its psychological effects on employees."
   },
   "decision": {
-    "status": "",
-    "decided_by": "",
-    "decided_on": "",
-    "note": ""
+    "status": "Rejected",
+    "decided_by": "mrryf",
+    "decided_on": "2026-12-11",
+    "note": "Not approved in the checklist of pull request #19."
   }
 }

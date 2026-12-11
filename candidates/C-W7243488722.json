@@ -488,9 +488,9 @@
     "reason": "The study surveys 320 Vietnamese employees. It tests how using internal social media at work relates to work engagement, and it looks at four mediating perceptions: transparency, organizational identification, job competence and knowledge-sharing climate. All four criteria are met. It is a work context, it falls under the collaboration-tool and knowledge-sharing facets (F4/F5), and the effect is a positive one (engagement). The cause is an enterprise software tool and information channel, which can be shaped digitally. No exclusion signal applies. The abstract does not name the occupations or sectors, so the white-collar population is inferred from the digital-workplace setting and not stated. The reviewer may want to check that point."
   },
   "decision": {
-    "status": "",
-    "decided_by": "",
-    "decided_on": "",
-    "note": ""
+    "status": "Approved",
+    "decided_by": "mrryf",
+    "decided_on": "2026-12-11",
+    "note": "Approved in the checklist of pull request #19."
   }
 }

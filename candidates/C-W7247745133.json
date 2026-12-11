@@ -527,9 +527,9 @@
     "reason": "The study surveys travel-agency employees in Indonesia. It tests whether customer analytics capability, a culture of service innovation and adaptive leadership are associated with how well the firm performs at digital service innovation. The digital_lever criterion tips it out. The causes are organisational and managerial (culture, leadership, analytics as a firm capability), not characteristics of digital work that can be shaped by digital means, and the scope excludes leadership levers. The facet criterion, which screening left unclear, is also not met. Digital transformation appears only as the business setting, not as the employee's digital work environment. The outcome is firm-level service innovation performance, with no psychological, employee-level or technology-usage effect on employees. The population is employees, so the work-context criterion holds, but that does not offset the other two."
   },
   "decision": {
-    "status": "",
-    "decided_by": "",
-    "decided_on": "",
-    "note": ""
+    "status": "Rejected",
+    "decided_by": "mrryf",
+    "decided_on": "2026-12-11",
+    "note": "Not approved in the checklist of pull request #19."
   }
 }

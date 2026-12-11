@@ -647,9 +647,9 @@
     "reason": "The paper is a conceptual study of how management accounting moves from automating routine tasks to AI-supported decision-making. It proposes a five-stage model and a set of indicators for judging how well the transformation works. The impact criterion fails. The outcomes are information timeliness, cost control and the quality of managerial decisions. They are not psychological, performance-related or usage-related effects on employees. The work_context criterion, which screening left unclear, also fails. Employees appear only as one success factor (digital competencies), and the study does not examine them in their work. The core of the scope is the psychological effects of the digital workplace on employees, and the abstract does not address that."
   },
   "decision": {
-    "status": "",
-    "decided_by": "",
-    "decided_on": "",
-    "note": ""
+    "status": "Rejected",
+    "decided_by": "mrryf",
+    "decided_on": "2026-12-11",
+    "note": "Not approved in the checklist of pull request #19."
   }
 }

@@ -378,9 +378,9 @@
     "reason": "The study uses a large European survey of service-sector employees. It tests how collaborative platforms, AI, traditional and emergent digital tools, and algorithmic management affect well-being and work engagement. It does this through psychological demands, job complexity, and participation in decision-making. Facet, impact and digital lever are clearly met. Screening left work_context as unclear, and the abstract confirms the open point. It covers service industries in general and does not say the sample is white-collar or knowledge workers, which the scope requires. Algorithmic management is a listed F2 term, but a reviewer should check that it is not the monitoring or people-analytics type the scope excludes for now. The abstract does not settle either point."
   },
   "decision": {
-    "status": "",
-    "decided_by": "",
-    "decided_on": "",
-    "note": ""
+    "status": "Rejected",
+    "decided_by": "mrryf",
+    "decided_on": "2026-12-11",
+    "note": "Not approved in the checklist of pull request #19."
   }
 }

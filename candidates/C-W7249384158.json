@@ -492,9 +492,9 @@
     "reason": "The study is a conceptual review. It proposes that AI-based HR practices (recruitment, training, performance management and HR analytics) improve service excellence, workforce quality and employee engagement in UAE service organisations. The digital_lever criterion tips it. The cause under study is a set of HR programmes and management practices, not a characteristic of the digital work environment that digital design can shape, and the scope excludes that kind of lever. Part of it also falls under the exclusion of people analytics. The outcomes are mostly organisational service results rather than employees' psychological experience of digital work, so screening's 'unclear' on impact and digital_lever resolves against inclusion. The framework is also untested, and the abstract does not say whether the population is white-collar or knowledge workers."
   },
   "decision": {
-    "status": "",
-    "decided_by": "",
-    "decided_on": "",
-    "note": ""
+    "status": "Rejected",
+    "decided_by": "mrryf",
+    "decided_on": "2026-12-11",
+    "note": "Not approved in the checklist of pull request #19."
   }
 }

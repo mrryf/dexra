@@ -586,9 +586,9 @@
     "reason": "The study surveys employees in Jordan's telecommunications sector. It tests whether perceiving AI-driven HR systems as supportive, and rating supervisors as compassionate, goes with higher digital well-being and so with less change fatigue. Work context, facet (AI and algorithmic HRM) and impact (well-being and fatigue) are met. The digital_lever criterion tips it to Consider, not Recommend. The AI-enabled HR system is a digital cause, but compassionate leadership is a leadership lever, which the exclusions rule out. The mixed-case rule (digital cause, organisational remedy) admits it for now. Two further points are open. The AI HRM construct touches algorithmic supervision and monitoring, which are excluded for now. The abstract also does not say whether the sample is white-collar or knowledge workers. The design is cross-sectional, so the findings are associations only."
   },
   "decision": {
-    "status": "",
-    "decided_by": "",
-    "decided_on": "",
-    "note": ""
+    "status": "Rejected",
+    "decided_by": "mrryf",
+    "decided_on": "2026-12-11",
+    "note": "Not approved in the checklist of pull request #19."
   }
 }

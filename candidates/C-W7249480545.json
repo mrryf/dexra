@@ -723,9 +723,9 @@
     "reason": "This is a conceptual review of published research on how digital workplace characteristics affect employee well-being, directly and through technostress and work-life balance. It covers the whole digital work environment (facet), psychological strain and well-being (impact), and tool-related demands such as overload, interruptions and after-hours contact (digital cause). Reviews and theory contributions are permitted. The open point is the work-context criterion, which screening left unclear: the abstract speaks of employees and jobs in general and never says the population is white-collar or knowledge workers. The resources it stresses (leadership, training, policies) are organisational, but the cause is digital, so the mixed-case rule allows it for now. After-hours contact is framed as a work matter, so it does not fall under the private-life exclusion."
   },
   "decision": {
-    "status": "",
-    "decided_by": "",
-    "decided_on": "",
-    "note": ""
+    "status": "Approved",
+    "decided_by": "mrryf",
+    "decided_on": "2026-12-11",
+    "note": "Approved in the checklist of pull request #19."
   }
 }

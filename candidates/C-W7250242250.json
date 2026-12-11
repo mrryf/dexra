@@ -612,9 +612,9 @@
     "reason": "The study is a planned questionnaire survey of logistics firms in the Mumbai region. It asks which obstacles, such as cost, missing expertise, weak infrastructure and integration problems, hinder their adoption of warehouse management systems. Employees and managers are only the respondents. The study does not examine the digital work environment's psychological, performance or usage effects on them, so the impact criterion, which screening left unclear, is not met. Adoption here is a company-level implementation question, not employee technology acceptance. The warehouse and logistics setting also lies outside the white-collar and knowledge-work population, and the abstract mentions employee resistance to change only as one of several listed barriers. Screening marked work context and facet as met, but on a closer reading the study sits outside the core."
   },
   "decision": {
-    "status": "",
-    "decided_by": "",
-    "decided_on": "",
-    "note": ""
+    "status": "Rejected",
+    "decided_by": "mrryf",
+    "decided_on": "2026-12-11",
+    "note": "Not approved in the checklist of pull request #19."
   }
 }

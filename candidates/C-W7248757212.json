@@ -551,9 +551,9 @@
     "reason": "The paper is a macroeconomic discussion of how digitalization and AI change the labor market. Its themes are occupational reallocation, flexible employment models, productivity, wage dispersion and skill requirements. It does not study employees in their own work environment, so work_context is not met. The effects it covers are economic and structural, not psychological, performance-related or usage-related effects on employees (impact). The digital cause is a general economy-wide trend, not a shapeable feature of the digital workplace such as a tool, software or information flow (digital_lever). Screening left these three criteria unclear, and the abstract's facet match (F1) rests only on the general phrase 'digital transformation'. The paper falls outside the core scope, which is the digital workplace and its psychological effects on employees."
   },
   "decision": {
-    "status": "",
-    "decided_by": "",
-    "decided_on": "",
-    "note": ""
+    "status": "Rejected",
+    "decided_by": "mrryf",
+    "decided_on": "2026-12-11",
+    "note": "Not approved in the checklist of pull request #19."
   }
 }

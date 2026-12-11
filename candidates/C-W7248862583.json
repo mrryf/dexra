@@ -425,9 +425,9 @@
     "reason": "The study surveys 355 employees of technology-enabled organisations. It tests whether their generative AI use, their intention to use the Metaverse and their work engagement predict adaptive performance and innovative work behaviour. That fits work context, facet F2 (AI tools that change the work), a performance-related impact and a digital lever (the tools themselves), so all four criteria are met. Two points stay open. The abstract does not say the sample is white-collar or knowledge workers, which the scope requires. Metaverse use intention is also a marginal digital lever. Engagement is treated as a predictor, not as an outcome of the digital work. The reviewer should check the population and decide how much weight the Metaverse part carries."
   },
   "decision": {
-    "status": "",
-    "decided_by": "",
-    "decided_on": "",
-    "note": ""
+    "status": "Rejected",
+    "decided_by": "mrryf",
+    "decided_on": "2026-12-11",
+    "note": "Not approved in the checklist of pull request #19."
   }
 }

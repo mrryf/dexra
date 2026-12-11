@@ -538,9 +538,9 @@
     "reason": "The study surveys employees of digital companies in the UAE. It tests whether their knowledge of AI raises innovative work behavior, with AI adoption as a mediator and AI-driven digital transformation as a moderator. All four criteria are met. The work context is employees at work. The facet is AI in knowledge work, with AI knowledge and adoption also touching the enablement facet. The effects are performance-related (innovative work behavior) and usage-related (adoption). The cause, AI knowledge and adoption, is shaped through digital tools and enablement, so the digital lever criterion holds. No exclusion signal applies. One point is open: the abstract does not describe the sample's occupations, so the white-collar and knowledge-work population is inferred from the digital-company setting. The study also has no psychological outcome, but the scope accepts performance and usage effects."
   },
   "decision": {
-    "status": "",
-    "decided_by": "",
-    "decided_on": "",
-    "note": ""
+    "status": "Rejected",
+    "decided_by": "mrryf",
+    "decided_on": "2026-12-11",
+    "note": "Not approved in the checklist of pull request #19."
   }
 }

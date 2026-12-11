@@ -639,9 +639,9 @@
     "reason": "The study is a firm-level survey of 192 Indonesian SME owners and managers. It uses the TOE framework to test how strategic and technological capabilities relate to an organisation's readiness for AI. Two criteria that screening left unclear fail on a closer reading. The work_context criterion fails because the respondents are owners and managers describing their firms, not employees examined in their work. The impact criterion fails because organisational AI readiness is a pre-adoption state of the firm, not a psychological, performance-related or usage-related effect on employees. The facet and digital_lever criteria are met only loosely (AI adoption, digital skills and infrastructure). No exclusion signal applies, but the study does not address the scope core of psychological effects on employees."
   },
   "decision": {
-    "status": "",
-    "decided_by": "",
-    "decided_on": "",
-    "note": ""
+    "status": "Rejected",
+    "decided_by": "mrryf",
+    "decided_on": "2026-12-11",
+    "note": "Not approved in the checklist of pull request #19."
   }
 }

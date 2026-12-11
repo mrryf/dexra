@@ -296,9 +296,9 @@
     "reason": "This is a manual for a 12-item self-report scale. The scale measures employees' anxiety about technological change and what it means for their skills, roles and continued employment. The work context is clearly met, and the construct resembles techno-insecurity, which scope lists as a technostress creator. Three criteria stay open, as screening also found. Digital transformation is mentioned only as a field of use, so it is unclear whether any facet is the object of study. The abstract examines no effect, only the measurement of anxiety. The 'technological change' behind the anxiety is not clearly a digital feature that digital design can shape, so the digital_lever criterion is doubtful. The record is a measurement instrument built on a 2020 study, not an empirical test or a review, so the reviewer should also check whether it fits the accepted publication types."
   },
   "decision": {
-    "status": "",
-    "decided_by": "",
-    "decided_on": "",
-    "note": ""
+    "status": "Rejected",
+    "decided_by": "mrryf",
+    "decided_on": "2026-12-11",
+    "note": "Not approved in the checklist of pull request #19."
   }
 }

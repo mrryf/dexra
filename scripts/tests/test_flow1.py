@@ -161,6 +161,15 @@ class Flow1(GitCase):
         self.assertIn("| [C-W1](candidates/C-W1.json) | Study 1 | 2026 | Consider inclusion |",
                       quiet(candidates.main, ["queue", "--run-id", RUN, "--root", str(self.root)])[1])
 
+        # The numbers for the pull request come from the manifest and the records, not from counting by hand.
+        self.assertEqual(quiet(candidates.main, ["numbers", "--run-id", RUN, "--root", str(self.root)])[0], 2)  # no manifest yet
+        quiet(run_manifest.main, ["--search-summary", str(self.root / ".work" / RUN / "search.json"),
+                                  "--ended-at", "2026-12-11T09:20:00Z", "--base", "main", "--root", str(self.root)])
+        self.assertEqual(quiet(candidates.main, ["numbers", "--run-id", RUN, "--root", str(self.root)])[1].splitlines(), [
+            "- Facet: F4", "- Published: 2026-11-13 to 2026-12-11", "- Hits: 3", "- Duplicates: 1", "- Candidates: 2",
+            "- Without DOI: 1", "- Without abstract: 1", "- Screened: 1", "- Passed screening: 1",
+            "- Recommend inclusion: 0", "- Consider inclusion: 1", "- Recommend rejection: 0"])
+
         quiet(candidates.main, ["clean", "--run-id", RUN, "--root", str(self.root)])
         self.assertFalse((self.root / ".work" / RUN).exists())
 

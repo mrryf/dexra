@@ -11,6 +11,7 @@ Usage:
     python3 scripts/candidates.py work-files --run-id ID [--root PATH]
     python3 scripts/candidates.py apply --run-id ID [--root PATH]
     python3 scripts/candidates.py queue --run-id ID [--root PATH]
+    python3 scripts/candidates.py numbers --run-id ID [--root PATH]
     python3 scripts/candidates.py clean --run-id ID [--root PATH]
 
 work-files  For every candidate of the run that has an abstract, writes
@@ -25,6 +26,10 @@ apply       Reads the results the subagents returned, saved as
 queue       Prints the candidates of the run that passed screening as a
             Markdown table, for the recommendation step. The pull request
             gets the checklist that decisions.py prints.
+numbers     Prints the numbers of the run as a Markdown list, for the pull
+            request and the report: facet and time window, the counts of the
+            run manifest, and the recommendations of the candidates that
+            passed screening, by value. Needs the run manifest.
 clean       Deletes .work/<run id>/.
 
 Output: results on standard output, messages on standard error.
@@ -50,6 +55,10 @@ from dexra_records import check_schema, load_json, load_schema, rebuild_abstract
 RUN_ID = re.compile(r"flow[12]-[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{4}Z")
 EMPTY_DECISION = {"status": "", "decided_by": "", "decided_on": "", "note": ""}
 NO_ABSTRACT = {"value": "Insufficient information", "reason": "The work has no abstract."}
+COUNTS = [("Hits", "hits"), ("Duplicates", "duplicates"), ("Candidates", "candidates"),
+          ("Without DOI", "without_doi"), ("Without abstract", "without_abstract"),
+          ("Screened", "screened"), ("Passed screening", "passed_screening")]
+RECOMMENDATIONS = ["Recommend inclusion", "Consider inclusion", "Recommend rejection"]
 
 
 def save(path: Path, record: dict) -> None:
@@ -166,9 +175,22 @@ def queue(root: Path, run_id: str) -> str:
     return "\n".join(rows)
 
 
+def numbers(root: Path, run_id: str) -> str:
+    """The numbers of the run, counted here so that nobody counts them by hand."""
+    manifest = load_json(root / "runs" / f"{run_id}.json")
+    limits, counts = manifest["limits"], manifest["counts"]
+    lines = [f"- Facet: {limits['facet']}",
+             f"- Published: {limits['published_from']} to {limits['published_to']}"]
+    lines += [f"- {label}: {counts[key]}" for label, key in COUNTS]
+    values = [(record["recommendation"] or {}).get("value") for _, record in candidates_of_run(root, run_id)
+              if (record["screening"] or {}).get("passed")]
+    lines += [f"- {value}: {values.count(value)}" for value in RECOMMENDATIONS]
+    return "\n".join(lines)
+
+
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description="Write and update candidate records.")
-    parser.add_argument("command", choices=["work-files", "apply", "queue", "clean"])
+    parser.add_argument("command", choices=["work-files", "apply", "queue", "numbers", "clean"])
     parser.add_argument("--run-id", required=True)
     parser.add_argument("--root", default=Path(__file__).resolve().parent.parent, type=Path)
     args = parser.parse_args(argv)
@@ -188,6 +210,8 @@ def main(argv: list[str] | None = None) -> int:
             return 1 if refused else 0
         elif args.command == "queue":
             print(queue(root, args.run_id))
+        elif args.command == "numbers":
+            print(numbers(root, args.run_id))
         else:
             shutil.rmtree(root / ".work" / args.run_id, ignore_errors=True)
             print(f"candidates: .work/{args.run_id}/ deleted.", file=sys.stderr)

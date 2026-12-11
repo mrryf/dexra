@@ -1,0 +1,27 @@
+{
+  "id": "F-W7249480545-02",
+  "record_type": "finding",
+  "schema_version": "1",
+  "source_id": "S-W7249480545",
+  "research_question": "What is the relationship between the digital workplace, technostress, employee well-being and work-life balance?",
+  "claim": "The article proposes a conceptual framework in which characteristics of the digital workplace influence employee well-being both directly and indirectly, through technostress and work-life balance. It concludes that employee well-being should be a central design principle of digital transformation, not an individual responsibility to cope with technology.",
+  "method": "Conceptual article based on an integrative synthesis of established theories and published research (the title also calls it a systematic review)",
+  "sample": null,
+  "region": null,
+  "context": null,
+  "facet": "F1",
+  "impact_type": "Positiv",
+  "lever_type": "Werkzeug",
+  "direction": "digital workplace characteristics influence well-being directly and indirectly via technostress and work-life balance",
+  "limitations": null,
+  "agent_note": "This is a proposed framework, not an empirically tested model; the abstract reports no test of the direct or indirect paths. I chose Positiv because the outcome is employee well-being; the proposed mediators (technostress, work-life balance) would fit Belastung. Werkzeug is the closest lever type for 'digital workplace characteristics' in general.",
+  "quote": "It proposes a conceptual framework in which digital workplace characteristics influence employee well-being both directly and indirectly through technostress and work-life balance.",
+  "cross_check": {
+    "result": "agrees",
+    "note": null
+  },
+  "extraction": {
+    "run_id": "flow2-2026-12-11T1329Z",
+    "extracted_on": "2026-12-11"
+  }
+}

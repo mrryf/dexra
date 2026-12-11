@@ -1,0 +1,27 @@
+{
+  "id": "F-W7243488722-02",
+  "record_type": "finding",
+  "schema_version": "1",
+  "source_id": "S-W7243488722",
+  "research_question": "Which psychological mechanisms link internal social media (ISM) use to work engagement in the Vietnamese digital workplace?",
+  "claim": "When the direct path from ISM use to engagement is included, perceived organizational transparency, organizational identification and perceived job competence remain significant mediators, while perceived knowledge-sharing climate does not. The indirect effects do not differ significantly from one another.",
+  "method": "Survey analysed with partial least squares structural equation modeling (parallel mediation model with four mediators, estimated with and without a direct path)",
+  "sample": "320 Vietnamese employees",
+  "region": "Vietnam",
+  "context": "Digital workplace in which enterprise platforms operate alongside consumer platforms in daily work; sector not stated",
+  "facet": "F4",
+  "impact_type": "Positiv",
+  "lever_type": "Werkzeug",
+  "direction": "Transparency, identification and job competence mediate the link from ISM use to work engagement; knowledge-sharing climate is not a significant mediator once the direct path is estimated",
+  "limitations": null,
+  "agent_note": "The knowledge-sharing climate path is significant only in the model without the direct path, which the abstract implies but does not spell out. Since transparency is one of the surviving mechanisms, 'Informationsfluss' is a possible alternative lever type; 'Werkzeug' was kept because the cause studied is ISM use. Facet F4 over F5 for the same reason as in the first finding.",
+  "quote": "Once the direct path is estimated, perceived transparency, organizational identification and perceived job competence remain significant mediators, whereas the path through perceived knowledge-sharing climate loses significance.",
+  "cross_check": {
+    "result": "agrees",
+    "note": null
+  },
+  "extraction": {
+    "run_id": "flow2-2026-12-11T1329Z",
+    "extracted_on": "2026-12-11"
+  }
+}

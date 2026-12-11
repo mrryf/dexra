@@ -1,0 +1,27 @@
+{
+  "id": "F-W7241595139-01",
+  "record_type": "finding",
+  "schema_version": "1",
+  "source_id": "S-W7241595139",
+  "research_question": "To what extent is the task performance of white-collar employees who intensively use technology affected by technostress and its subdimensions techno-workload, techno-uncertainty and techno-complexity?",
+  "claim": "Among white-collar employees who use technology intensively, techno-workload, techno-uncertainty and overall technostress each had a weak but significant negative effect on task performance.",
+  "method": "quantitative survey study (technostress scale and task performance scale, statistical analysis)",
+  "sample": "145 white-collar employees who intensively use technological tools",
+  "region": "Manisa",
+  "context": "white-collar work with intensive use of technological tools",
+  "facet": "F3",
+  "impact_type": "Organisational",
+  "lever_type": "Software",
+  "direction": "more techno-workload, techno-uncertainty and overall technostress, slightly lower task performance",
+  "limitations": null,
+  "agent_note": "Facet: the finding spans F3 and F4. Techno-workload is closest to techno-overload (F4), while techno-uncertainty and techno-complexity concern the systems (F3). I chose F3 because two of the three subdimensions studied are system-related; F4 with lever type Informationsfluss would also be defensible. Techno-complexity was examined, but the abstract does not list it among the significant effects and does not say explicitly that it was non-significant. The abstract speaks of an 'effect' although the data come from a survey; the claim keeps the abstract's wording. The abstract names Manisa but no country.",
+  "quote": "The findings revealed that techno-workload, techno-uncertainty, and overall technostress have a weak but significant negative effect on task performance.",
+  "cross_check": {
+    "result": "agrees",
+    "note": null
+  },
+  "extraction": {
+    "run_id": "flow2-2026-12-11T1329Z",
+    "extracted_on": "2026-12-11"
+  }
+}

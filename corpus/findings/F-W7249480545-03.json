@@ -1,0 +1,27 @@
+{
+  "id": "F-W7249480545-03",
+  "record_type": "finding",
+  "schema_version": "1",
+  "source_id": "S-W7249480545",
+  "research_question": null,
+  "claim": "The article presents digital skills, autonomy, supportive leadership, training, fair technology policies and a healthy communication culture as important personal and organisational resources that may reduce the negative effects of digital work.",
+  "method": "Conceptual article based on an integrative synthesis of established theories and published research (the title also calls it a systematic review)",
+  "sample": null,
+  "region": null,
+  "context": null,
+  "facet": "F5",
+  "impact_type": "Belastung",
+  "lever_type": "Befähigung",
+  "direction": "more resources (skills, training, support, policies), possibly fewer negative effects",
+  "limitations": null,
+  "agent_note": "F5 and Befähigung fit digital skills and training only. The other resources named (autonomy, supportive leadership, technology policies, communication culture) are levers outside digital design and fall under the scope exclusions. The abstract words the effect tentatively ('may reduce') and does not specify which negative effects are meant.",
+  "quote": "Digital skills, autonomy, supportive leadership, training, fair technology policies and a healthy communication culture are presented as important resources that may reduce negative effects.",
+  "cross_check": {
+    "result": "agrees",
+    "note": null
+  },
+  "extraction": {
+    "run_id": "flow2-2026-12-11T1329Z",
+    "extracted_on": "2026-12-11"
+  }
+}

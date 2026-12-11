@@ -1,0 +1,27 @@
+{
+  "id": "F-W7234706461-02",
+  "record_type": "finding",
+  "schema_version": "1",
+  "source_id": "S-W7234706461",
+  "research_question": "What is the impact of AI, particularly generative AI, on IT jobs?",
+  "claim": "The review finds that the evidence for productivity improvement from AI in IT work is promising but depends on context. Results from controlled tasks cannot automatically be generalised to every workplace.",
+  "method": "narrative review",
+  "sample": "institutional reports and selected empirical studies (number not stated)",
+  "region": null,
+  "context": "IT occupations: software development, software testing, IT support, data and cloud operations, cybersecurity, and entry-level employment",
+  "facet": "F2",
+  "impact_type": "Organisational",
+  "lever_type": "Werkzeug",
+  "direction": "productivity gains promising but context-dependent",
+  "limitations": "Based entirely on secondary sources; no primary survey and no original respondent statistics. Results from controlled tasks cannot automatically be generalised to every workplace.",
+  "agent_note": "The abstract also mentions capabilities that complement AI-assisted work and recommendations for students, employers and educational institutions, but states no result for them, so no separate finding under F5 was extracted.",
+  "quote": "Evidence of productivity improvement is promising but context-dependent, and results from controlled tasks cannot automatically be generalised to every workplace.",
+  "cross_check": {
+    "result": "agrees",
+    "note": null
+  },
+  "extraction": {
+    "run_id": "flow2-2026-12-11T1329Z",
+    "extracted_on": "2026-12-11"
+  }
+}

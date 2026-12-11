@@ -1,0 +1,405 @@
+{
+  "id": "S-W7241595139",
+  "record_type": "source",
+  "schema_version": "1",
+  "candidate_id": "C-W7241595139",
+  "openalex_id": "W7241595139",
+  "title": "The Effect of Technostress on Task Performance: A Field Study on White-Collar Employees",
+  "authors": [
+    "Hilmiye Türesin Tetik",
+    "Arzu Hangül"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-01",
+  "type": "article",
+  "language": "en",
+  "doi": "10.5281/zenodo.24465561",
+  "no_doi": false,
+  "url": "https://doi.org/10.5281/zenodo.24465561",
+  "found_on": "International Journal of Contemporary Economics and Administrative Sciences",
+  "research_tier": 1,
+  "abstract_inverted_index": {
+    "In": [
+      0
+    ],
+    "this": [
+      1
+    ],
+    "study,": [
+      2
+    ],
+    "we": [
+      3
+    ],
+    "examined": [
+      4
+    ],
+    "the": [
+      5,
+      9,
+      32,
+      35,
+      68,
+      120,
+      134
+    ],
+    "extent": [
+      6
+    ],
+    "to": [
+      7,
+      58,
+      76,
+      105,
+      138
+    ],
+    "which": [
+      8
+    ],
+    "task": [
+      10,
+      63,
+      78,
+      121,
+      158
+    ],
+    "performance": [
+      11,
+      79,
+      122
+    ],
+    "of": [
+      12,
+      34,
+      53,
+      70
+    ],
+    "white-collar": [
+      13,
+      107
+    ],
+    "employees": [
+      14,
+      108
+    ],
+    "who": [
+      15,
+      111
+    ],
+    "intensively": [
+      16,
+      112
+    ],
+    "use": [
+      17,
+      113
+    ],
+    "technology": [
+      18
+    ],
+    "is": [
+      19,
+      48,
+      74
+    ],
+    "affected": [
+      20
+    ],
+    "by": [
+      21
+    ],
+    "technostress": [
+      22,
+      73,
+      117,
+      149
+    ],
+    "and": [
+      23,
+      29,
+      89,
+      119,
+      147
+    ],
+    "its": [
+      24
+    ],
+    "subdimensions,": [
+      25
+    ],
+    "namely": [
+      26
+    ],
+    "techno-workload,": [
+      27,
+      145
+    ],
+    "techno-uncertainty,": [
+      28,
+      146
+    ],
+    "techno-complexity.": [
+      30
+    ],
+    "Within": [
+      31
+    ],
+    "framework": [
+      33
+    ],
+    "Job": [
+      36
+    ],
+    "Demands–Resources": [
+      37
+    ],
+    "model,": [
+      38
+    ],
+    "technology-related": [
+      39
+    ],
+    "pressures": [
+      40
+    ],
+    "can": [
+      41
+    ],
+    "be": [
+      42
+    ],
+    "considered": [
+      43
+    ],
+    "job": [
+      44
+    ],
+    "demands.": [
+      45
+    ],
+    "Therefore,": [
+      46
+    ],
+    "it": [
+      47,
+      81
+    ],
+    "assumed": [
+      49
+    ],
+    "that": [
+      50,
+      144
+    ],
+    "employees'": [
+      51,
+      83
+    ],
+    "lack": [
+      52
+    ],
+    "sufficient": [
+      54
+    ],
+    "resources": [
+      55,
+      84
+    ],
+    "may": [
+      56
+    ],
+    "lead": [
+      57
+    ],
+    "a": [
+      59,
+      92,
+      102,
+      151
+    ],
+    "decrease": [
+      60
+    ],
+    "in": [
+      61,
+      109
+    ],
+    "their": [
+      62
+    ],
+    "performance.": [
+      64,
+      159
+    ],
+    "Similarly,": [
+      65
+    ],
+    "based": [
+      66
+    ],
+    "on": [
+      67,
+      157
+    ],
+    "Conservation": [
+      69
+    ],
+    "Resources": [
+      71
+    ],
+    "theory,": [
+      72
+    ],
+    "expected": [
+      75
+    ],
+    "weaken": [
+      77
+    ],
+    "as": [
+      80,
+      86,
+      126
+    ],
+    "depletes": [
+      82
+    ],
+    "such": [
+      85
+    ],
+    "attention,": [
+      87
+    ],
+    "energy,": [
+      88
+    ],
+    "time.": [
+      90
+    ],
+    "Accordingly,": [
+      91
+    ],
+    "quantitative": [
+      93
+    ],
+    "research": [
+      94
+    ],
+    "design": [
+      95
+    ],
+    "was": [
+      96
+    ],
+    "adopted.": [
+      97
+    ],
+    "Data": [
+      98
+    ],
+    "were": [
+      99,
+      124,
+      136
+    ],
+    "collected": [
+      100
+    ],
+    "through": [
+      101
+    ],
+    "survey": [
+      103
+    ],
+    "administered": [
+      104
+    ],
+    "145": [
+      106
+    ],
+    "Manisa": [
+      110
+    ],
+    "technological": [
+      114
+    ],
+    "tools.": [
+      115
+    ],
+    "The": [
+      116,
+      130,
+      141
+    ],
+    "scale": [
+      118,
+      123
+    ],
+    "used": [
+      125
+    ],
+    "data": [
+      127,
+      131
+    ],
+    "collection": [
+      128
+    ],
+    "instruments.": [
+      129
+    ],
+    "obtained": [
+      132
+    ],
+    "from": [
+      133
+    ],
+    "scales": [
+      135
+    ],
+    "subjected": [
+      137
+    ],
+    "statistical": [
+      139
+    ],
+    "analysis.": [
+      140
+    ],
+    "findings": [
+      142
+    ],
+    "revealed": [
+      143
+    ],
+    "overall": [
+      148
+    ],
+    "have": [
+      150
+    ],
+    "weak": [
+      152
+    ],
+    "but": [
+      153
+    ],
+    "significant": [
+      154
+    ],
+    "negative": [
+      155
+    ],
+    "effect": [
+      156
+    ]
+  },
+  "discovered_on": "2026-12-11",
+  "status": "Approved",
+  "approved_by": "mrryf",
+  "approved_on": "2026-12-11",
+  "integration": {
+    "run_id": "flow2-2026-12-11T1329Z",
+    "integrated_on": "2026-12-11"
+  }
+}

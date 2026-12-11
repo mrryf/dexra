@@ -1,0 +1,549 @@
+{
+  "id": "C-W7248760282",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7248760282",
+  "title": "AI as the Operating Condition: How Intelligent Systems Are Reshaping the Way We Lead, Work, and Learn",
+  "authors": [
+    "Evans Achara",
+    "Anastasia Nelson"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-07",
+  "type": "preprint",
+  "language": "en",
+  "doi": "10.20944/preprints202612.0717.v1",
+  "url": "https://doi.org/10.20944/preprints202612.0717.v1",
+  "found_on": "Preprints.org",
+  "abstract_inverted_index": {
+    "As": [
+      0
+    ],
+    "enterprises": [
+      1
+    ],
+    "continue": [
+      2
+    ],
+    "to": [
+      3,
+      5,
+      50
+    ],
+    "adapt": [
+      4
+    ],
+    "the": [
+      6,
+      10,
+      32,
+      115,
+      147,
+      173
+    ],
+    "dynamic": [
+      7
+    ],
+    "nature": [
+      8
+    ],
+    "of": [
+      9,
+      23,
+      99,
+      117,
+      175
+    ],
+    "digital": [
+      11,
+      29
+    ],
+    "industry,": [
+      12
+    ],
+    "artificial": [
+      13
+    ],
+    "intelligence(AI)": [
+      14
+    ],
+    "with": [
+      15
+    ],
+    "its": [
+      16
+    ],
+    "emerging": [
+      17
+    ],
+    "capabilities": [
+      18
+    ],
+    "approaching": [
+      19
+    ],
+    "increasingly": [
+      20
+    ],
+    "advanced": [
+      21
+    ],
+    "forms": [
+      22
+    ],
+    "intelligence,": [
+      24
+    ],
+    "has": [
+      25
+    ],
+    "become": [
+      26
+    ],
+    "a": [
+      27,
+      64,
+      176
+    ],
+    "leading": [
+      28
+    ],
+    "innovation": [
+      30
+    ],
+    "reshaping": [
+      31
+    ],
+    "way": [
+      33
+    ],
+    "we": [
+      34
+    ],
+    "lead,": [
+      35
+    ],
+    "work,": [
+      36
+    ],
+    "and": [
+      37,
+      58,
+      89,
+      107,
+      124,
+      134,
+      143,
+      166,
+      178,
+      194
+    ],
+    "learn.": [
+      38
+    ],
+    "Intelligent": [
+      39
+    ],
+    "systems": [
+      40,
+      101
+    ],
+    "are": [
+      41
+    ],
+    "progressively": [
+      42
+    ],
+    "moving": [
+      43
+    ],
+    "beyond": [
+      44
+    ],
+    "traditional": [
+      45
+    ],
+    "role": [
+      46
+    ],
+    "as": [
+      47,
+      72,
+      156
+    ],
+    "technological": [
+      48
+    ],
+    "tools": [
+      49
+    ],
+    "being": [
+      51
+    ],
+    "embedded": [
+      52
+    ],
+    "within": [
+      53,
+      110
+    ],
+    "organizational": [
+      54,
+      128,
+      159,
+      196
+    ],
+    "structures,": [
+      55
+    ],
+    "decision-making": [
+      56
+    ],
+    "processes,": [
+      57
+    ],
+    "knowledge-development": [
+      59
+    ],
+    "practices.": [
+      60
+    ],
+    "This": [
+      61
+    ],
+    "transformation": [
+      62
+    ],
+    "introduces": [
+      63
+    ],
+    "new": [
+      65
+    ],
+    "perspective": [
+      66
+    ],
+    "in": [
+      67
+    ],
+    "which": [
+      68
+    ],
+    "AI": [
+      69,
+      155
+    ],
+    "is": [
+      70,
+      172
+    ],
+    "conceptualized": [
+      71
+    ],
+    "an": [
+      73,
+      150,
+      157
+    ],
+    "operating": [
+      74
+    ],
+    "condition": [
+      75,
+      160
+    ],
+    "that": [
+      76,
+      153
+    ],
+    "influences": [
+      77
+    ],
+    "how": [
+      78,
+      81,
+      97,
+      183
+    ],
+    "organizations": [
+      79
+    ],
+    "function,": [
+      80
+    ],
+    "leaders": [
+      82
+    ],
+    "exercise": [
+      83
+    ],
+    "authority,": [
+      84
+    ],
+    "employees": [
+      85
+    ],
+    "perform": [
+      86
+    ],
+    "responsibilities,": [
+      87
+    ],
+    "acquire": [
+      88
+    ],
+    "apply": [
+      90
+    ],
+    "knowledge.": [
+      91
+    ],
+    "The": [
+      92,
+      169
+    ],
+    "proposed": [
+      93
+    ],
+    "conceptual": [
+      94
+    ],
+    "framework": [
+      95
+    ],
+    "examines": [
+      96
+    ],
+    "integration": [
+      98
+    ],
+    "intelligent": [
+      100,
+      120
+    ],
+    "transforms": [
+      102
+    ],
+    "leadership": [
+      103,
+      162
+    ],
+    "practices,": [
+      104
+    ],
+    "work": [
+      105,
+      164
+    ],
+    "arrangements,": [
+      106
+    ],
+    "learning": [
+      108,
+      126,
+      167
+    ],
+    "processes": [
+      109
+    ],
+    "contemporary": [
+      111
+    ],
+    "organizations.": [
+      112
+    ],
+    "Specifically,": [
+      113
+    ],
+    "investigating": [
+      114
+    ],
+    "implications": [
+      116
+    ],
+    "AI-enabled": [
+      118
+    ],
+    "decision-making,": [
+      119
+    ],
+    "automation,": [
+      121
+    ],
+    "human–AI": [
+      122
+    ],
+    "collaboration,": [
+      123
+    ],
+    "AI-mediated": [
+      125
+    ],
+    "for": [
+      127,
+      181
+    ],
+    "performance,": [
+      129
+    ],
+    "workforce": [
+      130
+    ],
+    "adaptability,": [
+      131
+    ],
+    "human": [
+      132
+    ],
+    "agency,": [
+      133
+    ],
+    "continuous": [
+      135
+    ],
+    "capability": [
+      136
+    ],
+    "development.": [
+      137
+    ],
+    "Drawing": [
+      138
+    ],
+    "on": [
+      139
+    ],
+    "Sociotechnical": [
+      140
+    ],
+    "Systems": [
+      141
+    ],
+    "Theory,": [
+      142,
+      146
+    ],
+    "Dynamic": [
+      144
+    ],
+    "Capabilities": [
+      145
+    ],
+    "study": [
+      148
+    ],
+    "proposes": [
+      149
+    ],
+    "integrative": [
+      151
+    ],
+    "concept": [
+      152
+    ],
+    "positions": [
+      154
+    ],
+    "interconnected": [
+      158
+    ],
+    "influencing": [
+      161
+    ],
+    "effectiveness,": [
+      163
+    ],
+    "transformation,": [
+      165
+    ],
+    "outcomes.": [
+      168
+    ],
+    "anticipated": [
+      170
+    ],
+    "contribution": [
+      171
+    ],
+    "development": [
+      174
+    ],
+    "theoretical": [
+      177
+    ],
+    "practical": [
+      179
+    ],
+    "foundation": [
+      180
+    ],
+    "understanding": [
+      182
+    ],
+    "enterprise": [
+      184
+    ],
+    "can": [
+      185
+    ],
+    "transition": [
+      186
+    ],
+    "from": [
+      187
+    ],
+    "conventional": [
+      188
+    ],
+    "technology": [
+      189
+    ],
+    "adoption": [
+      190
+    ],
+    "toward": [
+      191
+    ],
+    "intelligent,": [
+      192
+    ],
+    "adaptive,": [
+      193
+    ],
+    "human-centered": [
+      195
+    ],
+    "systems.": [
+      197
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-11T1859Z",
+    "discovered_on": "2026-12-11",
+    "source": "openalex",
+    "facet": "F2",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22generative+AI%22+OR+%22generative+artificial+intelligence%22+OR+%22AI+assistant%22+OR+%22AI+adoption%22+OR+%22human-AI+collaboration%22+OR+%22AI+anxiety%22+OR+%22AI+awareness%22+OR+%22algorithmic+management%22+OR+%22generative+KI%22+OR+%22k%C3%BCnstliche+Intelligenz%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-12-04%2Cto_publication_date%3A2026-12-11%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "met",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "met"
+    },
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Consider inclusion",
+    "reason": "The paper is a conceptual framework, not an empirical study. It treats AI as an operating condition in organizations and asks how AI-enabled decision-making, automation, human–AI collaboration and AI-mediated learning change leadership, work arrangements and learning. Facet F2 (AI in knowledge work) and the digital lever (AI tools) fit, and theory contributions are in scope. What is open is the impact criterion. The outcomes named are organizational performance, workforce adaptability and human agency, which are performance-related and only loosely psychological. Screening marked it met, but the abstract does not describe a specific effect on employees. The population is general 'enterprises' and 'organizations' rather than knowledge workers, and part of the framing is about leadership, which the scope treats as outside digital design. A reviewer should decide whether this general framing is close enough to the core."
+  },
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

@@ -1,0 +1,589 @@
+{
+  "id": "C-W7242647358",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7242647358",
+  "title": "From Classroom Users to the Future Business Workforce: Developing a Student-Grounded Q-Set on Generative Artificial Intelligence",
+  "authors": [
+    "Michael Douglas",
+    "Eric Kyper"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-04",
+  "type": "article",
+  "language": "en",
+  "doi": "10.14738/abr.1411.12690",
+  "url": "https://doi.org/10.14738/abr.1411.12690",
+  "found_on": "Archives of Business Research",
+  "abstract_inverted_index": {
+    "Business": [
+      0
+    ],
+    "students": [
+      1,
+      39,
+      62
+    ],
+    "are": [
+      2,
+      208
+    ],
+    "both": [
+      3
+    ],
+    "current": [
+      4
+    ],
+    "users": [
+      5
+    ],
+    "of": [
+      6,
+      13,
+      205
+    ],
+    "generative": [
+      7
+    ],
+    "artificial": [
+      8
+    ],
+    "intelligence": [
+      9
+    ],
+    "(GenAI)": [
+      10
+    ],
+    "and": [
+      11,
+      21,
+      44,
+      53,
+      84,
+      97,
+      140,
+      152,
+      155,
+      159,
+      162,
+      167,
+      171,
+      174,
+      179,
+      203
+    ],
+    "members": [
+      12
+    ],
+    "an": [
+      14,
+      117
+    ],
+    "emerging": [
+      15
+    ],
+    "workforce": [
+      16,
+      195
+    ],
+    "that": [
+      17,
+      131
+    ],
+    "will": [
+      18
+    ],
+    "use,": [
+      19
+    ],
+    "evaluate,": [
+      20
+    ],
+    "govern": [
+      22
+    ],
+    "AI": [
+      23
+    ],
+    "in": [
+      24,
+      57
+    ],
+    "organizations.": [
+      25
+    ],
+    "Existing": [
+      26
+    ],
+    "student": [
+      27
+    ],
+    "surveys": [
+      28
+    ],
+    "generally": [
+      29
+    ],
+    "begin": [
+      30
+    ],
+    "with": [
+      31
+    ],
+    "researcher-defined": [
+      32
+    ],
+    "constructs,": [
+      33
+    ],
+    "which": [
+      34
+    ],
+    "may": [
+      35
+    ],
+    "overlook": [
+      36
+    ],
+    "how": [
+      37,
+      191
+    ],
+    "business": [
+      38,
+      61,
+      66,
+      194
+    ],
+    "themselves": [
+      40
+    ],
+    "frame": [
+      41,
+      146
+    ],
+    "AI's": [
+      42
+    ],
+    "educational": [
+      43
+    ],
+    "professional": [
+      45,
+      85
+    ],
+    "implications.": [
+      46
+    ],
+    "This": [
+      47
+    ],
+    "study": [
+      48,
+      183
+    ],
+    "develops": [
+      49
+    ],
+    "a": [
+      50,
+      100,
+      113,
+      127,
+      185
+    ],
+    "naturalistic": [
+      51
+    ],
+    "concourse": [
+      52
+    ],
+    "participant-ready": [
+      54
+    ],
+    "Q-set": [
+      55,
+      130
+    ],
+    "grounded": [
+      56
+    ],
+    "responses": [
+      58,
+      88
+    ],
+    "from": [
+      59,
+      64
+    ],
+    "58": [
+      60
+    ],
+    "drawn": [
+      63
+    ],
+    "undergraduate": [
+      65
+    ],
+    "programs.": [
+      67
+    ],
+    "Participants": [
+      68
+    ],
+    "completed": [
+      69
+    ],
+    "28": [
+      70
+    ],
+    "open-ended": [
+      71
+    ],
+    "prompts": [
+      72
+    ],
+    "addressing": [
+      73
+    ],
+    "learning,": [
+      74
+    ],
+    "academic": [
+      75
+    ],
+    "integrity,": [
+      76,
+      164
+    ],
+    "critical": [
+      77
+    ],
+    "thinking,": [
+      78
+    ],
+    "creativity,": [
+      79
+    ],
+    "trust,": [
+      80
+    ],
+    "policy,": [
+      81
+    ],
+    "career": [
+      82
+    ],
+    "readiness,": [
+      83
+    ],
+    "responsibility.": [
+      86
+    ],
+    "Readable": [
+      87
+    ],
+    "were": [
+      89,
+      110
+    ],
+    "transcribed,": [
+      90
+    ],
+    "lightly": [
+      91
+    ],
+    "normalized,": [
+      92
+    ],
+    "separated": [
+      93
+    ],
+    "into": [
+      94,
+      99
+    ],
+    "discrete": [
+      95
+    ],
+    "claims,": [
+      96
+    ],
+    "consolidated": [
+      98
+    ],
+    "140-statement": [
+      101
+    ],
+    "student-generated": [
+      102
+    ],
+    "working": [
+      103
+    ],
+    "concourse.": [
+      104,
+      120
+    ],
+    "Three": [
+      105
+    ],
+    "explicitly": [
+      106
+    ],
+    "external": [
+      107
+    ],
+    "economics": [
+      108
+    ],
+    "statements": [
+      109
+    ],
+    "added": [
+      111
+    ],
+    "after": [
+      112
+    ],
+    "content-coverage": [
+      114
+    ],
+    "review,": [
+      115
+    ],
+    "yielding": [
+      116
+    ],
+    "augmented": [
+      118
+    ],
+    "143-statement": [
+      119
+    ],
+    "A": [
+      121
+    ],
+    "researcher-led": [
+      122
+    ],
+    "systematic": [
+      123
+    ],
+    "reassessment": [
+      124
+    ],
+    "then": [
+      125
+    ],
+    "selected": [
+      126
+    ],
+    "revised": [
+      128,
+      144
+    ],
+    "50-statement": [
+      129
+    ],
+    "preserved": [
+      132
+    ],
+    "affirmative,": [
+      133
+    ],
+    "skeptical,": [
+      134
+    ],
+    "conditional,": [
+      135
+    ],
+    "institutional,": [
+      136
+    ],
+    "workplace,": [
+      137
+    ],
+    "environmental,": [
+      138
+    ],
+    "labor,": [
+      139,
+      176
+    ],
+    "economic": [
+      141
+    ],
+    "positions.": [
+      142
+    ],
+    "The": [
+      143,
+      182,
+      198
+    ],
+    "sampling": [
+      145
+    ],
+    "covers": [
+      147
+    ],
+    "seven": [
+      148
+    ],
+    "domains:": [
+      149
+    ],
+    "learning": [
+      150
+    ],
+    "support": [
+      151
+    ],
+    "productivity;": [
+      153
+    ],
+    "boundaries": [
+      154
+    ],
+    "non-use;": [
+      156
+    ],
+    "human": [
+      157,
+      172
+    ],
+    "capability": [
+      158
+    ],
+    "creativity;": [
+      160
+    ],
+    "accuracy": [
+      161
+    ],
+    "judgment;": [
+      163
+    ],
+    "disclosure,": [
+      165
+    ],
+    "fairness,": [
+      166
+    ],
+    "access;": [
+      168
+    ],
+    "institutional": [
+      169
+    ],
+    "governance": [
+      170
+    ],
+    "instruction;": [
+      173
+    ],
+    "career,": [
+      175
+    ],
+    "societal": [
+      177
+    ],
+    "cost,": [
+      178
+    ],
+    "organizational": [
+      180
+    ],
+    "economics.": [
+      181
+    ],
+    "provides": [
+      184
+    ],
+    "transparent,": [
+      186
+    ],
+    "student-grounded": [
+      187
+    ],
+    "foundation": [
+      188
+    ],
+    "for": [
+      189,
+      210
+    ],
+    "examining": [
+      190
+    ],
+    "the": [
+      192
+    ],
+    "future": [
+      193,
+      211
+    ],
+    "understands": [
+      196
+    ],
+    "GenAI.": [
+      197
+    ],
+    "full": [
+      199
+    ],
+    "Q-sort,": [
+      200
+    ],
+    "factor": [
+      201
+    ],
+    "analysis,": [
+      202
+    ],
+    "interpretation": [
+      204
+    ],
+    "shared": [
+      206
+    ],
+    "viewpoints": [
+      207
+    ],
+    "reserved": [
+      209
+    ],
+    "research.": [
+      212
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-11T1859Z",
+    "discovered_on": "2026-12-11",
+    "source": "openalex",
+    "facet": "F2",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22generative+AI%22+OR+%22generative+artificial+intelligence%22+OR+%22AI+assistant%22+OR+%22AI+adoption%22+OR+%22human-AI+collaboration%22+OR+%22AI+anxiety%22+OR+%22AI+awareness%22+OR+%22algorithmic+management%22+OR+%22generative+KI%22+OR+%22k%C3%BCnstliche+Intelligenz%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-12-04%2Cto_publication_date%3A2026-12-11%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "not_met",
+      "facet": "met",
+      "impact": "not_met",
+      "digital_lever": "not_met"
+    },
+    "exclusion_signals": [
+      "wrong_population"
+    ],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

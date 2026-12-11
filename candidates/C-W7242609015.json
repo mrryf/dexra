@@ -1,0 +1,670 @@
+{
+  "id": "C-W7242609015",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7242609015",
+  "title": "The role of trustworthiness, risk, and social influence in acceptance of generative AI before deployment among state transportation agency employees",
+  "authors": [
+    "Fatemeh Banani Ardecani",
+    "Omidreza Shoghli"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-04",
+  "type": "article",
+  "language": "en",
+  "doi": "10.1016/j.trip.2026.102398",
+  "url": "https://doi.org/10.1016/j.trip.2026.102398",
+  "found_on": "Transportation Research Interdisciplinary Perspectives",
+  "abstract_inverted_index": {
+    "Transportation": [
+      0
+    ],
+    "agencies": [
+      1,
+      232
+    ],
+    "are": [
+      2,
+      253
+    ],
+    "beginning": [
+      3
+    ],
+    "to": [
+      4,
+      238
+    ],
+    "introduce": [
+      5
+    ],
+    "generative": [
+      6
+    ],
+    "artificial": [
+      7
+    ],
+    "intelligence": [
+      8
+    ],
+    "(GenAI)": [
+      9
+    ],
+    "assistants": [
+      10
+    ],
+    "into": [
+      11
+    ],
+    "knowledge-intensive": [
+      12
+    ],
+    "work,": [
+      13
+    ],
+    "and": [
+      14,
+      55,
+      74,
+      104,
+      133,
+      250
+    ],
+    "implementation": [
+      15,
+      256
+    ],
+    "depends": [
+      16
+    ],
+    "partly": [
+      17
+    ],
+    "on": [
+      18
+    ],
+    "how": [
+      19
+    ],
+    "employees": [
+      20,
+      36
+    ],
+    "evaluate": [
+      21
+    ],
+    "these": [
+      22
+    ],
+    "tools": [
+      23
+    ],
+    "before": [
+      24,
+      52
+    ],
+    "deployment.": [
+      25
+    ],
+    "This": [
+      26
+    ],
+    "study": [
+      27
+    ],
+    "examines": [
+      28
+    ],
+    "anticipated": [
+      29
+    ],
+    "acceptance": [
+      30
+    ],
+    "of": [
+      31,
+      47,
+      185,
+      248
+    ],
+    "Microsoft": [
+      32
+    ],
+    "365": [
+      33
+    ],
+    "Copilot": [
+      34
+    ],
+    "among": [
+      35
+    ],
+    "enrolled": [
+      37
+    ],
+    "in": [
+      38,
+      188
+    ],
+    "an": [
+      39
+    ],
+    "eight-week": [
+      40
+    ],
+    "pilot": [
+      41,
+      216
+    ],
+    "at": [
+      42
+    ],
+    "a": [
+      43
+    ],
+    "U.S.": [
+      44
+    ],
+    "state": [
+      45
+    ],
+    "department": [
+      46
+    ],
+    "transportation.": [
+      48
+    ],
+    "A": [
+      49
+    ],
+    "survey": [
+      50
+    ],
+    "administered": [
+      51
+    ],
+    "agency-provided": [
+      53
+    ],
+    "training": [
+      54
+    ],
+    "system": [
+      56
+    ],
+    "access": [
+      57
+    ],
+    "yielded": [
+      58
+    ],
+    "145": [
+      59
+    ],
+    "usable": [
+      60
+    ],
+    "responses.": [
+      61
+    ],
+    "An": [
+      62
+    ],
+    "extended": [
+      63
+    ],
+    "Technology": [
+      64
+    ],
+    "Acceptance": [
+      65
+    ],
+    "Model": [
+      66
+    ],
+    "incorporating": [
+      67
+    ],
+    "organizational": [
+      68,
+      134
+    ],
+    "social": [
+      69,
+      135
+    ],
+    "influence,": [
+      70
+    ],
+    "perceived": [
+      71,
+      75,
+      158
+    ],
+    "GenAI": [
+      72,
+      122,
+      159,
+      234
+    ],
+    "trustworthiness,": [
+      73
+    ],
+    "risk": [
+      76,
+      153
+    ],
+    "was": [
+      77,
+      89,
+      107,
+      154,
+      177
+    ],
+    "estimated": [
+      78
+    ],
+    "using": [
+      79
+    ],
+    "partial": [
+      80
+    ],
+    "least": [
+      81
+    ],
+    "squares": [
+      82
+    ],
+    "structural": [
+      83
+    ],
+    "equation": [
+      84
+    ],
+    "modeling.": [
+      85
+    ],
+    "Attitude": [
+      86
+    ],
+    "toward": [
+      87
+    ],
+    "use": [
+      88,
+      223
+    ],
+    "strongly": [
+      90,
+      108
+    ],
+    "associated": [
+      91,
+      109,
+      148,
+      156
+    ],
+    "with": [
+      92,
+      110,
+      149,
+      157,
+      175
+    ],
+    "behavioral": [
+      93,
+      189
+    ],
+    "intention": [
+      94
+    ],
+    "(": [
+      95,
+      112,
+      124,
+      137,
+      161
+    ],
+    "𝛽": [
+      96,
+      113,
+      125,
+      138,
+      162
+    ],
+    "=": [
+      97,
+      114,
+      126,
+      139,
+      163
+    ],
+    "0": [
+      98,
+      102,
+      115,
+      127,
+      131,
+      140,
+      143,
+      165,
+      169
+    ],
+    ".": [
+      99,
+      116,
+      128,
+      141,
+      166
+    ],
+    "5": [
+      100,
+      101,
+      118,
+      129
+    ],
+    "),": [
+      103,
+      170
+    ],
+    "expected": [
+      105,
+      150
+    ],
+    "usefulness": [
+      106
+    ],
+    "attitude": [
+      111,
+      176
+    ],
+    "6": [
+      117
+    ],
+    "7": [
+      119,
+      144
+    ],
+    ").": [
+      120
+    ],
+    "Perceived": [
+      121,
+      152
+    ],
+    "trustworthiness": [
+      123,
+      160
+    ],
+    "3": [
+      130
+    ],
+    ")": [
+      132,
+      145
+    ],
+    "influence": [
+      136
+    ],
+    "2": [
+      142,
+      168
+    ],
+    "were": [
+      146
+    ],
+    "positively": [
+      147
+    ],
+    "usefulness.": [
+      151
+    ],
+    "negatively": [
+      155
+    ],
+    "−": [
+      164
+    ],
+    "4": [
+      167
+    ],
+    "but": [
+      171
+    ],
+    "its": [
+      172
+    ],
+    "direct": [
+      173
+    ],
+    "association": [
+      174
+    ],
+    "not": [
+      178,
+      220
+    ],
+    "statistically": [
+      179,
+      202
+    ],
+    "significant.": [
+      180
+    ],
+    "The": [
+      181,
+      227
+    ],
+    "model": [
+      182
+    ],
+    "explained": [
+      183
+    ],
+    "65.6%": [
+      184
+    ],
+    "the": [
+      186,
+      210
+    ],
+    "variance": [
+      187
+    ],
+    "intention.": [
+      190
+    ],
+    "Exploratory": [
+      191
+    ],
+    "multi-group": [
+      192
+    ],
+    "analyses": [
+      193
+    ],
+    "detected": [
+      194
+    ],
+    "no": [
+      195
+    ],
+    "job-role": [
+      196
+    ],
+    "or": [
+      197,
+      224
+    ],
+    "experience": [
+      198
+    ],
+    "difference": [
+      199
+    ],
+    "that": [
+      200,
+      230
+    ],
+    "remained": [
+      201
+    ],
+    "significant": [
+      203
+    ],
+    "after": [
+      204
+    ],
+    "adjustment": [
+      205
+    ],
+    "for": [
+      206,
+      258
+    ],
+    "multiple": [
+      207
+    ],
+    "comparisons.": [
+      208
+    ],
+    "Because": [
+      209
+    ],
+    "data": [
+      211
+    ],
+    "describe": [
+      212
+    ],
+    "expectations": [
+      213,
+      240
+    ],
+    "within": [
+      214
+    ],
+    "one": [
+      215
+    ],
+    "cohort,": [
+      217
+    ],
+    "they": [
+      218
+    ],
+    "do": [
+      219
+    ],
+    "establish": [
+      221
+    ],
+    "subsequent": [
+      222
+    ],
+    "agency-wide": [
+      225
+    ],
+    "readiness.": [
+      226
+    ],
+    "findings": [
+      228
+    ],
+    "suggest": [
+      229
+    ],
+    "transportation": [
+      231
+    ],
+    "planning": [
+      233
+    ],
+    "deployments": [
+      235
+    ],
+    "should": [
+      236
+    ],
+    "attend": [
+      237
+    ],
+    "employees’": [
+      239
+    ],
+    "about": [
+      241
+    ],
+    "output": [
+      242
+    ],
+    "dependability;": [
+      243
+    ],
+    "task-specific": [
+      244
+    ],
+    "demonstrations,": [
+      245
+    ],
+    "transparent": [
+      246
+    ],
+    "communication": [
+      247
+    ],
+    "limitations,": [
+      249
+    ],
+    "verification": [
+      251
+    ],
+    "practices": [
+      252
+    ],
+    "proposed": [
+      254
+    ],
+    "as": [
+      255
+    ],
+    "measures": [
+      257
+    ],
+    "future": [
+      259
+    ],
+    "evaluation.": [
+      260
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-11T1859Z",
+    "discovered_on": "2026-12-11",
+    "source": "openalex",
+    "facet": "F2",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22generative+AI%22+OR+%22generative+artificial+intelligence%22+OR+%22AI+assistant%22+OR+%22AI+adoption%22+OR+%22human-AI+collaboration%22+OR+%22AI+anxiety%22+OR+%22AI+awareness%22+OR+%22algorithmic+management%22+OR+%22generative+KI%22+OR+%22k%C3%BCnstliche+Intelligenz%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-12-04%2Cto_publication_date%3A2026-12-11%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "met",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "met"
+    },
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Recommend inclusion",
+    "reason": "The study surveys 145 employees of a U.S. state transportation department, before they start a Copilot pilot, on whether they expect to accept a generative AI assistant in knowledge-intensive work. It uses an extended technology acceptance model. Perceived trustworthiness and risk of the AI tool, plus organisational social influence, are linked to expected usefulness, attitude and intention to use. All four criteria are met. These are employees at work (work_context). The AI tool is in F2, with technology acceptance from F5 (facet). The effect is usage-related acceptance (impact). The cause is the perceived dependability of a software tool (digital_lever). No exclusion signal applies. Two limits are minor: the data are anticipated acceptance in one pilot cohort, not actual use, and the population is public-sector staff doing knowledge work, which still fits the white-collar scope."
+  },
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

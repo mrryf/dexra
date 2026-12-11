@@ -1,0 +1,602 @@
+{
+  "id": "C-W7247775227",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7247775227",
+  "title": "From fragmented data to collective intelligence for sustainable mining governance in Ghana",
+  "authors": [
+    "Mennatullah Hendawy",
+    "Nouran Moustafa Mohamed",
+    "Ola K. Esmail",
+    "Sara Abdelbaki Hamza"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-07",
+  "type": "article",
+  "language": "en",
+  "doi": "10.1038/s41598-026-82352-6",
+  "url": "https://doi.org/10.1038/s41598-026-82352-6",
+  "found_on": "Scientific Reports",
+  "abstract_inverted_index": {
+    "This": [
+      0
+    ],
+    "study": [
+      1,
+      61,
+      199
+    ],
+    "examines": [
+      2
+    ],
+    "whether": [
+      3
+    ],
+    "AI": [
+      4,
+      161,
+      170,
+      220
+    ],
+    "platforms": [
+      5,
+      91,
+      171
+    ],
+    "can": [
+      6,
+      92,
+      172
+    ],
+    "support": [
+      7,
+      93
+    ],
+    "sustainable": [
+      8,
+      175
+    ],
+    "mining": [
+      9,
+      36,
+      176
+    ],
+    "governance": [
+      10,
+      177
+    ],
+    "in": [
+      11
+    ],
+    "Ghana": [
+      12,
+      29,
+      153
+    ],
+    "through": [
+      13,
+      49,
+      194
+    ],
+    "a": [
+      14,
+      31,
+      63,
+      69,
+      158,
+      166,
+      206
+    ],
+    "collective": [
+      15,
+      113
+    ],
+    "intelligence": [
+      16,
+      114
+    ],
+    "lens,": [
+      17
+    ],
+    "with": [
+      18,
+      76
+    ],
+    "particular": [
+      19
+    ],
+    "attention": [
+      20
+    ],
+    "to": [
+      21,
+      174
+    ],
+    "AI-enabled": [
+      22
+    ],
+    "mineral": [
+      23,
+      94
+    ],
+    "detection,": [
+      24,
+      96
+    ],
+    "safety-management,": [
+      25
+    ],
+    "and": [
+      26,
+      45,
+      56,
+      83,
+      97,
+      134,
+      143,
+      184,
+      192,
+      218
+    ],
+    "traceability": [
+      27
+    ],
+    "functions.": [
+      28
+    ],
+    "offers": [
+      30
+    ],
+    "relevant": [
+      32
+    ],
+    "case": [
+      33
+    ],
+    "because": [
+      34
+    ],
+    "gold": [
+      35
+    ],
+    "remains": [
+      37,
+      118
+    ],
+    "economically": [
+      38
+    ],
+    "central": [
+      39
+    ],
+    "while": [
+      40
+    ],
+    "also": [
+      41
+    ],
+    "generating": [
+      42
+    ],
+    "severe": [
+      43
+    ],
+    "environmental": [
+      44
+    ],
+    "social": [
+      46
+    ],
+    "pressures,": [
+      47
+    ],
+    "especially": [
+      48
+    ],
+    "forest": [
+      50
+    ],
+    "loss,": [
+      51
+    ],
+    "water": [
+      52
+    ],
+    "pollution,": [
+      53
+    ],
+    "illegal": [
+      54
+    ],
+    "mining,": [
+      55
+    ],
+    "fragmented": [
+      57
+    ],
+    "regulatory": [
+      58,
+      129,
+      212
+    ],
+    "oversight.": [
+      59
+    ],
+    "The": [
+      60,
+      86,
+      149,
+      198
+    ],
+    "uses": [
+      62
+    ],
+    "qualitative": [
+      64
+    ],
+    "multi-method": [
+      65
+    ],
+    "design": [
+      66
+    ],
+    "that": [
+      67,
+      89,
+      152
+    ],
+    "combines": [
+      68
+    ],
+    "comparative": [
+      70
+    ],
+    "review": [
+      71
+    ],
+    "of": [
+      72,
+      132,
+      145,
+      160
+    ],
+    "selected": [
+      73
+    ],
+    "AI-powered": [
+      74
+    ],
+    "platforms,": [
+      75
+    ],
+    "five": [
+      77
+    ],
+    "semi-structured": [
+      78
+    ],
+    "interviews": [
+      79
+    ],
+    "involving": [
+      80
+    ],
+    "mining-sector": [
+      81
+    ],
+    "professionals": [
+      82
+    ],
+    "education/community-facing": [
+      84
+    ],
+    "participants.": [
+      85
+    ],
+    "findings": [
+      87
+    ],
+    "show": [
+      88
+    ],
+    "current": [
+      90
+    ],
+    "exploration,": [
+      95
+    ],
+    "traceability,": [
+      98
+    ],
+    "as": [
+      99,
+      101,
+      110
+    ],
+    "well": [
+      100
+    ],
+    "workplace": [
+      102
+    ],
+    "safety;": [
+      103
+    ],
+    "however,": [
+      104
+    ],
+    "they": [
+      105
+    ],
+    "do": [
+      106
+    ],
+    "not": [
+      107,
+      155
+    ],
+    "yet": [
+      108
+    ],
+    "operate": [
+      109
+    ],
+    "an": [
+      111
+    ],
+    "integrated": [
+      112
+    ],
+    "system.": [
+      115
+    ],
+    "Their": [
+      116
+    ],
+    "contribution": [
+      117
+    ],
+    "limited": [
+      119,
+      125
+    ],
+    "by": [
+      120
+    ],
+    "technological": [
+      121
+    ],
+    "fragmentation,": [
+      122
+    ],
+    "weak": [
+      123
+    ],
+    "interoperability,": [
+      124
+    ],
+    "integration": [
+      126,
+      168
+    ],
+    "into": [
+      127
+    ],
+    "Ghanaian": [
+      128
+    ],
+    "workflows,": [
+      130
+    ],
+    "exclusion": [
+      131
+    ],
+    "artisanal": [
+      133
+    ],
+    "small-scale": [
+      135
+    ],
+    "miners,": [
+      136
+    ],
+    "high": [
+      137
+    ],
+    "implementation": [
+      138
+    ],
+    "costs,": [
+      139
+    ],
+    "labour": [
+      140
+    ],
+    "displacement": [
+      141
+    ],
+    "concerns,": [
+      142
+    ],
+    "shortages": [
+      144
+    ],
+    "interdisciplinary": [
+      146
+    ],
+    "AI-mining": [
+      147
+    ],
+    "expertise.": [
+      148
+    ],
+    "paper": [
+      150
+    ],
+    "argues": [
+      151
+    ],
+    "does": [
+      154
+    ],
+    "primarily": [
+      156
+    ],
+    "face": [
+      157
+    ],
+    "lack": [
+      159
+    ],
+    "tools.": [
+      162
+    ],
+    "Rather,": [
+      163
+    ],
+    "it": [
+      164
+    ],
+    "faces": [
+      165
+    ],
+    "socio-technical": [
+      167,
+      216
+    ],
+    "problem.": [
+      169
+    ],
+    "contribute": [
+      173
+    ],
+    "only": [
+      178
+    ],
+    "when": [
+      179
+    ],
+    "institutions,": [
+      180
+    ],
+    "companies,": [
+      181
+    ],
+    "communities,": [
+      182
+    ],
+    "regulators,": [
+      183
+    ],
+    "technical": [
+      185
+    ],
+    "systems": [
+      186
+    ],
+    "share": [
+      187
+    ],
+    "data,": [
+      188
+    ],
+    "interpret": [
+      189
+    ],
+    "evidence": [
+      190
+    ],
+    "collectively,": [
+      191
+    ],
+    "act": [
+      193
+    ],
+    "transparent": [
+      195
+    ],
+    "feedback": [
+      196
+    ],
+    "loops.": [
+      197
+    ],
+    "identifies": [
+      200
+    ],
+    "practical": [
+      201
+    ],
+    "conditions": [
+      202
+    ],
+    "for": [
+      203
+    ],
+    "building": [
+      204
+    ],
+    "such": [
+      205
+    ],
+    "system,": [
+      207
+    ],
+    "including": [
+      208
+    ],
+    "interoperable": [
+      209
+    ],
+    "platform": [
+      210
+    ],
+    "design,": [
+      211
+    ],
+    "embedding,": [
+      213
+    ],
+    "ASM": [
+      214
+    ],
+    "inclusion,": [
+      215
+    ],
+    "capacity-building,": [
+      217
+    ],
+    "employment-sensitive": [
+      219
+    ],
+    "adoption.": [
+      221
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-11T1859Z",
+    "discovered_on": "2026-12-11",
+    "source": "openalex",
+    "facet": "F2",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22generative+AI%22+OR+%22generative+artificial+intelligence%22+OR+%22AI+assistant%22+OR+%22AI+adoption%22+OR+%22human-AI+collaboration%22+OR+%22AI+anxiety%22+OR+%22AI+awareness%22+OR+%22algorithmic+management%22+OR+%22generative+KI%22+OR+%22k%C3%BCnstliche+Intelligenz%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-12-04%2Cto_publication_date%3A2026-12-11%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "unclear",
+      "facet": "met",
+      "impact": "not_met",
+      "digital_lever": "met"
+    },
+    "exclusion_signals": [],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

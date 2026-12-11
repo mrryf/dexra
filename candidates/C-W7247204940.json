@@ -1,0 +1,558 @@
+{
+  "id": "C-W7247204940",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7247204940",
+  "title": "DAMPAK KECERDASAN BUATAN (ARTIFICIAL INTELLIGENCE) TERHADAP STRUKTUR PEKERJAAN DI INDONESIA: PERGESERAN PERAN MANUSIA DAN MUNCULNYA JENIS PROFESI BARU",
+  "authors": [
+    "Cinthia Ananda Putri",
+    "Adyas Rahma Primalia",
+    "Abdullah Ulil Albab",
+    "Mohammad Haikal Ibrohim S",
+    "Krisna Bayu",
+    "Sarmini Sarmini"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-05",
+  "type": "article",
+  "language": "en",
+  "doi": "10.23969/jp.v11i04.77995",
+  "url": "https://doi.org/10.23969/jp.v11i04.77995",
+  "found_on": "Pendas Jurnal Ilmiah Pendidikan Dasar",
+  "abstract_inverted_index": {
+    "The": [
+      0,
+      196
+    ],
+    "development": [
+      1
+    ],
+    "of": [
+      2,
+      38,
+      63,
+      69,
+      76,
+      107,
+      154,
+      208
+    ],
+    "artificial": [
+      3
+    ],
+    "intelligence": [
+      4
+    ],
+    "(AI),": [
+      5
+    ],
+    "particularly": [
+      6
+    ],
+    "generative": [
+      7,
+      64
+    ],
+    "AI,": [
+      8
+    ],
+    "has": [
+      9
+    ],
+    "brought": [
+      10
+    ],
+    "changes": [
+      11,
+      24,
+      141
+    ],
+    "to": [
+      12,
+      28,
+      59,
+      117,
+      126,
+      139
+    ],
+    "the": [
+      13,
+      29,
+      36,
+      61,
+      67,
+      74,
+      118,
+      147,
+      152,
+      203
+    ],
+    "ways": [
+      14
+    ],
+    "in": [
+      15,
+      71,
+      82,
+      94,
+      132,
+      142,
+      189
+    ],
+    "which": [
+      16
+    ],
+    "work": [
+      17
+    ],
+    "is": [
+      18
+    ],
+    "designed,": [
+      19
+    ],
+    "distributed,": [
+      20
+    ],
+    "and": [
+      21,
+      48,
+      54,
+      92,
+      114,
+      160,
+      166,
+      182,
+      206
+    ],
+    "performed.": [
+      22
+    ],
+    "These": [
+      23
+    ],
+    "are": [
+      25,
+      137
+    ],
+    "not": [
+      26,
+      129,
+      170
+    ],
+    "limited": [
+      27
+    ],
+    "potential": [
+      30
+    ],
+    "for": [
+      31,
+      51
+    ],
+    "automation": [
+      32
+    ],
+    "but": [
+      33
+    ],
+    "also": [
+      34
+    ],
+    "involve": [
+      35
+    ],
+    "use": [
+      37
+    ],
+    "AI": [
+      39,
+      65,
+      127
+    ],
+    "as": [
+      40,
+      186
+    ],
+    "an": [
+      41
+    ],
+    "assistive": [
+      42
+    ],
+    "tool": [
+      43
+    ],
+    "that": [
+      44,
+      124,
+      191
+    ],
+    "enhances": [
+      45
+    ],
+    "workers'": [
+      46,
+      161
+    ],
+    "capabilities": [
+      47
+    ],
+    "creates": [
+      49
+    ],
+    "demand": [
+      50
+    ],
+    "new": [
+      52
+    ],
+    "competencies": [
+      53
+    ],
+    "professions.": [
+      55
+    ],
+    "This": [
+      56,
+      96,
+      174
+    ],
+    "article": [
+      57,
+      175
+    ],
+    "aims": [
+      58
+    ],
+    "analyze": [
+      60
+    ],
+    "impact": [
+      62,
+      149
+    ],
+    "on": [
+      66,
+      80,
+      151
+    ],
+    "structure": [
+      68
+    ],
+    "employment": [
+      70,
+      90
+    ],
+    "Indonesia": [
+      72
+    ],
+    "from": [
+      73,
+      111
+    ],
+    "perspective": [
+      75
+    ],
+    "social": [
+      77
+    ],
+    "change,": [
+      78
+    ],
+    "focusing": [
+      79
+    ],
+    "shifts": [
+      81
+    ],
+    "human": [
+      83
+    ],
+    "roles,": [
+      84
+    ],
+    "task": [
+      85,
+      144
+    ],
+    "transformation,": [
+      86
+    ],
+    "digital": [
+      87
+    ],
+    "economic": [
+      88
+    ],
+    "opportunities,": [
+      89
+    ],
+    "risks,": [
+      91
+    ],
+    "disparities": [
+      93
+    ],
+    "access.": [
+      95
+    ],
+    "manuscript": [
+      97
+    ],
+    "adopts": [
+      98
+    ],
+    "a": [
+      99,
+      103
+    ],
+    "qualitative": [
+      100
+    ],
+    "approach": [
+      101
+    ],
+    "through": [
+      102
+    ],
+    "narrative-integrative": [
+      104
+    ],
+    "literature": [
+      105,
+      122
+    ],
+    "review": [
+      106
+    ],
+    "scholarly": [
+      108
+    ],
+    "articles,": [
+      109
+    ],
+    "reports": [
+      110
+    ],
+    "international": [
+      112
+    ],
+    "organizations,": [
+      113
+    ],
+    "publications": [
+      115
+    ],
+    "relevant": [
+      116,
+      209
+    ],
+    "Indonesian": [
+      119
+    ],
+    "context.": [
+      120
+    ],
+    "Preliminary": [
+      121
+    ],
+    "suggests": [
+      123
+    ],
+    "exposure": [
+      125
+    ],
+    "does": [
+      128
+    ],
+    "necessarily": [
+      130
+    ],
+    "result": [
+      131
+    ],
+    "job": [
+      133,
+      156
+    ],
+    "losses.": [
+      134
+    ],
+    "Most": [
+      135
+    ],
+    "occupations": [
+      136
+    ],
+    "likely": [
+      138
+    ],
+    "experience": [
+      140
+    ],
+    "their": [
+      143
+    ],
+    "composition,": [
+      145
+    ],
+    "while": [
+      146
+    ],
+    "actual": [
+      148
+    ],
+    "depends": [
+      150
+    ],
+    "level": [
+      153
+    ],
+    "adoption,": [
+      155
+    ],
+    "characteristics,": [
+      157
+    ],
+    "organizational": [
+      158,
+      179
+    ],
+    "decisions,": [
+      159
+    ],
+    "preparedness.": [
+      162
+    ],
+    "Furthermore,": [
+      163
+    ],
+    "productivity": [
+      164
+    ],
+    "gains": [
+      165
+    ],
+    "emerging": [
+      167
+    ],
+    "opportunities": [
+      168
+    ],
+    "may": [
+      169
+    ],
+    "be": [
+      171,
+      200
+    ],
+    "distributed": [
+      172
+    ],
+    "equally.": [
+      173
+    ],
+    "identifies": [
+      176
+    ],
+    "skills": [
+      177
+    ],
+    "readiness,": [
+      178
+    ],
+    "governance,": [
+      180
+    ],
+    "education,": [
+      181
+    ],
+    "worker": [
+      183
+    ],
+    "protection": [
+      184
+    ],
+    "policies": [
+      185
+    ],
+    "essential": [
+      187
+    ],
+    "elements": [
+      188
+    ],
+    "ensuring": [
+      190
+    ],
+    "AI-driven": [
+      192
+    ],
+    "transformation": [
+      193
+    ],
+    "proceeds": [
+      194
+    ],
+    "inclusively.": [
+      195
+    ],
+    "final": [
+      197
+    ],
+    "synthesis": [
+      198
+    ],
+    "will": [
+      199
+    ],
+    "refined": [
+      201
+    ],
+    "following": [
+      202
+    ],
+    "systematic": [
+      204
+    ],
+    "identification": [
+      205
+    ],
+    "selection": [
+      207
+    ],
+    "literature.": [
+      210
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-11T1859Z",
+    "discovered_on": "2026-12-11",
+    "source": "openalex",
+    "facet": "F2",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22generative+AI%22+OR+%22generative+artificial+intelligence%22+OR+%22AI+assistant%22+OR+%22AI+adoption%22+OR+%22human-AI+collaboration%22+OR+%22AI+anxiety%22+OR+%22AI+awareness%22+OR+%22algorithmic+management%22+OR+%22generative+KI%22+OR+%22k%C3%BCnstliche+Intelligenz%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-12-04%2Cto_publication_date%3A2026-12-11%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "unclear",
+      "facet": "met",
+      "impact": "unclear",
+      "digital_lever": "met"
+    },
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Recommend rejection",
+    "reason": "The article is a narrative literature review of how generative AI changes the structure of employment in Indonesia. It looks at job roles, task composition, new professions, labour-market risks and unequal access at the level of society and the economy. It does not study employees' experience of a digital workplace. The impact criterion, which screening left unclear, tips the recommendation. The outcomes are employment and job-structure shifts, not psychological, performance-related or usage-related effects on employees. Productivity is mentioned only in passing. Work context is also unclear, because the population is the general labour market and not white-collar or knowledge work. The facet and lever criteria are met only loosely, since AI is the cause but is not treated as a workplace tool that can be shaped by design. The abstract also says the synthesis is still preliminary."
+  },
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

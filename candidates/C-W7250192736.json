@@ -1,0 +1,502 @@
+{
+  "id": "C-W7250192736",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7250192736",
+  "title": "Spirituality in the Age of Automation: Servant Leadership as a Buffer Against AI-Induced Career Anxiety and Quiet Quitting",
+  "authors": [
+    "Luqman Khan"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-08",
+  "type": "article",
+  "language": "en",
+  "doi": null,
+  "url": "https://restitutionlawreview.co.uk/index.php/rlr/article/view/437",
+  "found_on": "Restitution Law Review",
+  "abstract_inverted_index": {
+    "Rapid": [
+      0
+    ],
+    "advances": [
+      1
+    ],
+    "in": [
+      2,
+      70,
+      87
+    ],
+    "artificial": [
+      3
+    ],
+    "intelligence": [
+      4
+    ],
+    "(AI)": [
+      5
+    ],
+    "are": [
+      6,
+      191
+    ],
+    "reshaping": [
+      7
+    ],
+    "careers,": [
+      8
+    ],
+    "and": [
+      9,
+      18,
+      36,
+      40,
+      55,
+      82,
+      98,
+      119,
+      189
+    ],
+    "many": [
+      10
+    ],
+    "employees": [
+      11,
+      69
+    ],
+    "respond": [
+      12
+    ],
+    "with": [
+      13,
+      30
+    ],
+    "worry": [
+      14
+    ],
+    "about": [
+      15
+    ],
+    "skill": [
+      16
+    ],
+    "obsolescence": [
+      17
+    ],
+    "job": [
+      19
+    ],
+    "loss.": [
+      20
+    ],
+    "This": [
+      21
+    ],
+    "study": [
+      22
+    ],
+    "examines": [
+      23
+    ],
+    "whether": [
+      24,
+      37
+    ],
+    "AI-induced": [
+      25,
+      103
+    ],
+    "career": [
+      26,
+      104,
+      134
+    ],
+    "anxiety": [
+      27,
+      105,
+      135,
+      145
+    ],
+    "is": [
+      28
+    ],
+    "associated": [
+      29
+    ],
+    "quiet": [
+      31,
+      108,
+      127
+    ],
+    "quitting": [
+      32,
+      109,
+      158
+    ],
+    "(minimal,": [
+      33
+    ],
+    "role-bound": [
+      34
+    ],
+    "effort),": [
+      35
+    ],
+    "servant": [
+      38,
+      114,
+      129,
+      147,
+      166
+    ],
+    "leadership": [
+      39,
+      115,
+      130,
+      148,
+      167,
+      176
+    ],
+    "workplace": [
+      41,
+      120
+    ],
+    "spirituality": [
+      42,
+      121
+    ],
+    "act": [
+      43
+    ],
+    "as": [
+      44
+    ],
+    "resources": [
+      45
+    ],
+    "that": [
+      46,
+      102,
+      173
+    ],
+    "reduce": [
+      47
+    ],
+    "this": [
+      48
+    ],
+    "strain.": [
+      49
+    ],
+    "Using": [
+      50
+    ],
+    "the": [
+      51,
+      156,
+      180
+    ],
+    "Job": [
+      52
+    ],
+    "Demands–Resources": [
+      53
+    ],
+    "model": [
+      54
+    ],
+    "Conservation": [
+      56
+    ],
+    "of": [
+      57,
+      183
+    ],
+    "Resources": [
+      58
+    ],
+    "theory,": [
+      59
+    ],
+    "five": [
+      60,
+      71
+    ],
+    "hypotheses": [
+      61
+    ],
+    "were": [
+      62
+    ],
+    "tested": [
+      63
+    ],
+    "on": [
+      64
+    ],
+    "survey": [
+      65
+    ],
+    "data": [
+      66
+    ],
+    "from": [
+      67
+    ],
+    "300": [
+      68
+    ],
+    "sectors.": [
+      72
+    ],
+    "The": [
+      73,
+      170
+    ],
+    "measures": [
+      74
+    ],
+    "showed": [
+      75,
+      101,
+      141
+    ],
+    "good": [
+      76
+    ],
+    "reliability": [
+      77
+    ],
+    "(Cronbach's": [
+      78
+    ],
+    "α": [
+      79
+    ],
+    "=": [
+      80,
+      92,
+      111,
+      117,
+      123,
+      137,
+      151,
+      154
+    ],
+    ".85–.87)": [
+      81
+    ],
+    "a": [
+      83,
+      142
+    ],
+    "clear": [
+      84
+    ],
+    "four-factor": [
+      85
+    ],
+    "structure": [
+      86
+    ],
+    "exploratory": [
+      88
+    ],
+    "factor": [
+      89
+    ],
+    "analysis": [
+      90
+    ],
+    "(KMO": [
+      91
+    ],
+    ".92;": [
+      93
+    ],
+    "58.1%": [
+      94
+    ],
+    "variance": [
+      95
+    ],
+    "explained).": [
+      96
+    ],
+    "Correlation": [
+      97
+    ],
+    "regression": [
+      99,
+      140
+    ],
+    "analyses": [
+      100
+    ],
+    "positively": [
+      106
+    ],
+    "predicted": [
+      107,
+      125,
+      132
+    ],
+    "(β": [
+      110,
+      116,
+      122,
+      136,
+      150
+    ],
+    ".47),": [
+      112
+    ],
+    "while": [
+      113
+    ],
+    "−.48)": [
+      118
+    ],
+    "−.45)": [
+      124
+    ],
+    "lower": [
+      126,
+      133
+    ],
+    "quitting;": [
+      128
+    ],
+    "also": [
+      131
+    ],
+    "−.33).": [
+      138
+    ],
+    "Moderated": [
+      139
+    ],
+    "significant": [
+      143
+    ],
+    "AI": [
+      144
+    ],
+    "×": [
+      146
+    ],
+    "interaction": [
+      149
+    ],
+    "−.17,": [
+      152
+    ],
+    "ΔR²": [
+      153
+    ],
+    ".029):": [
+      155
+    ],
+    "anxiety–quiet": [
+      157
+    ],
+    "link": [
+      159
+    ],
+    "was": [
+      160,
+      168
+    ],
+    "weaker,": [
+      161
+    ],
+    "though": [
+      162
+    ],
+    "not": [
+      163
+    ],
+    "eliminated,": [
+      164
+    ],
+    "where": [
+      165
+    ],
+    "high.": [
+      169
+    ],
+    "findings": [
+      171
+    ],
+    "suggest": [
+      172
+    ],
+    "people-centred,": [
+      174
+    ],
+    "values-driven": [
+      175
+    ],
+    "can": [
+      177
+    ],
+    "partly": [
+      178
+    ],
+    "buffer": [
+      179
+    ],
+    "behavioural": [
+      181
+    ],
+    "costs": [
+      182
+    ],
+    "automation-related": [
+      184
+    ],
+    "anxiety.": [
+      185
+    ],
+    "Implications": [
+      186
+    ],
+    "for": [
+      187
+    ],
+    "managers": [
+      188
+    ],
+    "limitations": [
+      190
+    ],
+    "discussed.": [
+      192
+    ]
+  },
+  "no_doi": true,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-11T1859Z",
+    "discovered_on": "2026-12-11",
+    "source": "openalex",
+    "facet": "F2",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22generative+AI%22+OR+%22generative+artificial+intelligence%22+OR+%22AI+assistant%22+OR+%22AI+adoption%22+OR+%22human-AI+collaboration%22+OR+%22AI+anxiety%22+OR+%22AI+awareness%22+OR+%22algorithmic+management%22+OR+%22generative+KI%22+OR+%22k%C3%BCnstliche+Intelligenz%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-12-04%2Cto_publication_date%3A2026-12-11%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "met",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "not_met"
+    },
+    "exclusion_signals": [],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

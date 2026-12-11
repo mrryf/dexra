@@ -1,0 +1,764 @@
+{
+  "id": "C-W7242584369",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7242584369",
+  "title": "Artificial Intelligence Adoption and Business Productivity in Uganda: Evidence from Formal Firms",
+  "authors": [
+    "Moses Kabaireho"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-04",
+  "type": "article",
+  "language": "en",
+  "doi": "10.37284/eajbe.9.4.6469",
+  "url": "https://doi.org/10.37284/eajbe.9.4.6469",
+  "found_on": "East African Journal of Business and Economics",
+  "abstract_inverted_index": {
+    "Artificial": [
+      0,
+      52
+    ],
+    "Intelligence": [
+      1,
+      53
+    ],
+    "is": [
+      2,
+      261
+    ],
+    "increasingly": [
+      3
+    ],
+    "recognised": [
+      4
+    ],
+    "as": [
+      5,
+      104,
+      164
+    ],
+    "an": [
+      6
+    ],
+    "important": [
+      7
+    ],
+    "technology": [
+      8
+    ],
+    "for": [
+      9
+    ],
+    "improving": [
+      10
+    ],
+    "business": [
+      11,
+      39,
+      59,
+      83,
+      155,
+      170,
+      206,
+      248,
+      312,
+      339
+    ],
+    "productivity": [
+      12,
+      40,
+      60,
+      84,
+      207,
+      226,
+      277,
+      340
+    ],
+    "through": [
+      13,
+      208
+    ],
+    "automation,": [
+      14,
+      175
+    ],
+    "data": [
+      15,
+      109,
+      238,
+      302,
+      329
+    ],
+    "analysis,": [
+      16
+    ],
+    "decision-making,": [
+      17
+    ],
+    "innovation,": [
+      18
+    ],
+    "and": [
+      19,
+      35,
+      55,
+      75,
+      124,
+      127,
+      154,
+      174,
+      191,
+      222,
+      242,
+      270,
+      300,
+      314,
+      319,
+      327,
+      338
+    ],
+    "process": [
+      20
+    ],
+    "optimisation.": [
+      21
+    ],
+    "However,": [
+      22,
+      225
+    ],
+    "despite": [
+      23
+    ],
+    "growing": [
+      24
+    ],
+    "global": [
+      25
+    ],
+    "adoption,": [
+      26
+    ],
+    "empirical": [
+      27
+    ],
+    "evidence": [
+      28
+    ],
+    "on": [
+      29,
+      82,
+      232,
+      279
+    ],
+    "the": [
+      30,
+      67,
+      70,
+      77,
+      105,
+      132,
+      202,
+      280,
+      333
+    ],
+    "extent": [
+      31,
+      71
+    ],
+    "of": [
+      32,
+      72,
+      79,
+      108,
+      213,
+      245,
+      282
+    ],
+    "AI": [
+      33,
+      73,
+      80,
+      139,
+      160,
+      199,
+      246,
+      254,
+      294,
+      310,
+      336
+    ],
+    "adoption": [
+      34,
+      54,
+      74,
+      81,
+      140,
+      177,
+      200,
+      255,
+      286,
+      337
+    ],
+    "its": [
+      36,
+      56,
+      274
+    ],
+    "contribution": [
+      37,
+      275
+    ],
+    "to": [
+      38,
+      131,
+      204,
+      230,
+      276,
+      330
+    ],
+    "among": [
+      41,
+      61,
+      85,
+      141,
+      256
+    ],
+    "formal": [
+      42,
+      62,
+      86,
+      142,
+      257,
+      305
+    ],
+    "firms": [
+      43,
+      63,
+      87,
+      143,
+      258,
+      306
+    ],
+    "in": [
+      44,
+      64,
+      88,
+      144,
+      161,
+      235,
+      259,
+      316,
+      341
+    ],
+    "developing": [
+      45,
+      262
+    ],
+    "countries": [
+      46
+    ],
+    "remains": [
+      47
+    ],
+    "limited.": [
+      48
+    ],
+    "This": [
+      49
+    ],
+    "study": [
+      50,
+      68,
+      91,
+      99,
+      133,
+      251,
+      289
+    ],
+    "examined": [
+      51,
+      76
+    ],
+    "relationship": [
+      57,
+      334
+    ],
+    "with": [
+      58,
+      101
+    ],
+    "Uganda.": [
+      65,
+      89,
+      342
+    ],
+    "Specifically,": [
+      66
+    ],
+    "assessed": [
+      69
+    ],
+    "effect": [
+      78
+    ],
+    "The": [
+      90,
+      135,
+      194,
+      250,
+      288
+    ],
+    "adopted": [
+      92
+    ],
+    "a": [
+      93,
+      97,
+      268
+    ],
+    "qualitative": [
+      94
+    ],
+    "approach": [
+      95
+    ],
+    "using": [
+      96
+    ],
+    "case": [
+      98
+    ],
+    "design,": [
+      100
+    ],
+    "documentary": [
+      102
+    ],
+    "review": [
+      103
+    ],
+    "main": [
+      106
+    ],
+    "method": [
+      107
+    ],
+    "collection.": [
+      110
+    ],
+    "Evidence": [
+      111
+    ],
+    "was": [
+      112,
+      146,
+      178
+    ],
+    "purposively": [
+      113
+    ],
+    "selected": [
+      114
+    ],
+    "from": [
+      115
+    ],
+    "peer-reviewed": [
+      116
+    ],
+    "studies,": [
+      117
+    ],
+    "government": [
+      118,
+      292
+    ],
+    "reports,": [
+      119,
+      126
+    ],
+    "policy": [
+      120
+    ],
+    "documents,": [
+      121
+    ],
+    "statistical": [
+      122
+    ],
+    "publications": [
+      123
+    ],
+    "institutional": [
+      125
+    ],
+    "analysed": [
+      128
+    ],
+    "thematically": [
+      129
+    ],
+    "according": [
+      130
+    ],
+    "objectives.": [
+      134
+    ],
+    "findings": [
+      136,
+      195
+    ],
+    "indicated": [
+      137,
+      197
+    ],
+    "that": [
+      138,
+      198,
+      253,
+      291
+    ],
+    "Uganda": [
+      145,
+      260
+    ],
+    "emerging": [
+      147
+    ],
+    "but": [
+      148,
+      263
+    ],
+    "remained": [
+      149
+    ],
+    "uneven": [
+      150
+    ],
+    "across": [
+      151
+    ],
+    "firms,": [
+      152
+    ],
+    "sectors": [
+      153
+    ],
+    "functions.": [
+      156
+    ],
+    "Firms": [
+      157
+    ],
+    "were": [
+      158,
+      228
+    ],
+    "applying": [
+      159
+    ],
+    "areas": [
+      162
+    ],
+    "such": [
+      163
+    ],
+    "financial": [
+      165,
+      187
+    ],
+    "management,": [
+      166,
+      303
+    ],
+    "customer": [
+      167
+    ],
+    "engagement,": [
+      168
+    ],
+    "marketing,": [
+      169
+    ],
+    "analytics,": [
+      171
+    ],
+    "service": [
+      172
+    ],
+    "delivery": [
+      173
+    ],
+    "although": [
+      176
+    ],
+    "constrained": [
+      179
+    ],
+    "by": [
+      180
+    ],
+    "limited": [
+      181
+    ],
+    "technical": [
+      182
+    ],
+    "skills,": [
+      183,
+      236
+    ],
+    "inadequate": [
+      184
+    ],
+    "digital": [
+      185,
+      296
+    ],
+    "infrastructure,": [
+      186,
+      237,
+      297
+    ],
+    "limitations,": [
+      188
+    ],
+    "organisational": [
+      189,
+      240,
+      320
+    ],
+    "readiness": [
+      190
+    ],
+    "regulatory": [
+      192
+    ],
+    "challenges.": [
+      193
+    ],
+    "further": [
+      196
+    ],
+    "has": [
+      201,
+      264
+    ],
+    "potential": [
+      203
+    ],
+    "improve": [
+      205
+    ],
+    "enhanced": [
+      209
+    ],
+    "operational": [
+      210
+    ],
+    "efficiency,": [
+      211
+    ],
+    "automation": [
+      212
+    ],
+    "routine": [
+      214
+    ],
+    "activities,": [
+      215
+    ],
+    "improved": [
+      216
+    ],
+    "employee": [
+      217,
+      317
+    ],
+    "performance,": [
+      218
+    ],
+    "better": [
+      219
+    ],
+    "resource": [
+      220
+    ],
+    "utilisation": [
+      221
+    ],
+    "strengthened": [
+      223
+    ],
+    "decision-making.": [
+      224
+    ],
+    "benefits": [
+      227
+    ],
+    "found": [
+      229
+    ],
+    "depend": [
+      231
+    ],
+    "complementary": [
+      233
+    ],
+    "investments": [
+      234
+    ],
+    "systems,": [
+      239
+    ],
+    "capabilities": [
+      241,
+      318
+    ],
+    "effective": [
+      243
+    ],
+    "integration": [
+      244
+    ],
+    "into": [
+      247,
+      311
+    ],
+    "processes.": [
+      249
+    ],
+    "concludes": [
+      252
+    ],
+    "not": [
+      265
+    ],
+    "yet": [
+      266
+    ],
+    "reached": [
+      267
+    ],
+    "mature": [
+      269
+    ],
+    "widespread": [
+      271
+    ],
+    "level,": [
+      272
+    ],
+    "while": [
+      273,
+      304
+    ],
+    "depends": [
+      278
+    ],
+    "effectiveness": [
+      281
+    ],
+    "implementation": [
+      283
+    ],
+    "rather": [
+      284
+    ],
+    "than": [
+      285
+    ],
+    "alone.": [
+      287
+    ],
+    "recommends": [
+      290
+    ],
+    "strengthen": [
+      293
+    ],
+    "governance,": [
+      295
+    ],
+    "skills": [
+      298
+    ],
+    "development": [
+      299
+    ],
+    "responsible": [
+      301
+    ],
+    "should": [
+      307,
+      324
+    ],
+    "strategically": [
+      308
+    ],
+    "integrate": [
+      309
+    ],
+    "processes": [
+      313
+    ],
+    "invest": [
+      315
+    ],
+    "readiness.": [
+      321
+    ],
+    "Future": [
+      322
+    ],
+    "studies": [
+      323
+    ],
+    "use": [
+      325
+    ],
+    "firm-level": [
+      326
+    ],
+    "longitudinal": [
+      328
+    ],
+    "empirically": [
+      331
+    ],
+    "estimate": [
+      332
+    ],
+    "between": [
+      335
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-11T1859Z",
+    "discovered_on": "2026-12-11",
+    "source": "openalex",
+    "facet": "F2",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22generative+AI%22+OR+%22generative+artificial+intelligence%22+OR+%22AI+assistant%22+OR+%22AI+adoption%22+OR+%22human-AI+collaboration%22+OR+%22AI+anxiety%22+OR+%22AI+awareness%22+OR+%22algorithmic+management%22+OR+%22generative+KI%22+OR+%22k%C3%BCnstliche+Intelligenz%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-12-04%2Cto_publication_date%3A2026-12-11%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "not_met",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "met"
+    },
+    "exclusion_signals": [],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

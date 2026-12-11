@@ -1,0 +1,646 @@
+{
+  "id": "C-W7250222217",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7250222217",
+  "title": "Beyond Technological Adoption: Why AI Investment Does Not Always Translate into Better Jobs",
+  "authors": [
+    "Sarfaraz Abdullah"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-10",
+  "type": "preprint",
+  "language": "en",
+  "doi": "10.21203/rs.3.rs-12033157/v1",
+  "url": "https://doi.org/10.21203/rs.3.rs-12033157/v1",
+  "found_on": "Research Square",
+  "abstract_inverted_index": {
+    "Governments": [
+      0
+    ],
+    "and": [
+      1,
+      32,
+      53,
+      74,
+      76,
+      78,
+      92,
+      115,
+      129,
+      142,
+      160,
+      178,
+      204,
+      223,
+      234
+    ],
+    "firms": [
+      2
+    ],
+    "increasingly": [
+      3
+    ],
+    "present": [
+      4
+    ],
+    "investment": [
+      5
+    ],
+    "in": [
+      6,
+      61,
+      94
+    ],
+    "artificial": [
+      7
+    ],
+    "intelligence": [
+      8
+    ],
+    "(AI)": [
+      9
+    ],
+    "as": [
+      10,
+      16,
+      18,
+      226
+    ],
+    "a": [
+      11,
+      58,
+      143,
+      174,
+      217
+    ],
+    "route": [
+      12
+    ],
+    "to": [
+      13,
+      121
+    ],
+    "better": [
+      14
+    ],
+    "work": [
+      15
+    ],
+    "well": [
+      17
+    ],
+    "higher": [
+      19
+    ],
+    "productivity.": [
+      20
+    ],
+    "The": [
+      21,
+      185,
+      211
+    ],
+    "premise": [
+      22
+    ],
+    "is": [
+      23,
+      39,
+      83,
+      170,
+      183,
+      187,
+      192,
+      197,
+      216
+    ],
+    "seldom": [
+      24
+    ],
+    "argued,": [
+      25
+    ],
+    "yet": [
+      26
+    ],
+    "it": [
+      27,
+      56
+    ],
+    "underlies": [
+      28
+    ],
+    "national": [
+      29,
+      86,
+      113
+    ],
+    "digital": [
+      30
+    ],
+    "scoreboards": [
+      31
+    ],
+    "much": [
+      33
+    ],
+    "managerial": [
+      34
+    ],
+    "rhetoric:": [
+      35
+    ],
+    "once": [
+      36,
+      180
+    ],
+    "the": [
+      37,
+      161,
+      195,
+      227
+    ],
+    "technology": [
+      38,
+      233
+    ],
+    "adopted,": [
+      40
+    ],
+    "jobs": [
+      41
+    ],
+    "will": [
+      42
+    ],
+    "improve.": [
+      43
+    ],
+    "This": [
+      44
+    ],
+    "article": [
+      45,
+      212
+    ],
+    "challenges": [
+      46
+    ],
+    "that": [
+      47,
+      99,
+      214
+    ],
+    "premise.": [
+      48
+    ],
+    "Building": [
+      49
+    ],
+    "on": [
+      50,
+      103,
+      173,
+      232
+    ],
+    "sociomaterial,": [
+      51
+    ],
+    "task-based": [
+      52
+    ],
+    "job-quality": [
+      54
+    ],
+    "scholarship,": [
+      55
+    ],
+    "proposes": [
+      57,
+      224
+    ],
+    "translation": [
+      59,
+      225
+    ],
+    "model": [
+      60
+    ],
+    "which": [
+      62,
+      230
+    ],
+    "adoption": [
+      63,
+      147,
+      215
+    ],
+    "reaches": [
+      64
+    ],
+    "workers": [
+      65
+    ],
+    "only": [
+      66
+    ],
+    "through": [
+      67,
+      229
+    ],
+    "three": [
+      68
+    ],
+    "organizational": [
+      69
+    ],
+    "channels": [
+      70
+    ],
+    "(task": [
+      71
+    ],
+    "reallocation,": [
+      72
+    ],
+    "control": [
+      73
+    ],
+    "discretion,": [
+      75
+    ],
+    "skill": [
+      77
+    ],
+    "voice": [
+      79
+    ],
+    "formation)": [
+      80
+    ],
+    "whose": [
+      81
+    ],
+    "operation": [
+      82
+    ],
+    "conditioned": [
+      84
+    ],
+    "by": [
+      85
+    ],
+    "institutions.": [
+      87
+    ],
+    "Four": [
+      88
+    ],
+    "hypotheses": [
+      89
+    ],
+    "are": [
+      90
+    ],
+    "derived": [
+      91
+    ],
+    "examined": [
+      93
+    ],
+    "an": [
+      95
+    ],
+    "exploratory": [
+      96
+    ],
+    "cross-national": [
+      97
+    ],
+    "design": [
+      98
+    ],
+    "combines": [
+      100
+    ],
+    "public": [
+      101
+    ],
+    "data": [
+      102
+    ],
+    "enterprise": [
+      104
+    ],
+    "AI": [
+      105,
+      238
+    ],
+    "adoption,": [
+      106
+    ],
+    "in-work": [
+      107,
+      151
+    ],
+    "poverty,": [
+      108
+    ],
+    "limited-duration": [
+      109
+    ],
+    "contracts,": [
+      110
+    ],
+    "part-time": [
+      111
+    ],
+    "employment,": [
+      112
+    ],
+    "income": [
+      114
+    ],
+    "collective": [
+      116
+    ],
+    "bargaining": [
+      117,
+      190
+    ],
+    "coverage": [
+      118,
+      191
+    ],
+    "for": [
+      119,
+      220
+    ],
+    "up": [
+      120
+    ],
+    "27": [
+      122
+    ],
+    "European": [
+      123
+    ],
+    "Union": [
+      124
+    ],
+    "countries.": [
+      125
+    ],
+    "Analysis": [
+      126
+    ],
+    "uses": [
+      127
+    ],
+    "bootstrapped": [
+      128
+    ],
+    "rank-based": [
+      130
+    ],
+    "correlations,": [
+      131
+    ],
+    "regression": [
+      132
+    ],
+    "with": [
+      133,
+      149
+    ],
+    "heteroskedasticity-consistent": [
+      134
+    ],
+    "errors,": [
+      135
+    ],
+    "permutation": [
+      136
+    ],
+    "tests,": [
+      137
+    ],
+    "influence": [
+      138
+    ],
+    "diagnostics,": [
+      139
+    ],
+    "multiplicity": [
+      140
+    ],
+    "adjustment": [
+      141
+    ],
+    "specification": [
+      144
+    ],
+    "curve.": [
+      145
+    ],
+    "Higher": [
+      146
+    ],
+    "coincides": [
+      148
+    ],
+    "lower": [
+      150
+    ],
+    "poverty": [
+      152
+    ],
+    "(r": [
+      153
+    ],
+    "=": [
+      154,
+      158
+    ],
+    "−": [
+      155
+    ],
+    "0.46,": [
+      156
+    ],
+    "n": [
+      157
+    ],
+    "20)": [
+      159
+    ],
+    "sign": [
+      162
+    ],
+    "survives": [
+      163
+    ],
+    "all": [
+      164
+    ],
+    "16": [
+      165
+    ],
+    "specifications,": [
+      166
+    ],
+    "but": [
+      167
+    ],
+    "statistical": [
+      168
+    ],
+    "support": [
+      169
+    ],
+    "thin,": [
+      171
+    ],
+    "depends": [
+      172
+    ],
+    "few": [
+      175
+    ],
+    "influential": [
+      176
+    ],
+    "countries": [
+      177
+    ],
+    "weakens": [
+      179
+    ],
+    "Holm": [
+      181
+    ],
+    "correction": [
+      182
+    ],
+    "applied.": [
+      184
+    ],
+    "association": [
+      186
+    ],
+    "steeper": [
+      188
+    ],
+    "where": [
+      189
+    ],
+    "high,": [
+      193
+    ],
+    "although": [
+      194
+    ],
+    "interaction": [
+      196
+    ],
+    "imprecise.": [
+      198
+    ],
+    "Adoption": [
+      199
+    ],
+    "differs": [
+      200
+    ],
+    "strongly": [
+      201
+    ],
+    "across": [
+      202
+    ],
+    "regional": [
+      203
+    ],
+    "institutional": [
+      205
+    ],
+    "groupings,": [
+      206
+    ],
+    "whereas": [
+      207
+    ],
+    "outcomes": [
+      208
+    ],
+    "differ": [
+      209
+    ],
+    "little.": [
+      210
+    ],
+    "concludes": [
+      213
+    ],
+    "poor": [
+      218
+    ],
+    "proxy": [
+      219
+    ],
+    "job": [
+      221
+    ],
+    "quality": [
+      222
+    ],
+    "unit": [
+      228
+    ],
+    "research": [
+      231
+    ],
+    "organizing": [
+      235
+    ],
+    "should": [
+      236
+    ],
+    "approach": [
+      237
+    ],
+    "at": [
+      239
+    ],
+    "work.": [
+      240
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-11T1859Z",
+    "discovered_on": "2026-12-11",
+    "source": "openalex",
+    "facet": "F2",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22generative+AI%22+OR+%22generative+artificial+intelligence%22+OR+%22AI+assistant%22+OR+%22AI+adoption%22+OR+%22human-AI+collaboration%22+OR+%22AI+anxiety%22+OR+%22AI+awareness%22+OR+%22algorithmic+management%22+OR+%22generative+KI%22+OR+%22k%C3%BCnstliche+Intelligenz%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-12-04%2Cto_publication_date%3A2026-12-11%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "unclear",
+      "facet": "met",
+      "impact": "not_met",
+      "digital_lever": "met"
+    },
+    "exclusion_signals": [],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

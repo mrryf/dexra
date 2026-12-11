@@ -1,0 +1,668 @@
+{
+  "id": "C-W7244847404",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7244847404",
+  "title": "Digital Economy, Artificial Intelligence Adoption and Productivity Growth in Nigeria",
+  "authors": [
+    "Mgbomene Chukunalu",
+    "Marcus Ifeanyi Ossaiugbo",
+    "Innocent Adinebo Katule"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-05",
+  "type": "article",
+  "language": "en",
+  "doi": "10.9734/air/2026/v27i61800",
+  "url": "https://doi.org/10.9734/air/2026/v27i61800",
+  "found_on": "Advances in Research",
+  "abstract_inverted_index": {
+    "Nigeria’s": [
+      0
+    ],
+    "digital": [
+      1,
+      40,
+      132,
+      210,
+      228
+    ],
+    "landscape": [
+      2
+    ],
+    "has": [
+      3
+    ],
+    "expanded": [
+      4
+    ],
+    "rapidly": [
+      5
+    ],
+    "through": [
+      6,
+      49
+    ],
+    "wider": [
+      7
+    ],
+    "connectivity,": [
+      8
+    ],
+    "platform-based": [
+      9
+    ],
+    "services": [
+      10
+    ],
+    "and": [
+      11,
+      44,
+      56,
+      70,
+      78,
+      109,
+      134,
+      161,
+      169,
+      214,
+      236
+    ],
+    "growing": [
+      12
+    ],
+    "policy": [
+      13
+    ],
+    "attention": [
+      14
+    ],
+    "to": [
+      15,
+      118,
+      127,
+      195
+    ],
+    "artificial": [
+      16
+    ],
+    "intelligence": [
+      17
+    ],
+    "(AI),": [
+      18
+    ],
+    "but": [
+      19
+    ],
+    "it": [
+      20
+    ],
+    "remains": [
+      21
+    ],
+    "unclear": [
+      22
+    ],
+    "whether": [
+      23
+    ],
+    "these": [
+      24,
+      124
+    ],
+    "advances": [
+      25
+    ],
+    "have": [
+      26
+    ],
+    "produced": [
+      27
+    ],
+    "comparable": [
+      28
+    ],
+    "gains": [
+      29,
+      147
+    ],
+    "in": [
+      30,
+      47,
+      100,
+      116,
+      120,
+      173,
+      185
+    ],
+    "economy-wide": [
+      31
+    ],
+    "productivity.": [
+      32
+    ],
+    "This": [
+      33
+    ],
+    "article": [
+      34,
+      206
+    ],
+    "investigates": [
+      35
+    ],
+    "the": [
+      36,
+      39,
+      84,
+      88,
+      196,
+      205
+    ],
+    "relationship": [
+      37
+    ],
+    "among": [
+      38
+    ],
+    "economy,": [
+      41
+    ],
+    "AI": [
+      42,
+      167,
+      182
+    ],
+    "adoption": [
+      43,
+      222,
+      244
+    ],
+    "productivity": [
+      45,
+      146,
+      178
+    ],
+    "growth": [
+      46,
+      112
+    ],
+    "Nigeria": [
+      48,
+      174
+    ],
+    "a": [
+      50,
+      57,
+      128,
+      135,
+      215,
+      237
+    ],
+    "structured": [
+      51,
+      186
+    ],
+    "review": [
+      52
+    ],
+    "of": [
+      53,
+      60
+    ],
+    "recent": [
+      54
+    ],
+    "literature": [
+      55
+    ],
+    "descriptive": [
+      58
+    ],
+    "analysis": [
+      59,
+      65
+    ],
+    "official": [
+      61
+    ],
+    "secondary": [
+      62
+    ],
+    "data.": [
+      63
+    ],
+    "The": [
+      64
+    ],
+    "covers": [
+      66
+    ],
+    "Internet": [
+      67
+    ],
+    "use,": [
+      68
+    ],
+    "information": [
+      69
+    ],
+    "communication": [
+      71
+    ],
+    "technology": [
+      72,
+      243
+    ],
+    "(ICT)": [
+      73
+    ],
+    "value": [
+      74
+    ],
+    "added,": [
+      75
+    ],
+    "broadband": [
+      76,
+      151
+    ],
+    "penetration": [
+      77
+    ],
+    "GDP": [
+      79,
+      96
+    ],
+    "per": [
+      80,
+      97,
+      247
+    ],
+    "employed": [
+      81,
+      98
+    ],
+    "person": [
+      82,
+      99
+    ],
+    "for": [
+      83
+    ],
+    "periods": [
+      85
+    ],
+    "supported": [
+      86
+    ],
+    "by": [
+      87
+    ],
+    "available": [
+      89
+    ],
+    "series,": [
+      90
+    ],
+    "principally": [
+      91
+    ],
+    "2010-2024.": [
+      92
+    ],
+    "Despite": [
+      93
+    ],
+    "this": [
+      94,
+      203
+    ],
+    "expansion,": [
+      95
+    ],
+    "2024": [
+      101
+    ],
+    "was": [
+      102
+    ],
+    "still": [
+      103
+    ],
+    "17.9%": [
+      104
+    ],
+    "below": [
+      105
+    ],
+    "its": [
+      106
+    ],
+    "2015": [
+      107
+    ],
+    "peak,": [
+      108
+    ],
+    "average": [
+      110
+    ],
+    "labour-productivity": [
+      111
+    ],
+    "moved": [
+      113
+    ],
+    "from": [
+      114
+    ],
+    "2.41%": [
+      115
+    ],
+    "2011-2015": [
+      117
+    ],
+    "-2.14%": [
+      119
+    ],
+    "2016-2024.": [
+      121
+    ],
+    "Taken": [
+      122
+    ],
+    "together,": [
+      123
+    ],
+    "patterns": [
+      125
+    ],
+    "point": [
+      126
+    ],
+    "productivity-conversion": [
+      129
+    ],
+    "gap:": [
+      130
+    ],
+    "greater": [
+      131
+    ],
+    "access": [
+      133,
+      194
+    ],
+    "larger": [
+      136
+    ],
+    "ICT": [
+      137
+    ],
+    "sector": [
+      138
+    ],
+    "do": [
+      139
+    ],
+    "not,": [
+      140
+    ],
+    "on": [
+      141
+    ],
+    "their": [
+      142
+    ],
+    "own,": [
+      143
+    ],
+    "deliver": [
+      144
+    ],
+    "broad": [
+      145
+    ],
+    "where": [
+      148
+    ],
+    "power": [
+      149
+    ],
+    "supply,": [
+      150
+    ],
+    "affordability,": [
+      152
+    ],
+    "process": [
+      153
+    ],
+    "redesign,": [
+      154
+    ],
+    "managerial": [
+      155
+    ],
+    "capability,": [
+      156
+    ],
+    "finance,": [
+      157
+    ],
+    "local": [
+      158
+    ],
+    "data,": [
+      159
+    ],
+    "trust": [
+      160
+    ],
+    "workforce": [
+      162
+    ],
+    "skills": [
+      163,
+      231
+    ],
+    "remain": [
+      164
+    ],
+    "weak.": [
+      165
+    ],
+    "International": [
+      166
+    ],
+    "experiments": [
+      168
+    ],
+    "an": [
+      170,
+      208
+    ],
+    "educational": [
+      171
+    ],
+    "trial": [
+      172
+    ],
+    "further": [
+      175
+    ],
+    "suggest": [
+      176
+    ],
+    "that": [
+      177,
+      188,
+      241
+    ],
+    "improves": [
+      179
+    ],
+    "most": [
+      180
+    ],
+    "when": [
+      181,
+      193
+    ],
+    "is": [
+      183,
+      198
+    ],
+    "embedded": [
+      184
+    ],
+    "workflows": [
+      187
+    ],
+    "augment": [
+      189
+    ],
+    "workers": [
+      190
+    ],
+    "rather": [
+      191
+    ],
+    "than": [
+      192
+    ],
+    "tool": [
+      197
+    ],
+    "treated": [
+      199
+    ],
+    "as": [
+      200
+    ],
+    "sufficient.": [
+      201
+    ],
+    "On": [
+      202
+    ],
+    "basis,": [
+      204
+    ],
+    "develops": [
+      207
+    ],
+    "integrated": [
+      209
+    ],
+    "foundation-AI": [
+      211
+    ],
+    "capability-productivity": [
+      212
+    ],
+    "framework": [
+      213
+    ],
+    "testable": [
+      216
+    ],
+    "empirical": [
+      217
+    ],
+    "model.": [
+      218
+    ],
+    "It": [
+      219
+    ],
+    "recommends": [
+      220
+    ],
+    "sector-focused": [
+      221
+    ],
+    "programmes,": [
+      223
+    ],
+    "AI-ready": [
+      224
+    ],
+    "SME": [
+      225
+    ],
+    "extension": [
+      226
+    ],
+    "services,": [
+      227
+    ],
+    "public": [
+      229
+    ],
+    "infrastructure,": [
+      230
+    ],
+    "reform,": [
+      232
+    ],
+    "trusted": [
+      233
+    ],
+    "data": [
+      234
+    ],
+    "governance": [
+      235
+    ],
+    "national": [
+      238
+    ],
+    "measurement": [
+      239
+    ],
+    "system": [
+      240
+    ],
+    "connects": [
+      242
+    ],
+    "with": [
+      245
+    ],
+    "output": [
+      246
+    ],
+    "worker.": [
+      248
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-11T1859Z",
+    "discovered_on": "2026-12-11",
+    "source": "openalex",
+    "facet": "F2",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22generative+AI%22+OR+%22generative+artificial+intelligence%22+OR+%22AI+assistant%22+OR+%22AI+adoption%22+OR+%22human-AI+collaboration%22+OR+%22AI+anxiety%22+OR+%22AI+awareness%22+OR+%22algorithmic+management%22+OR+%22generative+KI%22+OR+%22k%C3%BCnstliche+Intelligenz%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-12-04%2Cto_publication_date%3A2026-12-11%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "not_met",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "met"
+    },
+    "exclusion_signals": [],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

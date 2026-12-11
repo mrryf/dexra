@@ -1,0 +1,578 @@
+{
+  "id": "C-W7250236151",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7250236151",
+  "title": "Generative AI, Job Insecurity, and Talent Retention among Digital Workers: A Conservation of Resources Perspective and Research Agenda",
+  "authors": [
+    "Yu Chenshu",
+    "Li Qian"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-09",
+  "type": "article",
+  "language": "en",
+  "doi": "10.6007/ijarems/v15-i4/29417",
+  "url": "https://doi.org/10.6007/ijarems/v15-i4/29417",
+  "found_on": "International Journal of Academic Research in Economics and Management Sciences",
+  "abstract_inverted_index": {
+    "Generative": [
+      0
+    ],
+    "artificial": [
+      1
+    ],
+    "intelligence": [
+      2
+    ],
+    "(GenAI)": [
+      3
+    ],
+    "is": [
+      4,
+      126
+    ],
+    "transforming": [
+      5
+    ],
+    "digital": [
+      6,
+      80,
+      138,
+      208
+    ],
+    "and": [
+      7,
+      22,
+      34,
+      52,
+      69,
+      90,
+      104,
+      112,
+      118,
+      141,
+      160,
+      172,
+      191,
+      210
+    ],
+    "creative": [
+      8,
+      211
+    ],
+    "work": [
+      9
+    ],
+    "not": [
+      10
+    ],
+    "only": [
+      11
+    ],
+    "by": [
+      12,
+      16
+    ],
+    "augmenting": [
+      13
+    ],
+    "productivity": [
+      14
+    ],
+    "but": [
+      15
+    ],
+    "threatening": [
+      17
+    ],
+    "the": [
+      18,
+      32,
+      170,
+      183,
+      188,
+      194,
+      207
+    ],
+    "skills,": [
+      19
+    ],
+    "career": [
+      20,
+      113
+    ],
+    "prospects,": [
+      21
+    ],
+    "professional": [
+      23
+    ],
+    "identities": [
+      24
+    ],
+    "that": [
+      25,
+      87,
+      97
+    ],
+    "constitute": [
+      26
+    ],
+    "workers’": [
+      27,
+      110
+    ],
+    "most": [
+      28,
+      175
+    ],
+    "valued": [
+      29
+    ],
+    "resources.": [
+      30
+    ],
+    "Yet": [
+      31
+    ],
+    "psychological": [
+      33
+    ],
+    "retention": [
+      35,
+      192
+    ],
+    "consequences": [
+      36
+    ],
+    "of": [
+      37,
+      62,
+      122
+    ],
+    "this": [
+      38,
+      123
+    ],
+    "threat": [
+      39
+    ],
+    "remain": [
+      40
+    ],
+    "scattered": [
+      41
+    ],
+    "across": [
+      42
+    ],
+    "largely": [
+      43
+    ],
+    "disconnected": [
+      44
+    ],
+    "literatures": [
+      45
+    ],
+    "on": [
+      46,
+      128,
+      203
+    ],
+    "technostress,": [
+      47
+    ],
+    "artificial-intelligence": [
+      48
+    ],
+    "anxiety,": [
+      49,
+      103
+    ],
+    "job": [
+      50,
+      105
+    ],
+    "insecurity,": [
+      51
+    ],
+    "platform": [
+      53,
+      144
+    ],
+    "labour.": [
+      54
+    ],
+    "This": [
+      55
+    ],
+    "article": [
+      56
+    ],
+    "integrates": [
+      57
+    ],
+    "these": [
+      58,
+      152
+    ],
+    "streams": [
+      59
+    ],
+    "through": [
+      60
+    ],
+    "conservation": [
+      61
+    ],
+    "resources": [
+      63,
+      114,
+      134,
+      145
+    ],
+    "(COR)": [
+      64
+    ],
+    "theory": [
+      65
+    ],
+    "to": [
+      66,
+      72,
+      177
+    ],
+    "explain": [
+      67
+    ],
+    "how": [
+      68
+    ],
+    "when": [
+      70
+    ],
+    "exposure": [
+      71
+    ],
+    "generative": [
+      73
+    ],
+    "AI": [
+      74,
+      102
+    ],
+    "translates": [
+      75
+    ],
+    "into": [
+      76,
+      115,
+      154
+    ],
+    "talent": [
+      77,
+      204
+    ],
+    "instability": [
+      78
+    ],
+    "among": [
+      79
+    ],
+    "workers.": [
+      81
+    ],
+    "Synthesizing": [
+      82
+    ],
+    "sixty-six": [
+      83
+    ],
+    "studies,": [
+      84
+    ],
+    "we": [
+      85
+    ],
+    "argue": [
+      86
+    ],
+    "GenAI": [
+      88
+    ],
+    "capabilities": [
+      89
+    ],
+    "algorithmic": [
+      91,
+      148
+    ],
+    "management": [
+      92
+    ],
+    "operate": [
+      93
+    ],
+    "as": [
+      94
+    ],
+    "resource": [
+      95,
+      130
+    ],
+    "threats": [
+      96
+    ],
+    "provoke": [
+      98
+    ],
+    "overlapping": [
+      99
+    ],
+    "cognitive-affective": [
+      100
+    ],
+    "appraisals—technostress,": [
+      101
+    ],
+    "insecurity—which": [
+      106
+    ],
+    "in": [
+      107,
+      206
+    ],
+    "turn": [
+      108
+    ],
+    "deplete": [
+      109
+    ],
+    "energetic": [
+      111
+    ],
+    "burnout,": [
+      116
+    ],
+    "distress,": [
+      117
+    ],
+    "withdrawal.": [
+      119
+    ],
+    "The": [
+      120
+    ],
+    "strength": [
+      121
+    ],
+    "strain-to-exit": [
+      124
+    ],
+    "pathway": [
+      125
+    ],
+    "contingent": [
+      127
+    ],
+    "a": [
+      129,
+      162,
+      197
+    ],
+    "ecology": [
+      131
+    ],
+    "comprising": [
+      132
+    ],
+    "individual": [
+      133
+    ],
+    "(psychological": [
+      135
+    ],
+    "capital,": [
+      136
+    ],
+    "mindfulness,": [
+      137
+    ],
+    "literacy,": [
+      139
+    ],
+    "employability)": [
+      140
+    ],
+    "organizational": [
+      142
+    ],
+    "or": [
+      143
+    ],
+    "(support,": [
+      146
+    ],
+    "training,": [
+      147
+    ],
+    "transparency).": [
+      149
+    ],
+    "We": [
+      150
+    ],
+    "distil": [
+      151
+    ],
+    "findings": [
+      153
+    ],
+    "an": [
+      155
+    ],
+    "integrated": [
+      156
+    ],
+    "four-stage": [
+      157
+    ],
+    "COR": [
+      158
+    ],
+    "model": [
+      159
+    ],
+    "derive": [
+      161
+    ],
+    "research": [
+      163,
+      202
+    ],
+    "agenda": [
+      164
+    ],
+    "organized": [
+      165
+    ],
+    "around": [
+      166
+    ],
+    "six": [
+      167
+    ],
+    "gaps,": [
+      168
+    ],
+    "including": [
+      169
+    ],
+    "regional": [
+      171
+    ],
+    "longitudinal": [
+      173
+    ],
+    "dynamics": [
+      174
+    ],
+    "salient": [
+      176
+    ],
+    "emerging": [
+      178
+    ],
+    "digital-culture": [
+      179
+    ],
+    "markets.": [
+      180
+    ],
+    "By": [
+      181
+    ],
+    "bridging": [
+      182
+    ],
+    "fast-moving": [
+      184
+    ],
+    "generative-AI": [
+      185
+    ],
+    "literature": [
+      186
+    ],
+    "with": [
+      187
+    ],
+    "mature": [
+      189
+    ],
+    "occupational-stress": [
+      190
+    ],
+    "literatures,": [
+      193
+    ],
+    "review": [
+      195
+    ],
+    "provides": [
+      196
+    ],
+    "theoretical": [
+      198
+    ],
+    "foundation": [
+      199
+    ],
+    "for": [
+      200
+    ],
+    "empirical": [
+      201
+    ],
+    "stability": [
+      205
+    ],
+    "cultural": [
+      209
+    ],
+    "industries.": [
+      212
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-11T1859Z",
+    "discovered_on": "2026-12-11",
+    "source": "openalex",
+    "facet": "F2",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22generative+AI%22+OR+%22generative+artificial+intelligence%22+OR+%22AI+assistant%22+OR+%22AI+adoption%22+OR+%22human-AI+collaboration%22+OR+%22AI+anxiety%22+OR+%22AI+awareness%22+OR+%22algorithmic+management%22+OR+%22generative+KI%22+OR+%22k%C3%BCnstliche+Intelligenz%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-12-04%2Cto_publication_date%3A2026-12-11%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "met",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "met"
+    },
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Consider inclusion",
+    "reason": "This is a review of 66 studies that uses conservation of resources theory. It examines how generative AI and algorithmic management act as resource threats, causing technostress, AI anxiety and job insecurity. These in turn lead to burnout, distress, withdrawal and weaker talent retention among digital and creative workers. Screening met all four criteria, and I agree: the work context, the AI facet (F2) and the strain and retention effects are clear. The cause is a digital work characteristic, which satisfies the digital-lever criterion. The moderators are partly individual (mindfulness, psychological capital) and organisational (support, training), but the scope's mixed-case rule includes a digital cause with an organisational remedy for now. Two points stay open for the reviewer. The population of digital, creative and platform workers may reach beyond the white-collar and knowledge-work limit. Algorithmic management and platform labour also sit close to the monitoring exclusion."
+  },
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

@@ -107,21 +107,25 @@ You need `run_id` and `summary_file` from the discovery. In the commands below, 
 
     `<branch>` is the branch of the run, as `git branch --show-current` prints it. The command prints the link of the pull request. Do not use `gh pr create`: a cloud session cannot run it.
 
-    The body holds:
+    The body holds two parts, each exactly as its command prints it:
 
-    - the facet and the time window of the run;
-    - the numbers from the run manifest: hits, duplicates, candidates, without DOI, without abstract, screened, passed screening;
-    - the decision checklist, exactly as this command prints it, as the last part of the body:
+    - the numbers of the run:
+
+      ```
+      python3 "${CLAUDE_PROJECT_DIR}/scripts/candidates.py" numbers --run-id <run>
+      ```
+
+    - the decision checklist, as the last part of the body:
 
       ```
       python3 "${CLAUDE_PROJECT_DIR}/scripts/decisions.py" checklist --run-id <run>
       ```
 
-    Build the body in a file and pass it as `<body file>`, so that the checklist arrives unchanged; do not retype it.
+    Build the body in a file from the output of the two commands and pass it as `<body file>`, so that numbers and checklist arrive unchanged. Do not retype them, and do not count anything yourself.
 
     The reviewer decides by ticking boxes in this checklist. Never tick or untick a box, and do not change the checklist once the pull request is open. Do not merge the pull request.
 
-11. **Report** the link of the pull request and the numbers. The run ends here. Do not watch the pull request and do not subscribe to its activity: what happens on it belongs to the reviewer.
+11. **Report** the link of the pull request and the numbers. Copy the numbers from the output of the `numbers` command, also into a notification; do not count them yourself. The run ends here. Do not watch the pull request and do not subscribe to its activity: what happens on it belongs to the reviewer.
 
 ## Checklist
 

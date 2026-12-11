@@ -1,0 +1,483 @@
+{
+  "id": "C-W7242519019",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7242519019",
+  "title": "Analisis Penggunaan Sistem Enterprise Resource Planning terhadap Kinerja Pengguna",
+  "authors": [
+    "Andi Nurul Tenriwali Hasanuddin",
+    "Rahmat Aiman"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-11-30",
+  "type": "article",
+  "language": "en",
+  "doi": "10.62794/c9p88005",
+  "url": "https://doi.org/10.62794/c9p88005",
+  "found_on": "Journal of Accounting Economics and Business Education",
+  "abstract_inverted_index": {
+    "This": [
+      0
+    ],
+    "study": [
+      1,
+      24,
+      146
+    ],
+    "examines": [
+      2
+    ],
+    "the": [
+      3,
+      53,
+      142
+    ],
+    "relationship": [
+      4
+    ],
+    "between": [
+      5
+    ],
+    "enterprise": [
+      6
+    ],
+    "resource": [
+      7
+    ],
+    "planning": [
+      8
+    ],
+    "(ERP)": [
+      9
+    ],
+    "system": [
+      10,
+      49,
+      83,
+      85,
+      172
+    ],
+    "use": [
+      11,
+      46
+    ],
+    "and": [
+      12,
+      41,
+      87,
+      105,
+      110,
+      124,
+      174
+    ],
+    "employee": [
+      13,
+      175
+    ],
+    "performance": [
+      14,
+      140
+    ],
+    "at": [
+      15
+    ],
+    "PT": [
+      16
+    ],
+    "Hadji": [
+      17
+    ],
+    "Kalla,": [
+      18
+    ],
+    "Urip": [
+      19
+    ],
+    "Sumoharjo": [
+      20
+    ],
+    "Branch,": [
+      21
+    ],
+    "Makassar.": [
+      22
+    ],
+    "The": [
+      23,
+      79,
+      145,
+      160
+    ],
+    "extends": [
+      25
+    ],
+    "a": [
+      26
+    ],
+    "prior": [
+      27
+    ],
+    "ERP": [
+      28,
+      61,
+      149,
+      168
+    ],
+    "user-performance": [
+      29
+    ],
+    "framework": [
+      30
+    ],
+    "by": [
+      31,
+      152
+    ],
+    "incorporating": [
+      32
+    ],
+    "knowledge": [
+      33,
+      106,
+      131,
+      154
+    ],
+    "sharing,": [
+      34
+    ],
+    "because": [
+      35
+    ],
+    "employees’": [
+      36
+    ],
+    "exchange": [
+      37,
+      132
+    ],
+    "of": [
+      38,
+      103,
+      126,
+      138
+    ],
+    "work-related": [
+      39
+    ],
+    "information": [
+      40
+    ],
+    "experience": [
+      42
+    ],
+    "may": [
+      43,
+      162
+    ],
+    "help": [
+      44
+    ],
+    "them": [
+      45
+    ],
+    "an": [
+      47
+    ],
+    "integrated": [
+      48
+    ],
+    "more": [
+      50
+    ],
+    "effectively.": [
+      51
+    ],
+    "Of": [
+      52
+    ],
+    "62": [
+      54
+    ],
+    "questionnaires": [
+      55
+    ],
+    "collected,": [
+      56
+    ],
+    "60": [
+      57
+    ],
+    "responses": [
+      58
+    ],
+    "from": [
+      59
+    ],
+    "active": [
+      60
+    ],
+    "users": [
+      62
+    ],
+    "were": [
+      63,
+      66,
+      90,
+      108
+    ],
+    "analyzed.": [
+      64
+    ],
+    "Data": [
+      65
+    ],
+    "examined": [
+      67
+    ],
+    "using": [
+      68
+    ],
+    "partial": [
+      69
+    ],
+    "least": [
+      70
+    ],
+    "squares": [
+      71
+    ],
+    "structural": [
+      72
+    ],
+    "equation": [
+      73
+    ],
+    "modeling": [
+      74
+    ],
+    "(PLS-SEM)": [
+      75
+    ],
+    "with": [
+      76,
+      94,
+      113,
+      130
+    ],
+    "SmartPLS": [
+      77
+    ],
+    "3.3.3.": [
+      78
+    ],
+    "results": [
+      80
+    ],
+    "show": [
+      81
+    ],
+    "that": [
+      82,
+      120
+    ],
+    "complexity,": [
+      84
+    ],
+    "compatibility,": [
+      86
+    ],
+    "facilitating": [
+      88
+    ],
+    "conditions": [
+      89
+    ],
+    "not": [
+      91
+    ],
+    "significantly": [
+      92,
+      111
+    ],
+    "associated": [
+      93,
+      112
+    ],
+    "user": [
+      95,
+      115
+    ],
+    "performance.": [
+      96,
+      116
+    ],
+    "In": [
+      97
+    ],
+    "contrast,": [
+      98
+    ],
+    "perceived": [
+      99,
+      101,
+      121
+    ],
+    "usefulness,": [
+      100
+    ],
+    "ease": [
+      102,
+      125
+    ],
+    "use,": [
+      104
+    ],
+    "sharing": [
+      107,
+      155
+    ],
+    "positively": [
+      109
+    ],
+    "self-reported": [
+      114
+    ],
+    "These": [
+      117
+    ],
+    "findings": [
+      118,
+      161
+    ],
+    "indicate": [
+      119
+    ],
+    "work": [
+      122
+    ],
+    "benefits": [
+      123,
+      169
+    ],
+    "operating": [
+      127
+    ],
+    "ERP,": [
+      128
+    ],
+    "together": [
+      129
+    ],
+    "among": [
+      133
+    ],
+    "employees,": [
+      134
+    ],
+    "are": [
+      135
+    ],
+    "important": [
+      136
+    ],
+    "correlates": [
+      137
+    ],
+    "individual": [
+      139
+    ],
+    "in": [
+      141
+    ],
+    "studied": [
+      143
+    ],
+    "branch.": [
+      144
+    ],
+    "contributes": [
+      147
+    ],
+    "to": [
+      148,
+      166
+    ],
+    "implementation": [
+      150
+    ],
+    "research": [
+      151
+    ],
+    "highlighting": [
+      153
+    ],
+    "alongside": [
+      156
+    ],
+    "core": [
+      157
+    ],
+    "technology-acceptance": [
+      158
+    ],
+    "factors.": [
+      159
+    ],
+    "inform": [
+      163
+    ],
+    "organizations": [
+      164
+    ],
+    "seeking": [
+      165
+    ],
+    "strengthen": [
+      167
+    ],
+    "through": [
+      170
+    ],
+    "user-oriented": [
+      171
+    ],
+    "design": [
+      173
+    ],
+    "knowledge-sharing": [
+      176
+    ],
+    "practices.": [
+      177
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-11T1116Z",
+    "discovered_on": "2026-12-11",
+    "source": "openalex",
+    "facet": "F3",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22techno-unreliability%22+OR+%22techno-complexity%22+OR+%22technology+hassles%22+OR+%22technical+difficulties%22+OR+%22technical+problems%22+OR+%22system+usability%22+OR+%22enterprise+software%22+OR+%22IT+support%22+OR+%22technische+St%C3%B6rungen%22+OR+%22IT-Support%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-13%2Cto_publication_date%3A2026-12-11%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "unclear",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "met"
+    },
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Consider inclusion",
+    "reason": "The study surveys 60 active ERP users at one company branch. It tests how system complexity, compatibility, facilitating conditions, perceived usefulness, ease of use and knowledge sharing relate to self-reported user performance. Facet F3 (enterprise software), a performance and usage impact, and a software and knowledge-sharing lever all fit the scope. The work_context criterion is what keeps this from a firm recommendation. Screening left it unclear, and the abstract confirms that the respondents are employees using ERP in their jobs. It never says whether they are white-collar or knowledge workers, which the scope requires. The outcome is performance rather than psychological strain, which the scope allows, and the evidence is a small single-site, self-reported sample. The reviewer should confirm the population."
+  },
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

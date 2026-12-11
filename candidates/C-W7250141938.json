@@ -1,0 +1,631 @@
+{
+  "id": "C-W7250141938",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7250141938",
+  "title": "Lauberhorn: Bypassing kernel bypass for flexible, ultra-low-overhead RPC",
+  "authors": [
+    "Pengcheng Xu",
+    "Sven Glinz",
+    "Jasmin Schult",
+    "Zikai Liu",
+    "Timothy Roscoe"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-09",
+  "type": "preprint",
+  "language": "en",
+  "doi": "10.48550/arxiv.2612.14617",
+  "url": "https://doi.org/10.48550/arxiv.2612.14617",
+  "found_on": "arXiv",
+  "abstract_inverted_index": {
+    "Remote": [
+      0
+    ],
+    "procedure": [
+      1
+    ],
+    "call": [
+      2
+    ],
+    "(RPC)": [
+      3
+    ],
+    "is": [
+      4
+    ],
+    "the": [
+      5,
+      18,
+      26,
+      41,
+      65,
+      129,
+      185
+    ],
+    "backbone": [
+      6
+    ],
+    "of": [
+      7,
+      187
+    ],
+    "microservices": [
+      8
+    ],
+    "and": [
+      9,
+      36,
+      52,
+      59,
+      77,
+      86,
+      221,
+      233
+    ],
+    "serverless": [
+      10
+    ],
+    "computing.": [
+      11
+    ],
+    "RPC": [
+      12,
+      33,
+      135,
+      232
+    ],
+    "systems": [
+      13,
+      73,
+      99,
+      210
+    ],
+    "suffer": [
+      14
+    ],
+    "numerous": [
+      15
+    ],
+    "CPU": [
+      16,
+      102,
+      139,
+      167
+    ],
+    "overheads,": [
+      17
+    ],
+    "data": [
+      19,
+      57
+    ],
+    "center": [
+      20
+    ],
+    "tax,": [
+      21
+    ],
+    "in": [
+      22,
+      55
+    ],
+    "addition": [
+      23
+    ],
+    "to": [
+      24,
+      40,
+      43,
+      80,
+      93,
+      97,
+      118,
+      137,
+      158
+    ],
+    "executing": [
+      25
+    ],
+    "desired": [
+      27
+    ],
+    "remote": [
+      28
+    ],
+    "function:": [
+      29
+    ],
+    "CPU-NIC": [
+      30
+    ],
+    "DMA": [
+      31
+    ],
+    "costs,": [
+      32,
+      83
+    ],
+    "dispatch,": [
+      34
+    ],
+    "marshalling,": [
+      35
+    ],
+    "scheduler": [
+      37
+    ],
+    "costs": [
+      38
+    ],
+    "due": [
+      39
+    ],
+    "need": [
+      42
+    ],
+    "colocate": [
+      44
+    ],
+    "services.": [
+      45
+    ],
+    "These": [
+      46
+    ],
+    "overheads": [
+      47
+    ],
+    "add": [
+      48
+    ],
+    "latency,": [
+      49
+    ],
+    "cost": [
+      50
+    ],
+    "energy,": [
+      51
+    ],
+    "limit": [
+      53
+    ],
+    "efficiency": [
+      54
+    ],
+    "hyperscale": [
+      56
+    ],
+    "centers,": [
+      58
+    ],
+    "disproportionately": [
+      60
+    ],
+    "impact": [
+      61
+    ],
+    "small": [
+      62,
+      180,
+      224
+    ],
+    "requests": [
+      63,
+      225
+    ],
+    "--": [
+      64
+    ],
+    "common": [
+      66
+    ],
+    "case": [
+      67
+    ],
+    "at": [
+      68,
+      193,
+      219
+    ],
+    "hyperscale.": [
+      69
+    ],
+    "In": [
+      70
+    ],
+    "response,": [
+      71
+    ],
+    "production": [
+      72
+    ],
+    "use": [
+      74
+    ],
+    "kernel-bypass": [
+      75,
+      188
+    ],
+    "networking": [
+      76,
+      120,
+      189
+    ],
+    "core": [
+      78,
+      106
+    ],
+    "pinning": [
+      79
+    ],
+    "avoid": [
+      81
+    ],
+    "context-switch": [
+      82
+    ],
+    "trading": [
+      84
+    ],
+    "flexibility": [
+      85,
+      96
+    ],
+    "co-location": [
+      87
+    ],
+    "for": [
+      88,
+      223
+    ],
+    "performance.": [
+      89
+    ],
+    "Recent": [
+      90
+    ],
+    "research": [
+      91,
+      177
+    ],
+    "tries": [
+      92
+    ],
+    "restore": [
+      94
+    ],
+    "scheduling": [
+      95,
+      161,
+      168,
+      192,
+      238
+    ],
+    "these": [
+      98
+    ],
+    "by": [
+      100
+    ],
+    "dedicating": [
+      101
+    ],
+    "cores": [
+      103,
+      155,
+      200
+    ],
+    "that": [
+      104
+    ],
+    "re-balance": [
+      105
+    ],
+    "assignments": [
+      107
+    ],
+    "based": [
+      108
+    ],
+    "on": [
+      109,
+      173,
+      201
+    ],
+    "queue": [
+      110
+    ],
+    "observations.": [
+      111
+    ],
+    "We": [
+      112,
+      170
+    ],
+    "take": [
+      113
+    ],
+    "a": [
+      114,
+      123,
+      165,
+      174
+    ],
+    "radically": [
+      115
+    ],
+    "different": [
+      116
+    ],
+    "approach": [
+      117
+    ],
+    "low-latency": [
+      119,
+      146
+    ],
+    "with": [
+      121,
+      128,
+      236
+    ],
+    "Lauberhorn,": [
+      122
+    ],
+    "cache-coherent": [
+      124,
+      175
+    ],
+    "smartNIC": [
+      125
+    ],
+    "deeply": [
+      126
+    ],
+    "integrated": [
+      127
+    ],
+    "OS": [
+      130
+    ],
+    "scheduler.": [
+      131
+    ],
+    "Lauberhorn": [
+      132,
+      148,
+      172,
+      182,
+      196,
+      213
+    ],
+    "can": [
+      133,
+      197
+    ],
+    "reduce": [
+      134
+    ],
+    "dispatch": [
+      136
+    ],
+    "3": [
+      138
+    ],
+    "instructions": [
+      140
+    ],
+    "through": [
+      141
+    ],
+    "handler": [
+      142
+    ],
+    "trampolines.": [
+      143
+    ],
+    "Above": [
+      144
+    ],
+    "this": [
+      145
+    ],
+    "basis,": [
+      147
+    ],
+    "efficiently": [
+      149
+    ],
+    "co-locates": [
+      150
+    ],
+    "latency-sensitive": [
+      151
+    ],
+    "applications,": [
+      152
+    ],
+    "reassigning": [
+      153
+    ],
+    "worker": [
+      154
+    ],
+    "cooperatively": [
+      156
+    ],
+    "according": [
+      157
+    ],
+    "OS-loaded": [
+      159
+    ],
+    "NIC-side": [
+      160
+    ],
+    "policies": [
+      162
+    ],
+    "without": [
+      163
+    ],
+    "requiring": [
+      164
+    ],
+    "dedicated": [
+      166
+    ],
+    "core.": [
+      169
+    ],
+    "prototype": [
+      171
+    ],
+    "CPU-FPGA": [
+      176
+    ],
+    "platform.": [
+      178
+    ],
+    "For": [
+      179
+    ],
+    "requests,": [
+      181
+    ],
+    "shows": [
+      183
+    ],
+    "half": [
+      184
+    ],
+    "latency": [
+      186
+    ],
+    "yet": [
+      190
+    ],
+    "allows": [
+      191
+    ],
+    "request": [
+      194
+    ],
+    "granularity.": [
+      195
+    ],
+    "also": [
+      198
+    ],
+    "reassign": [
+      199
+    ],
+    "demand": [
+      202
+    ],
+    "more": [
+      203
+    ],
+    "than": [
+      204
+    ],
+    "twice": [
+      205
+    ],
+    "as": [
+      206,
+      208
+    ],
+    "fast": [
+      207
+    ],
+    "state-of-the-art": [
+      209
+    ],
+    "like": [
+      211
+    ],
+    "Caladan.": [
+      212
+    ],
+    "outperforms": [
+      214
+    ],
+    "microsecond-level": [
+      215
+    ],
+    "task": [
+      216
+    ],
+    "schedulers": [
+      217
+    ],
+    "both": [
+      218
+    ],
+    "median": [
+      220
+    ],
+    "tail": [
+      222
+    ],
+    "while": [
+      226
+    ],
+    "maintaining": [
+      227
+    ],
+    "high": [
+      228
+    ],
+    "flexibility,": [
+      229
+    ],
+    "supporting": [
+      230
+    ],
+    "complex": [
+      231
+    ],
+    "non-RPC": [
+      234
+    ],
+    "applications": [
+      235
+    ],
+    "specialized": [
+      237
+    ],
+    "policies.": [
+      239
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-11T1116Z",
+    "discovered_on": "2026-12-11",
+    "source": "openalex",
+    "facet": "F3",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22techno-unreliability%22+OR+%22techno-complexity%22+OR+%22technology+hassles%22+OR+%22technical+difficulties%22+OR+%22technical+problems%22+OR+%22system+usability%22+OR+%22enterprise+software%22+OR+%22IT+support%22+OR+%22technische+St%C3%B6rungen%22+OR+%22IT-Support%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-13%2Cto_publication_date%3A2026-12-11%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "not_met",
+      "facet": "not_met",
+      "impact": "not_met",
+      "digital_lever": "not_met"
+    },
+    "exclusion_signals": [],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

@@ -1,0 +1,582 @@
+{
+  "id": "C-W7237702458",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7237702458",
+  "title": "Effectiveness of Human Resource Training Program Using Kirkpatrick in Supporting Quality and Patient Safety: Literature Review",
+  "authors": [
+    "Mahendra Bagus Dwi Atmoko",
+    "Made Agatrini Nugia Pramesti",
+    "Muhammad Rasil Farizi",
+    "Rinawati"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-11-22",
+  "type": "article",
+  "language": "en",
+  "doi": "10.61536/escalate.v4i4.931",
+  "url": "https://doi.org/10.61536/escalate.v4i4.931",
+  "found_on": "Escalate Economics and Business Journal",
+  "abstract_inverted_index": {
+    "Human": [
+      0,
+      84
+    ],
+    "resource": [
+      1,
+      48
+    ],
+    "training": [
+      2,
+      20,
+      49,
+      200
+    ],
+    "is": [
+      3,
+      182
+    ],
+    "essential": [
+      4
+    ],
+    "in": [
+      5,
+      45,
+      51,
+      56,
+      157
+    ],
+    "healthcare": [
+      6,
+      9,
+      53,
+      158
+    ],
+    "organizations": [
+      7
+    ],
+    "because": [
+      8
+    ],
+    "workers’": [
+      10,
+      159
+    ],
+    "competencies": [
+      11
+    ],
+    "directly": [
+      12
+    ],
+    "influence": [
+      13
+    ],
+    "service": [
+      14
+    ],
+    "quality": [
+      15,
+      203
+    ],
+    "and": [
+      16,
+      58,
+      91,
+      98,
+      105,
+      123,
+      135,
+      147,
+      163,
+      193,
+      205,
+      211
+    ],
+    "patient": [
+      17,
+      206
+    ],
+    "safety.": [
+      18
+    ],
+    "However,": [
+      19
+    ],
+    "effectiveness": [
+      21
+    ],
+    "cannot": [
+      22
+    ],
+    "be": [
+      23
+    ],
+    "adequately": [
+      24
+    ],
+    "assessed": [
+      25
+    ],
+    "through": [
+      26
+    ],
+    "attendance,": [
+      27
+    ],
+    "participant": [
+      28
+    ],
+    "satisfaction,": [
+      29
+    ],
+    "or": [
+      30,
+      176
+    ],
+    "post-test": [
+      31
+    ],
+    "scores": [
+      32
+    ],
+    "alone.": [
+      33
+    ],
+    "This": [
+      34,
+      70
+    ],
+    "study": [
+      35,
+      71
+    ],
+    "aims": [
+      36
+    ],
+    "to": [
+      37,
+      59,
+      67,
+      129
+    ],
+    "analyze": [
+      38
+    ],
+    "the": [
+      39,
+      42,
+      52,
+      63,
+      68,
+      109,
+      113,
+      152
+    ],
+    "application": [
+      40
+    ],
+    "of": [
+      41,
+      65,
+      83,
+      112
+    ],
+    "Kirkpatrick": [
+      43,
+      114
+    ],
+    "Model": [
+      44
+    ],
+    "evaluating": [
+      46
+    ],
+    "human": [
+      47
+    ],
+    "programs": [
+      50
+    ],
+    "sector,": [
+      54
+    ],
+    "particularly": [
+      55
+    ],
+    "hospitals,": [
+      57
+    ],
+    "identify": [
+      60
+    ],
+    "factors": [
+      61
+    ],
+    "influencing": [
+      62
+    ],
+    "transfer": [
+      64,
+      181
+    ],
+    "learning": [
+      66,
+      167
+    ],
+    "workplace.": [
+      69
+    ],
+    "employed": [
+      72
+    ],
+    "an": [
+      73
+    ],
+    "integrative": [
+      74
+    ],
+    "literature": [
+      75,
+      101
+    ],
+    "review": [
+      76
+    ],
+    "approach,": [
+      77
+    ],
+    "drawing": [
+      78
+    ],
+    "on": [
+      79,
+      108
+    ],
+    "Chapter": [
+      80
+    ],
+    "9,": [
+      81
+    ],
+    "“Evaluation": [
+      82
+    ],
+    "Resource": [
+      85
+    ],
+    "Training": [
+      86,
+      180
+    ],
+    "Programs,”": [
+      87
+    ],
+    "by": [
+      88,
+      184
+    ],
+    "Bisri": [
+      89
+    ],
+    "(2024),": [
+      90
+    ],
+    "six": [
+      92
+    ],
+    "scientific": [
+      93
+    ],
+    "articles": [
+      94
+    ],
+    "published": [
+      95
+    ],
+    "between": [
+      96
+    ],
+    "2023": [
+      97
+    ],
+    "2026.": [
+      99
+    ],
+    "The": [
+      100,
+      116
+    ],
+    "was": [
+      102
+    ],
+    "analyzed": [
+      103
+    ],
+    "descriptively": [
+      104
+    ],
+    "thematically": [
+      106
+    ],
+    "based": [
+      107
+    ],
+    "four": [
+      110
+    ],
+    "levels": [
+      111
+    ],
+    "Model.": [
+      115
+    ],
+    "findings": [
+      117
+    ],
+    "indicate": [
+      118
+    ],
+    "that": [
+      119
+    ],
+    "Levels": [
+      120,
+      132
+    ],
+    "1": [
+      121
+    ],
+    "(Reaction)": [
+      122
+    ],
+    "2": [
+      124
+    ],
+    "(Learning)": [
+      125
+    ],
+    "are": [
+      126
+    ],
+    "relatively": [
+      127
+    ],
+    "easier": [
+      128
+    ],
+    "implement,": [
+      130
+    ],
+    "whereas": [
+      131
+    ],
+    "3": [
+      133
+    ],
+    "(Behavior)": [
+      134
+    ],
+    "4": [
+      136
+    ],
+    "(Results)": [
+      137
+    ],
+    "require": [
+      138
+    ],
+    "follow-up": [
+      139
+    ],
+    "assessments,": [
+      140
+    ],
+    "workplace": [
+      141
+    ],
+    "observation,": [
+      142
+    ],
+    "appropriate": [
+      143
+    ],
+    "instruments,": [
+      144
+    ],
+    "data": [
+      145
+    ],
+    "triangulation,": [
+      146
+    ],
+    "organizational": [
+      148,
+      178,
+      194
+    ],
+    "support.": [
+      149
+    ],
+    "Evidence": [
+      150
+    ],
+    "from": [
+      151
+    ],
+    "reviewed": [
+      153
+    ],
+    "studies": [
+      154
+    ],
+    "demonstrates": [
+      155
+    ],
+    "improvements": [
+      156
+    ],
+    "knowledge,": [
+      160
+    ],
+    "attitudes,": [
+      161
+    ],
+    "confidence,": [
+      162
+    ],
+    "practical": [
+      164
+    ],
+    "skills.": [
+      165
+    ],
+    "Nevertheless,": [
+      166
+    ],
+    "outcomes": [
+      168
+    ],
+    "do": [
+      169
+    ],
+    "not": [
+      170
+    ],
+    "automatically": [
+      171
+    ],
+    "translate": [
+      172
+    ],
+    "into": [
+      173
+    ],
+    "behavioral": [
+      174
+    ],
+    "changes": [
+      175
+    ],
+    "improved": [
+      177
+    ],
+    "performance.": [
+      179
+    ],
+    "influenced": [
+      183
+    ],
+    "workload,": [
+      185
+    ],
+    "standard": [
+      186
+    ],
+    "operating": [
+      187
+    ],
+    "procedures,": [
+      188
+    ],
+    "available": [
+      189
+    ],
+    "resources,": [
+      190
+    ],
+    "supervisory": [
+      191
+    ],
+    "support,": [
+      192
+    ],
+    "culture.": [
+      195
+    ],
+    "Therefore,": [
+      196
+    ],
+    "hospitals": [
+      197
+    ],
+    "should": [
+      198
+    ],
+    "integrate": [
+      199
+    ],
+    "evaluation": [
+      201
+    ],
+    "with": [
+      202
+    ],
+    "improvement": [
+      204
+    ],
+    "safety": [
+      207
+    ],
+    "systems": [
+      208
+    ],
+    "using": [
+      209
+    ],
+    "relevant": [
+      210
+    ],
+    "measurable": [
+      212
+    ],
+    "indicators.": [
+      213
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-11T1116Z",
+    "discovered_on": "2026-12-11",
+    "source": "openalex",
+    "facet": "F3",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22techno-unreliability%22+OR+%22techno-complexity%22+OR+%22technology+hassles%22+OR+%22technical+difficulties%22+OR+%22technical+problems%22+OR+%22system+usability%22+OR+%22enterprise+software%22+OR+%22IT+support%22+OR+%22technische+St%C3%B6rungen%22+OR+%22IT-Support%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-13%2Cto_publication_date%3A2026-12-11%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "unclear",
+      "facet": "not_met",
+      "impact": "unclear",
+      "digital_lever": "not_met"
+    },
+    "exclusion_signals": [],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

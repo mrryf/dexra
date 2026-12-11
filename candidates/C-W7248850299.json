@@ -1,0 +1,685 @@
+{
+  "id": "C-W7248850299",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7248850299",
+  "title": "Algorithmic Management and Gig Workers' Outcomes: A Systematic Literature Review Using the TCCM Model Framework",
+  "authors": [
+    "Sunny",
+    "Pooja Rani"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-08",
+  "type": "review",
+  "language": "en",
+  "doi": "10.5281/zenodo.24976050",
+  "url": "https://doi.org/10.5281/zenodo.24976050",
+  "found_on": "Zenodo (CERN European Organization for Nuclear Research)",
+  "abstract_inverted_index": {
+    "Purpose-": [
+      0
+    ],
+    "The": [
+      1,
+      58,
+      89,
+      111
+    ],
+    "purpose": [
+      2
+    ],
+    "of": [
+      3,
+      60,
+      104,
+      183,
+      241
+    ],
+    "this": [
+      4,
+      37
+    ],
+    "study": [
+      5,
+      210
+    ],
+    "is": [
+      6,
+      91
+    ],
+    "to": [
+      7,
+      77
+    ],
+    "systematically": [
+      8
+    ],
+    "review": [
+      9,
+      44,
+      168
+    ],
+    "the": [
+      10,
+      28,
+      50,
+      167,
+      181,
+      224,
+      233
+    ],
+    "literature": [
+      11,
+      43,
+      90
+    ],
+    "on": [
+      12,
+      22
+    ],
+    "digital": [
+      13
+    ],
+    "platform": [
+      14,
+      257
+    ],
+    "management": [
+      15,
+      219
+    ],
+    "and": [
+      16,
+      26,
+      33,
+      47,
+      54,
+      63,
+      72,
+      85,
+      107,
+      130,
+      143,
+      150,
+      163,
+      177,
+      201,
+      220,
+      245,
+      247,
+      255
+    ],
+    "algorithmic": [
+      17,
+      118,
+      122,
+      146,
+      175,
+      185
+    ],
+    "governance,": [
+      18
+    ],
+    "evaluate": [
+      19
+    ],
+    "their": [
+      20
+    ],
+    "impact": [
+      21
+    ],
+    "gig": [
+      23,
+      242
+    ],
+    "worker": [
+      24,
+      178,
+      188,
+      243
+    ],
+    "outcomes,": [
+      25
+    ],
+    "identify": [
+      27
+    ],
+    "major": [
+      29
+    ],
+    "theoretical,": [
+      30
+    ],
+    "contextual,": [
+      31
+    ],
+    "nomological": [
+      32
+    ],
+    "methodological": [
+      34
+    ],
+    "trends": [
+      35
+    ],
+    "governing": [
+      36
+    ],
+    "evolving": [
+      38
+    ],
+    "field.": [
+      39
+    ],
+    "Design/methodology/approach-": [
+      40
+    ],
+    "A": [
+      41
+    ],
+    "systematic": [
+      42
+    ],
+    "was": [
+      45,
+      75
+    ],
+    "conducted": [
+      46
+    ],
+    "synthesized": [
+      48
+    ],
+    "using": [
+      49,
+      223
+    ],
+    "Theory,": [
+      51,
+      102
+    ],
+    "Context,": [
+      52
+    ],
+    "Characteristics,": [
+      53
+    ],
+    "Methodology": [
+      55
+    ],
+    "(TCCM)": [
+      56
+    ],
+    "framework.": [
+      57,
+      226
+    ],
+    "corpus": [
+      59
+    ],
+    "peer-reviewed": [
+      61
+    ],
+    "empirical": [
+      62,
+      86,
+      230
+    ],
+    "conceptual": [
+      64
+    ],
+    "studies": [
+      65
+    ],
+    "spanning": [
+      66
+    ],
+    "on-demand": [
+      67
+    ],
+    "food": [
+      68
+    ],
+    "delivery,": [
+      69
+    ],
+    "ride-hailing": [
+      70
+    ],
+    "services,": [
+      71
+    ],
+    "online": [
+      73
+    ],
+    "crowdsourcing": [
+      74
+    ],
+    "analyzed": [
+      76
+    ],
+    "map": [
+      78
+    ],
+    "theoretical": [
+      79
+    ],
+    "perspectives,": [
+      80
+    ],
+    "geographic": [
+      81
+    ],
+    "distributions,": [
+      82
+    ],
+    "operational": [
+      83
+    ],
+    "characteristics,": [
+      84
+    ],
+    "designs.": [
+      87
+    ],
+    "Findings-": [
+      88
+    ],
+    "predominantly": [
+      92
+    ],
+    "anchored": [
+      93
+    ],
+    "in": [
+      94,
+      117
+    ],
+    "Job": [
+      95
+    ],
+    "Demands–Resources": [
+      96
+    ],
+    "(JD-R)": [
+      97
+    ],
+    "theory,": [
+      98
+    ],
+    "alongside": [
+      99
+    ],
+    "Social": [
+      100
+    ],
+    "Exchange": [
+      101
+    ],
+    "Conservation": [
+      103
+    ],
+    "Resources": [
+      105
+    ],
+    "theory": [
+      106
+    ],
+    "neo-normative": [
+      108
+    ],
+    "control": [
+      109,
+      176
+    ],
+    "perspectives.": [
+      110
+    ],
+    "findings": [
+      112
+    ],
+    "uncover": [
+      113
+    ],
+    "a": [
+      114
+    ],
+    "structural": [
+      115
+    ],
+    "duality": [
+      116
+    ],
+    "governance:": [
+      119
+    ],
+    "while": [
+      120
+    ],
+    "supportive": [
+      121
+    ],
+    "functions": [
+      123
+    ],
+    "(such": [
+      124
+    ],
+    "as": [
+      125,
+      134,
+      154
+    ],
+    "route": [
+      126
+    ],
+    "navigation,": [
+      127
+    ],
+    "developmental": [
+      128
+    ],
+    "feedback,": [
+      129
+    ],
+    "temporal": [
+      131
+    ],
+    "flexibility)": [
+      132
+    ],
+    "act": [
+      133
+    ],
+    "job": [
+      135,
+      139
+    ],
+    "resources": [
+      136
+    ],
+    "that": [
+      137,
+      157
+    ],
+    "foster": [
+      138
+    ],
+    "crafting,": [
+      140
+    ],
+    "work": [
+      141,
+      159
+    ],
+    "engagement,": [
+      142,
+      179
+    ],
+    "thriving,": [
+      144
+    ],
+    "pervasive": [
+      145
+    ],
+    "surveillance,": [
+      147
+    ],
+    "automated": [
+      148
+    ],
+    "pacing,": [
+      149
+    ],
+    "rating": [
+      151
+    ],
+    "tyranny": [
+      152
+    ],
+    "operate": [
+      153
+    ],
+    "hindrance": [
+      155
+    ],
+    "demands": [
+      156
+    ],
+    "drive": [
+      158
+    ],
+    "anxiety,": [
+      160
+    ],
+    "organizational": [
+      161,
+      215
+    ],
+    "dehumanization,": [
+      162
+    ],
+    "emotional": [
+      164
+    ],
+    "exhaustion.": [
+      165
+    ],
+    "Crucially,": [
+      166
+    ],
+    "establishes": [
+      169
+    ],
+    "an": [
+      170,
+      237,
+      249
+    ],
+    "inverted": [
+      171
+    ],
+    "U-shaped": [
+      172
+    ],
+    "relationship": [
+      173
+    ],
+    "between": [
+      174
+    ],
+    "supporting": [
+      180
+    ],
+    "phenomenon": [
+      182
+    ],
+    "\"compromised": [
+      184
+    ],
+    "control\".": [
+      186
+    ],
+    "Furthermore,": [
+      187
+    ],
+    "outcomes": [
+      189
+    ],
+    "are": [
+      190
+    ],
+    "significantly": [
+      191
+    ],
+    "moderated": [
+      192
+    ],
+    "by": [
+      193
+    ],
+    "individual": [
+      194
+    ],
+    "algorithm": [
+      195
+    ],
+    "familiarity,": [
+      196
+    ],
+    "decision-making": [
+      197
+    ],
+    "autonomy,": [
+      198
+    ],
+    "regulatory": [
+      199
+    ],
+    "focus": [
+      200
+    ],
+    "income": [
+      202
+    ],
+    "dependence": [
+      203
+    ],
+    "across": [
+      204,
+      214
+    ],
+    "diverse": [
+      205
+    ],
+    "institutional": [
+      206
+    ],
+    "environments.": [
+      207
+    ],
+    "Originality/value-": [
+      208
+    ],
+    "This": [
+      209
+    ],
+    "consolidates": [
+      211
+    ],
+    "fragmented": [
+      212
+    ],
+    "scholarship": [
+      213
+    ],
+    "behavior,": [
+      216
+    ],
+    "human": [
+      217
+    ],
+    "resource": [
+      218
+    ],
+    "information": [
+      221
+    ],
+    "systems": [
+      222
+    ],
+    "TCCM": [
+      225
+    ],
+    "It": [
+      227
+    ],
+    "reconciles": [
+      228
+    ],
+    "conflicting": [
+      229
+    ],
+    "evidence": [
+      231
+    ],
+    "surrounding": [
+      232
+    ],
+    "\"platform": [
+      234
+    ],
+    "paradox,\"": [
+      235
+    ],
+    "articulates": [
+      236
+    ],
+    "integrative": [
+      238
+    ],
+    "bright-versus-dark-side": [
+      239
+    ],
+    "model": [
+      240
+    ],
+    "well-being": [
+      244
+    ],
+    "performance": [
+      246
+    ],
+    "outlines": [
+      248
+    ],
+    "actionable": [
+      250
+    ],
+    "agenda": [
+      251
+    ],
+    "for": [
+      252
+    ],
+    "future": [
+      253
+    ],
+    "research": [
+      254
+    ],
+    "human-centered": [
+      256
+    ],
+    "governance.": [
+      258
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-11T1116Z",
+    "discovered_on": "2026-12-11",
+    "source": "openalex",
+    "facet": "F3",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22techno-unreliability%22+OR+%22techno-complexity%22+OR+%22technology+hassles%22+OR+%22technical+difficulties%22+OR+%22technical+problems%22+OR+%22system+usability%22+OR+%22enterprise+software%22+OR+%22IT+support%22+OR+%22technische+St%C3%B6rungen%22+OR+%22IT-Support%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-13%2Cto_publication_date%3A2026-12-11%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "not_met",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "met"
+    },
+    "exclusion_signals": [],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

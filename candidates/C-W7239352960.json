@@ -1,0 +1,473 @@
+{
+  "id": "C-W7239352960",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7239352960",
+  "title": "Evaluating the effectiveness of electronic records management system training procedures in Malaysian government agencies",
+  "authors": [
+    "Brandy Mary Duncan",
+    "Ap-azli Bunawan",
+    "Seri Intan Idayu Shahrul Asari"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-01",
+  "type": "article",
+  "language": "en",
+  "doi": "10.11591/ijere.v15i6.39292",
+  "url": "https://doi.org/10.11591/ijere.v15i6.39292",
+  "found_on": "International Journal of Evaluation and Research in Education (IJERE)",
+  "abstract_inverted_index": {
+    "This": [
+      0,
+      124
+    ],
+    "paper": [
+      1,
+      125
+    ],
+    "examines": [
+      2
+    ],
+    "electronic": [
+      3,
+      25
+    ],
+    "records": [
+      4,
+      26,
+      29,
+      158,
+      169
+    ],
+    "management": [
+      5
+    ],
+    "systems": [
+      6
+    ],
+    "(ERMS)": [
+      7
+    ],
+    "training": [
+      8,
+      33,
+      81,
+      93,
+      105,
+      136
+    ],
+    "procedures": [
+      9,
+      106,
+      137
+    ],
+    "for": [
+      10,
+      51,
+      154
+    ],
+    "Malaysian": [
+      11,
+      167
+    ],
+    "government": [
+      12
+    ],
+    "agencies": [
+      13
+    ],
+    "through": [
+      14
+    ],
+    "a": [
+      15,
+      139,
+      145
+    ],
+    "systematic": [
+      16
+    ],
+    "literature": [
+      17
+    ],
+    "review": [
+      18,
+      21,
+      99
+    ],
+    "(SLR).": [
+      19
+    ],
+    "The": [
+      20,
+      71,
+      98
+    ],
+    "synthesizes": [
+      22
+    ],
+    "studies": [
+      23
+    ],
+    "on": [
+      24
+    ],
+    "management,": [
+      27
+    ],
+    "digital": [
+      28,
+      128
+    ],
+    "competency,": [
+      30,
+      85
+    ],
+    "public-sector": [
+      31,
+      168
+    ],
+    "readiness,": [
+      32,
+      157
+    ],
+    "evaluation,": [
+      34,
+      88
+    ],
+    "security,": [
+      35
+    ],
+    "and": [
+      36,
+      42,
+      53,
+      69,
+      89,
+      95,
+      120,
+      130,
+      163
+    ],
+    "compliance": [
+      37
+    ],
+    "published": [
+      38
+    ],
+    "primarily": [
+      39
+    ],
+    "between": [
+      40,
+      92
+    ],
+    "2013": [
+      41
+    ],
+    "2024,": [
+      43
+    ],
+    "with": [
+      44
+    ],
+    "earlier": [
+      45
+    ],
+    "seminal": [
+      46
+    ],
+    "sources": [
+      47
+    ],
+    "consulted": [
+      48
+    ],
+    "where": [
+      49
+    ],
+    "necessary": [
+      50
+    ],
+    "theoretical": [
+      52
+    ],
+    "contextual": [
+      54
+    ],
+    "support.": [
+      55
+    ],
+    "Evidence": [
+      56
+    ],
+    "was": [
+      57
+    ],
+    "drawn": [
+      58
+    ],
+    "from": [
+      59
+    ],
+    "Scopus,": [
+      60
+    ],
+    "Web": [
+      61
+    ],
+    "of": [
+      62,
+      114
+    ],
+    "Science,": [
+      63
+    ],
+    "IEEE": [
+      64
+    ],
+    "Xplore,": [
+      65
+    ],
+    "Google": [
+      66
+    ],
+    "Scholar,": [
+      67
+    ],
+    "Emerald,": [
+      68
+    ],
+    "ScienceDirect.": [
+      70
+    ],
+    "findings": [
+      72
+    ],
+    "indicate": [
+      73
+    ],
+    "that": [
+      74,
+      102
+    ],
+    "ERMS": [
+      75,
+      104,
+      135
+    ],
+    "implementation": [
+      76,
+      147
+    ],
+    "is": [
+      77
+    ],
+    "constrained": [
+      78
+    ],
+    "by": [
+      79,
+      133
+    ],
+    "fragmented": [
+      80
+    ],
+    "design,": [
+      82
+    ],
+    "uneven": [
+      83
+    ],
+    "user": [
+      84,
+      156
+    ],
+    "limited": [
+      86
+    ],
+    "instructional": [
+      87
+    ],
+    "inconsistent": [
+      90
+    ],
+    "alignment": [
+      91
+    ],
+    "content": [
+      94
+    ],
+    "records-management": [
+      96
+    ],
+    "obligations.": [
+      97
+    ],
+    "also": [
+      100
+    ],
+    "shows": [
+      101
+    ],
+    "effective": [
+      103
+    ],
+    "require": [
+      107
+    ],
+    "role-specific": [
+      108
+    ],
+    "modules,": [
+      109
+    ],
+    "practical": [
+      110
+    ],
+    "system": [
+      111,
+      161
+    ],
+    "tasks,": [
+      112
+    ],
+    "assessment": [
+      113
+    ],
+    "learning": [
+      115
+    ],
+    "outcomes,": [
+      116
+    ],
+    "workplace": [
+      117
+    ],
+    "transfer": [
+      118
+    ],
+    "mechanisms,": [
+      119
+    ],
+    "policy-based": [
+      121
+    ],
+    "performance": [
+      122
+    ],
+    "indicators.": [
+      123
+    ],
+    "contributes": [
+      126
+    ],
+    "to": [
+      127
+    ],
+    "governance": [
+      129
+    ],
+    "educational": [
+      131
+    ],
+    "evaluation": [
+      132
+    ],
+    "positioning": [
+      134
+    ],
+    "as": [
+      138
+    ],
+    "competency": [
+      140
+    ],
+    "development": [
+      141
+    ],
+    "mechanism": [
+      142
+    ],
+    "rather": [
+      143
+    ],
+    "than": [
+      144
+    ],
+    "peripheral": [
+      146
+    ],
+    "activity.": [
+      148
+    ],
+    "It": [
+      149
+    ],
+    "proposes": [
+      150
+    ],
+    "an": [
+      151
+    ],
+    "evaluative": [
+      152
+    ],
+    "basis": [
+      153
+    ],
+    "strengthening": [
+      155
+    ],
+    "authenticity,": [
+      159
+    ],
+    "secure": [
+      160
+    ],
+    "use,": [
+      162
+    ],
+    "audit": [
+      164
+    ],
+    "readiness": [
+      165
+    ],
+    "in": [
+      166
+    ],
+    "management.": [
+      170
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-11T1116Z",
+    "discovered_on": "2026-12-11",
+    "source": "openalex",
+    "facet": "F3",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22techno-unreliability%22+OR+%22techno-complexity%22+OR+%22technology+hassles%22+OR+%22technical+difficulties%22+OR+%22technical+problems%22+OR+%22system+usability%22+OR+%22enterprise+software%22+OR+%22IT+support%22+OR+%22technische+St%C3%B6rungen%22+OR+%22IT-Support%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-13%2Cto_publication_date%3A2026-12-11%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "met",
+      "facet": "met",
+      "impact": "unclear",
+      "digital_lever": "unclear"
+    },
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Consider inclusion",
+    "reason": "This systematic literature review looks at how training for an electronic records management system is designed and evaluated for Malaysian public-sector staff. The work context and facet are met, since it covers employees using a work system and the F5 topic of training and competence. Training is also a plausible enablement lever. The `impact` criterion tips it to open. The outcomes are training effectiveness, user competency, readiness and compliance or audit readiness. It reports no psychological effect, and the performance-related or usage-related link is only indirect. The reviewer should check whether these outcomes count as an effect under the scope. They should also check whether records-management staff fit the white-collar population and whether the training design counts as a digital lever rather than an HR programme."
+  },
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

@@ -1,0 +1,423 @@
+{
+  "id": "C-W7241595139",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7241595139",
+  "title": "The Effect of Technostress on Task Performance: A Field Study on White-Collar Employees",
+  "authors": [
+    "Hilmiye Türesin Tetik",
+    "Arzu Hangül"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-01",
+  "type": "article",
+  "language": "en",
+  "doi": "10.5281/zenodo.24465561",
+  "url": "https://doi.org/10.5281/zenodo.24465561",
+  "found_on": "International Journal of Contemporary Economics and Administrative Sciences",
+  "abstract_inverted_index": {
+    "In": [
+      0
+    ],
+    "this": [
+      1
+    ],
+    "study,": [
+      2
+    ],
+    "we": [
+      3
+    ],
+    "examined": [
+      4
+    ],
+    "the": [
+      5,
+      9,
+      32,
+      35,
+      68,
+      120,
+      134
+    ],
+    "extent": [
+      6
+    ],
+    "to": [
+      7,
+      58,
+      76,
+      105,
+      138
+    ],
+    "which": [
+      8
+    ],
+    "task": [
+      10,
+      63,
+      78,
+      121,
+      158
+    ],
+    "performance": [
+      11,
+      79,
+      122
+    ],
+    "of": [
+      12,
+      34,
+      53,
+      70
+    ],
+    "white-collar": [
+      13,
+      107
+    ],
+    "employees": [
+      14,
+      108
+    ],
+    "who": [
+      15,
+      111
+    ],
+    "intensively": [
+      16,
+      112
+    ],
+    "use": [
+      17,
+      113
+    ],
+    "technology": [
+      18
+    ],
+    "is": [
+      19,
+      48,
+      74
+    ],
+    "affected": [
+      20
+    ],
+    "by": [
+      21
+    ],
+    "technostress": [
+      22,
+      73,
+      117,
+      149
+    ],
+    "and": [
+      23,
+      29,
+      89,
+      119,
+      147
+    ],
+    "its": [
+      24
+    ],
+    "subdimensions,": [
+      25
+    ],
+    "namely": [
+      26
+    ],
+    "techno-workload,": [
+      27,
+      145
+    ],
+    "techno-uncertainty,": [
+      28,
+      146
+    ],
+    "techno-complexity.": [
+      30
+    ],
+    "Within": [
+      31
+    ],
+    "framework": [
+      33
+    ],
+    "Job": [
+      36
+    ],
+    "Demands–Resources": [
+      37
+    ],
+    "model,": [
+      38
+    ],
+    "technology-related": [
+      39
+    ],
+    "pressures": [
+      40
+    ],
+    "can": [
+      41
+    ],
+    "be": [
+      42
+    ],
+    "considered": [
+      43
+    ],
+    "job": [
+      44
+    ],
+    "demands.": [
+      45
+    ],
+    "Therefore,": [
+      46
+    ],
+    "it": [
+      47,
+      81
+    ],
+    "assumed": [
+      49
+    ],
+    "that": [
+      50,
+      144
+    ],
+    "employees'": [
+      51,
+      83
+    ],
+    "lack": [
+      52
+    ],
+    "sufficient": [
+      54
+    ],
+    "resources": [
+      55,
+      84
+    ],
+    "may": [
+      56
+    ],
+    "lead": [
+      57
+    ],
+    "a": [
+      59,
+      92,
+      102,
+      151
+    ],
+    "decrease": [
+      60
+    ],
+    "in": [
+      61,
+      109
+    ],
+    "their": [
+      62
+    ],
+    "performance.": [
+      64,
+      159
+    ],
+    "Similarly,": [
+      65
+    ],
+    "based": [
+      66
+    ],
+    "on": [
+      67,
+      157
+    ],
+    "Conservation": [
+      69
+    ],
+    "Resources": [
+      71
+    ],
+    "theory,": [
+      72
+    ],
+    "expected": [
+      75
+    ],
+    "weaken": [
+      77
+    ],
+    "as": [
+      80,
+      86,
+      126
+    ],
+    "depletes": [
+      82
+    ],
+    "such": [
+      85
+    ],
+    "attention,": [
+      87
+    ],
+    "energy,": [
+      88
+    ],
+    "time.": [
+      90
+    ],
+    "Accordingly,": [
+      91
+    ],
+    "quantitative": [
+      93
+    ],
+    "research": [
+      94
+    ],
+    "design": [
+      95
+    ],
+    "was": [
+      96
+    ],
+    "adopted.": [
+      97
+    ],
+    "Data": [
+      98
+    ],
+    "were": [
+      99,
+      124,
+      136
+    ],
+    "collected": [
+      100
+    ],
+    "through": [
+      101
+    ],
+    "survey": [
+      103
+    ],
+    "administered": [
+      104
+    ],
+    "145": [
+      106
+    ],
+    "Manisa": [
+      110
+    ],
+    "technological": [
+      114
+    ],
+    "tools.": [
+      115
+    ],
+    "The": [
+      116,
+      130,
+      141
+    ],
+    "scale": [
+      118,
+      123
+    ],
+    "used": [
+      125
+    ],
+    "data": [
+      127,
+      131
+    ],
+    "collection": [
+      128
+    ],
+    "instruments.": [
+      129
+    ],
+    "obtained": [
+      132
+    ],
+    "from": [
+      133
+    ],
+    "scales": [
+      135
+    ],
+    "subjected": [
+      137
+    ],
+    "statistical": [
+      139
+    ],
+    "analysis.": [
+      140
+    ],
+    "findings": [
+      142
+    ],
+    "revealed": [
+      143
+    ],
+    "overall": [
+      148
+    ],
+    "have": [
+      150
+    ],
+    "weak": [
+      152
+    ],
+    "but": [
+      153
+    ],
+    "significant": [
+      154
+    ],
+    "negative": [
+      155
+    ],
+    "effect": [
+      156
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-11T1116Z",
+    "discovered_on": "2026-12-11",
+    "source": "openalex",
+    "facet": "F3",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22techno-unreliability%22+OR+%22techno-complexity%22+OR+%22technology+hassles%22+OR+%22technical+difficulties%22+OR+%22technical+problems%22+OR+%22system+usability%22+OR+%22enterprise+software%22+OR+%22IT+support%22+OR+%22technische+St%C3%B6rungen%22+OR+%22IT-Support%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-13%2Cto_publication_date%3A2026-12-11%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "met",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "met"
+    },
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Recommend inclusion",
+    "reason": "The study surveys 145 white-collar employees who use technology heavily. It tests whether technostress creators (techno-workload, techno-uncertainty, techno-complexity) lower their task performance, so work context, facet, impact and digital lever are all met. The cause is technology-related strain in the digital work environment, which fits the technostress creators and facets F3 and F4. The effect is performance-related, and no exclusion or exclusion signal applies. The effect found is weak, and the abstract does not say which technologies or tools cause the strain. Neither point changes the fit with the scope."
+  },
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

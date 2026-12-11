@@ -1,0 +1,482 @@
+{
+  "id": "C-W7238847189",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7238847189",
+  "title": "An Intelligent Campus Lost-and-Found System Using QR-Based Tagging and AI-Driven Multimodal Matching",
+  "authors": [
+    "Shagun Poswal",
+    "Anshika Sharma",
+    "Khushi Chugh",
+    "Niti Maurya",
+    "Amit Kumar"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-11-21",
+  "type": "article",
+  "language": "en",
+  "doi": "10.51244/ijrsi.2026.1311000051",
+  "url": "https://doi.org/10.51244/ijrsi.2026.1311000051",
+  "found_on": "International journal of research and scientific innovation",
+  "abstract_inverted_index": {
+    "The": [
+      0,
+      52,
+      85,
+      137,
+      174
+    ],
+    "issue": [
+      1
+    ],
+    "of": [
+      2,
+      22,
+      133,
+      145
+    ],
+    "lost": [
+      3,
+      46,
+      99,
+      135,
+      172
+    ],
+    "items": [
+      4,
+      23,
+      47,
+      102,
+      190
+    ],
+    "is": [
+      5,
+      24
+    ],
+    "a": [
+      6,
+      31,
+      120,
+      179
+    ],
+    "widespread": [
+      7
+    ],
+    "occurrence": [
+      8
+    ],
+    "in": [
+      9,
+      143,
+      151,
+      191
+    ],
+    "educational": [
+      10,
+      193
+    ],
+    "institutions,": [
+      11
+    ],
+    "workplaces,": [
+      12
+    ],
+    "and": [
+      13,
+      20,
+      34,
+      48,
+      71,
+      82,
+      100,
+      106,
+      114,
+      148,
+      160,
+      164,
+      171,
+      188
+    ],
+    "public": [
+      14
+    ],
+    "environments,": [
+      15
+    ],
+    "where": [
+      16
+    ],
+    "the": [
+      17,
+      125,
+      130
+    ],
+    "manual": [
+      18
+    ],
+    "tracking": [
+      19,
+      185
+    ],
+    "management": [
+      21,
+      115
+    ],
+    "prone": [
+      25
+    ],
+    "to": [
+      26,
+      39,
+      56,
+      59,
+      80,
+      95,
+      128,
+      153,
+      157
+    ],
+    "inefficiencies.": [
+      27
+    ],
+    "This": [
+      28
+    ],
+    "study": [
+      29
+    ],
+    "presents": [
+      30
+    ],
+    "web-based": [
+      32
+    ],
+    "Lost": [
+      33,
+      187
+    ],
+    "Found": [
+      35,
+      189
+    ],
+    "Tracking": [
+      36
+    ],
+    "System": [
+      37
+    ],
+    "intended": [
+      38
+    ],
+    "provide": [
+      40,
+      77
+    ],
+    "an": [
+      41,
+      89,
+      183,
+      192
+    ],
+    "online": [
+      42,
+      184
+    ],
+    "platform": [
+      43
+    ],
+    "for": [
+      44,
+      181
+    ],
+    "reporting": [
+      45
+    ],
+    "searching": [
+      49
+    ],
+    "found": [
+      50,
+      101,
+      170
+    ],
+    "property.": [
+      51,
+      136
+    ],
+    "described": [
+      53,
+      138
+    ],
+    "system": [
+      54,
+      86,
+      126,
+      139,
+      176,
+      186
+    ],
+    "aims": [
+      55,
+      127
+    ],
+    "allow": [
+      57
+    ],
+    "individuals": [
+      58
+    ],
+    "submit": [
+      60
+    ],
+    "reports": [
+      61
+    ],
+    "containing": [
+      62
+    ],
+    "item-specific": [
+      63,
+      162
+    ],
+    "data,": [
+      64
+    ],
+    "such": [
+      65
+    ],
+    "as": [
+      66,
+      74,
+      76,
+      116,
+      118,
+      166,
+      168,
+      178
+    ],
+    "categories,": [
+      67
+    ],
+    "descriptions,": [
+      68
+    ],
+    "locations,": [
+      69
+    ],
+    "dates": [
+      70
+    ],
+    "accompanying": [
+      72
+    ],
+    "imagery,": [
+      73
+    ],
+    "well": [
+      75,
+      117,
+      167
+    ],
+    "administrative": [
+      78
+    ],
+    "tools": [
+      79
+    ],
+    "maintain": [
+      81
+    ],
+    "manage": [
+      83
+    ],
+    "submissions.": [
+      84
+    ],
+    "further": [
+      87,
+      141
+    ],
+    "implements": [
+      88
+    ],
+    "intelligent": [
+      90
+    ],
+    "item-matching": [
+      91
+    ],
+    "procedure": [
+      92
+    ],
+    "that": [
+      93
+    ],
+    "seeks": [
+      94
+    ],
+    "identify": [
+      96
+    ],
+    "connections": [
+      97
+    ],
+    "between": [
+      98
+    ],
+    "by": [
+      103
+    ],
+    "analyzing": [
+      104
+    ],
+    "textual": [
+      105
+    ],
+    "visual": [
+      107
+    ],
+    "data.": [
+      108
+    ],
+    "By": [
+      109
+    ],
+    "facilitating": [
+      110
+    ],
+    "standardized": [
+      111
+    ],
+    "report": [
+      112
+    ],
+    "storage": [
+      113
+    ],
+    "implementing": [
+      119
+    ],
+    "heuristic": [
+      121
+    ],
+    "item": [
+      122
+    ],
+    "similarity": [
+      123
+    ],
+    "assessment,": [
+      124
+    ],
+    "reduce": [
+      129
+    ],
+    "cognitive": [
+      131
+    ],
+    "load": [
+      132
+    ],
+    "finding": [
+      134
+    ],
+    "was": [
+      140
+    ],
+    "tested": [
+      142
+    ],
+    "terms": [
+      144
+    ],
+    "functional": [
+      146
+    ],
+    "requirements": [
+      147
+    ],
+    "overall": [
+      149
+    ],
+    "performance": [
+      150
+    ],
+    "order": [
+      152
+    ],
+    "evaluate": [
+      154
+    ],
+    "its": [
+      155
+    ],
+    "ability": [
+      156
+    ],
+    "effectively": [
+      158
+    ],
+    "collect": [
+      159
+    ],
+    "store": [
+      161
+    ],
+    "data": [
+      163
+    ],
+    "reports,": [
+      165
+    ],
+    "match": [
+      169
+    ],
+    "items.": [
+      173
+    ],
+    "proposed": [
+      175
+    ],
+    "serves": [
+      177
+    ],
+    "basis": [
+      180
+    ],
+    "developing": [
+      182
+    ],
+    "environment.": [
+      194
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-11T1116Z",
+    "discovered_on": "2026-12-11",
+    "source": "openalex",
+    "facet": "F3",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22techno-unreliability%22+OR+%22techno-complexity%22+OR+%22technology+hassles%22+OR+%22technical+difficulties%22+OR+%22technical+problems%22+OR+%22system+usability%22+OR+%22enterprise+software%22+OR+%22IT+support%22+OR+%22technische+St%C3%B6rungen%22+OR+%22IT-Support%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-13%2Cto_publication_date%3A2026-12-11%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "not_met",
+      "facet": "not_met",
+      "impact": "not_met",
+      "digital_lever": "not_met"
+    },
+    "exclusion_signals": [
+      "wrong_population"
+    ],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

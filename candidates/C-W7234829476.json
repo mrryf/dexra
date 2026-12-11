@@ -1,0 +1,632 @@
+{
+  "id": "C-W7234829476",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7234829476",
+  "title": "Socio-Exergetic life cycle assessment of traditional and semi-mechanized paddy rice production",
+  "authors": [
+    "Elnaz Asheri-Gafsheh",
+    "Majid Yasouri",
+    "Ali Hajinejad",
+    "Ashkan Nabavi‐Pelesaraei"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-11-17",
+  "type": "article",
+  "language": "en",
+  "doi": "10.1016/j.indic.2026.101640",
+  "url": "https://doi.org/10.1016/j.indic.2026.101640",
+  "found_on": "Environmental and Sustainability Indicators",
+  "abstract_inverted_index": {
+    "Paddy": [
+      0
+    ],
+    "rice": [
+      1,
+      32,
+      49
+    ],
+    "production": [
+      2,
+      33,
+      231
+    ],
+    "is": [
+      3,
+      41,
+      56,
+      84
+    ],
+    "associated": [
+      4
+    ],
+    "with": [
+      5,
+      129,
+      168,
+      212
+    ],
+    "high": [
+      6
+    ],
+    "resource": [
+      7,
+      98,
+      210,
+      244
+    ],
+    "demand": [
+      8,
+      91,
+      211
+    ],
+    "and": [
+      9,
+      29,
+      71,
+      75,
+      96,
+      105,
+      171,
+      233,
+      243
+    ],
+    "persistent": [
+      10
+    ],
+    "social": [
+      11,
+      60,
+      79,
+      104,
+      127,
+      215,
+      242
+    ],
+    "challenges,": [
+      12
+    ],
+    "particularly": [
+      13
+    ],
+    "in": [
+      14,
+      21,
+      51,
+      140,
+      198
+    ],
+    "labor-intensive": [
+      15
+    ],
+    "systems.": [
+      16
+    ],
+    "To": [
+      17
+    ],
+    "address": [
+      18
+    ],
+    "these": [
+      19
+    ],
+    "issues": [
+      20
+    ],
+    "an": [
+      22
+    ],
+    "integrated": [
+      23,
+      109
+    ],
+    "manner,": [
+      24
+    ],
+    "this": [
+      25
+    ],
+    "study": [
+      26
+    ],
+    "evaluates": [
+      27
+    ],
+    "traditional": [
+      28
+    ],
+    "semi-mechanized": [
+      30,
+      122,
+      206
+    ],
+    "paddy": [
+      31,
+      48
+    ],
+    "systems": [
+      34,
+      232
+    ],
+    "using": [
+      35,
+      59,
+      77
+    ],
+    "a": [
+      36,
+      165,
+      195,
+      225
+    ],
+    "socio–exergetic": [
+      37,
+      199
+    ],
+    "framework.": [
+      38,
+      220
+    ],
+    "The": [
+      39,
+      117,
+      221
+    ],
+    "analysis": [
+      40
+    ],
+    "based": [
+      42
+    ],
+    "on": [
+      43
+    ],
+    "farm-level": [
+      44
+    ],
+    "data": [
+      45
+    ],
+    "collected": [
+      46
+    ],
+    "from": [
+      47,
+      132,
+      155,
+      186
+    ],
+    "producers": [
+      50
+    ],
+    "northern": [
+      52
+    ],
+    "Iran.": [
+      53
+    ],
+    "Social": [
+      54
+    ],
+    "performance": [
+      55,
+      216
+    ],
+    "first": [
+      57
+    ],
+    "assessed": [
+      58,
+      219
+    ],
+    "life": [
+      61
+    ],
+    "cycle": [
+      62
+    ],
+    "assessment": [
+      63
+    ],
+    "(S-LCA)": [
+      64
+    ],
+    "through": [
+      65,
+      110
+    ],
+    "structured": [
+      66
+    ],
+    "questionnaires": [
+      67
+    ],
+    "covering": [
+      68
+    ],
+    "workers,": [
+      69
+    ],
+    "farmers,": [
+      70
+    ],
+    "the": [
+      72,
+      101,
+      111,
+      121,
+      149,
+      176,
+      205,
+      218
+    ],
+    "local": [
+      73
+    ],
+    "community,": [
+      74
+    ],
+    "aggregated": [
+      76,
+      126
+    ],
+    "comprehensive": [
+      78
+    ],
+    "rank": [
+      80
+    ],
+    "(CSR).": [
+      81
+    ],
+    "Resource": [
+      82
+    ],
+    "use": [
+      83
+    ],
+    "then": [
+      85
+    ],
+    "evaluated": [
+      86
+    ],
+    "by": [
+      87
+    ],
+    "applying": [
+      88
+    ],
+    "cumulative": [
+      89
+    ],
+    "exergy": [
+      90
+    ],
+    "(CExD)": [
+      92
+    ],
+    "to": [
+      93,
+      134,
+      157,
+      164,
+      188
+    ],
+    "quantify": [
+      94
+    ],
+    "renewable": [
+      95
+    ],
+    "non-renewable": [
+      97
+    ],
+    "consumption.": [
+      99
+    ],
+    "In": [
+      100
+    ],
+    "final": [
+      102
+    ],
+    "step,": [
+      103
+    ],
+    "exergetic": [
+      106
+    ],
+    "results": [
+      107,
+      118
+    ],
+    "are": [
+      108,
+      182
+    ],
+    "newly": [
+      112
+    ],
+    "proposed": [
+      113,
+      222
+    ],
+    "Socio-Exergy": [
+      114
+    ],
+    "Index": [
+      115
+    ],
+    "(SEI).": [
+      116
+    ],
+    "show": [
+      119
+    ],
+    "that": [
+      120,
+      204,
+      237
+    ],
+    "system": [
+      123,
+      207
+    ],
+    "exhibits": [
+      124
+    ],
+    "higher": [
+      125,
+      138,
+      213
+    ],
+    "performance,": [
+      128
+    ],
+    "CSR": [
+      130
+    ],
+    "increasing": [
+      131
+    ],
+    "39.20": [
+      133
+    ],
+    "47.18,": [
+      135
+    ],
+    "mainly": [
+      136
+    ],
+    "reflecting": [
+      137
+    ],
+    "scores": [
+      139
+    ],
+    "farmer-related": [
+      141
+    ],
+    "indicators,": [
+      142
+    ],
+    "while": [
+      143
+    ],
+    "worker-related": [
+      144
+    ],
+    "outcomes": [
+      145
+    ],
+    "remain": [
+      146
+    ],
+    "mixed.": [
+      147
+    ],
+    "At": [
+      148
+    ],
+    "same": [
+      150
+    ],
+    "time,": [
+      151
+    ],
+    "total": [
+      152
+    ],
+    "CExD": [
+      153
+    ],
+    "decreases": [
+      154
+    ],
+    "8700": [
+      156
+    ],
+    "7144.66": [
+      158
+    ],
+    "MJ": [
+      159,
+      191
+    ],
+    "t": [
+      160,
+      190
+    ],
+    "-1": [
+      161,
+      192
+    ],
+    ",": [
+      162,
+      193
+    ],
+    "corresponding": [
+      163
+    ],
+    "17.88%": [
+      166
+    ],
+    "reduction,": [
+      167
+    ],
+    "fossil": [
+      169
+    ],
+    "resources": [
+      170
+    ],
+    "fertilizer": [
+      172
+    ],
+    "inputs": [
+      173
+    ],
+    "identified": [
+      174
+    ],
+    "as": [
+      175
+    ],
+    "main": [
+      177
+    ],
+    "contributors.": [
+      178
+    ],
+    "When": [
+      179
+    ],
+    "both": [
+      180
+    ],
+    "dimensions": [
+      181
+    ],
+    "combined,": [
+      183
+    ],
+    "SEI": [
+      184
+    ],
+    "increases": [
+      185
+    ],
+    "0.45": [
+      187
+    ],
+    "0.66": [
+      189
+    ],
+    "indicating": [
+      194
+    ],
+    "46.56%": [
+      196
+    ],
+    "improvement": [
+      197
+    ],
+    "efficiency.": [
+      200
+    ],
+    "These": [
+      201
+    ],
+    "findings": [
+      202
+    ],
+    "indicate": [
+      203
+    ],
+    "combines": [
+      208
+    ],
+    "lower": [
+      209
+    ],
+    "resource-normalized": [
+      214
+    ],
+    "within": [
+      217
+    ],
+    "framework": [
+      223
+    ],
+    "provides": [
+      224
+    ],
+    "practical": [
+      226
+    ],
+    "basis": [
+      227
+    ],
+    "for": [
+      228
+    ],
+    "comparing": [
+      229
+    ],
+    "agricultural": [
+      230
+    ],
+    "supporting": [
+      234
+    ],
+    "sustainability": [
+      235
+    ],
+    "transitions": [
+      236
+    ],
+    "require": [
+      238
+    ],
+    "joint": [
+      239
+    ],
+    "consideration": [
+      240
+    ],
+    "of": [
+      241
+    ],
+    "dimensions.": [
+      245
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-11T1116Z",
+    "discovered_on": "2026-12-11",
+    "source": "openalex",
+    "facet": "F3",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22techno-unreliability%22+OR+%22techno-complexity%22+OR+%22technology+hassles%22+OR+%22technical+difficulties%22+OR+%22technical+problems%22+OR+%22system+usability%22+OR+%22enterprise+software%22+OR+%22IT+support%22+OR+%22technische+St%C3%B6rungen%22+OR+%22IT-Support%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-13%2Cto_publication_date%3A2026-12-11%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "not_met",
+      "facet": "not_met",
+      "impact": "not_met",
+      "digital_lever": "not_met"
+    },
+    "exclusion_signals": [],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

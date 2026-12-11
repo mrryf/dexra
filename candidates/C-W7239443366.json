@@ -1,0 +1,520 @@
+{
+  "id": "C-W7239443366",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7239443366",
+  "title": "Sistema construtivo monolítico de EPS como alternativa à escassez de mão de obra na construção civil",
+  "authors": [
+    "Edmar Lucas Biscaro Caciola",
+    "Danilo Aguilhera Paes Maria"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-11-24",
+  "type": "article",
+  "language": "en",
+  "doi": "10.69849/81k6ca67",
+  "url": "https://doi.org/10.69849/81k6ca67",
+  "found_on": "Revista fisio&terapia.",
+  "abstract_inverted_index": {
+    "The": [
+      0,
+      72,
+      102,
+      151
+    ],
+    "construction": [
+      1,
+      28,
+      51,
+      70
+    ],
+    "industry": [
+      2
+    ],
+    "faces": [
+      3
+    ],
+    "challenges": [
+      4
+    ],
+    "related": [
+      5
+    ],
+    "to": [
+      6,
+      34,
+      47,
+      61,
+      175
+    ],
+    "the": [
+      7,
+      25,
+      49,
+      69,
+      97,
+      107,
+      114,
+      137,
+      187
+    ],
+    "availability": [
+      8,
+      147
+    ],
+    "and": [
+      9,
+      19,
+      37,
+      80,
+      90,
+      96,
+      122,
+      148,
+      186,
+      194
+    ],
+    "qualification": [
+      10
+    ],
+    "of": [
+      11,
+      27,
+      65,
+      99,
+      116,
+      190
+    ],
+    "its": [
+      12
+    ],
+    "workforce,": [
+      13
+    ],
+    "which": [
+      14
+    ],
+    "may": [
+      15,
+      109,
+      156
+    ],
+    "affect": [
+      16
+    ],
+    "productivity,": [
+      17,
+      94
+    ],
+    "schedules": [
+      18
+    ],
+    "project": [
+      20,
+      182
+    ],
+    "costs.": [
+      21
+    ],
+    "In": [
+      22
+    ],
+    "this": [
+      23
+    ],
+    "context,": [
+      24
+    ],
+    "industrialization": [
+      26,
+      95
+    ],
+    "processes": [
+      29
+    ],
+    "is": [
+      30
+    ],
+    "a": [
+      31,
+      77,
+      158,
+      172
+    ],
+    "possible": [
+      32
+    ],
+    "strategy": [
+      33
+    ],
+    "rationalize": [
+      35
+    ],
+    "activities": [
+      36,
+      127
+    ],
+    "reduce": [
+      38,
+      113
+    ],
+    "dependence": [
+      39
+    ],
+    "on": [
+      40,
+      85,
+      181
+    ],
+    "predominantly": [
+      41
+    ],
+    "manual": [
+      42
+    ],
+    "tasks.": [
+      43
+    ],
+    "This": [
+      44
+    ],
+    "study": [
+      45
+    ],
+    "aims": [
+      46
+    ],
+    "analyze": [
+      48
+    ],
+    "monolithic": [
+      50
+    ],
+    "system": [
+      52,
+      108
+    ],
+    "using": [
+      53
+    ],
+    "expanded": [
+      54
+    ],
+    "polystyrene": [
+      55
+    ],
+    "(EPS)": [
+      56
+    ],
+    "panels": [
+      57
+    ],
+    "as": [
+      58,
+      171
+    ],
+    "an": [
+      59
+    ],
+    "alternative": [
+      60,
+      161
+    ],
+    "address": [
+      62
+    ],
+    "some": [
+      63,
+      126
+    ],
+    "effects": [
+      64
+    ],
+    "labor": [
+      66,
+      176
+    ],
+    "shortages": [
+      67
+    ],
+    "in": [
+      68,
+      129,
+      162
+    ],
+    "industry.": [
+      71
+    ],
+    "research": [
+      73
+    ],
+    "was": [
+      74
+    ],
+    "conducted": [
+      75
+    ],
+    "through": [
+      76
+    ],
+    "qualitative,": [
+      78
+    ],
+    "exploratory": [
+      79
+    ],
+    "descriptive": [
+      81
+    ],
+    "literature": [
+      82
+    ],
+    "review,": [
+      83
+    ],
+    "based": [
+      84
+    ],
+    "scientific": [
+      86
+    ],
+    "papers,": [
+      87
+    ],
+    "academic": [
+      88
+    ],
+    "studies": [
+      89,
+      104
+    ],
+    "technical": [
+      91
+    ],
+    "documents": [
+      92
+    ],
+    "concerning": [
+      93
+    ],
+    "use": [
+      98
+    ],
+    "EPS": [
+      100,
+      155
+    ],
+    "panels.": [
+      101
+    ],
+    "reviewed": [
+      103
+    ],
+    "indicate": [
+      105
+    ],
+    "that": [
+      106,
+      154
+    ],
+    "provide": [
+      110
+    ],
+    "faster": [
+      111
+    ],
+    "assembly,": [
+      112
+    ],
+    "self-weight": [
+      115
+    ],
+    "building": [
+      117
+    ],
+    "elements,": [
+      118
+    ],
+    "improve": [
+      119
+    ],
+    "thermal": [
+      120
+    ],
+    "performance": [
+      121,
+      184
+    ],
+    "eliminate": [
+      123
+    ],
+    "or": [
+      124
+    ],
+    "simplify": [
+      125
+    ],
+    "found": [
+      128
+    ],
+    "conventional": [
+      130
+    ],
+    "construction.": [
+      131
+    ],
+    "Limitations": [
+      132
+    ],
+    "were": [
+      133
+    ],
+    "also": [
+      134
+    ],
+    "identified,": [
+      135
+    ],
+    "including": [
+      136
+    ],
+    "need": [
+      138
+    ],
+    "for": [
+      139
+    ],
+    "compatible": [
+      140
+    ],
+    "design,": [
+      141
+    ],
+    "trained": [
+      142
+    ],
+    "workers,": [
+      143
+    ],
+    "quality": [
+      144
+    ],
+    "control,": [
+      145
+    ],
+    "supplier": [
+      146
+    ],
+    "whole-cost": [
+      149
+    ],
+    "assessment.": [
+      150
+    ],
+    "findings": [
+      152
+    ],
+    "suggest": [
+      153
+    ],
+    "be": [
+      157,
+      169
+    ],
+    "technically": [
+      159
+    ],
+    "relevant": [
+      160
+    ],
+    "specific": [
+      163
+    ],
+    "situations,": [
+      164
+    ],
+    "but": [
+      165
+    ],
+    "it": [
+      166
+    ],
+    "should": [
+      167
+    ],
+    "not": [
+      168
+    ],
+    "regarded": [
+      170
+    ],
+    "universal": [
+      173
+    ],
+    "solution": [
+      174
+    ],
+    "shortages.": [
+      177
+    ],
+    "Its": [
+      178
+    ],
+    "adoption": [
+      179
+    ],
+    "depends": [
+      180
+    ],
+    "characteristics,": [
+      183
+    ],
+    "requirements": [
+      185
+    ],
+    "combined": [
+      188
+    ],
+    "assessment": [
+      189
+    ],
+    "materials,": [
+      191
+    ],
+    "labor,": [
+      192
+    ],
+    "equipment": [
+      193
+    ],
+    "schedule.": [
+      195
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-11T1116Z",
+    "discovered_on": "2026-12-11",
+    "source": "openalex",
+    "facet": "F3",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22techno-unreliability%22+OR+%22techno-complexity%22+OR+%22technology+hassles%22+OR+%22technical+difficulties%22+OR+%22technical+problems%22+OR+%22system+usability%22+OR+%22enterprise+software%22+OR+%22IT+support%22+OR+%22technische+St%C3%B6rungen%22+OR+%22IT-Support%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-13%2Cto_publication_date%3A2026-12-11%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "not_met",
+      "facet": "not_met",
+      "impact": "unclear",
+      "digital_lever": "not_met"
+    },
+    "exclusion_signals": [],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

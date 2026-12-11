@@ -1,0 +1,543 @@
+{
+  "id": "C-W7167799435",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7167799435",
+  "title": "Analysis of Bankers' Perceptions About Smart Technology, Artificial Intelligence, Robotics, and Algorithms (STARA)",
+  "authors": [
+    "Dediek Tri Kurniawan",
+    "Yesiana Ihda Kusnayain",
+    "Syaiful"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-01",
+  "type": "article",
+  "language": "en",
+  "doi": "10.21776/ub.jam.2026.024.1.14",
+  "url": "https://doi.org/10.21776/ub.jam.2026.024.1.14",
+  "found_on": "Jurnal Aplikasi Manajemen",
+  "abstract_inverted_index": {
+    "The": [
+      0,
+      85,
+      171
+    ],
+    "rapid": [
+      1
+    ],
+    "advancement": [
+      2
+    ],
+    "of": [
+      3,
+      14,
+      17,
+      77,
+      90,
+      131,
+      144,
+      173,
+      210
+    ],
+    "world": [
+      4
+    ],
+    "technology": [
+      5
+    ],
+    "has": [
+      6,
+      114,
+      178
+    ],
+    "had": [
+      7
+    ],
+    "a": [
+      8,
+      78,
+      128,
+      166
+    ],
+    "significant": [
+      9,
+      129
+    ],
+    "impact": [
+      10
+    ],
+    "on": [
+      11,
+      93,
+      134
+    ],
+    "all": [
+      12
+    ],
+    "sectors": [
+      13
+    ],
+    "work,": [
+      15
+    ],
+    "one": [
+      16
+    ],
+    "which": [
+      18
+    ],
+    "is": [
+      19
+    ],
+    "banking.": [
+      20
+    ],
+    "From": [
+      21
+    ],
+    "the": [
+      22,
+      28,
+      36,
+      43,
+      88,
+      141,
+      148,
+      205
+    ],
+    "employee": [
+      23
+    ],
+    "side,": [
+      24
+    ],
+    "technological": [
+      25
+    ],
+    "advances": [
+      26
+    ],
+    "have": [
+      27
+    ],
+    "potential": [
+      29
+    ],
+    "to": [
+      30,
+      41,
+      107,
+      117,
+      168,
+      196,
+      199
+    ],
+    "take": [
+      31
+    ],
+    "over": [
+      32
+    ],
+    "their": [
+      33
+    ],
+    "jobs": [
+      34
+    ],
+    "in": [
+      35,
+      81,
+      102,
+      147,
+      176,
+      204
+    ],
+    "future.": [
+      37
+    ],
+    "This": [
+      38
+    ],
+    "study": [
+      39,
+      104,
+      124
+    ],
+    "aims": [
+      40
+    ],
+    "investigate": [
+      42
+    ],
+    "relationship": [
+      44,
+      149
+    ],
+    "between": [
+      45,
+      150
+    ],
+    "STARA": [
+      46,
+      91,
+      100,
+      112,
+      132,
+      151
+    ],
+    "(Smart": [
+      47
+    ],
+    "Technology,": [
+      48
+    ],
+    "Artificial": [
+      49
+    ],
+    "Intelligence,": [
+      50
+    ],
+    "Robotics,": [
+      51
+    ],
+    "and": [
+      52,
+      55,
+      65,
+      96,
+      153,
+      188
+    ],
+    "Algorithms)": [
+      53
+    ],
+    "awareness": [
+      54,
+      92,
+      101,
+      113,
+      133,
+      152
+    ],
+    "job": [
+      56,
+      61,
+      94,
+      109,
+      120,
+      154,
+      169
+    ],
+    "insecurity,": [
+      57
+    ],
+    "as": [
+      58,
+      60,
+      182
+    ],
+    "well": [
+      59
+    ],
+    "outcomes": [
+      62
+    ],
+    "(job": [
+      63
+    ],
+    "satisfaction": [
+      64,
+      110
+    ],
+    "organizational": [
+      66,
+      97,
+      135
+    ],
+    "commitment)": [
+      67
+    ],
+    "among": [
+      68
+    ],
+    "banking": [
+      69,
+      177
+    ],
+    "employees.": [
+      70
+    ],
+    "Data": [
+      71
+    ],
+    "were": [
+      72
+    ],
+    "collected": [
+      73
+    ],
+    "from": [
+      74
+    ],
+    "171": [
+      75
+    ],
+    "employees": [
+      76,
+      201
+    ],
+    "state-owned": [
+      79
+    ],
+    "bank": [
+      80
+    ],
+    "Pekanbaru": [
+      82
+    ],
+    "City,": [
+      83
+    ],
+    "Indonesia.": [
+      84
+    ],
+    "findings": [
+      86
+    ],
+    "prove": [
+      87
+    ],
+    "influence": [
+      89
+    ],
+    "insecurity": [
+      95
+    ],
+    "commitment.": [
+      98
+    ],
+    "Interestingly,": [
+      99
+    ],
+    "this": [
+      103,
+      123
+    ],
+    "was": [
+      105
+    ],
+    "found": [
+      106,
+      116
+    ],
+    "affect": [
+      108
+    ],
+    "positively.": [
+      111
+    ],
+    "been": [
+      115
+    ],
+    "increase": [
+      118
+    ],
+    "employees'": [
+      119
+    ],
+    "satisfaction.": [
+      121
+    ],
+    "However,": [
+      122
+    ],
+    "did": [
+      125,
+      138
+    ],
+    "not": [
+      126,
+      163
+    ],
+    "confirm": [
+      127
+    ],
+    "effect": [
+      130
+    ],
+    "commitment,": [
+      136
+    ],
+    "nor": [
+      137
+    ],
+    "it": [
+      139
+    ],
+    "support": [
+      140
+    ],
+    "moderating": [
+      142
+    ],
+    "role": [
+      143
+    ],
+    "expectation": [
+      145
+    ],
+    "retraining": [
+      146
+    ],
+    "insecurity.": [
+      155
+    ],
+    "These": [
+      156
+    ],
+    "results": [
+      157
+    ],
+    "indicate": [
+      158
+    ],
+    "that": [
+      159
+    ],
+    "new": [
+      160,
+      174,
+      211
+    ],
+    "technologies": [
+      161,
+      175
+    ],
+    "are": [
+      162
+    ],
+    "only": [
+      164
+    ],
+    "considered": [
+      165
+    ],
+    "threat": [
+      167
+    ],
+    "reduction.": [
+      170
+    ],
+    "implementation": [
+      172
+    ],
+    "introduced": [
+      179
+    ],
+    "roles": [
+      180
+    ],
+    "such": [
+      181
+    ],
+    "AI": [
+      183,
+      186
+    ],
+    "data": [
+      184
+    ],
+    "scientists,": [
+      185
+    ],
+    "analysts,": [
+      187
+    ],
+    "robotic": [
+      189
+    ],
+    "process": [
+      190
+    ],
+    "automation": [
+      191
+    ],
+    "specialists.": [
+      192
+    ],
+    "Therefore,": [
+      193
+    ],
+    "companies": [
+      194
+    ],
+    "need": [
+      195
+    ],
+    "design": [
+      197
+    ],
+    "strategies": [
+      198
+    ],
+    "prepare": [
+      200
+    ],
+    "for": [
+      202
+    ],
+    "changes": [
+      203
+    ],
+    "business": [
+      206
+    ],
+    "environment,": [
+      207
+    ],
+    "including": [
+      208
+    ],
+    "mastery": [
+      209
+    ],
+    "fields": [
+      212
+    ],
+    "or": [
+      213
+    ],
+    "technologies.": [
+      214
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-11T1116Z",
+    "discovered_on": "2026-12-11",
+    "source": "openalex",
+    "facet": "F3",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22techno-unreliability%22+OR+%22techno-complexity%22+OR+%22technology+hassles%22+OR+%22technical+difficulties%22+OR+%22technical+problems%22+OR+%22system+usability%22+OR+%22enterprise+software%22+OR+%22IT+support%22+OR+%22technische+St%C3%B6rungen%22+OR+%22IT-Support%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-13%2Cto_publication_date%3A2026-12-11%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "met",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "unclear"
+    },
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Consider inclusion",
+    "reason": "The study surveys 171 employees of a state-owned bank in Indonesia. It tests whether awareness of smart technology, AI, robotics and algorithms (STARA) relates to job insecurity, job satisfaction and organisational commitment. Work context, facet (AI awareness, F2) and impact (psychological and job outcomes) are met, and banking staff fit the white-collar population. The open point is digital_lever, which screening left unclear. The cause is employees' awareness of AI and automation arriving in their work, which is a digital characteristic. It is not clear that digital design can shape it, and the retraining moderator is organisational. The scope's mixed-case rule (digital cause, organisational remedy) favours inclusion. The reviewer should decide whether perceived AI and automation exposure counts as a digitally shapeable cause. The abstract also contradicts itself on the commitment finding, and the discovery record lists facet F3, which does not match the content."
+  },
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

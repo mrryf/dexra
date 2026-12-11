@@ -1,0 +1,617 @@
+{
+  "id": "C-W7240253594",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7240253594",
+  "title": "Technological Factors and E-Appraisal System Use: Moderating Effects on Employee Performance and Organizational Effectiveness in Tanzania Local Government Authorities",
+  "authors": [
+    "Protasia Prosper",
+    "Willy A. Innocent"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-11-25",
+  "type": "article",
+  "language": "en",
+  "doi": "10.20525/ijrbs.v15i7.5382",
+  "url": "https://doi.org/10.20525/ijrbs.v15i7.5382",
+  "found_on": "International Journal of Research in Business and Social Science (2147-4478)",
+  "abstract_inverted_index": {
+    "This": [
+      0
+    ],
+    "study": [
+      1,
+      57,
+      223
+    ],
+    "examines": [
+      2
+    ],
+    "the": [
+      3,
+      41,
+      52,
+      56,
+      136,
+      152,
+      193,
+      211,
+      231
+    ],
+    "associations": [
+      4,
+      229
+    ],
+    "between": [
+      5,
+      154,
+      192
+    ],
+    "technological": [
+      6,
+      109,
+      155,
+      199
+    ],
+    "factors": [
+      7,
+      110,
+      156
+    ],
+    "including": [
+      8
+    ],
+    "system": [
+      9,
+      34,
+      146,
+      236
+    ],
+    "quality,": [
+      10
+    ],
+    "information": [
+      11
+    ],
+    "quality": [
+      12,
+      200
+    ],
+    "and": [
+      13,
+      16,
+      19,
+      46,
+      51,
+      75,
+      93,
+      157,
+      209,
+      219,
+      230
+    ],
+    "infrastructure": [
+      14
+    ],
+    "readiness": [
+      15
+    ],
+    "employee": [
+      17,
+      115,
+      159,
+      215
+    ],
+    "performance": [
+      18,
+      116,
+      160,
+      165,
+      228
+    ],
+    "organizational": [
+      20,
+      127,
+      162,
+      173,
+      207,
+      220
+    ],
+    "effectiveness": [
+      21,
+      128,
+      174
+    ],
+    "in": [
+      22,
+      27,
+      80,
+      238
+    ],
+    "Local": [
+      23
+    ],
+    "Government": [
+      24
+    ],
+    "Authorities": [
+      25
+    ],
+    "(LGAs)": [
+      26
+    ],
+    "Tanzania.": [
+      28
+    ],
+    "It": [
+      29
+    ],
+    "also": [
+      30
+    ],
+    "investigates": [
+      31
+    ],
+    "whether": [
+      32
+    ],
+    "e-appraisal": [
+      33,
+      235
+    ],
+    "use": [
+      35,
+      147,
+      237
+    ],
+    "moderates": [
+      36
+    ],
+    "these": [
+      37
+    ],
+    "relationships.": [
+      38
+    ],
+    "Drawing": [
+      39
+    ],
+    "on": [
+      40,
+      226
+    ],
+    "Unified": [
+      42
+    ],
+    "Theory": [
+      43
+    ],
+    "of": [
+      44,
+      48,
+      188,
+      213,
+      234
+    ],
+    "Acceptance": [
+      45
+    ],
+    "Use": [
+      47
+    ],
+    "Technology": [
+      49
+    ],
+    "(UTAUT)": [
+      50
+    ],
+    "Technology–Organization–Environment": [
+      53
+    ],
+    "(TOE)": [
+      54
+    ],
+    "framework,": [
+      55
+    ],
+    "employed": [
+      58
+    ],
+    "a": [
+      59,
+      167
+    ],
+    "quantitative,": [
+      60
+    ],
+    "cross-sectional": [
+      61
+    ],
+    "survey": [
+      62
+    ],
+    "design.": [
+      63
+    ],
+    "Data": [
+      64
+    ],
+    "were": [
+      65,
+      95
+    ],
+    "collected": [
+      66
+    ],
+    "using": [
+      67,
+      97
+    ],
+    "self-administered": [
+      68
+    ],
+    "questionnaire": [
+      69
+    ],
+    "from": [
+      70
+    ],
+    "455": [
+      71
+    ],
+    "operational": [
+      72
+    ],
+    "employees,": [
+      73
+    ],
+    "supervisors": [
+      74
+    ],
+    "managers": [
+      76
+    ],
+    "across": [
+      77
+    ],
+    "seven": [
+      78
+    ],
+    "LGAs": [
+      79
+    ],
+    "Southern": [
+      81
+    ],
+    "Highlands": [
+      82
+    ],
+    "Zone.": [
+      83
+    ],
+    "Proportionate": [
+      84
+    ],
+    "stratified": [
+      85
+    ],
+    "random": [
+      86
+    ],
+    "sampling": [
+      87
+    ],
+    "was": [
+      88
+    ],
+    "used": [
+      89
+    ],
+    "to": [
+      90,
+      205
+    ],
+    "select": [
+      91
+    ],
+    "respondents,": [
+      92
+    ],
+    "data": [
+      94
+    ],
+    "analysed": [
+      96
+    ],
+    "partial": [
+      98
+    ],
+    "least": [
+      99
+    ],
+    "squares": [
+      100
+    ],
+    "structural": [
+      101
+    ],
+    "equation": [
+      102
+    ],
+    "modelling": [
+      103
+    ],
+    "(PLS-SEM).": [
+      104
+    ],
+    "The": [
+      105,
+      195,
+      222
+    ],
+    "results": [
+      106
+    ],
+    "indicate": [
+      107
+    ],
+    "that": [
+      108,
+      198
+    ],
+    "are": [
+      111
+    ],
+    "positively": [
+      112
+    ],
+    "associated": [
+      113
+    ],
+    "with": [
+      114,
+      126,
+      171
+    ],
+    "(β": [
+      117,
+      139,
+      175
+    ],
+    "=": [
+      118,
+      140,
+      143,
+      176
+    ],
+    "0.212,": [
+      119
+    ],
+    "p": [
+      120,
+      142,
+      178
+    ],
+    "<": [
+      121,
+      179
+    ],
+    "0.001),": [
+      122,
+      180
+    ],
+    "whereas": [
+      123
+    ],
+    "their": [
+      124
+    ],
+    "association": [
+      125,
+      170
+    ],
+    "is": [
+      129
+    ],
+    "positive": [
+      130,
+      169
+    ],
+    "but": [
+      131
+    ],
+    "not": [
+      132,
+      149
+    ],
+    "statistically": [
+      133
+    ],
+    "significant": [
+      134
+    ],
+    "at": [
+      135
+    ],
+    "5%": [
+      137
+    ],
+    "level": [
+      138
+    ],
+    "0.081,": [
+      141
+    ],
+    "0.052).": [
+      144
+    ],
+    "E-appraisal": [
+      145
+    ],
+    "does": [
+      148
+    ],
+    "significantly": [
+      150
+    ],
+    "moderate": [
+      151
+    ],
+    "relationship": [
+      153,
+      183
+    ],
+    "either": [
+      158
+    ],
+    "or": [
+      161
+    ],
+    "effectiveness.": [
+      163
+    ],
+    "Employee": [
+      164
+    ],
+    "exhibits": [
+      166
+    ],
+    "strong": [
+      168
+    ],
+    "perceived": [
+      172
+    ],
+    "0.705,": [
+      177
+    ],
+    "although": [
+      181
+    ],
+    "this": [
+      182
+    ],
+    "requires": [
+      184
+    ],
+    "cautious": [
+      185
+    ],
+    "interpretation": [
+      186
+    ],
+    "because": [
+      187
+    ],
+    "limited": [
+      189
+    ],
+    "discriminant": [
+      190
+    ],
+    "validity": [
+      191
+    ],
+    "constructs.": [
+      194
+    ],
+    "findings": [
+      196
+    ],
+    "suggest": [
+      197
+    ],
+    "alone": [
+      201
+    ],
+    "may": [
+      202
+    ],
+    "be": [
+      203
+    ],
+    "insufficient": [
+      204
+    ],
+    "generate": [
+      206
+    ],
+    "benefits": [
+      208
+    ],
+    "highlight": [
+      210
+    ],
+    "importance": [
+      212
+    ],
+    "examining": [
+      214
+    ],
+    "capabilities,": [
+      216
+    ],
+    "system-use": [
+      217
+    ],
+    "practices,": [
+      218
+    ],
+    "readiness.": [
+      221
+    ],
+    "contributes": [
+      224
+    ],
+    "evidence": [
+      225
+    ],
+    "technology-related": [
+      227
+    ],
+    "moderating": [
+      232
+    ],
+    "role": [
+      233
+    ],
+    "decentralized": [
+      239
+    ],
+    "public": [
+      240
+    ],
+    "administration.": [
+      241
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-11T1116Z",
+    "discovered_on": "2026-12-11",
+    "source": "openalex",
+    "facet": "F3",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22techno-unreliability%22+OR+%22techno-complexity%22+OR+%22technology+hassles%22+OR+%22technical+difficulties%22+OR+%22technical+problems%22+OR+%22system+usability%22+OR+%22enterprise+software%22+OR+%22IT+support%22+OR+%22technische+St%C3%B6rungen%22+OR+%22IT-Support%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-13%2Cto_publication_date%3A2026-12-11%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "unclear",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "met"
+    },
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Consider inclusion",
+    "reason": "The study surveys 455 employees, supervisors and managers in Tanzanian local government authorities. It tests whether system quality, information quality and infrastructure readiness are linked to employee performance and organisational effectiveness, and whether use of an e-appraisal system changes those links. The facet (system quality and reliability, F3), the effect (performance) and the digital lever (software, information and infrastructure) all fit the scope. Work context is the open point, where screening also said unclear. The sample is public-administration staff, including 'operational employees', and the abstract does not show that they are white-collar or knowledge workers, which the scope requires. The study is also about performance and system use, not psychological strain, which is at the edge of the core. A reviewer should check the population, and nothing else suggests rejection."
+  },
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

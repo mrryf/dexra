@@ -1,0 +1,749 @@
+{
+  "id": "C-W7235329190",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7235329190",
+  "title": "Desire Path: Follow the Clicks Volume Two",
+  "authors": [
+    "MAPHI BAYOLO"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-11-17",
+  "type": "article",
+  "language": "en",
+  "doi": "10.5281/zenodo.24326486",
+  "url": "https://doi.org/10.5281/zenodo.24326486",
+  "found_on": "Zenodo (CERN European Organization for Nuclear Research)",
+  "abstract_inverted_index": {
+    "Desire": [
+      0,
+      29,
+      144,
+      277
+    ],
+    "Path:": [
+      1
+    ],
+    "Follow": [
+      2
+    ],
+    "the": [
+      3,
+      21,
+      28,
+      33,
+      48,
+      81,
+      106,
+      118,
+      130,
+      141,
+      162,
+      171,
+      180,
+      191,
+      214,
+      227,
+      247
+    ],
+    "Clicks": [
+      4
+    ],
+    "Volume": [
+      5,
+      64,
+      137,
+      169,
+      204
+    ],
+    "Two": [
+      6,
+      65,
+      138,
+      205
+    ],
+    "is": [
+      7
+    ],
+    "an": [
+      8
+    ],
+    "illustrated": [
+      9
+    ],
+    "technology": [
+      10
+    ],
+    "and": [
+      11,
+      44,
+      61,
+      70,
+      76,
+      87,
+      94,
+      98,
+      105,
+      115,
+      124,
+      129,
+      156,
+      187,
+      202
+    ],
+    "business": [
+      12
+    ],
+    "mangazine": [
+      13
+    ],
+    "by": [
+      14,
+      194,
+      276
+    ],
+    "Maphi": [
+      15
+    ],
+    "Bayolo.": [
+      16
+    ],
+    "The": [
+      17,
+      164,
+      207,
+      236,
+      272
+    ],
+    "publication": [
+      18,
+      172
+    ],
+    "brings": [
+      19
+    ],
+    "together": [
+      20
+    ],
+    "second": [
+      22
+    ],
+    "set": [
+      23
+    ],
+    "of": [
+      24,
+      83,
+      109,
+      143
+    ],
+    "ten": [
+      25
+    ],
+    "essays": [
+      26
+    ],
+    "in": [
+      27,
+      101,
+      127,
+      168,
+      226
+    ],
+    "Path": [
+      30,
+      145,
+      278
+    ],
+    "series,": [
+      31
+    ],
+    "examining": [
+      32
+    ],
+    "unofficial": [
+      34
+    ],
+    "routes": [
+      35
+    ],
+    "people": [
+      36
+    ],
+    "create": [
+      37
+    ],
+    "through": [
+      38
+    ],
+    "work,": [
+      39
+    ],
+    "technology,": [
+      40
+    ],
+    "artificial": [
+      41
+    ],
+    "intelligence,": [
+      42
+    ],
+    "governance": [
+      43
+    ],
+    "institutional": [
+      45
+    ],
+    "systems": [
+      46
+    ],
+    "when": [
+      47
+    ],
+    "official": [
+      49
+    ],
+    "path": [
+      50
+    ],
+    "no": [
+      51
+    ],
+    "longer": [
+      52
+    ],
+    "reflects": [
+      53
+    ],
+    "reality.": [
+      54
+    ],
+    "Combining": [
+      55
+    ],
+    "editorial": [
+      56,
+      185
+    ],
+    "essays,": [
+      57
+    ],
+    "manga-inspired": [
+      58
+    ],
+    "visual": [
+      59
+    ],
+    "storytelling": [
+      60,
+      158
+    ],
+    "reflective": [
+      62
+    ],
+    "commentary,": [
+      63
+    ],
+    "explores": [
+      66
+    ],
+    "themes": [
+      67
+    ],
+    "including": [
+      68,
+      161
+    ],
+    "attention": [
+      69
+    ],
+    "long-form": [
+      71,
+      157
+    ],
+    "value,": [
+      72
+    ],
+    "labour": [
+      73
+    ],
+    "market": [
+      74
+    ],
+    "transition": [
+      75
+    ],
+    "who": [
+      77,
+      116
+    ],
+    "carries": [
+      78
+    ],
+    "its": [
+      79,
+      174
+    ],
+    "cost,": [
+      80
+    ],
+    "timing": [
+      82
+    ],
+    "AI": [
+      84,
+      125,
+      135,
+      196,
+      269
+    ],
+    "adoption,": [
+      85
+    ],
+    "judgement": [
+      86,
+      186
+    ],
+    "taste": [
+      88
+    ],
+    "as": [
+      89
+    ],
+    "emerging": [
+      90
+    ],
+    "skills,": [
+      91
+    ],
+    "workplace": [
+      92
+    ],
+    "presence": [
+      93
+    ],
+    "security": [
+      95
+    ],
+    "clearance,": [
+      96
+    ],
+    "accessibility": [
+      97
+    ],
+    "reasonable": [
+      99
+    ],
+    "adjustments": [
+      100
+    ],
+    "hiring,": [
+      102
+    ],
+    "enterprise": [
+      103
+    ],
+    "software": [
+      104
+    ],
+    "changing": [
+      107
+    ],
+    "cost": [
+      108
+    ],
+    "building,": [
+      110
+    ],
+    "corporate": [
+      111
+    ],
+    "public": [
+      112
+    ],
+    "benefit": [
+      113
+    ],
+    "funds": [
+      114
+    ],
+    "shapes": [
+      117
+    ],
+    "safety": [
+      119
+    ],
+    "net,": [
+      120
+    ],
+    "reusable": [
+      121
+    ],
+    "candidate": [
+      122
+    ],
+    "identity": [
+      123
+    ],
+    "assessment": [
+      126
+    ],
+    "recruitment,": [
+      128
+    ],
+    "penalties": [
+      131
+    ],
+    "attached": [
+      132
+    ],
+    "to": [
+      133,
+      233
+    ],
+    "honest": [
+      134
+    ],
+    "disclosure.": [
+      136
+    ],
+    "also": [
+      139
+    ],
+    "marks": [
+      140
+    ],
+    "expansion": [
+      142
+    ],
+    "beyond": [
+      146
+    ],
+    "written": [
+      147
+    ],
+    "posts": [
+      148
+    ],
+    "into": [
+      149
+    ],
+    "video,": [
+      150
+    ],
+    "with": [
+      151
+    ],
+    "short-form": [
+      152
+    ],
+    "work": [
+      153
+    ],
+    "on": [
+      154,
+      159
+    ],
+    "TikTok": [
+      155
+    ],
+    "YouTube,": [
+      160
+    ],
+    "series": [
+      163
+    ],
+    "Hiring": [
+      165
+    ],
+    "Circus.": [
+      166
+    ],
+    "As": [
+      167
+    ],
+    "One,": [
+      170
+    ],
+    "documents": [
+      173
+    ],
+    "own": [
+      175
+    ],
+    "AI-assisted": [
+      176
+    ],
+    "creative": [
+      177
+    ],
+    "process,": [
+      178
+    ],
+    "distinguishing": [
+      179
+    ],
+    "author’s": [
+      181
+    ],
+    "ideas,": [
+      182
+    ],
+    "lived": [
+      183
+    ],
+    "experience,": [
+      184
+    ],
+    "final": [
+      188
+    ],
+    "decisions": [
+      189
+    ],
+    "from": [
+      190
+    ],
+    "roles": [
+      192
+    ],
+    "played": [
+      193
+    ],
+    "generative": [
+      195
+    ],
+    "tools": [
+      197
+    ],
+    "during": [
+      198
+    ],
+    "research,": [
+      199
+    ],
+    "discussion,": [
+      200
+    ],
+    "drafting": [
+      201
+    ],
+    "development.": [
+      203
+    ],
+    "contains:": [
+      206
+    ],
+    "Attention": [
+      208
+    ],
+    "Value": [
+      209
+    ],
+    "Problem": [
+      210
+    ],
+    "Who": [
+      211,
+      256,
+      258
+    ],
+    "Pays": [
+      212
+    ],
+    "for": [
+      213
+    ],
+    "Transition?": [
+      215
+    ],
+    "Experiment": [
+      216
+    ],
+    "Early.": [
+      217
+    ],
+    "Commit": [
+      218
+    ],
+    "Late.": [
+      219
+    ],
+    "Got": [
+      220
+    ],
+    "Any": [
+      221
+    ],
+    "Taste?": [
+      222
+    ],
+    "What": [
+      223
+    ],
+    "Exactly": [
+      224
+    ],
+    "Is": [
+      225,
+      241
+    ],
+    "Building?": [
+      228
+    ],
+    "Why": [
+      229,
+      245
+    ],
+    "Do": [
+      230
+    ],
+    "I": [
+      231
+    ],
+    "Need": [
+      232
+    ],
+    "Be": [
+      234
+    ],
+    "Here?": [
+      235
+    ],
+    "Reasonable": [
+      237
+    ],
+    "Adjustment": [
+      238
+    ],
+    "Inquisition": [
+      239
+    ],
+    "Nobody": [
+      240
+    ],
+    "Rebuilding": [
+      242
+    ],
+    "SAP.": [
+      243
+    ],
+    "So": [
+      244
+    ],
+    "Does": [
+      246,
+      267
+    ],
+    "Renewal": [
+      248
+    ],
+    "Feel": [
+      249
+    ],
+    "Different?": [
+      250
+    ],
+    "If": [
+      251
+    ],
+    "Charity": [
+      252
+    ],
+    "Begins": [
+      253
+    ],
+    "at": [
+      254
+    ],
+    "Home,": [
+      255
+    ],
+    "Decides": [
+      257
+    ],
+    "Lives": [
+      259
+    ],
+    "There?": [
+      260
+    ],
+    "Workday": [
+      261
+    ],
+    "Graded": [
+      262
+    ],
+    "You": [
+      263
+    ],
+    "a": [
+      264
+    ],
+    "D": [
+      265
+    ],
+    "Once.": [
+      266
+    ],
+    "Its": [
+      268
+    ],
+    "Still": [
+      270
+    ],
+    "Know?": [
+      271
+    ],
+    "Disclosure": [
+      273
+    ],
+    "Trap": [
+      274
+    ],
+    "Published": [
+      275
+    ],
+    "Mangazine.": [
+      279
+    ],
+    "Official": [
+      280
+    ],
+    "website:": [
+      281
+    ],
+    "https://desirepathmangazine.com": [
+      282
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-11T1116Z",
+    "discovered_on": "2026-12-11",
+    "source": "openalex",
+    "facet": "F3",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22techno-unreliability%22+OR+%22techno-complexity%22+OR+%22technology+hassles%22+OR+%22technical+difficulties%22+OR+%22technical+problems%22+OR+%22system+usability%22+OR+%22enterprise+software%22+OR+%22IT+support%22+OR+%22technische+St%C3%B6rungen%22+OR+%22IT-Support%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-13%2Cto_publication_date%3A2026-12-11%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "unclear",
+      "facet": "met",
+      "impact": "unclear",
+      "digital_lever": "unclear"
+    },
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Recommend rejection",
+    "reason": "This is an illustrated magazine of opinion essays and visual storytelling about technology, AI and hiring. It is not an empirical study, review or theory contribution. The impact criterion tips the recommendation. It names no psychological, performance-related or usage-related effect on employees, and it does not study employees in their work. The topics are broad commentary, such as the timing of AI adoption, accessibility adjustments in hiring and enterprise software costs. Screening left the work context, impact and digital lever criteria as unclear, and the abstract does not resolve them. Only the facet is plausibly met, through AI and enterprise software as themes. The publication also documents the author's own AI-assisted creative process, which has nothing to do with the scope."
+  },
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

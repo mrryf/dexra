@@ -1,0 +1,859 @@
+{
+  "id": "C-W7233587568",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7233587568",
+  "title": "Beyond Automation: Exploring Employees’ Perceptions of Artificial Intelligence, Job Insecurity, and Workplace Identity in The Modern Workplace",
+  "authors": [
+    "Rida Bakhtawar",
+    "Danish Ali",
+    "Mahbooba Jabarkhel"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-11-15",
+  "type": "article",
+  "language": "en",
+  "doi": "10.71317/jgst.2.11.2026.1048",
+  "url": "https://doi.org/10.71317/jgst.2.11.2026.1048",
+  "found_on": "Journal of Global Social Transformation",
+  "abstract_inverted_index": {
+    "Artificial": [
+      0
+    ],
+    "Intelligence": [
+      1
+    ],
+    "(AI)": [
+      2
+    ],
+    "has": [
+      3
+    ],
+    "become": [
+      4
+    ],
+    "a": [
+      5,
+      14,
+      136,
+      251,
+      280,
+      303,
+      309,
+      327,
+      329
+    ],
+    "part": [
+      6
+    ],
+    "of": [
+      7,
+      46,
+      55,
+      78,
+      87,
+      112,
+      130,
+      154,
+      157,
+      166,
+      189,
+      209,
+      219,
+      245,
+      259,
+      300,
+      348,
+      351
+    ],
+    "every": [
+      8
+    ],
+    "organisation's": [
+      9
+    ],
+    "day-to-day": [
+      10
+    ],
+    "operations": [
+      11
+    ],
+    "and": [
+      12,
+      25,
+      37,
+      53,
+      81,
+      92,
+      110,
+      118,
+      149,
+      173,
+      226,
+      248,
+      268,
+      272,
+      275,
+      293,
+      312,
+      341
+    ],
+    "is": [
+      13,
+      20,
+      59,
+      179,
+      214,
+      276,
+      289,
+      326,
+      333
+    ],
+    "factor": [
+      15
+    ],
+    "in": [
+      16,
+      49,
+      345
+    ],
+    "the": [
+      17,
+      69,
+      128,
+      164,
+      240,
+      243,
+      254,
+      257,
+      283,
+      298,
+      323,
+      346,
+      349
+    ],
+    "way": [
+      18
+    ],
+    "work": [
+      19,
+      58,
+      141
+    ],
+    "being": [
+      21,
+      146
+    ],
+    "assigned,": [
+      22
+    ],
+    "done,": [
+      23
+    ],
+    "directed": [
+      24
+    ],
+    "checked.": [
+      26
+    ],
+    "Discussions": [
+      27
+    ],
+    "about": [
+      28,
+      41,
+      127,
+      145
+    ],
+    "this": [
+      29,
+      64
+    ],
+    "change": [
+      30
+    ],
+    "have": [
+      31,
+      313
+    ],
+    "primarily": [
+      32
+    ],
+    "been": [
+      33
+    ],
+    "around": [
+      34
+    ],
+    "automation,": [
+      35
+    ],
+    "efficiency": [
+      36
+    ],
+    "jobs,": [
+      38
+    ],
+    "but": [
+      39
+    ],
+    "also": [
+      40
+    ],
+    "how": [
+      42,
+      334
+    ],
+    "an": [
+      43
+    ],
+    "employee's": [
+      44
+    ],
+    "sense": [
+      45,
+      54,
+      188
+    ],
+    "security,": [
+      47
+    ],
+    "competence": [
+      48
+    ],
+    "their": [
+      50,
+      76,
+      140,
+      183,
+      187,
+      195,
+      210,
+      220
+    ],
+    "role,": [
+      51
+    ],
+    "independence": [
+      52
+    ],
+    "identity": [
+      56
+    ],
+    "at": [
+      57
+    ],
+    "affected": [
+      60
+    ],
+    "by": [
+      61,
+      224,
+      319
+    ],
+    "AI.": [
+      62,
+      352
+    ],
+    "In": [
+      63
+    ],
+    "article,": [
+      65
+    ],
+    "we": [
+      66
+    ],
+    "delve": [
+      67
+    ],
+    "into": [
+      68,
+      228
+    ],
+    "interconnections": [
+      70
+    ],
+    "between": [
+      71
+    ],
+    "employees'": [
+      72,
+      212
+    ],
+    "attitudes": [
+      73
+    ],
+    "toward": [
+      74
+    ],
+    "AI,": [
+      75
+    ],
+    "feelings": [
+      77
+    ],
+    "job": [
+      79,
+      158,
+      221,
+      260
+    ],
+    "insecurity,": [
+      80,
+      261
+    ],
+    "workplace": [
+      82
+    ],
+    "identity.": [
+      83
+    ],
+    "The": [
+      84,
+      120,
+      287
+    ],
+    "study": [
+      85,
+      255
+    ],
+    "was": [
+      86,
+      96
+    ],
+    "qualitative,": [
+      88
+    ],
+    "interpretive,": [
+      89
+    ],
+    "documentary": [
+      90
+    ],
+    "design": [
+      91
+    ],
+    "secondary": [
+      93
+    ],
+    "data": [
+      94
+    ],
+    "analysis": [
+      95,
+      101
+    ],
+    "done": [
+      97
+    ],
+    "using": [
+      98
+    ],
+    "reflexive": [
+      99
+    ],
+    "thematic": [
+      100
+    ],
+    "(RTA)": [
+      102
+    ],
+    "based": [
+      103
+    ],
+    "on": [
+      104,
+      239
+    ],
+    "peer": [
+      105
+    ],
+    "reviewed": [
+      106
+    ],
+    "studies,": [
+      107
+    ],
+    "systematic": [
+      108
+    ],
+    "reviews": [
+      109
+    ],
+    "reports": [
+      111
+    ],
+    "international": [
+      113
+    ],
+    "organizations": [
+      114
+    ],
+    "such": [
+      115
+    ],
+    "as": [
+      116,
+      135,
+      302,
+      343
+    ],
+    "ILO": [
+      117
+    ],
+    "OECD.": [
+      119
+    ],
+    "five": [
+      121
+    ],
+    "interrelated": [
+      122
+    ],
+    "themes": [
+      123
+    ],
+    "were:": [
+      124
+    ],
+    "(1)": [
+      125
+    ],
+    "Ambivalence": [
+      126
+    ],
+    "use": [
+      129
+    ],
+    "AI:": [
+      131
+    ],
+    "some": [
+      132,
+      232
+    ],
+    "experiences": [
+      133,
+      237
+    ],
+    "it": [
+      134,
+      185,
+      193,
+      198
+    ],
+    "tool": [
+      137
+    ],
+    "to": [
+      138,
+      181,
+      278,
+      296,
+      314
+    ],
+    "augment": [
+      139
+    ],
+    "while": [
+      142,
+      191,
+      216
+    ],
+    "others": [
+      143
+    ],
+    "worry": [
+      144
+    ],
+    "monitored,": [
+      147
+    ],
+    "deskilled,": [
+      148
+    ],
+    "displaced;": [
+      150
+    ],
+    "(2)": [
+      151
+    ],
+    "Anticipatory": [
+      152
+    ],
+    "fear": [
+      153,
+      156
+    ],
+    "loss:": [
+      155
+    ],
+    "loss": [
+      159
+    ],
+    "can": [
+      160,
+      337
+    ],
+    "occur": [
+      161
+    ],
+    "even": [
+      162
+    ],
+    "if": [
+      163
+    ],
+    "number": [
+      165
+    ],
+    "jobs": [
+      167
+    ],
+    "does": [
+      168
+    ],
+    "not": [
+      169
+    ],
+    "decrease;": [
+      170
+    ],
+    "(3)": [
+      171
+    ],
+    "Remediated": [
+      172
+    ],
+    "reinforced": [
+      174
+    ],
+    "professional": [
+      175
+    ],
+    "identity:": [
+      176
+    ],
+    "when": [
+      177,
+      192,
+      206,
+      217
+    ],
+    "AI": [
+      178,
+      301
+    ],
+    "used": [
+      180
+    ],
+    "complement": [
+      182
+    ],
+    "job,": [
+      184,
+      197,
+      211
+    ],
+    "enhances": [
+      186
+    ],
+    "competence,": [
+      190
+    ],
+    "digitises": [
+      194
+    ],
+    "core": [
+      196
+    ],
+    "threatens": [
+      199
+    ],
+    "it;": [
+      200
+    ],
+    "(4)": [
+      201
+    ],
+    "Algorithmic": [
+      202,
+      235
+    ],
+    "management": [
+      203,
+      236
+    ],
+    "reconfigures": [
+      204
+    ],
+    "autonomy:": [
+      205
+    ],
+    "automating": [
+      207
+    ],
+    "parts": [
+      208,
+      218
+    ],
+    "autonomy": [
+      213
+    ],
+    "reassigned,": [
+      215
+    ],
+    "are": [
+      222
+    ],
+    "kept": [
+      223
+    ],
+    "humans": [
+      225
+    ],
+    "coded": [
+      227
+    ],
+    "algorithms,": [
+      229
+    ],
+    "they": [
+      230
+    ],
+    "lose": [
+      231
+    ],
+    "autonomy;": [
+      233
+    ],
+    "(5)": [
+      234
+    ],
+    "depend": [
+      238
+    ],
+    "organizational": [
+      241,
+      264
+    ],
+    "support,": [
+      242
+    ],
+    "transparency": [
+      244
+    ],
+    "communication,": [
+      246
+    ],
+    "participation,": [
+      247
+    ],
+    "reskilling.": [
+      249
+    ],
+    "From": [
+      250
+    ],
+    "theoretical": [
+      252
+    ],
+    "perspective,": [
+      253
+    ],
+    "synthesizes": [
+      256
+    ],
+    "concepts": [
+      258
+    ],
+    "social": [
+      262
+    ],
+    "and/or": [
+      263
+    ],
+    "identification,": [
+      265
+    ],
+    "technology": [
+      266
+    ],
+    "acceptance": [
+      267
+    ],
+    "resistance,": [
+      269
+    ],
+    "sociotechnical": [
+      270
+    ],
+    "systems": [
+      271
+    ],
+    "human": [
+      273
+    ],
+    "capital,": [
+      274
+    ],
+    "able": [
+      277
+    ],
+    "articulate": [
+      279
+    ],
+    "framework": [
+      281
+    ],
+    "beyond": [
+      282
+    ],
+    "deterministic": [
+      284
+    ],
+    "replacement": [
+      285
+    ],
+    "stories.": [
+      286
+    ],
+    "reality": [
+      288
+    ],
+    "that": [
+      290,
+      321
+    ],
+    "HR": [
+      291
+    ],
+    "teams": [
+      292
+    ],
+    "leaders": [
+      294
+    ],
+    "need": [
+      295
+    ],
+    "approach": [
+      297
+    ],
+    "integration": [
+      299,
+      350
+    ],
+    "transformational": [
+      304
+    ],
+    "journey": [
+      305
+    ],
+    "rather": [
+      306
+    ],
+    "than": [
+      307
+    ],
+    "simply": [
+      308
+    ],
+    "technological": [
+      310
+    ],
+    "fix,": [
+      311
+    ],
+    "do": [
+      315
+    ],
+    "so.": [
+      316
+    ],
+    "It": [
+      317
+    ],
+    "concludes": [
+      318
+    ],
+    "proposing": [
+      320
+    ],
+    "although": [
+      322
+    ],
+    "technical": [
+      324
+    ],
+    "difficulty": [
+      325
+    ],
+    "consideration,": [
+      328
+    ],
+    "more": [
+      330
+    ],
+    "important": [
+      331
+    ],
+    "one": [
+      332
+    ],
+    "well": [
+      335
+    ],
+    "staff": [
+      336
+    ],
+    "feel": [
+      338
+    ],
+    "secure,": [
+      339
+    ],
+    "competent": [
+      340
+    ],
+    "valued": [
+      342
+    ],
+    "professionals": [
+      344
+    ],
+    "context": [
+      347
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-11T1116Z",
+    "discovered_on": "2026-12-11",
+    "source": "openalex",
+    "facet": "F3",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22techno-unreliability%22+OR+%22techno-complexity%22+OR+%22technology+hassles%22+OR+%22technical+difficulties%22+OR+%22technical+problems%22+OR+%22system+usability%22+OR+%22enterprise+software%22+OR+%22IT+support%22+OR+%22technische+St%C3%B6rungen%22+OR+%22IT-Support%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-13%2Cto_publication_date%3A2026-12-11%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "met",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "met"
+    },
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Consider inclusion",
+    "reason": "This qualitative documentary study synthesises peer-reviewed studies, reviews and ILO/OECD reports. It looks at how AI and algorithmic management at work relate to employees' job insecurity, sense of competence, autonomy and professional identity. That fits the AI-in-knowledge-work facet (F2), the work context, the psychological impact criterion and the digital lever, since AI tools are the cause under study. Three points stay open. The abstract does not limit the population to white-collar or knowledge work. Part of the algorithmic management theme touches monitoring, which the scope excludes for now. The closing emphasis on organisational support, communication and reskilling is a mixed case, which the scope includes for now. Reviews are an accepted publication type, so the review design is not a concern. The reviewer should confirm the population and the weight of the monitoring theme."
+  },
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

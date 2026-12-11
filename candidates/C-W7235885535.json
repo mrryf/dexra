@@ -1,0 +1,810 @@
+{
+  "id": "C-W7235885535",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7235885535",
+  "title": "Mathematical Modelling and Performance Analysis of a Portable Vapour Compression Refrigeration System for Localised Cooling Applications",
+  "authors": [
+    "M. R. M. Iqbal",
+    "Hamesh Babu Nanvala"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-11-18",
+  "type": "article",
+  "language": "en",
+  "doi": "10.26437/bce0f040",
+  "url": "https://doi.org/10.26437/bce0f040",
+  "found_on": "African Journal Of Applied Research",
+  "abstract_inverted_index": {
+    "Purpose:": [
+      0
+    ],
+    "To": [
+      1
+    ],
+    "design,": [
+      2
+    ],
+    "experimentally": [
+      3
+    ],
+    "evaluate,": [
+      4
+    ],
+    "and": [
+      5,
+      29,
+      46,
+      70,
+      77,
+      80,
+      85,
+      115,
+      178,
+      192,
+      205,
+      211,
+      241,
+      251,
+      271,
+      279,
+      304
+    ],
+    "develop": [
+      6,
+      105
+    ],
+    "predictive": [
+      7,
+      106,
+      220,
+      322
+    ],
+    "mathematical": [
+      8
+    ],
+    "models": [
+      9,
+      107,
+      217,
+      323
+    ],
+    "for": [
+      10,
+      21,
+      108,
+      230,
+      234,
+      238,
+      243,
+      264,
+      328
+    ],
+    "a": [
+      11,
+      94,
+      145,
+      325
+    ],
+    "portable": [
+      12,
+      38,
+      330
+    ],
+    "vapour": [
+      13
+    ],
+    "compression": [
+      14
+    ],
+    "refrigeration": [
+      15,
+      111,
+      174,
+      188,
+      209,
+      235,
+      331
+    ],
+    "(VCR)": [
+      16
+    ],
+    "system": [
+      17
+    ],
+    "using": [
+      18,
+      144
+    ],
+    "R134a": [
+      19,
+      42,
+      127
+    ],
+    "refrigerant": [
+      20,
+      43
+    ],
+    "localised": [
+      22,
+      339
+    ],
+    "cooling": [
+      23,
+      27,
+      51,
+      66,
+      147,
+      200,
+      272,
+      285,
+      302,
+      340
+    ],
+    "applications,": [
+      24,
+      303
+    ],
+    "to": [
+      25,
+      104,
+      130,
+      159,
+      274,
+      334
+    ],
+    "improve": [
+      26
+    ],
+    "performance": [
+      28,
+      118
+    ],
+    "energy": [
+      30,
+      277,
+      286
+    ],
+    "efficiency": [
+      31,
+      278
+    ],
+    "under": [
+      32,
+      140
+    ],
+    "varying": [
+      33
+    ],
+    "operating": [
+      34,
+      64
+    ],
+    "conditions.": [
+      35,
+      164
+    ],
+    "Design/Methodology/Approach:": [
+      36
+    ],
+    "A": [
+      37
+    ],
+    "VCR": [
+      39
+    ],
+    "unit": [
+      40
+    ],
+    "employing": [
+      41
+    ],
+    "was": [
+      44,
+      102,
+      138
+    ],
+    "designed": [
+      45
+    ],
+    "tested": [
+      47
+    ],
+    "inside": [
+      48
+    ],
+    "an": [
+      49
+    ],
+    "insulated": [
+      50
+    ],
+    "chamber": [
+      52,
+      148
+    ],
+    "(6": [
+      53
+    ],
+    "ft": [
+      54,
+      57
+    ],
+    "×": [
+      55,
+      58
+    ],
+    "6": [
+      56,
+      59
+    ],
+    "ft).": [
+      60
+    ],
+    "Experiments": [
+      61
+    ],
+    "varied": [
+      62
+    ],
+    "three": [
+      63
+    ],
+    "parameters:": [
+      65
+    ],
+    "load": [
+      67,
+      201,
+      273
+    ],
+    "(75,": [
+      68
+    ],
+    "100,": [
+      69
+    ],
+    "200": [
+      71
+    ],
+    "W),": [
+      72
+    ],
+    "air": [
+      73,
+      185,
+      269,
+      309
+    ],
+    "velocity": [
+      74,
+      186
+    ],
+    "(1,": [
+      75
+    ],
+    "1.5,": [
+      76
+    ],
+    "2": [
+      78
+    ],
+    "m/s),": [
+      79
+    ],
+    "insulation": [
+      81,
+      171,
+      267
+    ],
+    "thickness": [
+      82,
+      172
+    ],
+    "(15,": [
+      83
+    ],
+    "25,": [
+      84
+    ],
+    "40": [
+      86
+    ],
+    "mm).": [
+      87
+    ],
+    "Response": [
+      88
+    ],
+    "Surface": [
+      89
+    ],
+    "Methodology": [
+      90
+    ],
+    "(RSM)": [
+      91
+    ],
+    "based": [
+      92
+    ],
+    "on": [
+      93
+    ],
+    "Box–Behnken": [
+      95
+    ],
+    "Design": [
+      96
+    ],
+    "(BBD)": [
+      97
+    ],
+    "with": [
+      98,
+      222
+    ],
+    "17": [
+      99
+    ],
+    "experimental": [
+      100
+    ],
+    "runs": [
+      101
+    ],
+    "employed": [
+      103
+    ],
+    "compressor": [
+      109,
+      182,
+      197,
+      203,
+      231
+    ],
+    "work,": [
+      110,
+      232
+    ],
+    "effect,": [
+      112,
+      175,
+      189,
+      236
+    ],
+    "condenser": [
+      113,
+      176,
+      190,
+      206,
+      239
+    ],
+    "capacity,": [
+      114,
+      177,
+      191,
+      207,
+      240
+    ],
+    "coefficient": [
+      116,
+      223
+    ],
+    "of": [
+      117,
+      156,
+      224,
+      228,
+      253,
+      337
+    ],
+    "(COP).": [
+      119
+    ],
+    "Refrigerant": [
+      120
+    ],
+    "enthalpy": [
+      121
+    ],
+    "values": [
+      122,
+      227
+    ],
+    "were": [
+      123
+    ],
+    "obtained": [
+      124
+    ],
+    "from": [
+      125
+    ],
+    "the": [
+      126,
+      153,
+      157,
+      249,
+      254,
+      298,
+      335
+    ],
+    "pressure–enthalpy": [
+      128
+    ],
+    "chart": [
+      129
+    ],
+    "evaluate": [
+      131
+    ],
+    "thermodynamic": [
+      132
+    ],
+    "performance.": [
+      133
+    ],
+    "Research": [
+      134
+    ],
+    "Limitation:": [
+      135
+    ],
+    "The": [
+      136,
+      166,
+      214,
+      245,
+      259,
+      319
+    ],
+    "study": [
+      137
+    ],
+    "conducted": [
+      139
+    ],
+    "controlled": [
+      141
+    ],
+    "laboratory": [
+      142
+    ],
+    "conditions": [
+      143
+    ],
+    "fixed": [
+      146
+    ],
+    "size,": [
+      149
+    ],
+    "which": [
+      150
+    ],
+    "may": [
+      151
+    ],
+    "limit": [
+      152
+    ],
+    "direct": [
+      154
+    ],
+    "applicability": [
+      155
+    ],
+    "findings": [
+      158,
+      260
+    ],
+    "larger": [
+      160
+    ],
+    "or": [
+      161
+    ],
+    "different": [
+      162
+    ],
+    "environmental": [
+      163
+    ],
+    "Findings:": [
+      165
+    ],
+    "results": [
+      167
+    ],
+    "indicated": [
+      168
+    ],
+    "that": [
+      169
+    ],
+    "increasing": [
+      170
+    ],
+    "improved": [
+      173,
+      276
+    ],
+    "COP": [
+      179,
+      193,
+      212
+    ],
+    "while": [
+      180,
+      282
+    ],
+    "reducing": [
+      181,
+      283
+    ],
+    "work.": [
+      183,
+      198
+    ],
+    "Higher": [
+      184
+    ],
+    "enhanced": [
+      187
+    ],
+    "but": [
+      194
+    ],
+    "also": [
+      195
+    ],
+    "increased": [
+      196,
+      202
+    ],
+    "Increasing": [
+      199
+    ],
+    "work": [
+      204
+    ],
+    "whereas": [
+      208
+    ],
+    "effect": [
+      210
+    ],
+    "decreased.": [
+      213
+    ],
+    "developed": [
+      215,
+      255,
+      320
+    ],
+    "RSM": [
+      216
+    ],
+    "demonstrated": [
+      218
+    ],
+    "excellent": [
+      219
+    ],
+    "capability": [
+      221
+    ],
+    "determination": [
+      225
+    ],
+    "(R²)": [
+      226
+    ],
+    "0.9794": [
+      229
+    ],
+    "0.9574": [
+      233
+    ],
+    "0.9883": [
+      237
+    ],
+    "0.9650": [
+      242
+    ],
+    "COP.": [
+      244
+    ],
+    "actual-versus-predicted": [
+      246
+    ],
+    "analysis": [
+      247
+    ],
+    "confirmed": [
+      248
+    ],
+    "adequacy": [
+      250
+    ],
+    "reliability": [
+      252
+    ],
+    "models.": [
+      256
+    ],
+    "Practical": [
+      257
+    ],
+    "Implication:": [
+      258,
+      289
+    ],
+    "provide": [
+      261,
+      324
+    ],
+    "useful": [
+      262
+    ],
+    "guidelines": [
+      263
+    ],
+    "selecting": [
+      265
+    ],
+    "appropriate": [
+      266
+    ],
+    "thickness,": [
+      268
+    ],
+    "velocity,": [
+      270
+    ],
+    "achieve": [
+      275
+    ],
+    "thermal": [
+      280
+    ],
+    "comfort": [
+      281
+    ],
+    "overall": [
+      284
+    ],
+    "consumption.": [
+      287
+    ],
+    "Social": [
+      288
+    ],
+    "It": [
+      290
+    ],
+    "can": [
+      291
+    ],
+    "have": [
+      292
+    ],
+    "social": [
+      293
+    ],
+    "value": [
+      294
+    ],
+    "in": [
+      295
+    ],
+    "homes,": [
+      296
+    ],
+    "workplaces,": [
+      297
+    ],
+    "health": [
+      299
+    ],
+    "sector,": [
+      300
+    ],
+    "temporary": [
+      301
+    ],
+    "situations": [
+      305
+    ],
+    "where": [
+      306
+    ],
+    "installing": [
+      307
+    ],
+    "full-scale": [
+      308
+    ],
+    "conditioning": [
+      310
+    ],
+    "is": [
+      311
+    ],
+    "not": [
+      312
+    ],
+    "economically": [
+      313
+    ],
+    "/": [
+      314
+    ],
+    "technically": [
+      315
+    ],
+    "feasible.": [
+      316
+    ],
+    "Originality/": [
+      317
+    ],
+    "Value:": [
+      318
+    ],
+    "high-accuracy": [
+      321
+    ],
+    "practical": [
+      326
+    ],
+    "framework": [
+      327
+    ],
+    "optimising": [
+      329
+    ],
+    "systems,": [
+      332
+    ],
+    "contributing": [
+      333
+    ],
+    "advancement": [
+      336
+    ],
+    "energy-efficient": [
+      338
+    ],
+    "technologies.": [
+      341
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-11T1116Z",
+    "discovered_on": "2026-12-11",
+    "source": "openalex",
+    "facet": "F3",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22techno-unreliability%22+OR+%22techno-complexity%22+OR+%22technology+hassles%22+OR+%22technical+difficulties%22+OR+%22technical+problems%22+OR+%22system+usability%22+OR+%22enterprise+software%22+OR+%22IT+support%22+OR+%22technische+St%C3%B6rungen%22+OR+%22IT-Support%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-13%2Cto_publication_date%3A2026-12-11%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "not_met",
+      "facet": "not_met",
+      "impact": "not_met",
+      "digital_lever": "not_met"
+    },
+    "exclusion_signals": [],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

@@ -1,0 +1,451 @@
+{
+  "id": "C-W7242745520",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7242745520",
+  "title": "Digitalization of a Web-Based Employee Attendance System Using Face Recognition, GPS, and the K-Nearest Neighbor Algorithm at PT Astral Permai",
+  "authors": [
+    "Febiola Novita",
+    "Hermansyah Hermansyah",
+    "Arif Ichwani",
+    "Popong Setiawati"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-03",
+  "type": "article",
+  "language": "en",
+  "doi": null,
+  "url": "https://ejournal.seaninstitute.or.id/index.php/esaprom/article/view/8945",
+  "found_on": "Jurnal Ilmiah Multidisiplin Indonesia (JIM-ID)",
+  "abstract_inverted_index": {
+    "PT": [
+      0,
+      24
+    ],
+    "Astral": [
+      1,
+      25
+    ],
+    "Permai": [
+      2
+    ],
+    "is": [
+      3,
+      49,
+      75,
+      133
+    ],
+    "a": [
+      4,
+      50,
+      110
+    ],
+    "service": [
+      5
+    ],
+    "company": [
+      6,
+      11,
+      59,
+      83
+    ],
+    "specializing": [
+      7
+    ],
+    "in": [
+      8
+    ],
+    "outsourcing.": [
+      9
+    ],
+    "The": [
+      10,
+      131
+    ],
+    "supplies": [
+      12
+    ],
+    "personnel": [
+      13
+    ],
+    "across": [
+      14
+    ],
+    "various": [
+      15
+    ],
+    "sectors": [
+      16
+    ],
+    "to": [
+      17,
+      38,
+      58,
+      108
+    ],
+    "client": [
+      18
+    ],
+    "companies": [
+      19
+    ],
+    "under": [
+      20
+    ],
+    "written": [
+      21
+    ],
+    "agreements.": [
+      22
+    ],
+    "Currently,": [
+      23
+    ],
+    "Permai’s": [
+      26
+    ],
+    "attendance": [
+      27,
+      90,
+      113,
+      149
+    ],
+    "tracking": [
+      28,
+      48
+    ],
+    "system": [
+      29,
+      91,
+      142,
+      146
+    ],
+    "relies": [
+      30
+    ],
+    "on": [
+      31
+    ],
+    "manual": [
+      32
+    ],
+    "recording;": [
+      33
+    ],
+    "monthly": [
+      34
+    ],
+    "records": [
+      35
+    ],
+    "are": [
+      36
+    ],
+    "submitted": [
+      37
+    ],
+    "the": [
+      39,
+      69,
+      82,
+      95,
+      98,
+      122,
+      140,
+      156,
+      159
+    ],
+    "head": [
+      40
+    ],
+    "office": [
+      41
+    ],
+    "by": [
+      42,
+      100
+    ],
+    "supervisors": [
+      43
+    ],
+    "from": [
+      44
+    ],
+    "each": [
+      45
+    ],
+    "department.": [
+      46
+    ],
+    "Attendance": [
+      47
+    ],
+    "crucial": [
+      51
+    ],
+    "component": [
+      52
+    ],
+    "of": [
+      53,
+      71
+    ],
+    "employee": [
+      54
+    ],
+    "performance": [
+      55
+    ],
+    "evaluation.": [
+      56
+    ],
+    "Adhering": [
+      57
+    ],
+    "regulations": [
+      60
+    ],
+    "regarding": [
+      61
+    ],
+    "arrival": [
+      62
+    ],
+    "and": [
+      63,
+      73,
+      88,
+      97,
+      117,
+      137,
+      155
+    ],
+    "departure": [
+      64
+    ],
+    "times,": [
+      65
+    ],
+    "as": [
+      66,
+      68
+    ],
+    "well": [
+      67
+    ],
+    "logging": [
+      70
+    ],
+    "permissions": [
+      72
+    ],
+    "leave,": [
+      74
+    ],
+    "an": [
+      76,
+      86
+    ],
+    "obligation": [
+      77
+    ],
+    "for": [
+      78,
+      127,
+      152,
+      161
+    ],
+    "every": [
+      79
+    ],
+    "employee.": [
+      80
+    ],
+    "Therefore,": [
+      81
+    ],
+    "should": [
+      84
+    ],
+    "implement": [
+      85
+    ],
+    "accurate": [
+      87
+    ],
+    "effective": [
+      89
+    ],
+    "that": [
+      92
+    ],
+    "benefits": [
+      93
+    ],
+    "both": [
+      94,
+      153
+    ],
+    "staff": [
+      96
+    ],
+    "organization": [
+      99
+    ],
+    "ensuring": [
+      101
+    ],
+    "precise": [
+      102
+    ],
+    "data": [
+      103,
+      150
+    ],
+    "recapitulation.": [
+      104
+    ],
+    "This": [
+      105,
+      145
+    ],
+    "research": [
+      106
+    ],
+    "aims": [
+      107
+    ],
+    "design": [
+      109
+    ],
+    "web-based": [
+      111
+    ],
+    "online": [
+      112
+    ],
+    "application": [
+      114,
+      132
+    ],
+    "featuring": [
+      115
+    ],
+    "GPS": [
+      116
+    ],
+    "face": [
+      118
+    ],
+    "recognition": [
+      119
+    ],
+    "capabilities,": [
+      120
+    ],
+    "utilizing": [
+      121
+    ],
+    "K-Nearest": [
+      123
+    ],
+    "Neighbor": [
+      124
+    ],
+    "(KNN)": [
+      125
+    ],
+    "algorithm": [
+      126
+    ],
+    "user": [
+      128
+    ],
+    "identity": [
+      129
+    ],
+    "verification.": [
+      130
+    ],
+    "developed": [
+      134
+    ],
+    "using": [
+      135
+    ],
+    "PHP": [
+      136
+    ],
+    "JavaScript,": [
+      138
+    ],
+    "following": [
+      139
+    ],
+    "Waterfall": [
+      141
+    ],
+    "development": [
+      143
+    ],
+    "methodology.": [
+      144
+    ],
+    "facilitates": [
+      147
+    ],
+    "easier": [
+      148
+    ],
+    "recapitulation": [
+      151
+    ],
+    "employees": [
+      154
+    ],
+    "company,": [
+      157
+    ],
+    "eliminating": [
+      158
+    ],
+    "need": [
+      160
+    ],
+    "manual,": [
+      162
+    ],
+    "paper-based": [
+      163
+    ],
+    "record-keeping.": [
+      164
+    ]
+  },
+  "no_doi": true,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-11T1116Z",
+    "discovered_on": "2026-12-11",
+    "source": "openalex",
+    "facet": "F3",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22techno-unreliability%22+OR+%22techno-complexity%22+OR+%22technology+hassles%22+OR+%22technical+difficulties%22+OR+%22technical+problems%22+OR+%22system+usability%22+OR+%22enterprise+software%22+OR+%22IT+support%22+OR+%22technische+St%C3%B6rungen%22+OR+%22IT-Support%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-13%2Cto_publication_date%3A2026-12-11%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "unclear",
+      "facet": "met",
+      "impact": "not_met",
+      "digital_lever": "not_met"
+    },
+    "exclusion_signals": [],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

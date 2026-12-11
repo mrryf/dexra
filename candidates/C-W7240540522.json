@@ -1,0 +1,491 @@
+{
+  "id": "C-W7240540522",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7240540522",
+  "title": "Industrialisation, Pollution & Public Health in Society",
+  "authors": [
+    "Ramadevi Sedamkar"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-11-28",
+  "type": "article",
+  "language": "en",
+  "doi": "10.5281/zenodo.24124143",
+  "url": "https://doi.org/10.5281/zenodo.24124143",
+  "found_on": "ಅಕ್ಷರಸೂರ್ಯ (AKSHARASURYA)",
+  "abstract_inverted_index": {
+    "Industrialisation": [
+      0
+    ],
+    "has": [
+      1
+    ],
+    "transformed": [
+      2
+    ],
+    "economies,": [
+      3
+    ],
+    "employment,": [
+      4
+    ],
+    "transport,": [
+      5
+    ],
+    "technology": [
+      6
+    ],
+    "and": [
+      7,
+      22,
+      30,
+      45,
+      56,
+      65,
+      68,
+      77,
+      94,
+      121,
+      138,
+      175,
+      182
+    ],
+    "everyday": [
+      8
+    ],
+    "life.": [
+      9,
+      35
+    ],
+    "At": [
+      10
+    ],
+    "the": [
+      11,
+      39,
+      69,
+      150,
+      159
+    ],
+    "same": [
+      12
+    ],
+    "time,": [
+      13
+    ],
+    "poorly": [
+      14
+    ],
+    "regulated": [
+      15
+    ],
+    "industrial": [
+      16,
+      59,
+      81,
+      142
+    ],
+    "growth": [
+      17,
+      154
+    ],
+    "can": [
+      18
+    ],
+    "cause": [
+      19
+    ],
+    "air,": [
+      20
+    ],
+    "water": [
+      21
+    ],
+    "soil": [
+      23
+    ],
+    "pollution,": [
+      24,
+      60
+    ],
+    "exposing": [
+      25
+    ],
+    "communities": [
+      26,
+      78
+    ],
+    "to": [
+      27
+    ],
+    "health": [
+      28,
+      47,
+      136,
+      172
+    ],
+    "risks": [
+      29,
+      74
+    ],
+    "reducing": [
+      31
+    ],
+    "their": [
+      32,
+      61
+    ],
+    "quality": [
+      33
+    ],
+    "of": [
+      34,
+      58,
+      72,
+      129,
+      152,
+      161
+    ],
+    "This": [
+      36
+    ],
+    "paper": [
+      37,
+      84,
+      165
+    ],
+    "examines": [
+      38
+    ],
+    "relationship": [
+      40
+    ],
+    "between": [
+      41
+    ],
+    "industrialisation,": [
+      42
+    ],
+    "environmental": [
+      43,
+      73,
+      95,
+      119,
+      130,
+      139
+    ],
+    "pollution": [
+      44,
+      100
+    ],
+    "public": [
+      46,
+      134
+    ],
+    "from": [
+      48
+    ],
+    "a": [
+      49,
+      86,
+      104,
+      111,
+      180
+    ],
+    "social": [
+      50,
+      112
+    ],
+    "perspective.": [
+      51
+    ],
+    "It": [
+      52,
+      97
+    ],
+    "discusses": [
+      53
+    ],
+    "major": [
+      54
+    ],
+    "forms": [
+      55
+    ],
+    "sources": [
+      57
+    ],
+    "effects": [
+      62
+    ],
+    "on": [
+      63,
+      91
+    ],
+    "physical": [
+      64
+    ],
+    "mental": [
+      66
+    ],
+    "wellbeing,": [
+      67
+    ],
+    "unequal": [
+      70
+    ],
+    "distribution": [
+      71
+    ],
+    "among": [
+      75,
+      169
+    ],
+    "workers": [
+      76,
+      174
+    ],
+    "living": [
+      79
+    ],
+    "near": [
+      80
+    ],
+    "areas.": [
+      82
+    ],
+    "The": [
+      83,
+      164
+    ],
+    "uses": [
+      85
+    ],
+    "descriptive,": [
+      87
+    ],
+    "secondarysource": [
+      88
+    ],
+    "approach,": [
+      89
+    ],
+    "drawing": [
+      90
+    ],
+    "established": [
+      92
+    ],
+    "publichealth": [
+      93
+    ],
+    "concepts.": [
+      96
+    ],
+    "argues": [
+      98
+    ],
+    "that": [
+      99,
+      149,
+      167
+    ],
+    "is": [
+      101,
+      177
+    ],
+    "not": [
+      102,
+      156
+    ],
+    "only": [
+      103
+    ],
+    "scientific": [
+      105
+    ],
+    "or": [
+      106
+    ],
+    "technical": [
+      107
+    ],
+    "problem": [
+      108
+    ],
+    "but": [
+      109
+    ],
+    "also": [
+      110
+    ],
+    "issue": [
+      113
+    ],
+    "connected": [
+      114
+    ],
+    "with": [
+      115
+    ],
+    "urbanisation,": [
+      116
+    ],
+    "work,": [
+      117
+    ],
+    "poverty,": [
+      118
+    ],
+    "justice": [
+      120
+    ],
+    "governance.": [
+      122
+    ],
+    "Prevention": [
+      123
+    ],
+    "requires": [
+      124
+    ],
+    "cleaner": [
+      125
+    ],
+    "production,": [
+      126
+    ],
+    "effective": [
+      127
+    ],
+    "enforcement": [
+      128
+    ],
+    "standards,": [
+      131
+    ],
+    "occupational": [
+      132
+    ],
+    "safety,": [
+      133
+    ],
+    "participation,": [
+      135
+    ],
+    "surveillance": [
+      137
+    ],
+    "education.": [
+      140
+    ],
+    "Sustainable": [
+      141
+    ],
+    "development": [
+      143
+    ],
+    "should": [
+      144
+    ],
+    "protect": [
+      145
+    ],
+    "livelihoods": [
+      146
+    ],
+    "while": [
+      147
+    ],
+    "ensuring": [
+      148
+    ],
+    "benefits": [
+      151
+    ],
+    "economic": [
+      153
+    ],
+    "do": [
+      155
+    ],
+    "come": [
+      157
+    ],
+    "at": [
+      158
+    ],
+    "cost": [
+      160
+    ],
+    "people’s": [
+      162
+    ],
+    "health.": [
+      163
+    ],
+    "concludes": [
+      166
+    ],
+    "coordination": [
+      168
+    ],
+    "government,": [
+      170
+    ],
+    "industries,": [
+      171
+    ],
+    "institutions,": [
+      173
+    ],
+    "citizens": [
+      176
+    ],
+    "essential": [
+      178
+    ],
+    "for": [
+      179
+    ],
+    "healthier": [
+      181
+    ],
+    "more": [
+      183
+    ],
+    "equitable": [
+      184
+    ],
+    "society.": [
+      185
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-11T1116Z",
+    "discovered_on": "2026-12-11",
+    "source": "openalex",
+    "facet": "F3",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22techno-unreliability%22+OR+%22techno-complexity%22+OR+%22technology+hassles%22+OR+%22technical+difficulties%22+OR+%22technical+problems%22+OR+%22system+usability%22+OR+%22enterprise+software%22+OR+%22IT+support%22+OR+%22technische+St%C3%B6rungen%22+OR+%22IT-Support%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-13%2Cto_publication_date%3A2026-12-11%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "unclear",
+      "facet": "not_met",
+      "impact": "met",
+      "digital_lever": "not_met"
+    },
+    "exclusion_signals": [],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

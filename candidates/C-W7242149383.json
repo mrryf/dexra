@@ -1,0 +1,494 @@
+{
+  "id": "C-W7242149383",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7242149383",
+  "title": "A STUDY ON SMART WAREHOUSE MANAGEMENT IN LOGISTICS OPERATIONS",
+  "authors": [
+    "Vignesh",
+    "Gowtham A",
+    "Mohammed Fareed"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-01",
+  "type": "article",
+  "language": "en",
+  "doi": "10.64643/jatir.141549",
+  "url": "https://doi.org/10.64643/jatir.141549",
+  "found_on": null,
+  "abstract_inverted_index": {
+    "Smart": [
+      0,
+      54,
+      130
+    ],
+    "Warehouse": [
+      1,
+      42,
+      55,
+      131
+    ],
+    "Management": [
+      2,
+      43,
+      56,
+      132
+    ],
+    "has": [
+      3
+    ],
+    "become": [
+      4
+    ],
+    "an": [
+      5,
+      171,
+      180
+    ],
+    "important": [
+      6,
+      172
+    ],
+    "development": [
+      7
+    ],
+    "in": [
+      8,
+      174
+    ],
+    "the": [
+      9,
+      17,
+      51
+    ],
+    "logistics": [
+      10,
+      58,
+      176
+    ],
+    "and": [
+      11,
+      41,
+      74,
+      94,
+      109,
+      118,
+      142,
+      159,
+      178
+    ],
+    "supply": [
+      12,
+      182
+    ],
+    "chain": [
+      13,
+      183
+    ],
+    "industry.": [
+      14
+    ],
+    "It": [
+      15,
+      60
+    ],
+    "involves": [
+      16
+    ],
+    "use": [
+      18
+    ],
+    "of": [
+      19,
+      28,
+      53
+    ],
+    "advanced": [
+      20
+    ],
+    "technologies": [
+      21,
+      64,
+      169
+    ],
+    "such": [
+      22,
+      114,
+      149
+    ],
+    "as": [
+      23,
+      115,
+      150
+    ],
+    "Artificial": [
+      24
+    ],
+    "Intelligence": [
+      25
+    ],
+    "(AI),": [
+      26
+    ],
+    "Internet": [
+      27
+    ],
+    "Things": [
+      29
+    ],
+    "(IoT),": [
+      30
+    ],
+    "Radio": [
+      31
+    ],
+    "Frequency": [
+      32
+    ],
+    "Identification": [
+      33
+    ],
+    "(RFID),": [
+      34
+    ],
+    "barcode": [
+      35
+    ],
+    "scanning,": [
+      36
+    ],
+    "automated": [
+      37
+    ],
+    "storage": [
+      38
+    ],
+    "systems,": [
+      39
+    ],
+    "robotics,": [
+      40
+    ],
+    "Systems": [
+      44
+    ],
+    "(WMS).": [
+      45
+    ],
+    "This": [
+      46
+    ],
+    "study": [
+      47,
+      78,
+      127,
+      164
+    ],
+    "focuses": [
+      48
+    ],
+    "on": [
+      49,
+      57
+    ],
+    "examining": [
+      50
+    ],
+    "impact": [
+      52
+    ],
+    "operations.": [
+      59
+    ],
+    "evaluates": [
+      61
+    ],
+    "how": [
+      62
+    ],
+    "smart": [
+      63,
+      167
+    ],
+    "influence": [
+      65
+    ],
+    "inventory": [
+      66,
+      140
+    ],
+    "management,": [
+      67
+    ],
+    "employee": [
+      68,
+      156
+    ],
+    "productivity,": [
+      69
+    ],
+    "order": [
+      70,
+      145
+    ],
+    "fulfilment,": [
+      71
+    ],
+    "cost": [
+      72
+    ],
+    "reduction,": [
+      73
+    ],
+    "customer": [
+      75
+    ],
+    "satisfaction.": [
+      76
+    ],
+    "The": [
+      77,
+      126,
+      163
+    ],
+    "adopts": [
+      79
+    ],
+    "a": [
+      80,
+      97
+    ],
+    "descriptive": [
+      81
+    ],
+    "research": [
+      82,
+      107
+    ],
+    "design.": [
+      83
+    ],
+    "Primary": [
+      84
+    ],
+    "data": [
+      85,
+      101,
+      124
+    ],
+    "are": [
+      86,
+      102,
+      121
+    ],
+    "considered": [
+      87
+    ],
+    "from": [
+      88,
+      104
+    ],
+    "150": [
+      89
+    ],
+    "respondents,": [
+      90
+    ],
+    "including": [
+      91
+    ],
+    "warehouse": [
+      92,
+      168
+    ],
+    "employees": [
+      93
+    ],
+    "customers,": [
+      95
+    ],
+    "through": [
+      96
+    ],
+    "structured": [
+      98
+    ],
+    "questionnaire.": [
+      99
+    ],
+    "Secondary": [
+      100
+    ],
+    "collected": [
+      103
+    ],
+    "journals,": [
+      105
+    ],
+    "books,": [
+      106
+    ],
+    "articles,": [
+      108
+    ],
+    "online": [
+      110
+    ],
+    "sources.": [
+      111
+    ],
+    "Statistical": [
+      112
+    ],
+    "tools": [
+      113
+    ],
+    "percentage": [
+      116
+    ],
+    "analysis": [
+      117
+    ],
+    "Chi-Square": [
+      119
+    ],
+    "tests": [
+      120
+    ],
+    "used": [
+      122
+    ],
+    "for": [
+      123
+    ],
+    "interpretation.": [
+      125
+    ],
+    "highlights": [
+      128
+    ],
+    "that": [
+      129,
+      166
+    ],
+    "improves": [
+      133
+    ],
+    "operational": [
+      134
+    ],
+    "efficiency,": [
+      135
+    ],
+    "reduces": [
+      136
+    ],
+    "manual": [
+      137
+    ],
+    "errors,": [
+      138
+    ],
+    "increases": [
+      139
+    ],
+    "accuracy,": [
+      141
+    ],
+    "supports": [
+      143
+    ],
+    "faster": [
+      144
+    ],
+    "processing.": [
+      146
+    ],
+    "However,": [
+      147
+    ],
+    "challenges": [
+      148
+    ],
+    "high": [
+      151
+    ],
+    "implementation": [
+      152
+    ],
+    "costs,": [
+      153
+    ],
+    "technical": [
+      154
+    ],
+    "difficulties,": [
+      155
+    ],
+    "training": [
+      157
+    ],
+    "requirements,": [
+      158
+    ],
+    "maintenance": [
+      160
+    ],
+    "expenses": [
+      161
+    ],
+    "remain.": [
+      162
+    ],
+    "concludes": [
+      165
+    ],
+    "play": [
+      170
+    ],
+    "role": [
+      173
+    ],
+    "improving": [
+      175
+    ],
+    "performance": [
+      177
+    ],
+    "creating": [
+      179
+    ],
+    "efficient": [
+      181
+    ],
+    "system.": [
+      184
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-11T1116Z",
+    "discovered_on": "2026-12-11",
+    "source": "openalex",
+    "facet": "F3",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22techno-unreliability%22+OR+%22techno-complexity%22+OR+%22technology+hassles%22+OR+%22technical+difficulties%22+OR+%22technical+problems%22+OR+%22system+usability%22+OR+%22enterprise+software%22+OR+%22IT+support%22+OR+%22technische+St%C3%B6rungen%22+OR+%22IT-Support%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-13%2Cto_publication_date%3A2026-12-11%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "not_met",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "met"
+    },
+    "exclusion_signals": [],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

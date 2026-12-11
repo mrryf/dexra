@@ -18,6 +18,11 @@ that is not set, from the file ~/.config/openalex/key. It is sent in a
 request header, so it is not part of the query that gets recorded. It is
 never printed.
 
+In a cloud run the key is a network secret of the cloud environment: the
+proxy of the environment adds the header after the request has left the
+session. The environment sets OPENALEX_KEY_FROM_PROXY=1 for that. The script
+then needs no key and sends no Authorization header of its own.
+
 Output: one JSON object on standard output with the run id, the start time,
 the limits, the query and the counts. The same object is saved as
 .work/<run id>/search.json; the last step of the flow hands that file to
@@ -48,6 +53,7 @@ from dexra_records import SCOPE_FILE, load_json, normalise_doi  # noqa: E402
 
 API = "https://api.openalex.org/works"
 KEY_FILE = Path.home() / ".config" / "openalex" / "key"
+PROXY_SWITCH = "OPENALEX_KEY_FROM_PROXY"
 PUBLICATION_TYPES = "article|review|preprint|book-chapter"
 FIELDS = ("id,doi,title,display_name,publication_year,publication_date,type,language,"
           "authorships,primary_location,abstract_inverted_index")
@@ -62,13 +68,23 @@ class OpenAlexError(Exception):
     pass
 
 
-def read_key() -> str:
+def read_key() -> str | None:
+    """The key, or None when the proxy of the environment adds it to the request."""
+    if os.environ.get(PROXY_SWITCH, "").strip() == "1":
+        return None
     key = os.environ.get("OPENALEX_API_KEY", "").strip()
     if not key and KEY_FILE.is_file():
         key = KEY_FILE.read_text(encoding="utf-8").strip()
     if not key:
         raise CannotStart("no OpenAlex key found: set OPENALEX_API_KEY or create ~/.config/openalex/key")
     return key
+
+
+def request_headers(key: str | None) -> dict:
+    headers = {"User-Agent": "dexra-research-agent"}
+    if key:
+        headers["Authorization"] = f"Bearer {key}"
+    return headers
 
 
 def block(terms: list[str]) -> str:
@@ -98,13 +114,12 @@ def search_url(scope: dict, facet: str, published_from: str, published_to: str) 
     return f"{API}?{query}"
 
 
-def fetch_all(url: str, key: str) -> list[dict]:
+def fetch_all(url: str, key: str | None) -> list[dict]:
     """Fetch every page of the result set."""
     works, cursor = [], "*"
     while cursor:
         request = urllib.request.Request(
-            f"{url}&cursor={urllib.parse.quote(cursor)}",
-            headers={"Authorization": f"Bearer {key}", "User-Agent": "dexra-research-agent"})
+            f"{url}&cursor={urllib.parse.quote(cursor)}", headers=request_headers(key))
         try:
             with urllib.request.urlopen(request, timeout=60) as response:
                 page = json.load(response)

@@ -569,9 +569,9 @@
     "reason": "The study uses structural equation modelling with technology professionals in Pakistan's IT sector. It asks how remote work design (autonomy, flexible scheduling, work-life balance policies) and home-office support infrastructure relate to perceived performance. The work context is met and performance counts as an impact. However, the scope excludes remote and hybrid work as a form of work for now, and that is the central object here. Digital communication tools and home-office IT support appear only as parts of the remote arrangement or as moderators. The main drivers are organisational and HR policies, so the digital_lever and facet criteria are weak even though screening marked them met. A reviewer who thinks the IT support and tools component is enough could reopen it, but I judge the study to lie outside the scope."
   },
   "decision": {
-    "status": "",
-    "decided_by": "",
-    "decided_on": "",
-    "note": ""
+    "status": "Rejected",
+    "decided_by": "mrryf",
+    "decided_on": "2026-12-12",
+    "note": "Not approved in the checklist of pull request #29."
   }
 }

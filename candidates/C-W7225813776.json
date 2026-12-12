@@ -422,9 +422,9 @@
     "reason": "The study develops a scale for how well knowledge workers monitor and regulate their own engagement with AI tools. It tests how that calibration relates to human-AI collaborative performance, using interviews with 24 knowledge workers and a survey of 289 professionals. The work context, the facet (AI in knowledge work, F2) and the performance impact are met. The digital-lever criterion stays open, because the studied cause is an individual user's metacognitive skill, which is close to the individual-coping exclusion. Against that, AI system transparency is a moderator and the authors draw conclusions for interface design toward calibration support, so a reviewer should decide whether the cause is shapeable by digital means. The abstract does not mention psychological strain, but a performance effect is enough for the impact criterion. The search matched this paper on facet F3, but its content fits F2 better."
   },
   "decision": {
-    "status": "",
-    "decided_by": "",
-    "decided_on": "",
-    "note": ""
+    "status": "Rejected",
+    "decided_by": "mrryf",
+    "decided_on": "2026-12-12",
+    "note": "Not approved in the checklist of pull request #29."
   }
 }

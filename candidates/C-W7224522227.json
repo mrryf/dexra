@@ -652,9 +652,9 @@
     "reason": "The study surveys 89 headquarters employees of a Tanzanian insurer. It tests whether ease of use, perceived usefulness and actual use of the organisation's IT systems explain operational efficiency. All four criteria hold. Employees are studied at work (work_context). System usability and technical support fall under F3, and the study also touches on training (facet). The effects are performance and usage outcomes (impact). The cause is software usability and system use, which can be shaped by digital design (digital_lever). No exclusion signal applies. Two points are open for the reviewer. The abstract never says the staff are white-collar, though headquarters insurance staff probably are. The outcome is self-reported efficiency rather than psychological strain, and the sample is small and cross-sectional."
   },
   "decision": {
-    "status": "",
-    "decided_by": "",
-    "decided_on": "",
-    "note": ""
+    "status": "Rejected",
+    "decided_by": "mrryf",
+    "decided_on": "2026-12-12",
+    "note": "Not approved in the checklist of pull request #29."
   }
 }

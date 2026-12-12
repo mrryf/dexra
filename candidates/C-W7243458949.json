@@ -617,9 +617,9 @@
     "reason": "This systematic review covers digitalised HR practices (recruitment, training, performance management, pay, HRIS and self-service). It looks at their effects on efficiency, employee satisfaction and acceptance, and at challenges including technostress and system usability. Screening marked all four criteria as met, and the digital tools and systems are the cause under study, so the digital_lever criterion is plausibly met. The case is at the edge of the scope for three reasons. Most of the review is about HR administration and organisational efficiency, not psychological effects on employees. Technostress and usability are only some of the challenges it lists. The abstract does not say that the population is white-collar or knowledge workers. A reviewer should check whether the facet (F3 or F5) and the impact criterion are met in substance, or only through the keywords."
   },
   "decision": {
-    "status": "",
-    "decided_by": "",
-    "decided_on": "",
-    "note": ""
+    "status": "Rejected",
+    "decided_by": "mrryf",
+    "decided_on": "2026-12-12",
+    "note": "Not approved in the checklist of pull request #29."
   }
 }

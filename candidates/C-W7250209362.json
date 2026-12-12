@@ -966,9 +966,9 @@
     "reason": "The study is a conceptual discussion of reskilling and upskilling for employees as AI, automation and digital platforms change jobs. It covers barriers such as lack of time, training costs and resistance to change, and it argues for continuous learning support. Work context and the enablement and skills facet (F5) fit. The impact fits only loosely, because it names job performance, confidence and adaptation but no measured psychological outcome. The digital_lever criterion, which screening left unclear, tips the recommendation. The cause is the technology-driven skills gap, which fits the enablement lever. The remedy, training programmes and learning culture, leans toward HR, but the scope's mixed-case rule includes such studies for now. The abstract also stays generic across sectors and does not clearly focus on white-collar or knowledge work, so the reviewer should check that."
   },
   "decision": {
-    "status": "",
-    "decided_by": "",
-    "decided_on": "",
-    "note": ""
+    "status": "Rejected",
+    "decided_by": "mrryf",
+    "decided_on": "2026-12-12",
+    "note": "Not approved in the checklist of pull request #29."
   }
 }

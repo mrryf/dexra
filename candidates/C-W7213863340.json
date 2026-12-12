@@ -954,9 +954,9 @@
     "reason": "The study tests a web tool that helps behavioral health staff at one safety-net hospital find community resources for patients. Eleven staff members gave feedback on its ease of use, whether it beats their current tools, and whether they would use it. This fits the usability facet (F3) and the usage-related impact (Nutzung), and the tool is the cause under study, so the digital lever criterion is met. The work_context criterion that screening left unclear stays open. The respondents are employees, but the study is a developer's pilot of a patient-referral tool, not an examination of how digital work affects staff. It also covers clinical health care staff, not clearly the white-collar or knowledge-work population the scope requires, and it measures no psychological effect. A reviewer should decide whether this edge population and the product-evaluation framing are acceptable."
   },
   "decision": {
-    "status": "",
-    "decided_by": "",
-    "decided_on": "",
-    "note": ""
+    "status": "Rejected",
+    "decided_by": "mrryf",
+    "decided_on": "2026-12-12",
+    "note": "Not approved in the checklist of pull request #29."
   }
 }

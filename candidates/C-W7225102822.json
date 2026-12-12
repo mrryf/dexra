@@ -639,9 +639,9 @@
     "reason": "The study tests a new internal archive-borrowing system before rollout, using a usability scale and technology-acceptance constructs. The 24 prospective users are employees of a company branch office. It examines system usability (facet F3) as the digital cause and usage-related effects (perceived usefulness, ease of use and intention to use) as the impact. All four criteria are met, and no exclusion applies. The abstract does not explicitly call the staff white-collar, but office staff handling personnel archives plausibly fit. The sample is small, the system is not yet in operational use, and the study measures acceptance rather than psychological strain. None of this takes it outside the scope's usage-related impact type."
   },
   "decision": {
-    "status": "",
-    "decided_by": "",
-    "decided_on": "",
-    "note": ""
+    "status": "Rejected",
+    "decided_by": "mrryf",
+    "decided_on": "2026-12-12",
+    "note": "Not approved in the checklist of pull request #29."
   }
 }

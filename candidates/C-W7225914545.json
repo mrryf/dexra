@@ -510,9 +510,9 @@
     "reason": "The study surveys 319 healthcare professionals in Kosovo. It tests whether ICT hassle (technical problems and disruptions with digital tools) and poor communication raise intention to quit, with cynicism as a mediator. The facet (device and system reliability), the impact (turnover intention) and the digital lever (ICT hassle) all fit the scope. The open point is work_context, which screening left unclear. The scope limits the population to white-collar and knowledge work, and clinical and support staff in healthcare may sit at or beyond that edge. The abstract does not say how much of the sample does knowledge work. The ICT hassle result also ran against the hypothesis, as it was linked to lower intention to quit. This does not count against inclusion, but the reviewer should check the population."
   },
   "decision": {
-    "status": "",
-    "decided_by": "",
-    "decided_on": "",
-    "note": ""
+    "status": "Rejected",
+    "decided_by": "mrryf",
+    "decided_on": "2026-12-12",
+    "note": "Not approved in the checklist of pull request #29."
   }
 }

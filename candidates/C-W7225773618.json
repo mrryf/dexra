@@ -422,9 +422,9 @@
     "reason": "The study builds and validates a scale for how knowledge workers monitor and regulate their own thinking when working with AI. It then tests how that scale relates to human-AI collaborative performance, using interviews with 24 knowledge workers and a survey of 289 professionals. Work context (knowledge workers), facet (F2, human-AI collaboration) and impact (performance) all fit the scope. The open point is digital_lever, which screening left unclear. The main cause is an individual user trait, which is close to the excluded individual-coping levers. AI system transparency and task complexity are tested as moderators, and the authors draw conclusions for AI interface design, so a digitally shaped cause is partly involved. The reviewer should decide whether this counts as a digital lever. The abstract also does not make clear that the sample works in an employment setting. It says only 'professionals' and 'knowledge workers'."
   },
   "decision": {
-    "status": "",
-    "decided_by": "",
-    "decided_on": "",
-    "note": ""
+    "status": "Rejected",
+    "decided_by": "mrryf",
+    "decided_on": "2026-12-12",
+    "note": "Not approved in the checklist of pull request #29."
   }
 }

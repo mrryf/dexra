@@ -802,9 +802,9 @@
     "reason": "The paper synthesises economics literature and adds a cross-country comparison of R&D spending and Gini index. It asks whether AI adoption widens economic inequality, looking at wages, income and wealth concentration, labour's share of income, market concentration and differences between countries. It does not study employees in their work: the unit of analysis is the economy, firms and nations, not the digital work environment. Screening left work_context, impact and digital_lever as unclear. On a closer reading, none of the three is met. The worker-productivity findings are only a side point inside a distributional argument. The psychological, performance or usage effects on employees that the scope requires are not examined, and the cause under study (ownership, capital, national capacity) is not a digitally shapeable feature of work."
   },
   "decision": {
-    "status": "",
-    "decided_by": "",
-    "decided_on": "",
-    "note": ""
+    "status": "Rejected",
+    "decided_by": "mrryf",
+    "decided_on": "2026-12-12",
+    "note": "Not approved in the checklist of pull request #29."
   }
 }

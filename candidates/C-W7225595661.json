@@ -516,9 +516,9 @@
     "reason": "The study builds and tests a web-based HRIS module that scores and ranks employee performance with the SAW multi-criteria method at one Indonesian company. It checks whether the software works (functional tests and a usability questionnaire with 10 respondents). It does not examine any psychological, performance-related or usage-related effect of digital work on employees, so the impact criterion, which screening left unclear, is not met. The digital lever criterion, also unclear in screening, is not met either, because the system is the product being built and not a cause of employee outcomes. The tool uses attendance and appraisal data to rank staff, which puts it close to the excluded area of digital monitoring and people analytics. The work-context and facet criteria are only loosely satisfied."
   },
   "decision": {
-    "status": "",
-    "decided_by": "",
-    "decided_on": "",
-    "note": ""
+    "status": "Rejected",
+    "decided_by": "mrryf",
+    "decided_on": "2026-12-12",
+    "note": "Not approved in the checklist of pull request #29."
   }
 }

@@ -525,9 +525,9 @@
     "reason": "The study looks at what drives sustained use of accounting information systems among about 2,100 employees of village credit institutions in Bali. It tests perceived usefulness, ease of use, enjoyment and organisational innovativeness, and it finds all four positively related to continued use. Screening met all four criteria, and I agree. The work context is employees using a work software system, the facet is technology acceptance and usability (F5/F3), the impact is usage (continuance), and the main causes are software usability and usefulness, which are digitally designable. Two points stay open for the reviewer. The abstract does not say whether the staff are white-collar or knowledge workers, which the scope requires, although accounting work suggests they are. The study also has no psychological outcome and treats organisational innovativeness as a moderator, so it sits at the usage-focused edge of the scope."
   },
   "decision": {
-    "status": "",
-    "decided_by": "",
-    "decided_on": "",
-    "note": ""
+    "status": "Rejected",
+    "decided_by": "mrryf",
+    "decided_on": "2026-12-12",
+    "note": "Not approved in the checklist of pull request #29."
   }
 }

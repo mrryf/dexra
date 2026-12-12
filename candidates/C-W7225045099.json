@@ -607,9 +607,9 @@
     "reason": "This is a conceptual paper on how AI systems used in hiring, promotion and performance management produce discriminatory outcomes. It proposes theoretical models and governance recommendations. The impact criterion, which screening left unclear, tips the recommendation. The abstract examines inequity and a legitimacy crisis for automated decisions. It names no psychological, performance-related or usage-related effect on employees. Hiring also concerns applicants more than employees at work, and the 'performance management panopticon' concept touches on monitoring, which the scope currently excludes. Algorithmic management is only a loose fit with facet F2. A reviewer who reads the algorithmic-HR topic as in scope could reconsider, but the abstract does not support that."
   },
   "decision": {
-    "status": "",
-    "decided_by": "",
-    "decided_on": "",
-    "note": ""
+    "status": "Rejected",
+    "decided_by": "mrryf",
+    "decided_on": "2026-12-12",
+    "note": "Not approved in the checklist of pull request #29."
   }
 }

@@ -1,6 +1,6 @@
 {
-  "scope_version": "0.2",
-  "scope_date": "2026-12-10",
+  "scope_version": "0.3",
+  "scope_date": "2026-12-12",
   "core": {
     "statement": "The digital workplace and its psychological effects on employees.",
     "not_core": "Technostress in private life (social media, being reachable outside work) is not part of the core, even though the literature on it is large."
@@ -29,19 +29,21 @@
       {
         "id": "digital_lever",
         "name": "Digital gestaltbare Ursache",
-        "description": "The cause under study is a characteristic of digital work that can be shaped by digital means: tools, devices, software, information flow, enablement or knowledge management. The study does not have to examine a remedy or a lever; it is enough that it examines the cause. The criterion is not met when the cause lies outside digital design, for example in leadership or HR programmes (see exclusions). The criterion is independent of organisational units.",
+        "description": "The cause under study is a property of the digital workplace as it is provided to employees: the reliability, usability and complexity of tools, devices, software and infrastructure; the amount and complexity of information; the number and variety of tools; or the enablement to use the tools and to manage knowledge. Judge the cause only. Moderators, mediators and remedies that the study also examines, for example resilience, coping or supervisor support, do not change the verdict, and the study does not have to examine a remedy or a lever. The criterion is not met when the cause itself lies outside the provided digital workplace, for example in leadership, culture, work design, HR policies, HR systems or the work arrangement (see exclusions). The criterion is independent of organisational units.",
         "searchable": false
       }
     ]
   },
   "exclusions": [
     "Digital offerings as treatment, for example digital mental health interventions at the workplace. Technology is the means of therapy there, not the work environment.",
-    "Studies whose lever lies outside digital design: leadership, organisational development, HR programmes, individual coping strategies such as mindfulness or spirituality.",
+    "Studies whose cause or lever lies outside the provided digital workplace: leadership, organisational development, culture, work design, HR programmes, HR policies and HR systems, individual coping strategies such as mindfulness or spirituality.",
     "Technostress without a work context.",
     "Physical effects such as eye strain, screen time or visual fatigue; the core is psychological.",
-    "Digital monitoring and people analytics, and remote and hybrid work as a form of work. Both are excluded for now."
+    "Digital monitoring and people analytics, and remote and hybrid work as a form of work. Both are excluded for now.",
+    "Studies whose subject is bound to one industry or profession, for example healthcare, accounting or journalism: because the work of the group under study is not general office or knowledge work, or because an industry-specific tool or task is examined. A study whose subject is general and whose sample merely comes from one industry, for example technostress among bank employees, is not excluded.",
+    "Fear of job loss through AI or automation. The digital workplace cannot act on it."
   ],
-  "mixed_cases": "A study whose cause is digital but whose examined remedy is organisational is included for now.",
+  "mixed_cases": "A study whose cause is a property of the provided digital workplace does not fail screening because a remedy would be organisational or personal. Where a remedy would lie is weighed in the recommendation (see recommendation_rules).",
   "facets": [
     {
       "id": "F1",
@@ -106,7 +108,7 @@
   "exclusion_signals": [
     {
       "id": "wrong_population",
-      "description": "Wrong population: students, online learning, teachers and university staff, patients."
+      "description": "Wrong population: students, online learning, teachers and university staff, patients, and named groups whose work is not general office or knowledge work, for example healthcare staff."
     },
     {
       "id": "digital_as_treatment",
@@ -122,12 +124,21 @@
     }
   ],
   "further_settings": {
-    "population": "White-collar and knowledge work only.",
+    "population": "White-collar and knowledge work only. The aim is findings that hold for office and knowledge work in general. A sample that merely comes from one industry, with a general subject, is inside the population. A sample described only as employees, without the kind of work, is not outside the population.",
     "publication_types": ["empirical studies", "reviews", "theory contributions", "preprints"],
     "published_from_year": 2023,
     "published_from_year_note": "Applies to newly found publications. Seed papers are exempt.",
     "languages": ["de", "en"],
     "candidates_per_week_target": 10
+  },
+  "recommendation_rules": {
+    "note": "For the recommendation only. Screening does not use these rules.",
+    "remedy_test": "Ask where a remedy for the problem under study would lie. If it would lie with the provided digital workplace (more reliable, more usable or simpler tools and infrastructure, less or clearer information, fewer tools, enablement to use the tools and to manage knowledge), the candidate lies inside the scope. If it would lie in how people, teams or the organisation behave or are managed (meeting practices, norms on availability and connectivity, self-organisation, personal development, leadership, culture, work design, HR measures), the candidate lies outside the scope, also when the problem arises while a provided tool is used: recommend rejection.",
+    "cautions": [
+      "Cultural cohort: a sample from outside Europe and North America. Name it in the reason. It is not a ground for rejection.",
+      "Single industry: a sample from one industry with a general subject. Name the industry in the reason. It is not a ground for rejection.",
+      "Narrow evidence: a study of one site with a very small sample. Recommend rejection when both apply; otherwise name it in the reason."
+    ]
   },
   "search_approach": {
     "three_part_keyword_search": "Work context AND facet AND impact. Within a block one term is enough; all three blocks must occur together in title or abstract. An impact term is never searched alone.",

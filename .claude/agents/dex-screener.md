@@ -26,10 +26,12 @@ Give each of the four inclusion criteria in `inclusion_criteria.criteria` one ve
 
 How to read the criteria, all from the scope file:
 
-- `work_context`: employees in their work, and within `further_settings.population`. Students, patients and people in their private life are not this population.
+- `work_context`: employees in their work, and within `further_settings.population`. Students, patients and people in their private life are not this population. Neither is a named group whose work is not general office or knowledge work. A sample described only as employees, or a sample that merely comes from one industry, is not `not_met` for that reason.
 - `facet`: a characteristic of digital work is an object of the study. Any of the facets in `facets` counts.
 - `impact`: the study examines an effect of one of the kinds in `impact_types`.
-- `digital_lever`: the cause under study can be shaped by digital means, as the criterion describes. A study whose lever is one of those listed in `exclusions` (for example leadership, HR programmes or individual coping) is `not_met`. A study with a digital cause and an organisational remedy counts as `met` (`mixed_cases`).
+- `digital_lever`: the cause under study is a property of the provided digital workplace, as the criterion describes. Judge the cause only: moderators, mediators and remedies that the study also examines do not change the verdict. A study whose cause or lever is one of those listed in `exclusions` (for example leadership, HR programmes, individual coping or a subject bound to one industry or profession) is `not_met`. A study whose cause is a property of the provided digital workplace is not `not_met` because a remedy would be organisational or personal (`mixed_cases`).
+
+Do not use `recommendation_rules`. Where a remedy would lie is weighed in the recommendation, not in screening.
 
 Then name every entry of `exclusion_signals` that applies to the hit, by its `id`. If none applies, give an empty list.
 

@@ -1,0 +1,575 @@
+{
+  "id": "C-W7240214568",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7240214568",
+  "title": "After-Hours Digital Connectivity, Emotional Exhaustion, Service Quality, and Turnover Intention among Hotel and Resort Employees",
+  "authors": [
+    "Badaruddin Badaruddin"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-10-31",
+  "type": "article",
+  "language": "en",
+  "doi": "10.7454/seam.v20i2.2112",
+  "url": "https://doi.org/10.7454/seam.v20i2.2112",
+  "found_on": "The South East Asian Journal of Management",
+  "abstract_inverted_index": {
+    "Research": [
+      0,
+      90,
+      187
+    ],
+    "Aims:": [
+      1
+    ],
+    "This": [
+      2
+    ],
+    "research": [
+      3
+    ],
+    "evaluates": [
+      4
+    ],
+    "whether": [
+      5,
+      23
+    ],
+    "after-hours": [
+      6,
+      125
+    ],
+    "digital": [
+      7,
+      67,
+      93,
+      126,
+      130,
+      185
+    ],
+    "connectivity": [
+      8,
+      94,
+      127
+    ],
+    "is": [
+      9
+    ],
+    "associated": [
+      10
+    ],
+    "with": [
+      11
+    ],
+    "emotional": [
+      12,
+      97
+    ],
+    "exhaustion": [
+      13,
+      24
+    ],
+    "among": [
+      14
+    ],
+    "frontline": [
+      15,
+      62
+    ],
+    "hotel": [
+      16
+    ],
+    "and": [
+      17,
+      22,
+      31,
+      87,
+      105,
+      133,
+      141,
+      153,
+      167,
+      179,
+      189,
+      197,
+      201
+    ],
+    "resort": [
+      18
+    ],
+    "employees": [
+      19,
+      63
+    ],
+    "in": [
+      20,
+      100,
+      161
+    ],
+    "Indonesia": [
+      21
+    ],
+    "transmits": [
+      25
+    ],
+    "its": [
+      26
+    ],
+    "effects": [
+      27
+    ],
+    "to": [
+      28,
+      52,
+      146,
+      182
+    ],
+    "service": [
+      29,
+      103
+    ],
+    "quality": [
+      30,
+      104
+    ],
+    "turnover": [
+      32,
+      107
+    ],
+    "intention.": [
+      33
+    ],
+    "It": [
+      34
+    ],
+    "also": [
+      35
+    ],
+    "tests": [
+      36
+    ],
+    "psychological": [
+      37
+    ],
+    "detachment": [
+      38,
+      115
+    ],
+    "as": [
+      39,
+      128
+    ],
+    "a": [
+      40,
+      129
+    ],
+    "boundary": [
+      41,
+      139
+    ],
+    "condition.": [
+      42
+    ],
+    "Design/Methodology/Approach:": [
+      43
+    ],
+    "A": [
+      44
+    ],
+    "cross-sectional": [
+      45
+    ],
+    "survey": [
+      46
+    ],
+    "was": [
+      47,
+      74
+    ],
+    "conducted": [
+      48
+    ],
+    "from": [
+      49,
+      61
+    ],
+    "December": [
+      50
+    ],
+    "2025": [
+      51
+    ],
+    "February": [
+      53
+    ],
+    "2026.": [
+      54
+    ],
+    "Purposive": [
+      55
+    ],
+    "sampling": [
+      56
+    ],
+    "produced": [
+      57
+    ],
+    "294": [
+      58
+    ],
+    "usable": [
+      59
+    ],
+    "responses": [
+      60
+    ],
+    "who": [
+      64
+    ],
+    "routinely": [
+      65
+    ],
+    "used": [
+      66
+    ],
+    "communication": [
+      68
+    ],
+    "for": [
+      69,
+      173
+    ],
+    "work": [
+      70
+    ],
+    "coordination.": [
+      71
+    ],
+    "The": [
+      72,
+      122,
+      191
+    ],
+    "model": [
+      73
+    ],
+    "estimated": [
+      75
+    ],
+    "using": [
+      76
+    ],
+    "partial": [
+      77
+    ],
+    "least": [
+      78
+    ],
+    "squares": [
+      79
+    ],
+    "structural": [
+      80
+    ],
+    "equation": [
+      81
+    ],
+    "modelling": [
+      82
+    ],
+    "(PLS-SEM),": [
+      83
+    ],
+    "including": [
+      84
+    ],
+    "direct,": [
+      85
+    ],
+    "indirect,": [
+      86
+    ],
+    "interaction": [
+      88
+    ],
+    "effects.": [
+      89
+    ],
+    "Findings:": [
+      91
+    ],
+    "After-hours": [
+      92
+    ],
+    "significantly": [
+      95,
+      110
+    ],
+    "increased": [
+      96,
+      106
+    ],
+    "exhaustion.": [
+      98
+    ],
+    "Exhaustion,": [
+      99
+    ],
+    "turn,": [
+      101
+    ],
+    "reduced": [
+      102
+    ],
+    "intention,": [
+      108
+    ],
+    "while": [
+      109
+    ],
+    "mediating": [
+      111
+    ],
+    "both": [
+      112
+    ],
+    "relationships.": [
+      113
+    ],
+    "Psychological": [
+      114
+    ],
+    "weakened": [
+      116
+    ],
+    "the": [
+      117,
+      142,
+      154,
+      162
+    ],
+    "connectivity-exhaustion": [
+      118
+    ],
+    "association.": [
+      119
+    ],
+    "Theoretical": [
+      120
+    ],
+    "Contribution/Originality:": [
+      121
+    ],
+    "study": [
+      123
+    ],
+    "positions": [
+      124
+    ],
+    "job": [
+      131
+    ],
+    "demand": [
+      132
+    ],
+    "integrates": [
+      134
+    ],
+    "conservation": [
+      135
+    ],
+    "of": [
+      136,
+      157
+    ],
+    "resources": [
+      137
+    ],
+    "theory,": [
+      138,
+      140
+    ],
+    "Job": [
+      143
+    ],
+    "Demands-Resources": [
+      144
+    ],
+    "perspective": [
+      145
+    ],
+    "explain": [
+      147
+    ],
+    "resource": [
+      148
+    ],
+    "depletion,": [
+      149
+    ],
+    "downstream": [
+      150
+    ],
+    "employee": [
+      151
+    ],
+    "outcomes,": [
+      152
+    ],
+    "protective": [
+      155
+    ],
+    "role": [
+      156
+    ],
+    "detachment.": [
+      158
+    ],
+    "Managerial": [
+      159
+    ],
+    "Implication": [
+      160
+    ],
+    "Southeast": [
+      163,
+      205
+    ],
+    "Asian": [
+      164,
+      206
+    ],
+    "Context:": [
+      165
+    ],
+    "Hotels": [
+      166
+    ],
+    "resorts": [
+      168
+    ],
+    "should": [
+      169
+    ],
+    "define": [
+      170
+    ],
+    "urgency": [
+      171
+    ],
+    "rules": [
+      172
+    ],
+    "off-hours": [
+      174
+    ],
+    "messages,": [
+      175
+    ],
+    "protect": [
+      176
+    ],
+    "recovery": [
+      177
+    ],
+    "time,": [
+      178
+    ],
+    "train": [
+      180
+    ],
+    "supervisors": [
+      181
+    ],
+    "avoid": [
+      183
+    ],
+    "unnecessary": [
+      184
+    ],
+    "interruptions.": [
+      186
+    ],
+    "Limitations": [
+      188
+    ],
+    "Implications:": [
+      190
+    ],
+    "cross-sectional,": [
+      192
+    ],
+    "single-country": [
+      193
+    ],
+    "design": [
+      194
+    ],
+    "limits": [
+      195
+    ],
+    "causal": [
+      196
+    ],
+    "contextual": [
+      198
+    ],
+    "generalisation.": [
+      199
+    ],
+    "Longitudinal": [
+      200
+    ],
+    "multisource": [
+      202
+    ],
+    "studies": [
+      203
+    ],
+    "across": [
+      204
+    ],
+    "hospitality": [
+      207
+    ],
+    "settings": [
+      208
+    ],
+    "are": [
+      209
+    ],
+    "recommended.": [
+      210
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-12T1350Z",
+    "discovered_on": "2026-12-12",
+    "source": "openalex",
+    "facet": "F4",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22information+overload%22+OR+%22techno-overload%22+OR+%22techno-invasion%22+OR+%22virtual+meetings%22+OR+videoconferencing+OR+%22digital+interruptions%22+OR+%22constant+connectivity%22+OR+%22digital+fatigue%22+OR+%22collaboration+tools%22+OR+Informations%C3%BCberflutung+OR+%22virtuelle+Meetings%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-10-17%2Cto_publication_date%3A2026-12-12%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "met",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "met"
+    },
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Consider inclusion",
+    "reason": "The study surveys 294 frontline hotel and resort employees in Indonesia. It tests whether work-related digital communication outside working hours is linked to emotional exhaustion, and whether exhaustion in turn lowers service quality and raises turnover intention. Psychological detachment is tested as a moderator. Screening met all four criteria, and I agree on a close reading. Being reachable in the work context is part of facet F4, and the effects are psychological and organisational. Messaging and communication tools can be shaped by digital means, and the authors frame after-hours connectivity as a digital job demand. The open point is the population. The scope limits itself to white-collar and knowledge work, and frontline hospitality staff are not clearly that, although they use digital tools for work coordination. The reviewer should decide whether this population fits. The managerial advice (urgency rules, supervisor training) is organisational, but the cause under study is digital, so the mixed-case rule applies."
+  },
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

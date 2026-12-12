@@ -1,0 +1,686 @@
+{
+  "id": "C-W7225378994",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7225378994",
+  "title": "Human Resource Accounting Information and Investment Evaluation: Evidence from Individual Retail Investors in Karnataka",
+  "authors": [
+    "Ardra Gopan",
+    "S Anitha"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-11-07",
+  "type": "article",
+  "language": "en",
+  "doi": "10.62823/ijarcmss/9.4(i).9621",
+  "url": "https://doi.org/10.62823/ijarcmss/9.4(i).9621",
+  "found_on": "International Journal of Advanced Research in Commerce Management & Social Science",
+  "abstract_inverted_index": {
+    "Human": [
+      0
+    ],
+    "Resource": [
+      1
+    ],
+    "Accounting": [
+      2
+    ],
+    "Information": [
+      3,
+      229
+    ],
+    "(HRAI)": [
+      4
+    ],
+    "gives": [
+      5
+    ],
+    "details": [
+      6
+    ],
+    "about": [
+      7
+    ],
+    "an": [
+      8
+    ],
+    "organisation’s": [
+      9
+    ],
+    "human": [
+      10,
+      198,
+      284
+    ],
+    "resources": [
+      11,
+      199
+    ],
+    "and": [
+      12,
+      39,
+      50,
+      60,
+      79,
+      96,
+      121,
+      131,
+      200,
+      206,
+      218,
+      238,
+      267,
+      280
+    ],
+    "can": [
+      13,
+      46
+    ],
+    "provide": [
+      14
+    ],
+    "investors": [
+      15,
+      69,
+      87,
+      138
+    ],
+    "with": [
+      16,
+      42,
+      63,
+      149,
+      178,
+      221
+    ],
+    "additional": [
+      17
+    ],
+    "information": [
+      18,
+      45,
+      286
+    ],
+    "for": [
+      19,
+      175,
+      192,
+      276
+    ],
+    "evaluating": [
+      20,
+      207,
+      219
+    ],
+    "investment": [
+      21,
+      176,
+      196,
+      208
+    ],
+    "opportunities.": [
+      22,
+      209
+    ],
+    "However,": [
+      23
+    ],
+    "its": [
+      24,
+      37,
+      271
+    ],
+    "effective": [
+      25,
+      281
+    ],
+    "use": [
+      26
+    ],
+    "is": [
+      27
+    ],
+    "influenced": [
+      28
+    ],
+    "by": [
+      29,
+      252
+    ],
+    "investors’": [
+      30,
+      262
+    ],
+    "level": [
+      31,
+      142,
+      169
+    ],
+    "of": [
+      32,
+      36,
+      143,
+      153,
+      170,
+      173,
+      241,
+      265,
+      270,
+      283
+    ],
+    "knowledge,": [
+      33,
+      57
+    ],
+    "their": [
+      34,
+      201,
+      268
+    ],
+    "perception": [
+      35
+    ],
+    "relevance": [
+      38
+    ],
+    "the": [
+      40,
+      44,
+      56,
+      150,
+      154,
+      160,
+      239,
+      248,
+      253,
+      256,
+      274
+    ],
+    "ease": [
+      41
+    ],
+    "which": [
+      43
+    ],
+    "be": [
+      47
+    ],
+    "accessed,": [
+      48
+    ],
+    "understood": [
+      49
+    ],
+    "evaluated.": [
+      51
+    ],
+    "The": [
+      52,
+      99,
+      124,
+      134,
+      210
+    ],
+    "present": [
+      53
+    ],
+    "study": [
+      54
+    ],
+    "examines": [
+      55
+    ],
+    "perceived": [
+      58,
+      171,
+      189
+    ],
+    "usefulness": [
+      59,
+      172
+    ],
+    "hindrances": [
+      61,
+      215,
+      250
+    ],
+    "associated": [
+      62
+    ],
+    "HRAI": [
+      64,
+      100,
+      174,
+      186,
+      266
+    ],
+    "among": [
+      65,
+      247
+    ],
+    "NSE-registered": [
+      66
+    ],
+    "individual": [
+      67,
+      85,
+      155
+    ],
+    "retail": [
+      68,
+      86
+    ],
+    "in": [
+      70,
+      197,
+      216,
+      287
+    ],
+    "Karnataka.": [
+      71
+    ],
+    "A": [
+      72
+    ],
+    "quantitative": [
+      73
+    ],
+    "descriptive": [
+      74,
+      129
+    ],
+    "research": [
+      75
+    ],
+    "design": [
+      76
+    ],
+    "was": [
+      77,
+      187
+    ],
+    "adopted,": [
+      78
+    ],
+    "data": [
+      80
+    ],
+    "were": [
+      81,
+      102,
+      126,
+      246
+    ],
+    "collected": [
+      82
+    ],
+    "from": [
+      83,
+      182,
+      225
+    ],
+    "287": [
+      84
+    ],
+    "using": [
+      88,
+      128
+    ],
+    "a": [
+      89,
+      140,
+      167,
+      242,
+      259
+    ],
+    "structured": [
+      90
+    ],
+    "questionnaire": [
+      91
+    ],
+    "administered": [
+      92
+    ],
+    "through": [
+      93,
+      107
+    ],
+    "both": [
+      94
+    ],
+    "online": [
+      95
+    ],
+    "offline": [
+      97
+    ],
+    "modes.": [
+      98
+    ],
+    "items": [
+      101,
+      157
+    ],
+    "classified": [
+      103
+    ],
+    "into": [
+      104
+    ],
+    "five": [
+      105,
+      147
+    ],
+    "dimensions": [
+      106
+    ],
+    "Exploratory": [
+      108
+    ],
+    "Factor": [
+      109
+    ],
+    "Analysis": [
+      110
+    ],
+    "(EFA),": [
+      111
+    ],
+    "namely": [
+      112
+    ],
+    "HR": [
+      113,
+      115,
+      117
+    ],
+    "Valuation,": [
+      114
+    ],
+    "Composition,": [
+      116
+    ],
+    "Performance,": [
+      118
+    ],
+    "Employee": [
+      119,
+      122
+    ],
+    "Benefits": [
+      120
+    ],
+    "Governance.": [
+      123
+    ],
+    "responses": [
+      125
+    ],
+    "analysed": [
+      127
+    ],
+    "statistics": [
+      130
+    ],
+    "one-sample": [
+      132
+    ],
+    "t-tests.": [
+      133
+    ],
+    "results": [
+      135
+    ],
+    "indicate": [
+      136,
+      258
+    ],
+    "that": [
+      137
+    ],
+    "have": [
+      139
+    ],
+    "low": [
+      141
+    ],
+    "knowledge": [
+      144,
+      156,
+      264
+    ],
+    "across": [
+      145
+    ],
+    "all": [
+      146
+    ],
+    "dimensions,": [
+      148
+    ],
+    "mean": [
+      151,
+      179,
+      222
+    ],
+    "scores": [
+      152,
+      180,
+      223
+    ],
+    "falling": [
+      158
+    ],
+    "below": [
+      159
+    ],
+    "scale": [
+      161
+    ],
+    "average.": [
+      162
+    ],
+    "In": [
+      163
+    ],
+    "contrast,": [
+      164
+    ],
+    "respondents": [
+      165
+    ],
+    "expressed": [
+      166
+    ],
+    "high": [
+      168
+    ],
+    "evaluation,": [
+      177
+    ],
+    "ranging": [
+      181,
+      224
+    ],
+    "4.33": [
+      183
+    ],
+    "to": [
+      184,
+      203,
+      227
+    ],
+    "4.41.": [
+      185
+    ],
+    "particularly": [
+      188
+    ],
+    "as": [
+      190
+    ],
+    "useful": [
+      191
+    ],
+    "comparing": [
+      193
+    ],
+    "companies,": [
+      194
+    ],
+    "assessing": [
+      195
+    ],
+    "contribution": [
+      202
+    ],
+    "company": [
+      204
+    ],
+    "performance,": [
+      205
+    ],
+    "findings": [
+      211,
+      257
+    ],
+    "also": [
+      212
+    ],
+    "reveal": [
+      213
+    ],
+    "substantial": [
+      214
+    ],
+    "accessing": [
+      217
+    ],
+    "HRAI,": [
+      220
+    ],
+    "4.35": [
+      226
+    ],
+    "4.51.": [
+      228
+    ],
+    "overload,": [
+      230
+    ],
+    "inconsistent": [
+      231
+    ],
+    "measurement": [
+      232
+    ],
+    "criteria,": [
+      233
+    ],
+    "selective": [
+      234
+    ],
+    "disclosure,": [
+      235
+    ],
+    "technical": [
+      236
+    ],
+    "complexity": [
+      237
+    ],
+    "absence": [
+      240
+    ],
+    "uniform": [
+      243
+    ],
+    "reporting": [
+      244
+    ],
+    "framework": [
+      245
+    ],
+    "key": [
+      249
+    ],
+    "identified": [
+      251
+    ],
+    "respondents.": [
+      254
+    ],
+    "Overall,": [
+      255
+    ],
+    "gap": [
+      260
+    ],
+    "between": [
+      261
+    ],
+    "limited": [
+      263
+    ],
+    "recognition": [
+      269
+    ],
+    "usefulness,": [
+      272
+    ],
+    "highlighting": [
+      273
+    ],
+    "need": [
+      275
+    ],
+    "greater": [
+      277
+    ],
+    "consistency,": [
+      278
+    ],
+    "clarity": [
+      279
+    ],
+    "presentation": [
+      282
+    ],
+    "resource": [
+      285
+    ],
+    "corporate": [
+      288
+    ],
+    "reporting.": [
+      289
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-12T1350Z",
+    "discovered_on": "2026-12-12",
+    "source": "openalex",
+    "facet": "F4",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22information+overload%22+OR+%22techno-overload%22+OR+%22techno-invasion%22+OR+%22virtual+meetings%22+OR+videoconferencing+OR+%22digital+interruptions%22+OR+%22constant+connectivity%22+OR+%22digital+fatigue%22+OR+%22collaboration+tools%22+OR+Informations%C3%BCberflutung+OR+%22virtuelle+Meetings%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-10-17%2Cto_publication_date%3A2026-12-12%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "not_met",
+      "facet": "not_met",
+      "impact": "not_met",
+      "digital_lever": "not_met"
+    },
+    "exclusion_signals": [],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

@@ -1,0 +1,670 @@
+{
+  "id": "C-W7225039070",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7225039070",
+  "title": "From Digital Strain to Flourishing: How Work-Family Conflict Mediates the Impact of Technostress on Employee Well-Being",
+  "authors": [
+    "Hanani Hussin",
+    "Azlin Azman",
+    "Hasyimah Razali"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-11-01",
+  "type": "article",
+  "language": "en",
+  "doi": "10.47772/ijriss.2026.101000270",
+  "url": "https://doi.org/10.47772/ijriss.2026.101000270",
+  "found_on": "International Journal of Research and Innovation in Social Science",
+  "abstract_inverted_index": {
+    "The": [
+      0,
+      110,
+      161
+    ],
+    "rapid": [
+      1
+    ],
+    "digitization": [
+      2
+    ],
+    "of": [
+      3,
+      10,
+      25,
+      101,
+      194,
+      238
+    ],
+    "modern": [
+      4
+    ],
+    "workplaces": [
+      5
+    ],
+    "has": [
+      6
+    ],
+    "introduced": [
+      7
+    ],
+    "unprecedented": [
+      8
+    ],
+    "levels": [
+      9
+    ],
+    "technostress,": [
+      11
+    ],
+    "leading": [
+      12
+    ],
+    "to": [
+      13,
+      50,
+      92,
+      210
+    ],
+    "a": [
+      14,
+      70,
+      74,
+      143
+    ],
+    "critical": [
+      15,
+      144
+    ],
+    "deterioration": [
+      16
+    ],
+    "in": [
+      17
+    ],
+    "employee": [
+      18,
+      67,
+      244
+    ],
+    "psychological": [
+      19,
+      108,
+      153
+    ],
+    "health.": [
+      20,
+      109
+    ],
+    "While": [
+      21
+    ],
+    "the": [
+      22,
+      31,
+      62,
+      82,
+      99,
+      128,
+      168,
+      188,
+      192,
+      198,
+      236
+    ],
+    "direct": [
+      23
+    ],
+    "impacts": [
+      24
+    ],
+    "digital": [
+      26,
+      102,
+      149,
+      239
+    ],
+    "strain": [
+      27,
+      150
+    ],
+    "are": [
+      28
+    ],
+    "widely": [
+      29
+    ],
+    "recognized,": [
+      30
+    ],
+    "precise": [
+      32
+    ],
+    "domain-spanning": [
+      33
+    ],
+    "mechanisms": [
+      34
+    ],
+    "through": [
+      35,
+      191
+    ],
+    "which": [
+      36
+    ],
+    "technology": [
+      37
+    ],
+    "destabilizes": [
+      38
+    ],
+    "overall": [
+      39,
+      177
+    ],
+    "well-being": [
+      40
+    ],
+    "remain": [
+      41
+    ],
+    "underexplored.": [
+      42
+    ],
+    "To": [
+      43
+    ],
+    "address": [
+      44
+    ],
+    "this": [
+      45,
+      47,
+      180
+    ],
+    "gap,": [
+      46
+    ],
+    "study": [
+      48,
+      199
+    ],
+    "aims": [
+      49
+    ],
+    "propose": [
+      51
+    ],
+    "an": [
+      52
+    ],
+    "integrative": [
+      53,
+      86
+    ],
+    "conceptual": [
+      54
+    ],
+    "framework": [
+      55,
+      181
+    ],
+    "examining": [
+      56
+    ],
+    "how": [
+      57
+    ],
+    "work-family": [
+      58
+    ],
+    "conflict": [
+      59
+    ],
+    "(WFC)": [
+      60
+    ],
+    "mediates": [
+      61
+    ],
+    "relationship": [
+      63
+    ],
+    "between": [
+      64,
+      130
+    ],
+    "technostress": [
+      65,
+      114,
+      165
+    ],
+    "and": [
+      66,
+      107,
+      118,
+      132,
+      157,
+      203,
+      224,
+      241
+    ],
+    "well-being.": [
+      68,
+      178
+    ],
+    "Employing": [
+      69
+    ],
+    "narrative": [
+      71
+    ],
+    "review": [
+      72
+    ],
+    "methodology,": [
+      73
+    ],
+    "systematic": [
+      75
+    ],
+    "data": [
+      76
+    ],
+    "collection": [
+      77
+    ],
+    "process": [
+      78
+    ],
+    "was": [
+      79,
+      89
+    ],
+    "executed": [
+      80
+    ],
+    "utilizing": [
+      81
+    ],
+    "Scopus": [
+      83
+    ],
+    "database.": [
+      84
+    ],
+    "An": [
+      85
+    ],
+    "thematic": [
+      87
+    ],
+    "analysis": [
+      88
+    ],
+    "then": [
+      90
+    ],
+    "applied": [
+      91
+    ],
+    "synthesize": [
+      93
+    ],
+    "recent": [
+      94
+    ],
+    "peer-reviewed": [
+      95
+    ],
+    "literature": [
+      96,
+      185
+    ],
+    "situated": [
+      97
+    ],
+    "at": [
+      98
+    ],
+    "intersection": [
+      100
+    ],
+    "occupational": [
+      103,
+      183
+    ],
+    "strain,": [
+      104,
+      240
+    ],
+    "boundary": [
+      105
+    ],
+    "management,": [
+      106
+    ],
+    "synthesis": [
+      111
+    ],
+    "reveals": [
+      112
+    ],
+    "that": [
+      113,
+      125,
+      164
+    ],
+    "creators": [
+      115
+    ],
+    "specifically": [
+      116
+    ],
+    "techno-overload": [
+      117
+    ],
+    "techno-invasion": [
+      119
+    ],
+    "act": [
+      120
+    ],
+    "as": [
+      121,
+      142
+    ],
+    "severe": [
+      122
+    ],
+    "job": [
+      123
+    ],
+    "demands": [
+      124
+    ],
+    "aggressively": [
+      126
+    ],
+    "erode": [
+      127
+    ],
+    "boundaries": [
+      129
+    ],
+    "professional": [
+      131
+    ],
+    "domestic": [
+      133
+    ],
+    "life,": [
+      134
+    ],
+    "thereby": [
+      135
+    ],
+    "significantly": [
+      136
+    ],
+    "elevating": [
+      137
+    ],
+    "WFC.": [
+      138
+    ],
+    "Consequently,": [
+      139
+    ],
+    "WFC": [
+      140
+    ],
+    "serves": [
+      141
+    ],
+    "mediating": [
+      145
+    ],
+    "bridge,": [
+      146
+    ],
+    "translating": [
+      147
+    ],
+    "workplace": [
+      148
+    ],
+    "into": [
+      151
+    ],
+    "broader": [
+      152
+    ],
+    "distress,": [
+      154
+    ],
+    "emotional": [
+      155
+    ],
+    "exhaustion,": [
+      156
+    ],
+    "diminished": [
+      158
+    ],
+    "life": [
+      159
+    ],
+    "satisfaction.": [
+      160
+    ],
+    "findings": [
+      162
+    ],
+    "emphasize": [
+      163
+    ],
+    "severely": [
+      166
+    ],
+    "depletes": [
+      167
+    ],
+    "cognitive": [
+      169
+    ],
+    "resources": [
+      170
+    ],
+    "necessary": [
+      171
+    ],
+    "for": [
+      172
+    ],
+    "non-work": [
+      173
+    ],
+    "roles,": [
+      174
+    ],
+    "indirectly": [
+      175
+    ],
+    "harming": [
+      176
+    ],
+    "Theoretically,": [
+      179
+    ],
+    "advances": [
+      182
+    ],
+    "health": [
+      184
+    ],
+    "by": [
+      186
+    ],
+    "mapping": [
+      187
+    ],
+    "technostress-to-well-being": [
+      189
+    ],
+    "trajectory": [
+      190
+    ],
+    "Conservation": [
+      193
+    ],
+    "Resources": [
+      195
+    ],
+    "theory.": [
+      196
+    ],
+    "Practically,": [
+      197
+    ],
+    "equips": [
+      200
+    ],
+    "organizational": [
+      201,
+      226
+    ],
+    "leaders": [
+      202
+    ],
+    "human": [
+      204
+    ],
+    "resource": [
+      205
+    ],
+    "practitioners": [
+      206
+    ],
+    "with": [
+      207
+    ],
+    "actionable": [
+      208
+    ],
+    "insights": [
+      209
+    ],
+    "move": [
+      211
+    ],
+    "beyond": [
+      212
+    ],
+    "superficial": [
+      213
+    ],
+    "wellness": [
+      214
+    ],
+    "programs.": [
+      215
+    ],
+    "By": [
+      216
+    ],
+    "implementing": [
+      217
+    ],
+    "robust": [
+      218
+    ],
+    "boundary-management": [
+      219
+    ],
+    "strategies,": [
+      220
+    ],
+    "formal": [
+      221
+    ],
+    "right-to-disconnect": [
+      222
+    ],
+    "policies,": [
+      223
+    ],
+    "perceived": [
+      225
+    ],
+    "support": [
+      227
+    ],
+    "systems,": [
+      228
+    ],
+    "enterprises": [
+      229
+    ],
+    "can": [
+      230
+    ],
+    "actively": [
+      231
+    ],
+    "mitigate": [
+      232
+    ],
+    "inter-role": [
+      233
+    ],
+    "conflict,": [
+      234
+    ],
+    "interrupt": [
+      235
+    ],
+    "cycle": [
+      237
+    ],
+    "foster": [
+      242
+    ],
+    "sustainable": [
+      243
+    ],
+    "flourishing.": [
+      245
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-12T1350Z",
+    "discovered_on": "2026-12-12",
+    "source": "openalex",
+    "facet": "F4",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22information+overload%22+OR+%22techno-overload%22+OR+%22techno-invasion%22+OR+%22virtual+meetings%22+OR+videoconferencing+OR+%22digital+interruptions%22+OR+%22constant+connectivity%22+OR+%22digital+fatigue%22+OR+%22collaboration+tools%22+OR+Informations%C3%BCberflutung+OR+%22virtuelle+Meetings%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-10-17%2Cto_publication_date%3A2026-12-12%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "unclear",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "met"
+    },
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Consider inclusion",
+    "reason": "This narrative review builds a conceptual framework. It argues that techno-overload and techno-invasion, which are technostress creators from facet F4, erode the boundary between work and home. That raises work-family conflict, which in turn lowers employee well-being and life satisfaction. Facet, impact and digital lever are met, because the cause is work-related information load and intrusion. Work context stays open, as screening noted: the abstract speaks of employees and digitized workplaces but never says the population is white-collar or knowledge workers. Work-family conflict also sits near the edge of the scope, since the strain spills into home life. The remedies it proposes (boundary management, right-to-disconnect policies, organisational support) are organisational. Under the mixed-case rule that is acceptable for now, because the cause is digital."
+  },
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

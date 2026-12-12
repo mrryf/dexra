@@ -1,0 +1,2396 @@
+{
+  "id": "C-W7224115207",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7224115207",
+  "title": "**Reclaiming the Offline Self: A Mixed-Methods Analysis of Digital Detox, Social Media Addiction, and the Restoration of Real-World Social Capital Among Indian IT Professionals** ---",
+  "authors": [
+    "Sudhakar Geruganti"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-10-28",
+  "type": "preprint",
+  "language": "en",
+  "doi": "10.5281/zenodo.23719160",
+  "url": "https://doi.org/10.5281/zenodo.23719160",
+  "found_on": "Zenodo (CERN European Organization for Nuclear Research)",
+  "abstract_inverted_index": {
+    "#": [
+      0,
+      88,
+      163
+    ],
+    "Alternative": [
+      1
+    ],
+    "Titles": [
+      2
+    ],
+    "1.": [
+      3,
+      90
+    ],
+    "**The": [
+      4,
+      70
+    ],
+    "48-Hour": [
+      5,
+      559
+    ],
+    "Disconnect:": [
+      6
+    ],
+    "Overcoming": [
+      7
+    ],
+    "FOMO,": [
+      8,
+      142
+    ],
+    "Algorithmic": [
+      9,
+      154
+    ],
+    "Traps,": [
+      10
+    ],
+    "and": [
+      11,
+      19,
+      32,
+      47,
+      67,
+      81,
+      99,
+      113,
+      132,
+      143,
+      156,
+      174,
+      182,
+      200,
+      240,
+      256,
+      280,
+      289,
+      325,
+      359,
+      363,
+      427,
+      436,
+      458,
+      515,
+      611,
+      658,
+      676,
+      769,
+      783,
+      825,
+      833,
+      871,
+      898,
+      908,
+      917,
+      947,
+      960,
+      973,
+      994,
+      1044
+    ],
+    "Smartphone": [
+      12,
+      77,
+      1065
+    ],
+    "Dependency": [
+      13,
+      112
+    ],
+    "in": [
+      14,
+      147,
+      331,
+      422,
+      512,
+      552,
+      564,
+      630,
+      767,
+      862
+    ],
+    "the": [
+      15,
+      22,
+      37,
+      41,
+      48,
+      82,
+      100,
+      107,
+      114,
+      144,
+      157,
+      171,
+      183,
+      208,
+      211,
+      281,
+      384,
+      415,
+      442,
+      490,
+      493,
+      513,
+      548,
+      565,
+      569,
+      577,
+      581,
+      584,
+      640,
+      679,
+      697,
+      699,
+      702,
+      725,
+      756,
+      780,
+      788,
+      799,
+      808,
+      815,
+      848,
+      877,
+      900,
+      920,
+      948,
+      989,
+      995,
+      1018,
+      1030,
+      1053
+    ],
+    "Modern": [
+      16
+    ],
+    "Workplace**2.": [
+      17
+    ],
+    "**Slow": [
+      18
+    ],
+    "Steady": [
+      20,
+      201,
+      784
+    ],
+    "Wins": [
+      21
+    ],
+    "Race:": [
+      23
+    ],
+    "A": [
+      24
+    ],
+    "Case": [
+      25
+    ],
+    "Study": [
+      26
+    ],
+    "on": [
+      27,
+      573,
+      696,
+      735,
+      988,
+      1017
+    ],
+    "Digital": [
+      28,
+      45,
+      62,
+      95,
+      433,
+      560,
+      1079
+    ],
+    "Minimalism,": [
+      29
+    ],
+    "Mental": [
+      30,
+      674,
+      1077
+    ],
+    "Clarity,": [
+      31
+    ],
+    "Rebuilding": [
+      33
+    ],
+    "Family": [
+      34,
+      130,
+      741
+    ],
+    "Connections**3.": [
+      35
+    ],
+    "**Beyond": [
+      36
+    ],
+    "Infinite": [
+      38
+    ],
+    "Scroll:": [
+      39
+    ],
+    "Exploring": [
+      40
+    ],
+    "Psychological": [
+      42,
+      115
+    ],
+    "Drivers": [
+      43
+    ],
+    "of": [
+      44,
+      51,
+      75,
+      84,
+      94,
+      102,
+      109,
+      117,
+      151,
+      177,
+      186,
+      213,
+      283,
+      292,
+      320,
+      334,
+      419,
+      432,
+      445,
+      485,
+      495,
+      536,
+      542,
+      580,
+      586,
+      642,
+      701,
+      728,
+      779,
+      801,
+      820,
+      850,
+      879,
+      902,
+      944,
+      950,
+      958,
+      991,
+      999,
+      1069
+    ],
+    "Addiction": [
+      46
+    ],
+    "Transformative": [
+      49
+    ],
+    "Power": [
+      50
+    ],
+    "Unplugging**4.": [
+      52
+    ],
+    "**From": [
+      53
+    ],
+    "Screen": [
+      54,
+      140
+    ],
+    "Time": [
+      55
+    ],
+    "to": [
+      56,
+      127,
+      159,
+      305,
+      312,
+      367,
+      392,
+      463,
+      479,
+      507,
+      540,
+      591,
+      623,
+      664,
+      690,
+      712,
+      733,
+      795,
+      813,
+      846,
+      913,
+      919,
+      932,
+      955,
+      968,
+      1009,
+      1035,
+      1056
+    ],
+    "Real": [
+      57
+    ],
+    "Time:": [
+      58
+    ],
+    "How": [
+      59
+    ],
+    "a": [
+      60,
+      118,
+      187,
+      192,
+      204,
+      225,
+      244,
+      268,
+      272,
+      313,
+      346,
+      377,
+      380,
+      409,
+      460,
+      469,
+      482,
+      504,
+      533,
+      593,
+      666,
+      683,
+      713,
+      802,
+      894,
+      927,
+      934,
+      985,
+      1004,
+      1010,
+      1015,
+      1024
+    ],
+    "Structured": [
+      61
+    ],
+    "Detox": [
+      63
+    ],
+    "Revitalizes": [
+      64
+    ],
+    "Interpersonal": [
+      65
+    ],
+    "Relationships": [
+      66
+    ],
+    "Attention": [
+      68,
+      1081
+    ],
+    "Span**5.": [
+      69
+    ],
+    "Anxious": [
+      71
+    ],
+    "Thumb:": [
+      72
+    ],
+    "An": [
+      73
+    ],
+    "Examination": [
+      74
+    ],
+    "Compulsive": [
+      76
+    ],
+    "Use,": [
+      78
+    ],
+    "Sleep": [
+      79
+    ],
+    "Disruption,": [
+      80
+    ],
+    "Reclamation": [
+      83
+    ],
+    "Physical": [
+      85
+    ],
+    "Presence**": [
+      86
+    ],
+    "---": [
+      87,
+      162
+    ],
+    "Sub-Titles": [
+      89
+    ],
+    "**A": [
+      91,
+      135
+    ],
+    "Thematic": [
+      92
+    ],
+    "Review": [
+      93
+    ],
+    "Wellbeing,": [
+      96
+    ],
+    "Behavioral": [
+      97,
+      152
+    ],
+    "Addiction,": [
+      98
+    ],
+    "Efficacy": [
+      101
+    ],
+    "Temporary": [
+      103
+    ],
+    "Tech": [
+      104
+    ],
+    "Abstinence**2.": [
+      105
+    ],
+    "**Analyzing": [
+      106
+    ],
+    "Mechanisms": [
+      108
+    ],
+    "Social": [
+      110,
+      1062,
+      1075
+    ],
+    "Media": [
+      111,
+      1063
+    ],
+    "Benefits": [
+      116
+    ],
+    "Weekend": [
+      119
+    ],
+    "Detox**3.": [
+      120
+    ],
+    "**Evidence": [
+      121
+    ],
+    "from": [
+      122,
+      547
+    ],
+    "an": [
+      123,
+      635,
+      956
+    ],
+    "IT": [
+      124,
+      227,
+      827,
+      882,
+      1072
+    ],
+    "Professional’s": [
+      125
+    ],
+    "Journey": [
+      126
+    ],
+    "Reclaim": [
+      128
+    ],
+    "Focus,": [
+      129
+    ],
+    "Time,": [
+      131
+    ],
+    "Real-World": [
+      133,
+      1074
+    ],
+    "Engagement**4.": [
+      134
+    ],
+    "Holistic": [
+      136
+    ],
+    "Framework": [
+      137
+    ],
+    "for": [
+      138,
+      275,
+      413,
+      737,
+      838,
+      888,
+      936
+    ],
+    "Managing": [
+      139
+    ],
+    "Fatigue,": [
+      141
+    ],
+    "\"Digital": [
+      145
+    ],
+    "Treadmill\"": [
+      146
+    ],
+    "Contemporary": [
+      148
+    ],
+    "India**5.": [
+      149
+    ],
+    "**Intersections": [
+      150
+    ],
+    "Psychology,": [
+      153
+    ],
+    "Design,": [
+      155
+    ],
+    "Return": [
+      158
+    ],
+    "Slow": [
+      160
+    ],
+    "Living**": [
+      161
+    ],
+    "Detailed": [
+      164
+    ],
+    "Description": [
+      165
+    ],
+    "##": [
+      166,
+      287,
+      424,
+      823,
+      979,
+      1059
+    ],
+    "OverviewThis": [
+      167
+    ],
+    "research": [
+      168
+    ],
+    "paper": [
+      169,
+      209,
+      260,
+      438
+    ],
+    "examines": [
+      170
+    ],
+    "profound": [
+      172,
+      997
+    ],
+    "psychological": [
+      173,
+      443
+    ],
+    "social": [
+      175,
+      214,
+      360,
+      526,
+      1006
+    ],
+    "impacts": [
+      176,
+      418
+    ],
+    "excessive": [
+      178
+    ],
+    "digital": [
+      179,
+      253,
+      300,
+      317,
+      420,
+      596,
+      619,
+      803,
+      851,
+      864,
+      915,
+      977,
+      992
+    ],
+    "media": [
+      180,
+      195,
+      215,
+      361,
+      982,
+      1007
+    ],
+    "consumption": [
+      181
+    ],
+    "restorative": [
+      184
+    ],
+    "benefits": [
+      185,
+      998
+    ],
+    "structured": [
+      188
+    ],
+    "\"digital": [
+      189,
+      809
+    ],
+    "detox.\"": [
+      190
+    ],
+    "Using": [
+      191
+    ],
+    "recent": [
+      193
+    ],
+    "Telugu": [
+      194,
+      343,
+      981
+    ],
+    "feature—\"ఆర్లిక": [
+      196
+    ],
+    "స్ట్రాత్మే": [
+      197
+    ],
+    "మేలు!\"": [
+      198
+    ],
+    "(Slow": [
+      199
+    ],
+    "is": [
+      202,
+      265,
+      374,
+      468,
+      785,
+      830,
+      844,
+      911,
+      953,
+      1023,
+      1052
+    ],
+    "Better!)—as": [
+      203
+    ],
+    "foundational": [
+      205
+    ],
+    "case": [
+      206
+    ],
+    "study,": [
+      207
+    ],
+    "investigates": [
+      210
+    ],
+    "mechanisms": [
+      212
+    ],
+    "addiction,": [
+      216
+    ],
+    "particularly": [
+      217,
+      322
+    ],
+    "among": [
+      218
+    ],
+    "young": [
+      219,
+      323
+    ],
+    "working": [
+      220,
+      326
+    ],
+    "professionals.": [
+      221
+    ],
+    "The": [
+      222,
+      342,
+      396,
+      430,
+      449,
+      501,
+      556,
+      558,
+      598,
+      649,
+      672,
+      687,
+      715,
+      777,
+      923,
+      941,
+      1001
+    ],
+    "narrative": [
+      223,
+      566,
+      967
+    ],
+    "follows": [
+      224
+    ],
+    "25-year-old": [
+      226
+    ],
+    "employee": [
+      228
+    ],
+    "who,": [
+      229
+    ],
+    "realizing": [
+      230
+    ],
+    "his": [
+      231,
+      400,
+      405,
+      553,
+      574,
+      587,
+      603,
+      609,
+      625,
+      692,
+      708,
+      745,
+      751,
+      764
+    ],
+    "life": [
+      232,
+      792
+    ],
+    "had": [
+      233,
+      402,
+      705,
+      747
+    ],
+    "been": [
+      234
+    ],
+    "entirely": [
+      235
+    ],
+    "consumed": [
+      236
+    ],
+    "by": [
+      237,
+      383,
+      389,
+      440,
+      473,
+      655
+    ],
+    "mindless": [
+      238
+    ],
+    "scrolling": [
+      239,
+      572
+    ],
+    "YouTube": [
+      241
+    ],
+    "shorts,": [
+      242
+    ],
+    "undertook": [
+      243
+    ],
+    "strict": [
+      245,
+      594
+    ],
+    "48-hour": [
+      246,
+      595,
+      716
+    ],
+    "smartphone": [
+      247,
+      401,
+      447,
+      604,
+      746
+    ],
+    "detox.": [
+      248,
+      597
+    ],
+    "By": [
+      249,
+      754,
+      805,
+      1032
+    ],
+    "synthesizing": [
+      250
+    ],
+    "behavioral": [
+      251
+    ],
+    "psychology,": [
+      252
+    ],
+    "wellness": [
+      254
+    ],
+    "research,": [
+      255
+    ],
+    "sociological": [
+      257
+    ],
+    "insights,": [
+      258
+    ],
+    "this": [
+      259,
+      529
+    ],
+    "argues": [
+      261
+    ],
+    "that": [
+      262,
+      399,
+      518,
+      613,
+      668,
+      791,
+      1020,
+      1048
+    ],
+    "intentional": [
+      263
+    ],
+    "unplugging": [
+      264
+    ],
+    "not": [
+      266,
+      375,
+      1028
+    ],
+    "merely": [
+      267,
+      376
+    ],
+    "lifestyle": [
+      269
+    ],
+    "trend": [
+      270
+    ],
+    "but": [
+      271,
+      379,
+      545
+    ],
+    "necessary": [
+      273,
+      647
+    ],
+    "intervention": [
+      274
+    ],
+    "mental": [
+      276,
+      869
+    ],
+    "health,": [
+      277
+    ],
+    "sustained": [
+      278
+    ],
+    "attention,": [
+      279,
+      1043
+    ],
+    "restoration": [
+      282
+    ],
+    "genuine": [
+      284,
+      974
+    ],
+    "interpersonal": [
+      285
+    ],
+    "relationships.": [
+      286
+    ],
+    "Background": [
+      288
+    ],
+    "RationaleThe": [
+      290
+    ],
+    "ubiquity": [
+      291
+    ],
+    "smartphones": [
+      293
+    ],
+    "has": [
+      294,
+      308
+    ],
+    "fundamentally": [
+      295
+    ],
+    "altered": [
+      296
+    ],
+    "human": [
+      297
+    ],
+    "behavior.": [
+      298
+    ],
+    "While": [
+      299
+    ],
+    "connectivity": [
+      301,
+      531
+    ],
+    "offers": [
+      302
+    ],
+    "unprecedented": [
+      303
+    ],
+    "access": [
+      304
+    ],
+    "information,": [
+      306
+    ],
+    "it": [
+      307,
+      1026
+    ],
+    "also": [
+      309
+    ],
+    "given": [
+      310
+    ],
+    "rise": [
+      311
+    ],
+    "public": [
+      314
+    ],
+    "health": [
+      315,
+      870
+    ],
+    "concern:": [
+      316
+    ],
+    "addiction.": [
+      318
+    ],
+    "Millions": [
+      319
+    ],
+    "individuals,": [
+      321
+    ],
+    "adults": [
+      324
+    ],
+    "professionals,": [
+      327
+    ],
+    "find": [
+      328,
+      364
+    ],
+    "themselves": [
+      329,
+      365
+    ],
+    "trapped": [
+      330
+    ],
+    "endless": [
+      332,
+      357,
+      465
+    ],
+    "cycles": [
+      333
+    ],
+    "scrolling,": [
+      335
+    ],
+    "prioritizing": [
+      336
+    ],
+    "virtual": [
+      337
+    ],
+    "interactions": [
+      338
+    ],
+    "over": [
+      339,
+      404,
+      750,
+      971,
+      976
+    ],
+    "physical": [
+      340,
+      662,
+      693
+    ],
+    "presence.": [
+      341
+    ],
+    "article": [
+      344,
+      491,
+      924
+    ],
+    "highlights": [
+      345
+    ],
+    "troubling": [
+      347
+    ],
+    "reality:": [
+      348
+    ],
+    "individuals": [
+      349,
+      1037
+    ],
+    "check": [
+      350,
+      665
+    ],
+    "their": [
+      351,
+      880,
+      1040,
+      1042,
+      1045
+    ],
+    "phones": [
+      352
+    ],
+    "immediately": [
+      353
+    ],
+    "upon": [
+      354
+    ],
+    "waking,": [
+      355
+    ],
+    "consume": [
+      356,
+      464
+    ],
+    "\"shorts\"": [
+      358
+    ],
+    "updates,": [
+      362
+    ],
+    "unable": [
+      366
+    ],
+    "sleep": [
+      368
+    ],
+    "without": [
+      369
+    ],
+    "late-night": [
+      370
+    ],
+    "scrolling.": [
+      371
+    ],
+    "This": [
+      372,
+      467,
+      637
+    ],
+    "behavior": [
+      373
+    ],
+    "habit": [
+      378
+    ],
+    "compulsion": [
+      381
+    ],
+    "driven": [
+      382
+    ],
+    "brain's": [
+      385
+    ],
+    "reward": [
+      386
+    ],
+    "system,": [
+      387
+    ],
+    "exacerbated": [
+      388
+    ],
+    "algorithms": [
+      390,
+      476
+    ],
+    "engineered": [
+      391,
+      478
+    ],
+    "keep": [
+      393
+    ],
+    "users": [
+      394,
+      481
+    ],
+    "engaged.": [
+      395
+    ],
+    "subject's": [
+      397,
+      789,
+      1002
+    ],
+    "realization": [
+      398,
+      790
+    ],
+    "\"taken": [
+      403
+    ],
+    "life\"": [
+      406
+    ],
+    "serves": [
+      407,
+      925
+    ],
+    "as": [
+      408,
+      856,
+      926
+    ],
+    "relatable": [
+      410,
+      832
+    ],
+    "entry": [
+      411
+    ],
+    "point": [
+      412,
+      563
+    ],
+    "investigating": [
+      414
+    ],
+    "broader": [
+      416
+    ],
+    "societal": [
+      417
+    ],
+    "overconsumption": [
+      421,
+      993
+    ],
+    "India.": [
+      423
+    ],
+    "Key": [
+      425
+    ],
+    "Themes": [
+      426
+    ],
+    "Analysis": [
+      428
+    ],
+    "**1.": [
+      429
+    ],
+    "Anatomy": [
+      431
+    ],
+    "Addiction:": [
+      434
+    ],
+    "Algorithms": [
+      435
+    ],
+    "FOMO**The": [
+      437
+    ],
+    "begins": [
+      439
+    ],
+    "deconstructing": [
+      441
+    ],
+    "drivers": [
+      444
+    ],
+    "problematic": [
+      446
+    ],
+    "use.": [
+      448
+    ],
+    "subject": [
+      450,
+      502,
+      688
+    ],
+    "describes": [
+      451
+    ],
+    "spending": [
+      452
+    ],
+    "hours": [
+      453,
+      579,
+      652,
+      859
+    ],
+    "watching": [
+      454
+    ],
+    "short-form": [
+      455
+    ],
+    "video": [
+      456
+    ],
+    "content": [
+      457
+    ],
+    "utilizing": [
+      459
+    ],
+    "\"scroller\"": [
+      461
+    ],
+    "feature": [
+      462
+    ],
+    "updates.": [
+      466
+    ],
+    "deliberate": [
+      470,
+      818
+    ],
+    "design": [
+      471
+    ],
+    "choice": [
+      472
+    ],
+    "tech": [
+      474
+    ],
+    "companies;": [
+      475
+    ],
+    "are": [
+      477,
+      884
+    ],
+    "feed": [
+      480
+    ],
+    "continuous": [
+      483
+    ],
+    "stream": [
+      484
+    ],
+    "personalized,": [
+      486
+    ],
+    "dopamine-triggering": [
+      487
+    ],
+    "content.": [
+      488
+    ],
+    "Furthermore,": [
+      489
+    ],
+    "introduces": [
+      492
+    ],
+    "concept": [
+      494
+    ],
+    "**FOMO": [
+      496
+    ],
+    "(Fear": [
+      497,
+      1068
+    ],
+    "Of": [
+      498
+    ],
+    "Missing": [
+      499,
+      1070
+    ],
+    "Out)**.": [
+      500
+    ],
+    "felt": [
+      503
+    ],
+    "constant": [
+      505,
+      530,
+      726,
+      942
+    ],
+    "need": [
+      506,
+      794
+    ],
+    "know": [
+      508
+    ],
+    "what": [
+      509
+    ],
+    "was": [
+      510,
+      538,
+      634,
+      731
+    ],
+    "happening": [
+      511
+    ],
+    "world": [
+      514
+    ],
+    "online,": [
+      516
+    ],
+    "believing": [
+      517
+    ],
+    "disconnecting": [
+      519
+    ],
+    "would": [
+      520,
+      615
+    ],
+    "mean": [
+      521
+    ],
+    "missing": [
+      522,
+      951
+    ],
+    "critical": [
+      523
+    ],
+    "information": [
+      524
+    ],
+    "or": [
+      525,
+      628,
+      860
+    ],
+    "events.": [
+      527
+    ],
+    "However,": [
+      528
+    ],
+    "created": [
+      532
+    ],
+    "false": [
+      534
+    ],
+    "sense": [
+      535
+    ],
+    "engagement—he": [
+      537
+    ],
+    "\"connected\"": [
+      539
+    ],
+    "thousands": [
+      541
+    ],
+    "online": [
+      543,
+      945
+    ],
+    "profiles": [
+      544
+    ],
+    "disconnected": [
+      546
+    ],
+    "people": [
+      549
+    ],
+    "physically": [
+      550
+    ],
+    "present": [
+      551
+    ],
+    "life.": [
+      554,
+      822
+    ],
+    "**2.": [
+      555
+    ],
+    "Intervention:": [
+      557
+    ],
+    "Detox**The": [
+      561
+    ],
+    "turning": [
+      562,
+      601
+    ],
+    "occurs": [
+      567
+    ],
+    "when": [
+      568
+    ],
+    "subject,": [
+      570
+    ],
+    "while": [
+      571,
+      645,
+      707,
+      1021
+    ],
+    "phone": [
+      575,
+      627,
+      757
+    ],
+    "during": [
+      576
+    ],
+    "early": [
+      578
+    ],
+    "morning,": [
+      582
+    ],
+    "realizes": [
+      583
+    ],
+    "futility": [
+      585
+    ],
+    "actions.": [
+      588
+    ],
+    "He": [
+      589,
+      743
+    ],
+    "decides": [
+      590
+    ],
+    "implement": [
+      592
+    ],
+    "methodology": [
+      599
+    ],
+    "involved": [
+      600
+    ],
+    "off": [
+      602,
+      807
+    ],
+    "completely.": [
+      605
+    ],
+    "Crucially,": [
+      606
+    ],
+    "he": [
+      607,
+      614,
+      704,
+      730,
+      759,
+      811
+    ],
+    "informed": [
+      608
+    ],
+    "family": [
+      610,
+      752
+    ],
+    "friends": [
+      612
+    ],
+    "be": [
+      616,
+      796,
+      1029
+    ],
+    "unavailable": [
+      617
+    ],
+    "via": [
+      618
+    ],
+    "channels,": [
+      620
+    ],
+    "asking": [
+      621
+    ],
+    "them": [
+      622
+    ],
+    "call": [
+      624
+    ],
+    "home": [
+      626
+    ],
+    "visit": [
+      629
+    ],
+    "person": [
+      631
+    ],
+    "if": [
+      632
+    ],
+    "there": [
+      633
+    ],
+    "emergency.": [
+      636
+    ],
+    "step": [
+      638
+    ],
+    "removes": [
+      639
+    ],
+    "anxiety": [
+      641
+    ],
+    "being": [
+      643,
+      903
+    ],
+    "unreachable": [
+      644
+    ],
+    "establishing": [
+      646
+    ],
+    "boundaries.": [
+      648
+    ],
+    "first": [
+      650
+    ],
+    "24": [
+      651
+    ],
+    "were": [
+      653,
+      710
+    ],
+    "marked": [
+      654
+    ],
+    "intense": [
+      656
+    ],
+    "restlessness": [
+      657
+    ],
+    "\"phantom": [
+      659
+    ],
+    "vibration": [
+      660
+    ],
+    "syndrome\"—a": [
+      661
+    ],
+    "urge": [
+      663
+    ],
+    "device": [
+      667
+    ],
+    "wasn't": [
+      669
+    ],
+    "there.": [
+      670
+    ],
+    "**3.": [
+      671
+    ],
+    "Outcomes:": [
+      673
+    ],
+    "Clarity": [
+      675
+    ],
+    "Reclaimed": [
+      677
+    ],
+    "Relationships**As": [
+      678
+    ],
+    "second": [
+      680
+    ],
+    "day": [
+      681
+    ],
+    "began,": [
+      682
+    ],
+    "significant": [
+      684,
+      720
+    ],
+    "shift": [
+      685,
+      964
+    ],
+    "occurred.": [
+      686
+    ],
+    "began": [
+      689
+    ],
+    "notice": [
+      691
+    ],
+    "surroundings—the": [
+      694
+    ],
+    "birds": [
+      695
+    ],
+    "balcony,": [
+      698
+    ],
+    "sounds": [
+      700
+    ],
+    "neighborhood—things": [
+      703
+    ],
+    "ignored": [
+      706
+    ],
+    "eyes": [
+      709
+    ],
+    "glued": [
+      711
+    ],
+    "screen.": [
+      714
+    ],
+    "experiment": [
+      717
+    ],
+    "yielded": [
+      718
+    ],
+    "several": [
+      719,
+      835
+    ],
+    "benefits:*": [
+      721
+    ],
+    "**Improved": [
+      722
+    ],
+    "Focus:**": [
+      723
+    ],
+    "Without": [
+      724
+    ],
+    "interruption": [
+      727
+    ],
+    "notifications,": [
+      729
+    ],
+    "able": [
+      732
+    ],
+    "concentrate": [
+      734
+    ],
+    "tasks": [
+      736
+    ],
+    "longer": [
+      738
+    ],
+    "periods.*": [
+      739
+    ],
+    "**Revitalized": [
+      740
+    ],
+    "Time:**": [
+      742
+    ],
+    "realized": [
+      744
+    ],
+    "completely": [
+      748
+    ],
+    "taken": [
+      749
+    ],
+    "time.": [
+      753
+    ],
+    "putting": [
+      755
+    ],
+    "away,": [
+      758
+    ],
+    "spent": [
+      760
+    ],
+    "quality": [
+      761
+    ],
+    "time": [
+      762
+    ],
+    "with": [
+      763
+    ],
+    "family,": [
+      765
+    ],
+    "engaging": [
+      766,
+      861
+    ],
+    "conversation": [
+      768
+    ],
+    "\"laughing": [
+      770
+    ],
+    "out": [
+      771,
+      952
+    ],
+    "loud\"": [
+      772
+    ],
+    "(మనసారా": [
+      773
+    ],
+    "నవ్వుకున్నారు).*": [
+      774
+    ],
+    "**Rediscovering": [
+      775
+    ],
+    "Patience:**": [
+      776
+    ],
+    "title": [
+      778
+    ],
+    "article,": [
+      781
+    ],
+    "\"Slow": [
+      782
+    ],
+    "Better,\"": [
+      786
+    ],
+    "reflects": [
+      787
+    ],
+    "doesn't": [
+      793
+    ],
+    "lived": [
+      797
+    ],
+    "at": [
+      798,
+      885
+    ],
+    "speed": [
+      800
+    ],
+    "feed.": [
+      804
+    ],
+    "stepping": [
+      806
+    ],
+    "treadmill,\"": [
+      810
+    ],
+    "learned": [
+      812
+    ],
+    "appreciate": [
+      814
+    ],
+    "slower,": [
+      816
+    ],
+    "more": [
+      817
+    ],
+    "pace": [
+      819
+    ],
+    "real": [
+      821
+    ],
+    "Discussion": [
+      824
+    ],
+    "ImplicationsThe": [
+      826
+    ],
+    "professional's": [
+      828
+    ],
+    "experience": [
+      829
+    ],
+    "highly": [
+      831
+    ],
+    "provides": [
+      834,
+      984
+    ],
+    "important": [
+      836
+    ],
+    "lessons": [
+      837
+    ],
+    "modern": [
+      839
+    ],
+    "society:*": [
+      840
+    ],
+    "**For": [
+      841,
+      873,
+      906
+    ],
+    "Individuals:**": [
+      842
+    ],
+    "It": [
+      843,
+      910
+    ],
+    "essential": [
+      845
+    ],
+    "recognize": [
+      847
+    ],
+    "signs": [
+      849
+    ],
+    "burnout.": [
+      852
+    ],
+    "Setting": [
+      853
+    ],
+    "boundaries,": [
+      854
+    ],
+    "such": [
+      855
+    ],
+    "designated": [
+      857
+    ],
+    "\"no-phone\"": [
+      858
+    ],
+    "periodic": [
+      863
+    ],
+    "detoxes,": [
+      865
+    ],
+    "can": [
+      866,
+      1038
+    ],
+    "drastically": [
+      867
+    ],
+    "improve": [
+      868
+    ],
+    "focus.*": [
+      872
+    ],
+    "Corporate": [
+      874
+    ],
+    "Professionals:**": [
+      875
+    ],
+    "Given": [
+      876
+    ],
+    "nature": [
+      878
+    ],
+    "work,": [
+      881
+    ],
+    "employees": [
+      883
+    ],
+    "high": [
+      886
+    ],
+    "risk": [
+      887
+    ],
+    "screen": [
+      889
+    ],
+    "fatigue.": [
+      890
+    ],
+    "Companies": [
+      891
+    ],
+    "should": [
+      892,
+      1027
+    ],
+    "encourage": [
+      893
+    ],
+    "healthy": [
+      895
+    ],
+    "work-life": [
+      896
+    ],
+    "balance": [
+      897
+    ],
+    "discourage": [
+      899
+    ],
+    "expectation": [
+      901
+    ],
+    "available": [
+      904
+    ],
+    "24/7.*": [
+      905
+    ],
+    "Parents": [
+      907
+    ],
+    "Educators:**": [
+      909
+    ],
+    "vital": [
+      912
+    ],
+    "teach": [
+      914
+    ],
+    "literacy": [
+      916
+    ],
+    "self-regulation": [
+      918
+    ],
+    "younger": [
+      921
+    ],
+    "generation.": [
+      922
+    ],
+    "warning": [
+      928
+    ],
+    "against": [
+      929
+    ],
+    "allowing": [
+      930
+    ],
+    "technology": [
+      931,
+      1022
+    ],
+    "become": [
+      933
+    ],
+    "substitute": [
+      935
+    ],
+    "real-world": [
+      937
+    ],
+    "experiences.*": [
+      938
+    ],
+    "**Societal": [
+      939
+    ],
+    "Impact:**": [
+      940
+    ],
+    "pursuit": [
+      943
+    ],
+    "validation": [
+      946
+    ],
+    "fear": [
+      949
+    ],
+    "leading": [
+      954
+    ],
+    "epidemic": [
+      957
+    ],
+    "loneliness": [
+      959
+    ],
+    "anxiety.": [
+      961
+    ],
+    "Society": [
+      962
+    ],
+    "must": [
+      963
+    ],
+    "its": [
+      965
+    ],
+    "cultural": [
+      966
+    ],
+    "value": [
+      969
+    ],
+    "presence": [
+      970
+    ],
+    "productivity": [
+      972
+    ],
+    "connection": [
+      975
+    ],
+    "networking.": [
+      978
+    ],
+    "ConclusionThe": [
+      980
+    ],
+    "report": [
+      983
+    ],
+    "powerful": [
+      986
+    ],
+    "testimonial": [
+      987
+    ],
+    "dangers": [
+      990
+    ],
+    "simple,": [
+      996
+    ],
+    "unplugging.": [
+      1000
+    ],
+    "journey—from": [
+      1003
+    ],
+    "sleep-deprived": [
+      1005
+    ],
+    "addict": [
+      1008
+    ],
+    "rejuvenated": [
+      1011
+    ],
+    "individual": [
+      1012
+    ],
+    "who": [
+      1013
+    ],
+    "enjoys": [
+      1014
+    ],
+    "walk": [
+      1016
+    ],
+    "balcony—demonstrates": [
+      1019
+    ],
+    "tool,": [
+      1025
+    ],
+    "master.": [
+      1031
+    ],
+    "consciously": [
+      1033
+    ],
+    "choosing": [
+      1034
+    ],
+    "disconnect,": [
+      1036
+    ],
+    "reclaim": [
+      1039
+    ],
+    "time,": [
+      1041
+    ],
+    "relationships,": [
+      1046
+    ],
+    "proving": [
+      1047
+    ],
+    "sometimes,": [
+      1049
+    ],
+    "slowing": [
+      1050
+    ],
+    "down": [
+      1051
+    ],
+    "best": [
+      1054
+    ],
+    "way": [
+      1055
+    ],
+    "move": [
+      1057
+    ],
+    "forward.": [
+      1058
+    ],
+    "KeywordsDigital": [
+      1060
+    ],
+    "Detox;": [
+      1061
+    ],
+    "Addiction;": [
+      1064
+    ],
+    "Dependency;": [
+      1066
+    ],
+    "FOMO": [
+      1067
+    ],
+    "Out);": [
+      1071
+    ],
+    "Professionals;": [
+      1073
+    ],
+    "Capital;": [
+      1076
+    ],
+    "Health;": [
+      1078
+    ],
+    "Minimalism;": [
+      1080
+    ],
+    "Span;": [
+      1082
+    ],
+    "Indian": [
+      1083
+    ],
+    "Youth.": [
+      1084
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-12T1350Z",
+    "discovered_on": "2026-12-12",
+    "source": "openalex",
+    "facet": "F4",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22information+overload%22+OR+%22techno-overload%22+OR+%22techno-invasion%22+OR+%22virtual+meetings%22+OR+videoconferencing+OR+%22digital+interruptions%22+OR+%22constant+connectivity%22+OR+%22digital+fatigue%22+OR+%22collaboration+tools%22+OR+Informations%C3%BCberflutung+OR+%22virtuelle+Meetings%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-10-17%2Cto_publication_date%3A2026-12-12%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "not_met",
+      "facet": "not_met",
+      "impact": "met",
+      "digital_lever": "not_met"
+    },
+    "exclusion_signals": [
+      "private_life"
+    ],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

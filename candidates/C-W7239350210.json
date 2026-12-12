@@ -1,0 +1,462 @@
+{
+  "id": "C-W7239350210",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7239350210",
+  "title": "HUMAN-CENTRIC ORGANIZATIONS: FRAMEWORKS FOR SUSTAINABLE ENGAGEMENT AND DIGITAL WELL-BEING",
+  "authors": [
+    "E. Akhilesh",
+    "C.H. Sharada"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-11-03",
+  "type": "book-chapter",
+  "language": "en",
+  "doi": "10.58532/nbennurnhhs2b1c5",
+  "url": "https://doi.org/10.58532/nbennurnhhs2b1c5",
+  "found_on": "Iterative International Publishers eBooks",
+  "abstract_inverted_index": {
+    "The": [
+      0
+    ],
+    "rapid": [
+      1
+    ],
+    "acceleration": [
+      2
+    ],
+    "of": [
+      3,
+      65,
+      129
+    ],
+    "hybrid": [
+      4
+    ],
+    "work": [
+      5,
+      119
+    ],
+    "environments,": [
+      6
+    ],
+    "artificial": [
+      7
+    ],
+    "intelligence": [
+      8
+    ],
+    "(AI)": [
+      9
+    ],
+    "integration,": [
+      10
+    ],
+    "and": [
+      11,
+      23,
+      31,
+      42,
+      70,
+      82,
+      105,
+      123,
+      138,
+      150
+    ],
+    "pervasive": [
+      12
+    ],
+    "enterprise": [
+      13
+    ],
+    "technology": [
+      14
+    ],
+    "has": [
+      15,
+      35
+    ],
+    "fundamentally": [
+      16
+    ],
+    "altered": [
+      17
+    ],
+    "the": [
+      18
+    ],
+    "psychological": [
+      19,
+      78
+    ],
+    "contract": [
+      20
+    ],
+    "between": [
+      21
+    ],
+    "employees": [
+      22
+    ],
+    "organizations.": [
+      24
+    ],
+    "While": [
+      25
+    ],
+    "digital": [
+      26,
+      40,
+      71,
+      80,
+      114,
+      146
+    ],
+    "transformation": [
+      27
+    ],
+    "offers": [
+      28
+    ],
+    "unprecedented": [
+      29
+    ],
+    "flexibility": [
+      30
+    ],
+    "operational": [
+      32
+    ],
+    "efficiency,": [
+      33
+    ],
+    "it": [
+      34
+    ],
+    "concurrently": [
+      36
+    ],
+    "elevated": [
+      37
+    ],
+    "cognitive": [
+      38
+    ],
+    "overload,": [
+      39
+    ],
+    "fatigue,": [
+      41
+    ],
+    "hyper-connectivity.": [
+      43
+    ],
+    "This": [
+      44
+    ],
+    "chapter": [
+      45
+    ],
+    "introduces": [
+      46
+    ],
+    "a": [
+      47,
+      61
+    ],
+    "human-centric": [
+      48
+    ],
+    "organizational": [
+      49,
+      67,
+      153
+    ],
+    "framework": [
+      50,
+      131
+    ],
+    "designed": [
+      51
+    ],
+    "to": [
+      52
+    ],
+    "reconcile": [
+      53
+    ],
+    "technological": [
+      54
+    ],
+    "productivity": [
+      55
+    ],
+    "with": [
+      56
+    ],
+    "sustainable": [
+      57,
+      109
+    ],
+    "workforce": [
+      58
+    ],
+    "well-being.": [
+      59
+    ],
+    "Utilizing": [
+      60
+    ],
+    "multi-method": [
+      62
+    ],
+    "analytical": [
+      63
+    ],
+    "review": [
+      64
+    ],
+    "contemporary": [
+      66
+    ],
+    "behavior": [
+      68
+    ],
+    "models": [
+      69
+    ],
+    "health": [
+      72
+    ],
+    "paradigms,": [
+      73
+    ],
+    "this": [
+      74,
+      130
+    ],
+    "study": [
+      75
+    ],
+    "examines": [
+      76
+    ],
+    "how": [
+      77
+    ],
+    "safety,": [
+      79
+    ],
+    "boundaries,": [
+      81
+    ],
+    "empathetic": [
+      83
+    ],
+    "leadership": [
+      84
+    ],
+    "drive": [
+      85
+    ],
+    "longitudinal": [
+      86
+    ],
+    "employee": [
+      87
+    ],
+    "engagement.": [
+      88
+    ],
+    "Key": [
+      89
+    ],
+    "findings": [
+      90
+    ],
+    "indicate": [
+      91
+    ],
+    "that": [
+      92
+    ],
+    "traditional": [
+      93
+    ],
+    "engagement": [
+      94
+    ],
+    "tactics": [
+      95
+    ],
+    "centered": [
+      96
+    ],
+    "on": [
+      97,
+      112
+    ],
+    "peripheral": [
+      98
+    ],
+    "workplace": [
+      99
+    ],
+    "perks": [
+      100
+    ],
+    "are": [
+      101
+    ],
+    "ineffective": [
+      102
+    ],
+    "in": [
+      103
+    ],
+    "remote": [
+      104
+    ],
+    "technology-intensive": [
+      106
+    ],
+    "contexts.": [
+      107
+    ],
+    "Instead,": [
+      108
+    ],
+    "performance": [
+      110
+    ],
+    "relies": [
+      111
+    ],
+    "systemic": [
+      113
+    ],
+    "well-being": [
+      115
+    ],
+    "mechanisms,": [
+      116
+    ],
+    "including": [
+      117
+    ],
+    "asynchronous": [
+      118
+    ],
+    "standards,": [
+      120
+    ],
+    "algorithmic": [
+      121
+    ],
+    "transparency,": [
+      122
+    ],
+    "personalized": [
+      124
+    ],
+    "support": [
+      125
+    ],
+    "systems.": [
+      126
+    ],
+    "Practical": [
+      127
+    ],
+    "applications": [
+      128
+    ],
+    "offer": [
+      132
+    ],
+    "business": [
+      133
+    ],
+    "leaders,": [
+      134
+    ],
+    "human": [
+      135
+    ],
+    "resource": [
+      136
+    ],
+    "practitioners,": [
+      137
+    ],
+    "policy": [
+      139
+    ],
+    "designers": [
+      140
+    ],
+    "actionable": [
+      141
+    ],
+    "insights": [
+      142
+    ],
+    "for": [
+      143
+    ],
+    "structuring": [
+      144
+    ],
+    "healthy": [
+      145
+    ],
+    "ecosystems,": [
+      147
+    ],
+    "reducing": [
+      148
+    ],
+    "burnout,": [
+      149
+    ],
+    "cultivating": [
+      151
+    ],
+    "long-term": [
+      152
+    ],
+    "resilience.": [
+      154
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-12T1350Z",
+    "discovered_on": "2026-12-12",
+    "source": "openalex",
+    "facet": "F4",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22information+overload%22+OR+%22techno-overload%22+OR+%22techno-invasion%22+OR+%22virtual+meetings%22+OR+videoconferencing+OR+%22digital+interruptions%22+OR+%22constant+connectivity%22+OR+%22digital+fatigue%22+OR+%22collaboration+tools%22+OR+Informations%C3%BCberflutung+OR+%22virtuelle+Meetings%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-10-17%2Cto_publication_date%3A2026-12-12%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "met",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "met"
+    },
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Consider inclusion",
+    "reason": "This book chapter reviews organizational behavior and digital health literature and proposes a framework for keeping employee engagement and well-being up in technology-heavy, hybrid and remote work. It names digital cognitive overload, digital fatigue and hyper-connectivity as the causes, which fits facet F4 with employees, psychological and performance effects, and a digital cause. Several of the remedies it examines sit outside digital design: psychological safety, empathetic leadership and engagement practice. The scope's mixed-case rule includes a digital cause with an organisational remedy for now, so I lean towards inclusion. Two things stay open for the reviewer. The abstract does not say whether the population is white-collar or knowledge workers. The hybrid and remote framing touches the exclusion of remote and hybrid work as a form of work, although the focus here is digital strain and not the work arrangement."
+  },
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

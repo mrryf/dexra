@@ -1,0 +1,590 @@
+{
+  "id": "C-W7237040745",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7237040745",
+  "title": "Employee Engagement and Organizational Productivity in the Era of Hybrid and Remote Work",
+  "authors": [
+    "DR. SADDAM HUSSAIN"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-11-01",
+  "type": "article",
+  "language": "en",
+  "doi": "10.55041/ijsrem69248",
+  "url": "https://doi.org/10.55041/ijsrem69248",
+  "found_on": "INTERANTIONAL JOURNAL OF SCIENTIFIC RESEARCH IN ENGINEERING AND MANAGEMENT",
+  "abstract_inverted_index": {
+    "The": [
+      0,
+      129,
+      148,
+      181
+    ],
+    "rapid": [
+      1
+    ],
+    "expansion": [
+      2
+    ],
+    "of": [
+      3,
+      108,
+      178,
+      209
+    ],
+    "hybrid": [
+      4,
+      91,
+      212
+    ],
+    "and": [
+      5,
+      20,
+      37,
+      62,
+      87,
+      92,
+      100,
+      126,
+      145,
+      162,
+      175,
+      200,
+      218,
+      227
+    ],
+    "remote": [
+      6,
+      93,
+      153
+    ],
+    "work": [
+      7,
+      25,
+      94,
+      156,
+      179,
+      213
+    ],
+    "has": [
+      8,
+      68
+    ],
+    "transformed": [
+      9
+    ],
+    "traditional": [
+      10
+    ],
+    "employment": [
+      11
+    ],
+    "relationships,": [
+      12
+    ],
+    "organizational": [
+      13,
+      54,
+      73,
+      88,
+      120,
+      146,
+      171,
+      229
+    ],
+    "communication,": [
+      14,
+      114,
+      192
+    ],
+    "leadership": [
+      15,
+      111
+    ],
+    "practices,": [
+      16,
+      170
+    ],
+    "performance": [
+      17,
+      189
+    ],
+    "management,": [
+      18,
+      190
+    ],
+    "collaboration,": [
+      19,
+      142,
+      198
+    ],
+    "employee": [
+      21,
+      85,
+      127,
+      173,
+      193,
+      225
+    ],
+    "expectations.": [
+      22
+    ],
+    "Although": [
+      23
+    ],
+    "flexible": [
+      24
+    ],
+    "arrangements": [
+      26
+    ],
+    "can": [
+      27,
+      138
+    ],
+    "improve": [
+      28
+    ],
+    "autonomy,": [
+      29,
+      113,
+      194
+    ],
+    "reduce": [
+      30
+    ],
+    "commuting": [
+      31
+    ],
+    "burdens,": [
+      32
+    ],
+    "broaden": [
+      33
+    ],
+    "access": [
+      34,
+      59
+    ],
+    "to": [
+      35,
+      60,
+      223
+    ],
+    "talent,": [
+      36
+    ],
+    "support": [
+      38
+    ],
+    "work-life": [
+      39,
+      64
+    ],
+    "integration,": [
+      40
+    ],
+    "they": [
+      41
+    ],
+    "may": [
+      42
+    ],
+    "also": [
+      43
+    ],
+    "generate": [
+      44
+    ],
+    "challenges": [
+      45
+    ],
+    "involving": [
+      46
+    ],
+    "social": [
+      47
+    ],
+    "isolation,": [
+      48
+    ],
+    "communication": [
+      49
+    ],
+    "gaps,": [
+      50
+    ],
+    "digital": [
+      51,
+      197
+    ],
+    "fatigue,": [
+      52
+    ],
+    "weakened": [
+      53
+    ],
+    "identification,": [
+      55
+    ],
+    "managerial": [
+      56,
+      169
+    ],
+    "distrust,": [
+      57
+    ],
+    "unequal": [
+      58
+    ],
+    "information,": [
+      61
+    ],
+    "blurred": [
+      63
+    ],
+    "boundaries.": [
+      65
+    ],
+    "Employee": [
+      66
+    ],
+    "engagement": [
+      67,
+      86,
+      137,
+      163,
+      226
+    ],
+    "therefore": [
+      69
+    ],
+    "become": [
+      70
+    ],
+    "a": [
+      71,
+      97
+    ],
+    "critical": [
+      72
+    ],
+    "concern": [
+      74
+    ],
+    "in": [
+      75,
+      90
+    ],
+    "geographically": [
+      76
+    ],
+    "dispersed": [
+      77
+    ],
+    "workplaces.": [
+      78
+    ],
+    "This": [
+      79
+    ],
+    "paper": [
+      80,
+      182
+    ],
+    "examines": [
+      81
+    ],
+    "the": [
+      82,
+      105,
+      133,
+      176
+    ],
+    "relationship": [
+      83
+    ],
+    "between": [
+      84
+    ],
+    "productivity": [
+      89,
+      161
+    ],
+    "environments": [
+      95
+    ],
+    "through": [
+      96,
+      135
+    ],
+    "systematic": [
+      98
+    ],
+    "conceptual": [
+      99
+    ],
+    "literature-review": [
+      101
+    ],
+    "approach.": [
+      102
+    ],
+    "It": [
+      103,
+      204
+    ],
+    "analyzes": [
+      104
+    ],
+    "major": [
+      106
+    ],
+    "drivers": [
+      107
+    ],
+    "engagement,": [
+      109
+    ],
+    "including": [
+      110
+    ],
+    "support,": [
+      112
+    ],
+    "recognition,": [
+      115
+    ],
+    "psychological": [
+      116
+    ],
+    "safety,": [
+      117
+    ],
+    "technological": [
+      118
+    ],
+    "infrastructure,": [
+      119
+    ],
+    "culture,": [
+      121
+    ],
+    "learning": [
+      122
+    ],
+    "opportunities,": [
+      123
+    ],
+    "trust,": [
+      124,
+      215
+    ],
+    "flexibility,": [
+      125,
+      216
+    ],
+    "well-being.": [
+      128
+    ],
+    "study": [
+      130
+    ],
+    "further": [
+      131
+    ],
+    "evaluates": [
+      132
+    ],
+    "mechanisms": [
+      134
+    ],
+    "which": [
+      136
+    ],
+    "influence": [
+      139
+    ],
+    "productivity,": [
+      140
+    ],
+    "innovation,": [
+      141
+    ],
+    "retention,": [
+      143
+    ],
+    "absenteeism,": [
+      144
+    ],
+    "performance.": [
+      147
+    ],
+    "analysis": [
+      149
+    ],
+    "indicates": [
+      150
+    ],
+    "that": [
+      151,
+      206
+    ],
+    "neither": [
+      152
+    ],
+    "nor": [
+      154
+    ],
+    "office-based": [
+      155
+    ],
+    "automatically": [
+      157
+    ],
+    "produces": [
+      158
+    ],
+    "superior": [
+      159
+    ],
+    "outcomes;": [
+      160
+    ],
+    "depend": [
+      164
+    ],
+    "substantially": [
+      165
+    ],
+    "on": [
+      166
+    ],
+    "job": [
+      167
+    ],
+    "characteristics,": [
+      168
+    ],
+    "systems,": [
+      172
+    ],
+    "preferences,": [
+      174
+    ],
+    "quality": [
+      177
+    ],
+    "design.": [
+      180
+    ],
+    "proposes": [
+      183
+    ],
+    "an": [
+      184
+    ],
+    "integrated": [
+      185
+    ],
+    "framework": [
+      186
+    ],
+    "emphasizing": [
+      187
+    ],
+    "outcome-based": [
+      188
+    ],
+    "inclusive": [
+      191
+    ],
+    "supportive": [
+      195
+    ],
+    "leadership,": [
+      196
+    ],
+    "well-being,": [
+      199
+    ],
+    "equitable": [
+      201
+    ],
+    "career": [
+      202
+    ],
+    "opportunities.": [
+      203
+    ],
+    "concludes": [
+      205
+    ],
+    "organizations": [
+      207
+    ],
+    "capable": [
+      208
+    ],
+    "intentionally": [
+      210
+    ],
+    "designing": [
+      211
+    ],
+    "around": [
+      214
+    ],
+    "connection,": [
+      217
+    ],
+    "accountability": [
+      219
+    ],
+    "are": [
+      220
+    ],
+    "better": [
+      221
+    ],
+    "positioned": [
+      222
+    ],
+    "sustain": [
+      224
+    ],
+    "long-term": [
+      228
+    ],
+    "productivity.": [
+      230
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-12T1350Z",
+    "discovered_on": "2026-12-12",
+    "source": "openalex",
+    "facet": "F4",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22information+overload%22+OR+%22techno-overload%22+OR+%22techno-invasion%22+OR+%22virtual+meetings%22+OR+videoconferencing+OR+%22digital+interruptions%22+OR+%22constant+connectivity%22+OR+%22digital+fatigue%22+OR+%22collaboration+tools%22+OR+Informations%C3%BCberflutung+OR+%22virtuelle+Meetings%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-10-17%2Cto_publication_date%3A2026-12-12%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "unclear",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "not_met"
+    },
+    "exclusion_signals": [],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

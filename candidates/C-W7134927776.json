@@ -1,0 +1,548 @@
+{
+  "id": "C-W7134927776",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7134927776",
+  "title": "The structure of digital detox, techno-overload, and their work and personality correlates in knowledge workers: A network analysis",
+  "authors": [
+    "Ema Štánerová",
+    "Eva Rošková",
+    "Milica Schraggeová"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-11-01",
+  "type": "article",
+  "language": "en",
+  "doi": "10.1016/j.actpsy.2026.108226",
+  "url": "https://doi.org/10.1016/j.actpsy.2026.108226",
+  "found_on": "Acta Psychologica",
+  "abstract_inverted_index": {
+    "Knowledge": [
+      0
+    ],
+    "workers": [
+      1,
+      71
+    ],
+    "operate": [
+      2
+    ],
+    "in": [
+      3,
+      171
+    ],
+    "technology-saturated": [
+      4
+    ],
+    "environments,": [
+      5
+    ],
+    "making": [
+      6
+    ],
+    "digital": [
+      7,
+      41,
+      85,
+      122,
+      181,
+      197
+    ],
+    "detox": [
+      8,
+      86,
+      123,
+      198,
+      202
+    ],
+    "a": [
+      9,
+      75,
+      88,
+      126,
+      133,
+      205
+    ],
+    "potentially": [
+      10
+    ],
+    "important": [
+      11
+    ],
+    "strategy": [
+      12,
+      130
+    ],
+    "for": [
+      13,
+      117
+    ],
+    "coping": [
+      14
+    ],
+    "with": [
+      15,
+      100,
+      107,
+      145,
+      152,
+      157
+    ],
+    "techno-overload.": [
+      16
+    ],
+    "However,": [
+      17
+    ],
+    "its": [
+      18
+    ],
+    "position": [
+      19,
+      91
+    ],
+    "within": [
+      20,
+      92,
+      188,
+      204
+    ],
+    "the": [
+      21,
+      37,
+      93,
+      137,
+      167,
+      172,
+      177,
+      196,
+      212
+    ],
+    "broader": [
+      22,
+      206
+    ],
+    "interplay": [
+      23
+    ],
+    "of": [
+      24,
+      136,
+      179,
+      215
+    ],
+    "work-related": [
+      25,
+      44,
+      183,
+      218
+    ],
+    "and": [
+      26,
+      49,
+      51,
+      59,
+      72,
+      102,
+      104,
+      109,
+      128,
+      154,
+      159,
+      163,
+      185,
+      210,
+      217
+    ],
+    "personality": [
+      27,
+      56
+    ],
+    "factors": [
+      28
+    ],
+    "remains": [
+      29
+    ],
+    "unclear.": [
+      30
+    ],
+    "The": [
+      31,
+      81,
+      192
+    ],
+    "present": [
+      32
+    ],
+    "study": [
+      33,
+      193
+    ],
+    "aimed": [
+      34
+    ],
+    "to": [
+      35,
+      195
+    ],
+    "examine": [
+      36
+    ],
+    "structural": [
+      38
+    ],
+    "relationships": [
+      39,
+      112
+    ],
+    "among": [
+      40
+    ],
+    "detox,": [
+      42,
+      182
+    ],
+    "techno-overload,": [
+      43,
+      180
+    ],
+    "variables": [
+      45
+    ],
+    "(burnout,": [
+      46
+    ],
+    "work": [
+      47,
+      190
+    ],
+    "engagement,": [
+      48,
+      110,
+      162
+    ],
+    "performance),": [
+      50
+    ],
+    "personality-related": [
+      52
+    ],
+    "resources": [
+      53
+    ],
+    "(Big": [
+      54
+    ],
+    "Five": [
+      55
+    ],
+    "traits,": [
+      57
+    ],
+    "resilience,": [
+      58
+    ],
+    "self-control)": [
+      60
+    ],
+    "using": [
+      61,
+      74
+    ],
+    "network": [
+      62,
+      79,
+      208
+    ],
+    "analysis.": [
+      63
+    ],
+    "Data": [
+      64
+    ],
+    "were": [
+      65
+    ],
+    "collected": [
+      66
+    ],
+    "from": [
+      67
+    ],
+    "413": [
+      68
+    ],
+    "Slovak": [
+      69
+    ],
+    "knowledge": [
+      70
+    ],
+    "analyzed": [
+      73
+    ],
+    "regularized": [
+      76
+    ],
+    "partial": [
+      77
+    ],
+    "correlation": [
+      78
+    ],
+    "approach.": [
+      80
+    ],
+    "results": [
+      82
+    ],
+    "indicated": [
+      83
+    ],
+    "that": [
+      84,
+      121
+    ],
+    "occupied": [
+      87
+    ],
+    "relatively": [
+      89
+    ],
+    "peripheral": [
+      90
+    ],
+    "network.": [
+      94,
+      138,
+      173
+    ],
+    "Although": [
+      95
+    ],
+    "it": [
+      96
+    ],
+    "demonstrated": [
+      97
+    ],
+    "negative": [
+      98,
+      155
+    ],
+    "associations": [
+      99,
+      106,
+      156
+    ],
+    "burnout": [
+      101
+    ],
+    "conscientiousness": [
+      103
+    ],
+    "positive": [
+      105,
+      150
+    ],
+    "self-control": [
+      108
+    ],
+    "these": [
+      111
+    ],
+    "remained": [
+      113
+    ],
+    "weak": [
+      114
+    ],
+    "after": [
+      115
+    ],
+    "controlling": [
+      116
+    ],
+    "other": [
+      118
+    ],
+    "variables,": [
+      119,
+      184
+    ],
+    "suggesting": [
+      120
+    ],
+    "may": [
+      124
+    ],
+    "be": [
+      125
+    ],
+    "complementary": [
+      127
+    ],
+    "context-dependent": [
+      129
+    ],
+    "rather": [
+      131
+    ],
+    "than": [
+      132
+    ],
+    "central": [
+      134,
+      169
+    ],
+    "component": [
+      135
+    ],
+    "In": [
+      139
+    ],
+    "contrast,": [
+      140
+    ],
+    "techno-overload": [
+      141
+    ],
+    "was": [
+      142
+    ],
+    "positively": [
+      143
+    ],
+    "associated": [
+      144
+    ],
+    "burnout,": [
+      146
+    ],
+    "while": [
+      147
+    ],
+    "engagement": [
+      148
+    ],
+    "showed": [
+      149
+    ],
+    "links": [
+      151
+    ],
+    "resilience": [
+      153
+    ],
+    "performance": [
+      158,
+      164
+    ],
+    "burnout.": [
+      160
+    ],
+    "Resilience,": [
+      161
+    ],
+    "emerged": [
+      165
+    ],
+    "as": [
+      166
+    ],
+    "most": [
+      168
+    ],
+    "nodes": [
+      170
+    ],
+    "These": [
+      174
+    ],
+    "findings": [
+      175
+    ],
+    "highlight": [
+      176
+    ],
+    "interconnectedness": [
+      178
+    ],
+    "individual": [
+      186,
+      216
+    ],
+    "characteristics": [
+      187
+    ],
+    "ICT-intensive": [
+      189
+    ],
+    "environments.": [
+      191
+    ],
+    "contributes": [
+      194
+    ],
+    "literature": [
+      199
+    ],
+    "by": [
+      200
+    ],
+    "situating": [
+      201
+    ],
+    "behaviors": [
+      203
+    ],
+    "multivariate": [
+      207
+    ],
+    "framework": [
+      209
+    ],
+    "identifying": [
+      211
+    ],
+    "relative": [
+      213
+    ],
+    "centrality": [
+      214
+    ],
+    "factors.": [
+      219
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-12T1350Z",
+    "discovered_on": "2026-12-12",
+    "source": "openalex",
+    "facet": "F4",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22information+overload%22+OR+%22techno-overload%22+OR+%22techno-invasion%22+OR+%22virtual+meetings%22+OR+videoconferencing+OR+%22digital+interruptions%22+OR+%22constant+connectivity%22+OR+%22digital+fatigue%22+OR+%22collaboration+tools%22+OR+Informations%C3%BCberflutung+OR+%22virtuelle+Meetings%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-10-17%2Cto_publication_date%3A2026-12-12%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "met",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "unclear"
+    },
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Consider inclusion",
+    "reason": "The study uses a network analysis of 413 Slovak knowledge workers. It maps how digital detox, techno-overload, burnout, engagement, performance and personality resources relate to one another. Work context, facet (techno-overload, F4) and impact (burnout, engagement, performance) are clearly met. The tipping point is the digital_lever criterion, which screening left unclear. Techno-overload is a technostress creator and counts as a digital cause, which supports inclusion. Digital detox is an individual coping behaviour, and the scope excludes individual coping strategies. The abstract also reports detox as only weakly and peripherally linked to the outcomes. The reviewer should decide whether the techno-overload findings are enough to carry the paper, as under the mixed-cases rule, or whether the detox and personality focus puts it outside the scope."
+  },
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

@@ -1,0 +1,599 @@
+{
+  "id": "C-W7239346531",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7239346531",
+  "title": "MANAGING HYBRID AND REMOTE WORKFORCE ENVIRONMENTS",
+  "authors": [
+    "Shaifali Tripathi"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-11-03",
+  "type": "book-chapter",
+  "language": "en",
+  "doi": "10.58532/nbennurnhhs2b1c3",
+  "url": "https://doi.org/10.58532/nbennurnhhs2b1c3",
+  "found_on": "Iterative International Publishers eBooks",
+  "abstract_inverted_index": {
+    "The": [
+      0,
+      90,
+      172,
+      195
+    ],
+    "emergence": [
+      1
+    ],
+    "of": [
+      2,
+      39,
+      53,
+      96,
+      132,
+      166,
+      185,
+      202,
+      225,
+      242
+    ],
+    "hybrid": [
+      3,
+      54,
+      167,
+      203
+    ],
+    "and": [
+      4,
+      22,
+      31,
+      51,
+      55,
+      58,
+      86,
+      103,
+      114,
+      129,
+      140,
+      168,
+      192,
+      204,
+      219,
+      233,
+      240
+    ],
+    "remote": [
+      5,
+      56,
+      139,
+      169,
+      205
+    ],
+    "work": [
+      6,
+      57
+    ],
+    "arrangements": [
+      7,
+      42
+    ],
+    "has": [
+      8
+    ],
+    "significantly": [
+      9
+    ],
+    "transformed": [
+      10
+    ],
+    "the": [
+      11,
+      32,
+      37,
+      48,
+      60,
+      94,
+      130,
+      146,
+      149,
+      183,
+      199,
+      223,
+      238
+    ],
+    "modern": [
+      12
+    ],
+    "workplace,": [
+      13
+    ],
+    "challenging": [
+      14
+    ],
+    "traditional": [
+      15
+    ],
+    "approaches": [
+      16
+    ],
+    "to": [
+      17,
+      110,
+      145,
+      162,
+      236
+    ],
+    "workforce": [
+      18
+    ],
+    "management,": [
+      19,
+      124
+    ],
+    "leadership,": [
+      20
+    ],
+    "communication": [
+      21,
+      191
+    ],
+    "performance": [
+      23,
+      104,
+      123
+    ],
+    "evaluation.": [
+      24
+    ],
+    "Technological": [
+      25
+    ],
+    "advancements,": [
+      26
+    ],
+    "digitalisation,": [
+      27
+    ],
+    "changing": [
+      28
+    ],
+    "employee": [
+      29,
+      75,
+      115,
+      164,
+      216
+    ],
+    "expectations": [
+      30
+    ],
+    "COVID-19": [
+      33
+    ],
+    "pandemic": [
+      34
+    ],
+    "have": [
+      35
+    ],
+    "accelerated": [
+      36
+    ],
+    "adoption": [
+      38,
+      224
+    ],
+    "flexible": [
+      40,
+      179,
+      243
+    ],
+    "working": [
+      41,
+      170,
+      244
+    ],
+    "across": [
+      43
+    ],
+    "organisations.": [
+      44
+    ],
+    "This": [
+      45
+    ],
+    "chapter": [
+      46,
+      91,
+      150
+    ],
+    "examines": [
+      47
+    ],
+    "evolution,": [
+      49
+    ],
+    "benefits": [
+      50
+    ],
+    "challenges": [
+      52
+    ],
+    "analyses": [
+      59
+    ],
+    "managerial": [
+      61,
+      127,
+      188
+    ],
+    "strategies": [
+      62,
+      235
+    ],
+    "required": [
+      63
+    ],
+    "for": [
+      64
+    ],
+    "their": [
+      65
+    ],
+    "effective": [
+      66,
+      125,
+      190,
+      228
+    ],
+    "implementation.": [
+      67
+    ],
+    "It": [
+      68,
+      221
+    ],
+    "focuses": [
+      69
+    ],
+    "on": [
+      70,
+      121,
+      156
+    ],
+    "key": [
+      71
+    ],
+    "aspects": [
+      72
+    ],
+    "such": [
+      73
+    ],
+    "as": [
+      74
+    ],
+    "productivity,": [
+      76
+    ],
+    "engagement,": [
+      77
+    ],
+    "work-life": [
+      78
+    ],
+    "balance,": [
+      79
+    ],
+    "organisational": [
+      80,
+      134,
+      213
+    ],
+    "culture,": [
+      81
+    ],
+    "trust,": [
+      82,
+      189
+    ],
+    "accountability,": [
+      83
+    ],
+    "technological": [
+      84,
+      186
+    ],
+    "integration": [
+      85
+    ],
+    "equal": [
+      87,
+      193
+    ],
+    "employment": [
+      88
+    ],
+    "opportunities.": [
+      89,
+      194
+    ],
+    "also": [
+      92
+    ],
+    "explores": [
+      93
+    ],
+    "role": [
+      95
+    ],
+    "digital": [
+      97,
+      112
+    ],
+    "technologies": [
+      98
+    ],
+    "in": [
+      99
+    ],
+    "facilitating": [
+      100
+    ],
+    "communication,": [
+      101,
+      126
+    ],
+    "collaboration": [
+      102
+    ],
+    "management": [
+      105,
+      201
+    ],
+    "while": [
+      106,
+      181
+    ],
+    "addressing": [
+      107
+    ],
+    "concerns": [
+      108
+    ],
+    "relating": [
+      109
+    ],
+    "cybersecurity,": [
+      111
+    ],
+    "fatigue": [
+      113
+    ],
+    "well-being.": [
+      116,
+      220
+    ],
+    "Particular": [
+      117
+    ],
+    "emphasis": [
+      118
+    ],
+    "is": [
+      119
+    ],
+    "placed": [
+      120
+    ],
+    "outcome-based": [
+      122
+    ],
+    "support": [
+      128
+    ],
+    "development": [
+      131
+    ],
+    "inclusive": [
+      133
+    ],
+    "practices": [
+      135
+    ],
+    "that": [
+      136,
+      198,
+      211
+    ],
+    "accommodate": [
+      137
+    ],
+    "both": [
+      138
+    ],
+    "office-based": [
+      141
+    ],
+    "employees.": [
+      142
+    ],
+    "In": [
+      143
+    ],
+    "addition": [
+      144
+    ],
+    "conceptual": [
+      147
+    ],
+    "discussion,": [
+      148
+    ],
+    "incorporates": [
+      151
+    ],
+    "an": [
+      152
+    ],
+    "empirical": [
+      153
+    ],
+    "study": [
+      154,
+      196
+    ],
+    "based": [
+      155
+    ],
+    "questionnaire": [
+      157
+    ],
+    "responses": [
+      158
+    ],
+    "from": [
+      159
+    ],
+    "39": [
+      160
+    ],
+    "respondents": [
+      161
+    ],
+    "understand": [
+      163
+    ],
+    "perceptions": [
+      165
+    ],
+    "arrangements.": [
+      171,
+      245
+    ],
+    "findings": [
+      173
+    ],
+    "indicate": [
+      174
+    ],
+    "generally": [
+      175
+    ],
+    "favourable": [
+      176
+    ],
+    "attitudes": [
+      177
+    ],
+    "towards": [
+      178
+    ],
+    "working,": [
+      180
+    ],
+    "highlighting": [
+      182
+    ],
+    "importance": [
+      184
+    ],
+    "support,": [
+      187
+    ],
+    "concludes": [
+      197
+    ],
+    "successful": [
+      200
+    ],
+    "workforces": [
+      206
+    ],
+    "requires": [
+      207
+    ],
+    "a": [
+      208
+    ],
+    "balanced": [
+      209
+    ],
+    "approach": [
+      210
+    ],
+    "integrates": [
+      212
+    ],
+    "objectives": [
+      214
+    ],
+    "with": [
+      215
+    ],
+    "autonomy,": [
+      217
+    ],
+    "productivity": [
+      218
+    ],
+    "recommends": [
+      222
+    ],
+    "clear": [
+      226
+    ],
+    "policies,": [
+      227
+    ],
+    "leadership": [
+      229
+    ],
+    "practices,": [
+      230
+    ],
+    "continuous": [
+      231
+    ],
+    "evaluation": [
+      232
+    ],
+    "employee-oriented": [
+      234
+    ],
+    "ensure": [
+      237
+    ],
+    "sustainability": [
+      239
+    ],
+    "effectiveness": [
+      241
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-12T1350Z",
+    "discovered_on": "2026-12-12",
+    "source": "openalex",
+    "facet": "F4",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22information+overload%22+OR+%22techno-overload%22+OR+%22techno-invasion%22+OR+%22virtual+meetings%22+OR+videoconferencing+OR+%22digital+interruptions%22+OR+%22constant+connectivity%22+OR+%22digital+fatigue%22+OR+%22collaboration+tools%22+OR+Informations%C3%BCberflutung+OR+%22virtuelle+Meetings%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-10-17%2Cto_publication_date%3A2026-12-12%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "met",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "not_met"
+    },
+    "exclusion_signals": [],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

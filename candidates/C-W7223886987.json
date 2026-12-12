@@ -1,0 +1,458 @@
+{
+  "id": "C-W7223886987",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7223886987",
+  "title": "Protecting Deep Work Time",
+  "authors": [
+    "Denise Gaskin"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-10-27",
+  "type": "book-chapter",
+  "language": "en",
+  "doi": "10.4324/9781003687702-16",
+  "url": "https://doi.org/10.4324/9781003687702-16",
+  "found_on": "Routledge eBooks",
+  "abstract_inverted_index": {
+    "This": [
+      0
+    ],
+    "chapter": [
+      1,
+      92,
+      151
+    ],
+    "draws": [
+      2
+    ],
+    "on": [
+      3,
+      61
+    ],
+    "Cal": [
+      4
+    ],
+    "Newport's": [
+      5
+    ],
+    "Deep": [
+      6,
+      23
+    ],
+    "Work": [
+      7
+    ],
+    "to": [
+      8,
+      12,
+      36,
+      139,
+      154
+    ],
+    "teach": [
+      9
+    ],
+    "coaches": [
+      10,
+      153
+    ],
+    "how": [
+      11
+    ],
+    "help": [
+      13,
+      125
+    ],
+    "introverted": [
+      14
+    ],
+    "clients": [
+      15,
+      126
+    ],
+    "design": [
+      16,
+      131
+    ],
+    "protected": [
+      17
+    ],
+    "time": [
+      18
+    ],
+    "for": [
+      19,
+      78,
+      103
+    ],
+    "their": [
+      20,
+      37,
+      128
+    ],
+    "highest-value": [
+      21
+    ],
+    "contributions.": [
+      22
+    ],
+    "work": [
+      24,
+      40,
+      57,
+      63,
+      118
+    ],
+    "is": [
+      25,
+      41,
+      75
+    ],
+    "professional": [
+      26
+    ],
+    "activity": [
+      27,
+      43
+    ],
+    "performed": [
+      28,
+      47
+    ],
+    "in": [
+      29
+    ],
+    "distraction-free": [
+      30
+    ],
+    "concentration": [
+      31
+    ],
+    "that": [
+      32,
+      44,
+      119,
+      133
+    ],
+    "pushes": [
+      33
+    ],
+    "cognitive": [
+      34
+    ],
+    "capabilities": [
+      35
+    ],
+    "limit;": [
+      38
+    ],
+    "shallow": [
+      39
+    ],
+    "logistical": [
+      42
+    ],
+    "can": [
+      45
+    ],
+    "be": [
+      46
+    ],
+    "while": [
+      48
+    ],
+    "distracted": [
+      49
+    ],
+    "and": [
+      50,
+      69,
+      72,
+      105,
+      141,
+      148
+    ],
+    "rarely": [
+      51
+    ],
+    "creates": [
+      52,
+      120
+    ],
+    "new": [
+      53
+    ],
+    "value.": [
+      54,
+      123
+    ],
+    "Modern": [
+      55
+    ],
+    "knowledge": [
+      56
+    ],
+    "has": [
+      58
+    ],
+    "declared": [
+      59
+    ],
+    "war": [
+      60
+    ],
+    "deep": [
+      62,
+      129,
+      156
+    ],
+    "through": [
+      64
+    ],
+    "open": [
+      65
+    ],
+    "offices,": [
+      66
+    ],
+    "instant": [
+      67
+    ],
+    "messaging,": [
+      68
+    ],
+    "back-to-back": [
+      70
+    ],
+    "meetings,": [
+      71
+    ],
+    "the": [
+      73,
+      94,
+      106,
+      116,
+      121,
+      143,
+      163
+    ],
+    "cost": [
+      74
+    ],
+    "particularly": [
+      76
+    ],
+    "high": [
+      77
+    ],
+    "introverts,": [
+      79
+    ],
+    "whose": [
+      80
+    ],
+    "best": [
+      81
+    ],
+    "thinking": [
+      82
+    ],
+    "emerges": [
+      83
+    ],
+    "from": [
+      84
+    ],
+    "extended": [
+      85
+    ],
+    "uninterrupted": [
+      86
+    ],
+    "descent": [
+      87
+    ],
+    "into": [
+      88
+    ],
+    "a": [
+      89,
+      101,
+      159
+    ],
+    "problem.": [
+      90
+    ],
+    "The": [
+      91,
+      150
+    ],
+    "unpacks": [
+      93
+    ],
+    "principle": [
+      95
+    ],
+    "of": [
+      96,
+      108,
+      112,
+      145,
+      167
+    ],
+    "least": [
+      97
+    ],
+    "resistance,": [
+      98
+    ],
+    "busyness": [
+      99
+    ],
+    "as": [
+      100,
+      158
+    ],
+    "proxy": [
+      102
+    ],
+    "productivity,": [
+      104
+    ],
+    "cult": [
+      107
+    ],
+    "constant": [
+      109
+    ],
+    "connectivity,": [
+      110
+    ],
+    "each": [
+      111
+    ],
+    "which": [
+      113
+    ],
+    "crowds": [
+      114
+    ],
+    "out": [
+      115
+    ],
+    "invisible": [
+      117
+    ],
+    "most": [
+      122
+    ],
+    "Practices": [
+      124
+    ],
+    "identify": [
+      127
+    ],
+    "work,": [
+      130
+    ],
+    "schedules": [
+      132
+    ],
+    "protect": [
+      134
+    ],
+    "it,": [
+      135
+    ],
+    "communicate": [
+      136
+    ],
+    "its": [
+      137
+    ],
+    "existence": [
+      138
+    ],
+    "colleagues,": [
+      140
+    ],
+    "resist": [
+      142
+    ],
+    "pull": [
+      144
+    ],
+    "attention": [
+      146
+    ],
+    "residue": [
+      147
+    ],
+    "fragmentation.": [
+      149
+    ],
+    "equips": [
+      152
+    ],
+    "reframe": [
+      155
+    ],
+    "focus": [
+      157
+    ],
+    "strategic": [
+      160
+    ],
+    "capacity,": [
+      161
+    ],
+    "supporting": [
+      162
+    ],
+    "Quiet": [
+      164
+    ],
+    "Architecture": [
+      165
+    ],
+    "orientation": [
+      166
+    ],
+    "Honor": [
+      168
+    ],
+    "Incubation.": [
+      169
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-12T1350Z",
+    "discovered_on": "2026-12-12",
+    "source": "openalex",
+    "facet": "F4",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22information+overload%22+OR+%22techno-overload%22+OR+%22techno-invasion%22+OR+%22virtual+meetings%22+OR+videoconferencing+OR+%22digital+interruptions%22+OR+%22constant+connectivity%22+OR+%22digital+fatigue%22+OR+%22collaboration+tools%22+OR+Informations%C3%BCberflutung+OR+%22virtuelle+Meetings%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-10-17%2Cto_publication_date%3A2026-12-12%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "unclear",
+      "facet": "met",
+      "impact": "unclear",
+      "digital_lever": "unclear"
+    },
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Recommend rejection",
+    "reason": "This is a coaching-practice chapter. It applies the deep-work idea to help introverted clients schedule and protect focused time against interruptions from messaging, meetings and constant connectivity. The facet (F4, interruptions and communication load) is met. The other three criteria stay unclear and tip toward rejection. The remedy is individual time design and coaching, which the scope treats as outside digital design (individual coping), and the chapter does not examine the digital tools or information flow as a shapeable cause. It reports no measured psychological, performance or usage effect, only a general claim about lost value. The population (coaching clients, introverts) is not clearly employees in a defined work setting, and the chapter reads as practitioner guidance rather than an empirical, review or theory contribution. The reviewer could reconsider if the digital-interruption cause is judged enough under the mixed-case rule."
+  },
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

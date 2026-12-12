@@ -1,0 +1,600 @@
+{
+  "id": "C-W7225330981",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7225330981",
+  "title": "Examining the Influence of Digital Exhaustion on Employee Engagement in Hybrid Work Environments: An Empirical Study of the IT Sector",
+  "authors": [
+    "Vartika Singh",
+    "Harshit Williams"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-11-05",
+  "type": "article",
+  "language": "en",
+  "doi": "10.62823/ijarcmss/9.4(i).9615",
+  "url": "https://doi.org/10.62823/ijarcmss/9.4(i).9615",
+  "found_on": "International Journal of Advanced Research in Commerce Management & Social Science",
+  "abstract_inverted_index": {
+    "With": [
+      0
+    ],
+    "rapid": [
+      1
+    ],
+    "shift": [
+      2
+    ],
+    "to": [
+      3,
+      13,
+      193,
+      213,
+      215
+    ],
+    "hybrid": [
+      4,
+      33,
+      36,
+      94,
+      186,
+      224
+    ],
+    "work": [
+      5
+    ],
+    "in": [
+      6,
+      22,
+      48,
+      93,
+      97,
+      134,
+      184
+    ],
+    "the": [
+      7,
+      15,
+      27,
+      54,
+      85,
+      98,
+      106,
+      135,
+      138,
+      162,
+      166,
+      175,
+      216
+    ],
+    "Information": [
+      8
+    ],
+    "Technology": [
+      9
+    ],
+    "(IT)": [
+      10
+    ],
+    "sector": [
+      11
+    ],
+    "thanks": [
+      12
+    ],
+    "COVID-19,": [
+      14
+    ],
+    "reliance": [
+      16,
+      41
+    ],
+    "on": [
+      17,
+      90,
+      147
+    ],
+    "digital": [
+      18,
+      49,
+      69,
+      88,
+      178,
+      196,
+      222
+    ],
+    "platforms": [
+      19
+    ],
+    "and": [
+      20,
+      29,
+      59,
+      76,
+      129,
+      154,
+      165,
+      201,
+      219,
+      227,
+      236
+    ],
+    "tools": [
+      21
+    ],
+    "organizations": [
+      23
+    ],
+    "has": [
+      24,
+      143
+    ],
+    "increased.": [
+      25
+    ],
+    "Despite": [
+      26
+    ],
+    "flexibility": [
+      28
+    ],
+    "work-life": [
+      30,
+      163
+    ],
+    "balance": [
+      31
+    ],
+    "that": [
+      32,
+      173
+    ],
+    "is": [
+      34,
+      37,
+      53,
+      80
+    ],
+    "providing,": [
+      35
+    ],
+    "also": [
+      38
+    ],
+    "introducing": [
+      39
+    ],
+    "a": [
+      40,
+      65,
+      102,
+      144,
+      185
+    ],
+    "of": [
+      42,
+      56,
+      67,
+      87,
+      124,
+      137,
+      168,
+      177
+    ],
+    "technology": [
+      43
+    ],
+    "systems": [
+      44,
+      205
+    ],
+    "by": [
+      45,
+      117,
+      159
+    ],
+    "employees,": [
+      46
+    ],
+    "resulting": [
+      47
+    ],
+    "exhaustion.": [
+      50
+    ],
+    "Digital": [
+      51,
+      141
+    ],
+    "exhaustion": [
+      52,
+      89,
+      142
+    ],
+    "state": [
+      55
+    ],
+    "psychological,": [
+      57
+    ],
+    "emotional": [
+      58
+    ],
+    "cognitive": [
+      60
+    ],
+    "overload": [
+      61,
+      167
+    ],
+    "we": [
+      62
+    ],
+    "suffer": [
+      63
+    ],
+    "as": [
+      64,
+      157
+    ],
+    "consequence": [
+      66
+    ],
+    "constant": [
+      68,
+      71,
+      74
+    ],
+    "activity,": [
+      70
+    ],
+    "online": [
+      72
+    ],
+    "interaction,": [
+      73
+    ],
+    "connection": [
+      75
+    ],
+    "technological": [
+      77
+    ],
+    "overload.": [
+      78
+    ],
+    "This": [
+      79
+    ],
+    "an": [
+      81
+    ],
+    "empirical": [
+      82
+    ],
+    "study": [
+      83,
+      104,
+      211
+    ],
+    "about": [
+      84
+    ],
+    "effects": [
+      86
+    ],
+    "employees'": [
+      91,
+      207
+    ],
+    "engagement": [
+      92
+    ],
+    "working": [
+      95,
+      187
+    ],
+    "conditions": [
+      96
+    ],
+    "IT-company.": [
+      99
+    ],
+    "It": [
+      100
+    ],
+    "was": [
+      101
+    ],
+    "quantitative": [
+      103
+    ],
+    "with": [
+      105,
+      195
+    ],
+    "primary": [
+      107
+    ],
+    "data": [
+      108,
+      139
+    ],
+    "obtained": [
+      109
+    ],
+    "from": [
+      110
+    ],
+    "250": [
+      111
+    ],
+    "respondents": [
+      112
+    ],
+    "who": [
+      113
+    ],
+    "were": [
+      114,
+      132
+    ],
+    "IT": [
+      115
+    ],
+    "professionals": [
+      116
+    ],
+    "using": [
+      118
+    ],
+    "structured": [
+      119
+    ],
+    "survey": [
+      120
+    ],
+    "tools.": [
+      121
+    ],
+    "Analytical": [
+      122
+    ],
+    "techniques": [
+      123
+    ],
+    "correlation": [
+      125
+    ],
+    "analysis,": [
+      126
+    ],
+    "regression": [
+      127
+    ],
+    "modelling": [
+      128
+    ],
+    "descriptive": [
+      130
+    ],
+    "statistics": [
+      131
+    ],
+    "used": [
+      133
+    ],
+    "interpretation": [
+      136
+    ],
+    "collected.": [
+      140
+    ],
+    "significant": [
+      145
+    ],
+    "impact": [
+      146
+    ],
+    "employee": [
+      148,
+      152
+    ],
+    "engagement,": [
+      149
+    ],
+    "workplace": [
+      150
+    ],
+    "productivity,": [
+      151
+    ],
+    "motivation,": [
+      153
+    ],
+    "job": [
+      155
+    ],
+    "satisfaction,": [
+      156
+    ],
+    "evidenced": [
+      158
+    ],
+    "results.": [
+      160
+    ],
+    "Also,": [
+      161
+    ],
+    "imbalance": [
+      164
+    ],
+    "communication": [
+      169,
+      199
+    ],
+    "are": [
+      170
+    ],
+    "intermediate": [
+      171
+    ],
+    "factors": [
+      172
+    ],
+    "aggravate": [
+      174
+    ],
+    "symptoms": [
+      176
+    ],
+    "fatigue.": [
+      179
+    ],
+    "To": [
+      180
+    ],
+    "keep": [
+      181
+    ],
+    "employees": [
+      182
+    ],
+    "engaged": [
+      183
+    ],
+    "model,": [
+      188
+    ],
+    "enterprises": [
+      189
+    ],
+    "must": [
+      190
+    ],
+    "establish": [
+      191
+    ],
+    "measures": [
+      192
+    ],
+    "cope": [
+      194
+    ],
+    "well-being,": [
+      197
+    ],
+    "implement": [
+      198
+    ],
+    "models,": [
+      200
+    ],
+    "develop": [
+      202
+    ],
+    "all-round": [
+      203
+    ],
+    "support": [
+      204
+    ],
+    "for": [
+      206,
+      233
+    ],
+    "psychological": [
+      208
+    ],
+    "needs.": [
+      209
+    ],
+    "The": [
+      210
+    ],
+    "helps": [
+      212
+    ],
+    "add": [
+      214
+    ],
+    "academic": [
+      217
+    ],
+    "discussion": [
+      218
+    ],
+    "debate": [
+      220
+    ],
+    "around": [
+      221
+    ],
+    "fatigue,": [
+      223
+    ],
+    "workforce": [
+      225
+    ],
+    "management": [
+      226
+    ],
+    "leadership,": [
+      228
+    ],
+    "while": [
+      229
+    ],
+    "offering": [
+      230
+    ],
+    "actionable": [
+      231
+    ],
+    "recommendations": [
+      232
+    ],
+    "HR": [
+      234
+    ],
+    "practitioners": [
+      235
+    ],
+    "organizational": [
+      237
+    ],
+    "leadership.": [
+      238
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-12T1350Z",
+    "discovered_on": "2026-12-12",
+    "source": "openalex",
+    "facet": "F4",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22information+overload%22+OR+%22techno-overload%22+OR+%22techno-invasion%22+OR+%22virtual+meetings%22+OR+videoconferencing+OR+%22digital+interruptions%22+OR+%22constant+connectivity%22+OR+%22digital+fatigue%22+OR+%22collaboration+tools%22+OR+Informations%C3%BCberflutung+OR+%22virtuelle+Meetings%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-10-17%2Cto_publication_date%3A2026-12-12%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "met",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "met"
+    },
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Consider inclusion",
+    "reason": "The study is a survey of 250 IT professionals. It tests how digital exhaustion, meaning overload from constant digital activity, connection and communication, relates to engagement, productivity, motivation and job satisfaction. Work context, facet F4 (communication and information load) and impact are met. The cause is a feature of digital work, so the digital-lever criterion is also met. The open point is the exclusion of remote and hybrid work as a form of work. The study is framed around hybrid work, but the cause it examines is digital exhaustion, not the hybrid arrangement. That makes it probably inside the scope, and the reviewer should confirm that hybrid is only the setting. Its recommendations on communication models and psychological support lean organisational. The mixed-case rule allows that when the cause is digital."
+  },
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

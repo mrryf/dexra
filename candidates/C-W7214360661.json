@@ -1,0 +1,1045 @@
+{
+  "id": "C-W7214360661",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7214360661",
+  "title": "Implementation Strategies for a Technology-Based Bullying Bystander Intervention (STAC-T): Mixed Methods Study",
+  "authors": [
+    "Diana M. Doumas",
+    "Aida Midgett",
+    "Nathaniel J. Williams",
+    "Claudia Peralta"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-10-29",
+  "type": "article",
+  "language": "en",
+  "doi": "10.2196/92450",
+  "url": "https://doi.org/10.2196/92450",
+  "found_on": "JMIR Formative Research",
+  "abstract_inverted_index": {
+    "BACKGROUND:": [
+      0
+    ],
+    "Nearly": [
+      1
+    ],
+    "1": [
+      2,
+      268
+    ],
+    "in": [
+      3,
+      12,
+      32,
+      93,
+      343,
+      428
+    ],
+    "5": [
+      4
+    ],
+    "students": [
+      5,
+      19
+    ],
+    "aged": [
+      6
+    ],
+    "12-18": [
+      7
+    ],
+    "years": [
+      8
+    ],
+    "report": [
+      9
+    ],
+    "being": [
+      10
+    ],
+    "bullied": [
+      11
+    ],
+    "the": [
+      13,
+      55,
+      228,
+      284,
+      356,
+      446
+    ],
+    "United": [
+      14
+    ],
+    "States.": [
+      15
+    ],
+    "Both": [
+      16
+    ],
+    "targets": [
+      17
+    ],
+    "and": [
+      18,
+      51,
+      114,
+      129,
+      199,
+      215,
+      223,
+      241,
+      270,
+      322,
+      325,
+      328,
+      351,
+      371,
+      393,
+      410,
+      418,
+      455
+    ],
+    "who": [
+      20
+    ],
+    "witness": [
+      21
+    ],
+    "bullying": [
+      22,
+      68
+    ],
+    "experience": [
+      23
+    ],
+    "negative": [
+      24,
+      34
+    ],
+    "mental": [
+      25
+    ],
+    "health": [
+      26
+    ],
+    "outcomes.": [
+      27,
+      131,
+      457
+    ],
+    "School-based": [
+      28
+    ],
+    "programs": [
+      29,
+      46
+    ],
+    "are": [
+      30
+    ],
+    "effective": [
+      31
+    ],
+    "decreasing": [
+      33
+    ],
+    "outcomes": [
+      35
+    ],
+    "associated": [
+      36,
+      43
+    ],
+    "with": [
+      37,
+      44,
+      405
+    ],
+    "bullying;": [
+      38
+    ],
+    "however,": [
+      39
+    ],
+    "significant": [
+      40
+    ],
+    "implementation": [
+      41,
+      75,
+      106,
+      123,
+      128,
+      142,
+      163,
+      173,
+      292,
+      307,
+      318,
+      430,
+      454
+    ],
+    "barriers": [
+      42
+    ],
+    "in-person": [
+      45
+    ],
+    "limit": [
+      47
+    ],
+    "program": [
+      48,
+      130,
+      456
+    ],
+    "adoption,": [
+      49
+    ],
+    "fidelity,": [
+      50
+    ],
+    "sustainability.": [
+      52
+    ],
+    "STAC-T": [
+      53,
+      89,
+      166,
+      214,
+      222,
+      438
+    ],
+    "(Stealing": [
+      54
+    ],
+    "Show;": [
+      56
+    ],
+    "Turning": [
+      57
+    ],
+    "it": [
+      58
+    ],
+    "Over;": [
+      59
+    ],
+    "Accompanying": [
+      60
+    ],
+    "Others;": [
+      61
+    ],
+    "Coaching": [
+      62
+    ],
+    "Compassion;": [
+      63
+    ],
+    "Technology": [
+      64
+    ],
+    "Version),": [
+      65
+    ],
+    "an": [
+      66,
+      252
+    ],
+    "interactive": [
+      67
+    ],
+    "bystander": [
+      69
+    ],
+    "app,": [
+      70
+    ],
+    "was": [
+      71,
+      160,
+      263,
+      276,
+      335
+    ],
+    "developed": [
+      72,
+      135
+    ],
+    "to": [
+      73,
+      86,
+      161,
+      226,
+      265,
+      278,
+      282,
+      349,
+      368,
+      436
+    ],
+    "reduce": [
+      74
+    ],
+    "barriers.": [
+      76
+    ],
+    "However,": [
+      77
+    ],
+    "little": [
+      78
+    ],
+    "is": [
+      79,
+      145
+    ],
+    "known": [
+      80
+    ],
+    "about": [
+      81
+    ],
+    "what": [
+      82
+    ],
+    "will": [
+      83
+    ],
+    "be": [
+      84,
+      110,
+      386,
+      434
+    ],
+    "required": [
+      85
+    ],
+    "successfully": [
+      87
+    ],
+    "translate": [
+      88
+    ],
+    "into": [
+      90,
+      175
+    ],
+    "routine": [
+      91
+    ],
+    "practice": [
+      92
+    ],
+    "schools.": [
+      94
+    ],
+    "As": [
+      95
+    ],
+    "a": [
+      96,
+      136,
+      316,
+      420,
+      425
+    ],
+    "first": [
+      97,
+      426
+    ],
+    "step,": [
+      98
+    ],
+    "we": [
+      99
+    ],
+    "examined": [
+      100
+    ],
+    "school": [
+      101,
+      239,
+      242,
+      408
+    ],
+    "personnel": [
+      102
+    ],
+    "perspectives": [
+      103
+    ],
+    "on": [
+      104,
+      451
+    ],
+    "school-specific": [
+      105,
+      140
+    ],
+    "strategies": [
+      107,
+      124,
+      150,
+      164,
+      174,
+      212,
+      220,
+      293,
+      303,
+      340,
+      384,
+      431,
+      450
+    ],
+    "that": [
+      108,
+      379,
+      432
+    ],
+    "would": [
+      109
+    ],
+    "both": [
+      111,
+      453
+    ],
+    "highly": [
+      112
+    ],
+    "important": [
+      113,
+      302
+    ],
+    "feasible": [
+      115,
+      333
+    ],
+    "(\"go-zone\"": [
+      116
+    ],
+    "strategies)": [
+      117
+    ],
+    "for": [
+      118,
+      152,
+      165,
+      213,
+      221,
+      400,
+      441
+    ],
+    "delivering": [
+      119
+    ],
+    "STAC-T.": [
+      120,
+      153
+    ],
+    "Identifying": [
+      121
+    ],
+    "specific": [
+      122
+    ],
+    "can": [
+      125,
+      385,
+      433
+    ],
+    "further": [
+      126
+    ],
+    "support": [
+      127,
+      369,
+      406
+    ],
+    "Although": [
+      132
+    ],
+    "researchers": [
+      133
+    ],
+    "have": [
+      134
+    ],
+    "taxonomy": [
+      137
+    ],
+    "of": [
+      138,
+      157,
+      230,
+      238,
+      286,
+      355,
+      381,
+      398,
+      448
+    ],
+    "33": [
+      139
+    ],
+    "\"go-zone\"": [
+      141,
+      168,
+      211,
+      297
+    ],
+    "strategies,": [
+      143
+    ],
+    "there": [
+      144
+    ],
+    "no": [
+      146
+    ],
+    "research": [
+      147,
+      443
+    ],
+    "examining": [
+      148
+    ],
+    "these": [
+      149,
+      231,
+      449
+    ],
+    "specifically": [
+      151
+    ],
+    "OBJECTIVE:": [
+      154
+    ],
+    "The": [
+      155,
+      299,
+      331
+    ],
+    "aim": [
+      156
+    ],
+    "this": [
+      158
+    ],
+    "study": [
+      159
+    ],
+    "identify": [
+      162,
+      266
+    ],
+    "using": [
+      167,
+      395
+    ],
+    "methodology.": [
+      169
+    ],
+    "\"Go-zone\"": [
+      170,
+      261
+    ],
+    "methodology": [
+      171,
+      262
+    ],
+    "categorizes": [
+      172
+    ],
+    "four": [
+      176
+    ],
+    "zones:": [
+      177
+    ],
+    "(1)": [
+      178,
+      209,
+      305,
+      346
+    ],
+    "zone": [
+      179,
+      186,
+      193,
+      218,
+      267,
+      271,
+      287,
+      344,
+      382
+    ],
+    "1:": [
+      180
+    ],
+    "high": [
+      181,
+      183,
+      190,
+      203
+    ],
+    "importance,": [
+      182,
+      189,
+      196,
+      204
+    ],
+    "feasibility;": [
+      184,
+      191,
+      198
+    ],
+    "(2)": [
+      185,
+      216,
+      314,
+      361
+    ],
+    "2:": [
+      187
+    ],
+    "low": [
+      188,
+      195,
+      197,
+      205
+    ],
+    "(3)": [
+      192,
+      323,
+      365
+    ],
+    "3:": [
+      194
+    ],
+    "(4)": [
+      200,
+      372
+    ],
+    "zone:": [
+      201
+    ],
+    "4": [
+      202,
+      219,
+      272,
+      288,
+      383
+    ],
+    "feasibility.": [
+      206
+    ],
+    "Objectives": [
+      207
+    ],
+    "included": [
+      208
+    ],
+    "identifying": [
+      210,
+      217,
+      429
+    ],
+    "understanding": [
+      224
+    ],
+    "how": [
+      225
+    ],
+    "increase": [
+      227
+    ],
+    "feasibility": [
+      229,
+      285,
+      380
+    ],
+    "strategies.": [
+      232,
+      273,
+      289,
+      298
+    ],
+    "METHODS:": [
+      233
+    ],
+    "A": [
+      234,
+      255
+    ],
+    "self-selected": [
+      235
+    ],
+    "convenience": [
+      236
+    ],
+    "sample": [
+      237
+    ],
+    "counselors": [
+      240
+    ],
+    "social": [
+      243
+    ],
+    "workers": [
+      244
+    ],
+    "(N=195)": [
+      245
+    ],
+    "recruited": [
+      246
+    ],
+    "from": [
+      247,
+      407
+    ],
+    "national": [
+      248
+    ],
+    "professional": [
+      249
+    ],
+    "organizations": [
+      250
+    ],
+    "completed": [
+      251,
+      258
+    ],
+    "online": [
+      253
+    ],
+    "survey.": [
+      254
+    ],
+    "subsample": [
+      256
+    ],
+    "(n=14)": [
+      257
+    ],
+    "qualitative": [
+      259
+    ],
+    "interviews.": [
+      260
+    ],
+    "used": [
+      264,
+      277,
+      435
+    ],
+    "(\"go-zone\")": [
+      269
+    ],
+    "Thematic": [
+      274
+    ],
+    "analysis": [
+      275
+    ],
+    "extract": [
+      279
+    ],
+    "themes": [
+      280
+    ],
+    "related": [
+      281
+    ],
+    "increasing": [
+      283
+    ],
+    "RESULTS:": [
+      290
+    ],
+    "Fifteen": [
+      291
+    ],
+    "were": [
+      294,
+      304,
+      341
+    ],
+    "classified": [
+      295,
+      342
+    ],
+    "as": [
+      296
+    ],
+    "three": [
+      300
+    ],
+    "most": [
+      301,
+      332
+    ],
+    "make": [
+      306
+    ],
+    "easier": [
+      308
+    ],
+    "by": [
+      309,
+      388
+    ],
+    "removing": [
+      310
+    ],
+    "burdensome": [
+      311
+    ],
+    "documentation": [
+      312
+    ],
+    "tasks,": [
+      313
+    ],
+    "develop": [
+      315,
+      347
+    ],
+    "detailed": [
+      317
+    ],
+    "plan": [
+      319
+    ],
+    "or": [
+      320,
+      358,
+      415
+    ],
+    "blueprint,": [
+      321
+    ],
+    "obtain": [
+      324
+    ],
+    "use": [
+      326
+    ],
+    "student": [
+      327
+    ],
+    "family": [
+      329
+    ],
+    "feedback.": [
+      330
+    ],
+    "strategy": [
+      334
+    ],
+    "distribute": [
+      336
+    ],
+    "educational": [
+      337,
+      363,
+      401
+    ],
+    "materials.": [
+      338
+    ],
+    "Four": [
+      339
+    ],
+    "4:": [
+      345
+    ],
+    "instruments": [
+      348
+    ],
+    "monitor": [
+      350
+    ],
+    "evaluate": [
+      352
+    ],
+    "core": [
+      353
+    ],
+    "components": [
+      354
+    ],
+    "innovative": [
+      357
+    ],
+    "new": [
+      359
+    ],
+    "practice,": [
+      360
+    ],
+    "conduct": [
+      362
+    ],
+    "meetings,": [
+      364,
+      402
+    ],
+    "build": [
+      366
+    ],
+    "partnerships": [
+      367,
+      404
+    ],
+    "implementation,": [
+      370
+    ],
+    "provide": [
+      373
+    ],
+    "ongoing": [
+      374
+    ],
+    "consultation.": [
+      375
+    ],
+    "Qualitative": [
+      376
+    ],
+    "data": [
+      377
+    ],
+    "revealed": [
+      378
+    ],
+    "increased": [
+      387
+    ],
+    "keeping": [
+      389
+    ],
+    "evaluative": [
+      390
+    ],
+    "assessments": [
+      391
+    ],
+    "short": [
+      392
+    ],
+    "simple,": [
+      394
+    ],
+    "various": [
+      396
+    ],
+    "modes": [
+      397
+    ],
+    "communication": [
+      399
+    ],
+    "building": [
+      403
+    ],
+    "administration,": [
+      409
+    ],
+    "enhancing": [
+      411
+    ],
+    "consultation": [
+      412
+    ],
+    "through": [
+      413
+    ],
+    "hybrid": [
+      414
+    ],
+    "virtual": [
+      416
+    ],
+    "meetings": [
+      417
+    ],
+    "appointing": [
+      419
+    ],
+    "leader.": [
+      421
+    ],
+    "CONCLUSIONS:": [
+      422
+    ],
+    "Findings": [
+      423
+    ],
+    "represent": [
+      424
+    ],
+    "step": [
+      427
+    ],
+    "inform": [
+      437
+    ],
+    "implementation.": [
+      439
+    ],
+    "Directions": [
+      440
+    ],
+    "future": [
+      442
+    ],
+    "include": [
+      444
+    ],
+    "testing": [
+      445
+    ],
+    "efficacy": [
+      447
+    ],
+    "improving": [
+      452
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-12T1350Z",
+    "discovered_on": "2026-12-12",
+    "source": "openalex",
+    "facet": "F4",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22information+overload%22+OR+%22techno-overload%22+OR+%22techno-invasion%22+OR+%22virtual+meetings%22+OR+videoconferencing+OR+%22digital+interruptions%22+OR+%22constant+connectivity%22+OR+%22digital+fatigue%22+OR+%22collaboration+tools%22+OR+Informations%C3%BCberflutung+OR+%22virtuelle+Meetings%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-10-17%2Cto_publication_date%3A2026-12-12%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "unclear",
+      "facet": "unclear",
+      "impact": "not_met",
+      "digital_lever": "not_met"
+    },
+    "exclusion_signals": [
+      "wrong_population",
+      "digital_as_treatment"
+    ],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

@@ -1,0 +1,602 @@
+{
+  "id": "C-W7250330302",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7250330302",
+  "title": "The invisible psychological burden of AI-assisted work: cognitive vigilance, responsibility, and digital fatigue",
+  "authors": [
+    "V.A. Ajitha",
+    "Akshaya Dinarajan C",
+    "Alex George",
+    "F. Vincent Rajasekar",
+    "Martin Babu Panackal",
+    "Jobi Babu",
+    "Jobin Jose"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-11",
+  "type": "article",
+  "language": "en",
+  "doi": "10.3389/fhumd.2026.2056109",
+  "url": "https://doi.org/10.3389/fhumd.2026.2056109",
+  "found_on": "Frontiers in Human Dynamics",
+  "abstract_inverted_index": {
+    "The": [
+      0,
+      25,
+      67,
+      177
+    ],
+    "application": [
+      1
+    ],
+    "of": [
+      2,
+      28,
+      83,
+      128,
+      163,
+      184,
+      198,
+      222
+    ],
+    "Artificial": [
+      3
+    ],
+    "Intelligence": [
+      4
+    ],
+    "(AI)": [
+      5
+    ],
+    "in": [
+      6,
+      47,
+      60
+    ],
+    "professional": [
+      7
+    ],
+    "work": [
+      8,
+      30,
+      36
+    ],
+    "is": [
+      9,
+      105,
+      138,
+      160
+    ],
+    "becoming": [
+      10
+    ],
+    "more": [
+      11,
+      13,
+      54
+    ],
+    "and": [
+      12,
+      21,
+      50,
+      63,
+      96,
+      115,
+      173,
+      188,
+      214,
+      224
+    ],
+    "common,": [
+      14
+    ],
+    "leading": [
+      15
+    ],
+    "to": [
+      16,
+      56,
+      121,
+      131,
+      216
+    ],
+    "increased": [
+      17
+    ],
+    "productivity,": [
+      18
+    ],
+    "decreased": [
+      19
+    ],
+    "workload,": [
+      20
+    ],
+    "better": [
+      22
+    ],
+    "decision": [
+      23
+    ],
+    "making.": [
+      24
+    ],
+    "psychological": [
+      26,
+      72
+    ],
+    "impact": [
+      27,
+      197
+    ],
+    "AI-enabled": [
+      29
+    ],
+    "cannot": [
+      31,
+      155
+    ],
+    "be": [
+      32,
+      43,
+      75
+    ],
+    "defined": [
+      33
+    ],
+    "by": [
+      34,
+      45
+    ],
+    "the": [
+      35,
+      81,
+      87,
+      98,
+      122,
+      125,
+      161,
+      196,
+      207
+    ],
+    "that": [
+      37,
+      71,
+      104,
+      166,
+      203
+    ],
+    "AI": [
+      38,
+      205
+    ],
+    "takes": [
+      39
+    ],
+    "away.": [
+      40
+    ],
+    "Time": [
+      41
+    ],
+    "may": [
+      42,
+      52
+    ],
+    "saved": [
+      44
+    ],
+    "staff": [
+      46,
+      51
+    ],
+    "generating": [
+      48
+    ],
+    "information,": [
+      49
+    ],
+    "have": [
+      53
+    ],
+    "time": [
+      55
+    ],
+    "perform": [
+      57
+    ],
+    "additional": [
+      58
+    ],
+    "duties": [
+      59
+    ],
+    "evaluating,": [
+      61
+    ],
+    "correcting,": [
+      62
+    ],
+    "justifying": [
+      64
+    ],
+    "AI-generated": [
+      65
+    ],
+    "information.": [
+      66
+    ],
+    "Perspective": [
+      68
+    ],
+    "voice": [
+      69
+    ],
+    "argues": [
+      70
+    ],
+    "demands": [
+      73
+    ],
+    "can": [
+      74,
+      167,
+      192
+    ],
+    "redistributed,": [
+      76
+    ],
+    "not": [
+      77,
+      151
+    ],
+    "just": [
+      78
+    ],
+    "reduced,": [
+      79
+    ],
+    "with": [
+      80
+    ],
+    "assistance": [
+      82
+    ],
+    "AI.": [
+      84
+    ],
+    "Based": [
+      85
+    ],
+    "on": [
+      86
+    ],
+    "recent": [
+      88
+    ],
+    "research": [
+      89
+    ],
+    "regarding": [
+      90
+    ],
+    "human–AI": [
+      91
+    ],
+    "interaction": [
+      92
+    ],
+    "(HAI),": [
+      93
+    ],
+    "occupational": [
+      94
+    ],
+    "psychology": [
+      95
+    ],
+    "technostress,": [
+      97
+    ],
+    "article": [
+      99
+    ],
+    "suggests": [
+      100
+    ],
+    "a": [
+      101
+    ],
+    "conceptual": [
+      102
+    ],
+    "framework": [
+      103,
+      178
+    ],
+    "divided": [
+      106
+    ],
+    "into": [
+      107
+    ],
+    "three": [
+      108
+    ],
+    "interrelated": [
+      109
+    ],
+    "dimensions:": [
+      110
+    ],
+    "cognitive": [
+      111,
+      185
+    ],
+    "vigilance,": [
+      112
+    ],
+    "responsible": [
+      113,
+      144,
+      153
+    ],
+    "burden,": [
+      114
+    ],
+    "digital": [
+      116
+    ],
+    "fatigue.": [
+      117
+    ],
+    "Cognitive": [
+      118
+    ],
+    "vigilance": [
+      119
+    ],
+    "refers": [
+      120
+    ],
+    "need": [
+      123
+    ],
+    "for": [
+      124,
+      145,
+      147
+    ],
+    "continuous": [
+      126
+    ],
+    "focus": [
+      127
+    ],
+    "attention": [
+      129
+    ],
+    "needed": [
+      130
+    ],
+    "assess": [
+      132
+    ],
+    "automated": [
+      133
+    ],
+    "output.": [
+      134
+    ],
+    "However,": [
+      135
+    ],
+    "responsibility": [
+      136
+    ],
+    "burden": [
+      137
+    ],
+    "experienced": [
+      139
+    ],
+    "when": [
+      140,
+      169
+    ],
+    "employees": [
+      141
+    ],
+    "are": [
+      142
+    ],
+    "held": [
+      143
+    ],
+    "decisions": [
+      146
+    ],
+    "which": [
+      148,
+      191
+    ],
+    "they": [
+      149
+    ],
+    "were": [
+      150
+    ],
+    "solely": [
+      152
+    ],
+    "or": [
+      154,
+      194
+    ],
+    "easily": [
+      156
+    ],
+    "account.": [
+      157
+    ],
+    "Digital": [
+      158
+    ],
+    "fatigue": [
+      159,
+      165
+    ],
+    "concept": [
+      162
+    ],
+    "mental": [
+      164,
+      226
+    ],
+    "occur": [
+      168
+    ],
+    "continuously": [
+      170
+    ],
+    "monitoring,": [
+      171
+    ],
+    "verifying,": [
+      172
+    ],
+    "adjusting": [
+      174
+    ],
+    "AI-mediated": [
+      175
+    ],
+    "processes.": [
+      176
+    ],
+    "differentiates": [
+      179
+    ],
+    "them": [
+      180
+    ],
+    "from": [
+      181
+    ],
+    "well-known": [
+      182
+    ],
+    "models": [
+      183
+    ],
+    "loads,": [
+      186
+    ],
+    "technostress": [
+      187
+    ],
+    "organisational": [
+      189
+    ],
+    "factors": [
+      190
+    ],
+    "exacerbate": [
+      193
+    ],
+    "diminish": [
+      195
+    ],
+    "these": [
+      199
+    ],
+    "demands.": [
+      200
+    ],
+    "It": [
+      201
+    ],
+    "asserts": [
+      202
+    ],
+    "embracing": [
+      204
+    ],
+    "within": [
+      206
+    ],
+    "workplace": [
+      208
+    ],
+    "must": [
+      209
+    ],
+    "go": [
+      210
+    ],
+    "beyond": [
+      211
+    ],
+    "enhancing": [
+      212
+    ],
+    "performance": [
+      213
+    ],
+    "productivity": [
+      215
+    ],
+    "prioritizing": [
+      217
+    ],
+    "employee": [
+      218
+    ],
+    "autonomy,": [
+      219
+    ],
+    "their": [
+      220,
+      225
+    ],
+    "sense": [
+      221
+    ],
+    "control,": [
+      223
+    ],
+    "health.": [
+      227
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-12T1350Z",
+    "discovered_on": "2026-12-12",
+    "source": "openalex",
+    "facet": "F4",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22information+overload%22+OR+%22techno-overload%22+OR+%22techno-invasion%22+OR+%22virtual+meetings%22+OR+videoconferencing+OR+%22digital+interruptions%22+OR+%22constant+connectivity%22+OR+%22digital+fatigue%22+OR+%22collaboration+tools%22+OR+Informations%C3%BCberflutung+OR+%22virtuelle+Meetings%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-10-17%2Cto_publication_date%3A2026-12-12%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "met",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "met"
+    },
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Recommend inclusion",
+    "reason": "This Perspective article proposes a conceptual framework for the psychological demands that AI-assisted professional work puts on employees. It names three dimensions: sustained vigilance toward AI output, a burden of responsibility for AI-influenced decisions, and mental fatigue from monitoring AI-mediated processes. All four criteria are met. The setting is employees at work, the facet is AI in knowledge work (screening tagged it F4 through digital fatigue), the effects are strain and autonomy and mental health, and the cause is the AI tooling itself, which can be shaped digitally. Theory contributions are within the scope's accepted publication types. One minor point is that the abstract says 'professional work' and 'staff' without saying 'knowledge work', so the white-collar population is implied rather than stated."
+  },
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

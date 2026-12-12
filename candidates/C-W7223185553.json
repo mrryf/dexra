@@ -1,0 +1,546 @@
+{
+  "id": "C-W7223185553",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7223185553",
+  "title": "Videoconferencing fatigue in the workplace: A stressor-strain-outcome model of work exhaustion",
+  "authors": [
+    "Tsung‐Sheng Chang",
+    "Fenghua Yang"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-10-21",
+  "type": "article",
+  "language": "en",
+  "doi": "10.1177/10519815261497297",
+  "url": "https://doi.org/10.1177/10519815261497297",
+  "found_on": "Work",
+  "abstract_inverted_index": {
+    "Background": [
+      0
+    ],
+    "Videoconferencing": [
+      1
+    ],
+    "has": [
+      2
+    ],
+    "become": [
+      3
+    ],
+    "central": [
+      4
+    ],
+    "to": [
+      5,
+      25
+    ],
+    "coordinating": [
+      6
+    ],
+    "distributed": [
+      7
+    ],
+    "and": [
+      8,
+      37,
+      56,
+      68,
+      78,
+      125,
+      153,
+      168,
+      188,
+      192
+    ],
+    "hybrid": [
+      9,
+      189
+    ],
+    "work,": [
+      10
+    ],
+    "but": [
+      11
+    ],
+    "heavy": [
+      12
+    ],
+    "reliance": [
+      13
+    ],
+    "on": [
+      14,
+      196
+    ],
+    "virtual": [
+      15,
+      82
+    ],
+    "meetings": [
+      16
+    ],
+    "can": [
+      17
+    ],
+    "produce": [
+      18
+    ],
+    "a": [
+      19
+    ],
+    "distinctive": [
+      20
+    ],
+    "cognitive": [
+      21,
+      40,
+      69,
+      77,
+      166
+    ],
+    "strain": [
+      22,
+      169
+    ],
+    "commonly": [
+      23
+    ],
+    "referred": [
+      24
+    ],
+    "as": [
+      26,
+      51,
+      73
+    ],
+    "videoconference": [
+      27
+    ],
+    "(Zoom)": [
+      28
+    ],
+    "fatigue.": [
+      29
+    ],
+    "Objective": [
+      30
+    ],
+    "Grounded": [
+      31
+    ],
+    "in": [
+      32,
+      48,
+      92,
+      111,
+      170
+    ],
+    "the": [
+      33
+    ],
+    "stressor-strain-outcome": [
+      34
+    ],
+    "(SSO)": [
+      35
+    ],
+    "framework": [
+      36
+    ],
+    "informed": [
+      38
+    ],
+    "by": [
+      39,
+      156
+    ],
+    "ergonomics,": [
+      41
+    ],
+    "this": [
+      42
+    ],
+    "study": [
+      43
+    ],
+    "examined": [
+      44
+    ],
+    "whether": [
+      45
+    ],
+    "socio-technical": [
+      46
+    ],
+    "demands": [
+      47,
+      80
+    ],
+    "videoconferencing": [
+      49,
+      108,
+      123
+    ],
+    "act": [
+      50
+    ],
+    "stressors": [
+      52,
+      74,
+      103
+    ],
+    "that": [
+      53,
+      75,
+      138
+    ],
+    "increase": [
+      54,
+      76
+    ],
+    "fatigue": [
+      55,
+      124
+    ],
+    "affect": [
+      57
+    ],
+    "employees'": [
+      58
+    ],
+    "work": [
+      59,
+      117,
+      172,
+      190
+    ],
+    "functioning.": [
+      60
+    ],
+    "Methods": [
+      61
+    ],
+    "Online": [
+      62
+    ],
+    "self-presentation": [
+      63
+    ],
+    "pressure,": [
+      64
+    ],
+    "social": [
+      65
+    ],
+    "interaction": [
+      66
+    ],
+    "load,": [
+      67
+    ],
+    "absorption": [
+      70
+    ],
+    "were": [
+      71,
+      94,
+      104
+    ],
+    "conceptualized": [
+      72
+    ],
+    "attentional": [
+      79
+    ],
+    "during": [
+      81
+    ],
+    "meetings.": [
+      83
+    ],
+    "Survey": [
+      84
+    ],
+    "data": [
+      85
+    ],
+    "from": [
+      86
+    ],
+    "383": [
+      87
+    ],
+    "employees": [
+      88
+    ],
+    "across": [
+      89
+    ],
+    "multiple": [
+      90
+    ],
+    "industries": [
+      91
+    ],
+    "Taiwan": [
+      93
+    ],
+    "analyzed": [
+      95
+    ],
+    "using": [
+      96
+    ],
+    "structural": [
+      97
+    ],
+    "equation": [
+      98
+    ],
+    "modeling.": [
+      99
+    ],
+    "Results": [
+      100
+    ],
+    "All": [
+      101
+    ],
+    "three": [
+      102
+    ],
+    "positively": [
+      105,
+      114
+    ],
+    "associated": [
+      106,
+      115
+    ],
+    "with": [
+      107,
+      116
+    ],
+    "fatigue,": [
+      109
+    ],
+    "which,": [
+      110
+    ],
+    "turn,": [
+      112
+    ],
+    "was": [
+      113,
+      134
+    ],
+    "exhaustion.": [
+      118
+    ],
+    "The": [
+      119,
+      174
+    ],
+    "direct": [
+      120
+    ],
+    "association": [
+      121
+    ],
+    "between": [
+      122
+    ],
+    "perceived": [
+      126,
+      139
+    ],
+    "meeting": [
+      127,
+      140,
+      183
+    ],
+    "effectiveness,": [
+      128
+    ],
+    "an": [
+      129
+    ],
+    "indicator": [
+      130
+    ],
+    "of": [
+      131,
+      161
+    ],
+    "collaborative": [
+      132
+    ],
+    "performance,": [
+      133
+    ],
+    "not": [
+      135
+    ],
+    "supported,": [
+      136
+    ],
+    "suggesting": [
+      137
+    ],
+    "functioning": [
+      141
+    ],
+    "may": [
+      142
+    ],
+    "be": [
+      143
+    ],
+    "maintained": [
+      144
+    ],
+    "despite": [
+      145
+    ],
+    "increased": [
+      146
+    ],
+    "strain.": [
+      147
+    ],
+    "Conclusions": [
+      148
+    ],
+    "These": [
+      149
+    ],
+    "findings": [
+      150,
+      175
+    ],
+    "extend": [
+      151
+    ],
+    "technostress": [
+      152
+    ],
+    "SSO": [
+      154
+    ],
+    "research": [
+      155
+    ],
+    "demonstrating": [
+      157
+    ],
+    "how": [
+      158
+    ],
+    "specific": [
+      159
+    ],
+    "features": [
+      160
+    ],
+    "digital": [
+      162,
+      197
+    ],
+    "collaboration": [
+      163
+    ],
+    "technologies": [
+      164
+    ],
+    "reshape": [
+      165
+    ],
+    "workload": [
+      167
+    ],
+    "modern": [
+      171
+    ],
+    "systems.": [
+      173
+    ],
+    "also": [
+      176
+    ],
+    "offer": [
+      177
+    ],
+    "practical": [
+      178
+    ],
+    "implications": [
+      179
+    ],
+    "for": [
+      180
+    ],
+    "designing": [
+      181
+    ],
+    "healthier": [
+      182
+    ],
+    "practices,": [
+      184
+    ],
+    "supporting": [
+      185
+    ],
+    "sustainable": [
+      186
+    ],
+    "remote": [
+      187
+    ],
+    "arrangements,": [
+      191
+    ],
+    "informing": [
+      193
+    ],
+    "organizational": [
+      194
+    ],
+    "policies": [
+      195
+    ],
+    "collaboration.": [
+      198
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-12T1350Z",
+    "discovered_on": "2026-12-12",
+    "source": "openalex",
+    "facet": "F4",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22information+overload%22+OR+%22techno-overload%22+OR+%22techno-invasion%22+OR+%22virtual+meetings%22+OR+videoconferencing+OR+%22digital+interruptions%22+OR+%22constant+connectivity%22+OR+%22digital+fatigue%22+OR+%22collaboration+tools%22+OR+Informations%C3%BCberflutung+OR+%22virtuelle+Meetings%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-10-17%2Cto_publication_date%3A2026-12-12%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "unclear",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "met"
+    },
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Consider inclusion",
+    "reason": "The study surveys 383 employees across industries in Taiwan. It tests whether the social and cognitive demands of videoconferencing, such as self-presentation pressure, social interaction load and cognitive absorption, raise meeting fatigue, and whether that fatigue leads to work exhaustion. Facet F4 (virtual meetings), a psychological strain impact and a digital cause that meeting tools and practices can shape are all met, and the fatigue is cognitive rather than physical. The open point is the work_context criterion, which screening left unclear. The abstract describes the sample only as employees from multiple industries and does not confirm that they are white-collar or knowledge workers, which the scope requires. The remote and hybrid mentions are only background, and the cause under study is the meeting technology, so the exclusion for remote and hybrid work as a form of work does not apply. The reviewer should check the population."
+  },
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

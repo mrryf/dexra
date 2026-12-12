@@ -1,0 +1,94 @@
+{
+  "id": "flow2-2026-12-12T1821Z",
+  "record_type": "run",
+  "schema_version": "1",
+  "flow": "flow2",
+  "started_at": "2026-12-12T18:21:00Z",
+  "ended_at": "2026-12-12T18:32:17Z",
+  "scope_version": "0.4",
+  "limits": {
+    "facet": null,
+    "published_from": null,
+    "published_to": null
+  },
+  "query": null,
+  "counts": {
+    "hits": 0,
+    "duplicates": 0,
+    "candidates": 0,
+    "without_doi": 0,
+    "without_abstract": 0,
+    "screened": 0,
+    "passed_screening": 0,
+    "sources": 12,
+    "findings": 30
+  },
+  "record_ids": [
+    "S-W7134927776",
+    "S-W7224552237",
+    "S-W7224881116",
+    "S-W7225330981",
+    "S-W7225827096",
+    "S-W7247629375",
+    "S-W7247671908",
+    "S-W7248781324",
+    "S-W7250209362",
+    "S-W7250241477",
+    "S-W7250355078",
+    "S-W7250544012",
+    "F-W7134927776-01",
+    "F-W7134927776-02",
+    "F-W7224552237-01",
+    "F-W7224552237-02",
+    "F-W7224552237-03",
+    "F-W7224881116-01",
+    "F-W7224881116-02",
+    "F-W7224881116-03",
+    "F-W7225330981-01",
+    "F-W7225330981-02",
+    "F-W7225827096-01",
+    "F-W7225827096-02",
+    "F-W7225827096-03",
+    "F-W7247629375-01",
+    "F-W7247629375-02",
+    "F-W7247629375-03",
+    "F-W7247671908-01",
+    "F-W7247671908-02",
+    "F-W7247671908-03",
+    "F-W7248781324-01",
+    "F-W7248781324-02",
+    "F-W7250209362-01",
+    "F-W7250209362-02",
+    "F-W7250241477-01",
+    "F-W7250241477-02",
+    "F-W7250241477-03",
+    "F-W7250355078-01",
+    "F-W7250355078-02",
+    "F-W7250544012-01",
+    "F-W7250544012-02"
+  ],
+  "start_commit": "c85ad1a0fe1a39c45e919625a2aad17e58d70697",
+  "models": [
+    {
+      "subagent": "dex-cross-checker",
+      "model": "claude-sonnet-5-5",
+      "effort": "high"
+    },
+    {
+      "subagent": "dex-finding-extractor",
+      "model": "claude-fable-5-2",
+      "effort": "high"
+    },
+    {
+      "subagent": "dex-recommender",
+      "model": "claude-sonnet-5-5",
+      "effort": "medium"
+    },
+    {
+      "subagent": "dex-screener",
+      "model": "claude-haiku-5-5",
+      "effort": "medium"
+    }
+  ],
+  "errors": []
+}

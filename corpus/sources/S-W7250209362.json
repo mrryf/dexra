@@ -1,0 +1,956 @@
+{
+  "id": "S-W7250209362",
+  "record_type": "source",
+  "schema_version": "1",
+  "candidate_id": "C-W7250209362",
+  "openalex_id": "W7250209362",
+  "title": "Research Paper on Reskilling and Upskilling in the Digital Era: Challenges and Opportunities",
+  "authors": [
+    "Shreesha R Huddar"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-11-20",
+  "type": "article",
+  "language": "en",
+  "doi": "10.5281/zenodo.25035594",
+  "no_doi": false,
+  "url": "https://doi.org/10.5281/zenodo.25035594",
+  "found_on": "Zenodo (CERN European Organization for Nuclear Research)",
+  "research_tier": 1,
+  "abstract_inverted_index": {
+    "Research": [
+      0
+    ],
+    "Paper": [
+      1
+    ],
+    "on": [
+      2,
+      102,
+      325
+    ],
+    "Reskilling": [
+      3
+    ],
+    "and": [
+      4,
+      11,
+      29,
+      45,
+      68,
+      89,
+      97,
+      106,
+      111,
+      123,
+      138,
+      155,
+      173,
+      197,
+      208,
+      215,
+      230,
+      249,
+      299,
+      320
+    ],
+    "Upskilling": [
+      5
+    ],
+    "in": [
+      6,
+      52,
+      113,
+      217,
+      252
+    ],
+    "the": [
+      7,
+      41,
+      46,
+      56,
+      104,
+      114,
+      149,
+      174,
+      186,
+      253,
+      275,
+      329,
+      377
+    ],
+    "Digital": [
+      8,
+      259,
+      263
+    ],
+    "Era:": [
+      9
+    ],
+    "Challenges": [
+      10
+    ],
+    "Opportunities": [
+      12
+    ],
+    "Author-": [
+      13
+    ],
+    "Mr.": [
+      14
+    ],
+    "Shreesha": [
+      15
+    ],
+    "R": [
+      16
+    ],
+    "Huddar": [
+      17
+    ],
+    "Email-": [
+      18
+    ],
+    "shreesha@bmsccm.ac.in": [
+      19
+    ],
+    "Assistant": [
+      20
+    ],
+    "Professor,": [
+      21
+    ],
+    "Department": [
+      22
+    ],
+    "of": [
+      23,
+      27,
+      59,
+      148,
+      160,
+      176,
+      188,
+      277,
+      350,
+      357,
+      385,
+      400
+    ],
+    "Commerce": [
+      24,
+      28
+    ],
+    "BMS": [
+      25
+    ],
+    "College": [
+      26
+    ],
+    "Management": [
+      30
+    ],
+    "Abstract": [
+      31
+    ],
+    "-": [
+      32
+    ],
+    "The": [
+      33,
+      143,
+      183,
+      233,
+      269,
+      345,
+      370
+    ],
+    "digital": [
+      34,
+      69,
+      115,
+      254,
+      270,
+      296,
+      326
+    ],
+    "era": [
+      35,
+      271
+    ],
+    "has": [
+      36,
+      272
+    ],
+    "brought": [
+      37
+    ],
+    "major": [
+      38,
+      392
+    ],
+    "changes": [
+      39
+    ],
+    "to": [
+      40,
+      50,
+      131,
+      165,
+      169,
+      225,
+      236,
+      308,
+      334,
+      380
+    ],
+    "way": [
+      42
+    ],
+    "people": [
+      43
+    ],
+    "work": [
+      44
+    ],
+    "skills": [
+      47,
+      122,
+      330,
+      361,
+      374
+    ],
+    "they": [
+      48
+    ],
+    "need": [
+      49,
+      333
+    ],
+    "succeed": [
+      51
+    ],
+    "their": [
+      53,
+      135,
+      336
+    ],
+    "careers.": [
+      54
+    ],
+    "With": [
+      55
+    ],
+    "rapid": [
+      57
+    ],
+    "growth": [
+      58,
+      248
+    ],
+    "technologies": [
+      60
+    ],
+    "such": [
+      61,
+      157
+    ],
+    "as": [
+      62,
+      158,
+      376,
+      390
+    ],
+    "artificial": [
+      63,
+      282
+    ],
+    "intelligence,": [
+      64
+    ],
+    "automation,": [
+      65,
+      289
+    ],
+    "data": [
+      66,
+      292
+    ],
+    "analytics,": [
+      67,
+      293
+    ],
+    "platforms,": [
+      70,
+      288
+    ],
+    "many": [
+      71
+    ],
+    "traditional": [
+      72,
+      342
+    ],
+    "job": [
+      73,
+      136,
+      220
+    ],
+    "roles": [
+      74
+    ],
+    "are": [
+      75,
+      81,
+      280,
+      305,
+      338
+    ],
+    "changing,": [
+      76
+    ],
+    "while": [
+      77,
+      222
+    ],
+    "new": [
+      78,
+      121
+    ],
+    "career": [
+      79,
+      141
+    ],
+    "opportunities": [
+      80,
+      107,
+      196
+    ],
+    "being": [
+      82
+    ],
+    "created.": [
+      83
+    ],
+    "In": [
+      84
+    ],
+    "this": [
+      85
+    ],
+    "changing": [
+      86,
+      181,
+      219,
+      339
+    ],
+    "environment,": [
+      87
+    ],
+    "reskilling": [
+      88,
+      110,
+      207,
+      406
+    ],
+    "upskilling": [
+      90,
+      112,
+      209,
+      408
+    ],
+    "have": [
+      91
+    ],
+    "become": [
+      92,
+      366
+    ],
+    "important": [
+      93
+    ],
+    "for": [
+      94
+    ],
+    "both": [
+      95,
+      246
+    ],
+    "employees": [
+      96,
+      129,
+      154,
+      191,
+      212,
+      332
+    ],
+    "organizations.": [
+      98
+    ],
+    "This": [
+      99
+    ],
+    "study": [
+      100,
+      144,
+      184,
+      234
+    ],
+    "focuses": [
+      101
+    ],
+    "understanding": [
+      103
+    ],
+    "challenges": [
+      105,
+      151
+    ],
+    "associated": [
+      108
+    ],
+    "with": [
+      109,
+      179,
+      383
+    ],
+    "era.": [
+      116,
+      255
+    ],
+    "It": [
+      117,
+      394
+    ],
+    "examines": [
+      118
+    ],
+    "how": [
+      119,
+      241
+    ],
+    "learning": [
+      120,
+      171,
+      195,
+      243
+    ],
+    "improving": [
+      124
+    ],
+    "existing": [
+      125,
+      359
+    ],
+    "ones": [
+      126
+    ],
+    "can": [
+      127,
+      210,
+      244
+    ],
+    "help": [
+      128,
+      211
+    ],
+    "adapt": [
+      130
+    ],
+    "technological": [
+      132
+    ],
+    "changes,": [
+      133
+    ],
+    "improve": [
+      134
+    ],
+    "performance,": [
+      137
+    ],
+    "create": [
+      139
+    ],
+    "better": [
+      140
+    ],
+    "opportunities.": [
+      142
+    ],
+    "also": [
+      145,
+      395
+    ],
+    "explores": [
+      146
+    ],
+    "some": [
+      147
+    ],
+    "common": [
+      150
+    ],
+    "faced": [
+      152
+    ],
+    "by": [
+      153,
+      192,
+      368,
+      409
+    ],
+    "organizations,": [
+      156
+    ],
+    "lack": [
+      159
+    ],
+    "time,": [
+      161
+    ],
+    "training": [
+      162,
+      343
+    ],
+    "costs,": [
+      163
+    ],
+    "resistance": [
+      164
+    ],
+    "change,": [
+      166
+    ],
+    "limited": [
+      167,
+      307
+    ],
+    "access": [
+      168
+    ],
+    "suitable": [
+      170
+    ],
+    "programs,": [
+      172
+    ],
+    "difficulty": [
+      175
+    ],
+    "keeping": [
+      177
+    ],
+    "up": [
+      178
+    ],
+    "rapidly": [
+      180
+    ],
+    "technologies.": [
+      182,
+      302
+    ],
+    "highlights": [
+      185
+    ],
+    "importance": [
+      187
+    ],
+    "organizations": [
+      189,
+      224
+    ],
+    "supporting": [
+      190
+    ],
+    "providing": [
+      193
+    ],
+    "continuous": [
+      194,
+      242
+    ],
+    "creating": [
+      198
+    ],
+    "a": [
+      199,
+      218,
+      227,
+      391
+    ],
+    "workplace": [
+      200
+    ],
+    "culture": [
+      201
+    ],
+    "that": [
+      202,
+      331,
+      355,
+      397
+    ],
+    "encourages": [
+      203
+    ],
+    "skill": [
+      204
+    ],
+    "development.": [
+      205
+    ],
+    "Overall,": [
+      206
+    ],
+    "remain": [
+      213
+    ],
+    "relevant": [
+      214
+    ],
+    "confident": [
+      216
+    ],
+    "market": [
+      221
+    ],
+    "enabling": [
+      223
+    ],
+    "build": [
+      226
+    ],
+    "skilled,": [
+      228
+    ],
+    "adaptable,": [
+      229
+    ],
+    "productive": [
+      231
+    ],
+    "workforce.": [
+      232
+    ],
+    "aims": [
+      235
+    ],
+    "provide": [
+      237
+    ],
+    "useful": [
+      238
+    ],
+    "insights": [
+      239
+    ],
+    "into": [
+      240
+    ],
+    "support": [
+      245
+    ],
+    "employee": [
+      247
+    ],
+    "organizational": [
+      250
+    ],
+    "success": [
+      251
+    ],
+    "Keywords:": [
+      256
+    ],
+    "Reskilling,": [
+      257
+    ],
+    "Upskilling,": [
+      258
+    ],
+    "Era,": [
+      260
+    ],
+    "Employee": [
+      261
+    ],
+    "Development,": [
+      262,
+      266
+    ],
+    "Transformation,": [
+      264
+    ],
+    "Skill": [
+      265
+    ],
+    "Workforce.": [
+      267
+    ],
+    "INTRODUCTION": [
+      268
+    ],
+    "fundamentally": [
+      273
+    ],
+    "altered": [
+      274
+    ],
+    "nature": [
+      276
+    ],
+    "work.": [
+      278
+    ],
+    "Organisations": [
+      279
+    ],
+    "adopting": [
+      281
+    ],
+    "intelligence": [
+      283
+    ],
+    "(AI),": [
+      284
+    ],
+    "machine": [
+      285
+    ],
+    "learning,": [
+      286
+    ],
+    "cloud": [
+      287
+    ],
+    "enterprise": [
+      290
+    ],
+    "software,": [
+      291
+    ],
+    "cybersecurity": [
+      294
+    ],
+    "systems,": [
+      295
+    ],
+    "communication": [
+      297
+    ],
+    "tools": [
+      298
+    ],
+    "remote": [
+      300
+    ],
+    "collaboration": [
+      301
+    ],
+    "These": [
+      303
+    ],
+    "developments": [
+      304
+    ],
+    "not": [
+      306
+    ],
+    "information": [
+      309
+    ],
+    "technology": [
+      310
+    ],
+    "companies.": [
+      311
+    ],
+    "Banking,": [
+      312
+    ],
+    "education,": [
+      313
+    ],
+    "manufacturing,": [
+      314
+    ],
+    "healthcare,": [
+      315
+    ],
+    "retail,": [
+      316
+    ],
+    "logistics,": [
+      317
+    ],
+    "professional": [
+      318
+    ],
+    "services": [
+      319
+    ],
+    "public": [
+      321
+    ],
+    "administration": [
+      322
+    ],
+    "increasingly": [
+      323
+    ],
+    "depend": [
+      324
+    ],
+    "systems.": [
+      327
+    ],
+    "Consequently,": [
+      328
+    ],
+    "perform": [
+      335
+    ],
+    "jobs": [
+      337
+    ],
+    "faster": [
+      340
+    ],
+    "than": [
+      341
+    ],
+    "cycles.": [
+      344
+    ],
+    "World": [
+      346
+    ],
+    "Economic": [
+      347
+    ],
+    "Forum's": [
+      348
+    ],
+    "Future": [
+      349
+    ],
+    "Jobs": [
+      351
+    ],
+    "Report": [
+      352
+    ],
+    "2025": [
+      353
+    ],
+    "estimates": [
+      354
+    ],
+    "39%": [
+      356
+    ],
+    "workers'": [
+      358
+    ],
+    "core": [
+      360
+    ],
+    "may": [
+      362,
+      404
+    ],
+    "be": [
+      363
+    ],
+    "transformed": [
+      364
+    ],
+    "or": [
+      365,
+      407
+    ],
+    "outdated": [
+      367
+    ],
+    "2030.": [
+      369,
+      410
+    ],
+    "same": [
+      371
+    ],
+    "report": [
+      372
+    ],
+    "identifies": [
+      373
+    ],
+    "gaps": [
+      375
+    ],
+    "leading": [
+      378
+    ],
+    "barrier": [
+      379
+    ],
+    "business": [
+      381
+    ],
+    "transformation,": [
+      382
+    ],
+    "63%": [
+      384
+    ],
+    "surveyed": [
+      386
+    ],
+    "employers": [
+      387
+    ],
+    "citing": [
+      388
+    ],
+    "them": [
+      389
+    ],
+    "obstacle.": [
+      393
+    ],
+    "reports": [
+      396
+    ],
+    "59": [
+      398
+    ],
+    "out": [
+      399
+    ],
+    "every": [
+      401
+    ],
+    "100": [
+      402
+    ],
+    "workers": [
+      403
+    ],
+    "require": [
+      405
+    ],
+    "BMSICF112": [
+      411
+    ]
+  },
+  "discovered_on": "2026-12-12",
+  "status": "Approved",
+  "approved_by": "mrryf",
+  "approved_on": "2026-12-12",
+  "integration": {
+    "run_id": "flow2-2026-12-12T1821Z",
+    "integrated_on": "2026-12-12"
+  }
+}

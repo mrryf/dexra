@@ -1,0 +1,27 @@
+{
+  "id": "F-W7225827096-01",
+  "record_type": "finding",
+  "schema_version": "1",
+  "source_id": "S-W7225827096",
+  "research_question": "How are information overload, system overload and communication overload associated with agentic AI dependence, and what role do system attributes (reliability, flexibility, integrability) and trust in agentic AI play?",
+  "claim": "Information overload, system overload and communication overload are each positively associated with employees' perceived functional work dependence on agentic AI tools. The authors read this as reliance being related more closely to environmental strain than to enthusiasm for the system.",
+  "method": "survey",
+  "sample": "292 employees",
+  "region": null,
+  "context": "Organizations in which employees use AI tools with agentic or semi-agentic workplace functions",
+  "facet": "F4",
+  "impact_type": "Nutzung",
+  "lever_type": "Informationsfluss",
+  "direction": "more information, system and communication overload, more dependence on agentic AI",
+  "limitations": null,
+  "agent_note": "Facet F4 chosen because the cause is overload; the outcome, dependence on agentic AI, belongs to F2. Dependence is classified as Nutzung because the abstract defines it as functional work dependence on the tools, not as a strain outcome, although the title speaks of adverse outcomes. System overload would also fit F3. The abstract says 'survey data' without naming the design as cross-sectional.",
+  "quote": "The findings show that all three overload forms are positively associated with dependence",
+  "cross_check": {
+    "result": "agrees",
+    "note": null
+  },
+  "extraction": {
+    "run_id": "flow2-2026-12-12T1821Z",
+    "extracted_on": "2026-12-12"
+  }
+}

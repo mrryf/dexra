@@ -1,0 +1,27 @@
+{
+  "id": "F-W7250209362-02",
+  "record_type": "finding",
+  "schema_version": "1",
+  "source_id": "S-W7250209362",
+  "research_question": "What challenges and opportunities are associated with reskilling and upskilling in the digital era?",
+  "claim": "The study names lack of time, training costs, resistance to change, limited access to suitable learning programmes and the difficulty of keeping up with rapidly changing technologies as common challenges that employees and organisations face in reskilling and upskilling.",
+  "method": null,
+  "sample": null,
+  "region": null,
+  "context": "Employees and organisations adapting to technological change; no sector specified",
+  "facet": "F5",
+  "impact_type": "Nutzung",
+  "lever_type": "Befähigung",
+  "direction": "barriers such as lack of time, cost, resistance and limited access hinder skill development",
+  "limitations": null,
+  "agent_note": "The abstract says the study \"explores\" these challenges and gives no data, method or sample, so they are named rather than measured. No impact type fits well: I chose Nutzung because the challenges are barriers to taking up learning, not a measured psychological or performance effect. The difficulty of keeping up with changing technologies is close to techno-uncertainty, which would point to Belastung, but the abstract does not frame it as strain.",
+  "quote": "The study also explores some of the common challenges faced by employees and organizations, such as lack of time, training costs, resistance to change, limited access to suitable learning programs, and the difficulty of keeping up with rapidly changing technologies.",
+  "cross_check": {
+    "result": "agrees",
+    "note": null
+  },
+  "extraction": {
+    "run_id": "flow2-2026-12-12T1821Z",
+    "extracted_on": "2026-12-12"
+  }
+}

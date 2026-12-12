@@ -1,0 +1,27 @@
+{
+  "id": "F-W7134927776-02",
+  "record_type": "finding",
+  "schema_version": "1",
+  "source_id": "S-W7134927776",
+  "research_question": "What are the structural relationships among digital detox, techno-overload, work-related variables (burnout, work engagement, performance) and personality-related resources (Big Five traits, resilience, self-control) in knowledge workers?",
+  "claim": "Digital detox held a relatively peripheral position in the network. Its negative associations with burnout and conscientiousness and its positive associations with self-control and engagement remained weak after controlling for the other variables, which the authors read as suggesting a complementary, context-dependent strategy and not a central component.",
+  "method": "network analysis (regularized partial correlation network)",
+  "sample": "413 Slovak knowledge workers",
+  "region": "Slovakia",
+  "context": "knowledge work in ICT-intensive work environments",
+  "facet": "F4",
+  "impact_type": "Belastung",
+  "lever_type": "Informationsfluss",
+  "direction": "digital detox weakly linked to less burnout and more engagement; peripheral in the network",
+  "limitations": null,
+  "agent_note": "Digital detox is an individual coping behaviour, not a property of the provided digital workplace, so no lever type fits well. Informationsfluss is the nearest value because the abstract frames detox as a way of coping with techno-overload; F4 follows the same reasoning. The finding touches two impact types: Belastung (burnout) was chosen, and the engagement association would be Positiv.",
+  "quote": "The results indicated that digital detox occupied a relatively peripheral position within the network. Although it demonstrated negative associations with burnout and conscientiousness and positive associations with self-control and engagement, these relationships remained weak after controlling for other variables",
+  "cross_check": {
+    "result": "agrees",
+    "note": null
+  },
+  "extraction": {
+    "run_id": "flow2-2026-12-12T1821Z",
+    "extracted_on": "2026-12-12"
+  }
+}

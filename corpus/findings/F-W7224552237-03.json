@@ -1,0 +1,27 @@
+{
+  "id": "F-W7224552237-03",
+  "record_type": "finding",
+  "schema_version": "1",
+  "source_id": "S-W7224552237",
+  "research_question": "What is the perceived impact of digital tools on employee engagement and productivity, and what are the major benefits and challenges associated with their use?",
+  "claim": "Alongside the perceived benefits, digital fatigue, information overload, inadequate training, privacy concerns and excessive monitoring remain important challenges of digital tool use at work.",
+  "method": "Quantitative survey with a structured questionnaire, supported by insights from existing literature",
+  "sample": "110 respondents working across different sectors",
+  "region": null,
+  "context": "Employees across different sectors using workplace digital tools",
+  "facet": "F4",
+  "impact_type": "Belastung",
+  "lever_type": "Informationsfluss",
+  "direction": "digital tool use, also digital fatigue and information overload",
+  "limitations": null,
+  "agent_note": "The list of challenges spans several facets. F4 and Informationsfluss were chosen because digital fatigue and information overload are the strain-related items; inadequate training would be F5 and Befähigung, and privacy concerns and excessive monitoring fall under the scope exclusion for digital monitoring. The abstract gives no figures for the challenges and does not say whether they come from the survey or from the literature. The closing conclusion, that benefits depend on training, thoughtful implementation, tool integration, well-being practices and transparent management, is stated as a conclusion without a reported test and was not extracted as a separate finding.",
+  "quote": "At the same time, digital fatigue, information overload, inadequate training, privacy concerns, and excessive monitoring remain important challenges.",
+  "cross_check": {
+    "result": "agrees",
+    "note": null
+  },
+  "extraction": {
+    "run_id": "flow2-2026-12-12T1821Z",
+    "extracted_on": "2026-12-12"
+  }
+}

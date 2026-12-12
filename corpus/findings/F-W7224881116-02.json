@@ -1,0 +1,27 @@
+{
+  "id": "F-W7224881116-02",
+  "record_type": "finding",
+  "schema_version": "1",
+  "source_id": "S-W7224881116",
+  "research_question": "What are the level, sources and consequences of technostress among employees of the financial sector in Indore, Madhya Pradesh?",
+  "claim": "Overall technostress reduced job satisfaction and perceived productivity among financial-sector employees. Work exhaustion carried about half of the effect on job satisfaction.",
+  "method": "Structured questionnaire survey",
+  "sample": "384 employees from public sector banks, private sector banks, non-banking financial companies and insurance firms, and co-operative and small finance banks",
+  "region": "Indore, Madhya Pradesh, India",
+  "context": "Banking and financial services sector",
+  "facet": "F1",
+  "impact_type": "Positiv",
+  "lever_type": "Werkzeug",
+  "direction": "more overall technostress, lower job satisfaction and lower perceived productivity; partly through work exhaustion",
+  "limitations": null,
+  "agent_note": "The claim keeps the abstract's causal verb ('reduced'), although the stated design is a questionnaire survey. The finding covers two outcome kinds: job satisfaction (Positiv) and perceived productivity (Organisational). Positiv was chosen because the mediation result concerns job satisfaction. F1 was chosen because the predictor is the overall technostress score, not a single creator; no lever type fits a composite score well, so Werkzeug is a weak fit. The abstract does not name the analysis used for the mediation.",
+  "quote": "Overall technostress reduced job satisfaction and perceived productivity, with work exhaustion carrying about half of its effect on job satisfaction.",
+  "cross_check": {
+    "result": "agrees",
+    "note": null
+  },
+  "extraction": {
+    "run_id": "flow2-2026-12-12T1821Z",
+    "extracted_on": "2026-12-12"
+  }
+}

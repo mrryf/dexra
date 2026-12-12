@@ -1,0 +1,27 @@
+{
+  "id": "F-W7250241477-03",
+  "record_type": "finding",
+  "schema_version": "1",
+  "source_id": "S-W7250241477",
+  "research_question": null,
+  "claim": "The chapter concludes that responsible AI integration should be assessed not only by efficiency but also by whether employees can govern AI and continue critical work when AI support fails.",
+  "method": "conceptual analysis (book chapter, critical perspective)",
+  "sample": null,
+  "region": null,
+  "context": "AI embedded in organizational work and decision-making",
+  "facet": "F2",
+  "impact_type": "Organisational",
+  "lever_type": "Befähigung",
+  "direction": "assess AI integration by employees' ability to govern AI and work without it, not by efficiency alone",
+  "limitations": null,
+  "agent_note": "This conclusion follows from the Human Competence-Oversight-Resilience (HCOR) Framework the chapter proposes; the framework is not listed as a separate finding because the abstract only names its components. The abstract also lists surveillance among the topics analysed, which the scope excludes, but it is not the focus of this conclusion.",
+  "quote": "Responsible AI integration should therefore be assessed not only by efficiency, but also by whether employees can govern AI and continue critical work when support fails",
+  "cross_check": {
+    "result": "agrees",
+    "note": null
+  },
+  "extraction": {
+    "run_id": "flow2-2026-12-12T1821Z",
+    "extracted_on": "2026-12-12"
+  }
+}

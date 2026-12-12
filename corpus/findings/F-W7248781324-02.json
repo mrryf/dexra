@@ -1,0 +1,27 @@
+{
+  "id": "F-W7248781324-02",
+  "record_type": "finding",
+  "schema_version": "1",
+  "source_id": "S-W7248781324",
+  "research_question": "What associations exist between workplace AI and employees' psychological outcomes, and which factors are associated with variation in these relationships?",
+  "claim": "AI-related job insecurity, AI awareness, technostress and fear of being left behind were associated with adverse outcomes among employees, including anxiety, exhaustion and burnout.",
+  "method": "systematic review reported in accordance with PRISMA 2020, with narrative synthesis",
+  "sample": "eleven primary quantitative studies synthesized narratively; one scoping review examined separately",
+  "region": null,
+  "context": "AI in the workplace; employees",
+  "facet": "F2",
+  "impact_type": "Belastung",
+  "lever_type": "Werkzeug",
+  "direction": "more AI-related job insecurity, AI awareness, technostress and fear of being left behind, more anxiety, exhaustion and burnout",
+  "limitations": "Predominantly cross-sectional or short-lagged self-report designs limit causal inference. Findings varied across studies and some associations were nonsignificant.",
+  "agent_note": "Part of this finding touches a scope exclusion: AI-related job insecurity, and probably AI awareness, concern fear of job loss through AI, which the scope excludes because the digital workplace cannot act on it. The abstract reports these together with technostress and fear of being left behind in one sentence, so they cannot be separated here. The lever type is a weak fit: the predictors are employee perceptions of AI rather than a property of a tool. 'Werkzeug' was chosen because the perceptions relate to the AI tools introduced at work; 'Befähigung' could apply to fear of being left behind.",
+  "quote": "AI-related job insecurity, AI awareness, technostress, and fear of being left behind were associated with adverse outcomes, including anxiety, exhaustion, and burnout.",
+  "cross_check": {
+    "result": "agrees",
+    "note": null
+  },
+  "extraction": {
+    "run_id": "flow2-2026-12-12T1821Z",
+    "extracted_on": "2026-12-12"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "id": "F-W7247671908-01",
+  "record_type": "finding",
+  "schema_version": "1",
+  "source_id": "S-W7247671908",
+  "research_question": "How do perceptions of generative AI's agentic capability and of controllability loss shape people's differing evaluations of their own GenAI use versus that of others?",
+  "claim": "People apply a double standard to GenAI use: perceiving GenAI as agentically capable drives their own adoption, but it does not make them more accepting of collaborators who use GenAI.",
+  "method": "2 × 2 between-subject experiment, analysed with structural equation modeling",
+  "sample": "245 participants",
+  "region": null,
+  "context": "Collaboration in knowledge work with generative AI",
+  "facet": "F2",
+  "impact_type": "Nutzung",
+  "lever_type": "Werkzeug",
+  "direction": "higher perceived agentic capability, more own adoption; no effect on acceptance of GenAI-using collaborators",
+  "limitations": null,
+  "agent_note": "The abstract does not say whether the 245 participants are employees; the work context comes only from the framing as knowledge work and collaboration. Lever set to Werkzeug because the cause is a perceived property of the GenAI tool; Software would also be defensible.",
+  "quote": "perceived agentic capability drives their own adoption but not acceptance of GenAI-using collaborators",
+  "cross_check": {
+    "result": "agrees",
+    "note": null
+  },
+  "extraction": {
+    "run_id": "flow2-2026-12-12T1821Z",
+    "extracted_on": "2026-12-12"
+  }
+}

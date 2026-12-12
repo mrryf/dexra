@@ -1,0 +1,27 @@
+{
+  "id": "F-W7224881116-03",
+  "record_type": "finding",
+  "schema_version": "1",
+  "source_id": "S-W7224881116",
+  "research_question": null,
+  "claim": "Organisational technical support weakened the link between technostress and work exhaustion among financial-sector employees.",
+  "method": "Structured questionnaire survey",
+  "sample": "384 employees from public sector banks, private sector banks, non-banking financial companies and insurance firms, and co-operative and small finance banks",
+  "region": "Indore, Madhya Pradesh, India",
+  "context": "Banking and financial services sector",
+  "facet": "F3",
+  "impact_type": "Belastung",
+  "lever_type": "Befähigung",
+  "direction": "more organisational technical support, weaker link between technostress and exhaustion",
+  "limitations": null,
+  "agent_note": "F3 was chosen because its coverage names support. The lever types have no entry for technical support; Befähigung is the closest, as support enables employees to use the tools. Technical support is a moderator here, not the cause under study. The abstract does not name the analysis used for the moderation.",
+  "quote": "Organisational technical support weakened the link between technostress and exhaustion.",
+  "cross_check": {
+    "result": "agrees",
+    "note": null
+  },
+  "extraction": {
+    "run_id": "flow2-2026-12-12T1821Z",
+    "extracted_on": "2026-12-12"
+  }
+}

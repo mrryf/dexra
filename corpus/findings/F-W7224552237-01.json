@@ -1,0 +1,27 @@
+{
+  "id": "F-W7224552237-01",
+  "record_type": "finding",
+  "schema_version": "1",
+  "source_id": "S-W7224552237",
+  "research_question": "What is the perceived impact of digital tools on employee engagement and productivity, and what are the major benefits and challenges associated with their use?",
+  "claim": "Employees perceive digital tools as raising their productivity: 93.58% of valid respondents reported that digital tools increased their productivity significantly or to some extent, and perceived productivity scores were significantly above a neutral benchmark. The result rests on self-reported perception, not on measured productivity.",
+  "method": "Quantitative survey with a structured questionnaire; frequency and percentage analysis and one-sample right-tailed t-tests against a neutral benchmark",
+  "sample": "110 respondents working across different sectors; percentages refer to valid respondents, whose number is not given",
+  "region": null,
+  "context": "Employees across different sectors using workplace digital tools (communication platforms, project management systems, HR analytics, digital learning platforms, feedback applications)",
+  "facet": "F1",
+  "impact_type": "Organisational",
+  "lever_type": "Werkzeug",
+  "direction": "digital tool use, higher perceived productivity",
+  "limitations": null,
+  "agent_note": "Facet F1 because the abstract treats digital tools as a whole and does not separate the tool types. The abstract names no limitations; the outcome is self-perceived and tested only against a neutral scale midpoint, without a comparison group.",
+  "quote": "Furthermore, 93.58% of valid respondents reported that digital tools increased their productivity either significantly or to some extent.",
+  "cross_check": {
+    "result": "agrees",
+    "note": null
+  },
+  "extraction": {
+    "run_id": "flow2-2026-12-12T1821Z",
+    "extracted_on": "2026-12-12"
+  }
+}

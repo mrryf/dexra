@@ -1,0 +1,27 @@
+{
+  "id": "F-W7250355078-02",
+  "record_type": "finding",
+  "schema_version": "1",
+  "source_id": "S-W7250355078",
+  "research_question": "Does the association between favorable GenAI appraisals and technology insecurity vary with leader-reported organizational ambidexterity?",
+  "claim": "Evidence that leader-reported organizational ambidexterity moderates the acceptance-insecurity association was inconsistent. Intervals for the interaction and the moderated-mediation index included zero in the primary full-sample model and were entirely negative only in the screened sample, so the authors call the moderation suggestive.",
+  "method": "Matched employee and leader survey; cross-level first-stage moderated mediation model",
+  "sample": "656 employees nested within 149 leader-linked work units",
+  "region": null,
+  "context": null,
+  "facet": "F2",
+  "impact_type": "Belastung",
+  "lever_type": "Werkzeug",
+  "direction": "negative interaction and moderated-mediation index in the screened sample only; inconclusive in the full sample",
+  "limitations": "The moderation was not supported in the primary full-sample model and is described as suggestive. The underlying appraisal-insecurity association is itself sensitive to the measurement specification.",
+  "agent_note": "The moderator, organizational ambidexterity, is an organisational property outside the provided digital workplace, so no lever type fits this finding well. Werkzeug is kept for consistency with the first finding, because the predictor is the appraisal of a GenAI tool.",
+  "quote": "For the interaction and moderated-mediation index, finite-company intervals included zero in the primary full-sample model but were entirely negative across the tested specifications in the screened sample.",
+  "cross_check": {
+    "result": "agrees",
+    "note": null
+  },
+  "extraction": {
+    "run_id": "flow2-2026-12-12T1821Z",
+    "extracted_on": "2026-12-12"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "id": "F-W7250241477-01",
+  "record_type": "finding",
+  "schema_version": "1",
+  "source_id": "S-W7250241477",
+  "research_question": null,
+  "claim": "The chapter identifies dependence on AI as a less visible risk of AI adoption: it can weaken human competence and leave essential work vulnerable when AI is unreliable or unavailable.",
+  "method": "conceptual analysis (book chapter, critical perspective)",
+  "sample": null,
+  "region": null,
+  "context": "AI embedded in organizational work and decision-making",
+  "facet": "F2",
+  "impact_type": "Organisational",
+  "lever_type": "Befähigung",
+  "direction": "more dependence on AI, weaker human competence, essential work more vulnerable when AI fails",
+  "limitations": null,
+  "agent_note": "No impact type fits well: the effect is loss of human competence and continuity of work, not a psychological strain, so Organisational is the closest value. The abstract presents this as a risk the chapter examines, with no empirical evidence. Lever set to Befähigung because the risk concerns competence; Werkzeug (reliability of the AI tool) would also be defensible.",
+  "quote": "dependence that can weaken human competence and make essential work vulnerable when AI is unreliable or unavailable",
+  "cross_check": {
+    "result": "agrees",
+    "note": null
+  },
+  "extraction": {
+    "run_id": "flow2-2026-12-12T1821Z",
+    "extracted_on": "2026-12-12"
+  }
+}

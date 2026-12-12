@@ -1,0 +1,27 @@
+{
+  "id": "F-W7225330981-01",
+  "record_type": "finding",
+  "schema_version": "1",
+  "source_id": "S-W7225330981",
+  "research_question": "What effect does digital exhaustion have on employee engagement under hybrid working conditions in IT companies?",
+  "claim": "Among IT professionals in hybrid work, digital exhaustion has a significant impact on employee engagement, workplace productivity, employee motivation and job satisfaction. The abstract does not state the direction or the size of the effect.",
+  "method": "Quantitative study with a structured survey; correlation analysis, regression modelling and descriptive statistics",
+  "sample": "250 IT professionals",
+  "region": null,
+  "context": "Hybrid work in the IT sector",
+  "facet": "F4",
+  "impact_type": "Positiv",
+  "lever_type": "Informationsfluss",
+  "direction": "Significant impact of digital exhaustion on engagement, productivity, motivation and job satisfaction; direction not stated in the abstract",
+  "limitations": null,
+  "agent_note": "Facet F4 because the abstract defines digital exhaustion through constant digital activity, online interaction, connection and technological overload. Impact type 'Positiv' because engagement is the main outcome and job satisfaction is also named; productivity would be 'Organisational'. Lever type 'Informationsfluss' is the closest fit, as the abstract names no specific tool or lever beyond communication overload. The abstract says only 'significant impact'; a negative direction is implied by the framing but not stated. The setting is hybrid work, and the abstract addresses its recommendations to HR and leadership.",
+  "quote": "Digital exhaustion has a significant impact on employee engagement, workplace productivity, employee motivation, and job satisfaction, as evidenced by results.",
+  "cross_check": {
+    "result": "disputed",
+    "note": "The impact_type is 'Positiv', but the abstract describes digital exhaustion as psychological, emotional and cognitive overload. It states no direction for the effect on engagement, and the finding's own claim and direction fields say so. A 'Positiv' label implies a direction the abstract does not give. All other fields and the quote are supported."
+  },
+  "extraction": {
+    "run_id": "flow2-2026-12-12T1821Z",
+    "extracted_on": "2026-12-12"
+  }
+}

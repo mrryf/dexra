@@ -1,0 +1,27 @@
+{
+  "id": "F-W7250209362-01",
+  "record_type": "finding",
+  "schema_version": "1",
+  "source_id": "S-W7250209362",
+  "research_question": "What challenges and opportunities are associated with reskilling and upskilling in the digital era?",
+  "claim": "The study concludes that reskilling and upskilling can help employees stay relevant and confident in a changing job market, and can enable organisations to build a skilled, adaptable and productive workforce.",
+  "method": null,
+  "sample": null,
+  "region": null,
+  "context": "Employees and organisations adapting to technological change; no sector specified",
+  "facet": "F5",
+  "impact_type": "Organisational",
+  "lever_type": "Befähigung",
+  "direction": "more reskilling and upskilling, more employee relevance and confidence, a more skilled and productive workforce",
+  "limitations": null,
+  "agent_note": "The abstract names no study design, sample, data or region, and the conclusion is worded as a possibility (\"can help\"), so it is unclear whether it rests on empirical evidence. The claim mixes an employee effect (relevant, confident) with an organisational one (productive workforce); I chose Organisational because the abstract also names job performance, but Positiv would be defensible. The abstract also stresses that organisations should provide continuous learning opportunities and a culture that encourages skill development; I did not list this as a separate finding because it is a recommendation, and the culture part lies outside the provided digital workplace. The abstract field also contains the author details and the start of the introduction; the World Economic Forum figures there are cited background, not findings of this study.",
+  "quote": "Overall, reskilling and upskilling can help employees remain relevant and confident in a changing job market while enabling organizations to build a skilled, adaptable, and productive workforce.",
+  "cross_check": {
+    "result": "agrees",
+    "note": null
+  },
+  "extraction": {
+    "run_id": "flow2-2026-12-12T1821Z",
+    "extracted_on": "2026-12-12"
+  }
+}

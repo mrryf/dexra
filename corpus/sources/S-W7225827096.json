@@ -1,0 +1,547 @@
+{
+  "id": "S-W7225827096",
+  "record_type": "source",
+  "schema_version": "1",
+  "candidate_id": "C-W7225827096",
+  "openalex_id": "W7225827096",
+  "title": "Navigating digital strain: The role of overload, trust, and agentic AI dependence in predicting employee adverse outcomes",
+  "authors": [
+    "Mai Nguyen",
+    "Tuan Phong Nham",
+    "Rsha Alghafes",
+    "Vikram Kumar Sharma",
+    "Gabriella Imre"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-11-01",
+  "type": "article",
+  "language": "en",
+  "doi": "10.1016/j.actpsy.2026.107956",
+  "no_doi": false,
+  "url": "https://doi.org/10.1016/j.actpsy.2026.107956",
+  "found_on": "Acta Psychologica",
+  "research_tier": 1,
+  "abstract_inverted_index": {
+    "Agentic": [
+      0
+    ],
+    "artificial": [
+      1
+    ],
+    "intelligence": [
+      2
+    ],
+    "(AI)": [
+      3
+    ],
+    "systems": [
+      4,
+      26,
+      133,
+      212
+    ],
+    "are": [
+      5,
+      70,
+      103
+    ],
+    "increasingly": [
+      6
+    ],
+    "deployed": [
+      7
+    ],
+    "in": [
+      8,
+      88,
+      147
+    ],
+    "organizations": [
+      9,
+      202
+    ],
+    "to": [
+      10,
+      115,
+      119,
+      192,
+      203
+    ],
+    "autonomously": [
+      11
+    ],
+    "plan,": [
+      12
+    ],
+    "coordinate,": [
+      13
+    ],
+    "and": [
+      14,
+      21,
+      67,
+      86,
+      158,
+      169,
+      186,
+      210
+    ],
+    "execute": [
+      15
+    ],
+    "work": [
+      16,
+      42
+    ],
+    "tasks.": [
+      17
+    ],
+    "Yet,": [
+      18
+    ],
+    "the": [
+      19,
+      59,
+      77,
+      152,
+      163,
+      199
+    ],
+    "behavioral": [
+      20,
+      194
+    ],
+    "organizational": [
+      22
+    ],
+    "consequences": [
+      23
+    ],
+    "of": [
+      24,
+      79,
+      140,
+      175
+    ],
+    "such": [
+      25
+    ],
+    "remain": [
+      27
+    ],
+    "underexplored.": [
+      28
+    ],
+    "Drawing": [
+      29
+    ],
+    "on": [
+      30,
+      44
+    ],
+    "Technostress": [
+      31,
+      188
+    ],
+    "Theory,": [
+      32
+    ],
+    "this": [
+      33
+    ],
+    "study": [
+      34,
+      172
+    ],
+    "conceptualizes": [
+      35
+    ],
+    "agentic": [
+      36,
+      48,
+      73,
+      89,
+      176
+    ],
+    "AI": [
+      37,
+      45,
+      74,
+      90,
+      177,
+      208
+    ],
+    "dependence": [
+      38,
+      43,
+      180
+    ],
+    "as": [
+      39,
+      91,
+      181
+    ],
+    "perceived": [
+      40
+    ],
+    "functional": [
+      41
+    ],
+    "tools": [
+      46
+    ],
+    "with": [
+      47,
+      72,
+      106,
+      128,
+      137
+    ],
+    "or": [
+      49
+    ],
+    "semi-agentic": [
+      50
+    ],
+    "workplace": [
+      51
+    ],
+    "functions.": [
+      52
+    ],
+    "Using": [
+      53
+    ],
+    "survey": [
+      54
+    ],
+    "data": [
+      55
+    ],
+    "from": [
+      56
+    ],
+    "292": [
+      57
+    ],
+    "employees,": [
+      58
+    ],
+    "research": [
+      60
+    ],
+    "examines": [
+      61
+    ],
+    "how": [
+      62
+    ],
+    "information": [
+      63,
+      167
+    ],
+    "overload,": [
+      64,
+      66,
+      206
+    ],
+    "system": [
+      65,
+      81,
+      120
+    ],
+    "communication": [
+      68,
+      156
+    ],
+    "overload": [
+      69,
+      101,
+      157,
+      168
+    ],
+    "associated": [
+      71,
+      105,
+      136
+    ],
+    "dependence,": [
+      75,
+      107,
+      129
+    ],
+    "alongside": [
+      76
+    ],
+    "role": [
+      78
+    ],
+    "key": [
+      80
+    ],
+    "attributes": [
+      82
+    ],
+    "(reliability,": [
+      83
+    ],
+    "flexibility,": [
+      84
+    ],
+    "integrability)": [
+      85
+    ],
+    "trust": [
+      87
+    ],
+    "a": [
+      92,
+      125,
+      182
+    ],
+    "contextual": [
+      93
+    ],
+    "moderator.": [
+      94
+    ],
+    "The": [
+      95,
+      171
+    ],
+    "findings": [
+      96
+    ],
+    "show": [
+      97
+    ],
+    "that": [
+      98,
+      109,
+      131,
+      213
+    ],
+    "all": [
+      99
+    ],
+    "three": [
+      100
+    ],
+    "forms": [
+      102
+    ],
+    "positively": [
+      104
+    ],
+    "suggesting": [
+      108
+    ],
+    "reliance": [
+      110
+    ],
+    "is": [
+      111
+    ],
+    "related": [
+      112
+    ],
+    "more": [
+      113
+    ],
+    "closely": [
+      114
+    ],
+    "environmental": [
+      116
+    ],
+    "strain": [
+      117,
+      191
+    ],
+    "than": [
+      118,
+      216
+    ],
+    "enthusiasm.": [
+      121
+    ],
+    "Flexibility": [
+      122
+    ],
+    "unexpectedly": [
+      123
+    ],
+    "showed": [
+      124
+    ],
+    "negative": [
+      126
+    ],
+    "association": [
+      127,
+      154,
+      165
+    ],
+    "indicating": [
+      130
+    ],
+    "customizable": [
+      132
+    ],
+    "may": [
+      134
+    ],
+    "be": [
+      135
+    ],
+    "greater": [
+      138
+    ],
+    "preservation": [
+      139
+    ],
+    "human": [
+      141,
+      219
+    ],
+    "agency.": [
+      142
+    ],
+    "Trust": [
+      143
+    ],
+    "moderated": [
+      144
+    ],
+    "these": [
+      145
+    ],
+    "associations": [
+      146
+    ],
+    "nuanced": [
+      148
+    ],
+    "ways:": [
+      149
+    ],
+    "it": [
+      150
+    ],
+    "strengthened": [
+      151
+    ],
+    "positive": [
+      153,
+      164
+    ],
+    "between": [
+      155,
+      166
+    ],
+    "high": [
+      159
+    ],
+    "integrability,": [
+      160
+    ],
+    "while": [
+      161
+    ],
+    "weakening": [
+      162
+    ],
+    "dependence.": [
+      170
+    ],
+    "advances": [
+      173
+    ],
+    "theorization": [
+      174
+    ],
+    "by": [
+      178
+    ],
+    "reframing": [
+      179
+    ],
+    "dual": [
+      183
+    ],
+    "coping-risk": [
+      184
+    ],
+    "mechanism": [
+      185
+    ],
+    "extends": [
+      187
+    ],
+    "Theory": [
+      189
+    ],
+    "beyond": [
+      190
+    ],
+    "include": [
+      193
+    ],
+    "adaptation.": [
+      195
+    ],
+    "Practical": [
+      196
+    ],
+    "implications": [
+      197
+    ],
+    "highlight": [
+      198
+    ],
+    "need": [
+      200
+    ],
+    "for": [
+      201
+    ],
+    "manage": [
+      204
+    ],
+    "digital": [
+      205
+    ],
+    "calibrate": [
+      207
+    ],
+    "delegation,": [
+      209
+    ],
+    "design": [
+      211
+    ],
+    "enhance,": [
+      214
+    ],
+    "rather": [
+      215
+    ],
+    "substitute": [
+      217
+    ],
+    "for,": [
+      218
+    ],
+    "autonomy.": [
+      220
+    ]
+  },
+  "discovered_on": "2026-12-12",
+  "status": "Approved",
+  "approved_by": "mrryf",
+  "approved_on": "2026-12-12",
+  "integration": {
+    "run_id": "flow2-2026-12-12T1821Z",
+    "integrated_on": "2026-12-12"
+  }
+}

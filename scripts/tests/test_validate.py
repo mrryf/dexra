@@ -68,6 +68,8 @@ class Refused(RepoCase):
             ("passed although an exclusion signal is named", "candidates",
              self.candidate(screening=screening(signals=["digital_as_treatment"])),
              "screening.passed: must be true exactly when"),
+            ("facets that do not fit the facet criterion", "candidates",
+             self.candidate(screening=dict(screening(), facets=[])), "screening.facets: the facet criterion is 'met'"),
             ("recommendation after failed screening", "candidates",
              self.candidate(screening=screening(passed=False, impact="not_met")),
              "recommendation: a hit that fails screening gets none"),

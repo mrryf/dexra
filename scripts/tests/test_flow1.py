@@ -148,7 +148,7 @@ class Flow1(GitCase):
         candidates.save(self.root / "candidates" / "C-W1.json", decided)
         self.result(1, "screening", {
             "criteria": {"work_context": "met", "facet": "met", "impact": "met", "digital_lever": "unclear"},
-            "exclusion_signals": [], "passed": False,
+            "facets": ["F4", "F2", "F4"], "exclusion_signals": [], "passed": False,
             "decision": {"status": "Approved", "decided_by": "Agent", "decided_on": "2026-12-12", "note": ""}})
         self.result(1, "recommendation", {"value": "Consider inclusion", "reason": "The lever is unclear."})
 
@@ -156,6 +156,7 @@ class Flow1(GitCase):
         self.assertEqual((code, out), (0, "C-W1\tscreening\nC-W1\trecommendation\n"))
         record = self.record(1)
         self.assertTrue(record["screening"]["passed"])  # worked out by the script, not taken from the file
+        self.assertEqual(record["screening"]["facets"], ["F2", "F4"])
         self.assertEqual(record["recommendation"]["value"], "Consider inclusion")
         self.assertEqual(record["decision"], decided["decision"])
         self.assertIn("| [C-W1](candidates/C-W1.json) | Study 1 | 2026 | Consider inclusion |",
@@ -176,10 +177,15 @@ class Flow1(GitCase):
     def test_refused_results(self):
         self.search()
         failing = {"criteria": {"work_context": "not_met", "facet": "met", "impact": "met", "digital_lever": "met"},
-                   "exclusion_signals": []}
+                   "facets": ["F4"], "exclusion_signals": []}
         for name, number, kind, content, fragment in (
             ("verdict outside the list", 1, "screening",
-             {"criteria": dict(failing["criteria"], impact="yes"), "exclusion_signals": []}, "'yes' is not allowed"),
+             dict(failing, criteria=dict(failing["criteria"], impact="yes")), "'yes' is not allowed"),
+            ("no facets named", 1, "screening",
+             {"criteria": failing["criteria"], "exclusion_signals": []}, "facets"),
+            ("facet criterion met without a facet", 1, "screening", dict(failing, facets=[]), "at least one facet"),
+            ("facet criterion not met with a facet", 1, "screening",
+             dict(failing, criteria=dict(failing["criteria"], facet="not_met")), "no facet can be named"),
             ("not an object", 1, "screening", ["met"], "must be a JSON object"),
             ("screening of a hit without abstract", 3, "screening", failing, "a hit without abstract is not screened"),
             ("recommendation before screening", 1, "recommendation",

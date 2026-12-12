@@ -50,7 +50,8 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
-from dexra_records import check_schema, load_json, load_schema, rebuild_abstract, record_files  # noqa: E402
+from dexra_records import (check_schema, facets_problem, load_json, load_schema,  # noqa: E402
+                           rebuild_abstract, record_files)
 
 RUN_ID = re.compile(r"flow[12]-[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{4}Z")
 EMPTY_DECISION = {"status": "", "decided_by": "", "decided_on": "", "note": ""}
@@ -143,10 +144,13 @@ def apply_results(root: Path, run_id: str) -> tuple[list[str], list[str]]:
             elif kind == "recommendation" and not (record["screening"] or {}).get("passed"):
                 problems = ["only a hit that passed screening gets a recommendation"]
             elif kind == "screening":
-                result = {"criteria": given.get("criteria"),
+                result = {"criteria": given.get("criteria"), "facets": given.get("facets"),
                           "exclusion_signals": given.get("exclusion_signals"), "passed": False}
                 problems = check_schema(result, schema[kind], kind)
+                if not problems and facets_problem(result):
+                    problems = [facets_problem(result)]
                 if not problems:
+                    result["facets"] = sorted(set(result["facets"]))
                     result["passed"] = ("not_met" not in result["criteria"].values()
                                         and not result["exclusion_signals"])
             else:

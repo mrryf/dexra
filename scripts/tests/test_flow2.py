@@ -97,6 +97,18 @@ class Flow2(GitCase):
         # The candidate is in the corpus now, so a new start leaves it alone.
         self.assertEqual(json.loads(self.run_script("start")[1])["candidates"], [])
 
+    def test_a_publication_is_integrated_once(self):
+        self.write("candidates", self.candidate(decision=APPROVED, abstract_inverted_index=ABSTRACT))
+        self.write("candidates", self.candidate(id="C-W200", openalex_id="W200", doi="10.1234/example.200",
+                                                decision=APPROVED, abstract_inverted_index=ABSTRACT))
+        self.commit("one publication, approved under two ids")
+        self.git("checkout", "-q", "-b", "work")
+        code, out, err = self.run_script("start")
+        self.assertEqual((code, json.loads(out)["candidates"]), (1, ["C-W100"]))
+        self.assertIn("C-W200: is the same publication as C-W100", err)
+        # Chosen by name, the other copy is taken.
+        self.assertEqual(json.loads(self.run_script("start", "--candidate", "C-W200")[1])["candidates"], ["C-W200"])
+
     def test_candidate_without_approval_on_main_is_not_integrated(self):
         for name, on_main, on_branch in (
             ("no decision", UNDECIDED, None),

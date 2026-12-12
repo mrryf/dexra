@@ -178,6 +178,28 @@ def normalise_doi(raw) -> str | None:
     return doi if doi.startswith("10.") and "/" in doi else None
 
 
+def work_key(title, authors) -> str | None:
+    """A key that is the same for two records of one publication.
+
+    Built from the normalised title and the set of author name parts: lower
+    case, without accents and punctuation. The order of the names and of
+    their parts does not matter. Returns None when there is too little to
+    compare: no author names, or a title of fewer than four words.
+    """
+    def words(text) -> list[str]:
+        if not isinstance(text, str):
+            return []
+        plain = unicodedata.normalize("NFKD", text)
+        plain = "".join(char for char in plain if not unicodedata.combining(char))
+        return re.findall(r"[a-z0-9]+", plain.lower())
+
+    title_words = words(title)
+    name_parts = sorted({part for name in authors or [] for part in words(name)})
+    if len(title_words) < 4 or not name_parts:
+        return None
+    return " ".join(title_words) + " | " + " ".join(name_parts)
+
+
 def rebuild_abstract(inverted_index) -> str:
     """Rebuild the abstract text from the word index.
 

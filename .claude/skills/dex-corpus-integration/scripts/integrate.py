@@ -10,6 +10,9 @@ start           Lists the candidates that are Approved on the base branch
                 (default: origin/main) and are not in the corpus yet, gives
                 the run its id and writes for each candidate the file
                 .work/<run id>/<candidate id>.txt with title and abstract.
+                A publication is integrated once: a candidate with the same
+                title and authors as a source, or as another approved
+                candidate that was discovered earlier, is left out and named.
                 Prints a JSON summary and saves it as .work/<run id>/start.json.
 check-findings  Checks the findings the extractor returned, saved as
                 .work/<run id>/<candidate id>.findings.json: the fields, the
@@ -42,7 +45,8 @@ ROOT = Path(__file__).resolve().parents[4]
 sys.path.insert(0, str(ROOT / "scripts"))
 
 from approved_check import DEFAULT_BASE, CannotRun, approval_problem, decision_on_base, require_base  # noqa: E402
-from dexra_records import check_schema, load_json, load_schema, rebuild_abstract, record_files  # noqa: E402
+from dexra_records import (check_schema, load_json, load_schema, rebuild_abstract,  # noqa: E402
+                           record_files, work_key)
 from quote_check import quote_problem  # noqa: E402
 
 RUN_ID = re.compile(r"flow2-[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{4}Z")
@@ -68,7 +72,7 @@ def start(root: Path, base: str, only: str | None, now: datetime.datetime) -> tu
     require_base(root, base)
     run_id = now.strftime("flow2-%Y-%m-%dT%H%MZ")
     folder = work_folder(root, run_id)
-    ready, left_out = [], []
+    eligible, left_out = [], []
     for path in record_files(root, "candidate"):
         record = load_json(path)
         candidate_id = record["id"]
@@ -85,6 +89,34 @@ def start(root: Path, base: str, only: str | None, now: datetime.datetime) -> tu
             continue
         if record["abstract_inverted_index"] is None:
             left_out.append(f"{candidate_id}: has no abstract, so no finding can be taken from it")
+            continue
+        eligible.append(record)
+
+    # A publication is integrated once. Of two approved candidates with the
+    # same title and authors, the one discovered first is taken; on a tie,
+    # the one with the smaller id.
+    taken = {}
+    for path in record_files(root, "source"):
+        source = load_json(path)
+        work = work_key(source.get("title"), source.get("authors"))
+        if work is not None:
+            taken[work] = source["id"]
+    twins = {}
+    for record in sorted(eligible, key=lambda item: (item["discovery"]["discovered_on"], item["id"])):
+        work = work_key(record["title"], record["authors"])
+        if work is None:
+            continue
+        if work in taken:
+            twins[record["id"]] = taken[work]
+        else:
+            taken[work] = record["id"]
+
+    ready = []
+    for record in eligible:
+        candidate_id = record["id"]
+        if candidate_id in twins:
+            left_out.append(f"{candidate_id}: is the same publication as {twins[candidate_id]} "
+                            "(same title and authors); a publication is integrated once")
             continue
         folder.mkdir(parents=True, exist_ok=True)
         text = f"Title: {record['title']}\n\nAbstract:\n{rebuild_abstract(record['abstract_inverted_index'])}\n"

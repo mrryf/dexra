@@ -45,6 +45,23 @@ class Deduplication(RepoCase):
         self.assertEqual([hit["openalex_id"] for hit in kept], ["W1", "W4", "W5"])
         self.assertEqual([hit["openalex_id"] for hit in duplicates], ["W2", "W3", "W9"])
 
+    def test_same_title_and_authors(self):
+        first = {"openalex_id": "W1", "doi": "10.1/preprint", "title": "The Calibration Paradox: A Study of Users",
+                 "authors": ["Khanh-Duy Phan", "Bao Quoc Truong-Dinh"]}
+        hits = [
+            first,
+            dict(first, openalex_id="W2", doi="10.1/article", title="The calibration paradox – a study of users",
+                 authors=["Bao Quoc Truong-Dinh", "Phan Khanh Duy"]),          # one publication, second DOI
+            dict(first, openalex_id="W3", doi="10.1/other", authors=["C. Else"]),  # same title, other authors: kept
+            dict(first, openalex_id="W4", doi="10.1/short", title="Editorial"),    # too short to compare: kept
+            dict(first, openalex_id="W5", doi="10.1/second", title="Information Overload in Hybrid Meetings",
+                 authors=["B. Example", "A. Example"]),                            # an existing record
+        ]
+        self.write("candidates", self.candidate())
+        kept, duplicates = dedup.deduplicate(hits, *dedup.known(self.root))
+        self.assertEqual([hit["openalex_id"] for hit in kept], ["W1", "W3", "W4"])
+        self.assertEqual([hit["openalex_id"] for hit in duplicates], ["W2", "W5"])
+
     def test_check_of_the_records(self):
         self.write("candidates", self.candidate(doi=None, no_doi=True))
         self.write("candidates", self.candidate(id="C-W200", openalex_id="W200", doi=None, no_doi=True))
@@ -55,6 +72,16 @@ class Deduplication(RepoCase):
         code, out = quiet(dedup.main, ["check", "--root", str(self.root)])
         self.assertEqual(code, 1)
         self.assertIn("duplicate DOI 10.1234/example.100 in candidate records", out)
+
+        # The same title and authors under two DOIs: refused for sources, not checked for candidates.
+        self.write("candidates", self.candidate(id="C-W200", openalex_id="W200", doi="10.1234/example.200"))
+        self.assertEqual(quiet(dedup.main, ["check", "--root", str(self.root)]), (0, ""))
+        self.write("corpus/sources", copy.deepcopy(SOURCE))
+        self.write("corpus/sources", dict(copy.deepcopy(SOURCE), id="S-W200", openalex_id="W200",
+                                          candidate_id="C-W200", doi="10.1234/example.200"))
+        code, out = quiet(dedup.main, ["check", "--root", str(self.root)])
+        self.assertEqual(code, 1)
+        self.assertIn("same title and authors in source records", out)
 
 
 class Abstracts(RepoCase):

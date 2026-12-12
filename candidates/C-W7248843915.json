@@ -662,9 +662,9 @@
     "reason": "The study is a cross-sectional survey of 297 bank employees in Bangladesh. It tests how FinTech adoption intention, perceived relative advantage, convenience, technical support, HR competency and technostress relate to employees' self-reported service performance. Screening marked all four criteria as met. Most of the causes tested are properties of the provided digital workplace (usable systems, technical support, technostress, enablement). A remedy would therefore mostly lie in the tools and their support, so the remedy test does not place it outside the scope. Two points stay open, which is why this is not a firm inclusion. First, the HR competency dimensions are an HR lever, which sits outside the digital workplace. Second, FinTech adoption may be an industry-specific tool, though the technostress and support constructs are general. Two cautions apply. Cultural cohort: the sample comes from Bangladesh, outside Europe and North America. Single industry: the sample is from private commercial banking with a mostly general subject, and the reviewer should confirm that FinTech is not an industry-bound tool. The narrow-evidence caution does not apply, because the sample is not very small and covers four cities."
   },
   "decision": {
-    "status": "",
-    "decided_by": "",
-    "decided_on": "",
-    "note": ""
+    "status": "Rejected",
+    "decided_by": "mrryf",
+    "decided_on": "2026-12-12",
+    "note": "Not approved in the checklist of pull request #33."
   }
 }

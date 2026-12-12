@@ -509,9 +509,9 @@
     "reason": "The study surveys 250 employees of three pharmaceutical companies. It asks whether AI-enabled analytics, risk assessment, demand forecasting and decision support systems relate to the firm's organizational performance. Work context, facet F2 (AI tools) and a performance-type impact are met. The criterion that tips the value is digital_lever, which screening left unclear. The tools are provided to staff and the remedy it suggests is more tool investment plus employee training, so the remedy test places it inside the digital workplace. Two points stay open. The outcome is firm-level performance, with no psychological or individual-level effect on employees. The work looks like managerial decision-making, and the abstract does not say whether it is general office or knowledge work. Cautions: (1) Cultural cohort: the sample comes from Anambra State, Nigeria, outside Europe and North America. (2) Single industry: all companies are pharmaceutical, and the subject (AI decision tools) is fairly general, so this is not a ground for rejection. The narrow-evidence caution does not apply, because the study covers three companies and 250 respondents, not one site with a very small sample."
   },
   "decision": {
-    "status": "",
-    "decided_by": "",
-    "decided_on": "",
-    "note": ""
+    "status": "Rejected",
+    "decided_by": "mrryf",
+    "decided_on": "2026-12-12",
+    "note": "Not approved in the checklist of pull request #33."
   }
 }

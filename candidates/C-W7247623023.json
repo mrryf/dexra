@@ -1146,9 +1146,9 @@
     "reason": "The study uses a survey of 258 managerial-level employees in Indian micro, small and medium enterprises. It asks how perceived ease of use, security and risk relate to their acceptance of digital banking functions built into ERP software. It meets the work context, facet (F5, technology acceptance) and impact (usage) criteria. The digital lever criterion is also met: ease of use and security are properties of a provided software tool, so the remedy test places a remedy in the digital workplace (simpler, more secure tools). The case stays open for two reasons. The tool is a finance and banking function, which may count as an industry- or task-specific tool under the exclusions, although ERP is general office software and the sample is not tied to one industry. The technology is also largely prospective, since respondents did not necessarily use integrated banking functions, and the findings are associational. The abstract itself says the study covers only the surveyed managerial-level employees and not Indian SMEs in general. Caution, cultural cohort: the sample comes from India, outside Europe and North America. This is not a ground for rejection."
   },
   "decision": {
-    "status": "",
-    "decided_by": "",
-    "decided_on": "",
-    "note": ""
+    "status": "Rejected",
+    "decided_by": "mrryf",
+    "decided_on": "2026-12-12",
+    "note": "Not approved in the checklist of pull request #33."
   }
 }

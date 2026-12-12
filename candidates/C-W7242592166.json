@@ -614,9 +614,9 @@
     "reason": "The study surveys 180 employees and interviews 17 senior managers at the Kenya Revenue Authority headquarters. It tests whether AI-assisted decision support systems, which are tools the organisation provides, are linked to organisational performance. All four criteria are met. The work context is employees in office-based administrative work. The facet is AI tools that change the work (F2, with an adoption and enablement angle). The effect is performance-related. The cause is a property of the provided digital tools. The remedy test places the remedy inside the digital workplace, because the study recommends more investment in AI decision support, employee digital competencies and data governance. The main weakness is that the outcome is institutional performance from perceptions rather than a psychological effect on employees, but the scope accepts performance as an impact type. Cautions: (1) Cultural cohort: the sample is from Kenya, outside Europe and North America, which is not a ground for rejection. (2) Single industry: the sample comes from one public revenue and tax authority and the subject, AI decision support, is general, which is not a ground for rejection. The narrow-evidence caution does not apply, because the study covers one site but has a sample of 180 questionnaires, which is not very small."
   },
   "decision": {
-    "status": "",
-    "decided_by": "",
-    "decided_on": "",
-    "note": ""
+    "status": "Rejected",
+    "decided_by": "mrryf",
+    "decided_on": "2026-12-12",
+    "note": "Not approved in the checklist of pull request #33."
   }
 }

@@ -468,9 +468,9 @@
     "reason": "This cross-sectional survey of 486 librarians in 15 Vietnamese business and finance libraries asks how three knowledge management dimensions (acquisition, dissemination, utilization) relate to task and contextual job performance. It also tests whether job satisfaction mediates those links. The facet (F5, knowledge management) and the impact (job satisfaction and performance) are met. The recommendation stays open on digital_lever, which screening left unclear. Enablement to manage knowledge is a lever in the scope, but the abstract never says whether KM means provided digital tools or systems, or organisational knowledge-sharing practice. If it is the latter, the remedy would lie in how the organisation behaves and the remedy test would point to rejection. The work_context criterion is also unclear: the staff are employees at work, but librarianship may not count as general office or knowledge work. Cautions: Cultural cohort, because the sample is from Vietnam, outside Europe and North America (not a ground for rejection). Single industry, because the sample comes from libraries, a business and finance library setting, with a general KM subject (not a ground for rejection). Narrow evidence does not apply, because the sample is large and spans 15 sites."
   },
   "decision": {
-    "status": "",
-    "decided_by": "",
-    "decided_on": "",
-    "note": ""
+    "status": "Rejected",
+    "decided_by": "mrryf",
+    "decided_on": "2026-12-12",
+    "note": "Not approved in the checklist of pull request #33."
   }
 }

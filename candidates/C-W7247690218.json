@@ -638,9 +638,9 @@
     "reason": "This is a conceptual review of how an ecosystem of HR technology (AI, automation, people analytics, collaboration platforms) changes five HR processes and what a WorkTech-based HRM model should look like. The criterion that tips it is digital_lever. The subject is HR systems, HR processes and people analytics, which the scope excludes, and the remedy test puts the remedy in HR measures such as reskilling, governance and management transition, not in the tools the employees are given. The study also doesn't examine a psychological, performance or usage effect on employees at work. Engagement and digital skills gaps appear only as HR topics, which matches the unclear work_context and impact verdicts from screening. No caution applies: the work is a literature synthesis with no sample."
   },
   "decision": {
-    "status": "",
-    "decided_by": "",
-    "decided_on": "",
-    "note": ""
+    "status": "Rejected",
+    "decided_by": "mrryf",
+    "decided_on": "2026-12-12",
+    "note": "Not approved in the checklist of pull request #33."
   }
 }

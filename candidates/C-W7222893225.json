@@ -1,0 +1,765 @@
+{
+  "id": "C-W7222893225",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7222893225",
+  "title": "The Effects of SAP Implementation on Administrative Staff at a Selected South African University of Technology: Developing the ERP Lifecycle–Employee Adaptation Framework (ELEAF)",
+  "authors": [
+    "Reshma Sewpersadh",
+    "Ivan Gunass Govender"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-10-18",
+  "type": "article",
+  "language": "en",
+  "doi": "10.36096/ijbes.v8i5.1517",
+  "url": "https://doi.org/10.36096/ijbes.v8i5.1517",
+  "found_on": "International Journal of Business Ecosystem and Strategy (2687-2293)",
+  "abstract_inverted_index": {
+    "Enterprise": [
+      0
+    ],
+    "Resource": [
+      1
+    ],
+    "Planning": [
+      2
+    ],
+    "(ERP)": [
+      3
+    ],
+    "solutions": [
+      4
+    ],
+    "such": [
+      5
+    ],
+    "as": [
+      6
+    ],
+    "SAP": [
+      7,
+      58
+    ],
+    "represent": [
+      8
+    ],
+    "a": [
+      9,
+      35,
+      87,
+      93,
+      196,
+      201
+    ],
+    "vital": [
+      10
+    ],
+    "investment": [
+      11
+    ],
+    "for": [
+      12,
+      67,
+      266,
+      298
+    ],
+    "organisations": [
+      13
+    ],
+    "seeking": [
+      14
+    ],
+    "to": [
+      15,
+      102,
+      195,
+      225,
+      288
+    ],
+    "unify": [
+      16
+    ],
+    "varied": [
+      17
+    ],
+    "operational": [
+      18
+    ],
+    "activities": [
+      19
+    ],
+    "into": [
+      20
+    ],
+    "integrated,": [
+      21
+    ],
+    "data-driven": [
+      22
+    ],
+    "platforms.": [
+      23
+    ],
+    "In": [
+      24
+    ],
+    "institutions": [
+      25
+    ],
+    "of": [
+      26,
+      31,
+      38,
+      57,
+      74,
+      158,
+      183,
+      203,
+      221,
+      273,
+      305
+    ],
+    "higher": [
+      27,
+      89,
+      167,
+      267
+    ],
+    "learning,": [
+      28
+    ],
+    "the": [
+      29,
+      55,
+      71,
+      97,
+      108,
+      156,
+      159,
+      172,
+      180,
+      186,
+      245,
+      258,
+      263,
+      271,
+      296,
+      302
+    ],
+    "use": [
+      30
+    ],
+    "ERP": [
+      32,
+      59,
+      127,
+      164,
+      173,
+      246,
+      286
+    ],
+    "systems": [
+      33
+    ],
+    "is": [
+      34
+    ],
+    "crucial": [
+      36
+    ],
+    "component": [
+      37
+    ],
+    "digital": [
+      39,
+      79,
+      227,
+      306
+    ],
+    "transformation": [
+      40,
+      307
+    ],
+    "efforts": [
+      41
+    ],
+    "aimed": [
+      42
+    ],
+    "at": [
+      43,
+      70
+    ],
+    "improving": [
+      44,
+      155
+    ],
+    "administrative": [
+      45,
+      68
+    ],
+    "efficiency,": [
+      46
+    ],
+    "institutional": [
+      47,
+      276
+    ],
+    "governance,": [
+      48
+    ],
+    "and": [
+      49,
+      64,
+      83,
+      110,
+      117,
+      136,
+      151,
+      189,
+      200,
+      219,
+      232,
+      254,
+      284
+    ],
+    "competitive": [
+      50
+    ],
+    "positioning.": [
+      51
+    ],
+    "This": [
+      52,
+      261
+    ],
+    "article": [
+      53
+    ],
+    "examines": [
+      54
+    ],
+    "impact": [
+      56
+    ],
+    "implementation": [
+      60,
+      111,
+      134
+    ],
+    "on": [
+      61,
+      216,
+      251,
+      301
+    ],
+    "both": [
+      62
+    ],
+    "organisational": [
+      63,
+      118,
+      204,
+      213,
+      255
+    ],
+    "employee": [
+      65,
+      81,
+      115,
+      222,
+      252,
+      281
+    ],
+    "dynamics": [
+      66
+    ],
+    "staff": [
+      69
+    ],
+    "Durban": [
+      72
+    ],
+    "University": [
+      73
+    ],
+    "Technology": [
+      75
+    ],
+    "(DUT),": [
+      76
+    ],
+    "emphasising": [
+      77
+    ],
+    "technostress,": [
+      78,
+      226
+    ],
+    "fatigue,": [
+      80,
+      228
+    ],
+    "well-being,": [
+      82
+    ],
+    "post-implementation": [
+      84,
+      190,
+      235
+    ],
+    "adaptation": [
+      85
+    ],
+    "within": [
+      86,
+      166
+    ],
+    "constrained": [
+      88
+    ],
+    "education": [
+      90,
+      268
+    ],
+    "environment.": [
+      91
+    ],
+    "Utilising": [
+      92
+    ],
+    "desktop": [
+      94
+    ],
+    "appraisal": [
+      95
+    ],
+    "methodology,": [
+      96
+    ],
+    "study": [
+      98,
+      122,
+      170,
+      238
+    ],
+    "synthesises": [
+      99
+    ],
+    "existing": [
+      100
+    ],
+    "literature": [
+      101
+    ],
+    "demonstrate": [
+      103
+    ],
+    "how": [
+      104
+    ],
+    "decisions": [
+      105,
+      242
+    ],
+    "made": [
+      106
+    ],
+    "in": [
+      107,
+      163,
+      234,
+      308
+    ],
+    "pre-implementation": [
+      109
+    ],
+    "phases": [
+      112
+    ],
+    "consistently": [
+      113
+    ],
+    "affect": [
+      114
+    ],
+    "experiences": [
+      116
+    ],
+    "outcomes": [
+      119
+    ],
+    "post-implementation.": [
+      120
+    ],
+    "The": [
+      121,
+      140,
+      169,
+      206,
+      237
+    ],
+    "indicates": [
+      123
+    ],
+    "that": [
+      124,
+      209,
+      241
+    ],
+    "attaining": [
+      125
+    ],
+    "enduring": [
+      126,
+      249
+    ],
+    "effectiveness": [
+      128,
+      256
+    ],
+    "requires": [
+      129
+    ],
+    "continuous": [
+      130,
+      274
+    ],
+    "capacity": [
+      131
+    ],
+    "development,": [
+      132
+    ],
+    "cooperative": [
+      133
+    ],
+    "approaches,": [
+      135
+    ],
+    "employee-centered": [
+      137
+    ],
+    "support": [
+      138
+    ],
+    "frameworks.": [
+      139
+    ],
+    "research": [
+      141,
+      300
+    ],
+    "develops": [
+      142
+    ],
+    "an": [
+      143
+    ],
+    "interdisciplinary": [
+      144
+    ],
+    "model": [
+      145
+    ],
+    "by": [
+      146
+    ],
+    "integrating": [
+      147
+    ],
+    "socio-technical,": [
+      148
+    ],
+    "psychological,": [
+      149
+    ],
+    "capacity-building,": [
+      150
+    ],
+    "normalisation": [
+      152
+    ],
+    "perspectives,": [
+      153
+    ],
+    "thereby": [
+      154
+    ],
+    "understanding": [
+      157
+    ],
+    "human": [
+      160,
+      303
+    ],
+    "factors": [
+      161
+    ],
+    "involved": [
+      162
+    ],
+    "deployment": [
+      165
+    ],
+    "education.": [
+      168
+    ],
+    "introduces": [
+      171
+    ],
+    "Lifecycle–Employee": [
+      174
+    ],
+    "Adaptation": [
+      175
+    ],
+    "Framework": [
+      176
+    ],
+    "(ELEAF),": [
+      177
+    ],
+    "which": [
+      178
+    ],
+    "outlines": [
+      179
+    ],
+    "progressive": [
+      181
+    ],
+    "escalation": [
+      182
+    ],
+    "technostress": [
+      184
+    ],
+    "during": [
+      185
+    ],
+    "pre-implementation,": [
+      187
+    ],
+    "implementation,": [
+      188
+    ],
+    "phases,": [
+      191
+    ],
+    "linking": [
+      192
+    ],
+    "each": [
+      193
+    ],
+    "stage": [
+      194
+    ],
+    "pertinent": [
+      197
+    ],
+    "theoretical": [
+      198
+    ],
+    "mechanism": [
+      199
+    ],
+    "set": [
+      202
+    ],
+    "interventions.": [
+      205
+    ],
+    "findings": [
+      207
+    ],
+    "indicate": [
+      208
+    ],
+    "inadequate": [
+      210
+    ],
+    "training,": [
+      211,
+      275
+    ],
+    "limited": [
+      212
+    ],
+    "support,": [
+      214,
+      277
+    ],
+    "dependence": [
+      215
+    ],
+    "key": [
+      217
+    ],
+    "users,": [
+      218
+    ],
+    "absence": [
+      220
+    ],
+    "engagement": [
+      223
+    ],
+    "contribute": [
+      224
+    ],
+    "reduced": [
+      229
+    ],
+    "job": [
+      230
+    ],
+    "satisfaction,": [
+      231
+    ],
+    "challenges": [
+      233
+    ],
+    "adaptation.": [
+      236
+    ],
+    "further": [
+      239
+    ],
+    "demonstrates": [
+      240
+    ],
+    "taken": [
+      243
+    ],
+    "throughout": [
+      244
+    ],
+    "lifecycle": [
+      247
+    ],
+    "have": [
+      248
+    ],
+    "impacts": [
+      250
+    ],
+    "well-being": [
+      253
+    ],
+    "beyond": [
+      257
+    ],
+    "system's": [
+      259
+    ],
+    "implementation.": [
+      260
+    ],
+    "highlights": [
+      262
+    ],
+    "tangible": [
+      264
+    ],
+    "consequences": [
+      265
+    ],
+    "institutions,": [
+      269
+    ],
+    "stressing": [
+      270
+    ],
+    "importance": [
+      272
+    ],
+    "systematic": [
+      278
+    ],
+    "information": [
+      279
+    ],
+    "sharing,": [
+      280
+    ],
+    "wellness": [
+      282
+    ],
+    "initiatives,": [
+      283
+    ],
+    "staff-centric": [
+      285
+    ],
+    "management": [
+      287
+    ],
+    "enhance": [
+      289
+    ],
+    "long-term": [
+      290
+    ],
+    "value": [
+      291
+    ],
+    "achievement.": [
+      292
+    ],
+    "It": [
+      293
+    ],
+    "consequently": [
+      294
+    ],
+    "lays": [
+      295
+    ],
+    "groundwork": [
+      297
+    ],
+    "future": [
+      299
+    ],
+    "dimensions": [
+      304
+    ],
+    "resource-constrained": [
+      309
+    ],
+    "environments.": [
+      310
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-12T1350Z",
+    "discovered_on": "2026-12-12",
+    "source": "openalex",
+    "facet": "F4",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22information+overload%22+OR+%22techno-overload%22+OR+%22techno-invasion%22+OR+%22virtual+meetings%22+OR+videoconferencing+OR+%22digital+interruptions%22+OR+%22constant+connectivity%22+OR+%22digital+fatigue%22+OR+%22collaboration+tools%22+OR+Informations%C3%BCberflutung+OR+%22virtuelle+Meetings%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-10-17%2Cto_publication_date%3A2026-12-12%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "not_met",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "met"
+    },
+    "exclusion_signals": [
+      "wrong_population"
+    ],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

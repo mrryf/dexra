@@ -1,0 +1,482 @@
+{
+  "id": "C-W7239389341",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7239389341",
+  "title": "EFFECTIVE COMMUNICATION SYSTEMS FOR CONTINUOUS FEEDBACK AND PERFORMANCE EVALUATION",
+  "authors": [
+    "Girija Shirurkar",
+    "Priyanka Darekar"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-11-01",
+  "type": "book-chapter",
+  "language": "en",
+  "doi": "10.58532/nbennurnhhv6s2b2p2c1",
+  "url": "https://doi.org/10.58532/nbennurnhhv6s2b2p2c1",
+  "found_on": "Iterative International Publishers eBooks",
+  "abstract_inverted_index": {
+    "Effective": [
+      0
+    ],
+    "communication": [
+      1,
+      39,
+      65,
+      78,
+      118,
+      140,
+      156
+    ],
+    "systems": [
+      2,
+      66,
+      157
+    ],
+    "play": [
+      3
+    ],
+    "a": [
+      4,
+      138,
+      163
+    ],
+    "vital": [
+      5
+    ],
+    "role": [
+      6,
+      62
+    ],
+    "in": [
+      7,
+      67,
+      142
+    ],
+    "strengthening": [
+      8
+    ],
+    "continuous": [
+      9,
+      69,
+      179
+    ],
+    "feedback": [
+      10,
+      70,
+      80,
+      120,
+      144
+    ],
+    "and": [
+      11,
+      33,
+      42,
+      48,
+      55,
+      71,
+      85,
+      98,
+      107,
+      126,
+      149,
+      178
+    ],
+    "improving": [
+      12
+    ],
+    "employee": [
+      13,
+      174
+    ],
+    "performance": [
+      14,
+      19,
+      36,
+      72,
+      82,
+      100,
+      109,
+      160
+    ],
+    "within": [
+      15
+    ],
+    "modern": [
+      16
+    ],
+    "organizations.": [
+      17
+    ],
+    "Traditional": [
+      18
+    ],
+    "evaluation": [
+      20,
+      87,
+      161
+    ],
+    "methods": [
+      21
+    ],
+    "often": [
+      22
+    ],
+    "rely": [
+      23
+    ],
+    "on": [
+      24,
+      76
+    ],
+    "periodic": [
+      25,
+      164
+    ],
+    "reviews,": [
+      26
+    ],
+    "which": [
+      27,
+      143
+    ],
+    "may": [
+      28
+    ],
+    "delay": [
+      29
+    ],
+    "recognition": [
+      30
+    ],
+    "of": [
+      31,
+      35,
+      63,
+      136
+    ],
+    "achievements": [
+      32
+    ],
+    "identification": [
+      34
+    ],
+    "gaps.": [
+      37
+    ],
+    "Continuous": [
+      38
+    ],
+    "enables": [
+      40
+    ],
+    "managers": [
+      41
+    ],
+    "employees": [
+      43
+    ],
+    "to": [
+      44,
+      104,
+      128
+    ],
+    "exchange": [
+      45
+    ],
+    "timely,": [
+      46
+    ],
+    "constructive,": [
+      47
+    ],
+    "transparent": [
+      49
+    ],
+    "feedback,": [
+      50
+    ],
+    "fostering": [
+      51
+    ],
+    "greater": [
+      52
+    ],
+    "engagement,": [
+      53
+    ],
+    "accountability,": [
+      54
+    ],
+    "professional": [
+      56
+    ],
+    "development.": [
+      57
+    ],
+    "This": [
+      58
+    ],
+    "chapter": [
+      59,
+      112
+    ],
+    "examines": [
+      60
+    ],
+    "the": [
+      61,
+      134
+    ],
+    "structured": [
+      64
+    ],
+    "supporting": [
+      68
+    ],
+    "evaluation,": [
+      73
+    ],
+    "with": [
+      74,
+      151
+    ],
+    "emphasis": [
+      75
+    ],
+    "digital": [
+      77
+    ],
+    "platforms,": [
+      79
+    ],
+    "mechanisms,": [
+      81
+    ],
+    "management": [
+      83
+    ],
+    "tools,": [
+      84
+    ],
+    "data-driven": [
+      86
+    ],
+    "practices.": [
+      88
+    ],
+    "It": [
+      89
+    ],
+    "explores": [
+      90
+    ],
+    "how": [
+      91
+    ],
+    "regular": [
+      92
+    ],
+    "interactions,": [
+      93
+    ],
+    "goal": [
+      94
+    ],
+    "alignment,": [
+      95
+    ],
+    "two-way": [
+      96
+    ],
+    "communication,": [
+      97
+    ],
+    "real-time": [
+      99
+    ],
+    "information": [
+      101,
+      122
+    ],
+    "can": [
+      102,
+      158
+    ],
+    "contribute": [
+      103
+    ],
+    "more": [
+      105
+    ],
+    "responsive": [
+      106
+    ],
+    "effective": [
+      108,
+      155
+    ],
+    "management.": [
+      110
+    ],
+    "The": [
+      111
+    ],
+    "also": [
+      113
+    ],
+    "discusses": [
+      114
+    ],
+    "challenges": [
+      115
+    ],
+    "such": [
+      116
+    ],
+    "as": [
+      117
+    ],
+    "barriers,": [
+      119
+    ],
+    "bias,": [
+      121
+    ],
+    "overload,": [
+      123
+    ],
+    "privacy": [
+      124
+    ],
+    "concerns,": [
+      125
+    ],
+    "resistance": [
+      127
+    ],
+    "technology": [
+      129
+    ],
+    "adoption.": [
+      130
+    ],
+    "Furthermore,": [
+      131
+    ],
+    "it": [
+      132
+    ],
+    "highlights": [
+      133
+    ],
+    "importance": [
+      135
+    ],
+    "developing": [
+      137
+    ],
+    "supportive": [
+      139
+    ],
+    "culture": [
+      141
+    ],
+    "is": [
+      145
+    ],
+    "specific,": [
+      146
+    ],
+    "objective,": [
+      147
+    ],
+    "actionable,": [
+      148
+    ],
+    "aligned": [
+      150
+    ],
+    "organizational": [
+      152,
+      176
+    ],
+    "objectives.": [
+      153
+    ],
+    "Overall,": [
+      154
+    ],
+    "transform": [
+      159
+    ],
+    "from": [
+      162
+    ],
+    "administrative": [
+      165
+    ],
+    "process": [
+      166
+    ],
+    "into": [
+      167
+    ],
+    "an": [
+      168
+    ],
+    "ongoing": [
+      169
+    ],
+    "developmental": [
+      170
+    ],
+    "practice": [
+      171
+    ],
+    "that": [
+      172
+    ],
+    "supports": [
+      173
+    ],
+    "growth,": [
+      175
+    ],
+    "effectiveness,": [
+      177
+    ],
+    "improvement.": [
+      180
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-12T1350Z",
+    "discovered_on": "2026-12-12",
+    "source": "openalex",
+    "facet": "F4",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22information+overload%22+OR+%22techno-overload%22+OR+%22techno-invasion%22+OR+%22virtual+meetings%22+OR+videoconferencing+OR+%22digital+interruptions%22+OR+%22constant+connectivity%22+OR+%22digital+fatigue%22+OR+%22collaboration+tools%22+OR+Informations%C3%BCberflutung+OR+%22virtuelle+Meetings%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-10-17%2Cto_publication_date%3A2026-12-12%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "met",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "unclear"
+    },
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Consider inclusion",
+    "reason": "This book chapter looks at how structured communication systems, including digital platforms, feedback mechanisms and performance management tools, support continuous feedback and performance evaluation. It treats effects on employee performance, engagement and technology adoption, and it names information overload, privacy concerns and resistance to technology as challenges. Work context, facet F4 and impact are plausibly met. The digital_lever criterion, which screening left unclear, tips the recommendation. The cause under study is partly a digital tool, but much of the chapter concerns HR and management practice: feedback culture, goal alignment and performance management. That part falls under the HR-programme exclusion. The emphasis on data-driven and real-time performance information also comes close to the excluded monitoring and people-analytics area. The abstract names no psychological outcomes and no empirical design, so the reviewer should check whether the digital communication system is itself the object of study."
+  },
+  "decision": {
+    "status": "Rejected",
+    "decided_by": "mrryf",
+    "decided_on": "2026-12-12",
+    "note": "Not approved in the checklist of pull request #28."
+  }
+}

@@ -1,0 +1,387 @@
+{
+  "id": "C-W7225429837",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7225429837",
+  "title": "Extending the Theory of Planned Behavior Through Mindfulness: A Socio-Emotional and Sustainability Framework for AI-Driven Organizations",
+  "authors": [
+    "Amruta Deshpande"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-11-06",
+  "type": "book-chapter",
+  "language": "en",
+  "doi": "10.4018/979-8-2600-5228-0.ch013",
+  "url": "https://doi.org/10.4018/979-8-2600-5228-0.ch013",
+  "found_on": "IGI Global eBooks",
+  "abstract_inverted_index": {
+    "Artificial": [
+      0
+    ],
+    "intelligence": [
+      1
+    ],
+    "is": [
+      2
+    ],
+    "changing": [
+      3
+    ],
+    "not": [
+      4,
+      20
+    ],
+    "only": [
+      5
+    ],
+    "how": [
+      6,
+      11,
+      85
+    ],
+    "people": [
+      7
+    ],
+    "work": [
+      8,
+      65
+    ],
+    "but": [
+      9
+    ],
+    "also": [
+      10
+    ],
+    "they": [
+      12
+    ],
+    "feel": [
+      13
+    ],
+    "at": [
+      14
+    ],
+    "work.": [
+      15
+    ],
+    "Traditional": [
+      16
+    ],
+    "management": [
+      17
+    ],
+    "models": [
+      18,
+      70
+    ],
+    "were": [
+      19
+    ],
+    "designed": [
+      21
+    ],
+    "for": [
+      22,
+      102,
+      122
+    ],
+    "workplaces": [
+      23
+    ],
+    "shaped": [
+      24
+    ],
+    "by": [
+      25,
+      42,
+      118
+    ],
+    "automated": [
+      26
+    ],
+    "scheduling,": [
+      27
+    ],
+    "digital": [
+      28
+    ],
+    "monitoring,": [
+      29
+    ],
+    "and": [
+      30,
+      52,
+      71,
+      76,
+      92,
+      110,
+      129
+    ],
+    "constant": [
+      31
+    ],
+    "connectivity.": [
+      32
+    ],
+    "This": [
+      33
+    ],
+    "chapter": [
+      34,
+      60,
+      116
+    ],
+    "therefore": [
+      35
+    ],
+    "extends": [
+      36
+    ],
+    "the": [
+      37,
+      97,
+      100,
+      111
+    ],
+    "Theory": [
+      38
+    ],
+    "of": [
+      39,
+      99
+    ],
+    "Planned": [
+      40
+    ],
+    "Behavior": [
+      41
+    ],
+    "integrating": [
+      43
+    ],
+    "mindfulness": [
+      44
+    ],
+    "as": [
+      45
+    ],
+    "a": [
+      46,
+      81
+    ],
+    "factor": [
+      47
+    ],
+    "that": [
+      48
+    ],
+    "may": [
+      49
+    ],
+    "support": [
+      50
+    ],
+    "responsible": [
+      51
+    ],
+    "sustainable": [
+      53
+    ],
+    "workplace": [
+      54
+    ],
+    "behaviour": [
+      55
+    ],
+    "under": [
+      56
+    ],
+    "AI-related": [
+      57
+    ],
+    "pressure.": [
+      58
+    ],
+    "The": [
+      59,
+      115
+    ],
+    "first": [
+      61
+    ],
+    "explains": [
+      62
+    ],
+    "why": [
+      63
+    ],
+    "AI-driven": [
+      64
+    ],
+    "environments": [
+      66
+    ],
+    "challenge": [
+      67
+    ],
+    "traditional": [
+      68
+    ],
+    "behavioural": [
+      69,
+      130
+    ],
+    "reviews": [
+      72
+    ],
+    "evidence": [
+      73
+    ],
+    "on": [
+      74,
+      125
+    ],
+    "stress": [
+      75
+    ],
+    "burnout.": [
+      77
+    ],
+    "It": [
+      78
+    ],
+    "then": [
+      79
+    ],
+    "proposes": [
+      80
+    ],
+    "mindfulness-integrated": [
+      82
+    ],
+    "framework": [
+      83,
+      101
+    ],
+    "showing": [
+      84
+    ],
+    "AI": [
+      86
+    ],
+    "influences": [
+      87
+    ],
+    "employee": [
+      88,
+      108
+    ],
+    "attitudes,": [
+      89
+    ],
+    "emotions,": [
+      90
+    ],
+    "decisions,": [
+      91
+    ],
+    "behaviour.": [
+      93
+    ],
+    "Finally,": [
+      94
+    ],
+    "it": [
+      95
+    ],
+    "discusses": [
+      96
+    ],
+    "implications": [
+      98
+    ],
+    "human": [
+      103
+    ],
+    "resource": [
+      104
+    ],
+    "practices,": [
+      105
+    ],
+    "leadership": [
+      106
+    ],
+    "development,": [
+      107
+    ],
+    "well-being,": [
+      109
+    ],
+    "Sustainable": [
+      112
+    ],
+    "Development": [
+      113
+    ],
+    "Goals.": [
+      114
+    ],
+    "concludes": [
+      117
+    ],
+    "identifying": [
+      119
+    ],
+    "key": [
+      120
+    ],
+    "areas": [
+      121
+    ],
+    "future": [
+      123
+    ],
+    "research": [
+      124
+    ],
+    "artificial": [
+      126
+    ],
+    "intelligence,": [
+      127
+    ],
+    "mindfulness,": [
+      128
+    ],
+    "sustainability.": [
+      131
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-12T1350Z",
+    "discovered_on": "2026-12-12",
+    "source": "openalex",
+    "facet": "F4",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22information+overload%22+OR+%22techno-overload%22+OR+%22techno-invasion%22+OR+%22virtual+meetings%22+OR+videoconferencing+OR+%22digital+interruptions%22+OR+%22constant+connectivity%22+OR+%22digital+fatigue%22+OR+%22collaboration+tools%22+OR+Informations%C3%BCberflutung+OR+%22virtuelle+Meetings%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-10-17%2Cto_publication_date%3A2026-12-12%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "met",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "not_met"
+    },
+    "exclusion_signals": [],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

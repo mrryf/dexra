@@ -1,0 +1,638 @@
+{
+  "id": "C-W7224881116",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7224881116",
+  "title": "Invisible Costs of Digitization: Technostress in Indore’s Financial Sector",
+  "authors": [
+    "Trapti Dubey",
+    "Rajendra Singh Sisodiya",
+    "Vijaya Jain"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-10-30",
+  "type": "article",
+  "language": "en",
+  "doi": "10.65630/ijrretas.2026.v12i10.311",
+  "url": "https://doi.org/10.65630/ijrretas.2026.v12i10.311",
+  "found_on": "International Journal for Rapid Research in Engineering Technology & Applied Science",
+  "abstract_inverted_index": {
+    "The": [
+      0,
+      93,
+      198
+    ],
+    "rapid": [
+      1
+    ],
+    "digitization": [
+      2
+    ],
+    "of": [
+      3,
+      42,
+      46,
+      130,
+      167,
+      214,
+      222
+    ],
+    "Indian": [
+      4
+    ],
+    "banking": [
+      5
+    ],
+    "and": [
+      6,
+      13,
+      40,
+      60,
+      84,
+      87,
+      89,
+      105,
+      119,
+      121,
+      140,
+      158,
+      181,
+      188,
+      216,
+      228,
+      235
+    ],
+    "financial": [
+      7,
+      48,
+      82,
+      205
+    ],
+    "services": [
+      8
+    ],
+    "has": [
+      9,
+      17
+    ],
+    "improved": [
+      10
+    ],
+    "speed,": [
+      11
+    ],
+    "reach": [
+      12
+    ],
+    "transparency,": [
+      14
+    ],
+    "yet": [
+      15
+    ],
+    "it": [
+      16,
+      226
+    ],
+    "also": [
+      18,
+      184,
+      219
+    ],
+    "introduced": [
+      19
+    ],
+    "a": [
+      20,
+      65,
+      127
+    ],
+    "less": [
+      21
+    ],
+    "visible": [
+      22
+    ],
+    "cost:": [
+      23
+    ],
+    "technology-induced": [
+      24
+    ],
+    "stress": [
+      25
+    ],
+    "among": [
+      26,
+      44
+    ],
+    "the": [
+      27,
+      37,
+      47,
+      56,
+      61,
+      110,
+      177,
+      223
+    ],
+    "employees": [
+      28,
+      45,
+      72
+    ],
+    "who": [
+      29
+    ],
+    "keep": [
+      30
+    ],
+    "these": [
+      31,
+      243
+    ],
+    "systems": [
+      32
+    ],
+    "running.": [
+      33
+    ],
+    "This": [
+      34
+    ],
+    "study": [
+      35
+    ],
+    "examines": [
+      36
+    ],
+    "level,": [
+      38
+    ],
+    "sources": [
+      39
+    ],
+    "consequences": [
+      41
+    ],
+    "technostress": [
+      43,
+      57,
+      95,
+      154,
+      180
+    ],
+    "sector": [
+      49,
+      76,
+      79
+    ],
+    "in": [
+      50,
+      123,
+      204,
+      212,
+      220
+    ],
+    "Indore,": [
+      51
+    ],
+    "Madhya": [
+      52
+    ],
+    "Pradesh.": [
+      53
+    ],
+    "Drawing": [
+      54
+    ],
+    "on": [
+      55,
+      170,
+      195
+    ],
+    "creators": [
+      58,
+      96
+    ],
+    "framework": [
+      59
+    ],
+    "job": [
+      62,
+      156,
+      171
+    ],
+    "demands–resources": [
+      63
+    ],
+    "perspective,": [
+      64
+    ],
+    "structured": [
+      66
+    ],
+    "questionnaire": [
+      67
+    ],
+    "was": [
+      68,
+      109
+    ],
+    "administered": [
+      69
+    ],
+    "to": [
+      70,
+      103
+    ],
+    "384": [
+      71
+    ],
+    "drawn": [
+      73
+    ],
+    "from": [
+      74
+    ],
+    "public": [
+      75
+    ],
+    "banks,": [
+      77,
+      80
+    ],
+    "private": [
+      78
+    ],
+    "non-banking": [
+      81
+    ],
+    "companies": [
+      83
+    ],
+    "insurance": [
+      85
+    ],
+    "firms,": [
+      86
+    ],
+    "co-operative": [
+      88
+    ],
+    "small": [
+      90
+    ],
+    "finance": [
+      91
+    ],
+    "banks.": [
+      92
+    ],
+    "five": [
+      94
+    ],
+    "showed": [
+      97,
+      135
+    ],
+    "good": [
+      98
+    ],
+    "reliability": [
+      99
+    ],
+    "(α": [
+      100
+    ],
+    "=": [
+      101,
+      114,
+      147
+    ],
+    ".848": [
+      102
+    ],
+    ".881)": [
+      104
+    ],
+    "convergent": [
+      106
+    ],
+    "validity.": [
+      107
+    ],
+    "Techno-overload": [
+      108
+    ],
+    "strongest": [
+      111
+    ],
+    "stressor": [
+      112
+    ],
+    "(M": [
+      113
+    ],
+    "3.44),": [
+      115
+    ],
+    "followed": [
+      116
+    ],
+    "by": [
+      117
+    ],
+    "techno-uncertainty": [
+      118,
+      150
+    ],
+    "techno-invasion,": [
+      120,
+      138
+    ],
+    "one": [
+      122
+    ],
+    "four": [
+      124
+    ],
+    "respondents": [
+      125
+    ],
+    "reported": [
+      126
+    ],
+    "high": [
+      128
+    ],
+    "level": [
+      129
+    ],
+    "overall": [
+      131
+    ],
+    "technostress.": [
+      132
+    ],
+    "Multiple": [
+      133
+    ],
+    "regression": [
+      134
+    ],
+    "that": [
+      136,
+      201,
+      229
+    ],
+    "techno-overload,": [
+      137
+    ],
+    "techno-insecurity": [
+      139
+    ],
+    "techno-complexity": [
+      141
+    ],
+    "significantly": [
+      142
+    ],
+    "predicted": [
+      143
+    ],
+    "work": [
+      144,
+      162
+    ],
+    "exhaustion": [
+      145,
+      163
+    ],
+    "(R2": [
+      146
+    ],
+    ".385),": [
+      148
+    ],
+    "whereas": [
+      149
+    ],
+    "did": [
+      151
+    ],
+    "not.": [
+      152
+    ],
+    "Overall": [
+      153
+    ],
+    "reduced": [
+      155
+    ],
+    "satisfaction": [
+      157
+    ],
+    "perceived": [
+      159
+    ],
+    "productivity,": [
+      160
+    ],
+    "with": [
+      161,
+      191
+    ],
+    "carrying": [
+      164
+    ],
+    "about": [
+      165,
+      238
+    ],
+    "half": [
+      166
+    ],
+    "its": [
+      168
+    ],
+    "effect": [
+      169
+    ],
+    "satisfaction.": [
+      172
+    ],
+    "Organisational": [
+      173
+    ],
+    "technical": [
+      174
+    ],
+    "support": [
+      175
+    ],
+    "weakened": [
+      176
+    ],
+    "link": [
+      178
+    ],
+    "between": [
+      179
+    ],
+    "exhaustion.": [
+      182
+    ],
+    "Technostress": [
+      183
+    ],
+    "differed": [
+      185
+    ],
+    "across": [
+      186
+    ],
+    "sub-sectors": [
+      187
+    ],
+    "rose": [
+      189
+    ],
+    "steadily": [
+      190
+    ],
+    "daily": [
+      192
+    ],
+    "hours": [
+      193
+    ],
+    "spent": [
+      194
+    ],
+    "digital": [
+      196,
+      202
+    ],
+    "systems.": [
+      197
+    ],
+    "findings": [
+      199
+    ],
+    "suggest": [
+      200
+    ],
+    "transformation": [
+      203
+    ],
+    "institutions": [
+      206
+    ],
+    "should": [
+      207
+    ],
+    "be": [
+      208
+    ],
+    "budgeted": [
+      209
+    ],
+    "not": [
+      210
+    ],
+    "only": [
+      211
+    ],
+    "terms": [
+      213,
+      221
+    ],
+    "hardware": [
+      215
+    ],
+    "software": [
+      217
+    ],
+    "but": [
+      218
+    ],
+    "human": [
+      224
+    ],
+    "strain": [
+      225
+    ],
+    "creates,": [
+      227
+    ],
+    "targeted": [
+      230
+    ],
+    "support,": [
+      231
+    ],
+    "sensible": [
+      232
+    ],
+    "workload": [
+      233
+    ],
+    "design": [
+      234
+    ],
+    "clear": [
+      236
+    ],
+    "communication": [
+      237
+    ],
+    "technology": [
+      239
+    ],
+    "change": [
+      240
+    ],
+    "can": [
+      241
+    ],
+    "reduce": [
+      242
+    ],
+    "invisible": [
+      244
+    ],
+    "costs.": [
+      245
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-12T1350Z",
+    "discovered_on": "2026-12-12",
+    "source": "openalex",
+    "facet": "F4",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22information+overload%22+OR+%22techno-overload%22+OR+%22techno-invasion%22+OR+%22virtual+meetings%22+OR+videoconferencing+OR+%22digital+interruptions%22+OR+%22constant+connectivity%22+OR+%22digital+fatigue%22+OR+%22collaboration+tools%22+OR+Informations%C3%BCberflutung+OR+%22virtuelle+Meetings%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-10-17%2Cto_publication_date%3A2026-12-12%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "met",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "met"
+    },
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Recommend inclusion",
+    "reason": "The study surveys 384 employees in Indore's financial sector, which is white-collar work. It tests how the five technostress creators, including techno-overload, techno-invasion and techno-complexity, relate to work exhaustion, job satisfaction and perceived productivity. All four criteria are met. The work context is employees at work. The facet is information load and technology demands, F3/F4. The impact is psychological and performance-related. The cause is digital work characteristics that can be shaped by digital means. Organisational technical support appears only as a moderator, and the study has no private-life, treatment or physical-effects signal. Nothing is open beyond the regional single-sector sample, which does not affect scope."
+  },
+  "decision": {
+    "status": "Approved",
+    "decided_by": "mrryf",
+    "decided_on": "2026-12-12",
+    "note": "Approved in the checklist of pull request #28."
+  }
+}

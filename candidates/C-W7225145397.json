@@ -1,0 +1,590 @@
+{
+  "id": "C-W7225145397",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7225145397",
+  "title": "Does staying connected enhance well-being or undermine it? A resource-based inquiry",
+  "authors": [
+    "Biswadeep Tamang",
+    "Piyush Sharma",
+    "Aradhna Malik",
+    "Jaya A. R. Dantas"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-11-05",
+  "type": "article",
+  "language": "en",
+  "doi": "10.1108/ebhrm-07-2026-0513",
+  "url": "https://doi.org/10.1108/ebhrm-07-2026-0513",
+  "found_on": "Evidence-based HRM a Global Forum for Empirical Scholarship",
+  "abstract_inverted_index": {
+    "Purpose": [
+      0
+    ],
+    "The": [
+      1
+    ],
+    "primacy": [
+      2
+    ],
+    "of": [
+      3,
+      8,
+      36,
+      57,
+      134,
+      147,
+      192,
+      220,
+      227
+    ],
+    "resource": [
+      4,
+      14,
+      22,
+      206
+    ],
+    "loss": [
+      5,
+      15
+    ],
+    "in": [
+      6
+    ],
+    "conservation": [
+      7
+    ],
+    "resources": [
+      9
+    ],
+    "(COR)": [
+      10
+    ],
+    "theory": [
+      11,
+      185,
+      198
+    ],
+    "suggests": [
+      12
+    ],
+    "that": [
+      13,
+      207,
+      216
+    ],
+    "exerts": [
+      16
+    ],
+    "a": [
+      17,
+      64,
+      104,
+      204
+    ],
+    "greater": [
+      18,
+      140
+    ],
+    "psychological": [
+      19
+    ],
+    "impact": [
+      20
+    ],
+    "than": [
+      21
+    ],
+    "gain,": [
+      23
+    ],
+    "which": [
+      24,
+      179
+    ],
+    "may": [
+      25,
+      208
+    ],
+    "account": [
+      26
+    ],
+    "for": [
+      27,
+      151,
+      161
+    ],
+    "the": [
+      28,
+      33,
+      47,
+      109,
+      125,
+      152,
+      170,
+      189,
+      217,
+      225
+    ],
+    "literature's": [
+      29
+    ],
+    "predominant": [
+      30
+    ],
+    "focus": [
+      31
+    ],
+    "on": [
+      32,
+      188
+    ],
+    "negative": [
+      34,
+      48,
+      153
+    ],
+    "consequences": [
+      35
+    ],
+    "constant": [
+      37,
+      58,
+      128,
+      171
+    ],
+    "connectivity.": [
+      38,
+      59
+    ],
+    "To": [
+      39
+    ],
+    "address": [
+      40
+    ],
+    "this": [
+      41,
+      43
+    ],
+    "imbalance,": [
+      42
+    ],
+    "study": [
+      44,
+      168
+    ],
+    "examines": [
+      45
+    ],
+    "both": [
+      46,
+      118
+    ],
+    "(techno-overload)": [
+      49
+    ],
+    "and": [
+      50,
+      63,
+      101,
+      120,
+      130,
+      157,
+      163,
+      186,
+      229
+    ],
+    "positive": [
+      51
+    ],
+    "(employee": [
+      52
+    ],
+    "work-related": [
+      53
+    ],
+    "well-being-": [
+      54
+    ],
+    "EWWB)": [
+      55
+    ],
+    "outcomes": [
+      56
+    ],
+    "Furthermore,": [
+      60
+    ],
+    "supervisor": [
+      61,
+      135,
+      201
+    ],
+    "support": [
+      62,
+      136,
+      202
+    ],
+    "confrontational": [
+      65
+    ],
+    "coping": [
+      66
+    ],
+    "approach": [
+      67
+    ],
+    "(CCA)": [
+      68
+    ],
+    "are": [
+      69,
+      180
+    ],
+    "investigated": [
+      70
+    ],
+    "as": [
+      71,
+      203,
+      232
+    ],
+    "potential": [
+      72,
+      205
+    ],
+    "buffers": [
+      73
+    ],
+    "against": [
+      74
+    ],
+    "its": [
+      75,
+      176
+    ],
+    "adverse": [
+      76
+    ],
+    "effects.": [
+      77
+    ],
+    "Design/methodology/approach": [
+      78
+    ],
+    "A": [
+      79
+    ],
+    "survey-based": [
+      80
+    ],
+    "research": [
+      81,
+      187
+    ],
+    "design": [
+      82
+    ],
+    "was": [
+      83,
+      114,
+      149,
+      222
+    ],
+    "employed.": [
+      84
+    ],
+    "Data": [
+      85
+    ],
+    "were": [
+      86,
+      137
+    ],
+    "collected": [
+      87
+    ],
+    "from": [
+      88
+    ],
+    "205": [
+      89
+    ],
+    "participants": [
+      90
+    ],
+    "recruited": [
+      91
+    ],
+    "through": [
+      92
+    ],
+    "an": [
+      93
+    ],
+    "online": [
+      94
+    ],
+    "panel": [
+      95
+    ],
+    "at": [
+      96
+    ],
+    "two": [
+      97
+    ],
+    "time": [
+      98,
+      106
+    ],
+    "points": [
+      99
+    ],
+    "(T1": [
+      100
+    ],
+    "T2),": [
+      102
+    ],
+    "with": [
+      103,
+      117,
+      139,
+      183
+    ],
+    "two-week": [
+      105
+    ],
+    "lag": [
+      107
+    ],
+    "between": [
+      108,
+      127,
+      155
+    ],
+    "surveys.": [
+      110
+    ],
+    "Findings": [
+      111
+    ],
+    "Constant": [
+      112
+    ],
+    "connectivity": [
+      113,
+      129,
+      172
+    ],
+    "positively": [
+      115
+    ],
+    "associated": [
+      116,
+      138
+    ],
+    "techno-overload": [
+      119,
+      156
+    ],
+    "EWWB.": [
+      121,
+      131
+    ],
+    "Techno-overload": [
+      122
+    ],
+    "partially": [
+      123
+    ],
+    "mediated": [
+      124
+    ],
+    "relationship": [
+      126
+    ],
+    "Higher": [
+      132
+    ],
+    "levels": [
+      133
+    ],
+    "EWWB,": [
+      141,
+      213
+    ],
+    "whereas": [
+      142
+    ],
+    "no": [
+      143
+    ],
+    "significant": [
+      144
+    ],
+    "moderating": [
+      145,
+      218
+    ],
+    "effect": [
+      146
+    ],
+    "CCA": [
+      148,
+      221
+    ],
+    "observed": [
+      150
+    ],
+    "association": [
+      154
+    ],
+    "EWWB": [
+      158
+    ],
+    "after": [
+      159
+    ],
+    "controlling": [
+      160
+    ],
+    "age": [
+      162,
+      228
+    ],
+    "work": [
+      164,
+      230
+    ],
+    "experience.": [
+      165
+    ],
+    "Originality/value": [
+      166
+    ],
+    "This": [
+      167
+    ],
+    "extends": [
+      169
+    ],
+    "literature": [
+      173
+    ],
+    "by": [
+      174,
+      199
+    ],
+    "examining": [
+      175
+    ],
+    "gain–loss": [
+      177
+    ],
+    "dynamics,": [
+      178
+    ],
+    "theoretically": [
+      181
+    ],
+    "consistent": [
+      182
+    ],
+    "COR": [
+      184,
+      197
+    ],
+    "dual": [
+      190
+    ],
+    "effects": [
+      191
+    ],
+    "technology.": [
+      193
+    ],
+    "It": [
+      194
+    ],
+    "also": [
+      195
+    ],
+    "advances": [
+      196
+    ],
+    "highlighting": [
+      200
+    ],
+    "help": [
+      209
+    ],
+    "employees": [
+      210
+    ],
+    "maintain": [
+      211
+    ],
+    "their": [
+      212
+    ],
+    "while": [
+      214
+    ],
+    "showing": [
+      215
+    ],
+    "role": [
+      219
+    ],
+    "sensitive": [
+      223
+    ],
+    "to": [
+      224
+    ],
+    "inclusion": [
+      226
+    ],
+    "experience": [
+      231
+    ],
+    "control": [
+      233
+    ],
+    "variables.": [
+      234
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-12T1350Z",
+    "discovered_on": "2026-12-12",
+    "source": "openalex",
+    "facet": "F4",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22information+overload%22+OR+%22techno-overload%22+OR+%22techno-invasion%22+OR+%22virtual+meetings%22+OR+videoconferencing+OR+%22digital+interruptions%22+OR+%22constant+connectivity%22+OR+%22digital+fatigue%22+OR+%22collaboration+tools%22+OR+Informations%C3%BCberflutung+OR+%22virtuelle+Meetings%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-10-17%2Cto_publication_date%3A2026-12-12%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "met",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "met"
+    },
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Recommend inclusion",
+    "reason": "The study surveys employees at two time points (205 panel participants) on constant connectivity, a communication and reachability feature of digital work (facet F4). It looks at both strain (techno-overload) and work-related well-being, so the impact criterion is met. The cause is a characteristic of digital work. Supervisor support and confrontational coping are tested as buffers, but the scope's mixed-case rule keeps studies with a digital cause and an organisational or individual remedy. One point stays open for the reviewer. The abstract does not say whether the panel is white-collar or knowledge workers, so the population fit rests on the study's work-related framing. No exclusion signal applies."
+  },
+  "decision": {
+    "status": "Rejected",
+    "decided_by": "mrryf",
+    "decided_on": "2026-12-12",
+    "note": "Not approved in the checklist of pull request #28."
+  }
+}

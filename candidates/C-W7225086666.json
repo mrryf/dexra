@@ -1,0 +1,563 @@
+{
+  "id": "C-W7225086666",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7225086666",
+  "title": "DIGITAL TECHNOLOGY'S ROLE IN SUPPORTING OR HINDERING WORK-LIFE HARMONY FOR SINGLE MOTHERS",
+  "authors": [
+    "Nisha Stephen",
+    "R Radhika"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-10-30",
+  "type": "article",
+  "language": "en",
+  "doi": "10.62441/actainnovations.vi.2784",
+  "url": "https://doi.org/10.62441/actainnovations.vi.2784",
+  "found_on": "Acta Innovations",
+  "abstract_inverted_index": {
+    "Digital": [
+      0
+    ],
+    "technology": [
+      1,
+      41,
+      127,
+      161
+    ],
+    "is": [
+      2,
+      21,
+      117
+    ],
+    "part": [
+      3
+    ],
+    "and": [
+      4,
+      10,
+      14,
+      26,
+      68,
+      80,
+      93,
+      108,
+      111,
+      144,
+      158,
+      168,
+      174,
+      210,
+      216,
+      223
+    ],
+    "parcel": [
+      5
+    ],
+    "of": [
+      6,
+      30,
+      60,
+      121,
+      126,
+      182,
+      202,
+      229
+    ],
+    "everyday": [
+      7
+    ],
+    "working": [
+      8,
+      34,
+      62,
+      78
+    ],
+    "life": [
+      9,
+      95
+    ],
+    "presents": [
+      11
+    ],
+    "new": [
+      12
+    ],
+    "opportunities": [
+      13
+    ],
+    "challenges": [
+      15
+    ],
+    "for": [
+      16,
+      219,
+      231
+    ],
+    "a": [
+      17,
+      46,
+      101,
+      178,
+      198
+    ],
+    "single": [
+      18,
+      52,
+      187,
+      213
+    ],
+    "mother": [
+      19
+    ],
+    "who": [
+      20
+    ],
+    "trying": [
+      22
+    ],
+    "to": [
+      23,
+      48,
+      72,
+      82,
+      131,
+      141,
+      152,
+      176,
+      196
+    ],
+    "look": [
+      24
+    ],
+    "after": [
+      25
+    ],
+    "balance": [
+      27
+    ],
+    "the": [
+      28,
+      58,
+      91,
+      166,
+      194,
+      203,
+      207,
+      217,
+      227
+    ],
+    "needs": [
+      29,
+      209
+    ],
+    "her": [
+      31
+    ],
+    "children": [
+      32
+    ],
+    "with": [
+      33,
+      226
+    ],
+    "life.": [
+      35
+    ],
+    "This": [
+      36,
+      163
+    ],
+    "research": [
+      37,
+      164
+    ],
+    "explores": [
+      38
+    ],
+    "how": [
+      39,
+      183
+    ],
+    "digital": [
+      40,
+      66,
+      106,
+      137,
+      171,
+      204
+    ],
+    "can": [
+      42,
+      99,
+      104
+    ],
+    "be": [
+      43,
+      100,
+      105
+    ],
+    "used": [
+      44
+    ],
+    "as": [
+      45,
+      103
+    ],
+    "tool": [
+      47
+    ],
+    "facilitate": [
+      49
+    ],
+    "or": [
+      50
+    ],
+    "impede": [
+      51
+    ],
+    "mothers'": [
+      53,
+      188
+    ],
+    "work-life": [
+      54,
+      189
+    ],
+    "balance.": [
+      55
+    ],
+    "It": [
+      56,
+      84,
+      147
+    ],
+    "highlights": [
+      57
+    ],
+    "benefits": [
+      59,
+      125
+    ],
+    "remote": [
+      61
+    ],
+    "platforms,": [
+      63
+    ],
+    "flexible": [
+      64
+    ],
+    "working,": [
+      65
+    ],
+    "communications": [
+      67
+    ],
+    "online": [
+      69
+    ],
+    "support": [
+      70,
+      153
+    ],
+    "networks": [
+      71
+    ],
+    "improve": [
+      73
+    ],
+    "time": [
+      74
+    ],
+    "management,": [
+      75
+    ],
+    "flexibility": [
+      76
+    ],
+    "in": [
+      77,
+      90
+    ],
+    "arrangements": [
+      79
+    ],
+    "access": [
+      81,
+      140
+    ],
+    "resources.": [
+      83
+    ],
+    "recognizes": [
+      85
+    ],
+    "that": [
+      86,
+      170,
+      212
+    ],
+    "being": [
+      87,
+      112
+    ],
+    "always": [
+      88
+    ],
+    "on": [
+      89,
+      118,
+      134,
+      160
+    ],
+    "workplace,": [
+      92,
+      205
+    ],
+    "work/family": [
+      94
+    ],
+    "boundaries": [
+      96,
+      159
+    ],
+    "becoming": [
+      97
+    ],
+    "blurred,": [
+      98
+    ],
+    "challenge,": [
+      102
+    ],
+    "fatigue": [
+      107
+    ],
+    "privacy": [
+      109
+    ],
+    "concerns": [
+      110
+    ],
+    "stressed": [
+      113
+    ],
+    "out": [
+      114,
+      120
+    ],
+    "when": [
+      115
+    ],
+    "one": [
+      116
+    ],
+    "call": [
+      119
+    ],
+    "work": [
+      122,
+      230
+    ],
+    "hours.": [
+      123
+    ],
+    "The": [
+      124,
+      191
+    ],
+    "have": [
+      128
+    ],
+    "been": [
+      129
+    ],
+    "found": [
+      130
+    ],
+    "vary": [
+      132
+    ],
+    "depending": [
+      133
+    ],
+    "employment": [
+      135
+    ],
+    "status,": [
+      136
+    ],
+    "literacy,": [
+      138
+    ],
+    "reliable": [
+      139
+    ],
+    "internet": [
+      142
+    ],
+    "services": [
+      143
+    ],
+    "childcare/social": [
+      145
+    ],
+    "support.": [
+      146
+    ],
+    "also": [
+      148
+    ],
+    "recommends": [
+      149
+    ],
+    "developing": [
+      150
+    ],
+    "policies": [
+      151
+    ],
+    "employees,": [
+      154
+    ],
+    "reasonable": [
+      155
+    ],
+    "workload": [
+      156
+    ],
+    "expectations": [
+      157
+    ],
+    "use.": [
+      162
+    ],
+    "examines": [
+      165
+    ],
+    "enablers": [
+      167
+    ],
+    "barriers": [
+      169
+    ],
+    "tools": [
+      172,
+      185
+    ],
+    "create": [
+      173
+    ],
+    "looks": [
+      175
+    ],
+    "gain": [
+      177
+    ],
+    "more": [
+      179,
+      199
+    ],
+    "balanced": [
+      180
+    ],
+    "understanding": [
+      181
+    ],
+    "these": [
+      184,
+      232
+    ],
+    "affect": [
+      186
+    ],
+    "experiences.": [
+      190
+    ],
+    "report": [
+      192
+    ],
+    "emphasises": [
+      193
+    ],
+    "need": [
+      195,
+      218
+    ],
+    "take": [
+      197
+    ],
+    "inclusive": [
+      200
+    ],
+    "view": [
+      201
+    ],
+    "recognising": [
+      206
+    ],
+    "distinct": [
+      208
+    ],
+    "situation": [
+      211
+    ],
+    "parents": [
+      214
+    ],
+    "experience,": [
+      215
+    ],
+    "greater": [
+      220
+    ],
+    "flexibility,": [
+      221
+    ],
+    "wellbeing": [
+      222
+    ],
+    "resilient": [
+      224
+    ],
+    "engagement": [
+      225
+    ],
+    "world": [
+      228
+    ],
+    "women.": [
+      233
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-12T1350Z",
+    "discovered_on": "2026-12-12",
+    "source": "openalex",
+    "facet": "F4",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22information+overload%22+OR+%22techno-overload%22+OR+%22techno-invasion%22+OR+%22virtual+meetings%22+OR+videoconferencing+OR+%22digital+interruptions%22+OR+%22constant+connectivity%22+OR+%22digital+fatigue%22+OR+%22collaboration+tools%22+OR+Informations%C3%BCberflutung+OR+%22virtuelle+Meetings%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-10-17%2Cto_publication_date%3A2026-12-12%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "unclear",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "met"
+    },
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Consider inclusion",
+    "reason": "The study looks at how digital tools both help and hinder single mothers in balancing paid work with childcare. The helpful side is remote platforms, flexible arrangements and online support. The hindering side is constant availability, blurred work and family boundaries, digital fatigue, privacy worries and stress from out-of-hours on-call duty. The facet (being reachable and digital fatigue in a work setting), the impact (stress, wellbeing) and the digital lever (tools and connectivity) fit the scope. Work context stays open, as screening found: the abstract says nothing about the occupations or sector, so white-collar or knowledge work is not confirmed. It also says the benefits vary with employment status. Part of the study is about remote and flexible work as a form of work, which the scope excludes for now, and the work-life boundary focus runs close to the non-core area of private life. The reviewer should check whether the population and the work-context focus are enough to bring it inside the scope."
+  },
+  "decision": {
+    "status": "Rejected",
+    "decided_by": "mrryf",
+    "decided_on": "2026-12-12",
+    "note": "Not approved in the checklist of pull request #28."
+  }
+}

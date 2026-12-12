@@ -1,0 +1,494 @@
+{
+  "id": "C-W7225058281",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7225058281",
+  "title": "Social Camouflaging and Videoconferencing Fatigue in Neurodivergent Workers: Examining Gender as a Moderator",
+  "authors": [
+    "Grace Winder",
+    "Joseph Andrew Allen"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-11-01",
+  "type": "preprint",
+  "language": "en",
+  "doi": "10.21203/rs.3.rs-11088656/v1",
+  "url": "https://doi.org/10.21203/rs.3.rs-11088656/v1",
+  "found_on": "Research Square",
+  "abstract_inverted_index": {
+    "Burnout,": [
+      0
+    ],
+    "neurodiversity,": [
+      1
+    ],
+    "and": [
+      2,
+      33,
+      47,
+      74,
+      88,
+      101,
+      112,
+      127,
+      182
+    ],
+    "meeting": [
+      3,
+      177
+    ],
+    "science": [
+      4
+    ],
+    "have": [
+      5
+    ],
+    "developed": [
+      6
+    ],
+    "as": [
+      7,
+      136,
+      140
+    ],
+    "separate": [
+      8
+    ],
+    "literatures.": [
+      9
+    ],
+    "This": [
+      10
+    ],
+    "leaves": [
+      11
+    ],
+    "a": [
+      12,
+      89,
+      146
+    ],
+    "blind": [
+      13
+    ],
+    "spot": [
+      14
+    ],
+    "at": [
+      15
+    ],
+    "their": [
+      16
+    ],
+    "intersection.": [
+      17
+    ],
+    "Social": [
+      18,
+      104,
+      143
+    ],
+    "camouflaging": [
+      19,
+      57,
+      100,
+      105,
+      144,
+      159
+    ],
+    "is": [
+      20,
+      58,
+      145
+    ],
+    "the": [
+      21,
+      122,
+      158,
+      162
+    ],
+    "suppression": [
+      22
+    ],
+    "of": [
+      23,
+      149
+    ],
+    "autistic": [
+      24,
+      125
+    ],
+    "traits": [
+      25,
+      94,
+      126
+    ],
+    "to": [
+      26
+    ],
+    "meet": [
+      27
+    ],
+    "social": [
+      28,
+      56,
+      99
+    ],
+    "expectations.": [
+      29
+    ],
+    "It": [
+      30
+    ],
+    "demands": [
+      31,
+      40,
+      170
+    ],
+    "cognitive": [
+      32,
+      150,
+      169
+    ],
+    "emotional": [
+      34
+    ],
+    "effort.": [
+      35
+    ],
+    "Videoconferencing": [
+      36
+    ],
+    "may": [
+      37,
+      167
+    ],
+    "compound": [
+      38
+    ],
+    "these": [
+      39
+    ],
+    "through": [
+      41,
+      71
+    ],
+    "persistent": [
+      42
+    ],
+    "self-view,": [
+      43
+    ],
+    "dense": [
+      44
+    ],
+    "face": [
+      45
+    ],
+    "grids,": [
+      46
+    ],
+    "reduced": [
+      48
+    ],
+    "nonverbal": [
+      49
+    ],
+    "cues.": [
+      50
+    ],
+    "The": [
+      51,
+      130
+    ],
+    "present": [
+      52
+    ],
+    "study": [
+      53
+    ],
+    "tests": [
+      54
+    ],
+    "whether": [
+      55
+    ],
+    "associated": [
+      59,
+      97,
+      108
+    ],
+    "with": [
+      60,
+      98,
+      109
+    ],
+    "Zoom": [
+      61,
+      102,
+      110,
+      128
+    ],
+    "fatigue": [
+      62,
+      111
+    ],
+    "among": [
+      63
+    ],
+    "neurodivergent": [
+      64,
+      69,
+      172
+    ],
+    "adults.": [
+      65
+    ],
+    "We": [
+      66,
+      84
+    ],
+    "recruited": [
+      67
+    ],
+    "332": [
+      68
+    ],
+    "adults": [
+      70
+    ],
+    "snowball": [
+      72
+    ],
+    "sampling": [
+      73
+    ],
+    "online": [
+      75
+    ],
+    "community": [
+      76
+    ],
+    "channels.": [
+      77
+    ],
+    "Participants": [
+      78
+    ],
+    "completed": [
+      79
+    ],
+    "an": [
+      80
+    ],
+    "anonymous": [
+      81
+    ],
+    "self-report": [
+      82
+    ],
+    "survey.": [
+      83
+    ],
+    "conducted": [
+      85
+    ],
+    "hierarchical": [
+      86
+    ],
+    "regressions": [
+      87
+    ],
+    "moderated": [
+      90
+    ],
+    "mediation": [
+      91
+    ],
+    "analysis.": [
+      92
+    ],
+    "Autistic": [
+      93
+    ],
+    "were": [
+      95
+    ],
+    "positively": [
+      96
+    ],
+    "fatigue.": [
+      103,
+      129
+    ],
+    "was": [
+      106,
+      133
+    ],
+    "strongly": [
+      107
+    ],
+    "accounted": [
+      113
+    ],
+    "for": [
+      114,
+      138,
+      141,
+      171
+    ],
+    "substantial": [
+      115
+    ],
+    "variance": [
+      116
+    ],
+    "beyond": [
+      117
+    ],
+    "demographic": [
+      118
+    ],
+    "covariates.": [
+      119
+    ],
+    "Camouflaging": [
+      120
+    ],
+    "mediated": [
+      121
+    ],
+    "relationship": [
+      123
+    ],
+    "between": [
+      124
+    ],
+    "indirect": [
+      131
+    ],
+    "effect": [
+      132
+    ],
+    "about": [
+      134
+    ],
+    "twice": [
+      135
+    ],
+    "strong": [
+      137
+    ],
+    "women": [
+      139
+    ],
+    "men.": [
+      142
+    ],
+    "distinct": [
+      147
+    ],
+    "source": [
+      148
+    ],
+    "load": [
+      151
+    ],
+    "in": [
+      152
+    ],
+    "virtual": [
+      153
+    ],
+    "meetings.": [
+      154
+    ],
+    "These": [
+      155,
+      174
+    ],
+    "findings": [
+      156
+    ],
+    "extend": [
+      157
+    ],
+    "literature": [
+      160
+    ],
+    "into": [
+      161
+    ],
+    "occupational": [
+      163
+    ],
+    "domain.": [
+      164
+    ],
+    "Evidence-based": [
+      165
+    ],
+    "accommodations": [
+      166
+    ],
+    "reduce": [
+      168
+    ],
+    "employees.": [
+      173
+    ],
+    "include": [
+      175
+    ],
+    "adjusted": [
+      176
+    ],
+    "load,": [
+      178
+    ],
+    "protected": [
+      179
+    ],
+    "recovery": [
+      180
+    ],
+    "windows,": [
+      181
+    ],
+    "camera-optional": [
+      183
+    ],
+    "participation.": [
+      184
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-12T1350Z",
+    "discovered_on": "2026-12-12",
+    "source": "openalex",
+    "facet": "F4",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22information+overload%22+OR+%22techno-overload%22+OR+%22techno-invasion%22+OR+%22virtual+meetings%22+OR+videoconferencing+OR+%22digital+interruptions%22+OR+%22constant+connectivity%22+OR+%22digital+fatigue%22+OR+%22collaboration+tools%22+OR+Informations%C3%BCberflutung+OR+%22virtuelle+Meetings%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-10-17%2Cto_publication_date%3A2026-12-12%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "unclear",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "unclear"
+    },
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Consider inclusion",
+    "reason": "The study surveys 332 neurodivergent adults and tests whether social camouflaging explains Zoom fatigue, and whether gender changes that link. Facet (videoconferencing, F4) and impact (fatigue) are met. Two criteria stay open, as screening already marked. For work context, the sample came from snowball sampling and online communities. The abstract never says the participants were employed or that fatigue was measured in a work setting, though it frames the findings as occupational. For digital lever, the cause under study is a personal trait and its masking effort, not a design feature. The abstract only suggests that video-call features such as self-view, face grids and camera use add to the load, and it proposes camera-optional meetings and adjusted meeting load as accommodations. A reviewer should check whether the sample is a working, white-collar population and whether the video-call setting counts as the shaped cause."
+  },
+  "decision": {
+    "status": "Rejected",
+    "decided_by": "mrryf",
+    "decided_on": "2026-12-12",
+    "note": "Not approved in the checklist of pull request #28."
+  }
+}

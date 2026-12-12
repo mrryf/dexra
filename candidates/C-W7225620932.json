@@ -1,0 +1,532 @@
+{
+  "id": "C-W7225620932",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7225620932",
+  "title": "Responsible AI in Financial Services: How AI Signals Shape Employee Behavior in Financial Institutions Through a Dual-Mediation Model of AI-Driven Engagement and Satisfaction Under Techno-Overload",
+  "authors": [
+    "Waseem Ul Hameed",
+    "Ramzi Al Rousan",
+    "Muhammad Awais Bhatti",
+    "Abdullah Hamoud Ali Seraj"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-11-09",
+  "type": "article",
+  "language": "en",
+  "doi": "10.3390/admsci16110563",
+  "url": "https://doi.org/10.3390/admsci16110563",
+  "found_on": "Administrative Sciences",
+  "abstract_inverted_index": {
+    "The": [
+      0,
+      81,
+      94,
+      177
+    ],
+    "increasing": [
+      1
+    ],
+    "adoption": [
+      2
+    ],
+    "of": [
+      3,
+      35,
+      49,
+      61
+    ],
+    "artificial": [
+      4
+    ],
+    "intelligence": [
+      5
+    ],
+    "(AI)": [
+      6
+    ],
+    "in": [
+      7,
+      70,
+      75
+    ],
+    "financial": [
+      8,
+      73,
+      205
+    ],
+    "institutions": [
+      9,
+      74,
+      206
+    ],
+    "has": [
+      10
+    ],
+    "transformed": [
+      11
+    ],
+    "workplace": [
+      12,
+      223
+    ],
+    "practices,": [
+      13
+    ],
+    "making": [
+      14
+    ],
+    "it": [
+      15,
+      167
+    ],
+    "essential": [
+      16
+    ],
+    "to": [
+      17,
+      180,
+      216
+    ],
+    "understand": [
+      18
+    ],
+    "how": [
+      19,
+      191
+    ],
+    "responsible": [
+      20,
+      36,
+      98,
+      147,
+      160,
+      184,
+      209
+    ],
+    "AI": [
+      21,
+      37,
+      99,
+      148,
+      161,
+      185,
+      195,
+      210
+    ],
+    "influences": [
+      22,
+      113
+    ],
+    "employee": [
+      23,
+      43,
+      108,
+      121,
+      131,
+      151,
+      199,
+      218
+    ],
+    "outcomes.": [
+      24,
+      200
+    ],
+    "Drawing": [
+      25
+    ],
+    "on": [
+      26,
+      183
+    ],
+    "Social": [
+      27
+    ],
+    "Exchange": [
+      28
+    ],
+    "Theory,": [
+      29
+    ],
+    "this": [
+      30
+    ],
+    "study": [
+      31,
+      178
+    ],
+    "examines": [
+      32
+    ],
+    "the": [
+      33,
+      46,
+      58,
+      124,
+      144,
+      156,
+      172,
+      181
+    ],
+    "impact": [
+      34
+    ],
+    "signals—specifically": [
+      38
+    ],
+    "autonomy,": [
+      39
+    ],
+    "beneficence,": [
+      40
+    ],
+    "and": [
+      41,
+      52,
+      72,
+      107,
+      130,
+      141,
+      150,
+      163,
+      186,
+      193,
+      212,
+      221
+    ],
+    "explainability—on": [
+      42
+    ],
+    "behavior": [
+      44,
+      132,
+      188
+    ],
+    "through": [
+      45
+    ],
+    "mediating": [
+      47
+    ],
+    "roles": [
+      48
+    ],
+    "AI-driven": [
+      50,
+      53,
+      103,
+      105,
+      110,
+      114,
+      117,
+      128,
+      164,
+      175
+    ],
+    "engagement": [
+      51,
+      111,
+      129,
+      140
+    ],
+    "satisfaction,": [
+      54,
+      106,
+      115,
+      220
+    ],
+    "while": [
+      55,
+      116
+    ],
+    "accounting": [
+      56
+    ],
+    "for": [
+      57
+    ],
+    "moderating": [
+      59
+    ],
+    "effect": [
+      60
+    ],
+    "techno-overload.": [
+      62
+    ],
+    "Data": [
+      63
+    ],
+    "were": [
+      64
+    ],
+    "collected": [
+      65
+    ],
+    "from": [
+      66
+    ],
+    "310": [
+      67
+    ],
+    "employees": [
+      68
+    ],
+    "working": [
+      69
+    ],
+    "banking": [
+      71
+    ],
+    "Pakistan": [
+      76
+    ],
+    "using": [
+      77,
+      86
+    ],
+    "a": [
+      78,
+      202
+    ],
+    "structured": [
+      79
+    ],
+    "questionnaire.": [
+      80
+    ],
+    "conceptual": [
+      82
+    ],
+    "model": [
+      83
+    ],
+    "was": [
+      84,
+      133
+    ],
+    "analyzed": [
+      85
+    ],
+    "Partial": [
+      87
+    ],
+    "Least": [
+      88
+    ],
+    "Squares": [
+      89
+    ],
+    "Structural": [
+      90
+    ],
+    "Equation": [
+      91
+    ],
+    "Modeling": [
+      92
+    ],
+    "(PLS-SEM).": [
+      93
+    ],
+    "findings": [
+      95
+    ],
+    "reveal": [
+      96
+    ],
+    "that": [
+      97,
+      139
+    ],
+    "signals": [
+      100,
+      149,
+      162
+    ],
+    "significantly": [
+      101,
+      119,
+      170
+    ],
+    "enhance": [
+      102
+    ],
+    "engagement,": [
+      104,
+      219
+    ],
+    "behavior.": [
+      109,
+      122,
+      152,
+      224
+    ],
+    "positively": [
+      112
+    ],
+    "satisfaction": [
+      118,
+      142
+    ],
+    "improves": [
+      120
+    ],
+    "Although": [
+      123
+    ],
+    "direct": [
+      125
+    ],
+    "relationship": [
+      126,
+      145,
+      158,
+      173
+    ],
+    "between": [
+      127,
+      146,
+      159
+    ],
+    "not": [
+      134,
+      169
+    ],
+    "supported,": [
+      135
+    ],
+    "dual-mediation": [
+      136
+    ],
+    "analysis": [
+      137
+    ],
+    "demonstrates": [
+      138
+    ],
+    "mediate": [
+      143
+    ],
+    "Furthermore,": [
+      153
+    ],
+    "techno-overload": [
+      154
+    ],
+    "weakens": [
+      155
+    ],
+    "positive": [
+      157,
+      198
+    ],
+    "engagement;": [
+      165
+    ],
+    "however,": [
+      166
+    ],
+    "does": [
+      168
+    ],
+    "moderate": [
+      171
+    ],
+    "with": [
+      174
+    ],
+    "satisfaction.": [
+      176
+    ],
+    "contributes": [
+      179
+    ],
+    "literature": [
+      182
+    ],
+    "organizational": [
+      187
+    ],
+    "by": [
+      189
+    ],
+    "demonstrating": [
+      190
+    ],
+    "ethical": [
+      192
+    ],
+    "transparent": [
+      194
+    ],
+    "practices": [
+      196
+    ],
+    "foster": [
+      197
+    ],
+    "From": [
+      201
+    ],
+    "practical": [
+      203
+    ],
+    "perspective,": [
+      204
+    ],
+    "should": [
+      207
+    ],
+    "prioritize": [
+      208
+    ],
+    "implementation": [
+      211
+    ],
+    "effective": [
+      213
+    ],
+    "workload": [
+      214
+    ],
+    "management": [
+      215
+    ],
+    "maximize": [
+      217
+    ],
+    "innovative": [
+      222
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-12T1350Z",
+    "discovered_on": "2026-12-12",
+    "source": "openalex",
+    "facet": "F4",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22information+overload%22+OR+%22techno-overload%22+OR+%22techno-invasion%22+OR+%22virtual+meetings%22+OR+videoconferencing+OR+%22digital+interruptions%22+OR+%22constant+connectivity%22+OR+%22digital+fatigue%22+OR+%22collaboration+tools%22+OR+Informations%C3%BCberflutung+OR+%22virtuelle+Meetings%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-10-17%2Cto_publication_date%3A2026-12-12%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "met",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "met"
+    },
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Recommend inclusion",
+    "reason": "The study surveys 310 bank and financial-institution employees in Pakistan. It tests whether perceived responsible-AI features (autonomy, beneficence, explainability) shape their engagement, satisfaction and innovative work behavior. Techno-overload is tested as a moderator. All four criteria are met. The work context is employees at work. The facets are AI in knowledge work (F2) and information load (F4). The effects are positive and performance-related. The cause is a design characteristic of the AI systems, so it can be shaped digitally and does not lie in leadership or HR programmes. No exclusion signal applies. One small open point is that the abstract does not say outright that the respondents do white-collar work, but banking staff make that very likely."
+  },
+  "decision": {
+    "status": "Rejected",
+    "decided_by": "mrryf",
+    "decided_on": "2026-12-12",
+    "note": "Not approved in the checklist of pull request #28."
+  }
+}

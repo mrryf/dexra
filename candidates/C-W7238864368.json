@@ -1,0 +1,766 @@
+{
+  "id": "C-W7238864368",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7238864368",
+  "title": "THE ROLE OF VIRTUAL TEAMS IN KNOWLEDGE SHARING: AN OVERVIEW",
+  "authors": [
+    "Ani Smriti",
+    "Rajesh Kumar"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-11-01",
+  "type": "book-chapter",
+  "language": "en",
+  "doi": "10.58532/nbennurepbv6s2b2p1c1",
+  "url": "https://doi.org/10.58532/nbennurepbv6s2b2p1c1",
+  "found_on": "Iterative International Publishers eBooks",
+  "abstract_inverted_index": {
+    "Virtual": [
+      0
+    ],
+    "teams": [
+      1,
+      68,
+      88,
+      104,
+      175,
+      248
+    ],
+    "have": [
+      2,
+      45
+    ],
+    "become": [
+      3
+    ],
+    "an": [
+      4,
+      90,
+      97,
+      274
+    ],
+    "important": [
+      5,
+      209
+    ],
+    "part": [
+      6
+    ],
+    "of": [
+      7,
+      15,
+      66,
+      99,
+      102,
+      228
+    ],
+    "modern": [
+      8
+    ],
+    "organisations": [
+      9,
+      299
+    ],
+    "due": [
+      10
+    ],
+    "to": [
+      11,
+      30,
+      61,
+      132,
+      155,
+      254,
+      301,
+      319
+    ],
+    "the": [
+      12,
+      63,
+      75,
+      100,
+      157,
+      244,
+      268,
+      271
+    ],
+    "growing": [
+      13
+    ],
+    "use": [
+      14
+    ],
+    "digital": [
+      16,
+      37,
+      145,
+      180,
+      200,
+      304,
+      312
+    ],
+    "technologies": [
+      17
+    ],
+    "and": [
+      18,
+      33,
+      39,
+      55,
+      84,
+      113,
+      144,
+      152,
+      164,
+      188,
+      203,
+      240,
+      263,
+      284,
+      314,
+      323
+    ],
+    "flexible": [
+      19
+    ],
+    "work": [
+      20
+    ],
+    "arrangements.": [
+      21
+    ],
+    "They": [
+      22
+    ],
+    "enable": [
+      23
+    ],
+    "employees": [
+      24
+    ],
+    "located": [
+      25
+    ],
+    "in": [
+      26,
+      69,
+      105
+    ],
+    "different": [
+      27
+    ],
+    "geographical": [
+      28
+    ],
+    "locations": [
+      29
+    ],
+    "communicate,": [
+      31
+    ],
+    "collaborate,": [
+      32
+    ],
+    "exchange": [
+      34
+    ],
+    "knowledge": [
+      35,
+      71,
+      79,
+      106,
+      135,
+      177,
+      186,
+      213,
+      241,
+      257,
+      297
+    ],
+    "through": [
+      36,
+      77,
+      179
+    ],
+    "communication": [
+      38,
+      222
+    ],
+    "collaboration": [
+      40
+    ],
+    "technologies.": [
+      41
+    ],
+    "Although": [
+      42
+    ],
+    "previous": [
+      43
+    ],
+    "studies": [
+      44
+    ],
+    "extensively": [
+      46
+    ],
+    "examined": [
+      47
+    ],
+    "virtual": [
+      48,
+      67,
+      87,
+      103,
+      133,
+      137,
+      168,
+      174,
+      182,
+      247,
+      279
+    ],
+    "team": [
+      49,
+      280
+    ],
+    "effectiveness,": [
+      50
+    ],
+    "productivity,": [
+      51
+    ],
+    "communication,": [
+      52,
+      140,
+      181,
+      196,
+      309
+    ],
+    "trust,": [
+      53,
+      139,
+      195,
+      229,
+      307
+    ],
+    "leadership,": [
+      54,
+      141,
+      197,
+      311
+    ],
+    "performance,": [
+      56
+    ],
+    "greater": [
+      57
+    ],
+    "attention": [
+      58
+    ],
+    "is": [
+      59,
+      80,
+      293
+    ],
+    "required": [
+      60
+    ],
+    "understand": [
+      62
+    ],
+    "specific": [
+      64
+    ],
+    "role": [
+      65,
+      101
+    ],
+    "facilitating": [
+      70
+    ],
+    "sharing.": [
+      72,
+      214
+    ],
+    "In": [
+      73
+    ],
+    "particular,": [
+      74
+    ],
+    "mechanisms": [
+      76
+    ],
+    "which": [
+      78
+    ],
+    "created,": [
+      81
+    ],
+    "exchanged,": [
+      82
+    ],
+    "stored,": [
+      83
+    ],
+    "applied": [
+      85
+    ],
+    "within": [
+      86
+    ],
+    "require": [
+      89
+    ],
+    "integrated": [
+      91,
+      275
+    ],
+    "examination.": [
+      92
+    ],
+    "Therefore,": [
+      93
+    ],
+    "this": [
+      94
+    ],
+    "study": [
+      95,
+      117,
+      272,
+      288
+    ],
+    "provides": [
+      96
+    ],
+    "overview": [
+      98
+    ],
+    "sharing": [
+      107,
+      178
+    ],
+    "based": [
+      108
+    ],
+    "on": [
+      109,
+      267
+    ],
+    "existing": [
+      110
+    ],
+    "academic": [
+      111
+    ],
+    "literature": [
+      112,
+      121,
+      126,
+      149
+    ],
+    "secondary": [
+      114
+    ],
+    "data.": [
+      115
+    ],
+    "The": [
+      116,
+      147,
+      170,
+      215,
+      287
+    ],
+    "adopts": [
+      118
+    ],
+    "a": [
+      119,
+      315
+    ],
+    "narrative": [
+      120
+    ],
+    "review": [
+      122,
+      171,
+      216
+    ],
+    "approach.": [
+      123
+    ],
+    "Relevant": [
+      124
+    ],
+    "scholarly": [
+      125
+    ],
+    "was": [
+      127,
+      150
+    ],
+    "identified": [
+      128,
+      207
+    ],
+    "using": [
+      129
+    ],
+    "keywords": [
+      130
+    ],
+    "related": [
+      131
+    ],
+    "teams,": [
+      134
+    ],
+    "sharing,": [
+      136
+    ],
+    "collaboration,": [
+      138
+    ],
+    "organisational": [
+      142,
+      198,
+      264,
+      321
+    ],
+    "culture,": [
+      143,
+      199
+    ],
+    "competence.": [
+      146
+    ],
+    "selected": [
+      148
+    ],
+    "reviewed": [
+      151,
+      269
+    ],
+    "thematically": [
+      153
+    ],
+    "analysed": [
+      154
+    ],
+    "identify": [
+      156
+    ],
+    "major": [
+      158
+    ],
+    "knowledge-sharing": [
+      159,
+      282,
+      285,
+      317
+    ],
+    "mechanisms,": [
+      160,
+      283
+    ],
+    "influencing": [
+      161,
+      211
+    ],
+    "factors,": [
+      162
+    ],
+    "challenges,": [
+      163
+    ],
+    "opportunities": [
+      165,
+      250
+    ],
+    "associated": [
+      166
+    ],
+    "with": [
+      167,
+      306
+    ],
+    "teams.": [
+      169
+    ],
+    "indicates": [
+      172
+    ],
+    "that": [
+      173,
+      290
+    ],
+    "facilitate": [
+      176
+    ],
+    "meetings,": [
+      183
+    ],
+    "collaborative": [
+      184
+    ],
+    "platforms,": [
+      185
+    ],
+    "repositories,": [
+      187
+    ],
+    "interaction": [
+      189
+    ],
+    "among": [
+      190
+    ],
+    "geographically": [
+      191
+    ],
+    "dispersed": [
+      192
+    ],
+    "employees.": [
+      193
+    ],
+    "Technology,": [
+      194
+    ],
+    "competence,": [
+      201,
+      313
+    ],
+    "motivation,": [
+      202
+    ],
+    "psychological": [
+      204
+    ],
+    "safety": [
+      205
+    ],
+    "are": [
+      206
+    ],
+    "as": [
+      208,
+      221
+    ],
+    "factors": [
+      210
+    ],
+    "effective": [
+      212,
+      296,
+      308
+    ],
+    "also": [
+      217
+    ],
+    "highlights": [
+      218
+    ],
+    "challenges": [
+      219
+    ],
+    "such": [
+      220
+    ],
+    "barriers,": [
+      223
+    ],
+    "limited": [
+      224
+    ],
+    "face-to-face": [
+      225
+    ],
+    "interaction,": [
+      226
+    ],
+    "lack": [
+      227
+    ],
+    "technological": [
+      230
+    ],
+    "difficulties,": [
+      231
+    ],
+    "time-zone": [
+      232
+    ],
+    "differences,": [
+      233,
+      235
+    ],
+    "cultural": [
+      234
+    ],
+    "social": [
+      236
+    ],
+    "isolation,": [
+      237
+    ],
+    "coordination": [
+      238
+    ],
+    "problems,": [
+      239
+    ],
+    "hoarding.": [
+      242
+    ],
+    "At": [
+      243
+    ],
+    "same": [
+      245
+    ],
+    "time,": [
+      246
+    ],
+    "provide": [
+      249
+    ],
+    "for": [
+      251,
+      295
+    ],
+    "wider": [
+      252
+    ],
+    "access": [
+      253
+    ],
+    "expertise,": [
+      255
+    ],
+    "global": [
+      256
+    ],
+    "exchange,": [
+      258
+    ],
+    "flexibility,": [
+      259
+    ],
+    "cross-cultural": [
+      260
+    ],
+    "learning,": [
+      261
+    ],
+    "innovation,": [
+      262
+    ],
+    "learning.": [
+      265
+    ],
+    "Based": [
+      266
+    ],
+    "literature,": [
+      270
+    ],
+    "proposes": [
+      273
+    ],
+    "conceptual": [
+      276
+    ],
+    "understanding": [
+      277
+    ],
+    "linking": [
+      278
+    ],
+    "characteristics,": [
+      281
+    ],
+    "outcomes.": [
+      286
+    ],
+    "concludes": [
+      289
+    ],
+    "technology": [
+      291
+    ],
+    "alone": [
+      292
+    ],
+    "insufficient": [
+      294
+    ],
+    "sharing;": [
+      298
+    ],
+    "need": [
+      300
+    ],
+    "combine": [
+      302
+    ],
+    "appropriate": [
+      303
+    ],
+    "infrastructure": [
+      305
+    ],
+    "supportive": [
+      310
+    ],
+    "strong": [
+      316
+    ],
+    "culture": [
+      318
+    ],
+    "improve": [
+      320
+    ],
+    "learning": [
+      322
+    ],
+    "performance.": [
+      324
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-12T1350Z",
+    "discovered_on": "2026-12-12",
+    "source": "openalex",
+    "facet": "F4",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22information+overload%22+OR+%22techno-overload%22+OR+%22techno-invasion%22+OR+%22virtual+meetings%22+OR+videoconferencing+OR+%22digital+interruptions%22+OR+%22constant+connectivity%22+OR+%22digital+fatigue%22+OR+%22collaboration+tools%22+OR+Informations%C3%BCberflutung+OR+%22virtuelle+Meetings%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-10-17%2Cto_publication_date%3A2026-12-12%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "unclear",
+      "facet": "met",
+      "impact": "unclear",
+      "digital_lever": "met"
+    },
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Consider inclusion",
+    "reason": "This narrative review looks at how virtual teams share knowledge through digital communication, virtual meetings, collaboration platforms and knowledge repositories. It also covers what helps or hinders sharing, such as trust, digital competence and psychological safety. The digital lever (collaboration tools and knowledge management) and the facet (F4/F5) are met. Two points stay open. First, the impact criterion is unclear: the outcomes are knowledge sharing, organisational learning and performance, which are performance-related, but the abstract reports no psychological or measured effect on employees. Second, the work context is general, since the abstract speaks of dispersed employees but not of white-collar or knowledge workers. The topic also sits close to the excluded remote and hybrid work as a form of work, and much of the conclusion rests on leadership and culture rather than digital design. A reviewer should confirm that the organisational-outcome focus and the virtual-team framing fit the scope."
+  },
+  "decision": {
+    "status": "Rejected",
+    "decided_by": "mrryf",
+    "decided_on": "2026-12-12",
+    "note": "Not approved in the checklist of pull request #28."
+  }
+}

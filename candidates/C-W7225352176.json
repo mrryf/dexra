@@ -1,0 +1,737 @@
+{
+  "id": "C-W7225352176",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7225352176",
+  "title": "A Study of Work-Life Balance of Teaching Employees with Special Reference to Private Universities in NCR Districts in Uttar Pradesh",
+  "authors": [
+    "Himanshi and Dr. Shreya Pawar"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-11-03",
+  "type": "article",
+  "language": "en",
+  "doi": null,
+  "url": "https://ijeponline.com/index.php/journal/article/view/1178",
+  "found_on": "International journal of economic perspectives",
+  "abstract_inverted_index": {
+    "Work-life": [
+      0
+    ],
+    "balance": [
+      1,
+      14,
+      64,
+      79,
+      205,
+      232,
+      317
+    ],
+    "is": [
+      2
+    ],
+    "a": [
+      3
+    ],
+    "major": [
+      4
+    ],
+    "issue": [
+      5
+    ],
+    "within": [
+      6
+    ],
+    "higher": [
+      7,
+      320
+    ],
+    "education,": [
+      8
+    ],
+    "where": [
+      9
+    ],
+    "teaching": [
+      10,
+      81
+    ],
+    "staff": [
+      11
+    ],
+    "have": [
+      12,
+      53
+    ],
+    "to": [
+      13,
+      50,
+      57,
+      143
+    ],
+    "academic,": [
+      15
+    ],
+    "administrative,": [
+      16
+    ],
+    "research": [
+      17,
+      52,
+      296
+    ],
+    "and": [
+      18,
+      25,
+      46,
+      104,
+      107,
+      116,
+      137,
+      159,
+      190,
+      239,
+      260,
+      285,
+      312
+    ],
+    "student": [
+      19
+    ],
+    "support": [
+      20,
+      310
+    ],
+    "duties": [
+      21
+    ],
+    "with": [
+      22,
+      110,
+      230
+    ],
+    "their": [
+      23,
+      108
+    ],
+    "personal": [
+      24
+    ],
+    "family": [
+      26
+    ],
+    "commitments.": [
+      27
+    ],
+    "The": [
+      28,
+      68,
+      95,
+      119,
+      148,
+      161,
+      200,
+      254,
+      295
+    ],
+    "growth": [
+      29
+    ],
+    "of": [
+      30,
+      36,
+      41,
+      44,
+      61,
+      65,
+      77,
+      80,
+      83,
+      86,
+      92,
+      127,
+      164,
+      219,
+      303
+    ],
+    "digital": [
+      31,
+      99,
+      182,
+      237,
+      306
+    ],
+    "teaching,": [
+      32
+    ],
+    "the": [
+      33,
+      37,
+      39,
+      42,
+      47,
+      51,
+      55,
+      59,
+      62,
+      66,
+      74,
+      87,
+      125,
+      145,
+      165,
+      172,
+      220,
+      224,
+      251,
+      269,
+      301
+    ],
+    "permanent": [
+      34
+    ],
+    "communication": [
+      35,
+      307
+    ],
+    "institution,": [
+      38
+    ],
+    "pressure": [
+      40
+    ],
+    "expectations": [
+      43
+    ],
+    "performance": [
+      45
+    ],
+    "responsibilities": [
+      48
+    ],
+    "related": [
+      49
+    ],
+    "increased": [
+      54
+    ],
+    "need": [
+      56
+    ],
+    "understand": [
+      58
+    ],
+    "factors": [
+      60,
+      76,
+      193,
+      242
+    ],
+    "work-life": [
+      63,
+      78,
+      111,
+      204,
+      231,
+      316
+    ],
+    "teachers.": [
+      67
+    ],
+    "present": [
+      69
+    ],
+    "study": [
+      70,
+      96
+    ],
+    "was": [
+      71,
+      122,
+      171,
+      206,
+      246
+    ],
+    "focused": [
+      72
+    ],
+    "on": [
+      73,
+      124
+    ],
+    "determining": [
+      75
+    ],
+    "employees": [
+      82
+    ],
+    "private": [
+      84,
+      319
+    ],
+    "universities": [
+      85
+    ],
+    "National": [
+      88
+    ],
+    "Capital": [
+      89
+    ],
+    "Region": [
+      90
+    ],
+    "districts": [
+      91
+    ],
+    "Uttar": [
+      93
+    ],
+    "Pradesh.": [
+      94
+    ],
+    "examined": [
+      97
+    ],
+    "workload,": [
+      98,
+      236,
+      282
+    ],
+    "fatigue,": [
+      100,
+      284
+    ],
+    "mental": [
+      101,
+      117,
+      191,
+      240,
+      261,
+      286
+    ],
+    "health-related": [
+      102,
+      192,
+      241,
+      287
+    ],
+    "factors,": [
+      103
+    ],
+    "gender": [
+      105
+    ],
+    "bias": [
+      106,
+      245
+    ],
+    "associations": [
+      109,
+      229
+    ],
+    "balance,": [
+      112
+    ],
+    "job": [
+      113,
+      257
+    ],
+    "satisfaction,": [
+      114,
+      258
+    ],
+    "burnout,": [
+      115
+    ],
+    "wellbeing.": [
+      118
+    ],
+    "empirical": [
+      120,
+      298
+    ],
+    "analysis": [
+      121,
+      136
+    ],
+    "conducted": [
+      123
+    ],
+    "basis": [
+      126
+    ],
+    "468": [
+      128
+    ],
+    "responses.": [
+      129
+    ],
+    "Descriptive": [
+      130
+    ],
+    "statistics,": [
+      131
+    ],
+    "Cronbach’s": [
+      132
+    ],
+    "alpha,": [
+      133
+    ],
+    "Pearson": [
+      134
+    ],
+    "correlation": [
+      135
+    ],
+    "multiple": [
+      138
+    ],
+    "linear": [
+      139
+    ],
+    "regression": [
+      140,
+      201
+    ],
+    "were": [
+      141,
+      233,
+      263
+    ],
+    "used": [
+      142
+    ],
+    "test": [
+      144
+    ],
+    "relationships": [
+      146
+    ],
+    "proposed.": [
+      147
+    ],
+    "four-item": [
+      149
+    ],
+    "scales": [
+      150
+    ],
+    "had": [
+      151
+    ],
+    "good": [
+      152
+    ],
+    "internal": [
+      153
+    ],
+    "consistency": [
+      154
+    ],
+    "(Cronbach’s": [
+      155
+    ],
+    "alpha": [
+      156
+    ],
+    "between": [
+      157
+    ],
+    "0.821": [
+      158
+    ],
+    "0.894).": [
+      160
+    ],
+    "mean": [
+      162
+    ],
+    "scores": [
+      163
+    ],
+    "four": [
+      166
+    ],
+    "determinants": [
+      167
+    ],
+    "indicated": [
+      168
+    ],
+    "that": [
+      169,
+      281
+    ],
+    "workload": [
+      170,
+      304
+    ],
+    "highest": [
+      173,
+      270
+    ],
+    "(M": [
+      174,
+      184,
+      194
+    ],
+    "=": [
+      175,
+      178,
+      185,
+      188,
+      195,
+      198,
+      211
+    ],
+    "3.443,": [
+      176
+    ],
+    "SD": [
+      177,
+      187,
+      197
+    ],
+    "0.783),": [
+      179
+    ],
+    "followed": [
+      180
+    ],
+    "by": [
+      181
+    ],
+    "fatigue": [
+      183,
+      238
+    ],
+    "3.261,": [
+      186
+    ],
+    "0.785)": [
+      189
+    ],
+    "3.214,": [
+      196
+    ],
+    "0.784).": [
+      199
+    ],
+    "model": [
+      202
+    ],
+    "for": [
+      203,
+      235,
+      256,
+      292,
+      300,
+      315
+    ],
+    "statistically": [
+      207,
+      227,
+      248,
+      265
+    ],
+    "significant,": [
+      208
+    ],
+    "F(4,": [
+      209
+    ],
+    "463)": [
+      210
+    ],
+    "26.858,": [
+      212
+    ],
+    "p": [
+      213
+    ],
+    "<": [
+      214
+    ],
+    "0.001;": [
+      215
+    ],
+    "it": [
+      216
+    ],
+    "explained": [
+      217,
+      271
+    ],
+    "18.8%": [
+      218
+    ],
+    "observed": [
+      221
+    ],
+    "variance.": [
+      222
+    ],
+    "In": [
+      223
+    ],
+    "multivariable": [
+      225
+    ],
+    "model,": [
+      226
+    ],
+    "significant": [
+      228,
+      249
+    ],
+    "found": [
+      234
+    ],
+    ".": [
+      243
+    ],
+    "Gender": [
+      244
+    ],
+    "not": [
+      247
+    ],
+    "at": [
+      250,
+      277
+    ],
+    "5%": [
+      252
+    ],
+    "level.": [
+      253
+    ],
+    "models": [
+      255
+    ],
+    "burnout": [
+      259
+    ],
+    "well-being": [
+      262
+    ],
+    "also": [
+      264
+    ],
+    "significant.": [
+      266
+    ],
+    "Burnout": [
+      267
+    ],
+    "showed": [
+      268
+    ],
+    "variance": [
+      272
+    ],
+    "among": [
+      273
+    ],
+    "these": [
+      274
+    ],
+    "three": [
+      275
+    ],
+    "outcomes": [
+      276
+    ],
+    "30.6%.": [
+      278
+    ],
+    "Findings": [
+      279
+    ],
+    "suggest": [
+      280
+    ],
+    "technology-related": [
+      283
+    ],
+    "experiences": [
+      288
+    ],
+    "are": [
+      289
+    ],
+    "important": [
+      290
+    ],
+    "areas": [
+      291
+    ],
+    "institutional": [
+      293,
+      313
+    ],
+    "attention.": [
+      294
+    ],
+    "provides": [
+      297
+    ],
+    "evidence": [
+      299
+    ],
+    "enhancement": [
+      302
+    ],
+    "distribution,": [
+      305
+    ],
+    "practices,": [
+      308
+    ],
+    "employee": [
+      309
+    ],
+    "systems": [
+      311
+    ],
+    "policies": [
+      314
+    ],
+    "in": [
+      318
+    ],
+    "education.": [
+      321
+    ]
+  },
+  "no_doi": true,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-12T1350Z",
+    "discovered_on": "2026-12-12",
+    "source": "openalex",
+    "facet": "F4",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22information+overload%22+OR+%22techno-overload%22+OR+%22techno-invasion%22+OR+%22virtual+meetings%22+OR+videoconferencing+OR+%22digital+interruptions%22+OR+%22constant+connectivity%22+OR+%22digital+fatigue%22+OR+%22collaboration+tools%22+OR+Informations%C3%BCberflutung+OR+%22virtuelle+Meetings%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-10-17%2Cto_publication_date%3A2026-12-12%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "not_met",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "unclear"
+    },
+    "exclusion_signals": [
+      "wrong_population"
+    ],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

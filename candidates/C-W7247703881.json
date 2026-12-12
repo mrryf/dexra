@@ -503,9 +503,9 @@
     "reason": "The study uses a 2x2 experiment (245 participants, structural equation modeling) and an agent-based simulation. It asks why people accept GenAI for their own work but distrust and avoid collaborators who use it, and how this erodes collaboration networks. Screening left digital_lever as unclear, and that criterion tips the recommendation. The cause is how people perceive their own and others' GenAI use, meaning capability and loss of control. It is not a measured property of the tools as the organisation provides them, such as reliability, usability, complexity or enablement. By the remedy test, a remedy would lie in how people and teams behave: norms on AI use, trust-building and collaboration practices. Better or simpler tools would not address it, so the study lies outside the scope even though facet F2 and the usage and performance impact are met. The abstract also describes the participants only as individuals, not as employees in a specific kind of work, so the work context is thin. No caution applies: the abstract does not name the sample's origin or industry, and the evidence is not narrow."
   },
   "decision": {
-    "status": "",
-    "decided_by": "",
-    "decided_on": "",
-    "note": ""
+    "status": "Rejected",
+    "decided_by": "mrryf",
+    "decided_on": "2026-12-12",
+    "note": "Not approved in the checklist of pull request #31."
   }
 }

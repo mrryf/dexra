@@ -503,9 +503,9 @@
     "reason": "The study runs a 2×2 experiment with 245 participants and an agent-based simulation. It asks how people judge their own use of generative AI against a collaborator's use. The judgments rest on perceived agentic capability and perceived loss of control. It then looks at how these judgments lead to distrust, avoidance of colleagues who use GenAI, and weaker organisational collaboration networks. Work context, facet (F2, AI in knowledge work) and impact (adoption and acceptance, plus distrust) look met. The digital lever criterion is open, as screening found, and it tips the recommendation. The cause is how people perceive GenAI's capability and controllability, not a measured property of a tool the employer provides. The remedy test is also unclear. A remedy could lie in tool design, such as more control over GenAI. It could equally lie in team norms, transparency about GenAI use and trust-building, which would point to rejection. The abstract does not say whether participants were employees, so the work context needs a check. It gives no sample origin or industry, so none of the cautions can be applied. The reviewer should decide whether the cause counts as a property of the provided digital workplace."
   },
   "decision": {
-    "status": "",
-    "decided_by": "",
-    "decided_on": "",
-    "note": ""
+    "status": "Approved",
+    "decided_by": "mrryf",
+    "decided_on": "2026-12-12",
+    "note": "Approved in the checklist of pull request #31."
   }
 }

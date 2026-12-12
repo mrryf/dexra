@@ -483,9 +483,9 @@
     "reason": "The study looks at how junior management consultants use generative AI in 234 episodes of use. It finds three configurations in which immediate performance either does or does not come apart from real learning and competence. Work context, facet F2 and impact are met. The criterion that tips the recommendation is digital_lever, which screening left unclear. The outcomes are driven by bundles of task constraints, situational pressures and user practices, not by a property of the provided tool such as reliability, usability, complexity or enablement. By the remedy test, a remedy would lie in how people and the organisation behave: how individuals use the tool, how apprenticeship and learning are organised, and how work is assessed. That is personal development and work design, which lie outside the provided digital workplace. Caution, single industry: the sample comes from management consulting, and the subject is general enough that this alone would not be a ground for rejection. The abstract does not say how many sites the sample covers, so the narrow-evidence caution cannot be judged."
   },
   "decision": {
-    "status": "",
-    "decided_by": "",
-    "decided_on": "",
-    "note": ""
+    "status": "Rejected",
+    "decided_by": "mrryf",
+    "decided_on": "2026-12-12",
+    "note": "Not approved in the checklist of pull request #31."
   }
 }

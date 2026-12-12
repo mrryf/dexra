@@ -637,9 +637,9 @@
     "reason": "The paper sets out a design for a two-wave panel of 360 Indian firms in manufacturing and service clusters. It would test whether the intensity of AI adoption relates to value added per worker, net full-time-equivalent employment and the share of skilled jobs, with staff training as a moderator. Two criteria screening left `unclear` tip this to rejection. Work context: the unit of analysis is the firm and its headcount, not employees' experience at work, and the manufacturing sample is not white-collar or knowledge work. Digital lever: the outcomes are labour-market and economic, and the remedy test puts any remedy in workforce development, training and employment policy, not in the tools provided to employees. The study has no psychological outcome, and the abstract states that its hypotheses are theoretical propositions, so it reports no estimated effects. Caution, cultural cohort: the sample comes from India, outside Europe and North America. This is not a ground for rejection."
   },
   "decision": {
-    "status": "",
-    "decided_by": "",
-    "decided_on": "",
-    "note": ""
+    "status": "Rejected",
+    "decided_by": "mrryf",
+    "decided_on": "2026-12-12",
+    "note": "Not approved in the checklist of pull request #31."
   }
 }

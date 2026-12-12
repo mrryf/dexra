@@ -487,9 +487,9 @@
     "reason": "This systematic review pools eleven quantitative studies on how AI at work relates to employees' psychological outcomes. The outcomes include meaningfulness, engagement and well-being on the positive side, and anxiety, exhaustion and burnout on the other. It also covers moderators such as AI self-efficacy, job crafting and the quality of human-AI collaboration. Work context, facet (F2, AI in knowledge work) and impact are clearly met. The criterion that tips the value is digital_lever, which screening left unclear. Actual AI use, personalized appropriation of AI and technostress are properties of the provided tools, so a remedy could lie in the digital workplace. But the review also treats AI-related job insecurity and fear of being left behind as causes. Fear of job loss through AI is an exclusion, because the digital workplace cannot act on it. The abstract does not separate these strands, so the reviewer should check whether the tool-related findings carry the review. The abstract names no industry or kind of work, so the population is not outside the scope. It gives no sample origin, so the cultural cohort caution cannot be judged. The single-industry and narrow-evidence cautions do not apply. The abstract still contains the unfilled placeholder '[insert final search date]', which suggests it was not carefully edited."
   },
   "decision": {
-    "status": "",
-    "decided_by": "",
-    "decided_on": "",
-    "note": ""
+    "status": "Approved",
+    "decided_by": "mrryf",
+    "decided_on": "2026-12-12",
+    "note": "Approved in the checklist of pull request #31."
   }
 }

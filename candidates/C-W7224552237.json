@@ -1,0 +1,671 @@
+{
+  "id": "C-W7224552237",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7224552237",
+  "title": "Digital Transformation in the Workplace: Examining the Impact of Digital Tools on Employee Engagement and Productivity",
+  "authors": [
+    "Swaraj Shahaji Waghmore",
+    "Kadam Sanika Sachin",
+    "Sharad Shivaji Salve"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-10-31",
+  "type": "article",
+  "language": "en",
+  "doi": "10.5281/zenodo.23762906",
+  "url": "https://doi.org/10.5281/zenodo.23762906",
+  "found_on": "Zenodo (CERN European Organization for Nuclear Research)",
+  "abstract_inverted_index": {
+    "Abstract": [
+      0
+    ],
+    "Digital": [
+      1,
+      15
+    ],
+    "transformation": [
+      2,
+      241
+    ],
+    "has": [
+      3
+    ],
+    "changed": [
+      4
+    ],
+    "the": [
+      5,
+      42,
+      53,
+      170,
+      215,
+      219
+    ],
+    "way": [
+      6
+    ],
+    "organizations": [
+      7
+    ],
+    "communicate,": [
+      8
+    ],
+    "collaborate,": [
+      9
+    ],
+    "manage": [
+      10
+    ],
+    "performance,": [
+      11
+    ],
+    "and": [
+      12,
+      30,
+      46,
+      62,
+      64,
+      68,
+      103,
+      112,
+      125,
+      150,
+      209,
+      230,
+      246,
+      264
+    ],
+    "engage": [
+      13
+    ],
+    "employees.": [
+      14
+    ],
+    "tools": [
+      16,
+      58,
+      144,
+      160,
+      191
+    ],
+    "such": [
+      17
+    ],
+    "as": [
+      18,
+      161
+    ],
+    "communication": [
+      19
+    ],
+    "platforms,": [
+      20,
+      29
+    ],
+    "project": [
+      21
+    ],
+    "management": [
+      22
+    ],
+    "systems,": [
+      23
+    ],
+    "human": [
+      24
+    ],
+    "resource": [
+      25
+    ],
+    "analytics,": [
+      26
+    ],
+    "digital": [
+      27,
+      57,
+      143,
+      159,
+      190,
+      222,
+      240
+    ],
+    "learning": [
+      28
+    ],
+    "feedback": [
+      31
+    ],
+    "applications": [
+      32
+    ],
+    "have": [
+      33
+    ],
+    "become": [
+      34
+    ],
+    "increasingly": [
+      35
+    ],
+    "important": [
+      36,
+      234
+    ],
+    "in": [
+      37,
+      166,
+      179
+    ],
+    "contemporary": [
+      38
+    ],
+    "workplaces,": [
+      39
+    ],
+    "particularly": [
+      40
+    ],
+    "with": [
+      41,
+      71
+    ],
+    "growth": [
+      43
+    ],
+    "of": [
+      44,
+      56,
+      142,
+      155,
+      185
+    ],
+    "remote": [
+      45
+    ],
+    "hybrid": [
+      47
+    ],
+    "work": [
+      48
+    ],
+    "arrangements.": [
+      49
+    ],
+    "This": [
+      50
+    ],
+    "study": [
+      51,
+      237
+    ],
+    "examines": [
+      52
+    ],
+    "perceived": [
+      54,
+      123,
+      140,
+      158,
+      207
+    ],
+    "impact": [
+      55
+    ],
+    "on": [
+      59,
+      145
+    ],
+    "employee": [
+      60,
+      151,
+      181,
+      244,
+      261
+    ],
+    "engagement": [
+      61,
+      126,
+      210,
+      245
+    ],
+    "productivity": [
+      63,
+      124,
+      194,
+      208,
+      248
+    ],
+    "identifies": [
+      65
+    ],
+    "major": [
+      66
+    ],
+    "benefits": [
+      67
+    ],
+    "challenges": [
+      69
+    ],
+    "associated": [
+      70
+    ],
+    "their": [
+      72,
+      193
+    ],
+    "use.": [
+      73
+    ],
+    "A": [
+      74
+    ],
+    "quantitative": [
+      75
+    ],
+    "survey-based": [
+      76
+    ],
+    "research": [
+      77
+    ],
+    "design": [
+      78
+    ],
+    "was": [
+      79
+    ],
+    "adopted,": [
+      80
+    ],
+    "supported": [
+      81,
+      253
+    ],
+    "by": [
+      82,
+      254
+    ],
+    "insights": [
+      83
+    ],
+    "from": [
+      84,
+      95
+    ],
+    "existing": [
+      85
+    ],
+    "literature.": [
+      86
+    ],
+    "Primary": [
+      87
+    ],
+    "data": [
+      88
+    ],
+    "were": [
+      89,
+      106,
+      118,
+      128,
+      212
+    ],
+    "collected": [
+      90
+    ],
+    "through": [
+      91
+    ],
+    "a": [
+      92,
+      132,
+      138
+    ],
+    "structured": [
+      93
+    ],
+    "questionnaire": [
+      94
+    ],
+    "110": [
+      96
+    ],
+    "respondents": [
+      97,
+      157,
+      187
+    ],
+    "working": [
+      98
+    ],
+    "across": [
+      99
+    ],
+    "different": [
+      100
+    ],
+    "sectors.": [
+      101
+    ],
+    "Frequency": [
+      102
+    ],
+    "percentage": [
+      104
+    ],
+    "analysis": [
+      105
+    ],
+    "used": [
+      107
+    ],
+    "to": [
+      108,
+      120,
+      198
+    ],
+    "describe": [
+      109
+    ],
+    "respondent": [
+      110
+    ],
+    "characteristics": [
+      111
+    ],
+    "responses,": [
+      113
+    ],
+    "while": [
+      114,
+      169
+    ],
+    "one-sample": [
+      115
+    ],
+    "right-tailed": [
+      116
+    ],
+    "t-tests": [
+      117
+    ],
+    "applied": [
+      119
+    ],
+    "examine": [
+      121
+    ],
+    "whether": [
+      122
+    ],
+    "outcomes": [
+      127
+    ],
+    "significantly": [
+      129,
+      196,
+      213
+    ],
+    "higher": [
+      130
+    ],
+    "than": [
+      131
+    ],
+    "neutral": [
+      133,
+      216
+    ],
+    "benchmark.": [
+      134
+    ],
+    "The": [
+      135,
+      236
+    ],
+    "findings": [
+      136
+    ],
+    "indicate": [
+      137
+    ],
+    "positive": [
+      139
+    ],
+    "influence": [
+      141
+    ],
+    "workplace": [
+      146
+    ],
+    "productivity,": [
+      147,
+      168
+    ],
+    "communication,": [
+      148
+    ],
+    "collaboration,": [
+      149
+    ],
+    "engagement.": [
+      152,
+      182
+    ],
+    "Approximately": [
+      153
+    ],
+    "83.33%": [
+      154
+    ],
+    "valid": [
+      156,
+      186
+    ],
+    "effective": [
+      162,
+      165,
+      175,
+      178
+    ],
+    "or": [
+      163,
+      176,
+      197
+    ],
+    "very": [
+      164,
+      177
+    ],
+    "improving": [
+      167,
+      180
+    ],
+    "same": [
+      171,
+      220
+    ],
+    "proportion": [
+      172
+    ],
+    "considered": [
+      173
+    ],
+    "them": [
+      174
+    ],
+    "Furthermore,": [
+      183
+    ],
+    "93.58%": [
+      184
+    ],
+    "reported": [
+      188
+    ],
+    "that": [
+      189,
+      206,
+      239
+    ],
+    "increased": [
+      192
+    ],
+    "either": [
+      195
+    ],
+    "some": [
+      199
+    ],
+    "extent.": [
+      200
+    ],
+    "Statistical": [
+      201
+    ],
+    "testing": [
+      202
+    ],
+    "provided": [
+      203
+    ],
+    "strong": [
+      204
+    ],
+    "evidence": [
+      205
+    ],
+    "scores": [
+      211
+    ],
+    "above": [
+      214
+    ],
+    "level.": [
+      217
+    ],
+    "At": [
+      218
+    ],
+    "time,": [
+      221
+    ],
+    "fatigue,": [
+      223
+    ],
+    "information": [
+      224
+    ],
+    "overload,": [
+      225
+    ],
+    "inadequate": [
+      226
+    ],
+    "training,": [
+      227,
+      256
+    ],
+    "privacy": [
+      228
+    ],
+    "concerns,": [
+      229
+    ],
+    "excessive": [
+      231
+    ],
+    "monitoring": [
+      232
+    ],
+    "remain": [
+      233
+    ],
+    "challenges.": [
+      235
+    ],
+    "concludes": [
+      238
+    ],
+    "can": [
+      242
+    ],
+    "strengthen": [
+      243
+    ],
+    "organizational": [
+      247
+    ],
+    "when": [
+      249
+    ],
+    "technology": [
+      250
+    ],
+    "adoption": [
+      251
+    ],
+    "is": [
+      252
+    ],
+    "appropriate": [
+      255
+    ],
+    "thoughtful": [
+      257
+    ],
+    "implementation,": [
+      258
+    ],
+    "tool": [
+      259
+    ],
+    "integration,": [
+      260
+    ],
+    "well-being": [
+      262
+    ],
+    "practices,": [
+      263
+    ],
+    "transparent": [
+      265
+    ],
+    "management.": [
+      266
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-12T1331Z",
+    "discovered_on": "2026-12-12",
+    "source": "openalex",
+    "facet": "F4",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22information+overload%22+OR+%22techno-overload%22+OR+%22techno-invasion%22+OR+%22virtual+meetings%22+OR+videoconferencing+OR+%22digital+interruptions%22+OR+%22constant+connectivity%22+OR+%22digital+fatigue%22+OR+%22collaboration+tools%22+OR+Informations%C3%BCberflutung+OR+%22virtuelle+Meetings%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-10-17%2Cto_publication_date%3A2026-12-12%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "unclear",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "met"
+    },
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Consider inclusion",
+    "reason": "This survey of 110 employees across sectors asks how they perceive digital tools (communication platforms, project management systems, learning platforms) to affect their engagement and productivity. It also covers challenges such as digital fatigue and information overload. The facet (digital workplace as a whole, plus communication and information load), the impact (engagement and productivity) and the digital lever (tools) are met. The work_context criterion stays open, as screening marked it unclear. The abstract says only that respondents work 'across different sectors', so it does not show that the sample is white-collar or knowledge work, which the scope requires. Remote and hybrid work and monitoring appear only as background or as challenges, not as the object of study. The reviewer should check the population and the weight given to the perceived, self-reported measures."
+  },
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

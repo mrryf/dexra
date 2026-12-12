@@ -1,0 +1,411 @@
+{
+  "id": "C-W7225168701",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7225168701",
+  "title": "Remote Working Outcome and Its Influence on Cost Benefits of IT Employees in Chennai City",
+  "authors": [
+    "Praveen Kumar P",
+    "P. Vijayashree"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-11-03",
+  "type": "article",
+  "language": "en",
+  "doi": "10.25258/ijddt.16.86s.97",
+  "url": "https://doi.org/10.25258/ijddt.16.86s.97",
+  "found_on": "International Journal of Drug Delivery Technology",
+  "abstract_inverted_index": {
+    "The": [
+      0,
+      102,
+      133
+    ],
+    "COVID-19": [
+      1
+    ],
+    "pandemic": [
+      2
+    ],
+    "accelerated": [
+      3
+    ],
+    "the": [
+      4,
+      15,
+      49,
+      56,
+      136
+    ],
+    "adoption": [
+      5
+    ],
+    "of": [
+      6,
+      51
+    ],
+    "remote": [
+      7,
+      21,
+      52,
+      106,
+      143
+    ],
+    "working": [
+      8,
+      53,
+      107,
+      144
+    ],
+    "models": [
+      9
+    ],
+    "across": [
+      10
+    ],
+    "global": [
+      11
+    ],
+    "industries,": [
+      12
+    ],
+    "particularly": [
+      13
+    ],
+    "in": [
+      14,
+      63
+    ],
+    "Information": [
+      16
+    ],
+    "Technology": [
+      17
+    ],
+    "(IT)": [
+      18
+    ],
+    "sector.": [
+      19
+    ],
+    "As": [
+      20
+    ],
+    "work": [
+      22,
+      82,
+      117
+    ],
+    "transitions": [
+      23
+    ],
+    "from": [
+      24,
+      34,
+      69
+    ],
+    "a": [
+      25,
+      29,
+      74
+    ],
+    "temporary": [
+      26
+    ],
+    "solution": [
+      27
+    ],
+    "to": [
+      28,
+      36
+    ],
+    "long-term": [
+      30
+    ],
+    "strategy,": [
+      31
+    ],
+    "its": [
+      32
+    ],
+    "outcomes—ranging": [
+      33
+    ],
+    "productivity": [
+      35
+    ],
+    "cost": [
+      37,
+      57,
+      89,
+      110
+    ],
+    "implications—have": [
+      38
+    ],
+    "become": [
+      39
+    ],
+    "crucial": [
+      40
+    ],
+    "for": [
+      41,
+      138
+    ],
+    "both": [
+      42
+    ],
+    "employers": [
+      43
+    ],
+    "and": [
+      44,
+      88,
+      98,
+      119,
+      128
+    ],
+    "employees.": [
+      45
+    ],
+    "This": [
+      46
+    ],
+    "study": [
+      47,
+      134
+    ],
+    "investigates": [
+      48
+    ],
+    "impact": [
+      50
+    ],
+    "outcomes": [
+      54
+    ],
+    "on": [
+      55,
+      78
+    ],
+    "benefits": [
+      58,
+      111
+    ],
+    "perceived": [
+      59
+    ],
+    "by": [
+      60
+    ],
+    "IT": [
+      61,
+      71
+    ],
+    "employees": [
+      62
+    ],
+    "Chennai": [
+      64
+    ],
+    "City.": [
+      65
+    ],
+    "Data": [
+      66
+    ],
+    "were": [
+      67,
+      100
+    ],
+    "collected": [
+      68
+    ],
+    "210": [
+      70
+    ],
+    "professionals": [
+      72
+    ],
+    "through": [
+      73,
+      112
+    ],
+    "structured": [
+      75
+    ],
+    "questionnaire": [
+      76
+    ],
+    "focusing": [
+      77
+    ],
+    "dimensions": [
+      79
+    ],
+    "such": [
+      80,
+      93,
+      124
+    ],
+    "as": [
+      81,
+      94,
+      125
+    ],
+    "efficiency,": [
+      83
+    ],
+    "work-life": [
+      84
+    ],
+    "balance,": [
+      85
+    ],
+    "technological": [
+      86
+    ],
+    "support,": [
+      87
+    ],
+    "savings.": [
+      90
+    ],
+    "Analytical": [
+      91
+    ],
+    "tools": [
+      92
+    ],
+    "reliability": [
+      95
+    ],
+    "analysis,": [
+      96
+    ],
+    "correlation,": [
+      97
+    ],
+    "regression": [
+      99
+    ],
+    "employed.": [
+      101
+    ],
+    "findings": [
+      103
+    ],
+    "indicate": [
+      104
+    ],
+    "that": [
+      105,
+      141
+    ],
+    "significantly": [
+      108
+    ],
+    "enhances": [
+      109
+    ],
+    "reduced": [
+      113
+    ],
+    "commuting": [
+      114
+    ],
+    "expenses,": [
+      115
+    ],
+    "flexible": [
+      116
+    ],
+    "arrangements,": [
+      118
+    ],
+    "increased": [
+      120
+    ],
+    "productivity.": [
+      121
+    ],
+    "However,": [
+      122
+    ],
+    "challenges": [
+      123
+    ],
+    "digital": [
+      126
+    ],
+    "fatigue": [
+      127
+    ],
+    "limited": [
+      129
+    ],
+    "social": [
+      130
+    ],
+    "interaction": [
+      131
+    ],
+    "remain.": [
+      132
+    ],
+    "emphasizes": [
+      135
+    ],
+    "need": [
+      137
+    ],
+    "strategic": [
+      139
+    ],
+    "policies": [
+      140
+    ],
+    "balance": [
+      142
+    ],
+    "advantages": [
+      145
+    ],
+    "with": [
+      146
+    ],
+    "employee": [
+      147
+    ],
+    "well-being.": [
+      148
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-12T1331Z",
+    "discovered_on": "2026-12-12",
+    "source": "openalex",
+    "facet": "F4",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22information+overload%22+OR+%22techno-overload%22+OR+%22techno-invasion%22+OR+%22virtual+meetings%22+OR+videoconferencing+OR+%22digital+interruptions%22+OR+%22constant+connectivity%22+OR+%22digital+fatigue%22+OR+%22collaboration+tools%22+OR+Informations%C3%BCberflutung+OR+%22virtuelle+Meetings%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-10-17%2Cto_publication_date%3A2026-12-12%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "met",
+      "facet": "unclear",
+      "impact": "met",
+      "digital_lever": "not_met"
+    },
+    "exclusion_signals": [],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

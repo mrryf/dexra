@@ -1,0 +1,548 @@
+{
+  "id": "C-W7225409436",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7225409436",
+  "title": "Together at Work, Yet on Screen: Same-Site Virtual Meetings and Burnout in Public Sector Managers",
+  "authors": [
+    "Guillaume Revillod",
+    "Isabelle Caron"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-11-05",
+  "type": "article",
+  "language": "en",
+  "doi": "10.1177/00910260261499850",
+  "url": "https://doi.org/10.1177/00910260261499850",
+  "found_on": "Public Personnel Management",
+  "abstract_inverted_index": {
+    "Post-pandemic": [
+      0
+    ],
+    "return-to-office": [
+      1
+    ],
+    "policies": [
+      2
+    ],
+    "are": [
+      3,
+      23
+    ],
+    "often": [
+      4
+    ],
+    "justified": [
+      5
+    ],
+    "by": [
+      6,
+      184
+    ],
+    "the": [
+      7,
+      34,
+      54,
+      66,
+      71,
+      126,
+      174,
+      194,
+      199
+    ],
+    "value": [
+      8
+    ],
+    "of": [
+      9,
+      102,
+      128,
+      136,
+      176,
+      196
+    ],
+    "physical": [
+      10,
+      91
+    ],
+    "co-presence": [
+      11
+    ],
+    "for": [
+      12
+    ],
+    "collaboration,": [
+      13
+    ],
+    "mentoring,": [
+      14
+    ],
+    "coordination,": [
+      15
+    ],
+    "and": [
+      16,
+      21,
+      100,
+      139,
+      180
+    ],
+    "cohesion.": [
+      17
+    ],
+    "Yet": [
+      18
+    ],
+    "many": [
+      19
+    ],
+    "employees": [
+      20
+    ],
+    "managers": [
+      22,
+      110
+    ],
+    "back": [
+      24
+    ],
+    "on-site": [
+      25
+    ],
+    "while": [
+      26
+    ],
+    "still": [
+      27
+    ],
+    "attending": [
+      28
+    ],
+    "virtual": [
+      29,
+      45,
+      50
+    ],
+    "meetings": [
+      30,
+      46,
+      51
+    ],
+    "with": [
+      31,
+      89,
+      147
+    ],
+    "colleagues": [
+      32
+    ],
+    "in": [
+      33,
+      111
+    ],
+    "same": [
+      35,
+      67
+    ],
+    "workplace.": [
+      36
+    ],
+    "This": [
+      37
+    ],
+    "article": [
+      38,
+      76
+    ],
+    "conceptualizes": [
+      39
+    ],
+    "this": [
+      40,
+      75,
+      113
+    ],
+    "neglected": [
+      41
+    ],
+    "configuration": [
+      42
+    ],
+    "as": [
+      43,
+      49,
+      79,
+      162
+    ],
+    "same-site": [
+      44
+    ],
+    "(SSVMs),": [
+      47
+    ],
+    "defined": [
+      48
+    ],
+    "joined": [
+      52
+    ],
+    "from": [
+      53,
+      108
+    ],
+    "workplace": [
+      55
+    ],
+    "when": [
+      56
+    ],
+    "at": [
+      57
+    ],
+    "least": [
+      58
+    ],
+    "one": [
+      59
+    ],
+    "other": [
+      60
+    ],
+    "participant": [
+      61
+    ],
+    "is": [
+      62,
+      144
+    ],
+    "physically": [
+      63
+    ],
+    "present": [
+      64
+    ],
+    "on": [
+      65,
+      70,
+      132
+    ],
+    "worksite.": [
+      68
+    ],
+    "Drawing": [
+      69
+    ],
+    "job": [
+      72,
+      82
+    ],
+    "demands–resources": [
+      73
+    ],
+    "model,": [
+      74
+    ],
+    "theorizes": [
+      77
+    ],
+    "SSVMs": [
+      78,
+      159
+    ],
+    "a": [
+      80,
+      167,
+      186
+    ],
+    "distinct": [
+      81,
+      187
+    ],
+    "demand": [
+      83
+    ],
+    "because": [
+      84
+    ],
+    "they": [
+      85
+    ],
+    "combine": [
+      86
+    ],
+    "digital": [
+      87
+    ],
+    "mediation": [
+      88
+    ],
+    "available": [
+      90
+    ],
+    "proximity,": [
+      92
+    ],
+    "generating": [
+      93
+    ],
+    "media-place": [
+      94
+    ],
+    "incongruence,": [
+      95
+    ],
+    "cognitive": [
+      96
+    ],
+    "load,": [
+      97
+    ],
+    "attentional": [
+      98
+    ],
+    "fragmentation,": [
+      99
+    ],
+    "underuse": [
+      101
+    ],
+    "co-presence.": [
+      103
+    ],
+    "Using": [
+      104
+    ],
+    "original": [
+      105
+    ],
+    "survey": [
+      106
+    ],
+    "data": [
+      107
+    ],
+    "public-sector": [
+      109
+    ],
+    "Quebec,": [
+      112
+    ],
+    "study": [
+      114,
+      171
+    ],
+    "applies": [
+      115
+    ],
+    "inverse": [
+      116
+    ],
+    "probability": [
+      117
+    ],
+    "weighting": [
+      118
+    ],
+    "within": [
+      119
+    ],
+    "an": [
+      120,
+      163
+    ],
+    "extreme": [
+      121
+    ],
+    "tercile": [
+      122
+    ],
+    "design": [
+      123
+    ],
+    "to": [
+      124,
+      173,
+      198
+    ],
+    "estimate": [
+      125
+    ],
+    "effect": [
+      127
+    ],
+    "high": [
+      129
+    ],
+    "SSVM": [
+      130,
+      142
+    ],
+    "exposure": [
+      131,
+      143
+    ],
+    "two": [
+      133
+    ],
+    "attributional": [
+      134
+    ],
+    "forms": [
+      135
+    ],
+    "burnout:": [
+      137
+    ],
+    "work-related": [
+      138,
+      149
+    ],
+    "colleagues-related.": [
+      140
+    ],
+    "High": [
+      141
+    ],
+    "significantly": [
+      145
+    ],
+    "associated": [
+      146
+    ],
+    "higher": [
+      148
+    ],
+    "burnout": [
+      150
+    ],
+    "but": [
+      151
+    ],
+    "not": [
+      152
+    ],
+    "colleagues-related": [
+      153
+    ],
+    "burnout.": [
+      154
+    ],
+    "These": [
+      155
+    ],
+    "findings": [
+      156
+    ],
+    "suggest": [
+      157
+    ],
+    "that": [
+      158,
+      191
+    ],
+    "operate": [
+      160
+    ],
+    "primarily": [
+      161
+    ],
+    "organizational": [
+      164
+    ],
+    "rather": [
+      165
+    ],
+    "than": [
+      166
+    ],
+    "relational": [
+      168
+    ],
+    "demand.": [
+      169
+    ],
+    "The": [
+      170
+    ],
+    "contributes": [
+      172
+    ],
+    "science": [
+      175
+    ],
+    "hybrid": [
+      177
+    ],
+    "work": [
+      178
+    ],
+    "research": [
+      179
+    ],
+    "public": [
+      181
+    ],
+    "personnel": [
+      182
+    ],
+    "management": [
+      183
+    ],
+    "identifying": [
+      185
+    ],
+    "post-pandemic": [
+      188
+    ],
+    "meeting": [
+      189
+    ],
+    "practice": [
+      190
+    ],
+    "may": [
+      192
+    ],
+    "undermine": [
+      193
+    ],
+    "benefits": [
+      195
+    ],
+    "returning": [
+      197
+    ],
+    "office.": [
+      200
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-12T1331Z",
+    "discovered_on": "2026-12-12",
+    "source": "openalex",
+    "facet": "F4",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22information+overload%22+OR+%22techno-overload%22+OR+%22techno-invasion%22+OR+%22virtual+meetings%22+OR+videoconferencing+OR+%22digital+interruptions%22+OR+%22constant+connectivity%22+OR+%22digital+fatigue%22+OR+%22collaboration+tools%22+OR+Informations%C3%BCberflutung+OR+%22virtuelle+Meetings%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-10-17%2Cto_publication_date%3A2026-12-12%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "met",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "met"
+    },
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Consider inclusion",
+    "reason": "The study surveys public-sector managers in Quebec. It tests whether frequent virtual meetings joined from the workplace, while a colleague is physically on site, go with higher burnout. Work context, the communication and meetings facet (F4), a burnout effect and a digital cause all fit, and screening marked all four criteria as met. The open point is the exclusion of remote and hybrid work as a form of work. The abstract places the study within hybrid-work and return-to-office research, but the cause it examines is the virtual-meeting practice itself. That is a digital communication characteristic, not the work arrangement. I rate it probably in scope, and the reviewer should confirm that this edge with hybrid work is acceptable."
+  },
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

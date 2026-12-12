@@ -1,0 +1,423 @@
+{
+  "id": "C-W7238854901",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7238854901",
+  "title": "MANAGEMENT IN THE METAVERSE AND VIRTUAL WORKSPACES",
+  "authors": [
+    "Sandhya P Zingade"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-11-01",
+  "type": "book-chapter",
+  "language": "en",
+  "doi": "10.58532/nbennurftms2b2c10",
+  "url": "https://doi.org/10.58532/nbennurftms2b2c10",
+  "found_on": "Iterative International Publishers eBooks",
+  "abstract_inverted_index": {
+    "The": [
+      0,
+      114
+    ],
+    "metaverse": [
+      1
+    ],
+    "and": [
+      2,
+      13,
+      38,
+      64,
+      99,
+      103,
+      112,
+      126,
+      137
+    ],
+    "related": [
+      3
+    ],
+    "virtual": [
+      4,
+      36,
+      88,
+      124
+    ],
+    "workspaces": [
+      5,
+      125
+    ],
+    "are": [
+      6
+    ],
+    "reshaping": [
+      7
+    ],
+    "how": [
+      8
+    ],
+    "organizations": [
+      9,
+      122
+    ],
+    "coordinate": [
+      10
+    ],
+    "people,": [
+      11
+    ],
+    "knowledge,": [
+      12
+    ],
+    "resources": [
+      14
+    ],
+    "across": [
+      15
+    ],
+    "distance.": [
+      16
+    ],
+    "Unlike": [
+      17
+    ],
+    "conventional": [
+      18
+    ],
+    "digital": [
+      19
+    ],
+    "collaboration": [
+      20
+    ],
+    "tools,": [
+      21
+    ],
+    "immersive": [
+      22,
+      87
+    ],
+    "environments": [
+      23
+    ],
+    "can": [
+      24
+    ],
+    "create": [
+      25
+    ],
+    "a": [
+      26,
+      117
+    ],
+    "stronger": [
+      27
+    ],
+    "sense": [
+      28
+    ],
+    "of": [
+      29,
+      72,
+      131
+    ],
+    "shared": [
+      30
+    ],
+    "presence": [
+      31
+    ],
+    "through": [
+      32
+    ],
+    "avatars,": [
+      33
+    ],
+    "spatial": [
+      34
+    ],
+    "interaction,": [
+      35
+    ],
+    "objects,": [
+      37
+    ],
+    "extended-reality": [
+      39
+    ],
+    "interfaces.": [
+      40
+    ],
+    "Their": [
+      41
+    ],
+    "managerial": [
+      42
+    ],
+    "value,": [
+      43
+    ],
+    "however,": [
+      44
+    ],
+    "does": [
+      45
+    ],
+    "not": [
+      46
+    ],
+    "arise": [
+      47
+    ],
+    "from": [
+      48,
+      82
+    ],
+    "technology": [
+      49
+    ],
+    "alone.": [
+      50
+    ],
+    "It": [
+      51,
+      78
+    ],
+    "depends": [
+      52
+    ],
+    "on": [
+      53
+    ],
+    "thoughtful": [
+      54
+    ],
+    "choices": [
+      55
+    ],
+    "about": [
+      56
+    ],
+    "work": [
+      57,
+      74,
+      84
+    ],
+    "design,": [
+      58
+    ],
+    "leadership,": [
+      59
+    ],
+    "culture,": [
+      60
+    ],
+    "inclusion,": [
+      61
+    ],
+    "data": [
+      62
+    ],
+    "governance,": [
+      63
+    ],
+    "employee": [
+      65
+    ],
+    "wellbeing.": [
+      66
+    ],
+    "This": [
+      67
+    ],
+    "chapter": [
+      68,
+      115
+    ],
+    "examines": [
+      69
+    ],
+    "the": [
+      70,
+      80,
+      129
+    ],
+    "implications": [
+      71
+    ],
+    "metaverse-enabled": [
+      73
+    ],
+    "for": [
+      75,
+      121
+    ],
+    "contemporary": [
+      76
+    ],
+    "management.": [
+      77
+    ],
+    "explains": [
+      79
+    ],
+    "evolution": [
+      81
+    ],
+    "remote": [
+      83
+    ],
+    "platforms": [
+      85
+    ],
+    "to": [
+      86
+    ],
+    "workspaces;": [
+      89
+    ],
+    "evaluates": [
+      90
+    ],
+    "their": [
+      91
+    ],
+    "potential": [
+      92
+    ],
+    "in": [
+      93
+    ],
+    "collaboration,": [
+      94
+    ],
+    "learning,": [
+      95
+    ],
+    "innovation,": [
+      96
+    ],
+    "customer": [
+      97
+    ],
+    "engagement,": [
+      98
+    ],
+    "human": [
+      100
+    ],
+    "resource": [
+      101
+    ],
+    "management;": [
+      102
+    ],
+    "identifies": [
+      104
+    ],
+    "risks": [
+      105
+    ],
+    "involving": [
+      106
+    ],
+    "privacy,": [
+      107
+    ],
+    "surveillance,": [
+      108
+    ],
+    "accessibility,": [
+      109
+    ],
+    "cyber": [
+      110
+    ],
+    "security,": [
+      111
+    ],
+    "inequality.": [
+      113
+    ],
+    "proposes": [
+      116
+    ],
+    "human-centred": [
+      118
+    ],
+    "management": [
+      119,
+      132
+    ],
+    "framework": [
+      120
+    ],
+    "adopting": [
+      123
+    ],
+    "concludes": [
+      127
+    ],
+    "that": [
+      128
+    ],
+    "future": [
+      130
+    ],
+    "will": [
+      133
+    ],
+    "be": [
+      134
+    ],
+    "hybrid,": [
+      135
+    ],
+    "intentional,": [
+      136
+    ],
+    "experience-oriented": [
+      138
+    ],
+    "rather": [
+      139
+    ],
+    "than": [
+      140
+    ],
+    "entirely": [
+      141
+    ],
+    "virtual.": [
+      142
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-12T1331Z",
+    "discovered_on": "2026-12-12",
+    "source": "openalex",
+    "facet": "F4",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22information+overload%22+OR+%22techno-overload%22+OR+%22techno-invasion%22+OR+%22virtual+meetings%22+OR+videoconferencing+OR+%22digital+interruptions%22+OR+%22constant+connectivity%22+OR+%22digital+fatigue%22+OR+%22collaboration+tools%22+OR+Informations%C3%BCberflutung+OR+%22virtuelle+Meetings%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-10-17%2Cto_publication_date%3A2026-12-12%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "unclear",
+      "facet": "met",
+      "impact": "unclear",
+      "digital_lever": "met"
+    },
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Consider inclusion",
+    "reason": "This conceptual book chapter looks at how immersive metaverse workspaces change management. It covers collaboration, learning, HR and the risks of privacy, surveillance and inequality, and it proposes a human-centred management framework. The facet (virtual collaboration tools) and the digital lever (the workspace technology) fit the scope. Two criteria stay open, as screening also found. The work context is organisational and managerial in general, with no clear focus on employees, and the abstract does not say whether the target group is white-collar or knowledge workers. The impact criterion is also unclear: employee wellbeing appears only as one factor among many, and the effects named are mostly organisational potential and risks, with no psychological or performance effect examined directly. The surveillance and privacy risks touch the monitoring exclusion, but they are one theme among several and do not define the study. A reviewer should check whether the chapter actually deals with employee wellbeing or performance effects."
+  },
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

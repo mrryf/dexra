@@ -1,0 +1,528 @@
+{
+  "id": "C-W7223890992",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7223890992",
+  "title": "From Classroom to Career: Use of Digital Collaboration Tools to Bridge Theory & Practice",
+  "authors": [
+    "Della Clark",
+    "Kristina Kaufman",
+    "Sphurti Sewak",
+    "Peter B. Kaufman",
+    "Rick Valentin",
+    "Hulda G. Black"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-10-27",
+  "type": "article",
+  "language": "en",
+  "doi": "10.1080/10528008.2026.2742368",
+  "url": "https://doi.org/10.1080/10528008.2026.2742368",
+  "found_on": "Marketing Education Review",
+  "abstract_inverted_index": {
+    "Teamwork": [
+      0
+    ],
+    "and": [
+      1,
+      34,
+      57,
+      82,
+      100,
+      125,
+      137,
+      143,
+      153,
+      162,
+      177
+    ],
+    "project": [
+      2
+    ],
+    "management": [
+      3
+    ],
+    "skills,": [
+      4
+    ],
+    "from": [
+      5
+    ],
+    "in-person": [
+      6
+    ],
+    "to": [
+      7,
+      12,
+      28,
+      73,
+      105,
+      130,
+      187
+    ],
+    "remote": [
+      8
+    ],
+    "interactions,": [
+      9
+    ],
+    "remain": [
+      10
+    ],
+    "central": [
+      11
+    ],
+    "marketing": [
+      13,
+      65,
+      184
+    ],
+    "graduates’": [
+      14
+    ],
+    "career": [
+      15
+    ],
+    "readiness,": [
+      16
+    ],
+    "yet": [
+      17
+    ],
+    "students": [
+      18,
+      115
+    ],
+    "often": [
+      19
+    ],
+    "complete": [
+      20
+    ],
+    "team": [
+      21,
+      109,
+      168
+    ],
+    "projects": [
+      22,
+      169
+    ],
+    "with": [
+      23,
+      87,
+      170,
+      191
+    ],
+    "limited": [
+      24
+    ],
+    "guidance": [
+      25,
+      161
+    ],
+    "on": [
+      26,
+      141
+    ],
+    "how": [
+      27
+    ],
+    "organize": [
+      29
+    ],
+    "work,": [
+      30
+    ],
+    "especially": [
+      31
+    ],
+    "in": [
+      32
+    ],
+    "hybrid": [
+      33
+    ],
+    "technology‑mediated": [
+      35
+    ],
+    "environments.": [
+      36
+    ],
+    "This": [
+      37
+    ],
+    "study": [
+      38
+    ],
+    "explores": [
+      39
+    ],
+    "a": [
+      40,
+      45,
+      68,
+      92,
+      107,
+      117,
+      132,
+      163
+    ],
+    "pilot": [
+      41
+    ],
+    "of": [
+      42,
+      97,
+      155
+    ],
+    "integrating": [
+      43
+    ],
+    "Miro,": [
+      44
+    ],
+    "widely": [
+      46
+    ],
+    "used": [
+      47
+    ],
+    "digital": [
+      48
+    ],
+    "collaboration": [
+      49,
+      194
+    ],
+    "whiteboard,": [
+      50
+    ],
+    "into": [
+      51
+    ],
+    "classroom": [
+      52,
+      189
+    ],
+    "student": [
+      53
+    ],
+    "projects.": [
+      54
+    ],
+    "A": [
+      55
+    ],
+    "pre-": [
+      56
+    ],
+    "post-survey": [
+      58
+    ],
+    "design": [
+      59
+    ],
+    "was": [
+      60
+    ],
+    "implemented": [
+      61
+    ],
+    "across": [
+      62
+    ],
+    "two": [
+      63
+    ],
+    "undergraduate": [
+      64
+    ],
+    "courses": [
+      66
+    ],
+    "at": [
+      67,
+      94
+    ],
+    "large": [
+      69
+    ],
+    "Midwestern": [
+      70
+    ],
+    "U.S.": [
+      71
+    ],
+    "university": [
+      72
+    ],
+    "explore": [
+      74
+    ],
+    "if": [
+      75
+    ],
+    "Miro": [
+      76,
+      104,
+      124
+    ],
+    "can": [
+      77
+    ],
+    "improve": [
+      78
+    ],
+    "students’": [
+      79
+    ],
+    "team‑project": [
+      80,
+      120
+    ],
+    "experience": [
+      81,
+      121
+    ],
+    "perceived": [
+      83,
+      128,
+      151
+    ],
+    "preparedness": [
+      84,
+      129
+    ],
+    "for": [
+      85,
+      166,
+      183
+    ],
+    "working": [
+      86
+    ],
+    "emerging": [
+      88,
+      138
+    ],
+    "technologies.": [
+      89,
+      139
+    ],
+    "Students": [
+      90
+    ],
+    "completed": [
+      91
+    ],
+    "questionnaire": [
+      93
+    ],
+    "the": [
+      95,
+      98,
+      157
+    ],
+    "beginning": [
+      96
+    ],
+    "semester": [
+      99
+    ],
+    "again": [
+      101
+    ],
+    "after": [
+      102,
+      122
+    ],
+    "using": [
+      103,
+      123
+    ],
+    "coordinate": [
+      106
+    ],
+    "semester‑long": [
+      108
+    ],
+    "project.": [
+      110
+    ],
+    "Paired‑sample": [
+      111
+    ],
+    "tests": [
+      112
+    ],
+    "indicate": [
+      113
+    ],
+    "that": [
+      114,
+      173
+    ],
+    "reported": [
+      116
+    ],
+    "higher": [
+      118
+    ],
+    "overall": [
+      119
+    ],
+    "significantly": [
+      126
+    ],
+    "greater": [
+      127
+    ],
+    "enter": [
+      131
+    ],
+    "workplace": [
+      133,
+      193
+    ],
+    "shaped": [
+      134
+    ],
+    "by": [
+      135
+    ],
+    "AI": [
+      136
+    ],
+    "Building": [
+      140
+    ],
+    "Information": [
+      142
+    ],
+    "Communication": [
+      144
+    ],
+    "Technologies": [
+      145
+    ],
+    "(ICT)": [
+      146
+    ],
+    "adoption": [
+      147
+    ],
+    "concepts,": [
+      148
+    ],
+    "such": [
+      149
+    ],
+    "as": [
+      150
+    ],
+    "usefulness": [
+      152
+    ],
+    "ease": [
+      154
+    ],
+    "use,": [
+      156
+    ],
+    "paper": [
+      158
+    ],
+    "offers": [
+      159
+    ],
+    "implementation": [
+      160
+    ],
+    "faculty": [
+      164
+    ],
+    "toolkit": [
+      165
+    ],
+    "structuring": [
+      167
+    ],
+    "visual": [
+      171
+    ],
+    "workflows": [
+      172
+    ],
+    "support": [
+      174
+    ],
+    "transparency,": [
+      175
+    ],
+    "accountability,": [
+      176
+    ],
+    "iterative": [
+      178
+    ],
+    "feedback.": [
+      179
+    ],
+    "Implications": [
+      180
+    ],
+    "are": [
+      181
+    ],
+    "discussed": [
+      182
+    ],
+    "educators": [
+      185
+    ],
+    "seeking": [
+      186
+    ],
+    "bridge": [
+      188
+    ],
+    "teamwork": [
+      190
+    ],
+    "contemporary": [
+      192
+    ],
+    "practices.": [
+      195
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-12T1331Z",
+    "discovered_on": "2026-12-12",
+    "source": "openalex",
+    "facet": "F4",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22information+overload%22+OR+%22techno-overload%22+OR+%22techno-invasion%22+OR+%22virtual+meetings%22+OR+videoconferencing+OR+%22digital+interruptions%22+OR+%22constant+connectivity%22+OR+%22digital+fatigue%22+OR+%22collaboration+tools%22+OR+Informations%C3%BCberflutung+OR+%22virtuelle+Meetings%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-10-17%2Cto_publication_date%3A2026-12-12%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "not_met",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "met"
+    },
+    "exclusion_signals": [
+      "wrong_population"
+    ],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

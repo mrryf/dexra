@@ -1,0 +1,512 @@
+{
+  "id": "C-W7223660513",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7223660513",
+  "title": "THE IMPACT OF DIGITAL HRM PRACTICES ON EMPLOYEE WELL-BEING: THE MEDIATING ROLE OF KNOWLEDGE SHARING AND THE MODERATING ROLE OF TECHNOLOGICAL READINESS IN VIRTUAL WORK ENVIRONMENTS",
+  "authors": [
+    "Musaib Hussain Niazi",
+    "Mehdi Ali Qamar",
+    "Abdul Rauf",
+    "Sartaj Aziz"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-10-31",
+  "type": "article",
+  "language": "en",
+  "doi": "10.68156/ckbc2w45",
+  "url": "https://doi.org/10.68156/ckbc2w45",
+  "found_on": "Insights (Bhalwal) International Journal of Humanities Management and Social Sciences",
+  "abstract_inverted_index": {
+    "In": [
+      0
+    ],
+    "the": [
+      1,
+      38,
+      50,
+      81,
+      95,
+      127,
+      144,
+      167,
+      190
+    ],
+    "digital": [
+      2,
+      25,
+      194
+    ],
+    "age,": [
+      3
+    ],
+    "organizations": [
+      4
+    ],
+    "are": [
+      5
+    ],
+    "increasingly": [
+      6
+    ],
+    "leveraging": [
+      7
+    ],
+    "Digital": [
+      8,
+      41
+    ],
+    "Human": [
+      9
+    ],
+    "Resource": [
+      10
+    ],
+    "Management": [
+      11
+    ],
+    "(DHRM)": [
+      12
+    ],
+    "for": [
+      13,
+      188
+    ],
+    "improved": [
+      14,
+      115
+    ],
+    "performance": [
+      15
+    ],
+    "and": [
+      16,
+      27,
+      57,
+      83,
+      88,
+      104,
+      131,
+      139,
+      148,
+      166,
+      186
+    ],
+    "flexibility,yet": [
+      17
+    ],
+    "this": [
+      18
+    ],
+    "shift": [
+      19
+    ],
+    "comes": [
+      20
+    ],
+    "with": [
+      21
+    ],
+    "issues": [
+      22
+    ],
+    "such": [
+      23
+    ],
+    "as": [
+      24,
+      47,
+      49
+    ],
+    "fatigue": [
+      26
+    ],
+    "social": [
+      28
+    ],
+    "isolation": [
+      29
+    ],
+    "in": [
+      30,
+      80,
+      86
+    ],
+    "virtual": [
+      31
+    ],
+    "workplaces.": [
+      32
+    ],
+    "This": [
+      33,
+      157
+    ],
+    "research": [
+      34
+    ],
+    "seeks": [
+      35
+    ],
+    "to": [
+      36,
+      114,
+      171
+    ],
+    "explore": [
+      37
+    ],
+    "effect": [
+      39,
+      52,
+      59,
+      96
+    ],
+    "of": [
+      40,
+      53,
+      60,
+      97,
+      192
+    ],
+    "HRM": [
+      42
+    ],
+    "on": [
+      43,
+      99,
+      196
+    ],
+    "employee": [
+      44,
+      183,
+      197
+    ],
+    "well-being": [
+      45,
+      116,
+      132
+    ],
+    "(EWB),": [
+      46
+    ],
+    "well": [
+      48
+    ],
+    "mediating": [
+      51
+    ],
+    "Knowledge": [
+      54,
+      123
+    ],
+    "Sharing": [
+      55
+    ],
+    "(KS)": [
+      56
+    ],
+    "moderating": [
+      58
+    ],
+    "Technological": [
+      61
+    ],
+    "Readiness": [
+      62
+    ],
+    "(TR).": [
+      63
+    ],
+    "Employing": [
+      64
+    ],
+    "a": [
+      65,
+      193
+    ],
+    "quantitative,": [
+      66
+    ],
+    "cross-sectional": [
+      67
+    ],
+    "approach,": [
+      68
+    ],
+    "primary": [
+      69
+    ],
+    "data": [
+      70
+    ],
+    "were": [
+      71
+    ],
+    "collected": [
+      72
+    ],
+    "through": [
+      73
+    ],
+    "structured": [
+      74
+    ],
+    "online": [
+      75
+    ],
+    "surveys": [
+      76
+    ],
+    "from": [
+      77
+    ],
+    "297": [
+      78
+    ],
+    "employees": [
+      79
+    ],
+    "IT": [
+      82
+    ],
+    "banking": [
+      84
+    ],
+    "industries": [
+      85
+    ],
+    "Islamabad": [
+      87
+    ],
+    "Rawalpindi,": [
+      89
+    ],
+    "Pakistan.": [
+      90
+    ],
+    "The": [
+      91
+    ],
+    "results": [
+      92
+    ],
+    "suggest": [
+      93
+    ],
+    "that": [
+      94,
+      178
+    ],
+    "DHRM": [
+      98,
+      130,
+      147
+    ],
+    "knowledge": [
+      100,
+      149
+    ],
+    "sharing": [
+      101,
+      124,
+      150
+    ],
+    "is": [
+      102
+    ],
+    "positive": [
+      103
+    ],
+    "significant": [
+      105
+    ],
+    "(beta": [
+      106,
+      117,
+      133,
+      151
+    ],
+    "=": [
+      107,
+      110,
+      118,
+      121,
+      134,
+      137,
+      152,
+      155
+    ],
+    "0.184,": [
+      108
+    ],
+    "p": [
+      109,
+      120,
+      136,
+      154
+    ],
+    "0.001),": [
+      111
+    ],
+    "which": [
+      112
+    ],
+    "leads": [
+      113
+    ],
+    "0.268,": [
+      119
+    ],
+    "0.000).": [
+      122
+    ],
+    "partially": [
+      125
+    ],
+    "mediates": [
+      126
+    ],
+    "relationship": [
+      128,
+      145
+    ],
+    "between": [
+      129,
+      146
+    ],
+    "0.049,": [
+      135
+    ],
+    "0.011),": [
+      138
+    ],
+    "technological": [
+      140,
+      184
+    ],
+    "readiness": [
+      141,
+      185
+    ],
+    "significantly": [
+      142
+    ],
+    "moderates": [
+      143
+    ],
+    "0.102,": [
+      153
+    ],
+    "0.001).": [
+      156
+    ],
+    "study": [
+      158
+    ],
+    "adds": [
+      159
+    ],
+    "theoretically": [
+      160
+    ],
+    "by": [
+      161
+    ],
+    "combining": [
+      162
+    ],
+    "Social": [
+      163
+    ],
+    "Exchange": [
+      164
+    ],
+    "Theory": [
+      165
+    ],
+    "Technology": [
+      168
+    ],
+    "Acceptance": [
+      169
+    ],
+    "Model": [
+      170
+    ],
+    "explain": [
+      172
+    ],
+    "psychological": [
+      173
+    ],
+    "responses.": [
+      174
+    ],
+    "Practically,": [
+      175
+    ],
+    "it": [
+      176
+    ],
+    "suggests": [
+      177
+    ],
+    "HR": [
+      179
+    ],
+    "managers": [
+      180
+    ],
+    "should": [
+      181
+    ],
+    "consider": [
+      182
+    ],
+    "trust": [
+      187
+    ],
+    "optimizing": [
+      189
+    ],
+    "impact": [
+      191
+    ],
+    "transformation": [
+      195
+    ],
+    "well-being.": [
+      198
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-12T1331Z",
+    "discovered_on": "2026-12-12",
+    "source": "openalex",
+    "facet": "F4",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22information+overload%22+OR+%22techno-overload%22+OR+%22techno-invasion%22+OR+%22virtual+meetings%22+OR+videoconferencing+OR+%22digital+interruptions%22+OR+%22constant+connectivity%22+OR+%22digital+fatigue%22+OR+%22collaboration+tools%22+OR+Informations%C3%BCberflutung+OR+%22virtuelle+Meetings%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-10-17%2Cto_publication_date%3A2026-12-12%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "met",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "met"
+    },
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Consider inclusion",
+    "reason": "The study is a cross-sectional survey of 297 IT and banking employees in Pakistan. It tests whether digital HR management practices affect employee well-being, with knowledge sharing as a mediator and technological readiness as a moderator. Work context, impact (well-being) and white-collar population fit, and the knowledge-sharing and readiness elements touch facet F5. The open point is digital_lever, which screening marked met. Digital HRM is arguably an HR programme, which the scope excludes as a lever, although it is delivered through digital systems and works through knowledge management. The 'virtual work environments' framing may also come close to the excluded remote-work-as-work-form theme. A reviewer should decide whether digital HRM counts as a digitally shapeable cause."
+  },
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

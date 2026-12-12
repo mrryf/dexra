@@ -1,0 +1,477 @@
+{
+  "id": "C-W7239378479",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7239378479",
+  "title": "Death by a Thousand Clicks: Work Friction, Cognitive Load, and How Leaders Can Design Burnout Out of the System",
+  "authors": [
+    "Jonathan Westover"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-11-01",
+  "type": "article",
+  "language": "en",
+  "doi": "10.70175/hclreview.2020.41.1.4",
+  "url": "https://doi.org/10.70175/hclreview.2020.41.1.4",
+  "found_on": "Human Capital Leadership Review",
+  "abstract_inverted_index": {
+    "Burnout": [
+      0,
+      34
+    ],
+    "is": [
+      1,
+      22
+    ],
+    "often": [
+      2
+    ],
+    "treated": [
+      3
+    ],
+    "as": [
+      4,
+      86,
+      137
+    ],
+    "an": [
+      5,
+      36
+    ],
+    "individual": [
+      6
+    ],
+    "problem": [
+      7
+    ],
+    "to": [
+      8,
+      53
+    ],
+    "be": [
+      9
+    ],
+    "addressed": [
+      10
+    ],
+    "through": [
+      11
+    ],
+    "resilience": [
+      12
+    ],
+    "training": [
+      13
+    ],
+    "and": [
+      14,
+      49,
+      64,
+      81,
+      103,
+      110,
+      122,
+      130,
+      133,
+      148,
+      154
+    ],
+    "wellbeing": [
+      15
+    ],
+    "apps.": [
+      16
+    ],
+    "This": [
+      17
+    ],
+    "article": [
+      18,
+      68
+    ],
+    "argues": [
+      19
+    ],
+    "that": [
+      20,
+      42,
+      90
+    ],
+    "it": [
+      21,
+      112
+    ],
+    "substantially": [
+      23
+    ],
+    "a": [
+      24,
+      87,
+      138
+    ],
+    "systems": [
+      25
+    ],
+    "design": [
+      26
+    ],
+    "problem.": [
+      27
+    ],
+    "Drawing": [
+      28
+    ],
+    "on": [
+      29,
+      105
+    ],
+    "The": [
+      30
+    ],
+    "State": [
+      31
+    ],
+    "of": [
+      32,
+      39,
+      57
+    ],
+    "Workplace": [
+      33
+    ],
+    "2026,": [
+      35
+    ],
+    "international": [
+      37
+    ],
+    "survey": [
+      38
+    ],
+    "1,815": [
+      40
+    ],
+    "workers": [
+      41
+    ],
+    "linked": [
+      43
+    ],
+    "poorly": [
+      44
+    ],
+    "designed": [
+      45
+    ],
+    "systems,": [
+      46,
+      124
+    ],
+    "frequent": [
+      47
+    ],
+    "interruptions,": [
+      48,
+      84
+    ],
+    "high": [
+      50
+    ],
+    "cognitive": [
+      51,
+      135
+    ],
+    "load": [
+      52,
+      136
+    ],
+    "markedly": [
+      54
+    ],
+    "higher": [
+      55
+    ],
+    "odds": [
+      56
+    ],
+    "burnout,": [
+      58
+    ],
+    "together": [
+      59
+    ],
+    "with": [
+      60
+    ],
+    "Gallup,": [
+      61
+    ],
+    "Microsoft,": [
+      62
+    ],
+    "Atlassian,": [
+      63
+    ],
+    "healthcare": [
+      65
+    ],
+    "data,": [
+      66
+    ],
+    "the": [
+      67,
+      99,
+      163
+    ],
+    "shows": [
+      69
+    ],
+    "how": [
+      70
+    ],
+    "work": [
+      71
+    ],
+    "friction,": [
+      72
+    ],
+    "including": [
+      73
+    ],
+    "duplicated": [
+      74
+    ],
+    "data": [
+      75
+    ],
+    "entry,": [
+      76
+    ],
+    "unnecessary": [
+      77
+    ],
+    "approvals,": [
+      78
+    ],
+    "excessive": [
+      79
+    ],
+    "meetings,": [
+      80
+    ],
+    "constant": [
+      82
+    ],
+    "digital": [
+      83
+    ],
+    "acts": [
+      85
+    ],
+    "hindrance": [
+      88
+    ],
+    "stressor": [
+      89
+    ],
+    "depletes": [
+      91
+    ],
+    "people": [
+      92
+    ],
+    "while": [
+      93
+    ],
+    "adding": [
+      94
+    ],
+    "no": [
+      95
+    ],
+    "value.": [
+      96
+    ],
+    "Grounded": [
+      97
+    ],
+    "in": [
+      98
+    ],
+    "job": [
+      100
+    ],
+    "demands-resources": [
+      101
+    ],
+    "model": [
+      102
+    ],
+    "research": [
+      104
+    ],
+    "illegitimate": [
+      106
+    ],
+    "tasks,": [
+      107
+    ],
+    "administrative": [
+      108,
+      126
+    ],
+    "burden,": [
+      109,
+      127
+    ],
+    "sludge,": [
+      111
+    ],
+    "sets": [
+      113
+    ],
+    "out": [
+      114
+    ],
+    "five": [
+      115
+    ],
+    "evidence-based": [
+      116
+    ],
+    "responses:": [
+      117
+    ],
+    "friction": [
+      118
+    ],
+    "audits,": [
+      119
+    ],
+    "resetting": [
+      120
+    ],
+    "meeting": [
+      121
+    ],
+    "communication": [
+      123
+    ],
+    "automating": [
+      125
+    ],
+    "simplifying": [
+      128
+    ],
+    "approvals": [
+      129
+    ],
+    "decision": [
+      131
+    ],
+    "rights,": [
+      132
+    ],
+    "treating": [
+      134
+    ],
+    "leading": [
+      139
+    ],
+    "indicator.": [
+      140
+    ],
+    "Documented": [
+      141
+    ],
+    "examples": [
+      142
+    ],
+    "from": [
+      143
+    ],
+    "technology,": [
+      144
+    ],
+    "healthcare,": [
+      145
+    ],
+    "life": [
+      146
+    ],
+    "sciences,": [
+      147
+    ],
+    "public": [
+      149
+    ],
+    "education": [
+      150
+    ],
+    "illustrate": [
+      151
+    ],
+    "each": [
+      152
+    ],
+    "response,": [
+      153
+    ],
+    "three": [
+      155
+    ],
+    "pillars": [
+      156
+    ],
+    "for": [
+      157
+    ],
+    "building": [
+      158
+    ],
+    "long-term": [
+      159
+    ],
+    "low-friction": [
+      160
+    ],
+    "capability": [
+      161
+    ],
+    "close": [
+      162
+    ],
+    "article.": [
+      164
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-12T1331Z",
+    "discovered_on": "2026-12-12",
+    "source": "openalex",
+    "facet": "F4",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22information+overload%22+OR+%22techno-overload%22+OR+%22techno-invasion%22+OR+%22virtual+meetings%22+OR+videoconferencing+OR+%22digital+interruptions%22+OR+%22constant+connectivity%22+OR+%22digital+fatigue%22+OR+%22collaboration+tools%22+OR+Informations%C3%BCberflutung+OR+%22virtuelle+Meetings%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-10-17%2Cto_publication_date%3A2026-12-12%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "unclear",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "met"
+    },
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Consider inclusion",
+    "reason": "The article argues that burnout largely results from work friction, meaning poor system design, duplicated data entry, excessive meetings, approvals and constant digital interruptions, together with high cognitive load. It draws on a worker survey, other industry data and the job demands-resources model, and it proposes organisational responses such as friction audits and automating administrative work. Facet F4 (meetings, interruptions, information load) and the burnout impact are met. The digital-lever criterion is met only in part, because some of the friction (approvals, meeting culture) is organisational rather than digital. The scope's mixed-case rule (digital cause, organisational remedy) allows that. The work-context criterion stays open: the abstract refers to workers in general and to examples from healthcare and public education. It does not say that the population is white-collar or knowledge workers, which the scope requires. The article is also a practitioner-style argument, not clearly an empirical study. The reviewer should check the population and how digital the causes are."
+  },
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

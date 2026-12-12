@@ -1,0 +1,340 @@
+{
+  "id": "C-W7250544012",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7250544012",
+  "title": "Technostress dan Digital Fatigue terhadap Kinerja Karyawan melalui Employee Resilience",
+  "authors": [
+    "Meicha Ningtyas Retno Pratiwi",
+    "Jelita Dinar Pramesti",
+    "Chintia Dwi Selvana"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-08",
+  "type": "article",
+  "language": "en",
+  "doi": null,
+  "url": "https://jurnal.globalscients.com/index.php/jsit/article/view/2477",
+  "found_on": "Jurnal Sains Dan Teknologi",
+  "abstract_inverted_index": {
+    "This": [
+      0
+    ],
+    "study": [
+      1,
+      21
+    ],
+    "analyzes": [
+      2
+    ],
+    "the": [
+      3,
+      96,
+      113,
+      118,
+      126,
+      134
+    ],
+    "effects": [
+      4
+    ],
+    "of": [
+      5,
+      108,
+      117,
+      125,
+      136
+    ],
+    "technostress": [
+      6,
+      59,
+      71,
+      99
+    ],
+    "and": [
+      7,
+      40,
+      52,
+      69,
+      100,
+      123
+    ],
+    "digital": [
+      8,
+      35,
+      73,
+      101,
+      145
+    ],
+    "fatigue": [
+      9,
+      36,
+      74,
+      102
+    ],
+    "on": [
+      10,
+      43,
+      55,
+      66,
+      80
+    ],
+    "employee": [
+      11,
+      14,
+      44,
+      47,
+      56,
+      67,
+      81,
+      90,
+      104,
+      121,
+      129,
+      137,
+      141
+    ],
+    "performance": [
+      12,
+      142
+    ],
+    "through": [
+      13
+    ],
+    "resilience": [
+      15,
+      48,
+      91,
+      122,
+      138
+    ],
+    "at": [
+      16
+    ],
+    "PT": [
+      17
+    ],
+    "Infomedia": [
+      18
+    ],
+    "Nusantara.": [
+      19
+    ],
+    "The": [
+      20,
+      30,
+      83,
+      106
+    ],
+    "employed": [
+      22
+    ],
+    "a": [
+      23,
+      38,
+      50,
+      63,
+      76,
+      144
+    ],
+    "quantitative": [
+      24
+    ],
+    "approach": [
+      25
+    ],
+    "using": [
+      26
+    ],
+    "PLS-SEM": [
+      27
+    ],
+    "with": [
+      28,
+      103
+    ],
+    "SmartPLS.": [
+      29
+    ],
+    "bootstrapping": [
+      31
+    ],
+    "results": [
+      32
+    ],
+    "indicate": [
+      33
+    ],
+    "that": [
+      34,
+      89,
+      112
+    ],
+    "has": [
+      37,
+      49,
+      75
+    ],
+    "positive": [
+      39,
+      51
+    ],
+    "significant": [
+      41,
+      53,
+      64,
+      77
+    ],
+    "effect": [
+      42,
+      54,
+      65,
+      79,
+      85
+    ],
+    "resilience,": [
+      45,
+      68
+    ],
+    "while": [
+      46
+    ],
+    "performance.": [
+      57,
+      82,
+      105,
+      130
+    ],
+    "However,": [
+      58
+    ],
+    "does": [
+      60,
+      92
+    ],
+    "not": [
+      61,
+      93
+    ],
+    "have": [
+      62
+    ],
+    "neither": [
+      70
+    ],
+    "nor": [
+      72
+    ],
+    "direct": [
+      78
+    ],
+    "indirect": [
+      84
+    ],
+    "test": [
+      86
+    ],
+    "also": [
+      87
+    ],
+    "shows": [
+      88
+    ],
+    "significantly": [
+      94
+    ],
+    "mediate": [
+      95
+    ],
+    "relationship": [
+      97
+    ],
+    "between": [
+      98
+    ],
+    "coefficient": [
+      107
+    ],
+    "determination": [
+      109
+    ],
+    "(R²)": [
+      110
+    ],
+    "indicates": [
+      111
+    ],
+    "model": [
+      114
+    ],
+    "explains": [
+      115
+    ],
+    "25.7%": [
+      116
+    ],
+    "variance": [
+      119,
+      127
+    ],
+    "in": [
+      120,
+      128,
+      139,
+      143
+    ],
+    "77.8%": [
+      124
+    ],
+    "These": [
+      131
+    ],
+    "findings": [
+      132
+    ],
+    "highlight": [
+      133
+    ],
+    "importance": [
+      135
+    ],
+    "supporting": [
+      140
+    ],
+    "work": [
+      146
+    ],
+    "environment.": [
+      147
+    ]
+  },
+  "no_doi": true,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-12T1331Z",
+    "discovered_on": "2026-12-12",
+    "source": "openalex",
+    "facet": "F4",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22information+overload%22+OR+%22techno-overload%22+OR+%22techno-invasion%22+OR+%22virtual+meetings%22+OR+videoconferencing+OR+%22digital+interruptions%22+OR+%22constant+connectivity%22+OR+%22digital+fatigue%22+OR+%22collaboration+tools%22+OR+Informations%C3%BCberflutung+OR+%22virtuelle+Meetings%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-10-17%2Cto_publication_date%3A2026-12-12%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "met",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "met"
+    },
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Consider inclusion",
+    "reason": "The study surveys employees of one company, PT Infomedia Nusantara. It tests whether technostress and digital fatigue affect employee performance, with resilience as a mediator, using PLS-SEM. Work context, facet (digital fatigue under F4), impact (performance and resilience) and digital lever (technostress and digital fatigue as causes) all look met, and no exclusion signal applies. Resilience is a mediator and not the cause under study, so it does not trigger the individual-coping exclusion. Two points stay open. The abstract does not say whether the sample is white-collar or knowledge work, which the scope requires. It also does not say which digital features cause the technostress. The reviewer should check the population. The findings are mostly null for technostress and for the direct effects on performance. That is not a reason against inclusion."
+  },
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

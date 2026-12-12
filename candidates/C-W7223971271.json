@@ -1,0 +1,754 @@
+{
+  "id": "C-W7223971271",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7223971271",
+  "title": "Development of Competency-Based Employee Selection Instrument in Human Resource Management Information Systems Using the ADD Model",
+  "authors": [
+    "Regita Lestariyan Lainy",
+    "Lilia Pasca Riani"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-10-27",
+  "type": "article",
+  "language": "en",
+  "doi": "10.29407/nusamba.v11i2.28918",
+  "url": "https://doi.org/10.29407/nusamba.v11i2.28918",
+  "found_on": "JURNAL NUSANTARA APLIKASI MANAJEMEN BISNIS",
+  "abstract_inverted_index": {
+    "Research": [
+      0,
+      45,
+      137,
+      260
+    ],
+    "Aim:": [
+      1
+    ],
+    "Organizations": [
+      2
+    ],
+    "increasingly": [
+      3
+    ],
+    "need": [
+      4
+    ],
+    "structured,": [
+      5
+    ],
+    "data-driven": [
+      6
+    ],
+    "mechanism": [
+      7
+    ],
+    "for": [
+      8,
+      23,
+      293
+    ],
+    "evaluating": [
+      9
+    ],
+    "job": [
+      10
+    ],
+    "candidates.": [
+      11
+    ],
+    "This": [
+      12
+    ],
+    "study": [
+      13,
+      140,
+      197,
+      264
+    ],
+    "aims": [
+      14
+    ],
+    "to": [
+      15,
+      72,
+      85,
+      247,
+      267
+    ],
+    "construct": [
+      16
+    ],
+    "a": [
+      17,
+      111,
+      118,
+      123,
+      146,
+      153,
+      166,
+      199,
+      243
+    ],
+    "competency-based": [
+      18,
+      89
+    ],
+    "employee": [
+      19,
+      99
+    ],
+    "selection": [
+      20,
+      169,
+      235
+    ],
+    "instrument": [
+      21,
+      109,
+      128,
+      144,
+      241
+    ],
+    "designed": [
+      22
+    ],
+    "integration": [
+      24
+    ],
+    "within": [
+      25,
+      219
+    ],
+    "Human": [
+      26
+    ],
+    "Resource": [
+      27
+    ],
+    "Management": [
+      28
+    ],
+    "Information": [
+      29
+    ],
+    "System": [
+      30
+    ],
+    "(HRMIS),": [
+      31,
+      96
+    ],
+    "using": [
+      32
+    ],
+    "the": [
+      33,
+      40,
+      54,
+      59,
+      74,
+      78,
+      82,
+      86,
+      239,
+      268,
+      272,
+      285
+    ],
+    "ADD": [
+      34,
+      60,
+      273
+    ],
+    "(Analysis,": [
+      35
+    ],
+    "Design,": [
+      36
+    ],
+    "Development)": [
+      37
+    ],
+    "model": [
+      38
+    ],
+    "as": [
+      39,
+      242
+    ],
+    "guiding": [
+      41
+    ],
+    "framework.": [
+      42
+    ],
+    "Design/Methods/Approach:": [
+      43
+    ],
+    "A": [
+      44,
+      158
+    ],
+    "and": [
+      46,
+      64,
+      97,
+      122,
+      157,
+      230,
+      252,
+      280,
+      290
+    ],
+    "Development": [
+      47
+    ],
+    "(R&D)": [
+      48
+    ],
+    "methodology": [
+      49
+    ],
+    "was": [
+      50,
+      70,
+      265
+    ],
+    "adopted,": [
+      51
+    ],
+    "structured": [
+      52,
+      98
+    ],
+    "around": [
+      53
+    ],
+    "three": [
+      55
+    ],
+    "sequential": [
+      56
+    ],
+    "stages": [
+      57
+    ],
+    "of": [
+      58,
+      77,
+      271,
+      287
+    ],
+    "model:": [
+      61
+    ],
+    "analysis,": [
+      62
+    ],
+    "design,": [
+      63
+    ],
+    "development.": [
+      65
+    ],
+    "An": [
+      66
+    ],
+    "integrative": [
+      67
+    ],
+    "literature": [
+      68,
+      83
+    ],
+    "review": [
+      69
+    ],
+    "used": [
+      71
+    ],
+    "informs": [
+      73
+    ],
+    "preliminary": [
+      75
+    ],
+    "design": [
+      76
+    ],
+    "instrument,": [
+      79
+    ],
+    "drawing": [
+      80
+    ],
+    "on": [
+      81,
+      88,
+      190,
+      204
+    ],
+    "available": [
+      84
+    ],
+    "researchers": [
+      87
+    ],
+    "recruitment,": [
+      90
+    ],
+    "human": [
+      91
+    ],
+    "resource": [
+      92
+    ],
+    "management": [
+      93
+    ],
+    "information": [
+      94
+    ],
+    "systems": [
+      95
+    ],
+    "selection.": [
+      100
+    ],
+    "The": [
+      101,
+      127,
+      139,
+      262
+    ],
+    "reviewed": [
+      102
+    ],
+    "concepts": [
+      103
+    ],
+    "were": [
+      104
+    ],
+    "synthesized": [
+      105
+    ],
+    "into": [
+      106
+    ],
+    "four": [
+      107,
+      142
+    ],
+    "proposed": [
+      108
+    ],
+    "components:": [
+      110,
+      145
+    ],
+    "CV": [
+      112,
+      147
+    ],
+    "Screening": [
+      113,
+      148
+    ],
+    "Form,": [
+      114,
+      149
+    ],
+    "an": [
+      115,
+      150
+    ],
+    "Interview": [
+      116,
+      151
+    ],
+    "Rubric,": [
+      117,
+      152
+    ],
+    "Competency": [
+      119,
+      154
+    ],
+    "Scoring": [
+      120,
+      155
+    ],
+    "Sheet,": [
+      121,
+      156
+    ],
+    "Final": [
+      124,
+      159
+    ],
+    "Recommendation": [
+      125,
+      160
+    ],
+    "Form.": [
+      126,
+      161
+    ],
+    "has": [
+      129
+    ],
+    "not": [
+      130
+    ],
+    "undergone": [
+      131
+    ],
+    "expert": [
+      132
+    ],
+    "validation": [
+      133
+    ],
+    "or": [
+      134,
+      193
+    ],
+    "empirical": [
+      135
+    ],
+    "testing.": [
+      136
+    ],
+    "Finding:": [
+      138
+    ],
+    "produced": [
+      141
+    ],
+    "interrelated": [
+      143
+    ],
+    "Collectively,": [
+      162
+    ],
+    "these": [
+      163
+    ],
+    "components": [
+      164
+    ],
+    "provide": [
+      165
+    ],
+    "comprehensive,": [
+      167
+    ],
+    "end-to-end": [
+      168
+    ],
+    "workflow": [
+      170
+    ],
+    "grounded": [
+      171
+    ],
+    "in": [
+      172,
+      179,
+      228
+    ],
+    "measurable": [
+      173
+    ],
+    "competency": [
+      174,
+      258
+    ],
+    "indicators,": [
+      175
+    ],
+    "thereby": [
+      176
+    ],
+    "reducing": [
+      177
+    ],
+    "subjectivity": [
+      178
+    ],
+    "hiring": [
+      180,
+      250
+    ],
+    "decisions.": [
+      181
+    ],
+    "Theoretical": [
+      182
+    ],
+    "Contribution/Originality:": [
+      183
+    ],
+    "Unlike": [
+      184
+    ],
+    "prior": [
+      185
+    ],
+    "research": [
+      186
+    ],
+    "taht": [
+      187
+    ],
+    "concentrated": [
+      188
+    ],
+    "primarly": [
+      189
+    ],
+    "recruitment": [
+      191
+    ],
+    "outcomes": [
+      192
+    ],
+    "HRMIS": [
+      194
+    ],
+    "adoption,": [
+      195
+    ],
+    "this": [
+      196,
+      288
+    ],
+    "fills": [
+      198
+    ],
+    "critical": [
+      200
+    ],
+    "gap": [
+      201
+    ],
+    "by": [
+      202
+    ],
+    "focusing": [
+      203
+    ],
+    "instrument-level": [
+      205
+    ],
+    "development,": [
+      206
+    ],
+    "specifically": [
+      207
+    ],
+    "creating": [
+      208
+    ],
+    "practical": [
+      209
+    ],
+    "tools": [
+      210
+    ],
+    "that": [
+      211
+    ],
+    "recruiter": [
+      212
+    ],
+    "can": [
+      213,
+      237
+    ],
+    "deploy": [
+      214
+    ],
+    "directly": [
+      215
+    ],
+    "during": [
+      216
+    ],
+    "candidate": [
+      217,
+      254
+    ],
+    "evaluation": [
+      218
+    ],
+    "digital": [
+      220
+    ],
+    "HR": [
+      221,
+      225
+    ],
+    "environments.": [
+      222
+    ],
+    "Practitioner/Policy": [
+      223
+    ],
+    "Implication:": [
+      224
+    ],
+    "departements,": [
+      226
+    ],
+    "particularly": [
+      227
+    ],
+    "small": [
+      229
+    ],
+    "medium-sized": [
+      231
+    ],
+    "enterprises": [
+      232
+    ],
+    "lacking": [
+      233
+    ],
+    "standardized": [
+      234
+    ],
+    "procedures,": [
+      236
+    ],
+    "adopt": [
+      238
+    ],
+    "developed": [
+      240
+    ],
+    "ready-to-use,": [
+      244
+    ],
+    "low-cost": [
+      245
+    ],
+    "tool": [
+      246
+    ],
+    "professionalize": [
+      248
+    ],
+    "their": [
+      249
+    ],
+    "processes": [
+      251
+    ],
+    "align": [
+      253
+    ],
+    "assesment": [
+      255
+    ],
+    "with": [
+      256
+    ],
+    "organizational": [
+      257,
+      281
+    ],
+    "requirements.": [
+      259
+    ],
+    "Limitation:": [
+      261
+    ],
+    "current": [
+      263
+    ],
+    "confined": [
+      266
+    ],
+    "development": [
+      269
+    ],
+    "stage": [
+      270
+    ],
+    "model.": [
+      274
+    ],
+    "Empirical": [
+      275
+    ],
+    "pilot": [
+      276
+    ],
+    "testing,": [
+      277
+    ],
+    "usability": [
+      278
+    ],
+    "evaluation,": [
+      279
+    ],
+    "implementation": [
+      282
+    ],
+    "remain": [
+      283
+    ],
+    "outside": [
+      284
+    ],
+    "scope": [
+      286
+    ],
+    "work": [
+      289
+    ],
+    "are": [
+      291
+    ],
+    "recommended": [
+      292
+    ],
+    "future": [
+      294
+    ],
+    "research.": [
+      295
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-12T1446Z",
+    "discovered_on": "2026-12-12",
+    "source": "openalex",
+    "facet": "F3",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22techno-unreliability%22+OR+%22techno-complexity%22+OR+%22technology+hassles%22+OR+%22technical+difficulties%22+OR+%22technical+problems%22+OR+%22system+usability%22+OR+%22enterprise+software%22+OR+%22IT+support%22+OR+%22technische+St%C3%B6rungen%22+OR+%22IT-Support%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-10-17%2Cto_publication_date%3A2026-12-12%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "unclear",
+      "facet": "unclear",
+      "impact": "not_met",
+      "digital_lever": "unclear"
+    },
+    "exclusion_signals": [],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

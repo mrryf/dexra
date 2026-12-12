@@ -1,0 +1,510 @@
+{
+  "id": "C-W7223170939",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7223170939",
+  "title": "PUBLIC POLICIES AND MINIMUM WAGE LEGISLATION IN ROMANIA: ECONOMIC AND SOCIAL EFFECTS IN THE EUROPEAN UNION CONTEXT",
+  "authors": [
+    "Emilia Herman"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-10-19",
+  "type": "article",
+  "language": "en",
+  "doi": "10.62838/cjjc-2024-0086",
+  "url": "https://doi.org/10.62838/cjjc-2024-0086",
+  "found_on": "Curentul Juridic/Juridical Current",
+  "abstract_inverted_index": {
+    "This": [
+      0
+    ],
+    "article": [
+      1
+    ],
+    "examines": [
+      2
+    ],
+    "the": [
+      3,
+      18,
+      27,
+      52,
+      103,
+      137,
+      180
+    ],
+    "evolution": [
+      4
+    ],
+    "of": [
+      5,
+      29
+    ],
+    "minimum": [
+      6,
+      44,
+      55,
+      71,
+      80,
+      159
+    ],
+    "wage": [
+      7,
+      56,
+      58,
+      72,
+      81,
+      100,
+      112,
+      160,
+      185
+    ],
+    "legislation": [
+      8
+    ],
+    "in": [
+      9,
+      70,
+      119,
+      130
+    ],
+    "Romania": [
+      10
+    ],
+    "and": [
+      11,
+      14,
+      33,
+      42,
+      49,
+      62,
+      74,
+      89,
+      98,
+      145,
+      174,
+      190
+    ],
+    "its": [
+      12,
+      84
+    ],
+    "economic": [
+      13,
+      120,
+      176
+    ],
+    "social": [
+      15,
+      127,
+      169
+    ],
+    "effects": [
+      16
+    ],
+    "within": [
+      17
+    ],
+    "European": [
+      19,
+      77
+    ],
+    "Union": [
+      20
+    ],
+    "framework.": [
+      21
+    ],
+    "Particular": [
+      22
+    ],
+    "attention": [
+      23
+    ],
+    "is": [
+      24
+    ],
+    "given": [
+      25
+    ],
+    "to": [
+      26,
+      87,
+      182
+    ],
+    "implementation": [
+      28
+    ],
+    "Directive": [
+      30
+    ],
+    "(EU)": [
+      31
+    ],
+    "2022/2041": [
+      32
+    ],
+    "recent": [
+      34
+    ],
+    "reforms": [
+      35
+    ],
+    "aimed": [
+      36
+    ],
+    "at": [
+      37
+    ],
+    "developing": [
+      38
+    ],
+    "a": [
+      39
+    ],
+    "more": [
+      40
+    ],
+    "transparent": [
+      41
+    ],
+    "evidence-based": [
+      43
+    ],
+    "wage-setting": [
+      45
+    ],
+    "system.": [
+      46
+    ],
+    "Using": [
+      47
+    ],
+    "Eurostat": [
+      48
+    ],
+    "OECD": [
+      50
+    ],
+    "indicators,": [
+      51
+    ],
+    "study": [
+      53,
+      156
+    ],
+    "analyzes": [
+      54
+    ],
+    "adequacy,": [
+      57
+    ],
+    "convergence,": [
+      59,
+      177
+    ],
+    "labour": [
+      60,
+      107,
+      152,
+      192
+    ],
+    "productivity,": [
+      61
+    ],
+    "in-work": [
+      63,
+      132
+    ],
+    "poverty.": [
+      64
+    ],
+    "The": [
+      65,
+      79,
+      122,
+      155
+    ],
+    "findings": [
+      66
+    ],
+    "reveal": [
+      67
+    ],
+    "significant": [
+      68
+    ],
+    "progress": [
+      69
+    ],
+    "adequacy": [
+      73
+    ],
+    "convergence": [
+      75
+    ],
+    "toward": [
+      76
+    ],
+    "standards.": [
+      78
+    ],
+    "has": [
+      82,
+      162
+    ],
+    "improved": [
+      83
+    ],
+    "position": [
+      85
+    ],
+    "relative": [
+      86
+    ],
+    "average": [
+      88
+    ],
+    "median": [
+      90
+    ],
+    "earnings,": [
+      91
+    ],
+    "strengthening": [
+      92
+    ],
+    "income": [
+      93
+    ],
+    "protection": [
+      94
+    ],
+    "for": [
+      95,
+      167
+    ],
+    "low-paid": [
+      96
+    ],
+    "workers": [
+      97,
+      148
+    ],
+    "reducing": [
+      99
+    ],
+    "inequality.": [
+      101
+    ],
+    "At": [
+      102
+    ],
+    "same": [
+      104
+    ],
+    "time,": [
+      105
+    ],
+    "strong": [
+      106
+    ],
+    "productivity": [
+      108,
+      188
+    ],
+    "growth": [
+      109,
+      186
+    ],
+    "suggests": [
+      110
+    ],
+    "that": [
+      111,
+      158
+    ],
+    "increases": [
+      113
+    ],
+    "have": [
+      114
+    ],
+    "been": [
+      115
+    ],
+    "supported": [
+      116
+    ],
+    "by": [
+      117
+    ],
+    "improvements": [
+      118
+    ],
+    "performance.": [
+      121
+    ],
+    "analysis": [
+      123
+    ],
+    "also": [
+      124
+    ],
+    "highlights": [
+      125
+    ],
+    "positive": [
+      126
+    ],
+    "effects,": [
+      128
+    ],
+    "reflected": [
+      129
+    ],
+    "lower": [
+      131
+    ],
+    "poverty": [
+      133,
+      142
+    ],
+    "among": [
+      134,
+      143
+    ],
+    "employees": [
+      135
+    ],
+    "than": [
+      136
+    ],
+    "EU": [
+      138
+    ],
+    "average.": [
+      139
+    ],
+    "However,": [
+      140
+    ],
+    "persistent": [
+      141
+    ],
+    "self-employed": [
+      144
+    ],
+    "other": [
+      146
+    ],
+    "vulnerable": [
+      147
+    ],
+    "indicates": [
+      149
+    ],
+    "continuing": [
+      150
+    ],
+    "structural": [
+      151
+    ],
+    "market": [
+      153,
+      193
+    ],
+    "challenges.": [
+      154
+    ],
+    "concludes": [
+      157
+    ],
+    "policy": [
+      161
+    ],
+    "become": [
+      163
+    ],
+    "an": [
+      164
+    ],
+    "important": [
+      165
+    ],
+    "instrument": [
+      166
+    ],
+    "promoting": [
+      168
+    ],
+    "inclusion,": [
+      170
+    ],
+    "improving": [
+      171
+    ],
+    "living": [
+      172
+    ],
+    "standards,": [
+      173
+    ],
+    "supporting": [
+      175
+    ],
+    "while": [
+      178
+    ],
+    "emphasizing": [
+      179
+    ],
+    "need": [
+      181
+    ],
+    "align": [
+      183
+    ],
+    "future": [
+      184
+    ],
+    "with": [
+      187
+    ],
+    "developments": [
+      189
+    ],
+    "broader": [
+      191
+    ],
+    "policies": [
+      194
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-12T1446Z",
+    "discovered_on": "2026-12-12",
+    "source": "openalex",
+    "facet": "F3",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22techno-unreliability%22+OR+%22techno-complexity%22+OR+%22technology+hassles%22+OR+%22technical+difficulties%22+OR+%22technical+problems%22+OR+%22system+usability%22+OR+%22enterprise+software%22+OR+%22IT+support%22+OR+%22technische+St%C3%B6rungen%22+OR+%22IT-Support%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-10-17%2Cto_publication_date%3A2026-12-12%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "not_met",
+      "facet": "not_met",
+      "impact": "not_met",
+      "digital_lever": "not_met"
+    },
+    "exclusion_signals": [],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

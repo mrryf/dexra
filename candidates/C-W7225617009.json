@@ -1,0 +1,476 @@
+{
+  "id": "C-W7225617009",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7225617009",
+  "title": "Implementasi Metode Saw dan Topsis dalam Sistem Pendukung Keputusan Pemilihan Karyawan Terbaik pada PT. Daya Dinamika Niaga",
+  "authors": [
+    "Muhamad Hafiz Putra Pratama",
+    "Muhammad Anis"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-11-09",
+  "type": "article",
+  "language": "en",
+  "doi": "10.61132/merkurius.v4i6.1873",
+  "url": "https://doi.org/10.61132/merkurius.v4i6.1873",
+  "found_on": "Merkurius Jurnal Riset Sistem Informasi dan Teknik Informatika",
+  "abstract_inverted_index": {
+    "Employees": [
+      0
+    ],
+    "are": [
+      1
+    ],
+    "valuable": [
+      2
+    ],
+    "assets": [
+      3
+    ],
+    "in": [
+      4,
+      12,
+      43,
+      77,
+      155
+    ],
+    "a": [
+      5,
+      9,
+      51,
+      171
+    ],
+    "company": [
+      6
+    ],
+    "and": [
+      7,
+      19,
+      41,
+      63,
+      83,
+      99,
+      115,
+      130,
+      159,
+      176,
+      180
+    ],
+    "play": [
+      8
+    ],
+    "significant": [
+      10
+    ],
+    "role": [
+      11
+    ],
+    "supporting": [
+      13
+    ],
+    "the": [
+      14,
+      28,
+      58,
+      79,
+      102,
+      121,
+      135,
+      142,
+      152,
+      163,
+      184
+    ],
+    "achievement": [
+      15
+    ],
+    "of": [
+      16,
+      26,
+      96,
+      117,
+      147,
+      165
+    ],
+    "organizational": [
+      17,
+      22
+    ],
+    "goals": [
+      18
+    ],
+    "improving": [
+      20
+    ],
+    "overall": [
+      21
+    ],
+    "performance.": [
+      23
+    ],
+    "The": [
+      24,
+      85,
+      108,
+      138
+    ],
+    "process": [
+      25,
+      182
+    ],
+    "selecting": [
+      27,
+      151
+    ],
+    "best": [
+      29,
+      80,
+      153
+    ],
+    "employee,": [
+      30
+    ],
+    "which": [
+      31
+    ],
+    "is": [
+      32,
+      111,
+      124,
+      145
+    ],
+    "often": [
+      33
+    ],
+    "carried": [
+      34
+    ],
+    "out": [
+      35
+    ],
+    "manually,": [
+      36
+    ],
+    "can": [
+      37,
+      169
+    ],
+    "lead": [
+      38
+    ],
+    "to": [
+      39,
+      49,
+      70,
+      75,
+      126
+    ],
+    "subjectivity": [
+      40
+    ],
+    "inconsistencies": [
+      42
+    ],
+    "decision-making.": [
+      44
+    ],
+    "Therefore,": [
+      45,
+      162
+    ],
+    "this": [
+      46,
+      166
+    ],
+    "study": [
+      47
+    ],
+    "aims": [
+      48
+    ],
+    "develop": [
+      50
+    ],
+    "web-based": [
+      52,
+      167
+    ],
+    "Decision": [
+      53
+    ],
+    "Support": [
+      54
+    ],
+    "System": [
+      55
+    ],
+    "(DSS)": [
+      56
+    ],
+    "using": [
+      57
+    ],
+    "Simple": [
+      59
+    ],
+    "Additive": [
+      60
+    ],
+    "Weighting": [
+      61
+    ],
+    "(SAW)": [
+      62
+    ],
+    "Technique": [
+      64
+    ],
+    "for": [
+      65,
+      104,
+      113,
+      150
+    ],
+    "Order": [
+      66
+    ],
+    "Preference": [
+      67
+    ],
+    "by": [
+      68
+    ],
+    "Similarity": [
+      69
+    ],
+    "Ideal": [
+      71
+    ],
+    "Solution": [
+      72
+    ],
+    "(TOPSIS)": [
+      73
+    ],
+    "methods": [
+      74
+    ],
+    "assist": [
+      76
+    ],
+    "determining": [
+      78
+    ],
+    "employee": [
+      81,
+      92,
+      106,
+      154,
+      178
+    ],
+    "objectively": [
+      82
+    ],
+    "systematically.": [
+      84
+    ],
+    "system": [
+      86,
+      144,
+      168
+    ],
+    "uses": [
+      87
+    ],
+    "several": [
+      88
+    ],
+    "evaluation": [
+      89,
+      118,
+      179
+    ],
+    "criteria,": [
+      90,
+      119
+    ],
+    "including": [
+      91
+    ],
+    "performance,": [
+      93
+    ],
+    "attendance,": [
+      94
+    ],
+    "length": [
+      95
+    ],
+    "service,": [
+      97
+    ],
+    "behavior,": [
+      98
+    ],
+    "responsibility,": [
+      100
+    ],
+    "as": [
+      101
+    ],
+    "basis": [
+      103
+    ],
+    "assessing": [
+      105
+    ],
+    "eligibility.": [
+      107
+    ],
+    "SAW": [
+      109
+    ],
+    "method": [
+      110,
+      123
+    ],
+    "applied": [
+      112
+    ],
+    "weighting": [
+      114
+    ],
+    "normalization": [
+      116
+    ],
+    "while": [
+      120
+    ],
+    "TOPSIS": [
+      122
+    ],
+    "used": [
+      125
+    ],
+    "calculate": [
+      127
+    ],
+    "preference": [
+      128
+    ],
+    "values": [
+      129
+    ],
+    "rank": [
+      131
+    ],
+    "employees": [
+      132
+    ],
+    "based": [
+      133
+    ],
+    "on": [
+      134
+    ],
+    "established": [
+      136
+    ],
+    "criteria.": [
+      137
+    ],
+    "results": [
+      139
+    ],
+    "show": [
+      140
+    ],
+    "that": [
+      141
+    ],
+    "developed": [
+      143
+    ],
+    "capable": [
+      146
+    ],
+    "providing": [
+      148
+    ],
+    "recommendations": [
+      149
+    ],
+    "an": [
+      156
+    ],
+    "objective,": [
+      157
+    ],
+    "fast,": [
+      158
+    ],
+    "accurate": [
+      160
+    ],
+    "manner.": [
+      161
+    ],
+    "implementation": [
+      164
+    ],
+    "support": [
+      170
+    ],
+    "more": [
+      172
+    ],
+    "effective,": [
+      173
+    ],
+    "efficient,": [
+      174
+    ],
+    "consistent,": [
+      175
+    ],
+    "transparent": [
+      177
+    ],
+    "decision-making": [
+      181
+    ],
+    "within": [
+      183
+    ],
+    "company.": [
+      185
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-12T1446Z",
+    "discovered_on": "2026-12-12",
+    "source": "openalex",
+    "facet": "F3",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22techno-unreliability%22+OR+%22techno-complexity%22+OR+%22technology+hassles%22+OR+%22technical+difficulties%22+OR+%22technical+problems%22+OR+%22system+usability%22+OR+%22enterprise+software%22+OR+%22IT+support%22+OR+%22technische+St%C3%B6rungen%22+OR+%22IT-Support%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-10-17%2Cto_publication_date%3A2026-12-12%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "met",
+      "facet": "not_met",
+      "impact": "not_met",
+      "digital_lever": "not_met"
+    },
+    "exclusion_signals": [],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

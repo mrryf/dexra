@@ -1,0 +1,633 @@
+{
+  "id": "C-W7225617933",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7225617933",
+  "title": "NIRNAYA: An AI-Driven Intelligent Support Ticketing and Decision System",
+  "authors": [
+    "Mrs. Bharathi K.",
+    "Malay Shekhar",
+    "Kushagra Kaushik",
+    "Atul Raj",
+    "K. Umar Sadiq"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-11-09",
+  "type": "article",
+  "language": "en",
+  "doi": "10.5281/zenodo.24082689",
+  "url": "https://doi.org/10.5281/zenodo.24082689",
+  "found_on": "Zenodo (CERN European Organization for Nuclear Research)",
+  "abstract_inverted_index": {
+    "Internal": [
+      0
+    ],
+    "IT": [
+      1,
+      71,
+      218
+    ],
+    "support": [
+      2,
+      20,
+      42,
+      79,
+      170,
+      219
+    ],
+    "is": [
+      3,
+      67,
+      161,
+      222,
+      238
+    ],
+    "an": [
+      4,
+      68,
+      241
+    ],
+    "essential": [
+      5
+    ],
+    "part": [
+      6
+    ],
+    "of": [
+      7,
+      11,
+      18,
+      85,
+      159,
+      232
+    ],
+    "the": [
+      8,
+      19,
+      34,
+      82,
+      153,
+      183
+    ],
+    "daily": [
+      9
+    ],
+    "operation": [
+      10
+    ],
+    "modern": [
+      12
+    ],
+    "organizations.": [
+      13
+    ],
+    "However,": [
+      14
+    ],
+    "a": [
+      15,
+      122,
+      216,
+      225
+    ],
+    "considerable": [
+      16
+    ],
+    "portion": [
+      17
+    ],
+    "process": [
+      21
+    ],
+    "still": [
+      22
+    ],
+    "depends": [
+      23
+    ],
+    "on": [
+      24
+    ],
+    "manually": [
+      25
+    ],
+    "reading": [
+      26
+    ],
+    "requests,": [
+      27
+    ],
+    "identifying": [
+      28
+    ],
+    "their": [
+      29
+    ],
+    "type": [
+      30
+    ],
+    "and": [
+      31,
+      37,
+      53,
+      98,
+      107,
+      115,
+      138,
+      147,
+      212,
+      228,
+      235
+    ],
+    "urgency,": [
+      32
+    ],
+    "selecting": [
+      33
+    ],
+    "appropriate": [
+      35
+    ],
+    "department,": [
+      36
+    ],
+    "assigning": [
+      38
+    ],
+    "them": [
+      39
+    ],
+    "to": [
+      40,
+      77,
+      94,
+      169,
+      186
+    ],
+    "suitable": [
+      41
+    ],
+    "personnel.": [
+      43
+    ],
+    "These": [
+      44
+    ],
+    "activities": [
+      45
+    ],
+    "can": [
+      46
+    ],
+    "become": [
+      47
+    ],
+    "time-consuming": [
+      48
+    ],
+    "when": [
+      49
+    ],
+    "ticket": [
+      50,
+      86,
+      102,
+      113,
+      145,
+      196,
+      203
+    ],
+    "volumes": [
+      51
+    ],
+    "increase": [
+      52
+    ],
+    "may": [
+      54
+    ],
+    "also": [
+      55,
+      111
+    ],
+    "result": [
+      56
+    ],
+    "in": [
+      57
+    ],
+    "inconsistent": [
+      58
+    ],
+    "decisions": [
+      59
+    ],
+    "for": [
+      60,
+      101,
+      130,
+      172,
+      243
+    ],
+    "similar": [
+      61
+    ],
+    "requests.": [
+      62
+    ],
+    "The": [
+      63,
+      88,
+      119,
+      198
+    ],
+    "proposed": [
+      64,
+      184,
+      199
+    ],
+    "system,": [
+      65
+    ],
+    "NIRNAYA,": [
+      66
+    ],
+    "AI-driven": [
+      69
+    ],
+    "internal": [
+      70
+    ],
+    "Service": [
+      72
+    ],
+    "Management": [
+      73
+    ],
+    "(ITSM)": [
+      74
+    ],
+    "platform": [
+      75,
+      120
+    ],
+    "designed": [
+      76
+    ],
+    "assist": [
+      78
+    ],
+    "teams": [
+      80
+    ],
+    "during": [
+      81
+    ],
+    "decision-intensive": [
+      83
+    ],
+    "stages": [
+      84
+    ],
+    "handling.": [
+      87,
+      197
+    ],
+    "system": [
+      89,
+      185,
+      226
+    ],
+    "uses": [
+      90
+    ],
+    "natural": [
+      91
+    ],
+    "language": [
+      92,
+      135
+    ],
+    "processing": [
+      93,
+      136
+    ],
+    "analyze": [
+      95
+    ],
+    "employee": [
+      96
+    ],
+    "requests": [
+      97
+    ],
+    "generate": [
+      99
+    ],
+    "recommendations": [
+      100,
+      166
+    ],
+    "classification,": [
+      103
+    ],
+    "priority,": [
+      104
+    ],
+    "department": [
+      105
+    ],
+    "routing,": [
+      106
+    ],
+    "agent": [
+      108
+    ],
+    "assignment.": [
+      109
+    ],
+    "It": [
+      110
+    ],
+    "provides": [
+      112
+    ],
+    "summarization": [
+      114
+    ],
+    "initial": [
+      116
+    ],
+    "resolution": [
+      117
+    ],
+    "assistance.": [
+      118
+    ],
+    "combines": [
+      121
+    ],
+    "React-based": [
+      123
+    ],
+    "user": [
+      124
+    ],
+    "interface,": [
+      125
+    ],
+    "Node.js/Next.js": [
+      126
+    ],
+    "application": [
+      127
+    ],
+    "services,": [
+      128,
+      137
+    ],
+    "PostgreSQL": [
+      129
+    ],
+    "persistent": [
+      131
+    ],
+    "data": [
+      132,
+      206
+    ],
+    "storage,": [
+      133
+    ],
+    "AI-based": [
+      134
+    ],
+    "WebSocket-based": [
+      139
+    ],
+    "real-time": [
+      140,
+      210
+    ],
+    "communication.": [
+      141
+    ],
+    "SLA": [
+      142,
+      208
+    ],
+    "monitoring,": [
+      143,
+      209
+    ],
+    "notifications,": [
+      144
+    ],
+    "history,": [
+      146
+    ],
+    "operational": [
+      148,
+      213,
+      236
+    ],
+    "analytics": [
+      149,
+      214
+    ],
+    "are": [
+      150,
+      167
+    ],
+    "integrated": [
+      151
+    ],
+    "into": [
+      152
+    ],
+    "same": [
+      154
+    ],
+    "workflow.": [
+      155,
+      220
+    ],
+    "A": [
+      156
+    ],
+    "key": [
+      157
+    ],
+    "aspect": [
+      158
+    ],
+    "NIRNAYA": [
+      160,
+      221
+    ],
+    "its": [
+      162
+    ],
+    "human-in-the-loop": [
+      163
+    ],
+    "design.": [
+      164
+    ],
+    "AI-generated": [
+      165
+    ],
+    "presented": [
+      168,
+      223
+    ],
+    "personnel": [
+      171
+    ],
+    "validation": [
+      173
+    ],
+    "rather": [
+      174
+    ],
+    "than": [
+      175
+    ],
+    "being": [
+      176
+    ],
+    "treated": [
+      177
+    ],
+    "as": [
+      178,
+      224,
+      240
+    ],
+    "final": [
+      179
+    ],
+    "decisions.": [
+      180
+    ],
+    "This": [
+      181
+    ],
+    "allows": [
+      182
+    ],
+    "reduce": [
+      187
+    ],
+    "repetitive": [
+      188
+    ],
+    "triage": [
+      189
+    ],
+    "work": [
+      190
+    ],
+    "while": [
+      191
+    ],
+    "preserving": [
+      192
+    ],
+    "human": [
+      193
+    ],
+    "control": [
+      194
+    ],
+    "over": [
+      195
+    ],
+    "architecture": [
+      200
+    ],
+    "incorporates": [
+      201
+    ],
+    "AI-assisted": [
+      202
+    ],
+    "processing,": [
+      204
+    ],
+    "structured": [
+      205
+    ],
+    "management,": [
+      207
+    ],
+    "communication,": [
+      211
+    ],
+    "within": [
+      215
+    ],
+    "unified": [
+      217
+    ],
+    "design": [
+      227
+    ],
+    "prototype;": [
+      229
+    ],
+    "quantitative": [
+      230
+    ],
+    "evaluation": [
+      231
+    ],
+    "prediction": [
+      233
+    ],
+    "accuracy": [
+      234
+    ],
+    "performance": [
+      237
+    ],
+    "identified": [
+      239
+    ],
+    "area": [
+      242
+    ],
+    "future": [
+      244
+    ],
+    "work.": [
+      245
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-12T1446Z",
+    "discovered_on": "2026-12-12",
+    "source": "openalex",
+    "facet": "F3",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22techno-unreliability%22+OR+%22techno-complexity%22+OR+%22technology+hassles%22+OR+%22technical+difficulties%22+OR+%22technical+problems%22+OR+%22system+usability%22+OR+%22enterprise+software%22+OR+%22IT+support%22+OR+%22technische+St%C3%B6rungen%22+OR+%22IT-Support%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-10-17%2Cto_publication_date%3A2026-12-12%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "met",
+      "facet": "met",
+      "impact": "not_met",
+      "digital_lever": "met"
+    },
+    "exclusion_signals": [],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

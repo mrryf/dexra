@@ -1,0 +1,866 @@
+{
+  "id": "C-W7223703594",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7223703594",
+  "title": "How do different work organization approaches relate to quality of care?: A convergent mixed-methods study of Finnish home care employees",
+  "authors": [
+    "Salla Ruotsalainen",
+    "Henrika Karhulahti-Nordström",
+    "Visa Väisänen",
+    "Vilhelmiina Lehto‐Niskala",
+    "Timo S. Sinervo"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-10-26",
+  "type": "article",
+  "language": "en",
+  "doi": "10.1016/j.ijnsa.2026.100724",
+  "url": "https://doi.org/10.1016/j.ijnsa.2026.100724",
+  "found_on": "International Journal of Nursing Studies Advances",
+  "abstract_inverted_index": {
+    "Background:": [
+      0
+    ],
+    "Due": [
+      1
+    ],
+    "to": [
+      2,
+      9,
+      33,
+      45,
+      66,
+      109,
+      240,
+      290,
+      302
+    ],
+    "population": [
+      3
+    ],
+    "ageing,": [
+      4
+    ],
+    "efforts": [
+      5
+    ],
+    "have": [
+      6,
+      30,
+      197,
+      291
+    ],
+    "been": [
+      7,
+      31
+    ],
+    "made": [
+      8
+    ],
+    "improve": [
+      10
+    ],
+    "the": [
+      11,
+      68,
+      91,
+      133,
+      194,
+      199,
+      248,
+      263,
+      317,
+      338,
+      346,
+      353,
+      376
+    ],
+    "efficiency": [
+      12,
+      356
+    ],
+    "of": [
+      13,
+      36,
+      40,
+      62,
+      70,
+      79,
+      88,
+      100,
+      102,
+      125,
+      184,
+      201,
+      206,
+      220,
+      300,
+      310,
+      348
+    ],
+    "home": [
+      14,
+      93,
+      120,
+      325
+    ],
+    "care": [
+      15,
+      37,
+      89,
+      94,
+      103,
+      185,
+      207,
+      241,
+      264
+    ],
+    "with": [
+      16,
+      51,
+      180,
+      217,
+      230,
+      340,
+      360
+    ],
+    "Enterprise": [
+      17
+    ],
+    "Resource": [
+      18
+    ],
+    "Planning": [
+      19
+    ],
+    "(ERP)": [
+      20
+    ],
+    "systems": [
+      21,
+      74
+    ],
+    "and": [
+      22,
+      38,
+      57,
+      75,
+      77,
+      81,
+      96,
+      130,
+      148,
+      156,
+      162,
+      234,
+      243,
+      268,
+      273,
+      294,
+      329,
+      342,
+      369,
+      378
+    ],
+    "other": [
+      23,
+      53
+    ],
+    "digital": [
+      24,
+      82,
+      195
+    ],
+    "tools.": [
+      25
+    ],
+    "Simultaneously,": [
+      26
+    ],
+    "team-based": [
+      27
+    ],
+    "working": [
+      28,
+      229
+    ],
+    "models": [
+      29
+    ],
+    "implemented": [
+      32
+    ],
+    "promote": [
+      34
+    ],
+    "quality": [
+      35,
+      78,
+      87,
+      101,
+      183,
+      200,
+      205,
+      219,
+      242,
+      347
+    ],
+    "well-being": [
+      39
+    ],
+    "employees.": [
+      41
+    ],
+    "These": [
+      42
+    ],
+    "two": [
+      43
+    ],
+    "approaches": [
+      44
+    ],
+    "work": [
+      46,
+      71,
+      110,
+      244,
+      372
+    ],
+    "organization,": [
+      47,
+      373
+    ],
+    "however,": [
+      48
+    ],
+    "may": [
+      49
+    ],
+    "contradict": [
+      50
+    ],
+    "each": [
+      52
+    ],
+    "in": [
+      54,
+      90,
+      107,
+      213,
+      324,
+      371
+    ],
+    "their": [
+      55,
+      105,
+      231
+    ],
+    "aims": [
+      56
+    ],
+    "outcomes.": [
+      58
+    ],
+    "Objective:": [
+      59
+    ],
+    "The": [
+      60,
+      123,
+      154,
+      170,
+      236,
+      281,
+      308
+    ],
+    "aim": [
+      61
+    ],
+    "this": [
+      63,
+      344
+    ],
+    "study": [
+      64
+    ],
+    "was": [
+      65,
+      128,
+      142,
+      178,
+      215,
+      284,
+      306
+    ],
+    "examine": [
+      67
+    ],
+    "associations": [
+      69
+    ],
+    "organization": [
+      72,
+      245
+    ],
+    "(ERP": [
+      73
+    ],
+    "teamwork),": [
+      76
+    ],
+    "interaction": [
+      80,
+      339
+    ],
+    "devices": [
+      83,
+      196,
+      335
+    ],
+    "on": [
+      84,
+      292
+    ],
+    "employee": [
+      85
+    ],
+    "rated": [
+      86,
+      204
+    ],
+    "Finnish": [
+      92,
+      119
+    ],
+    "units": [
+      95
+    ],
+    "explore": [
+      97
+    ],
+    "employees'": [
+      98
+    ],
+    "perceptions": [
+      99
+    ],
+    "at": [
+      104
+    ],
+    "workplace": [
+      106
+    ],
+    "relation": [
+      108
+    ],
+    "organization.": [
+      111
+    ],
+    "Design:": [
+      112
+    ],
+    "A": [
+      113
+    ],
+    "cross-sectional": [
+      114
+    ],
+    "convergent": [
+      115
+    ],
+    "mixed-methods": [
+      116
+    ],
+    "study.": [
+      117
+    ],
+    "Settings:": [
+      118
+    ],
+    "care.": [
+      121,
+      326
+    ],
+    "Participants:": [
+      122
+    ],
+    "number": [
+      124
+    ],
+    "survey": [
+      126
+    ],
+    "respondents": [
+      127
+    ],
+    "234": [
+      129
+    ],
+    "22": [
+      131
+    ],
+    "for": [
+      132,
+      253,
+      278,
+      304,
+      355
+    ],
+    "qualitative": [
+      134,
+      157,
+      249,
+      328,
+      377
+    ],
+    "semi-structured": [
+      135
+    ],
+    "focus": [
+      136
+    ],
+    "group": [
+      137
+    ],
+    "interviews.": [
+      138
+    ],
+    "Methods:": [
+      139
+    ],
+    "Survey": [
+      140
+    ],
+    "data": [
+      141,
+      150,
+      158
+    ],
+    "analyzed": [
+      143,
+      160
+    ],
+    "using": [
+      144,
+      151,
+      165
+    ],
+    "multiple": [
+      145
+    ],
+    "linear": [
+      146
+    ],
+    "regression,": [
+      147
+    ],
+    "interview": [
+      149
+    ],
+    "thematic": [
+      152
+    ],
+    "analysis.": [
+      153
+    ],
+    "quantitative": [
+      155,
+      171,
+      330,
+      379
+    ],
+    "were": [
+      159,
+      227,
+      336
+    ],
+    "separately": [
+      161
+    ],
+    "integrated": [
+      163
+    ],
+    "afterwards,": [
+      164
+    ],
+    "a": [
+      166,
+      276
+    ],
+    "joint": [
+      167
+    ],
+    "display.": [
+      168
+    ],
+    "Results:": [
+      169
+    ],
+    "results": [
+      172,
+      331
+    ],
+    "indicated": [
+      173
+    ],
+    "that": [
+      174,
+      193,
+      333,
+      343,
+      352
+    ],
+    "ERP": [
+      175,
+      282
+    ],
+    "system": [
+      176,
+      283
+    ],
+    "use": [
+      177
+    ],
+    "associated": [
+      179,
+      216
+    ],
+    "lower": [
+      181
+    ],
+    "perceived": [
+      182,
+      192,
+      285
+    ],
+    "(Model": [
+      186
+    ],
+    "1).": [
+      187
+    ],
+    "In": [
+      188
+    ],
+    "addition,": [
+      189
+    ],
+    "those": [
+      190
+    ],
+    "who": [
+      191
+    ],
+    "improved": [
+      198
+    ],
+    "interpersonal": [
+      202
+    ],
+    "interaction,": [
+      203
+    ],
+    "higher.": [
+      208
+    ],
+    "Moreover,": [
+      209
+    ],
+    "higher": [
+      210,
+      218
+    ],
+    "participative": [
+      211
+    ],
+    "safety": [
+      212
+    ],
+    "teams": [
+      214
+    ],
+    "care,": [
+      221,
+      349
+    ],
+    "same": [
+      222
+    ],
+    "as": [
+      223,
+      275,
+      286,
+      314,
+      374
+    ],
+    "if": [
+      224
+    ],
+    "team": [
+      225
+    ],
+    "members": [
+      226
+    ],
+    "mainly": [
+      228
+    ],
+    "own": [
+      232,
+      258
+    ],
+    "clients": [
+      233,
+      341
+    ],
+    "teams.": [
+      235
+    ],
+    "following": [
+      237
+    ],
+    "themes": [
+      238
+    ],
+    "related": [
+      239
+    ],
+    "emerged": [
+      246,
+      313
+    ],
+    "from": [
+      247,
+      316
+    ],
+    "analysis:": [
+      250
+    ],
+    "Altering": [
+      251
+    ],
+    "lists": [
+      252
+    ],
+    "better": [
+      254
+    ],
+    "client-centeredness;": [
+      255
+    ],
+    "Knowing": [
+      256
+    ],
+    "one's": [
+      257
+    ],
+    "clients;": [
+      259
+    ],
+    "Substitute": [
+      260
+    ],
+    "workers": [
+      261
+    ],
+    "decreasing": [
+      262
+    ],
+    "quality;": [
+      265
+    ],
+    "Time": [
+      266
+    ],
+    "pressure": [
+      267
+    ],
+    "changing": [
+      269
+    ],
+    "situations;": [
+      270
+    ],
+    "Information": [
+      271
+    ],
+    "flow,": [
+      272
+    ],
+    "Documentation": [
+      274
+    ],
+    "barrier": [
+      277
+    ],
+    "interaction.": [
+      279,
+      362
+    ],
+    "Conclusions:": [
+      280
+    ],
+    "an": [
+      287
+    ],
+    "important": [
+      288,
+      315
+    ],
+    "tool": [
+      289
+    ],
+    "mobile": [
+      293
+    ],
+    "ease": [
+      295
+    ],
+    "documentation,": [
+      296
+    ],
+    "however": [
+      297
+    ],
+    "its": [
+      298,
+      382
+    ],
+    "lack": [
+      299
+    ],
+    "flexibility": [
+      301
+    ],
+    "account": [
+      303
+    ],
+    "changes": [
+      305
+    ],
+    "problematic.": [
+      307
+    ],
+    "importance": [
+      309
+    ],
+    "provider-client": [
+      311
+    ],
+    "continuity": [
+      312,
+      365
+    ],
+    "analyses,": [
+      318
+    ],
+    "which": [
+      319,
+      350
+    ],
+    "therefore": [
+      320
+    ],
+    "should": [
+      321,
+      357,
+      366
+    ],
+    "be": [
+      322,
+      367
+    ],
+    "enhanced": [
+      323
+    ],
+    "Both": [
+      327
+    ],
+    "showed": [
+      332
+    ],
+    "technological": [
+      334
+    ],
+    "disturbing": [
+      337
+    ],
+    "decreased": [
+      345
+    ],
+    "indicates": [
+      351
+    ],
+    "quest": [
+      354
+    ],
+    "not": [
+      358,
+      385
+    ],
+    "conflict": [
+      359
+    ],
+    "high-quality": [
+      361
+    ],
+    "Furthermore,": [
+      363
+    ],
+    "client-provider": [
+      364
+    ],
+    "considered": [
+      368
+    ],
+    "emphasized": [
+      370
+    ],
+    "both": [
+      375
+    ],
+    "findings": [
+      380
+    ],
+    "underscored": [
+      381
+    ],
+    "importance.": [
+      383
+    ],
+    "Registration:": [
+      384
+    ],
+    "registered.": [
+      386
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-12T1446Z",
+    "discovered_on": "2026-12-12",
+    "source": "openalex",
+    "facet": "F3",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22techno-unreliability%22+OR+%22techno-complexity%22+OR+%22technology+hassles%22+OR+%22technical+difficulties%22+OR+%22technical+problems%22+OR+%22system+usability%22+OR+%22enterprise+software%22+OR+%22IT+support%22+OR+%22technische+St%C3%B6rungen%22+OR+%22IT-Support%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-10-17%2Cto_publication_date%3A2026-12-12%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "not_met",
+      "facet": "met",
+      "impact": "unclear",
+      "digital_lever": "met"
+    },
+    "exclusion_signals": [],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

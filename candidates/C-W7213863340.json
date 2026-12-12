@@ -1,0 +1,962 @@
+{
+  "id": "C-W7213863340",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7213863340",
+  "title": "Bridgedd, a Health Care Staff–Facing Community Resource Navigation Tool for an Urban Safety-Net Hospital: Cross-Sectional Formative Pilot Study",
+  "authors": [
+    "Aravind Venkatachalam",
+    "Charles Moore"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-10-19",
+  "type": "article",
+  "language": "en",
+  "doi": "10.2196/101610",
+  "url": "https://doi.org/10.2196/101610",
+  "found_on": "JMIR Formative Research",
+  "abstract_inverted_index": {
+    "Background:": [
+      0
+    ],
+    "Health": [
+      1,
+      108,
+      112
+    ],
+    "care": [
+      2,
+      27,
+      389
+    ],
+    "professionals": [
+      3,
+      65,
+      228,
+      373
+    ],
+    "in": [
+      4,
+      40
+    ],
+    "safety-net": [
+      5
+    ],
+    "settings": [
+      6
+    ],
+    "often": [
+      7
+    ],
+    "rely": [
+      8
+    ],
+    "on": [
+      9,
+      333
+    ],
+    "lengthy": [
+      10
+    ],
+    "and": [
+      11,
+      35,
+      77,
+      80,
+      117,
+      135,
+      144,
+      183,
+      193,
+      289,
+      350,
+      381,
+      402
+    ],
+    "inconsistently": [
+      12
+    ],
+    "maintained": [
+      13
+    ],
+    "community": [
+      14,
+      38,
+      74,
+      286
+    ],
+    "health": [
+      15,
+      26,
+      64,
+      227,
+      239,
+      287,
+      338,
+      372
+    ],
+    "resource": [
+      16,
+      49,
+      75,
+      356
+    ],
+    "lists": [
+      17
+    ],
+    "when": [
+      18
+    ],
+    "connecting": [
+      19
+    ],
+    "patients": [
+      20,
+      87,
+      284,
+      299
+    ],
+    "with": [
+      21,
+      86,
+      181,
+      298
+    ],
+    "services.": [
+      22
+    ],
+    "Bridgedd": [
+      23,
+      134,
+      273
+    ],
+    "is": [
+      24,
+      390
+    ],
+    "a": [
+      25,
+      41,
+      94,
+      131,
+      153,
+      352
+    ],
+    "staff-facing": [
+      28
+    ],
+    "web": [
+      29
+    ],
+    "application": [
+      30
+    ],
+    "designed": [
+      31
+    ],
+    "to": [
+      32,
+      58,
+      72,
+      83,
+      140,
+      173,
+      177,
+      261,
+      282,
+      294,
+      392
+    ],
+    "generate": [
+      33
+    ],
+    "geographically": [
+      34
+    ],
+    "categorically": [
+      36
+    ],
+    "filtered": [
+      37
+    ],
+    "resources": [
+      39,
+      346
+    ],
+    "unique": [
+      42
+    ],
+    "format": [
+      43
+    ],
+    "that": [
+      44,
+      272,
+      315
+    ],
+    "makes": [
+      45
+    ],
+    "information": [
+      46
+    ],
+    "about": [
+      47,
+      133
+    ],
+    "each": [
+      48,
+      348
+    ],
+    "more": [
+      50,
+      345
+    ],
+    "accessible.": [
+      51
+    ],
+    "Objective:": [
+      52
+    ],
+    "This": [
+      53
+    ],
+    "formative": [
+      54,
+      97,
+      363
+    ],
+    "pilot": [
+      55,
+      98,
+      364
+    ],
+    "study": [
+      56,
+      365
+    ],
+    "aimed": [
+      57
+    ],
+    "characterize": [
+      59
+    ],
+    "the": [
+      60,
+      100,
+      138,
+      142,
+      179,
+      221,
+      248,
+      251,
+      256,
+      277,
+      296,
+      306,
+      311,
+      327
+    ],
+    "perceptions": [
+      61,
+      377
+    ],
+    "of": [
+      62,
+      99,
+      168,
+      310,
+      378
+    ],
+    "behavioral": [
+      63,
+      226,
+      337,
+      371
+    ],
+    "toward": [
+      66
+    ],
+    "Bridgedd's": [
+      67,
+      379
+    ],
+    "usability,": [
+      68
+    ],
+    "comparative": [
+      69,
+      170
+    ],
+    "value": [
+      70,
+      171
+    ],
+    "relative": [
+      71,
+      172
+    ],
+    "existing": [
+      73,
+      174
+    ],
+    "filtering": [
+      76
+    ],
+    "communication": [
+      78
+    ],
+    "tools,": [
+      79,
+      175
+    ],
+    "their": [
+      81
+    ],
+    "intent": [
+      82,
+      176,
+      293
+    ],
+    "use": [
+      84,
+      178,
+      281,
+      295
+    ],
+    "it": [
+      85,
+      151,
+      301
+    ],
+    "if": [
+      88,
+      300
+    ],
+    "made": [
+      89,
+      303
+    ],
+    "available.": [
+      90,
+      304
+    ],
+    "Methods:": [
+      91
+    ],
+    "We": [
+      92
+    ],
+    "conducted": [
+      93
+    ],
+    "single-site,": [
+      95
+    ],
+    "cross-sectional": [
+      96
+    ],
+    "web-based": [
+      101
+    ],
+    "tool": [
+      102,
+      143,
+      180,
+      257,
+      297
+    ],
+    "we": [
+      103
+    ],
+    "developed,": [
+      104
+    ],
+    "Bridgedd,": [
+      105
+    ],
+    "within": [
+      106,
+      347
+    ],
+    "Grady": [
+      107
+    ],
+    "System's": [
+      109
+    ],
+    "Integrated": [
+      110
+    ],
+    "Behavioral": [
+      111
+    ],
+    "Program": [
+      113
+    ],
+    "between": [
+      114
+    ],
+    "April": [
+      115
+    ],
+    "23": [
+      116
+    ],
+    "May": [
+      118
+    ],
+    "14,": [
+      119
+    ],
+    "2026.": [
+      120
+    ],
+    "All": [
+      121
+    ],
+    "21": [
+      122
+    ],
+    "program": [
+      123
+    ],
+    "team": [
+      124
+    ],
+    "members": [
+      125
+    ],
+    "attending": [
+      126
+    ],
+    "an": [
+      127,
+      160,
+      292
+    ],
+    "all-staff": [
+      128
+    ],
+    "meeting": [
+      129
+    ],
+    "received": [
+      130
+    ],
+    "presentation": [
+      132
+    ],
+    "were": [
+      136,
+      188,
+      196,
+      302
+    ],
+    "given": [
+      137
+    ],
+    "opportunity": [
+      139
+    ],
+    "try": [
+      141
+    ],
+    "ask": [
+      145
+    ],
+    "questions.": [
+      146
+    ],
+    "Then,": [
+      147
+    ],
+    "they": [
+      148,
+      279
+    ],
+    "independently": [
+      149
+    ],
+    "evaluated": [
+      150
+    ],
+    "using": [
+      152,
+      190,
+      366
+    ],
+    "self-generated": [
+      154
+    ],
+    "hypothetical": [
+      155,
+      367
+    ],
+    "patient": [
+      156,
+      368,
+      398
+    ],
+    "scenario.": [
+      157
+    ],
+    "Eleven": [
+      158,
+      225
+    ],
+    "completed": [
+      159,
+      247
+    ],
+    "investigator-developed": [
+      161
+    ],
+    "anonymous": [
+      162
+    ],
+    "feedback": [
+      163
+    ],
+    "survey": [
+      164
+    ],
+    "assessing": [
+      165
+    ],
+    "perceived": [
+      166
+    ],
+    "ease": [
+      167
+    ],
+    "use,": [
+      169,
+      262,
+      395
+    ],
+    "patients,": [
+      182
+    ],
+    "open-ended": [
+      184,
+      194,
+      307,
+      330
+    ],
+    "feedback.": [
+      185
+    ],
+    "Quantitative": [
+      186
+    ],
+    "responses": [
+      187,
+      195,
+      331
+    ],
+    "summarized": [
+      189,
+      197
+    ],
+    "raw": [
+      191
+    ],
+    "counts,": [
+      192
+    ],
+    "as": [
+      198,
+      258
+    ],
+    "descriptive": [
+      199,
+      204,
+      215
+    ],
+    "observations.": [
+      200
+    ],
+    "A": [
+      201
+    ],
+    "post": [
+      202,
+      213
+    ],
+    "hoc": [
+      203,
+      214
+    ],
+    "analysis": [
+      205,
+      216
+    ],
+    "excluded": [
+      206
+    ],
+    "2": [
+      207
+    ],
+    "potentially": [
+      208
+    ],
+    "direction-confused": [
+      209
+    ],
+    "response": [
+      210
+    ],
+    "patterns.": [
+      211
+    ],
+    "The": [
+      212
+    ],
+    "did": [
+      217
+    ],
+    "not": [
+      218
+    ],
+    "materially": [
+      219
+    ],
+    "change": [
+      220
+    ],
+    "overall": [
+      222
+    ],
+    "interpretation.": [
+      223
+    ],
+    "Results:": [
+      224
+    ],
+    "(therapists,": [
+      229
+    ],
+    "n=4;": [
+      230
+    ],
+    "licensed": [
+      231
+    ],
+    "professional": [
+      232
+    ],
+    "counselors,": [
+      233
+    ],
+    "n=3;": [
+      234
+    ],
+    "social": [
+      235
+    ],
+    "workers,": [
+      236
+    ],
+    "n=2;": [
+      237
+    ],
+    "mental": [
+      238,
+      335
+    ],
+    "counselor,": [
+      240
+    ],
+    "n=1;": [
+      241
+    ],
+    "certified": [
+      242
+    ],
+    "peer": [
+      243
+    ],
+    "specialist-mental": [
+      244
+    ],
+    "health,": [
+      245
+    ],
+    "n=1)": [
+      246
+    ],
+    "survey.": [
+      249
+    ],
+    "Of": [
+      250
+    ],
+    "11": [
+      252,
+      312
+    ],
+    "respondents,": [
+      253
+    ],
+    "9": [
+      254
+    ],
+    "rated": [
+      255
+    ],
+    "very": [
+      259
+    ],
+    "easy": [
+      260
+    ],
+    "none": [
+      263
+    ],
+    "reported": [
+      264,
+      291,
+      375
+    ],
+    "technical": [
+      265
+    ],
+    "problems,": [
+      266
+    ],
+    "8": [
+      267,
+      290
+    ],
+    "agreed": [
+      268,
+      271
+    ],
+    "or": [
+      269,
+      319,
+      336
+    ],
+    "strongly": [
+      270
+    ],
+    "was": [
+      274,
+      317
+    ],
+    "better": [
+      275
+    ],
+    "than": [
+      276
+    ],
+    "tools": [
+      278
+    ],
+    "currently": [
+      280
+    ],
+    "help": [
+      283
+    ],
+    "navigate": [
+      285
+    ],
+    "resources,": [
+      288,
+      339
+    ],
+    "In": [
+      305,
+      359
+    ],
+    "responses,": [
+      308
+    ],
+    "7": [
+      309
+    ],
+    "respondents": [
+      313
+    ],
+    "suggested": [
+      314
+    ],
+    "nothing": [
+      316
+    ],
+    "missing": [
+      318
+    ],
+    "offered": [
+      320
+    ],
+    "no": [
+      321
+    ],
+    "additional": [
+      322,
+      341
+    ],
+    "suggestions": [
+      323
+    ],
+    "for": [
+      324,
+      354
+    ],
+    "improvement,": [
+      325
+    ],
+    "while": [
+      326
+    ],
+    "remaining": [
+      328
+    ],
+    "4": [
+      329
+    ],
+    "centered": [
+      332
+    ],
+    "expanding": [
+      334
+    ],
+    "providing": [
+      340
+    ],
+    "county": [
+      342
+    ],
+    "coverage,": [
+      343
+    ],
+    "including": [
+      344
+    ],
+    "category,": [
+      349
+    ],
+    "building": [
+      351
+    ],
+    "mechanism": [
+      353
+    ],
+    "updating": [
+      355
+    ],
+    "information.": [
+      357
+    ],
+    "Conclusions:": [
+      358
+    ],
+    "this": [
+      360
+    ],
+    "small,": [
+      361
+    ],
+    "single-setting": [
+      362
+    ],
+    "scenarios,": [
+      369
+    ],
+    "participating": [
+      370
+    ],
+    "generally": [
+      374
+    ],
+    "favorable": [
+      376
+    ],
+    "usability": [
+      380
+    ],
+    "potential": [
+      382
+    ],
+    "utility.": [
+      383
+    ],
+    "Further": [
+      384
+    ],
+    "evaluation": [
+      385
+    ],
+    "during": [
+      386
+    ],
+    "routine": [
+      387
+    ],
+    "clinical": [
+      388
+    ],
+    "needed": [
+      391
+    ],
+    "assess": [
+      393
+    ],
+    "actual": [
+      394
+    ],
+    "workflow": [
+      396
+    ],
+    "effects,": [
+      397
+    ],
+    "experience,": [
+      399
+    ],
+    "referral": [
+      400
+    ],
+    "completion,": [
+      401
+    ],
+    "patient-level": [
+      403
+    ],
+    "outcomes.": [
+      404
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-12T1446Z",
+    "discovered_on": "2026-12-12",
+    "source": "openalex",
+    "facet": "F3",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22techno-unreliability%22+OR+%22techno-complexity%22+OR+%22technology+hassles%22+OR+%22technical+difficulties%22+OR+%22technical+problems%22+OR+%22system+usability%22+OR+%22enterprise+software%22+OR+%22IT+support%22+OR+%22technische+St%C3%B6rungen%22+OR+%22IT-Support%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-10-17%2Cto_publication_date%3A2026-12-12%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "unclear",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "met"
+    },
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Consider inclusion",
+    "reason": "The study tests a web tool that helps behavioral health staff at one safety-net hospital find community resources for patients. Eleven staff members gave feedback on its ease of use, whether it beats their current tools, and whether they would use it. This fits the usability facet (F3) and the usage-related impact (Nutzung), and the tool is the cause under study, so the digital lever criterion is met. The work_context criterion that screening left unclear stays open. The respondents are employees, but the study is a developer's pilot of a patient-referral tool, not an examination of how digital work affects staff. It also covers clinical health care staff, not clearly the white-collar or knowledge-work population the scope requires, and it measures no psychological effect. A reviewer should decide whether this edge population and the product-evaluation framing are acceptable."
+  },
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

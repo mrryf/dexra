@@ -1,0 +1,810 @@
+{
+  "id": "C-W7223946586",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7223946586",
+  "title": "Does the Rise of Artificial Intelligence Widen Economic Inequality?",
+  "authors": [
+    "Arasmita Mondal"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-10-27",
+  "type": "preprint",
+  "language": "en",
+  "doi": "10.5281/zenodo.23692964",
+  "url": "https://doi.org/10.5281/zenodo.23692964",
+  "found_on": "Zenodo (CERN European Organization for Nuclear Research)",
+  "abstract_inverted_index": {
+    "The": [
+      0,
+      68,
+      208
+    ],
+    "rapid": [
+      1
+    ],
+    "spread": [
+      2
+    ],
+    "of": [
+      3,
+      27,
+      77,
+      105,
+      132,
+      193,
+      217,
+      295
+    ],
+    "advanced": [
+      4
+    ],
+    "AI,": [
+      5
+    ],
+    "especially": [
+      6
+    ],
+    "large": [
+      7
+    ],
+    "language": [
+      8
+    ],
+    "models,": [
+      9
+    ],
+    "has": [
+      10
+    ],
+    "renewed": [
+      11
+    ],
+    "the": [
+      12,
+      24,
+      74,
+      80,
+      96,
+      142,
+      160,
+      165,
+      196,
+      218,
+      221,
+      236,
+      244,
+      266,
+      270,
+      292
+    ],
+    "debate": [
+      13
+    ],
+    "over": [
+      14
+    ],
+    "who": [
+      15
+    ],
+    "benefits": [
+      16
+    ],
+    "from": [
+      17,
+      43,
+      164
+    ],
+    "technological": [
+      18,
+      312
+    ],
+    "change.": [
+      19
+    ],
+    "This": [
+      20
+    ],
+    "paper": [
+      21
+    ],
+    "examines": [
+      22
+    ],
+    "whether": [
+      23
+    ],
+    "current": [
+      25
+    ],
+    "wave": [
+      26
+    ],
+    "AI": [
+      28,
+      56,
+      90,
+      98,
+      146,
+      255,
+      296
+    ],
+    "adoption": [
+      29
+    ],
+    "is": [
+      30,
+      201,
+      210,
+      272
+    ],
+    "widening": [
+      31
+    ],
+    "economic": [
+      32
+    ],
+    "inequality.": [
+      33
+    ],
+    "To": [
+      34
+    ],
+    "answer": [
+      35
+    ],
+    "it,": [
+      36
+    ],
+    "I": [
+      37,
+      118,
+      153
+    ],
+    "pull": [
+      38
+    ],
+    "together": [
+      39
+    ],
+    "recent": [
+      40,
+      162
+    ],
+    "empirical": [
+      41
+    ],
+    "work": [
+      42
+    ],
+    "labour": [
+      44,
+      60
+    ],
+    "economics,": [
+      45,
+      51
+    ],
+    "macroeconomics,": [
+      46
+    ],
+    "industrial": [
+      47
+    ],
+    "organization,": [
+      48
+    ],
+    "and": [
+      49,
+      65,
+      102,
+      108,
+      141,
+      150,
+      183,
+      189,
+      195,
+      241,
+      250,
+      263,
+      283,
+      310
+    ],
+    "development": [
+      50,
+      190
+    ],
+    "focusing": [
+      52
+    ],
+    "specifically": [
+      53
+    ],
+    "on": [
+      54,
+      73,
+      302,
+      306
+    ],
+    "frontier": [
+      55
+    ],
+    "systems": [
+      57
+    ],
+    "used": [
+      58
+    ],
+    "across": [
+      59
+    ],
+    "markets,": [
+      61,
+      64
+    ],
+    "firms,": [
+      62
+    ],
+    "financial": [
+      63
+    ],
+    "national": [
+      66,
+      133,
+      311
+    ],
+    "economies.": [
+      67
+    ],
+    "evidence": [
+      69,
+      209,
+      271
+    ],
+    "base": [
+      70
+    ],
+    "here": [
+      71
+    ],
+    "draws": [
+      72
+    ],
+    "National": [
+      75
+    ],
+    "Bureau": [
+      76
+    ],
+    "Economic": [
+      78
+    ],
+    "Research,": [
+      79
+    ],
+    "IMF,": [
+      81
+    ],
+    "Stanford's": [
+      82
+    ],
+    "Digital": [
+      83
+    ],
+    "Economy": [
+      84
+    ],
+    "Lab,": [
+      85
+    ],
+    "MIT": [
+      86
+    ],
+    "Sloan,": [
+      87
+    ],
+    "PwC's": [
+      88
+    ],
+    "Global": [
+      89
+    ],
+    "Jobs": [
+      91
+    ],
+    "Barometer,": [
+      92
+    ],
+    "UNCTAD,": [
+      93
+    ],
+    "Oxfam": [
+      94
+    ],
+    "International,": [
+      95
+    ],
+    "International": [
+      97
+    ],
+    "Safety": [
+      99
+    ],
+    "Report": [
+      100
+    ],
+    "2026,": [
+      101
+    ],
+    "a": [
+      103,
+      156,
+      202,
+      211
+    ],
+    "handful": [
+      104
+    ],
+    "other": [
+      106
+    ],
+    "academic": [
+      107
+    ],
+    "policy": [
+      109
+    ],
+    "sources.": [
+      110
+    ],
+    "Rather": [
+      111
+    ],
+    "than": [
+      112
+    ],
+    "treating": [
+      113
+    ],
+    "\"inequality\"": [
+      114
+    ],
+    "as": [
+      115
+    ],
+    "single": [
+      116
+    ],
+    "number,": [
+      117
+    ],
+    "break": [
+      119
+    ],
+    "it": [
+      120
+    ],
+    "down": [
+      121
+    ],
+    "into": [
+      122
+    ],
+    "several": [
+      123
+    ],
+    "moving": [
+      124
+    ],
+    "parts:": [
+      125
+    ],
+    "wage": [
+      126
+    ],
+    "polarization,": [
+      127
+    ],
+    "income": [
+      128
+    ],
+    "inequality,": [
+      129
+    ],
+    "labour's": [
+      130
+    ],
+    "share": [
+      131
+    ],
+    "income,": [
+      134
+    ],
+    "capital": [
+      135
+    ],
+    "accumulation,": [
+      136
+    ],
+    "market": [
+      137
+    ],
+    "concentration,": [
+      138,
+      140
+    ],
+    "wealth": [
+      139
+    ],
+    "growing": [
+      143,
+      286
+    ],
+    "gap": [
+      144,
+      238
+    ],
+    "in": [
+      145,
+      232,
+      259
+    ],
+    "capability": [
+      147
+    ],
+    "between": [
+      148,
+      239
+    ],
+    "rich": [
+      149
+    ],
+    "poor": [
+      151
+    ],
+    "countries.": [
+      152
+    ],
+    "also": [
+      154,
+      305
+    ],
+    "conducted": [
+      155
+    ],
+    "cross-country": [
+      157
+    ],
+    "study": [
+      158
+    ],
+    "using": [
+      159
+    ],
+    "most": [
+      161
+    ],
+    "data": [
+      163,
+      176
+    ],
+    "World": [
+      166,
+      168
+    ],
+    "Bank": [
+      167
+    ],
+    "Development": [
+      169
+    ],
+    "Indicators": [
+      170
+    ],
+    "for": [
+      171,
+      174,
+      179,
+      280,
+      288
+    ],
+    "131": [
+      172
+    ],
+    "countries": [
+      173
+    ],
+    "which": [
+      175
+    ],
+    "were": [
+      177
+    ],
+    "available": [
+      178
+    ],
+    "both": [
+      180
+    ],
+    "indicators": [
+      181
+    ],
+    "(aggregates": [
+      182
+    ],
+    "regional": [
+      184
+    ],
+    "groupings": [
+      185
+    ],
+    "excluded),": [
+      186
+    ],
+    "covering": [
+      187
+    ],
+    "research": [
+      188
+    ],
+    "expenditure": [
+      191
+    ],
+    "(percent": [
+      192
+    ],
+    "GDP)": [
+      194
+    ],
+    "Gini": [
+      197
+    ],
+    "index.": [
+      198
+    ],
+    "What": [
+      199
+    ],
+    "emerges": [
+      200
+    ],
+    "mixed": [
+      203,
+      212,
+      273
+    ],
+    "but": [
+      204,
+      304
+    ],
+    "fairly": [
+      205
+    ],
+    "consistent": [
+      206
+    ],
+    "picture.": [
+      207
+    ],
+    "bag": [
+      213
+    ],
+    "at": [
+      214
+    ],
+    "different": [
+      215
+    ],
+    "levels": [
+      216
+    ],
+    "economy.": [
+      219
+    ],
+    "At": [
+      220,
+      243,
+      265
+    ],
+    "firm": [
+      222
+    ],
+    "level,": [
+      223,
+      268
+    ],
+    "generative": [
+      224
+    ],
+    "artificial": [
+      225
+    ],
+    "intelligence": [
+      226
+    ],
+    "can": [
+      227
+    ],
+    "increase": [
+      228
+    ],
+    "worker": [
+      229,
+      267
+    ],
+    "productivity": [
+      230,
+      278
+    ],
+    "and,": [
+      231
+    ],
+    "some": [
+      233,
+      275
+    ],
+    "settings,": [
+      234
+    ],
+    "narrow": [
+      235
+    ],
+    "performance": [
+      237
+    ],
+    "novices": [
+      240
+    ],
+    "experts.": [
+      242
+    ],
+    "same": [
+      245
+    ],
+    "time,": [
+      246
+    ],
+    "skills,": [
+      247
+    ],
+    "capital,": [
+      248
+    ],
+    "profits": [
+      249
+    ],
+    "computing": [
+      251
+    ],
+    "capacity": [
+      252
+    ],
+    "related": [
+      253
+    ],
+    "to": [
+      254,
+      298
+    ],
+    "are": [
+      256
+    ],
+    "becoming": [
+      257
+    ],
+    "concentrated": [
+      258
+    ],
+    "certain": [
+      260
+    ],
+    "workers,": [
+      261
+    ],
+    "firms": [
+      262
+    ],
+    "nations.": [
+      264
+    ],
+    "however,": [
+      269
+    ],
+    "with": [
+      274
+    ],
+    "studies": [
+      276
+    ],
+    "finding": [
+      277,
+      285
+    ],
+    "gains": [
+      279
+    ],
+    "less-experienced": [
+      281
+    ],
+    "workers": [
+      282
+    ],
+    "others": [
+      284
+    ],
+    "demand": [
+      287
+    ],
+    "AI-related": [
+      289
+    ],
+    "skills.": [
+      290
+    ],
+    "Overall,": [
+      291
+    ],
+    "distributional": [
+      293
+    ],
+    "implications": [
+      294
+    ],
+    "seem": [
+      297
+    ],
+    "depend": [
+      299
+    ],
+    "not": [
+      300
+    ],
+    "only": [
+      301
+    ],
+    "adoption,": [
+      303
+    ],
+    "access,": [
+      307
+    ],
+    "ownership,": [
+      308
+    ],
+    "skills": [
+      309
+    ],
+    "capacity.": [
+      313
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-12T1446Z",
+    "discovered_on": "2026-12-12",
+    "source": "openalex",
+    "facet": "F3",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22techno-unreliability%22+OR+%22techno-complexity%22+OR+%22technology+hassles%22+OR+%22technical+difficulties%22+OR+%22technical+problems%22+OR+%22system+usability%22+OR+%22enterprise+software%22+OR+%22IT+support%22+OR+%22technische+St%C3%B6rungen%22+OR+%22IT-Support%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-10-17%2Cto_publication_date%3A2026-12-12%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "unclear",
+      "facet": "met",
+      "impact": "unclear",
+      "digital_lever": "unclear"
+    },
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Recommend rejection",
+    "reason": "The paper synthesises economics literature and adds a cross-country comparison of R&D spending and Gini index. It asks whether AI adoption widens economic inequality, looking at wages, income and wealth concentration, labour's share of income, market concentration and differences between countries. It does not study employees in their work: the unit of analysis is the economy, firms and nations, not the digital work environment. Screening left work_context, impact and digital_lever as unclear. On a closer reading, none of the three is met. The worker-productivity findings are only a side point inside a distributional argument. The psychological, performance or usage effects on employees that the scope requires are not examined, and the cause under study (ownership, capital, national capacity) is not a digitally shapeable feature of work."
+  },
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

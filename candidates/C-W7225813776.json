@@ -1,0 +1,430 @@
+{
+  "id": "C-W7225813776",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7225813776",
+  "title": "The AI Metacognitive Calibration Paradox: An Inverted-U Relationship Between User Self-Monitoring and Human–AI Collaborative Performance",
+  "authors": [
+    "Phan Khanh Duy",
+    "Bao Quoc Truong-Dinh"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-11-11",
+  "type": "article",
+  "language": "en",
+  "doi": "10.1080/10447318.2026.2757497",
+  "url": "https://doi.org/10.1080/10447318.2026.2757497",
+  "found_on": "International Journal of Human-Computer Interaction",
+  "abstract_inverted_index": {
+    "A": [
+      0
+    ],
+    "persistent": [
+      1
+    ],
+    "puzzle": [
+      2
+    ],
+    "in": [
+      3,
+      16
+    ],
+    "human-computer": [
+      4
+    ],
+    "interaction": [
+      5
+    ],
+    "(HCI)": [
+      6
+    ],
+    "is": [
+      7,
+      138
+    ],
+    "that": [
+      8
+    ],
+    "AI": [
+      9,
+      22,
+      37,
+      108,
+      124,
+      143
+    ],
+    "training": [
+      10,
+      137
+    ],
+    "often": [
+      11
+    ],
+    "fails": [
+      12
+    ],
+    "to": [
+      13
+    ],
+    "improve": [
+      14
+    ],
+    "performance": [
+      15,
+      96,
+      99,
+      116
+    ],
+    "AI-assisted": [
+      17
+    ],
+    "tasks.": [
+      18
+    ],
+    "This": [
+      19
+    ],
+    "study": [
+      20
+    ],
+    "introduces": [
+      21
+    ],
+    "Metacognitive": [
+      23
+    ],
+    "Calibration": [
+      24
+    ],
+    "(AIMC),": [
+      25
+    ],
+    "capturing": [
+      26
+    ],
+    "users’": [
+      27
+    ],
+    "self-reported": [
+      28
+    ],
+    "monitoring": [
+      29
+    ],
+    "and": [
+      30,
+      58,
+      77,
+      93,
+      107,
+      141
+    ],
+    "adaptive": [
+      31
+    ],
+    "regulation": [
+      32
+    ],
+    "of": [
+      33,
+      53,
+      114
+    ],
+    "cognitive": [
+      34
+    ],
+    "engagement": [
+      35
+    ],
+    "with": [
+      36,
+      45,
+      87,
+      98,
+      119,
+      127
+    ],
+    "systems.": [
+      38
+    ],
+    "Using": [
+      39
+    ],
+    "a": [
+      40,
+      51,
+      84
+    ],
+    "sequential": [
+      41
+    ],
+    "mixed-methods": [
+      42
+    ],
+    "design": [
+      43,
+      145
+    ],
+    "(interviews": [
+      44
+    ],
+    "24": [
+      46
+    ],
+    "knowledge": [
+      47
+    ],
+    "workers": [
+      48
+    ],
+    "followed": [
+      49
+    ],
+    "by": [
+      50
+    ],
+    "survey": [
+      52
+    ],
+    "289": [
+      54
+    ],
+    "professionals),": [
+      55
+    ],
+    "we": [
+      56
+    ],
+    "develop": [
+      57
+    ],
+    "validate": [
+      59
+    ],
+    "the": [
+      60,
+      112,
+      115,
+      135
+    ],
+    "AIMC": [
+      61,
+      92,
+      103,
+      121,
+      129
+    ],
+    "scale.": [
+      62
+    ],
+    "Confirmatory": [
+      63
+    ],
+    "factor": [
+      64
+    ],
+    "analysis": [
+      65
+    ],
+    "confirmed": [
+      66
+    ],
+    "three": [
+      67
+    ],
+    "first-order": [
+      68
+    ],
+    "reflective": [
+      69
+    ],
+    "dimensions:": [
+      70
+    ],
+    "Monitoring": [
+      71
+    ],
+    "Awareness": [
+      72
+    ],
+    "(MA),": [
+      73
+    ],
+    "Critical": [
+      74
+    ],
+    "Evaluation": [
+      75
+    ],
+    "(CE),": [
+      76
+    ],
+    "Adaptive": [
+      78
+    ],
+    "Regulation": [
+      79
+    ],
+    "(AR).": [
+      80
+    ],
+    "Polynomial": [
+      81
+    ],
+    "regression": [
+      82
+    ],
+    "revealed": [
+      83
+    ],
+    "pattern": [
+      85
+    ],
+    "consistent": [
+      86
+    ],
+    "an": [
+      88
+    ],
+    "inverted-U": [
+      89
+    ],
+    "association": [
+      90
+    ],
+    "between": [
+      91
+    ],
+    "human–AI": [
+      94
+    ],
+    "collaborative": [
+      95
+    ],
+    "(HAICP),": [
+      97
+    ],
+    "peaking": [
+      100
+    ],
+    "at": [
+      101
+    ],
+    "moderate": [
+      102
+    ],
+    "levels.": [
+      104
+    ],
+    "Task": [
+      105
+    ],
+    "complexity": [
+      106
+    ],
+    "system": [
+      109
+    ],
+    "transparency": [
+      110
+    ],
+    "moderated": [
+      111
+    ],
+    "location": [
+      113
+    ],
+    "peak.": [
+      117
+    ],
+    "Users": [
+      118
+    ],
+    "insufficient": [
+      120
+    ],
+    "over-rely": [
+      122
+    ],
+    "on": [
+      123
+    ],
+    "output;": [
+      125
+    ],
+    "users": [
+      126
+    ],
+    "excessive": [
+      128
+    ],
+    "incur": [
+      130
+    ],
+    "metacognitive": [
+      131
+    ],
+    "overload.": [
+      132
+    ],
+    "Findings": [
+      133
+    ],
+    "challenge": [
+      134
+    ],
+    "“more": [
+      136
+    ],
+    "better”": [
+      139
+    ],
+    "assumption": [
+      140
+    ],
+    "reframe": [
+      142
+    ],
+    "interface": [
+      144
+    ],
+    "toward": [
+      146
+    ],
+    "calibration": [
+      147
+    ],
+    "support.": [
+      148
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-12T1446Z",
+    "discovered_on": "2026-12-12",
+    "source": "openalex",
+    "facet": "F3",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22techno-unreliability%22+OR+%22techno-complexity%22+OR+%22technology+hassles%22+OR+%22technical+difficulties%22+OR+%22technical+problems%22+OR+%22system+usability%22+OR+%22enterprise+software%22+OR+%22IT+support%22+OR+%22technische+St%C3%B6rungen%22+OR+%22IT-Support%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-10-17%2Cto_publication_date%3A2026-12-12%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "met",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "unclear"
+    },
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Consider inclusion",
+    "reason": "The study develops a scale for how well knowledge workers monitor and regulate their own engagement with AI tools. It tests how that calibration relates to human-AI collaborative performance, using interviews with 24 knowledge workers and a survey of 289 professionals. The work context, the facet (AI in knowledge work, F2) and the performance impact are met. The digital-lever criterion stays open, because the studied cause is an individual user's metacognitive skill, which is close to the individual-coping exclusion. Against that, AI system transparency is a moderator and the authors draw conclusions for interface design toward calibration support, so a reviewer should decide whether the cause is shapeable by digital means. The abstract does not mention psychological strain, but a performance effect is enough for the impact criterion. The search matched this paper on facet F3, but its content fits F2 better."
+  },
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

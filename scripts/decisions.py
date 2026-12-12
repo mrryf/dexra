@@ -64,8 +64,13 @@ def checklist(root: Path, run_id: str) -> str:
         recommendation = record["recommendation"] or {}
         title = one_line(record["title"]).replace("[", "\\[").replace("]", "\\]")
         year = f" ({record['publication_year']})" if record["publication_year"] else ""
+        # The facets the study is about, and the facet of the search that found it.
+        content = ", ".join(record["screening"].get("facets") or [])
+        search = f"search {record['discovery']['facet']}"
+        facets = f"{content} ({search})" if content else search
         rows.append(f"- [ ] {record['id']} · **{recommendation.get('value', 'No recommendation')}** · "
-                    f"[{title}](<{record['url']}>){year}<br>{one_line(recommendation.get('reason', ''))}")
+                    f"[{title}](<{record['url']}>){year} · {facets}"
+                    f"<br>{one_line(recommendation.get('reason', ''))}")
     if not rows:
         return "\n".join(lines + ["No candidate of this run passed screening. There is nothing to decide.", END])
     lines += [

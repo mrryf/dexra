@@ -62,6 +62,11 @@
             "digital_lever": {"enum": ["met", "not_met", "unclear"]}
           }
         },
+        "facets": {
+          "description": "The facets the study is about, as the screening sees them. Absent in records screened before the field existed. The facet of the search that found the hit is discovery.facet.",
+          "type": "array",
+          "items": {"enum": ["F1", "F2", "F3", "F4", "F5"]}
+        },
         "exclusion_signals": {
           "type": "array",
           "items": {"enum": ["wrong_population", "digital_as_treatment", "private_life", "physical_effects"]}

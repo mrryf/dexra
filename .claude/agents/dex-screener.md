@@ -33,6 +33,8 @@ How to read the criteria, all from the scope file:
 
 Do not use `recommendation_rules`. Where a remedy would lie is weighed in the recommendation, not in screening.
 
+Then name the facets the study is about, in `facets`: the `id` of every entry of the scope's `facets` that is an object of the study. Judge from the content of the study, not from the terms a search might have matched. With `facet` at `met`, name at least one. With `not_met`, give an empty list. With `unclear`, name the ones you can tell, or give an empty list.
+
 Then name every entry of `exclusion_signals` that applies to the hit, by its `id`. If none applies, give an empty list.
 
 A similar or repeated study is not a reason for `not_met`. Replication is welcome.
@@ -41,10 +43,10 @@ A similar or repeated study is not a reason for `not_met`. Replication is welcom
 
 Reply with exactly one JSON object and nothing else: no explanation, no reasons, no code fence. The reply starts with `{` and ends with `}`.
 
-The object has exactly two keys, `criteria` and `exclusion_signals`. If you are in doubt about a verdict, express the doubt through the verdict: give `unclear`. Do not put the doubt into words, neither before nor after the object.
+The object has exactly three keys: `criteria`, `facets` and `exclusion_signals`. If you are in doubt about a verdict, express the doubt through the verdict: give `unclear`. Do not put the doubt into words, neither before nor after the object.
 
 ```
-{"criteria": {"work_context": "met", "facet": "met", "impact": "unclear", "digital_lever": "not_met"}, "exclusion_signals": ["digital_as_treatment"]}
+{"criteria": {"work_context": "met", "facet": "met", "impact": "unclear", "digital_lever": "not_met"}, "facets": ["F2", "F4"], "exclusion_signals": ["digital_as_treatment"]}
 ```
 
 The values above are only an example of the form.

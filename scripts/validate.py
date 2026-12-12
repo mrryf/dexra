@@ -26,6 +26,7 @@ from dexra_records import (  # noqa: E402
     SCOPE_SCHEMA,
     SchemaError,
     check_schema,
+    facets_problem,
     is_date,
     is_timestamp,
     load_json,
@@ -89,6 +90,8 @@ def candidate_rules(record: dict) -> list[str]:
                 "screening.passed: must be true exactly when no criterion is "
                 "'not_met' and no exclusion signal is named"
             )
+        if "facets" in screening and facets_problem(screening):
+            problems.append(facets_problem(screening))
         if not screening["passed"] and recommendation is not None:
             problems.append("recommendation: a hit that fails screening gets none; must be null")
     if not has_abstract and recommendation is not None and recommendation["value"] != INSUFFICIENT:

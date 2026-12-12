@@ -200,6 +200,17 @@ def work_key(title, authors) -> str | None:
     return " ".join(title_words) + " | " + " ".join(name_parts)
 
 
+def facets_problem(screening: dict) -> str | None:
+    """The content facets of a screening result must fit its verdict on the facet criterion."""
+    facets = screening.get("facets")
+    verdict = (screening.get("criteria") or {}).get("facet")
+    if verdict == "met" and not facets:
+        return "screening.facets: the facet criterion is 'met', so at least one facet must be named"
+    if verdict == "not_met" and facets:
+        return "screening.facets: the facet criterion is 'not_met', so no facet can be named"
+    return None
+
+
 def rebuild_abstract(inverted_index) -> str:
     """Rebuild the abstract text from the word index.
 

@@ -22,8 +22,9 @@ class Checklist(RepoCase):
     def setUp(self):
         super().setUp()
         self.write("candidates", self.candidate())
-        self.write("candidates", self.candidate(
-            id="C-W200", openalex_id="W200", doi="10.1234/example.200", title="A [second]\nstudy"))
+        second = self.candidate(id="C-W200", openalex_id="W200", doi="10.1234/example.200", title="A [second]\nstudy")
+        second["screening"]["facets"] = ["F2", "F4"]
+        self.write("candidates", second)
         failed = self.candidate(id="C-W300", openalex_id="W300", doi="10.1234/example.300", recommendation=None)
         failed["screening"]["passed"] = False
         self.write("candidates", failed)
@@ -50,9 +51,10 @@ class Checklist(RepoCase):
     def test_checklist_lists_the_candidates_that_passed_screening(self):
         text = quiet(decisions.main, ["checklist", "--run-id", RUN, "--root", str(self.root)])[1]
         self.assertIn("- [ ] C-W100 · **Consider inclusion** · [Information overload in hybrid meetings]"
-                      "(<https://doi.org/10.1234/example.100>) (2026)<br>Three criteria are met; the lever is unclear.",
+                      "(<https://doi.org/10.1234/example.100>) (2026) · search F4<br>Three criteria are met; the lever is unclear.",
                       text)
         self.assertIn("- [ ] C-W200 · **Consider inclusion** · [A \\[second\\] study](", text)
+        self.assertIn("(2026) · F2, F4 (search F4)<br>", text)  # the facets the study is about, then the search facet
         self.assertNotIn("C-W300", text)
         self.assertEqual(text.count("- [ ] Review complete"), 1)
 

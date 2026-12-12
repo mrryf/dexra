@@ -415,9 +415,9 @@
     "reason": "This book chapter looks at how immersive metaverse workspaces, as a step beyond remote collaboration platforms, affect management. It covers their potential for collaboration, learning and HR, their risks (privacy, surveillance, inequality) and a human-centred management framework. Work context and facet (F4, collaboration tools) are met, and theory contributions are allowed. Two criteria stay open, as screening also found. Impact: employee wellbeing is named only as one condition for value, and no psychological, performance or usage effect is clearly examined. Digital lever: the immersive tools are a digital cause, but the proposed framework leans on leadership, culture and work design, which the scope treats as outside digital design. Surveillance and remote or hybrid work appear only as side themes, so the chapter is probably in scope but needs the reviewer's judgement on impact and lever."
   },
   "decision": {
-    "status": "",
-    "decided_by": "",
-    "decided_on": "",
-    "note": ""
+    "status": "Rejected",
+    "decided_by": "mrryf",
+    "decided_on": "2026-12-12",
+    "note": "Not approved in the checklist of pull request #28."
   }
 }

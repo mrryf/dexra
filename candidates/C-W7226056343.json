@@ -351,9 +351,9 @@
     "reason": "The study looks at how digital communication tools (email, instant messaging, video conferencing, collaboration platforms) relate to cohesion among employees in economic institutions. Work context, the communication facet (F4) and the digital lever (the tools and information flow) are met. The impact criterion, which screening left unclear, tips the recommendation. Cohesion, trust and belonging are psychological and social outcomes that probably count, and digital fatigue and isolation are mentioned as downsides. But the abstract does not say whether these outcomes are measured or whether the study is empirical or conceptual. It also does not describe the sample, so the white-collar population requirement cannot be confirmed. A reviewer should check these points."
   },
   "decision": {
-    "status": "",
-    "decided_by": "",
-    "decided_on": "",
-    "note": ""
+    "status": "Rejected",
+    "decided_by": "mrryf",
+    "decided_on": "2026-12-12",
+    "note": "Not approved in the checklist of pull request #28."
   }
 }

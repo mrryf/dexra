@@ -486,9 +486,9 @@
     "reason": "The study surveys 332 neurodivergent adults and tests whether social camouflaging explains Zoom fatigue, and whether gender changes that link. Facet (videoconferencing, F4) and impact (fatigue) are met. Two criteria stay open, as screening already marked. For work context, the sample came from snowball sampling and online communities. The abstract never says the participants were employed or that fatigue was measured in a work setting, though it frames the findings as occupational. For digital lever, the cause under study is a personal trait and its masking effort, not a design feature. The abstract only suggests that video-call features such as self-view, face grids and camera use add to the load, and it proposes camera-optional meetings and adjusted meeting load as accommodations. A reviewer should check whether the sample is a working, white-collar population and whether the video-call setting counts as the shaped cause."
   },
   "decision": {
-    "status": "",
-    "decided_by": "",
-    "decided_on": "",
-    "note": ""
+    "status": "Rejected",
+    "decided_by": "mrryf",
+    "decided_on": "2026-12-12",
+    "note": "Not approved in the checklist of pull request #28."
   }
 }

@@ -469,9 +469,9 @@
     "reason": "The article argues that burnout is largely a systems design problem. It links poorly designed systems, frequent digital interruptions, excessive meetings and high cognitive load to burnout in workers. It does this using a worker survey plus industry data, and it proposes friction audits, meeting and communication resets, automation of administrative work and simpler approvals. Work context, facet F4 (meetings, interruptions, information load) and the burnout impact are met, and the mixed-case rule covers a digital cause paired with an organisational remedy. Two points stay open for the reviewer. Part of the friction it names (unnecessary approvals, decision rights) is organisational rather than digitally shaped, so the digital_lever criterion is only partly met. The abstract also draws on healthcare and public education examples, and it does not say that the survey sample is white-collar or knowledge workers."
   },
   "decision": {
-    "status": "",
-    "decided_by": "",
-    "decided_on": "",
-    "note": ""
+    "status": "Rejected",
+    "decided_by": "mrryf",
+    "decided_on": "2026-12-12",
+    "note": "Not approved in the checklist of pull request #28."
   }
 }

@@ -758,9 +758,9 @@
     "reason": "This narrative review looks at how virtual teams share knowledge through digital communication, virtual meetings, collaboration platforms and knowledge repositories. It also covers what helps or hinders sharing, such as trust, digital competence and psychological safety. The digital lever (collaboration tools and knowledge management) and the facet (F4/F5) are met. Two points stay open. First, the impact criterion is unclear: the outcomes are knowledge sharing, organisational learning and performance, which are performance-related, but the abstract reports no psychological or measured effect on employees. Second, the work context is general, since the abstract speaks of dispersed employees but not of white-collar or knowledge workers. The topic also sits close to the excluded remote and hybrid work as a form of work, and much of the conclusion rests on leadership and culture rather than digital design. A reviewer should confirm that the organisational-outcome focus and the virtual-team framing fit the scope."
   },
   "decision": {
-    "status": "",
-    "decided_by": "",
-    "decided_on": "",
-    "note": ""
+    "status": "Rejected",
+    "decided_by": "mrryf",
+    "decided_on": "2026-12-12",
+    "note": "Not approved in the checklist of pull request #28."
   }
 }

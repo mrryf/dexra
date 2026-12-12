@@ -662,9 +662,9 @@
     "reason": "This narrative review builds a conceptual framework. It argues that techno-overload and techno-invasion, which are technostress creators from facet F4, erode the boundary between work and home. That raises work-family conflict, which in turn lowers employee well-being and life satisfaction. Facet, impact and digital lever are met, because the cause is work-related information load and intrusion. Work context stays open, as screening noted: the abstract speaks of employees and digitized workplaces but never says the population is white-collar or knowledge workers. Work-family conflict also sits near the edge of the scope, since the strain spills into home life. The remedies it proposes (boundary management, right-to-disconnect policies, organisational support) are organisational. Under the mixed-case rule that is acceptable for now, because the cause is digital."
   },
   "decision": {
-    "status": "",
-    "decided_by": "",
-    "decided_on": "",
-    "note": ""
+    "status": "Rejected",
+    "decided_by": "mrryf",
+    "decided_on": "2026-12-12",
+    "note": "Not approved in the checklist of pull request #28."
   }
 }

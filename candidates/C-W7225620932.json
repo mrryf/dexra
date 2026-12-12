@@ -524,9 +524,9 @@
     "reason": "The study surveys 310 bank and financial-institution employees in Pakistan. It tests whether perceived responsible-AI features (autonomy, beneficence, explainability) shape their engagement, satisfaction and innovative work behavior. Techno-overload is tested as a moderator. All four criteria are met. The work context is employees at work. The facets are AI in knowledge work (F2) and information load (F4). The effects are positive and performance-related. The cause is a design characteristic of the AI systems, so it can be shaped digitally and does not lie in leadership or HR programmes. No exclusion signal applies. One small open point is that the abstract does not say outright that the respondents do white-collar work, but banking staff make that very likely."
   },
   "decision": {
-    "status": "",
-    "decided_by": "",
-    "decided_on": "",
-    "note": ""
+    "status": "Rejected",
+    "decided_by": "mrryf",
+    "decided_on": "2026-12-12",
+    "note": "Not approved in the checklist of pull request #28."
   }
 }

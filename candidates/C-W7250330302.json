@@ -594,9 +594,9 @@
     "reason": "This Perspective article proposes a conceptual framework for the psychological demands that AI-assisted professional work puts on employees. It names three dimensions: sustained vigilance toward AI output, a burden of responsibility for AI-influenced decisions, and mental fatigue from monitoring AI-mediated processes. All four criteria are met. The setting is employees at work, the facet is AI in knowledge work (screening tagged it F4 through digital fatigue), the effects are strain and autonomy and mental health, and the cause is the AI tooling itself, which can be shaped digitally. Theory contributions are within the scope's accepted publication types. One minor point is that the abstract says 'professional work' and 'staff' without saying 'knowledge work', so the white-collar population is implied rather than stated."
   },
   "decision": {
-    "status": "",
-    "decided_by": "",
-    "decided_on": "",
-    "note": ""
+    "status": "Rejected",
+    "decided_by": "mrryf",
+    "decided_on": "2026-12-12",
+    "note": "Not approved in the checklist of pull request #28."
   }
 }

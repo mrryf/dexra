@@ -582,9 +582,9 @@
     "reason": "The study surveys employees at two time points (205 panel participants) on constant connectivity, a communication and reachability feature of digital work (facet F4). It looks at both strain (techno-overload) and work-related well-being, so the impact criterion is met. The cause is a characteristic of digital work. Supervisor support and confrontational coping are tested as buffers, but the scope's mixed-case rule keeps studies with a digital cause and an organisational or individual remedy. One point stays open for the reviewer. The abstract does not say whether the panel is white-collar or knowledge workers, so the population fit rests on the study's work-related framing. No exclusion signal applies."
   },
   "decision": {
-    "status": "",
-    "decided_by": "",
-    "decided_on": "",
-    "note": ""
+    "status": "Rejected",
+    "decided_by": "mrryf",
+    "decided_on": "2026-12-12",
+    "note": "Not approved in the checklist of pull request #28."
   }
 }

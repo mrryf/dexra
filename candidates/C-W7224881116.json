@@ -630,9 +630,9 @@
     "reason": "The study surveys 384 employees in Indore's financial sector, which is white-collar work. It tests how the five technostress creators, including techno-overload, techno-invasion and techno-complexity, relate to work exhaustion, job satisfaction and perceived productivity. All four criteria are met. The work context is employees at work. The facet is information load and technology demands, F3/F4. The impact is psychological and performance-related. The cause is digital work characteristics that can be shaped by digital means. Organisational technical support appears only as a moderator, and the study has no private-life, treatment or physical-effects signal. Nothing is open beyond the regional single-sector sample, which does not affect scope."
   },
   "decision": {
-    "status": "",
-    "decided_by": "",
-    "decided_on": "",
-    "note": ""
+    "status": "Approved",
+    "decided_by": "mrryf",
+    "decided_on": "2026-12-12",
+    "note": "Approved in the checklist of pull request #28."
   }
 }

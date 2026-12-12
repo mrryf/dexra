@@ -454,9 +454,9 @@
     "reason": "This book chapter reviews organizational behavior and digital health literature and proposes a framework for keeping employee engagement and well-being up in technology-heavy, hybrid and remote work. It names digital cognitive overload, digital fatigue and hyper-connectivity as the causes, which fits facet F4 with employees, psychological and performance effects, and a digital cause. Several of the remedies it examines sit outside digital design: psychological safety, empathetic leadership and engagement practice. The scope's mixed-case rule includes a digital cause with an organisational remedy for now, so I lean towards inclusion. Two things stay open for the reviewer. The abstract does not say whether the population is white-collar or knowledge workers. The hybrid and remote framing touches the exclusion of remote and hybrid work as a form of work, although the focus here is digital strain and not the work arrangement."
   },
   "decision": {
-    "status": "",
-    "decided_by": "",
-    "decided_on": "",
-    "note": ""
+    "status": "Rejected",
+    "decided_by": "mrryf",
+    "decided_on": "2026-12-12",
+    "note": "Not approved in the checklist of pull request #28."
   }
 }

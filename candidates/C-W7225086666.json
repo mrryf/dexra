@@ -555,9 +555,9 @@
     "reason": "The study looks at how digital tools both help and hinder single mothers in balancing paid work with childcare. The helpful side is remote platforms, flexible arrangements and online support. The hindering side is constant availability, blurred work and family boundaries, digital fatigue, privacy worries and stress from out-of-hours on-call duty. The facet (being reachable and digital fatigue in a work setting), the impact (stress, wellbeing) and the digital lever (tools and connectivity) fit the scope. Work context stays open, as screening found: the abstract says nothing about the occupations or sector, so white-collar or knowledge work is not confirmed. It also says the benefits vary with employment status. Part of the study is about remote and flexible work as a form of work, which the scope excludes for now, and the work-life boundary focus runs close to the non-core area of private life. The reviewer should check whether the population and the work-context focus are enough to bring it inside the scope."
   },
   "decision": {
-    "status": "",
-    "decided_by": "",
-    "decided_on": "",
-    "note": ""
+    "status": "Rejected",
+    "decided_by": "mrryf",
+    "decided_on": "2026-12-12",
+    "note": "Not approved in the checklist of pull request #28."
   }
 }

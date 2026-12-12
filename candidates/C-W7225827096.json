@@ -557,9 +557,9 @@
     "reason": "The study surveys 292 employees and asks whether information, system and communication overload go with greater reliance on agentic AI tools at work. It also tests how system attributes and trust change that link, using Technostress Theory. All four criteria are met. The setting is work, the facets are information load (F4) and AI in knowledge work (F2), and the effect is strain and tool dependence, which is usage-related and psychological. The causes are digital: overload and system design. No exclusion signal applies. One small open point is that the abstract does not name the occupational group, so the white-collar population is inferred from the AI tools that plan and coordinate work. The reviewer may want to check this."
   },
   "decision": {
-    "status": "",
-    "decided_by": "",
-    "decided_on": "",
-    "note": ""
+    "status": "Approved",
+    "decided_by": "mrryf",
+    "decided_on": "2026-12-12",
+    "note": "Approved in the checklist of pull request #28."
   }
 }

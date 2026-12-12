@@ -540,9 +540,9 @@
     "reason": "The study uses a network analysis of 413 Slovak knowledge workers. It maps how digital detox, techno-overload, burnout, engagement, performance and personality resources relate to one another. Work context, facet (techno-overload, F4) and impact (burnout, engagement, performance) are clearly met. The tipping point is the digital_lever criterion, which screening left unclear. Techno-overload is a technostress creator and counts as a digital cause, which supports inclusion. Digital detox is an individual coping behaviour, and the scope excludes individual coping strategies. The abstract also reports detox as only weakly and peripherally linked to the outcomes. The reviewer should decide whether the techno-overload findings are enough to carry the paper, as under the mixed-cases rule, or whether the detox and personality focus puts it outside the scope."
   },
   "decision": {
-    "status": "",
-    "decided_by": "",
-    "decided_on": "",
-    "note": ""
+    "status": "Approved",
+    "decided_by": "mrryf",
+    "decided_on": "2026-12-12",
+    "note": "Approved in the checklist of pull request #28."
   }
 }

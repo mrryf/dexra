@@ -388,9 +388,9 @@
     "reason": "The study surveys 100 IT employees in remote and hybrid settings. It looks at how workload and family obligations disturb work-life balance, and it treats digital fatigue as one predictor of stress. Work context, facet F4 and impact are met, but the main object is remote and hybrid work as a form of work, which the scope excludes for now. The levers it proposes are HR and organisational measures (flexible hours, wellness programmes), and the abstract does not examine a digitally shapeable cause. That leaves digital_lever unclear, and digital fatigue is only a side variable. A reviewer who reads the digital-fatigue finding as a digital cause under the mixed-case rule could reasonably take a different view."
   },
   "decision": {
-    "status": "",
-    "decided_by": "",
-    "decided_on": "",
-    "note": ""
+    "status": "Rejected",
+    "decided_by": "mrryf",
+    "decided_on": "2026-12-12",
+    "note": "Not approved in the checklist of pull request #28."
   }
 }

@@ -591,9 +591,9 @@
     "reason": "The study surveys 314 employees in private firms and public institutions that have adopted AI tools. It tests whether technostress from generative AI (overload, complexity, insecurity, uncertainty, invasion) lowers voluntary cooperative behavior at work, and whether psychological safety buffers that effect. The facet (AI in knowledge work, plus the techno-creators) and the digital cause are clearly met, and the organisational moderator is a mixed case the scope includes for now. Two points stay open, as screening also left them unclear. Organizational citizenship behavior is an extra-role behavior, so it is only arguably the performance-related effect the impact criterion asks for. The abstract also does not say the sample is white-collar or knowledge workers, which the scope requires. The reviewer should check both points."
   },
   "decision": {
-    "status": "",
-    "decided_by": "",
-    "decided_on": "",
-    "note": ""
+    "status": "Rejected",
+    "decided_by": "mrryf",
+    "decided_on": "2026-12-12",
+    "note": "Not approved in the checklist of pull request #28."
   }
 }

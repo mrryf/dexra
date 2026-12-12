@@ -504,9 +504,9 @@
     "reason": "The study surveys 297 IT and banking employees in Pakistan. It tests whether digital HR management practices improve their well-being, with knowledge sharing as a mediator and technological readiness as a moderator. Work context, facet (knowledge sharing and collaboration in virtual workplaces) and impact (well-being) are met. The digital_lever criterion, which screening left unclear, tips the recommendation. Digital HRM is delivered through digital systems, and knowledge sharing falls under knowledge management, so it can count as a digitally shapeable cause. But it could also be read as an HR programme, which the scope excludes as a lever outside digital design. The abstract also frames the setting as virtual work environments, which brushes the remote-work exclusion, although remote work is not the object of study. The reviewer should decide whether digital HRM counts as a digital lever."
   },
   "decision": {
-    "status": "",
-    "decided_by": "",
-    "decided_on": "",
-    "note": ""
+    "status": "Rejected",
+    "decided_by": "mrryf",
+    "decided_on": "2026-12-12",
+    "note": "Not approved in the checklist of pull request #28."
   }
 }

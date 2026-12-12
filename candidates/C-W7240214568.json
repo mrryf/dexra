@@ -567,9 +567,9 @@
     "reason": "The study surveys 294 frontline hotel and resort employees in Indonesia. It tests whether work-related digital communication outside working hours is linked to emotional exhaustion, and whether exhaustion in turn lowers service quality and raises turnover intention. Psychological detachment is tested as a moderator. Screening met all four criteria, and I agree on a close reading. Being reachable in the work context is part of facet F4, and the effects are psychological and organisational. Messaging and communication tools can be shaped by digital means, and the authors frame after-hours connectivity as a digital job demand. The open point is the population. The scope limits itself to white-collar and knowledge work, and frontline hospitality staff are not clearly that, although they use digital tools for work coordination. The reviewer should decide whether this population fits. The managerial advice (urgency rules, supervisor training) is organisational, but the cause under study is digital, so the mixed-case rule applies."
   },
   "decision": {
-    "status": "",
-    "decided_by": "",
-    "decided_on": "",
-    "note": ""
+    "status": "Rejected",
+    "decided_by": "mrryf",
+    "decided_on": "2026-12-12",
+    "note": "Not approved in the checklist of pull request #28."
   }
 }

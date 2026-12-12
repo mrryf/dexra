@@ -450,9 +450,9 @@
     "reason": "This is a coaching-practice chapter. It applies the deep-work idea to help introverted clients schedule and protect focused time against interruptions from messaging, meetings and constant connectivity. The facet (F4, interruptions and communication load) is met. The other three criteria stay unclear and tip toward rejection. The remedy is individual time design and coaching, which the scope treats as outside digital design (individual coping), and the chapter does not examine the digital tools or information flow as a shapeable cause. It reports no measured psychological, performance or usage effect, only a general claim about lost value. The population (coaching clients, introverts) is not clearly employees in a defined work setting, and the chapter reads as practitioner guidance rather than an empirical, review or theory contribution. The reviewer could reconsider if the digital-interruption cause is judged enough under the mixed-case rule."
   },
   "decision": {
-    "status": "",
-    "decided_by": "",
-    "decided_on": "",
-    "note": ""
+    "status": "Rejected",
+    "decided_by": "mrryf",
+    "decided_on": "2026-12-12",
+    "note": "Not approved in the checklist of pull request #28."
   }
 }

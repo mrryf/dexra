@@ -332,9 +332,9 @@
     "reason": "The study uses a quantitative model (PLS-SEM) to test how technostress and digital fatigue affect employee performance, with employee resilience as a mediator, among employees of one Indonesian company. Digital fatigue, which belongs to facet F4, is the cause under study. The effects are psychological (resilience) and performance-related, so the facet, impact and digital lever criteria are met. The open point is work_context, which screening left unclear. The abstract names the company but does not describe the employees' jobs, so it cannot confirm the white-collar or knowledge-work population the scope requires. The abstract also does not say what technostress and digital fatigue are tied to, such as tools, information load or meetings. The reviewer should check the population before approving. The sample is employees at work, not students or private-life use, and no exclusion signal applies."
   },
   "decision": {
-    "status": "",
-    "decided_by": "",
-    "decided_on": "",
-    "note": ""
+    "status": "Approved",
+    "decided_by": "mrryf",
+    "decided_on": "2026-12-12",
+    "note": "Approved in the checklist of pull request #28."
   }
 }

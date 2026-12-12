@@ -538,9 +538,9 @@
     "reason": "The study surveys 383 employees across industries in Taiwan. It tests whether the social and cognitive demands of videoconferencing, such as self-presentation pressure, social interaction load and cognitive absorption, raise meeting fatigue, and whether that fatigue leads to work exhaustion. Facet F4 (virtual meetings), a psychological strain impact and a digital cause that meeting tools and practices can shape are all met, and the fatigue is cognitive rather than physical. The open point is the work_context criterion, which screening left unclear. The abstract describes the sample only as employees from multiple industries and does not confirm that they are white-collar or knowledge workers, which the scope requires. The remote and hybrid mentions are only background, and the cause under study is the meeting technology, so the exclusion for remote and hybrid work as a form of work does not apply. The reviewer should check the population."
   },
   "decision": {
-    "status": "",
-    "decided_by": "",
-    "decided_on": "",
-    "note": ""
+    "status": "Rejected",
+    "decided_by": "mrryf",
+    "decided_on": "2026-12-12",
+    "note": "Not approved in the checklist of pull request #28."
   }
 }

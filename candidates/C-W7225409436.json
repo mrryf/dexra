@@ -540,9 +540,9 @@
     "reason": "The study surveys public-sector managers in Quebec. It asks whether frequent virtual meetings joined from the workplace, while some participants are physically on site, are linked to burnout. That meets work context, facet F4 (virtual meetings), impact (burnout) and a digital cause, so all four criteria look met and screening agrees. The open point is the exclusion of remote and hybrid work as a form of work. The abstract places the study in hybrid work and return-to-office research, but the cause it tests is the digitally mediated meeting format, not the work arrangement. I read it as probably in scope, and the reviewer should confirm that it does not fall under the hybrid-work exclusion."
   },
   "decision": {
-    "status": "",
-    "decided_by": "",
-    "decided_on": "",
-    "note": ""
+    "status": "Rejected",
+    "decided_by": "mrryf",
+    "decided_on": "2026-12-12",
+    "note": "Not approved in the checklist of pull request #28."
   }
 }

@@ -474,9 +474,9 @@
     "reason": "This book chapter looks at how structured communication systems, including digital platforms, feedback mechanisms and performance management tools, support continuous feedback and performance evaluation. It treats effects on employee performance, engagement and technology adoption, and it names information overload, privacy concerns and resistance to technology as challenges. Work context, facet F4 and impact are plausibly met. The digital_lever criterion, which screening left unclear, tips the recommendation. The cause under study is partly a digital tool, but much of the chapter concerns HR and management practice: feedback culture, goal alignment and performance management. That part falls under the HR-programme exclusion. The emphasis on data-driven and real-time performance information also comes close to the excluded monitoring and people-analytics area. The abstract names no psychological outcomes and no empirical design, so the reviewer should check whether the digital communication system is itself the object of study."
   },
   "decision": {
-    "status": "",
-    "decided_by": "",
-    "decided_on": "",
-    "note": ""
+    "status": "Rejected",
+    "decided_by": "mrryf",
+    "decided_on": "2026-12-12",
+    "note": "Not approved in the checklist of pull request #28."
   }
 }

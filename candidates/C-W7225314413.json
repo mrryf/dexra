@@ -1,0 +1,1089 @@
+{
+  "id": "C-W7225314413",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7225314413",
+  "title": "Community health workers’ experiences with a digital clinical decision support system for longitudinal hypertension and diabetes care in rural Lesotho: a mixed-methods study",
+  "authors": [
+    "Felix Gerber",
+    "Fabian Raeber",
+    "Moruthoane Motlalentoa",
+    "Antony Khaemba",
+    "Nitin Bhandari",
+    "Lal Kunwar",
+    "Giuliana Sanchez-Samaniego",
+    "Ravi Gupta",
+    "Andy J Williams",
+    "Thesar Tahirsylaj",
+    "Malebona Mathulise",
+    "Thuso Kabi",
+    "Mosoetsi Mokaeane",
+    "Malehloa Maphenchane",
+    "Manthabiseng Molulela",
+    "Makhebe Khomolishoele",
+    "Mamoronts’ane Pauline Sematle",
+    "Lebohang Sao",
+    "Mosa Tlahali",
+    "Unnati Shankar",
+    "Dave Brian Basler",
+    "Kevin Kindler",
+    "Pauline Grimm",
+    "Niklaus Daniel Labhardt",
+    "Alain Amstutz"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-11-05",
+  "type": "preprint",
+  "language": "en",
+  "doi": "10.64898/2026.11.03.26367148",
+  "url": "https://doi.org/10.64898/2026.11.03.26367148",
+  "found_on": "medRxiv",
+  "abstract_inverted_index": {
+    "Community": [
+      0,
+      43,
+      317,
+      365
+    ],
+    "health": [
+      1,
+      318
+    ],
+    "workers": [
+      2,
+      319
+    ],
+    "(CHWs)": [
+      3,
+      320
+    ],
+    "are": [
+      4,
+      315
+    ],
+    "increasingly": [
+      5
+    ],
+    "delivering": [
+      6,
+      348,
+      486
+    ],
+    "chronic": [
+      7,
+      24
+    ],
+    "care": [
+      8,
+      82,
+      93,
+      233,
+      286,
+      352,
+      393,
+      492
+    ],
+    "in": [
+      9,
+      29,
+      121,
+      244,
+      347,
+      353,
+      404,
+      485,
+      493
+    ],
+    "resource-constrained": [
+      10
+    ],
+    "settings": [
+      11
+    ],
+    "but": [
+      12,
+      328
+    ],
+    "require": [
+      13,
+      303
+    ],
+    "support": [
+      14,
+      60,
+      345,
+      369,
+      483
+    ],
+    "to": [
+      15,
+      91,
+      105,
+      266,
+      325,
+      333,
+      344,
+      368,
+      415
+    ],
+    "manage": [
+      16,
+      334,
+      377
+    ],
+    "complex": [
+      17,
+      267,
+      335
+    ],
+    "longitudinal": [
+      18,
+      34,
+      51,
+      488
+    ],
+    "clinical": [
+      19,
+      58,
+      88,
+      183,
+      268,
+      336
+    ],
+    "workflows.": [
+      20,
+      269
+    ],
+    "In": [
+      21
+    ],
+    "the": [
+      22,
+      41,
+      110,
+      153,
+      364,
+      412
+    ],
+    "Community-Based": [
+      23
+    ],
+    "Care": [
+      25
+    ],
+    "Lesotho": [
+      26
+    ],
+    "(ComBaCaL)": [
+      27
+    ],
+    "project": [
+      28
+    ],
+    "rural": [
+      30,
+      354,
+      496
+    ],
+    "Lesotho,": [
+      31
+    ],
+    "CHWs": [
+      32,
+      104,
+      113,
+      146,
+      346,
+      358,
+      397,
+      410,
+      484
+    ],
+    "provide": [
+      33
+    ],
+    "hypertension": [
+      35,
+      75,
+      283,
+      349,
+      370,
+      489
+    ],
+    "and": [
+      36,
+      54,
+      66,
+      72,
+      76,
+      118,
+      143,
+      158,
+      160,
+      191,
+      205,
+      222,
+      229,
+      242,
+      254,
+      284,
+      294,
+      301,
+      306,
+      350,
+      371,
+      379,
+      382,
+      391,
+      401,
+      417,
+      432,
+      445,
+      450,
+      463,
+      490
+    ],
+    "diabetes": [
+      37,
+      77,
+      285,
+      302,
+      351,
+      372,
+      491
+    ],
+    "care,": [
+      38,
+      327
+    ],
+    "supported": [
+      39,
+      219,
+      232,
+      447
+    ],
+    "by": [
+      40,
+      169,
+      220,
+      256,
+      289,
+      448
+    ],
+    "ComBaCaL": [
+      42,
+      248
+    ],
+    "Health": [
+      44,
+      366
+    ],
+    "Toolkit": [
+      45,
+      367
+    ],
+    "(CHT)": [
+      46
+    ],
+    "application.": [
+      47,
+      111,
+      154
+    ],
+    "The": [
+      48,
+      173,
+      247,
+      374
+    ],
+    "application": [
+      49,
+      156,
+      250,
+      264,
+      342,
+      361,
+      375,
+      413,
+      481
+    ],
+    "combines": [
+      50
+    ],
+    "participant": [
+      52,
+      194,
+      430,
+      435
+    ],
+    "management": [
+      53
+    ],
+    "task": [
+      55,
+      179,
+      230
+    ],
+    "coordination": [
+      56
+    ],
+    "with": [
+      57,
+      109,
+      132,
+      152,
+      217,
+      363,
+      443
+    ],
+    "decision": [
+      59
+    ],
+    "for": [
+      61,
+      74,
+      277,
+      282,
+      386,
+      419
+    ],
+    "screening,": [
+      62,
+      387
+    ],
+    "diagnosis,": [
+      63,
+      388
+    ],
+    "treatment": [
+      64,
+      161,
+      307
+    ],
+    "initiation": [
+      65
+    ],
+    "adjustment,": [
+      67
+    ],
+    "cardiovascular": [
+      68
+    ],
+    "risk": [
+      69
+    ],
+    "management,": [
+      70
+    ],
+    "referral,": [
+      71,
+      390
+    ],
+    "follow-up": [
+      73,
+      305,
+      380
+    ],
+    "care.": [
+      78,
+      246,
+      373
+    ],
+    "This": [
+      79
+    ],
+    "model": [
+      80
+    ],
+    "of": [
+      81,
+      139,
+      171,
+      187,
+      193,
+      214,
+      434,
+      440
+    ],
+    "has": [
+      83
+    ],
+    "demonstrated": [
+      84,
+      271
+    ],
+    "improved": [
+      85,
+      442
+    ],
+    "or": [
+      86,
+      124,
+      149,
+      166,
+      406
+    ],
+    "maintained": [
+      87
+    ],
+    "outcomes": [
+      89
+    ],
+    "compared": [
+      90
+    ],
+    "facility-based": [
+      92
+    ],
+    "only.": [
+      94
+    ],
+    "We": [
+      95,
+      338
+    ],
+    "conducted": [
+      96
+    ],
+    "a": [
+      97,
+      115,
+      133,
+      274,
+      340,
+      399,
+      477,
+      494
+    ],
+    "mixed-methods": [
+      98
+    ],
+    "study": [
+      99
+    ],
+    "among": [
+      100
+    ],
+    "all": [
+      101
+    ],
+    "103": [
+      102,
+      357,
+      396
+    ],
+    "participating": [
+      103
+    ],
+    "evaluate": [
+      106
+    ],
+    "their": [
+      107,
+      420
+    ],
+    "experiences": [
+      108
+    ],
+    "All": [
+      112,
+      395
+    ],
+    "completed": [
+      114,
+      398
+    ],
+    "38-item": [
+      116
+    ],
+    "questionnaire,": [
+      117
+    ],
+    "22": [
+      119,
+      402
+    ],
+    "participated": [
+      120,
+      403
+    ],
+    "qualitative": [
+      122
+    ],
+    "interviews": [
+      123,
+      405
+    ],
+    "focus": [
+      125,
+      407
+    ],
+    "group": [
+      126,
+      408
+    ],
+    "discussions.": [
+      127,
+      409
+    ],
+    "Overall": [
+      128
+    ],
+    "usability": [
+      129,
+      260
+    ],
+    "was": [
+      130,
+      251,
+      446
+    ],
+    "high,": [
+      131
+    ],
+    "mean": [
+      134
+    ],
+    "System": [
+      135
+    ],
+    "Usability": [
+      136
+    ],
+    "Scale": [
+      137
+    ],
+    "score": [
+      138
+    ],
+    "75.6": [
+      140
+    ],
+    "(SD": [
+      141
+    ],
+    "13.0),": [
+      142
+    ],
+    "98": [
+      144
+    ],
+    "(95%)": [
+      145
+    ],
+    "were": [
+      147,
+      163,
+      178,
+      199
+    ],
+    "satisfied": [
+      148,
+      151
+    ],
+    "very": [
+      150,
+      167
+    ],
+    "General": [
+      155
+    ],
+    "functions": [
+      157,
+      265
+    ],
+    "diagnosis": [
+      159
+    ],
+    "tasks": [
+      162,
+      381
+    ],
+    "rated": [
+      164
+    ],
+    "easy": [
+      165,
+      168,
+      414
+    ],
+    "98%": [
+      170
+    ],
+    "participants.": [
+      172
+    ],
+    "most": [
+      174
+    ],
+    "frequently": [
+      175
+    ],
+    "reported": [
+      176,
+      423
+    ],
+    "benefits": [
+      177,
+      424
+    ],
+    "reminders": [
+      180,
+      231
+    ],
+    "(92%),": [
+      181
+    ],
+    "structured": [
+      182
+    ],
+    "guidance": [
+      184,
+      228,
+      385
+    ],
+    "(87%),": [
+      185
+    ],
+    "overview": [
+      186
+    ],
+    "allocated": [
+      188
+    ],
+    "participants": [
+      189,
+      378
+    ],
+    "(81%),": [
+      190
+    ],
+    "retention": [
+      192,
+      433
+    ],
+    "information": [
+      195,
+      436
+    ],
+    "(81%).": [
+      196
+    ],
+    "Main": [
+      197
+    ],
+    "challenges": [
+      198
+    ],
+    "lengthy": [
+      200,
+      454
+    ],
+    "questionnaires,": [
+      201,
+      456
+    ],
+    "difficulties": [
+      202,
+      457
+    ],
+    "charging": [
+      203,
+      458
+    ],
+    "tablets,": [
+      204,
+      459
+    ],
+    "limited": [
+      206,
+      460
+    ],
+    "internet": [
+      207,
+      461
+    ],
+    "connectivity.": [
+      208
+    ],
+    "Qualitative": [
+      209
+    ],
+    "findings": [
+      210,
+      474
+    ],
+    "showed": [
+      211
+    ],
+    "that": [
+      212,
+      467,
+      476
+    ],
+    "ease": [
+      213
+    ],
+    "use": [
+      215,
+      416,
+      441
+    ],
+    "increased": [
+      216
+    ],
+    "experience,": [
+      218
+    ],
+    "training": [
+      221,
+      449
+    ],
+    "supervision.": [
+      223,
+      295,
+      451
+    ],
+    "Participants": [
+      224
+    ],
+    "described": [
+      225
+    ],
+    "how": [
+      226
+    ],
+    "algorithmic": [
+      227
+    ],
+    "delivery,": [
+      234
+    ],
+    "while": [
+      235
+    ],
+    "also": [
+      236
+    ],
+    "identifying": [
+      237
+    ],
+    "tensions": [
+      238
+    ],
+    "between": [
+      239
+    ],
+    "standardized": [
+      240,
+      464
+    ],
+    "workflows": [
+      241,
+      281,
+      466
+    ],
+    "flexibility": [
+      243
+    ],
+    "day-to-day": [
+      245,
+      471
+    ],
+    "CHT": [
+      249,
+      270
+    ],
+    "highly": [
+      252
+    ],
+    "usable": [
+      253
+    ],
+    "valued": [
+      255
+    ],
+    "CHWs.": [
+      257
+    ],
+    "High": [
+      258,
+      298
+    ],
+    "perceived": [
+      259
+    ],
+    "extended": [
+      261
+    ],
+    "from": [
+      262
+    ],
+    "general": [
+      263
+    ],
+    "suitability": [
+      272
+    ],
+    "as": [
+      273
+    ],
+    "configurable": [
+      275,
+      478
+    ],
+    "framework": [
+      276
+    ],
+    "implementing": [
+      278
+    ],
+    "such": [
+      279
+    ],
+    "context-specific": [
+      280
+    ],
+    "when": [
+      287
+    ],
+    "accompanied": [
+      288
+    ],
+    "appropriate": [
+      290,
+      331
+    ],
+    "workflow": [
+      291
+    ],
+    "design,": [
+      292
+    ],
+    "training,": [
+      293
+    ],
+    "Author": [
+      296
+    ],
+    "summary": [
+      297
+    ],
+    "blood": [
+      299
+    ],
+    "pressure": [
+      300
+    ],
+    "repeated": [
+      304,
+      392
+    ],
+    "decisions,": [
+      308
+    ],
+    "which": [
+      309
+    ],
+    "is": [
+      310
+    ],
+    "difficult": [
+      311
+    ],
+    "where": [
+      312
+    ],
+    "healthcare": [
+      313
+    ],
+    "professionals": [
+      314
+    ],
+    "scarce.": [
+      316
+    ],
+    "may": [
+      321
+    ],
+    "help": [
+      322
+    ],
+    "expand": [
+      323
+    ],
+    "access": [
+      324
+    ],
+    "this": [
+      326
+    ],
+    "they": [
+      329
+    ],
+    "need": [
+      330
+    ],
+    "tools": [
+      332
+    ],
+    "tasks.": [
+      337
+    ],
+    "evaluated": [
+      339
+    ],
+    "digital": [
+      341,
+      465,
+      480
+    ],
+    "designed": [
+      343
+    ],
+    "Lesotho.": [
+      355
+    ],
+    "Overall,": [
+      356
+    ],
+    "used": [
+      359
+    ],
+    "an": [
+      360
+    ],
+    "built": [
+      362
+    ],
+    "helped": [
+      376
+    ],
+    "provided": [
+      383
+    ],
+    "step-by-step": [
+      384
+    ],
+    "treatment,": [
+      389
+    ],
+    "visits.": [
+      394
+    ],
+    "survey,": [
+      400
+    ],
+    "found": [
+      411
+    ],
+    "useful": [
+      418
+    ],
+    "work.": [
+      421
+    ],
+    "Frequently": [
+      422
+    ],
+    "included": [
+      425,
+      453
+    ],
+    "reminders,": [
+      426
+    ],
+    "procedural": [
+      427
+    ],
+    "guidance,": [
+      428
+    ],
+    "better": [
+      429
+    ],
+    "oversight,": [
+      431
+    ],
+    "over": [
+      437
+    ],
+    "time.": [
+      438
+    ],
+    "Ease": [
+      439
+    ],
+    "experience": [
+      444
+    ],
+    "Challenges": [
+      452
+    ],
+    "research": [
+      455
+    ],
+    "connectivity,": [
+      462
+    ],
+    "did": [
+      468
+    ],
+    "not": [
+      469
+    ],
+    "fit": [
+      470
+    ],
+    "circumstances.": [
+      472
+    ],
+    "Our": [
+      473
+    ],
+    "show": [
+      475
+    ],
+    "open-source": [
+      479
+    ],
+    "can": [
+      482
+    ],
+    "complex,": [
+      487
+    ],
+    "remote": [
+      495
+    ],
+    "setting.": [
+      497
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-12T1446Z",
+    "discovered_on": "2026-12-12",
+    "source": "openalex",
+    "facet": "F3",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22techno-unreliability%22+OR+%22techno-complexity%22+OR+%22technology+hassles%22+OR+%22technical+difficulties%22+OR+%22technical+problems%22+OR+%22system+usability%22+OR+%22enterprise+software%22+OR+%22IT+support%22+OR+%22technische+St%C3%B6rungen%22+OR+%22IT-Support%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-10-17%2Cto_publication_date%3A2026-12-12%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "not_met",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "met"
+    },
+    "exclusion_signals": [],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

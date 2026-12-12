@@ -1,0 +1,533 @@
+{
+  "id": "C-W7240216565",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7240216565",
+  "title": "BEYOND LINEAR TECHNOLOGY ACCEPTANCE: TOWARD A DYNAMIC TAM–RBV ASYMMETRY FRAMEWORK FOR SUSTAINED ACCOUNTING INFORMATION SYSTEM USE",
+  "authors": [
+    "Anak Agung Ngurah Mayun NARINDRA",
+    "I Ketut Yadnyana",
+    "Ni Ketut Rasmini",
+    "Ni Made Adi Erawati"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-10-28",
+  "type": "article",
+  "language": "en",
+  "doi": "10.62441/actainnovations.v64i.4127",
+  "url": "https://doi.org/10.62441/actainnovations.v64i.4127",
+  "found_on": "Acta Innovations",
+  "abstract_inverted_index": {
+    "This": [
+      0
+    ],
+    "study": [
+      1,
+      28
+    ],
+    "aims": [
+      2
+    ],
+    "to": [
+      3,
+      76,
+      192
+    ],
+    "analyze": [
+      4
+    ],
+    "the": [
+      5,
+      8,
+      99,
+      130,
+      148
+    ],
+    "factors": [
+      6
+    ],
+    "determining": [
+      7
+    ],
+    "sustainable": [
+      9
+    ],
+    "use": [
+      10,
+      79,
+      115,
+      132
+    ],
+    "of": [
+      11,
+      19,
+      64,
+      108,
+      114
+    ],
+    "accounting": [
+      12
+    ],
+    "information": [
+      13
+    ],
+    "systems": [
+      14
+    ],
+    "(AIS)": [
+      15
+    ],
+    "among": [
+      16
+    ],
+    "2097": [
+      17
+    ],
+    "employees": [
+      18
+    ],
+    "Village": [
+      20
+    ],
+    "Credit": [
+      21
+    ],
+    "Institutions": [
+      22
+    ],
+    "(LPDs)": [
+      23
+    ],
+    "in": [
+      24,
+      125
+    ],
+    "Bali,": [
+      25
+    ],
+    "Indonesia.": [
+      26
+    ],
+    "The": [
+      27,
+      56,
+      106,
+      145
+    ],
+    "integrates": [
+      29
+    ],
+    "Technology": [
+      30
+    ],
+    "Acceptance": [
+      31
+    ],
+    "Model": [
+      32
+    ],
+    "(TAM)": [
+      33
+    ],
+    "and": [
+      34,
+      38,
+      51,
+      68,
+      84,
+      103,
+      112,
+      129,
+      140,
+      161,
+      175,
+      183
+    ],
+    "Resource-Based": [
+      35
+    ],
+    "View": [
+      36
+    ],
+    "(RBV)": [
+      37
+    ],
+    "employs": [
+      39
+    ],
+    "partial": [
+      40
+    ],
+    "least": [
+      41
+    ],
+    "squares": [
+      42
+    ],
+    "structural": [
+      43
+    ],
+    "equation": [
+      44
+    ],
+    "modeling": [
+      45
+    ],
+    "(PLS-SEM),": [
+      46
+    ],
+    "quadratic": [
+      47
+    ],
+    "specifications,": [
+      48
+    ],
+    "Gaussian-copula": [
+      49
+    ],
+    "diagnostics": [
+      50
+    ],
+    "finite": [
+      52
+    ],
+    "mixture": [
+      53
+    ],
+    "analysis": [
+      54
+    ],
+    "(FIMIX-PLS).": [
+      55
+    ],
+    "findings": [
+      57,
+      170
+    ],
+    "show": [
+      58
+    ],
+    "that": [
+      59,
+      95,
+      172
+    ],
+    "perceived": [
+      60,
+      62,
+      66,
+      69
+    ],
+    "usefulness,": [
+      61,
+      181
+    ],
+    "ease": [
+      63,
+      113
+    ],
+    "use,": [
+      65
+    ],
+    "enjoyment": [
+      67,
+      85,
+      102
+    ],
+    "organizational": [
+      70,
+      157,
+      190
+    ],
+    "innovativeness": [
+      71
+    ],
+    "(POI)": [
+      72
+    ],
+    "are": [
+      73,
+      116
+    ],
+    "positively": [
+      74
+    ],
+    "related": [
+      75
+    ],
+    "sustained": [
+      77,
+      104,
+      194
+    ],
+    "AIS": [
+      78,
+      176
+    ],
+    "(R²": [
+      80
+    ],
+    "=": [
+      81,
+      89,
+      92
+    ],
+    "0.264).": [
+      82
+    ],
+    "POI": [
+      83,
+      96,
+      109
+    ],
+    "interact": [
+      86
+    ],
+    "negatively": [
+      87,
+      97
+    ],
+    "(β": [
+      88
+    ],
+    "−0.054,": [
+      90
+    ],
+    "p": [
+      91
+    ],
+    "0.040),": [
+      93
+    ],
+    "meaning": [
+      94
+    ],
+    "moderates": [
+      98
+    ],
+    "relationship": [
+      100
+    ],
+    "between": [
+      101
+    ],
+    "use.": [
+      105
+    ],
+    "interactions": [
+      107
+    ],
+    "with": [
+      110,
+      186
+    ],
+    "usefulness": [
+      111
+    ],
+    "not": [
+      117
+    ],
+    "statistically": [
+      118
+    ],
+    "significant.": [
+      119
+    ],
+    "Additional": [
+      120
+    ],
+    "analyzes": [
+      121
+    ],
+    "uncover": [
+      122
+    ],
+    "important": [
+      123
+    ],
+    "nonlinearities": [
+      124
+    ],
+    "some": [
+      126
+    ],
+    "acceptance": [
+      127
+    ],
+    "paths": [
+      128
+    ],
+    "POI–continued": [
+      131
+    ],
+    "association,": [
+      133
+    ],
+    "as": [
+      134,
+      136
+    ],
+    "well": [
+      135
+    ],
+    "suggestive": [
+      137
+    ],
+    "latent": [
+      138
+    ],
+    "heterogeneity": [
+      139,
+      164
+    ],
+    "a": [
+      141
+    ],
+    "potential": [
+      142,
+      162
+    ],
+    "endogeneity": [
+      143
+    ],
+    "issue.": [
+      144
+    ],
+    "novelty": [
+      146
+    ],
+    "is": [
+      147
+    ],
+    "proposed": [
+      149
+    ],
+    "Dynamic": [
+      150
+    ],
+    "TAM–RBV": [
+      151
+    ],
+    "Asymmetry": [
+      152
+    ],
+    "Framework": [
+      153
+    ],
+    "which": [
+      154
+    ],
+    "synthesizes": [
+      155
+    ],
+    "selective": [
+      156
+    ],
+    "moderation,": [
+      158
+    ],
+    "path-specific": [
+      159
+    ],
+    "nonlinearity": [
+      160
+    ],
+    "user": [
+      163,
+      184
+    ],
+    "without": [
+      165
+    ],
+    "implying": [
+      166
+    ],
+    "longitudinal": [
+      167
+    ],
+    "dynamics.": [
+      168
+    ],
+    "These": [
+      169
+    ],
+    "suggest": [
+      171
+    ],
+    "LPD": [
+      173
+    ],
+    "managers": [
+      174
+    ],
+    "providers": [
+      177
+    ],
+    "should": [
+      178
+    ],
+    "balance": [
+      179
+    ],
+    "system": [
+      180,
+      196
+    ],
+    "usability": [
+      182
+    ],
+    "experience": [
+      185
+    ],
+    "an": [
+      187
+    ],
+    "innovation": [
+      188
+    ],
+    "supportive": [
+      189
+    ],
+    "environment": [
+      191
+    ],
+    "foster": [
+      193
+    ],
+    "digital": [
+      195
+    ],
+    "utilization.": [
+      197
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-12T1446Z",
+    "discovered_on": "2026-12-12",
+    "source": "openalex",
+    "facet": "F3",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22techno-unreliability%22+OR+%22techno-complexity%22+OR+%22technology+hassles%22+OR+%22technical+difficulties%22+OR+%22technical+problems%22+OR+%22system+usability%22+OR+%22enterprise+software%22+OR+%22IT+support%22+OR+%22technische+St%C3%B6rungen%22+OR+%22IT-Support%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-10-17%2Cto_publication_date%3A2026-12-12%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "met",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "met"
+    },
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Consider inclusion",
+    "reason": "The study looks at what drives sustained use of accounting information systems among about 2,100 employees of village credit institutions in Bali. It tests perceived usefulness, ease of use, enjoyment and organisational innovativeness, and it finds all four positively related to continued use. Screening met all four criteria, and I agree. The work context is employees using a work software system, the facet is technology acceptance and usability (F5/F3), the impact is usage (continuance), and the main causes are software usability and usefulness, which are digitally designable. Two points stay open for the reviewer. The abstract does not say whether the staff are white-collar or knowledge workers, which the scope requires, although accounting work suggests they are. The study also has no psychological outcome and treats organisational innovativeness as a moderator, so it sits at the usage-focused edge of the scope."
+  },
+  "decision": {
+    "status": "Rejected",
+    "decided_by": "mrryf",
+    "decided_on": "2026-12-12",
+    "note": "Not approved in the checklist of pull request #29."
+  }
+}

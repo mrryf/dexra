@@ -1,0 +1,632 @@
+{
+  "id": "C-W7225256711",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7225256711",
+  "title": "From Shadow IT to Shadow AI: A Scoping Review of How Embedded AI and Employee Use Increase Cybersecurity and Data Privacy Risk",
+  "authors": [
+    "Jenny Ahn",
+    "Bogdan Pavlyuchenkov",
+    "Lasette Smith",
+    "Paul Wagner",
+    "Robert J Honomichl",
+    "Ryan Straight",
+    "Shengjie Xu"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-11-03",
+  "type": "article",
+  "language": "en",
+  "doi": "10.62915/2472-2707.1334",
+  "url": "https://doi.org/10.62915/2472-2707.1334",
+  "found_on": "Journal of Cybersecurity Education Research and Practice",
+  "abstract_inverted_index": {
+    "The": [
+      0,
+      135,
+      219
+    ],
+    "rapid": [
+      1
+    ],
+    "integration": [
+      2
+    ],
+    "of": [
+      3,
+      23,
+      153,
+      162,
+      167,
+      216
+    ],
+    "artificial": [
+      4
+    ],
+    "intelligence": [
+      5
+    ],
+    "into": [
+      6,
+      98
+    ],
+    "enterprise": [
+      7
+    ],
+    "software": [
+      8
+    ],
+    "has": [
+      9
+    ],
+    "introduced": [
+      10
+    ],
+    "a": [
+      11,
+      78,
+      138,
+      222
+    ],
+    "critical": [
+      12,
+      139
+    ],
+    "governance": [
+      13,
+      193,
+      227
+    ],
+    "challenge:": [
+      14
+    ],
+    "Shadow": [
+      15,
+      36,
+      46
+    ],
+    "AI,": [
+      16
+    ],
+    "the": [
+      17,
+      50,
+      150,
+      213
+    ],
+    "unmanaged": [
+      18
+    ],
+    "and": [
+      19,
+      26,
+      44,
+      52,
+      63,
+      86,
+      100,
+      105,
+      121,
+      132,
+      158,
+      185,
+      201,
+      205,
+      233
+    ],
+    "often": [
+      20
+    ],
+    "invisible": [
+      21
+    ],
+    "adoption": [
+      22
+    ],
+    "AI": [
+      24,
+      47,
+      102,
+      127,
+      144,
+      234
+    ],
+    "tools": [
+      25
+    ],
+    "features": [
+      27
+    ],
+    "by": [
+      28,
+      143
+    ],
+    "employees": [
+      29
+    ],
+    "outside": [
+      30
+    ],
+    "formal": [
+      31
+    ],
+    "IT": [
+      32
+    ],
+    "oversight.": [
+      33
+    ],
+    "Unlike": [
+      34
+    ],
+    "traditional": [
+      35
+    ],
+    "IT,": [
+      37
+    ],
+    "which": [
+      38
+    ],
+    "centers": [
+      39
+    ],
+    "on": [
+      40
+    ],
+    "unauthorized": [
+      41
+    ],
+    "data": [
+      42,
+      59,
+      106,
+      175,
+      196
+    ],
+    "storage": [
+      43
+    ],
+    "infrastructure,": [
+      45
+    ],
+    "operates": [
+      48
+    ],
+    "at": [
+      49
+    ],
+    "knowledge": [
+      51
+    ],
+    "decision-making": [
+      53
+    ],
+    "layer,": [
+      54
+    ],
+    "introducing": [
+      55
+    ],
+    "probabilistic": [
+      56
+    ],
+    "risks": [
+      57,
+      123
+    ],
+    "including": [
+      58,
+      195
+    ],
+    "leakage,": [
+      60,
+      176
+    ],
+    "agentic": [
+      61,
+      181
+    ],
+    "misalignment,": [
+      62
+    ],
+    "indirect": [
+      64
+    ],
+    "prompt": [
+      65,
+      177
+    ],
+    "injection": [
+      66
+    ],
+    "that": [
+      67,
+      191
+    ],
+    "existing": [
+      68,
+      192
+    ],
+    "security": [
+      69,
+      163
+    ],
+    "frameworks": [
+      70
+    ],
+    "are": [
+      71,
+      113,
+      209
+    ],
+    "ill-equipped": [
+      72
+    ],
+    "to": [
+      73,
+      89,
+      129,
+      224
+    ],
+    "address.": [
+      74
+    ],
+    "This": [
+      75
+    ],
+    "paper": [
+      76,
+      220
+    ],
+    "presents": [
+      77
+    ],
+    "Systematic": [
+      79
+    ],
+    "Literature": [
+      80
+    ],
+    "Review": [
+      81
+    ],
+    "(SLR)": [
+      82
+    ],
+    "synthesizing": [
+      83
+    ],
+    "38": [
+      84
+    ],
+    "peer-reviewed": [
+      85
+    ],
+    "industry": [
+      87
+    ],
+    "sources": [
+      88
+    ],
+    "investigate": [
+      90
+    ],
+    "three": [
+      91
+    ],
+    "research": [
+      92
+    ],
+    "questions:": [
+      93
+    ],
+    "how": [
+      94
+    ],
+    "organizational": [
+      95
+    ],
+    "visibility": [
+      96,
+      140
+    ],
+    "gaps": [
+      97
+    ],
+    "embedded": [
+      99,
+      146
+    ],
+    "employee-used": [
+      101
+    ],
+    "increase": [
+      103
+    ],
+    "cybersecurity": [
+      104,
+      110
+    ],
+    "privacy": [
+      107
+    ],
+    "risk;": [
+      108
+    ],
+    "what": [
+      109,
+      122
+    ],
+    "incident": [
+      111,
+      170
+    ],
+    "types": [
+      112,
+      171
+    ],
+    "most": [
+      114
+    ],
+    "commonly": [
+      115
+    ],
+    "associated": [
+      116
+    ],
+    "with": [
+      117,
+      126,
+      212
+    ],
+    "ungoverned": [
+      118
+    ],
+    "AI-enabled": [
+      119
+    ],
+    "applications;": [
+      120
+    ],
+    "employee": [
+      124
+    ],
+    "interactions": [
+      125
+    ],
+    "pose": [
+      128
+    ],
+    "sensitive,": [
+      130
+    ],
+    "proprietary,": [
+      131
+    ],
+    "regulated": [
+      133
+    ],
+    "data.": [
+      134
+    ],
+    "analysis": [
+      136
+    ],
+    "identifies": [
+      137
+    ],
+    "deficit": [
+      141
+    ],
+    "created": [
+      142
+    ],
+    "capabilities": [
+      145
+    ],
+    "within": [
+      147
+    ],
+    "vendor-managed": [
+      148
+    ],
+    "platforms,": [
+      149
+    ],
+    "semantic": [
+      151
+    ],
+    "opacity": [
+      152
+    ],
+    "large": [
+      154
+    ],
+    "language": [
+      155
+    ],
+    "model": [
+      156
+    ],
+    "interactions,": [
+      157
+    ],
+    "employees'": [
+      159
+    ],
+    "utilitarian": [
+      160
+    ],
+    "bypass": [
+      161
+    ],
+    "policies.": [
+      164
+    ],
+    "A": [
+      165
+    ],
+    "taxonomy": [
+      166
+    ],
+    "six": [
+      168
+    ],
+    "AI-specific": [
+      169
+    ],
+    "is": [
+      172
+    ],
+    "presented,": [
+      173
+    ],
+    "encompassing": [
+      174
+    ],
+    "injection,": [
+      178
+    ],
+    "credential": [
+      179
+    ],
+    "compromise,": [
+      180
+    ],
+    "misuse,": [
+      182
+    ],
+    "phishing": [
+      183
+    ],
+    "augmentation,": [
+      184
+    ],
+    "insecure": [
+      186
+    ],
+    "plugin": [
+      187
+    ],
+    "exploitation.": [
+      188
+    ],
+    "Findings": [
+      189
+    ],
+    "demonstrate": [
+      190
+    ],
+    "mechanisms,": [
+      194
+    ],
+    "loss": [
+      197
+    ],
+    "prevention": [
+      198
+    ],
+    "systems,": [
+      199
+    ],
+    "identity": [
+      200
+    ],
+    "access": [
+      202
+    ],
+    "management": [
+      203
+    ],
+    "frameworks,": [
+      204
+    ],
+    "static": [
+      206
+    ],
+    "risk": [
+      207
+    ],
+    "assessments,": [
+      208
+    ],
+    "structurally": [
+      210
+    ],
+    "misaligned": [
+      211
+    ],
+    "dynamic": [
+      214
+    ],
+    "nature": [
+      215
+    ],
+    "generative": [
+      217
+    ],
+    "AI.": [
+      218
+    ],
+    "recommends": [
+      221
+    ],
+    "transition": [
+      223
+    ],
+    "dynamic,": [
+      225
+    ],
+    "risk-based": [
+      226
+    ],
+    "integrating": [
+      228
+    ],
+    "continuous": [
+      229
+    ],
+    "monitoring,": [
+      230
+    ],
+    "cross-functional": [
+      231
+    ],
+    "oversight,": [
+      232
+    ],
+    "TRiSM": [
+      235
+    ],
+    "frameworks.": [
+      236
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-12T1446Z",
+    "discovered_on": "2026-12-12",
+    "source": "openalex",
+    "facet": "F3",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22techno-unreliability%22+OR+%22techno-complexity%22+OR+%22technology+hassles%22+OR+%22technical+difficulties%22+OR+%22technical+problems%22+OR+%22system+usability%22+OR+%22enterprise+software%22+OR+%22IT+support%22+OR+%22technische+St%C3%B6rungen%22+OR+%22IT-Support%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-10-17%2Cto_publication_date%3A2026-12-12%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "met",
+      "facet": "met",
+      "impact": "not_met",
+      "digital_lever": "met"
+    },
+    "exclusion_signals": [],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

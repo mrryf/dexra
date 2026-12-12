@@ -1,0 +1,549 @@
+{
+  "id": "C-W7223445626",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7223445626",
+  "title": "TOXIC LEADERSHIP AND ORGANIZATIONAL CULTURE: RELATIONSHIPS WITH CUSTOMER SERVICE QUALITY",
+  "authors": [
+    "Kelly Barbosa dos Santos",
+    "Najla Nunes dos Santos",
+    "Regina Elaine Benetelli Geron"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-10-24",
+  "type": "article",
+  "language": "en",
+  "doi": "10.51249/gei.v7i05.3286",
+  "url": "https://doi.org/10.51249/gei.v7i05.3286",
+  "found_on": "Revista Gênero e Interdisciplinaridade",
+  "abstract_inverted_index": {
+    "This": [
+      0
+    ],
+    "article": [
+      1
+    ],
+    "examined": [
+      2
+    ],
+    "relationships": [
+      3,
+      88,
+      109
+    ],
+    "among": [
+      4
+    ],
+    "toxic": [
+      5
+    ],
+    "leadership": [
+      6,
+      69
+    ],
+    "practices,": [
+      7
+    ],
+    "organizational": [
+      8,
+      71
+    ],
+    "culture,": [
+      9,
+      72
+    ],
+    "and": [
+      10,
+      22,
+      39,
+      46,
+      56,
+      61,
+      73,
+      83,
+      92,
+      98,
+      101,
+      105,
+      116,
+      134,
+      155,
+      174
+    ],
+    "customer": [
+      11,
+      106,
+      135,
+      196
+    ],
+    "service": [
+      12,
+      99,
+      148,
+      197
+    ],
+    "quality,": [
+      13
+    ],
+    "aiming": [
+      14
+    ],
+    "to": [
+      15,
+      147
+    ],
+    "identify": [
+      16
+    ],
+    "the": [
+      17,
+      25,
+      186,
+      193
+    ],
+    "mechanisms": [
+      18
+    ],
+    "investigated,": [
+      19
+    ],
+    "contextual": [
+      20
+    ],
+    "conditions,": [
+      21
+    ],
+    "limits": [
+      23
+    ],
+    "of": [
+      24,
+      145,
+      172,
+      195
+    ],
+    "evidence.": [
+      26
+    ],
+    "A": [
+      27
+    ],
+    "critical": [
+      28
+    ],
+    "literature": [
+      29
+    ],
+    "review": [
+      30,
+      151,
+      183
+    ],
+    "with": [
+      31
+    ],
+    "qualitative": [
+      32
+    ],
+    "synthesis": [
+      33,
+      51
+    ],
+    "was": [
+      34
+    ],
+    "conducted,": [
+      35
+    ],
+    "drawing": [
+      36
+    ],
+    "on": [
+      37
+    ],
+    "exploratory": [
+      38
+    ],
+    "expanded": [
+      40
+    ],
+    "searches": [
+      41
+    ],
+    "performed": [
+      42
+    ],
+    "between": [
+      43,
+      89,
+      95,
+      102
+    ],
+    "September": [
+      44
+    ],
+    "24": [
+      45
+    ],
+    "26,": [
+      47
+    ],
+    "2026.": [
+      48
+    ],
+    "The": [
+      49,
+      64,
+      85,
+      120,
+      150,
+      161,
+      182
+    ],
+    "main": [
+      50,
+      162
+    ],
+    "included": [
+      52
+    ],
+    "five": [
+      53
+    ],
+    "empirical": [
+      54
+    ],
+    "articles": [
+      55
+    ],
+    "four": [
+      57
+    ],
+    "sources": [
+      58
+    ],
+    "providing": [
+      59
+    ],
+    "conceptual": [
+      60
+    ],
+    "methodological": [
+      62
+    ],
+    "support.": [
+      63
+    ],
+    "analysis": [
+      65,
+      194
+    ],
+    "distinguished": [
+      66
+    ],
+    "abusive": [
+      67,
+      96,
+      130
+    ],
+    "supervision,": [
+      68
+    ],
+    "ostracism,": [
+      70
+    ],
+    "climate,": [
+      74
+    ],
+    "as": [
+      75,
+      77
+    ],
+    "well": [
+      76
+    ],
+    "assessments": [
+      78
+    ],
+    "provided": [
+      79,
+      188
+    ],
+    "by": [
+      80
+    ],
+    "employees,": [
+      81
+    ],
+    "supervisors,": [
+      82
+    ],
+    "customers.": [
+      84
+    ],
+    "studies": [
+      86,
+      187
+    ],
+    "reported": [
+      87
+    ],
+    "supervisory": [
+      90
+    ],
+    "practices": [
+      91
+    ],
+    "employee": [
+      93
+    ],
+    "experiences,": [
+      94
+    ],
+    "supervision": [
+      97
+    ],
+    "performance,": [
+      100
+    ],
+    "cultural": [
+      103,
+      132
+    ],
+    "characteristics": [
+      104
+    ],
+    "satisfaction.": [
+      107
+    ],
+    "These": [
+      108
+    ],
+    "were": [
+      110
+    ],
+    "investigated": [
+      111
+    ],
+    "separately,": [
+      112
+    ],
+    "in": [
+      113,
+      168
+    ],
+    "different": [
+      114,
+      118
+    ],
+    "settings": [
+      115
+    ],
+    "using": [
+      117
+    ],
+    "measures.": [
+      119
+    ],
+    "evidence": [
+      121,
+      176
+    ],
+    "did": [
+      122,
+      138
+    ],
+    "not": [
+      123
+    ],
+    "establish": [
+      124
+    ],
+    "a": [
+      125,
+      141,
+      169,
+      189,
+      200
+    ],
+    "complete": [
+      126
+    ],
+    "causal": [
+      127,
+      202
+    ],
+    "sequence": [
+      128
+    ],
+    "linking": [
+      129
+    ],
+    "leadership,": [
+      131
+    ],
+    "change,": [
+      133
+    ],
+    "experience,": [
+      136
+    ],
+    "nor": [
+      137
+    ],
+    "it": [
+      139
+    ],
+    "support": [
+      140
+    ],
+    "single": [
+      142,
+      201
+    ],
+    "percentage": [
+      143
+    ],
+    "estimate": [
+      144
+    ],
+    "harm": [
+      146
+    ],
+    "quality.": [
+      149
+    ],
+    "clarified": [
+      152
+    ],
+    "these": [
+      153
+    ],
+    "distinctions": [
+      154
+    ],
+    "presented": [
+      156
+    ],
+    "questions": [
+      157
+    ],
+    "for": [
+      158,
+      191
+    ],
+    "managerial": [
+      159
+    ],
+    "diagnosis.": [
+      160
+    ],
+    "limitations": [
+      163
+    ],
+    "involved": [
+      164
+    ],
+    "access-dependent": [
+      165
+    ],
+    "selection,": [
+      166
+    ],
+    "concentration": [
+      167
+    ],
+    "small": [
+      170
+    ],
+    "number": [
+      171
+    ],
+    "settings,": [
+      173
+    ],
+    "insufficient": [
+      175
+    ],
+    "specifically": [
+      177
+    ],
+    "addressing": [
+      178
+    ],
+    "Brazilian": [
+      179
+    ],
+    "business-to-business": [
+      180
+    ],
+    "sales.": [
+      181
+    ],
+    "concluded": [
+      184
+    ],
+    "that": [
+      185
+    ],
+    "basis": [
+      190
+    ],
+    "broadening": [
+      192
+    ],
+    "without": [
+      198
+    ],
+    "supporting": [
+      199
+    ],
+    "explanation": [
+      203
+    ],
+    "or": [
+      204
+    ],
+    "generalizations": [
+      205
+    ],
+    "across": [
+      206
+    ],
+    "all": [
+      207
+    ],
+    "business": [
+      208
+    ],
+    "settings.": [
+      209
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-12T1446Z",
+    "discovered_on": "2026-12-12",
+    "source": "openalex",
+    "facet": "F3",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22techno-unreliability%22+OR+%22techno-complexity%22+OR+%22technology+hassles%22+OR+%22technical+difficulties%22+OR+%22technical+problems%22+OR+%22system+usability%22+OR+%22enterprise+software%22+OR+%22IT+support%22+OR+%22technische+St%C3%B6rungen%22+OR+%22IT-Support%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-10-17%2Cto_publication_date%3A2026-12-12%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "met",
+      "facet": "not_met",
+      "impact": "met",
+      "digital_lever": "not_met"
+    },
+    "exclusion_signals": [],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

@@ -1,0 +1,622 @@
+{
+  "id": "C-W7250213341",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7250213341",
+  "title": "Design and Development of a Camera and GPS-Based Attendance System Using Geofencing Haversine Method",
+  "authors": [
+    "Jimmy Haryansyah Putra",
+    "Dani Dani"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-10",
+  "type": "article",
+  "language": "en",
+  "doi": "10.32877/bt.v9i2.4215",
+  "url": "https://doi.org/10.32877/bt.v9i2.4215",
+  "found_on": "bit-Tech",
+  "abstract_inverted_index": {
+    "Effective": [
+      0
+    ],
+    "attendance": [
+      1,
+      22,
+      39,
+      44,
+      51,
+      64,
+      80,
+      129,
+      170,
+      216,
+      234
+    ],
+    "management": [
+      2
+    ],
+    "is": [
+      3
+    ],
+    "essential": [
+      4
+    ],
+    "in": [
+      5,
+      192
+    ],
+    "human": [
+      6
+    ],
+    "resource": [
+      7
+    ],
+    "practices": [
+      8
+    ],
+    "as": [
+      9,
+      139
+    ],
+    "it": [
+      10
+    ],
+    "influences": [
+      11
+    ],
+    "organizational": [
+      12
+    ],
+    "performance,": [
+      13
+    ],
+    "payroll": [
+      14
+    ],
+    "reliability,": [
+      15
+    ],
+    "and": [
+      16,
+      40,
+      52,
+      60,
+      73,
+      82,
+      102,
+      109,
+      122,
+      134,
+      159,
+      177,
+      187,
+      220,
+      236
+    ],
+    "employee": [
+      17,
+      29
+    ],
+    "evaluation.": [
+      18
+    ],
+    "However,": [
+      19
+    ],
+    "the": [
+      20,
+      33,
+      47,
+      92,
+      115,
+      118,
+      123,
+      136,
+      195,
+      208,
+      225,
+      241
+    ],
+    "previous": [
+      21
+    ],
+    "process": [
+      23,
+      90
+    ],
+    "could": [
+      24
+    ],
+    "not": [
+      25
+    ],
+    "verify": [
+      26
+    ],
+    "whether": [
+      27
+    ],
+    "an": [
+      28
+    ],
+    "was": [
+      30,
+      150
+    ],
+    "physically": [
+      31
+    ],
+    "within": [
+      32,
+      130,
+      240
+    ],
+    "authorized": [
+      34
+    ],
+    "workplace": [
+      35,
+      125
+    ],
+    "area": [
+      36
+    ],
+    "when": [
+      37
+    ],
+    "submitting": [
+      38
+    ],
+    "lacked": [
+      41
+    ],
+    "reliable": [
+      42
+    ],
+    "visual": [
+      43,
+      140
+    ],
+    "evidence,": [
+      45
+    ],
+    "increasing": [
+      46
+    ],
+    "risk": [
+      48
+    ],
+    "of": [
+      49,
+      96,
+      174
+    ],
+    "off-site": [
+      50
+    ],
+    "inaccurate": [
+      53
+    ],
+    "records.": [
+      54
+    ],
+    "This": [
+      55
+    ],
+    "study": [
+      56
+    ],
+    "aims": [
+      57
+    ],
+    "to": [
+      58,
+      77,
+      105
+    ],
+    "design": [
+      59
+    ],
+    "develop": [
+      61
+    ],
+    "a": [
+      62,
+      107,
+      131,
+      229
+    ],
+    "web-based": [
+      63
+    ],
+    "system": [
+      65,
+      99,
+      113,
+      227
+    ],
+    "that": [
+      66,
+      169
+    ],
+    "integrates": [
+      67
+    ],
+    "GPS-based": [
+      68
+    ],
+    "geofencing,": [
+      69
+    ],
+    "Haversine": [
+      70
+    ],
+    "distance": [
+      71,
+      116
+    ],
+    "calculation,": [
+      72
+    ],
+    "camera-based": [
+      74
+    ],
+    "image": [
+      75
+    ],
+    "capture": [
+      76
+    ],
+    "strengthen": [
+      78
+    ],
+    "location-based": [
+      79,
+      233
+    ],
+    "validation": [
+      81,
+      235
+    ],
+    "record": [
+      83,
+      238
+    ],
+    "traceability": [
+      84,
+      239
+    ],
+    "at": [
+      85,
+      155,
+      172,
+      184
+    ],
+    "Guntara": [
+      86
+    ],
+    "office.": [
+      87
+    ],
+    "The": [
+      88,
+      112,
+      166
+    ],
+    "development": [
+      89
+    ],
+    "adopts": [
+      91
+    ],
+    "Waterfall": [
+      93
+    ],
+    "model,": [
+      94
+    ],
+    "consisting": [
+      95
+    ],
+    "requirement": [
+      97
+    ],
+    "analysis,": [
+      98
+    ],
+    "design,": [
+      100
+    ],
+    "implementation,": [
+      101
+    ],
+    "functional": [
+      103,
+      164,
+      230
+    ],
+    "testing": [
+      104,
+      154,
+      161,
+      202
+    ],
+    "ensure": [
+      106
+    ],
+    "systematic": [
+      108
+    ],
+    "structured": [
+      110
+    ],
+    "workflow.": [
+      111
+    ],
+    "calculates": [
+      114
+    ],
+    "between": [
+      117
+    ],
+    "employee’s": [
+      119
+    ],
+    "GPS": [
+      120,
+      214
+    ],
+    "coordinates": [
+      121
+    ],
+    "predefined": [
+      124
+    ],
+    "center": [
+      126
+    ],
+    "point,": [
+      127
+    ],
+    "accepts": [
+      128
+    ],
+    "50-meter": [
+      132
+    ],
+    "radius,": [
+      133
+    ],
+    "stores": [
+      135
+    ],
+    "captured": [
+      137
+    ],
+    "photograph": [
+      138
+    ],
+    "evidence": [
+      141
+    ],
+    "rather": [
+      142
+    ],
+    "than": [
+      143
+    ],
+    "performing": [
+      144
+    ],
+    "automated": [
+      145
+    ],
+    "facial": [
+      146
+    ],
+    "recognition.": [
+      147
+    ],
+    "System": [
+      148
+    ],
+    "evaluation": [
+      149
+    ],
+    "conducted": [
+      151
+    ],
+    "through": [
+      152
+    ],
+    "location-validation": [
+      153
+    ],
+    "four": [
+      156
+    ],
+    "sample": [
+      157
+    ],
+    "points": [
+      158
+    ],
+    "black-box": [
+      160,
+      201
+    ],
+    "across": [
+      162
+    ],
+    "seven": [
+      163,
+      200
+    ],
+    "scenarios.": [
+      165
+    ],
+    "results": [
+      167
+    ],
+    "show": [
+      168
+    ],
+    "requests": [
+      171,
+      183
+    ],
+    "distances": [
+      173
+    ],
+    "1": [
+      175
+    ],
+    "meter": [
+      176
+    ],
+    "15": [
+      178
+    ],
+    "meters": [
+      179,
+      186,
+      189
+    ],
+    "were": [
+      180,
+      190
+    ],
+    "accepted,": [
+      181
+    ],
+    "whereas": [
+      182
+    ],
+    "78": [
+      185
+    ],
+    "900": [
+      188
+    ],
+    "rejected": [
+      191
+    ],
+    "accordance": [
+      193
+    ],
+    "with": [
+      194,
+      207
+    ],
+    "configured": [
+      196
+    ],
+    "geofencing": [
+      197
+    ],
+    "radius.": [
+      198
+    ],
+    "All": [
+      199
+    ],
+    "scenarios": [
+      203
+    ],
+    "produced": [
+      204
+    ],
+    "outputs": [
+      205
+    ],
+    "consistent": [
+      206
+    ],
+    "expected": [
+      209
+    ],
+    "results,": [
+      210
+    ],
+    "covering": [
+      211
+    ],
+    "login": [
+      212
+    ],
+    "validation,": [
+      213
+    ],
+    "access,": [
+      215
+    ],
+    "submission,": [
+      217
+    ],
+    "password": [
+      218
+    ],
+    "changes,": [
+      219
+    ],
+    "report": [
+      221
+    ],
+    "export.": [
+      222
+    ],
+    "In": [
+      223
+    ],
+    "conclusion,": [
+      224
+    ],
+    "developed": [
+      226
+    ],
+    "provides": [
+      228
+    ],
+    "mechanism": [
+      231
+    ],
+    "for": [
+      232
+    ],
+    "strengthens": [
+      237
+    ],
+    "tested": [
+      242
+    ],
+    "environment.": [
+      243
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-12T1446Z",
+    "discovered_on": "2026-12-12",
+    "source": "openalex",
+    "facet": "F3",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22techno-unreliability%22+OR+%22techno-complexity%22+OR+%22technology+hassles%22+OR+%22technical+difficulties%22+OR+%22technical+problems%22+OR+%22system+usability%22+OR+%22enterprise+software%22+OR+%22IT+support%22+OR+%22technische+St%C3%B6rungen%22+OR+%22IT-Support%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-10-17%2Cto_publication_date%3A2026-12-12%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "met",
+      "facet": "met",
+      "impact": "not_met",
+      "digital_lever": "not_met"
+    },
+    "exclusion_signals": [],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

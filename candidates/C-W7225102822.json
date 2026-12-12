@@ -1,0 +1,647 @@
+{
+  "id": "C-W7225102822",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7225102822",
+  "title": "Pre-Deployment Evaluation of SIDOSIR Usability and User Acceptance : A SUS–TAM Study at PT Taspen (Persero) Bogor Branch Office",
+  "authors": [
+    "Ineke Berliana",
+    "Jaka Septiadi"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-10-31",
+  "type": "article",
+  "language": "en",
+  "doi": "10.32520/stmsi.v15i10.6962",
+  "url": "https://doi.org/10.32520/stmsi.v15i10.6962",
+  "found_on": "SISTEMASI",
+  "abstract_inverted_index": {
+    "The": [
+      0,
+      161
+    ],
+    "effective": [
+      1
+    ],
+    "implementation": [
+      2
+    ],
+    "of": [
+      3,
+      26,
+      29,
+      72,
+      114,
+      171,
+      179,
+      234
+    ],
+    "an": [
+      4,
+      40
+    ],
+    "information": [
+      5,
+      41,
+      89,
+      238
+    ],
+    "system": [
+      6,
+      42,
+      247
+    ],
+    "is": [
+      7,
+      50,
+      243
+    ],
+    "determined": [
+      8
+    ],
+    "not": [
+      9,
+      57,
+      196,
+      222
+    ],
+    "only": [
+      10
+    ],
+    "by": [
+      11,
+      17,
+      91,
+      146
+    ],
+    "its": [
+      12,
+      18,
+      75
+    ],
+    "technical": [
+      13
+    ],
+    "quality": [
+      14
+    ],
+    "but": [
+      15,
+      55
+    ],
+    "also": [
+      16
+    ],
+    "alignment": [
+      19
+    ],
+    "with": [
+      20,
+      101,
+      176,
+      203
+    ],
+    "user": [
+      21,
+      27,
+      70
+    ],
+    "needs": [
+      22
+    ],
+    "and": [
+      23,
+      69,
+      117,
+      149,
+      157,
+      186,
+      193
+    ],
+    "the": [
+      24,
+      30,
+      67,
+      84,
+      96,
+      102,
+      229,
+      232,
+      246
+    ],
+    "level": [
+      25
+    ],
+    "acceptance": [
+      28,
+      71
+    ],
+    "technology.": [
+      31
+    ],
+    "PT": [
+      32
+    ],
+    "TASPEN": [
+      33
+    ],
+    "(Persero),": [
+      34
+    ],
+    "Bogor": [
+      35
+    ],
+    "Branch": [
+      36
+    ],
+    "Office,": [
+      37
+    ],
+    "developed": [
+      38
+    ],
+    "SIDOSIR,": [
+      39
+    ],
+    "for": [
+      43,
+      52,
+      181,
+      184,
+      188,
+      219
+    ],
+    "borrowing": [
+      44
+    ],
+    "Dosir": [
+      45
+    ],
+    "(personnel": [
+      46
+    ],
+    "archive)": [
+      47
+    ],
+    "files,": [
+      48
+    ],
+    "which": [
+      49
+    ],
+    "intended": [
+      51
+    ],
+    "mandatory": [
+      53
+    ],
+    "use": [
+      54
+    ],
+    "has": [
+      56,
+      248
+    ],
+    "yet": [
+      58
+    ],
+    "been": [
+      59,
+      249
+    ],
+    "deployed": [
+      60,
+      250
+    ],
+    "operationally.": [
+      61,
+      251
+    ],
+    "This": [
+      62,
+      80
+    ],
+    "study": [
+      63,
+      81
+    ],
+    "aims": [
+      64
+    ],
+    "to": [
+      65,
+      83,
+      198,
+      206
+    ],
+    "evaluate": [
+      66
+    ],
+    "usability": [
+      68,
+      93
+    ],
+    "SIDOSIR": [
+      73,
+      133,
+      165,
+      220
+    ],
+    "before": [
+      74
+    ],
+    "operational": [
+      76
+    ],
+    "deployment": [
+      77
+    ],
+    "(pre-deployment": [
+      78
+    ],
+    "evaluation).": [
+      79
+    ],
+    "contributes": [
+      82
+    ],
+    "literature": [
+      85
+    ],
+    "on": [
+      86
+    ],
+    "mandatory-use": [
+      87,
+      236
+    ],
+    "internal": [
+      88,
+      237
+    ],
+    "systems": [
+      90
+    ],
+    "integrating": [
+      92
+    ],
+    "measurement": [
+      94
+    ],
+    "through": [
+      95,
+      136,
+      142
+    ],
+    "System": [
+      97
+    ],
+    "Usability": [
+      98
+    ],
+    "Scale": [
+      99
+    ],
+    "(SUS)": [
+      100
+    ],
+    "Technology": [
+      103
+    ],
+    "Acceptance": [
+      104
+    ],
+    "Model": [
+      105
+    ],
+    "(TAM)": [
+      106
+    ],
+    "constructs,": [
+      107
+    ],
+    "namely": [
+      108
+    ],
+    "Perceived": [
+      109,
+      112
+    ],
+    "Usefulness": [
+      110
+    ],
+    "(PU),": [
+      111
+    ],
+    "Ease": [
+      113
+    ],
+    "Use": [
+      115
+    ],
+    "(PEOU),": [
+      116
+    ],
+    "Behavioral": [
+      118
+    ],
+    "Intention": [
+      119
+    ],
+    "(BI).": [
+      120
+    ],
+    "A": [
+      121
+    ],
+    "quantitative": [
+      122
+    ],
+    "evaluative": [
+      123
+    ],
+    "approach": [
+      124
+    ],
+    "was": [
+      125
+    ],
+    "employed,": [
+      126
+    ],
+    "involving": [
+      127
+    ],
+    "24": [
+      128
+    ],
+    "employees": [
+      129
+    ],
+    "who": [
+      130
+    ],
+    "were": [
+      131,
+      140,
+      195
+    ],
+    "prospective": [
+      132
+    ],
+    "users,": [
+      134
+    ],
+    "selected": [
+      135
+    ],
+    "total": [
+      137
+    ],
+    "sampling.": [
+      138
+    ],
+    "Data": [
+      139
+    ],
+    "collected": [
+      141
+    ],
+    "system-use": [
+      143
+    ],
+    "scenarios,": [
+      144
+    ],
+    "followed": [
+      145
+    ],
+    "questionnaire": [
+      147
+    ],
+    "administration,": [
+      148
+    ],
+    "analyzed": [
+      150
+    ],
+    "using": [
+      151
+    ],
+    "descriptive": [
+      152
+    ],
+    "statistics,": [
+      153
+    ],
+    "Spearman's": [
+      154
+    ],
+    "rank-order": [
+      155
+    ],
+    "correlation,": [
+      156
+    ],
+    "multiple": [
+      158
+    ],
+    "linear": [
+      159
+    ],
+    "regression.": [
+      160
+    ],
+    "results": [
+      162
+    ],
+    "show": [
+      163
+    ],
+    "that": [
+      164,
+      214
+    ],
+    "achieved": [
+      166
+    ],
+    "a": [
+      167,
+      235
+    ],
+    "mean": [
+      168,
+      177
+    ],
+    "SUS": [
+      169
+    ],
+    "score": [
+      170
+    ],
+    "87.19,": [
+      172
+    ],
+    "classified": [
+      173
+    ],
+    "as": [
+      174
+    ],
+    "\"Excellent,\"": [
+      175
+    ],
+    "scores": [
+      178,
+      218
+    ],
+    "4.66": [
+      180
+    ],
+    "PU,": [
+      182,
+      192
+    ],
+    "4.48": [
+      183
+    ],
+    "PEOU,": [
+      185
+    ],
+    "4.85": [
+      187
+    ],
+    "BI.": [
+      189
+    ],
+    "However,": [
+      190
+    ],
+    "usability,": [
+      191
+    ],
+    "PEOU": [
+      194
+    ],
+    "found": [
+      197
+    ],
+    "have": [
+      199
+    ],
+    "statistically": [
+      200,
+      225
+    ],
+    "significant": [
+      201,
+      226
+    ],
+    "relationships": [
+      202,
+      227
+    ],
+    "or": [
+      204
+    ],
+    "contributions": [
+      205
+    ],
+    "BI": [
+      207
+    ],
+    "(p": [
+      208
+    ],
+    ">": [
+      209
+    ],
+    "0.05).": [
+      210
+    ],
+    "These": [
+      211
+    ],
+    "findings": [
+      212
+    ],
+    "indicate": [
+      213
+    ],
+    "high": [
+      215
+    ],
+    "initial": [
+      216
+    ],
+    "evaluation": [
+      217,
+      242
+    ],
+    "do": [
+      221
+    ],
+    "necessarily": [
+      223
+    ],
+    "reflect": [
+      224
+    ],
+    "among": [
+      228
+    ],
+    "constructs": [
+      230
+    ],
+    "in": [
+      231
+    ],
+    "context": [
+      233
+    ],
+    "system.": [
+      239
+    ],
+    "Therefore,": [
+      240
+    ],
+    "further": [
+      241
+    ],
+    "needed": [
+      244
+    ],
+    "after": [
+      245
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-12T1446Z",
+    "discovered_on": "2026-12-12",
+    "source": "openalex",
+    "facet": "F3",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22techno-unreliability%22+OR+%22techno-complexity%22+OR+%22technology+hassles%22+OR+%22technical+difficulties%22+OR+%22technical+problems%22+OR+%22system+usability%22+OR+%22enterprise+software%22+OR+%22IT+support%22+OR+%22technische+St%C3%B6rungen%22+OR+%22IT-Support%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-10-17%2Cto_publication_date%3A2026-12-12%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "met",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "met"
+    },
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Recommend inclusion",
+    "reason": "The study tests a new internal archive-borrowing system before rollout, using a usability scale and technology-acceptance constructs. The 24 prospective users are employees of a company branch office. It examines system usability (facet F3) as the digital cause and usage-related effects (perceived usefulness, ease of use and intention to use) as the impact. All four criteria are met, and no exclusion applies. The abstract does not explicitly call the staff white-collar, but office staff handling personnel archives plausibly fit. The sample is small, the system is not yet in operational use, and the study measures acceptance rather than psychological strain. None of this takes it outside the scope's usage-related impact type."
+  },
+  "decision": {
+    "status": "Rejected",
+    "decided_by": "mrryf",
+    "decided_on": "2026-12-12",
+    "note": "Not approved in the checklist of pull request #29."
+  }
+}

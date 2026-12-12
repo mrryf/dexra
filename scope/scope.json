@@ -1,5 +1,5 @@
 {
-  "scope_version": "0.3",
+  "scope_version": "0.4",
   "scope_date": "2026-12-12",
   "core": {
     "statement": "The digital workplace and its psychological effects on employees.",
@@ -49,19 +49,19 @@
       "id": "F1",
       "name": "Digitaler Arbeitsplatz gesamthaft",
       "covers": "The digital work environment as a whole.",
-      "search_terms": ["digital workplace", "digital work", "digitalization of work", "workplace digitalization", "workplace digitization", "digital transformation", "digital employee experience", "digitaler Arbeitsplatz", "digitale Arbeit", "Digitalisierung der Arbeit"]
+      "search_terms": ["digital workplace", "digital work", "digitalization of work", "workplace digitalization", "workplace digitization", "digital employee experience", "digitaler Arbeitsplatz", "digitale Arbeit", "Digitalisierung der Arbeit"]
     },
     {
       "id": "F2",
       "name": "KI in der Wissensarbeit",
       "covers": "AI tools that change the work.",
-      "search_terms": ["generative AI", "generative artificial intelligence", "AI assistant", "AI adoption", "human-AI collaboration", "AI anxiety", "AI awareness", "algorithmic management", "generative KI", "künstliche Intelligenz"]
+      "search_terms": ["generative AI", "generative artificial intelligence", "AI assistant", "AI adoption", "human-AI collaboration", "algorithmic management", "generative KI", "künstliche Intelligenz"]
     },
     {
       "id": "F3",
       "name": "Geräte, Systeme und Zuverlässigkeit",
       "covers": "Hardware, software, usability, outages, support.",
-      "search_terms": ["techno-unreliability", "techno-complexity", "technology hassles", "technical difficulties", "technical problems", "system usability", "enterprise software", "IT support", "technische Störungen", "IT-Support"]
+      "search_terms": ["techno-unreliability", "techno-complexity", "technology hassles", "technical difficulties", "technical problems", "enterprise software", "IT support", "technostress", "technische Störungen", "IT-Support"]
     },
     {
       "id": "F4",

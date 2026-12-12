@@ -1,0 +1,774 @@
+{
+  "id": "C-W7247694016",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7247694016",
+  "title": "Intellectual Capital and Operational Performance of Bakery Businesses in Mbarara City, Uganda",
+  "authors": [
+    "Brian Kaala",
+    "John Baguma Kule",
+    "Baluku Watsema"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-07",
+  "type": "article",
+  "language": "en",
+  "doi": "10.37284/eajbe.9.4.6497",
+  "url": "https://doi.org/10.37284/eajbe.9.4.6497",
+  "found_on": "East African Journal of Business and Economics",
+  "abstract_inverted_index": {
+    "Purpose:": [
+      0
+    ],
+    "This": [
+      1
+    ],
+    "study": [
+      2,
+      259
+    ],
+    "examined": [
+      3
+    ],
+    "the": [
+      4,
+      123,
+      225
+    ],
+    "relationship": [
+      5,
+      198
+    ],
+    "between": [
+      6
+    ],
+    "intellectual": [
+      7
+    ],
+    "capital": [
+      8,
+      169,
+      193,
+      284
+    ],
+    "and": [
+      9,
+      27,
+      33,
+      41,
+      65,
+      68,
+      75,
+      92,
+      112,
+      133,
+      151,
+      208,
+      242,
+      246,
+      254,
+      282,
+      296
+    ],
+    "operational": [
+      10,
+      113,
+      181,
+      200,
+      211,
+      286
+    ],
+    "performance": [
+      11,
+      182,
+      201,
+      212
+    ],
+    "of": [
+      12,
+      72,
+      128,
+      224
+    ],
+    "bakery": [
+      13,
+      32,
+      86,
+      114,
+      264
+    ],
+    "businesses": [
+      14,
+      115
+    ],
+    "in": [
+      15,
+      30,
+      85,
+      117,
+      155,
+      266,
+      274
+    ],
+    "Mbarara": [
+      16,
+      118
+    ],
+    "City,": [
+      17
+    ],
+    "Uganda.": [
+      18
+    ],
+    "The": [
+      19,
+      258
+    ],
+    "inquiry": [
+      20
+    ],
+    "was": [
+      21,
+      107,
+      164,
+      170,
+      183
+    ],
+    "motivated": [
+      22
+    ],
+    "by": [
+      23
+    ],
+    "persistent": [
+      24
+    ],
+    "productivity,": [
+      25
+    ],
+    "quality,": [
+      26
+    ],
+    "supply-chain": [
+      28,
+      297
+    ],
+    "constraints": [
+      29
+    ],
+    "Uganda’s": [
+      31,
+      48
+    ],
+    "wider": [
+      34
+    ],
+    "manufacturing": [
+      35
+    ],
+    "SME": [
+      36
+    ],
+    "sector": [
+      37
+    ],
+    "despite": [
+      38
+    ],
+    "growing": [
+      39
+    ],
+    "entrepreneurship": [
+      40
+    ],
+    "policy": [
+      42
+    ],
+    "support.": [
+      43
+    ],
+    "National": [
+      44,
+      50
+    ],
+    "evidence": [
+      45,
+      80,
+      160,
+      235,
+      262
+    ],
+    "shows": [
+      46
+    ],
+    "that": [
+      47,
+      237,
+      271,
+      279
+    ],
+    "2024": [
+      49
+    ],
+    "Entrepreneurship": [
+      51
+    ],
+    "Index": [
+      52
+    ],
+    "stood": [
+      53
+    ],
+    "at": [
+      54,
+      122
+    ],
+    "57%,": [
+      55
+    ],
+    "while": [
+      56,
+      157,
+      244
+    ],
+    "business": [
+      57
+    ],
+    "linkages": [
+      58
+    ],
+    "scored": [
+      59
+    ],
+    "only": [
+      60
+    ],
+    "24%,": [
+      61
+    ],
+    "technology": [
+      62
+    ],
+    "adoption": [
+      63
+    ],
+    "35%,": [
+      64
+    ],
+    "internal": [
+      66
+    ],
+    "processes": [
+      67
+    ],
+    "systems": [
+      69
+    ],
+    "62%": [
+      70
+    ],
+    "(Ministry": [
+      71
+    ],
+    "Trade,": [
+      73
+    ],
+    "Industry": [
+      74
+    ],
+    "Cooperatives": [
+      76
+    ],
+    "[MTIC],": [
+      77
+    ],
+    "2025).": [
+      78
+    ],
+    "Sector-specific": [
+      79
+    ],
+    "further": [
+      81
+    ],
+    "documents": [
+      82
+    ],
+    "a": [
+      83,
+      195,
+      269
+    ],
+    "gap": [
+      84
+    ],
+    "skills,": [
+      87
+    ],
+    "equipment,": [
+      88
+    ],
+    "standards": [
+      89
+    ],
+    "awareness,": [
+      90
+    ],
+    "automation,": [
+      91
+    ],
+    "documentation": [
+      93
+    ],
+    "(Muyanja,": [
+      94
+    ],
+    "2024;": [
+      95
+    ],
+    "Ngonzi,": [
+      96
+    ],
+    "2026).": [
+      97
+    ],
+    "Design:": [
+      98
+    ],
+    "A": [
+      99,
+      126
+    ],
+    "non-experimental": [
+      100
+    ],
+    "cross-sectional": [
+      101
+    ],
+    "survey": [
+      102
+    ],
+    "design": [
+      103
+    ],
+    "with": [
+      104,
+      199
+    ],
+    "mixed-methods": [
+      105
+    ],
+    "integration": [
+      106
+    ],
+    "used.": [
+      108
+    ],
+    "All": [
+      109
+    ],
+    "twelve": [
+      110
+    ],
+    "registered": [
+      111
+    ],
+    "identified": [
+      116
+    ],
+    "City": [
+      119
+    ],
+    "were": [
+      120,
+      131,
+      137
+    ],
+    "included": [
+      121
+    ],
+    "organisational": [
+      124
+    ],
+    "level.": [
+      125
+    ],
+    "total": [
+      127
+    ],
+    "180": [
+      129
+    ],
+    "questionnaires": [
+      130
+    ],
+    "administered,": [
+      132
+    ],
+    "160": [
+      134
+    ],
+    "usable": [
+      135
+    ],
+    "responses": [
+      136
+    ],
+    "analysed,": [
+      138
+    ],
+    "representing": [
+      139
+    ],
+    "an": [
+      140
+    ],
+    "89%": [
+      141
+    ],
+    "response": [
+      142
+    ],
+    "rate.": [
+      143
+    ],
+    "Quantitative": [
+      144
+    ],
+    "analysis": [
+      145
+    ],
+    "used": [
+      146
+    ],
+    "descriptive": [
+      147
+    ],
+    "statistics,": [
+      148
+    ],
+    "Pearson": [
+      149
+    ],
+    "correlation,": [
+      150
+    ],
+    "simple": [
+      152
+    ],
+    "linear": [
+      153
+    ],
+    "regression": [
+      154
+    ],
+    "SPSS,": [
+      156
+    ],
+    "qualitative": [
+      158
+    ],
+    "interview": [
+      159
+    ],
+    "from": [
+      161,
+      263
+    ],
+    "operations": [
+      162
+    ],
+    "managers": [
+      163
+    ],
+    "analysed": [
+      165
+    ],
+    "thematically.": [
+      166
+    ],
+    "Findings:": [
+      167
+    ],
+    "Intellectual": [
+      168,
+      192
+    ],
+    "rated": [
+      171
+    ],
+    "relatively": [
+      172
+    ],
+    "highly": [
+      173
+    ],
+    "(M": [
+      174,
+      186
+    ],
+    "=": [
+      175,
+      178,
+      187,
+      190,
+      203,
+      214,
+      217,
+      228,
+      232
+    ],
+    "4.11,": [
+      176
+    ],
+    "SD": [
+      177,
+      189
+    ],
+    "0.78),": [
+      179
+    ],
+    "whereas": [
+      180
+    ],
+    "comparatively": [
+      184
+    ],
+    "weak": [
+      185
+    ],
+    "2.71,": [
+      188
+    ],
+    "0.79).": [
+      191
+    ],
+    "had": [
+      194
+    ],
+    "strong": [
+      196
+    ],
+    "positive": [
+      197
+    ],
+    "(r": [
+      202
+    ],
+    ".721,": [
+      204,
+      215
+    ],
+    "p": [
+      205,
+      219
+    ],
+    "<": [
+      206,
+      220
+    ],
+    ".01)": [
+      207
+    ],
+    "significantly": [
+      209
+    ],
+    "predicted": [
+      210
+    ],
+    "(β": [
+      213
+    ],
+    "t": [
+      216
+    ],
+    "13.094,": [
+      218
+    ],
+    ".001),": [
+      221
+    ],
+    "explaining": [
+      222
+    ],
+    "52.0%": [
+      223
+    ],
+    "variance": [
+      226
+    ],
+    "(R²": [
+      227
+    ],
+    ".520;": [
+      229
+    ],
+    "adjusted": [
+      230
+    ],
+    "R²": [
+      231
+    ],
+    ".517).": [
+      233
+    ],
+    "Qualitative": [
+      234
+    ],
+    "showed": [
+      236
+    ],
+    "employee": [
+      238
+    ],
+    "competence": [
+      239
+    ],
+    "reduced": [
+      240
+    ],
+    "errors": [
+      241
+    ],
+    "wastage,": [
+      243
+    ],
+    "supplier": [
+      245
+    ],
+    "customer": [
+      247
+    ],
+    "relationships": [
+      248
+    ],
+    "improved": [
+      249
+    ],
+    "input": [
+      250
+    ],
+    "availability,": [
+      251
+    ],
+    "quality": [
+      252,
+      294
+    ],
+    "consistency,": [
+      253
+    ],
+    "market": [
+      255
+    ],
+    "responsiveness.": [
+      256
+    ],
+    "Originality:": [
+      257
+    ],
+    "provides": [
+      260
+    ],
+    "context-specific": [
+      261
+    ],
+    "SMEs": [
+      265
+    ],
+    "Western": [
+      267
+    ],
+    "Uganda,": [
+      268
+    ],
+    "setting": [
+      270
+    ],
+    "remains": [
+      272
+    ],
+    "underrepresented": [
+      273
+    ],
+    "intellectual-capital": [
+      275
+    ],
+    "research.": [
+      276
+    ],
+    "It": [
+      277
+    ],
+    "demonstrates": [
+      278
+    ],
+    "human,": [
+      280
+    ],
+    "structural,": [
+      281
+    ],
+    "relational": [
+      283
+    ],
+    "are": [
+      285
+    ],
+    "resources": [
+      287
+    ],
+    "whose": [
+      288
+    ],
+    "effective": [
+      289
+    ],
+    "deployment": [
+      290
+    ],
+    "can": [
+      291
+    ],
+    "improve": [
+      292
+    ],
+    "production,": [
+      293
+    ],
+    "control,": [
+      295
+    ],
+    "efficiency.": [
+      298
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-12T1749Z",
+    "discovered_on": "2026-12-12",
+    "source": "openalex",
+    "facet": "F5",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22digital+literacy%22+OR+%22digital+skills%22+OR+%22digital+competence%22+OR+%22employee+training%22+OR+%22technology+acceptance%22+OR+%22technology+adoption%22+OR+%22knowledge+management%22+OR+intranet+OR+%22digitale+Kompetenz%22+OR+%22digitale+Kompetenzen%22+OR+Wissensmanagement%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-12-05%2Cto_publication_date%3A2026-12-12%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "not_met",
+      "facet": "not_met",
+      "impact": "met",
+      "digital_lever": "not_met"
+    },
+    "exclusion_signals": [
+      "wrong_population"
+    ],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

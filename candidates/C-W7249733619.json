@@ -1,0 +1,443 @@
+{
+  "id": "C-W7249733619",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7249733619",
+  "title": "Secure and Observable Retrieval-Augmented Generation for Enterprise Knowledge Management: A Review and an RBAC, Guardrails and Monitoring Approach",
+  "authors": [
+    "Pratik Patil",
+    "Nishant More",
+    "Gauri Patil",
+    "Bhavika Patil",
+    "Pooja Thengal"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-09",
+  "type": "article",
+  "language": "en",
+  "doi": "10.64388/ire1726629",
+  "url": "https://doi.org/10.64388/ire1726629",
+  "found_on": "Iconic Research and Engineering Journals",
+  "abstract_inverted_index": {
+    "In": [
+      0
+    ],
+    "this": [
+      1,
+      155
+    ],
+    "paper": [
+      2,
+      136,
+      156
+    ],
+    "we": [
+      3
+    ],
+    "present": [
+      4,
+      35
+    ],
+    "a": [
+      5,
+      25,
+      36,
+      39,
+      138
+    ],
+    "review": [
+      6
+    ],
+    "of": [
+      7,
+      58,
+      92,
+      154
+    ],
+    "six": [
+      8
+    ],
+    "related": [
+      9
+    ],
+    "works": [
+      10
+    ],
+    "on": [
+      11,
+      55
+    ],
+    "Retrieval-Augmented": [
+      12
+    ],
+    "Generation": [
+      13
+    ],
+    "(RAG),": [
+      14
+    ],
+    "Role-Based": [
+      15
+    ],
+    "Access": [
+      16
+    ],
+    "Control": [
+      17
+    ],
+    "(RBAC)": [
+      18
+    ],
+    "and": [
+      19,
+      34,
+      41,
+      60,
+      63,
+      74,
+      85,
+      90,
+      95,
+      109,
+      118,
+      131,
+      141
+    ],
+    "LLM": [
+      20
+    ],
+    "Security.": [
+      21
+    ],
+    "We": [
+      22,
+      102
+    ],
+    "then": [
+      23
+    ],
+    "identify": [
+      24
+    ],
+    "research": [
+      26
+    ],
+    "gap": [
+      27
+    ],
+    "in": [
+      28,
+      159
+    ],
+    "current": [
+      29
+    ],
+    "enterprise": [
+      30
+    ],
+    "grade": [
+      31
+    ],
+    "RAG": [
+      32,
+      43,
+      59,
+      100
+    ],
+    "architectures": [
+      33
+    ],
+    "design": [
+      37,
+      52
+    ],
+    "for": [
+      38,
+      45,
+      66,
+      77,
+      114
+    ],
+    "secure": [
+      40
+    ],
+    "observable": [
+      42
+    ],
+    "architecture": [
+      44,
+      122
+    ],
+    "Enterprise": [
+      46
+    ],
+    "Knowledge": [
+      47
+    ],
+    "Management": [
+      48
+    ],
+    "(EKM).": [
+      49
+    ],
+    "Our": [
+      50
+    ],
+    "proposed": [
+      51,
+      121
+    ],
+    "is": [
+      53,
+      123,
+      137
+    ],
+    "based": [
+      54
+    ],
+    "the": [
+      56,
+      68,
+      79,
+      82,
+      86,
+      98,
+      120
+    ],
+    "foundations": [
+      57
+    ],
+    "its": [
+      61
+    ],
+    "limitations,": [
+      62
+    ],
+    "incorporates": [
+      64
+    ],
+    "RBAC": [
+      65
+    ],
+    "filtering": [
+      67
+    ],
+    "retrieved": [
+      69,
+      83
+    ],
+    "passages,": [
+      70
+    ],
+    "input,": [
+      71
+    ],
+    "retrieval,": [
+      72
+    ],
+    "output": [
+      73
+    ],
+    "policy-based": [
+      75
+    ],
+    "guardrails": [
+      76
+    ],
+    "validating": [
+      78
+    ],
+    "user": [
+      80,
+      105
+    ],
+    "query,": [
+      81
+    ],
+    "passages": [
+      84
+    ],
+    "model": [
+      87
+    ],
+    "generated": [
+      88
+    ],
+    "response,": [
+      89
+    ],
+    "monitoring": [
+      91
+    ],
+    "events,": [
+      93
+    ],
+    "metrics": [
+      94
+    ],
+    "traces": [
+      96
+    ],
+    "across": [
+      97
+    ],
+    "entire": [
+      99
+    ],
+    "pipeline.": [
+      101
+    ],
+    "consider": [
+      103
+    ],
+    "three": [
+      104
+    ],
+    "roles": [
+      106
+    ],
+    "Admin,": [
+      107
+    ],
+    "Manager": [
+      108
+    ],
+    "Employee.": [
+      110
+    ],
+    "A": [
+      111
+    ],
+    "nine-phase": [
+      112
+    ],
+    "methodology": [
+      113
+    ],
+    "designing,": [
+      115
+    ],
+    "implementing,": [
+      116
+    ],
+    "testing": [
+      117
+    ],
+    "evaluating": [
+      119
+    ],
+    "presented,": [
+      124
+    ],
+    "along": [
+      125
+    ],
+    "with": [
+      126
+    ],
+    "ten": [
+      127
+    ],
+    "security": [
+      128
+    ],
+    "test": [
+      129
+    ],
+    "cases": [
+      130
+    ],
+    "eight": [
+      132
+    ],
+    "performance": [
+      133
+    ],
+    "measures.": [
+      134
+    ],
+    "This": [
+      135
+    ],
+    "design-level": [
+      139
+    ],
+    "contribution": [
+      140
+    ],
+    "does": [
+      142
+    ],
+    "not": [
+      143
+    ],
+    "include": [
+      144
+    ],
+    "any": [
+      145
+    ],
+    "dataset,": [
+      146
+    ],
+    "execution": [
+      147
+    ],
+    "logs": [
+      148
+    ],
+    "or": [
+      149
+    ],
+    "measured": [
+      150
+    ],
+    "results.": [
+      151
+    ],
+    "The": [
+      152
+    ],
+    "limits": [
+      153
+    ],
+    "are": [
+      157
+    ],
+    "listed": [
+      158
+    ],
+    "Section": [
+      160
+    ],
+    "13.": [
+      161
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-12T1749Z",
+    "discovered_on": "2026-12-12",
+    "source": "openalex",
+    "facet": "F5",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22digital+literacy%22+OR+%22digital+skills%22+OR+%22digital+competence%22+OR+%22employee+training%22+OR+%22technology+acceptance%22+OR+%22technology+adoption%22+OR+%22knowledge+management%22+OR+intranet+OR+%22digitale+Kompetenz%22+OR+%22digitale+Kompetenzen%22+OR+Wissensmanagement%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-12-05%2Cto_publication_date%3A2026-12-12%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "unclear",
+      "facet": "unclear",
+      "impact": "not_met",
+      "digital_lever": "not_met"
+    },
+    "exclusion_signals": [],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

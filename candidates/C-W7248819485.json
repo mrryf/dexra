@@ -1,0 +1,582 @@
+{
+  "id": "C-W7248819485",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7248819485",
+  "title": "The Moderation Role of Knowledge Management in the Adoption of Sustainable Waste Management Behaviour in Sabah’s Palm Oil Industry: A Theory of Planned Behaviour Approach",
+  "authors": [
+    "Che Wan Nur Safraa",
+    "Albattat Ahmad",
+    "Jeong Chun Phuoc",
+    "Nodira Rustamovna Rustamova",
+    "Tareq Nael Hashem",
+    "Kumaresu Murugasu @ Murugesi"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-08",
+  "type": "article",
+  "language": "en",
+  "doi": "10.47836/pjssh.34.6.23",
+  "url": "https://doi.org/10.47836/pjssh.34.6.23",
+  "found_on": "Pertanika journal of social science & humanities",
+  "abstract_inverted_index": {
+    "The": [
+      0,
+      31,
+      141,
+      170,
+      184,
+      211
+    ],
+    "study": [
+      1
+    ],
+    "seeks": [
+      2
+    ],
+    "to": [
+      3,
+      12,
+      34,
+      86,
+      100,
+      128,
+      168
+    ],
+    "analyse": [
+      4,
+      101
+    ],
+    "the": [
+      5,
+      36,
+      51,
+      71,
+      74,
+      102,
+      108,
+      116,
+      124,
+      176,
+      180,
+      195,
+      202,
+      214,
+      226
+    ],
+    "operational": [
+      6
+    ],
+    "efficiency": [
+      7
+    ],
+    "and": [
+      8,
+      46,
+      105,
+      120,
+      175,
+      200,
+      234
+    ],
+    "environmental": [
+      9
+    ],
+    "issues": [
+      10
+    ],
+    "related": [
+      11
+    ],
+    "waste": [
+      13,
+      55,
+      188,
+      206,
+      238
+    ],
+    "management": [
+      14,
+      56,
+      63,
+      173,
+      189,
+      207,
+      222
+    ],
+    "in": [
+      15,
+      27,
+      91,
+      156,
+      191,
+      209
+    ],
+    "Sabah's": [
+      16
+    ],
+    "palm": [
+      17,
+      28,
+      89,
+      215
+    ],
+    "oil": [
+      18,
+      29,
+      88,
+      216
+    ],
+    "industry,": [
+      19
+    ],
+    "focusing": [
+      20
+    ],
+    "on": [
+      21,
+      149
+    ],
+    "Sustainable": [
+      22
+    ],
+    "Waste": [
+      23
+    ],
+    "Management": [
+      24
+    ],
+    "(SWM)": [
+      25,
+      57
+    ],
+    "practices": [
+      26,
+      125
+    ],
+    "mills.": [
+      30
+    ],
+    "research": [
+      32
+    ],
+    "aims": [
+      33
+    ],
+    "clarify": [
+      35
+    ],
+    "impact": [
+      37
+    ],
+    "of": [
+      38,
+      53,
+      73,
+      76,
+      111,
+      123,
+      186,
+      197,
+      204,
+      213,
+      223,
+      228
+    ],
+    "psychological": [
+      39
+    ],
+    "constructs—namely": [
+      40
+    ],
+    "attitude": [
+      41
+    ],
+    "(ATT),": [
+      42
+    ],
+    "subjective": [
+      43,
+      232
+    ],
+    "norm": [
+      44
+    ],
+    "(SN),": [
+      45
+    ],
+    "perceived": [
+      47,
+      229
+    ],
+    "behavioural": [
+      48,
+      230
+    ],
+    "control": [
+      49
+    ],
+    "(PBC)—on": [
+      50
+    ],
+    "implementation": [
+      52
+    ],
+    "sustainable": [
+      54,
+      182,
+      237
+    ],
+    "by": [
+      58,
+      82,
+      158
+    ],
+    "senior": [
+      59
+    ],
+    "management,": [
+      60
+    ],
+    "with": [
+      61,
+      139,
+      220
+    ],
+    "knowledge": [
+      62,
+      161,
+      172,
+      177
+    ],
+    "(KM)": [
+      64
+    ],
+    "acting": [
+      65
+    ],
+    "as": [
+      66,
+      131
+    ],
+    "a": [
+      67,
+      145
+    ],
+    "moderating": [
+      68,
+      147
+    ],
+    "variable": [
+      69,
+      143
+    ],
+    "within": [
+      70
+    ],
+    "framework": [
+      72
+    ],
+    "theory": [
+      75
+    ],
+    "planned": [
+      77
+    ],
+    "behaviour": [
+      78
+    ],
+    "(TPB).": [
+      79
+    ],
+    "Data": [
+      80
+    ],
+    "collected": [
+      81
+    ],
+    "distributing": [
+      83
+    ],
+    "structured": [
+      84
+    ],
+    "questionnaires": [
+      85
+    ],
+    "133": [
+      87
+    ],
+    "enterprises": [
+      90
+    ],
+    "Sabah.": [
+      92
+    ],
+    "We": [
+      93
+    ],
+    "employed": [
+      94
+    ],
+    "Smart": [
+      95
+    ],
+    "PLS": [
+      96
+    ],
+    "structural": [
+      97
+    ],
+    "equation": [
+      98
+    ],
+    "modelling": [
+      99
+    ],
+    "data.": [
+      103
+    ],
+    "SN": [
+      104
+    ],
+    "PBC": [
+      106
+    ],
+    "were": [
+      107,
+      126
+    ],
+    "principal": [
+      109
+    ],
+    "predictors": [
+      110
+    ],
+    "SWM": [
+      112,
+      157
+    ],
+    "adoption,": [
+      113
+    ],
+    "signifying": [
+      114
+    ],
+    "that": [
+      115,
+      152
+    ],
+    "most": [
+      117
+    ],
+    "prominent": [
+      118
+    ],
+    "cultural": [
+      119
+    ],
+    "social": [
+      121
+    ],
+    "attributes": [
+      122
+    ],
+    "linked": [
+      127
+    ],
+    "PBC.": [
+      129
+    ],
+    "ATT,": [
+      130,
+      150
+    ],
+    "an": [
+      132
+    ],
+    "independent": [
+      133
+    ],
+    "variable,": [
+      134
+    ],
+    "exhibited": [
+      135,
+      144
+    ],
+    "no": [
+      136
+    ],
+    "significant": [
+      137,
+      146
+    ],
+    "correlation": [
+      138
+    ],
+    "SWM.": [
+      140
+    ],
+    "KM": [
+      142
+    ],
+    "effect": [
+      148
+    ],
+    "indicating": [
+      151
+    ],
+    "KB": [
+      153
+    ],
+    "enhanced": [
+      154,
+      179,
+      221
+    ],
+    "ATT": [
+      155
+    ],
+    "modifying": [
+      159
+    ],
+    "current": [
+      160,
+      181
+    ],
+    "work,": [
+      162
+    ],
+    "therefore": [
+      163
+    ],
+    "limiting": [
+      164
+    ],
+    "information": [
+      165
+    ],
+    "accessibility": [
+      166
+    ],
+    "relative": [
+      167
+    ],
+    "others.": [
+      169
+    ],
+    "available": [
+      171
+    ],
+    "systems": [
+      174
+    ],
+    "work": [
+      178
+    ],
+    "habits.": [
+      183
+    ],
+    "examination": [
+      185
+    ],
+    "solid": [
+      187,
+      205
+    ],
+    "methods": [
+      190
+    ],
+    "Sabah": [
+      192
+    ],
+    "would": [
+      193,
+      218
+    ],
+    "facilitate": [
+      194
+    ],
+    "formulation": [
+      196
+    ],
+    "new": [
+      198
+    ],
+    "regulations": [
+      199,
+      235
+    ],
+    "enhance": [
+      201
+    ],
+    "understanding": [
+      203
+    ],
+    "operations": [
+      208
+    ],
+    "TPB.": [
+      210
+    ],
+    "sustainability": [
+      212
+    ],
+    "business": [
+      217
+    ],
+    "improve": [
+      219
+    ],
+    "information,": [
+      224
+    ],
+    "including": [
+      225
+    ],
+    "establishment": [
+      227
+    ],
+    "control,": [
+      231
+    ],
+    "norms,": [
+      233
+    ],
+    "for": [
+      236
+    ],
+    "management.": [
+      239
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-12T1749Z",
+    "discovered_on": "2026-12-12",
+    "source": "openalex",
+    "facet": "F5",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22digital+literacy%22+OR+%22digital+skills%22+OR+%22digital+competence%22+OR+%22employee+training%22+OR+%22technology+acceptance%22+OR+%22technology+adoption%22+OR+%22knowledge+management%22+OR+intranet+OR+%22digitale+Kompetenz%22+OR+%22digitale+Kompetenzen%22+OR+Wissensmanagement%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-12-05%2Cto_publication_date%3A2026-12-12%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "not_met",
+      "facet": "not_met",
+      "impact": "not_met",
+      "digital_lever": "not_met"
+    },
+    "exclusion_signals": [
+      "wrong_population"
+    ],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

@@ -1,0 +1,670 @@
+{
+  "id": "C-W7248843915",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7248843915",
+  "title": "FinTech and employee-perceived service delivery performance in private commercial banks of Bangladesh: An employee-level study",
+  "authors": [
+    "Kazi Saifur Rahman"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-07",
+  "type": "article",
+  "language": "en",
+  "doi": "10.69517/jbhm.2026.02.01.0004",
+  "url": "https://doi.org/10.69517/jbhm.2026.02.01.0004",
+  "found_on": null,
+  "abstract_inverted_index": {
+    "Digitalization": [
+      0
+    ],
+    "is": [
+      1
+    ],
+    "transforming": [
+      2
+    ],
+    "commercial": [
+      3,
+      30
+    ],
+    "banking,": [
+      4
+    ],
+    "but": [
+      5
+    ],
+    "technology": [
+      6
+    ],
+    "alone": [
+      7
+    ],
+    "does": [
+      8
+    ],
+    "not": [
+      9,
+      173
+    ],
+    "ensure": [
+      10
+    ],
+    "improved": [
+      11
+    ],
+    "employee": [
+      12,
+      37,
+      141
+    ],
+    "service": [
+      13,
+      24
+    ],
+    "performance.": [
+      14
+    ],
+    "This": [
+      15
+    ],
+    "study": [
+      16,
+      208
+    ],
+    "examines": [
+      17
+    ],
+    "six": [
+      18,
+      170
+    ],
+    "independent-variable": [
+      19
+    ],
+    "domains": [
+      20
+    ],
+    "associated": [
+      21,
+      148
+    ],
+    "with": [
+      22,
+      149
+    ],
+    "employee-perceived": [
+      23
+    ],
+    "delivery": [
+      25
+    ],
+    "performance": [
+      26
+    ],
+    "in": [
+      27,
+      73,
+      110,
+      222
+    ],
+    "Bangladesh’s": [
+      28,
+      223
+    ],
+    "private": [
+      29,
+      224
+    ],
+    "banks.": [
+      31
+    ],
+    "FinTech": [
+      32,
+      136
+    ],
+    "adoption": [
+      33,
+      137
+    ],
+    "intention,": [
+      34,
+      138
+    ],
+    "relative": [
+      35,
+      139
+    ],
+    "advantage,": [
+      36,
+      140
+    ],
+    "convenience": [
+      38,
+      142
+    ],
+    "and": [
+      39,
+      51,
+      77,
+      86,
+      98,
+      127,
+      143,
+      196,
+      218,
+      238,
+      246
+    ],
+    "technical": [
+      40,
+      144,
+      234
+    ],
+    "support": [
+      41,
+      145
+    ],
+    "were": [
+      42,
+      53,
+      84,
+      100,
+      133,
+      146,
+      172
+    ],
+    "specified": [
+      43
+    ],
+    "as": [
+      44
+    ],
+    "individual": [
+      45
+    ],
+    "predictors,": [
+      46
+    ],
+    "while": [
+      47
+    ],
+    "human": [
+      48,
+      156
+    ],
+    "resource": [
+      49,
+      157
+    ],
+    "competency": [
+      50,
+      158
+    ],
+    "technostress": [
+      52
+    ],
+    "examined": [
+      54
+    ],
+    "through": [
+      55,
+      117
+    ],
+    "four": [
+      56
+    ],
+    "dimensions": [
+      57
+    ],
+    "each,": [
+      58
+    ],
+    "producing": [
+      59
+    ],
+    "twelve": [
+      60
+    ],
+    "structural": [
+      61,
+      106
+    ],
+    "paths.": [
+      62
+    ],
+    "A": [
+      63
+    ],
+    "quantitative": [
+      64
+    ],
+    "cross-sectional": [
+      65,
+      244
+    ],
+    "survey": [
+      66
+    ],
+    "obtained": [
+      67
+    ],
+    "297": [
+      68,
+      83
+    ],
+    "responses": [
+      69
+    ],
+    "from": [
+      70
+    ],
+    "bank": [
+      71
+    ],
+    "employees": [
+      72
+    ],
+    "Dhaka,": [
+      74
+    ],
+    "Chattogram,": [
+      75
+    ],
+    "Rajshahi": [
+      76
+    ],
+    "Mymensingh.": [
+      78
+    ],
+    "Of": [
+      79
+    ],
+    "393": [
+      80
+    ],
+    "questionnaires": [
+      81
+    ],
+    "distributed,": [
+      82
+    ],
+    "complete": [
+      85
+    ],
+    "eligible,": [
+      87
+    ],
+    "yielding": [
+      88
+    ],
+    "a": [
+      89
+    ],
+    "75.57%": [
+      90
+    ],
+    "usable": [
+      91,
+      231
+    ],
+    "response": [
+      92
+    ],
+    "rate.": [
+      93
+    ],
+    "Convenience": [
+      94
+    ],
+    "sampling": [
+      95
+    ],
+    "was": [
+      96,
+      115,
+      159,
+      165
+    ],
+    "employed,": [
+      97
+    ],
+    "data": [
+      99
+    ],
+    "analyzed": [
+      101
+    ],
+    "using": [
+      102
+    ],
+    "partial": [
+      103
+    ],
+    "least": [
+      104
+    ],
+    "squares": [
+      105
+    ],
+    "equation": [
+      107
+    ],
+    "modeling": [
+      108
+    ],
+    "(PLS-SEM)": [
+      109
+    ],
+    "SmartPLS": [
+      111
+    ],
+    "3.": [
+      112
+    ],
+    "The": [
+      113,
+      152,
+      168,
+      176,
+      207,
+      243
+    ],
+    "outcome": [
+      114,
+      181
+    ],
+    "assessed": [
+      116
+    ],
+    "employees’": [
+      118
+    ],
+    "reports": [
+      119
+    ],
+    "of": [
+      120,
+      155,
+      180
+    ],
+    "task": [
+      121
+    ],
+    "accuracy,": [
+      122
+    ],
+    "transaction": [
+      123
+    ],
+    "verification,": [
+      124
+    ],
+    "procedural": [
+      125
+    ],
+    "compliance": [
+      126
+    ],
+    "service-quality": [
+      128
+    ],
+    "standards.": [
+      129
+    ],
+    "Six": [
+      130
+    ],
+    "hypothesized": [
+      131
+    ],
+    "relationships": [
+      132,
+      171
+    ],
+    "statistically": [
+      134,
+      174
+    ],
+    "significant.": [
+      135,
+      175
+    ],
+    "positively": [
+      147,
+      160
+    ],
+    "the": [
+      150,
+      201,
+      228
+    ],
+    "outcome.": [
+      151
+    ],
+    "creating": [
+      153
+    ],
+    "dimension": [
+      154
+    ],
+    "associated,": [
+      161
+    ],
+    "whereas": [
+      162
+    ],
+    "psychophysical": [
+      163,
+      241
+    ],
+    "stress": [
+      164
+    ],
+    "negatively": [
+      166
+    ],
+    "associated.": [
+      167
+    ],
+    "remaining": [
+      169
+    ],
+    "model": [
+      177
+    ],
+    "explained": [
+      178
+    ],
+    "36.2%": [
+      179
+    ],
+    "variance": [
+      182
+    ],
+    "(R²": [
+      183
+    ],
+    "=": [
+      184,
+      188
+    ],
+    "0.362;": [
+      185
+    ],
+    "blindfolding": [
+      186
+    ],
+    "Q²": [
+      187
+    ],
+    "0.227).": [
+      189
+    ],
+    "PLSpredict": [
+      190
+    ],
+    "showed": [
+      191
+    ],
+    "lower": [
+      192
+    ],
+    "PLS": [
+      193
+    ],
+    "prediction": [
+      194
+    ],
+    "errors": [
+      195
+    ],
+    "higher": [
+      197
+    ],
+    "Q²_predict": [
+      198
+    ],
+    "values": [
+      199
+    ],
+    "than": [
+      200
+    ],
+    "linear": [
+      202
+    ],
+    "benchmark": [
+      203
+    ],
+    "across": [
+      204
+    ],
+    "five": [
+      205
+    ],
+    "indicators.": [
+      206
+    ],
+    "contributes": [
+      209
+    ],
+    "employee-level": [
+      210
+    ],
+    "evidence": [
+      211
+    ],
+    "relevant": [
+      212
+    ],
+    "to": [
+      213,
+      240
+    ],
+    "technology-acceptance,": [
+      214
+    ],
+    "innovation-diffusion,": [
+      215
+    ],
+    "task–technology-fit,": [
+      216
+    ],
+    "human-capital": [
+      217
+    ],
+    "job": [
+      219
+    ],
+    "demands–resources": [
+      220
+    ],
+    "perspectives": [
+      221
+    ],
+    "banking": [
+      225
+    ],
+    "context.": [
+      226
+    ],
+    "Practically,": [
+      227
+    ],
+    "findings": [
+      229
+    ],
+    "highlight": [
+      230
+    ],
+    "systems,": [
+      232
+    ],
+    "responsive": [
+      233
+    ],
+    "support,": [
+      235
+    ],
+    "creative": [
+      236
+    ],
+    "problem-solving": [
+      237
+    ],
+    "attention": [
+      239
+    ],
+    "strain.": [
+      242
+    ],
+    "design": [
+      245
+    ],
+    "non-probability": [
+      247
+    ],
+    "sample": [
+      248
+    ],
+    "require": [
+      249
+    ],
+    "cautious": [
+      250
+    ],
+    "interpretation.": [
+      251
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-12T1749Z",
+    "discovered_on": "2026-12-12",
+    "source": "openalex",
+    "facet": "F5",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22digital+literacy%22+OR+%22digital+skills%22+OR+%22digital+competence%22+OR+%22employee+training%22+OR+%22technology+acceptance%22+OR+%22technology+adoption%22+OR+%22knowledge+management%22+OR+intranet+OR+%22digitale+Kompetenz%22+OR+%22digitale+Kompetenzen%22+OR+Wissensmanagement%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-12-05%2Cto_publication_date%3A2026-12-12%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "met",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "met"
+    },
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Consider inclusion",
+    "reason": "The study is a cross-sectional survey of 297 bank employees in Bangladesh. It tests how FinTech adoption intention, perceived relative advantage, convenience, technical support, HR competency and technostress relate to employees' self-reported service performance. Screening marked all four criteria as met. Most of the causes tested are properties of the provided digital workplace (usable systems, technical support, technostress, enablement). A remedy would therefore mostly lie in the tools and their support, so the remedy test does not place it outside the scope. Two points stay open, which is why this is not a firm inclusion. First, the HR competency dimensions are an HR lever, which sits outside the digital workplace. Second, FinTech adoption may be an industry-specific tool, though the technostress and support constructs are general. Two cautions apply. Cultural cohort: the sample comes from Bangladesh, outside Europe and North America. Single industry: the sample is from private commercial banking with a mostly general subject, and the reviewer should confirm that FinTech is not an industry-bound tool. The narrow-evidence caution does not apply, because the sample is not very small and covers four cities."
+  },
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

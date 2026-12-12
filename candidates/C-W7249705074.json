@@ -1,0 +1,636 @@
+{
+  "id": "C-W7249705074",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7249705074",
+  "title": "Association Between Nurses' Acceptance of Artificial Intelligence-Supported Systems and Work-Related Quality of Life: A Cross-Sectional Study",
+  "authors": [
+    "Müjde Moran",
+    "Meryem Türkan Işık",
+    "Rana Can Özdemir"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-09",
+  "type": "preprint",
+  "language": "en",
+  "doi": "10.21203/rs.3.rs-11050290/v1",
+  "url": "https://doi.org/10.21203/rs.3.rs-11050290/v1",
+  "found_on": "Research Square",
+  "abstract_inverted_index": {
+    "Background": [
+      0
+    ],
+    "Artificial": [
+      1
+    ],
+    "intelligence": [
+      2
+    ],
+    "(AI)-supported": [
+      3
+    ],
+    "technologies": [
+      4,
+      21,
+      242
+    ],
+    "are": [
+      5
+    ],
+    "becoming": [
+      6
+    ],
+    "increasingly": [
+      7
+    ],
+    "integrated": [
+      8
+    ],
+    "into": [
+      9
+    ],
+    "healthcare,": [
+      10
+    ],
+    "influencing": [
+      11
+    ],
+    "nursing": [
+      12
+    ],
+    "practice": [
+      13
+    ],
+    "and": [
+      14,
+      28,
+      45,
+      75,
+      92,
+      110,
+      145,
+      166,
+      174,
+      190,
+      199,
+      209,
+      234,
+      248
+    ],
+    "workplace": [
+      15,
+      249
+    ],
+    "experiences.": [
+      16
+    ],
+    "Nurses'": [
+      17
+    ],
+    "acceptance": [
+      18,
+      41,
+      214,
+      247
+    ],
+    "of": [
+      19,
+      31,
+      42,
+      49,
+      96,
+      108,
+      182,
+      215,
+      224,
+      240
+    ],
+    "these": [
+      20
+    ],
+    "may": [
+      22,
+      243
+    ],
+    "affect": [
+      23
+    ],
+    "both": [
+      24,
+      245
+    ],
+    "their": [
+      25,
+      46
+    ],
+    "clinical": [
+      26
+    ],
+    "use": [
+      27,
+      183
+    ],
+    "work-related": [
+      29,
+      47,
+      191,
+      222
+    ],
+    "quality": [
+      30,
+      48,
+      223
+    ],
+    "life.": [
+      32,
+      50
+    ],
+    "Aim": [
+      33
+    ],
+    "This": [
+      34
+    ],
+    "study": [
+      35,
+      59
+    ],
+    "investigated": [
+      36
+    ],
+    "the": [
+      37,
+      82,
+      86,
+      93,
+      126,
+      227,
+      238
+    ],
+    "relationship": [
+      38,
+      228
+    ],
+    "between": [
+      39,
+      73,
+      143
+    ],
+    "nurses'": [
+      40
+    ],
+    "AI-supported": [
+      43,
+      216
+    ],
+    "systems": [
+      44,
+      217
+    ],
+    "Design:": [
+      51
+    ],
+    "A": [
+      52,
+      134
+    ],
+    "cross-sectional,": [
+      53
+    ],
+    "descriptive,": [
+      54
+    ],
+    "correlational": [
+      55
+    ],
+    "study.": [
+      56
+    ],
+    "Methods": [
+      57
+    ],
+    "The": [
+      58,
+      117
+    ],
+    "was": [
+      60,
+      121,
+      130,
+      141,
+      157,
+      184,
+      218,
+      229
+    ],
+    "conducted": [
+      61
+    ],
+    "with": [
+      62,
+      159,
+      187,
+      201,
+      220
+    ],
+    "145": [
+      63
+    ],
+    "nurses": [
+      64,
+      236
+    ],
+    "employed": [
+      65
+    ],
+    "at": [
+      66,
+      170
+    ],
+    "a": [
+      67
+    ],
+    "university": [
+      68
+    ],
+    "hospital": [
+      69
+    ],
+    "in": [
+      70
+    ],
+    "southern": [
+      71
+    ],
+    "Türkiye": [
+      72
+    ],
+    "February": [
+      74
+    ],
+    "April": [
+      76
+    ],
+    "2025.": [
+      77
+    ],
+    "Data": [
+      78
+    ],
+    "were": [
+      79,
+      114
+    ],
+    "collected": [
+      80
+    ],
+    "using": [
+      81
+    ],
+    "Introductory": [
+      83
+    ],
+    "Information": [
+      84
+    ],
+    "Form,": [
+      85
+    ],
+    "Technology": [
+      87
+    ],
+    "Acceptance": [
+      88
+    ],
+    "Model": [
+      89
+    ],
+    "(TAM)": [
+      90
+    ],
+    "Scale,": [
+      91
+    ],
+    "Work-Related": [
+      94
+    ],
+    "Quality": [
+      95
+    ],
+    "Life": [
+      97
+    ],
+    "(WRQoL)": [
+      98
+    ],
+    "Scale.": [
+      99
+    ],
+    "Descriptive": [
+      100
+    ],
+    "statistics,": [
+      101
+    ],
+    "Mann–Whitney": [
+      102
+    ],
+    "U,": [
+      103
+    ],
+    "Kruskal–Wallis": [
+      104
+    ],
+    "H,": [
+      105
+    ],
+    "one-way": [
+      106
+    ],
+    "analysis": [
+      107
+    ],
+    "variance,": [
+      109
+    ],
+    "Spearman's": [
+      111
+    ],
+    "correlation": [
+      112,
+      140
+    ],
+    "analyses": [
+      113
+    ],
+    "performed.": [
+      115
+    ],
+    "Results": [
+      116
+    ],
+    "mean": [
+      118,
+      127
+    ],
+    "TAM": [
+      119,
+      144,
+      208
+    ],
+    "score": [
+      120,
+      129
+    ],
+    "3.39": [
+      122
+    ],
+    "±": [
+      123,
+      132
+    ],
+    "0.62,": [
+      124
+    ],
+    "while": [
+      125
+    ],
+    "WRQoL": [
+      128,
+      146,
+      176,
+      210
+    ],
+    "3.20": [
+      131
+    ],
+    "0.68.": [
+      133
+    ],
+    "weak": [
+      135
+    ],
+    "but": [
+      136
+    ],
+    "statistically": [
+      137
+    ],
+    "significant": [
+      138
+    ],
+    "positive": [
+      139
+    ],
+    "identified": [
+      142
+    ],
+    "scores": [
+      147
+    ],
+    "(r": [
+      148
+    ],
+    "=": [
+      149,
+      152
+    ],
+    "0.228,": [
+      150
+    ],
+    "p": [
+      151
+    ],
+    "0.006).": [
+      153
+    ],
+    "Higher": [
+      154
+    ],
+    "perceived": [
+      155
+    ],
+    "usefulness": [
+      156
+    ],
+    "associated": [
+      158,
+      186,
+      219
+    ],
+    "better": [
+      160,
+      202,
+      221
+    ],
+    "general": [
+      161,
+      175,
+      188
+    ],
+    "well-being,": [
+      162
+    ],
+    "home–work": [
+      163
+    ],
+    "interface,": [
+      164
+    ],
+    "job": [
+      165
+    ],
+    "career": [
+      167
+    ],
+    "satisfaction,": [
+      168
+    ],
+    "control": [
+      169
+    ],
+    "work,": [
+      171
+    ],
+    "working": [
+      172
+    ],
+    "conditions,": [
+      173
+    ],
+    "(p": [
+      177
+    ],
+    "<": [
+      178
+    ],
+    "0.05).": [
+      179
+    ],
+    "Perceived": [
+      180
+    ],
+    "ease": [
+      181
+    ],
+    "positively": [
+      185
+    ],
+    "well-being": [
+      189
+    ],
+    "stress.": [
+      192
+    ],
+    "Nurses": [
+      193
+    ],
+    "who": [
+      194
+    ],
+    "had": [
+      195
+    ],
+    "received": [
+      196
+    ],
+    "computer": [
+      197,
+      203
+    ],
+    "training": [
+      198
+    ],
+    "those": [
+      200
+    ],
+    "competency": [
+      204
+    ],
+    "achieved": [
+      205
+    ],
+    "significantly": [
+      206
+    ],
+    "higher": [
+      207
+    ],
+    "scores.": [
+      211
+    ],
+    "Conclusion": [
+      212
+    ],
+    "Greater": [
+      213
+    ],
+    "life,": [
+      225
+    ],
+    "although": [
+      226
+    ],
+    "modest.": [
+      230
+    ],
+    "Promoting": [
+      231
+    ],
+    "digital": [
+      232
+    ],
+    "competence": [
+      233
+    ],
+    "supporting": [
+      235
+    ],
+    "during": [
+      237
+    ],
+    "implementation": [
+      239
+    ],
+    "AI": [
+      241
+    ],
+    "improve": [
+      244
+    ],
+    "technology": [
+      246
+    ],
+    "well-being.": [
+      250
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-12T1749Z",
+    "discovered_on": "2026-12-12",
+    "source": "openalex",
+    "facet": "F5",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22digital+literacy%22+OR+%22digital+skills%22+OR+%22digital+competence%22+OR+%22employee+training%22+OR+%22technology+acceptance%22+OR+%22technology+adoption%22+OR+%22knowledge+management%22+OR+intranet+OR+%22digitale+Kompetenz%22+OR+%22digitale+Kompetenzen%22+OR+Wissensmanagement%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-12-05%2Cto_publication_date%3A2026-12-12%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "not_met",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "unclear"
+    },
+    "exclusion_signals": [
+      "wrong_population"
+    ],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

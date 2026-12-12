@@ -1,0 +1,1072 @@
+{
+  "id": "C-W7164354460",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7164354460",
+  "title": "One Billion Dollars May Not Be Enough: Case Study of Commercializing Medical Virtual Reality",
+  "authors": [
+    "Michael Bennett Casale",
+    "Emily K Daviss",
+    "Jeremy N. Bailenson"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-07",
+  "type": "article",
+  "language": "en",
+  "doi": "10.2196/104221",
+  "url": "https://doi.org/10.2196/104221",
+  "found_on": "JMIR XR and Spatial Computing",
+  "abstract_inverted_index": {
+    "Background:": [
+      0
+    ],
+    "Virtual": [
+      1
+    ],
+    "reality": [
+      2
+    ],
+    "(VR)": [
+      3
+    ],
+    "has": [
+      4
+    ],
+    "shown": [
+      5
+    ],
+    "clinical": [
+      6,
+      37,
+      53,
+      212,
+      349
+    ],
+    "benefit": [
+      7
+    ],
+    "across": [
+      8,
+      132,
+      163,
+      227,
+      262
+    ],
+    "a": [
+      9,
+      55,
+      83,
+      105,
+      148
+    ],
+    "range": [
+      10
+    ],
+    "of": [
+      11,
+      26,
+      31,
+      47,
+      79,
+      134,
+      151,
+      220,
+      272,
+      276,
+      291,
+      347
+    ],
+    "health": [
+      12,
+      135,
+      155,
+      306,
+      430
+    ],
+    "care": [
+      13,
+      136,
+      434
+    ],
+    "applications,": [
+      14
+    ],
+    "although": [
+      15,
+      223
+    ],
+    "evidence": [
+      16,
+      346
+    ],
+    "remains": [
+      17,
+      39
+    ],
+    "mixed": [
+      18
+    ],
+    "for": [
+      19,
+      113,
+      238,
+      427
+    ],
+    "some": [
+      20
+    ],
+    "conditions": [
+      21,
+      420
+    ],
+    "and": [
+      22,
+      75,
+      128,
+      169,
+      176,
+      214,
+      229,
+      233,
+      255,
+      280,
+      282,
+      345,
+      355,
+      375,
+      384,
+      429
+    ],
+    "populations.": [
+      23
+    ],
+    "Despite": [
+      24,
+      342
+    ],
+    "decades": [
+      25
+    ],
+    "supporting": [
+      27
+    ],
+    "research,": [
+      28
+    ],
+    "large-scale": [
+      29,
+      364
+    ],
+    "adoption": [
+      30,
+      43,
+      78
+    ],
+    "VR-based": [
+      32,
+      433
+    ],
+    "therapeutic": [
+      33
+    ],
+    "systems": [
+      34,
+      50,
+      179,
+      307,
+      431
+    ],
+    "in": [
+      35,
+      51,
+      98,
+      110,
+      154
+    ],
+    "routine": [
+      36,
+      234
+    ],
+    "practice": [
+      38
+    ],
+    "limited.": [
+      40
+    ],
+    "Understanding": [
+      41
+    ],
+    "real-world": [
+      42
+    ],
+    "barriers": [
+      44,
+      267,
+      381
+    ],
+    "requires": [
+      45
+    ],
+    "examination": [
+      46
+    ],
+    "commercially": [
+      48,
+      84
+    ],
+    "deployed": [
+      49,
+      85
+    ],
+    "actual": [
+      52
+    ],
+    "practice,": [
+      54
+    ],
+    "perspective": [
+      56
+    ],
+    "often": [
+      57
+    ],
+    "absent": [
+      58
+    ],
+    "from": [
+      59,
+      147
+    ],
+    "prior": [
+      60
+    ],
+    "research.": [
+      61
+    ],
+    "Objective:": [
+      62
+    ],
+    "This": [
+      63
+    ],
+    "case": [
+      64
+    ],
+    "study": [
+      65
+    ],
+    "aimed": [
+      66
+    ],
+    "to": [
+      67,
+      90,
+      101,
+      158,
+      182,
+      194,
+      303,
+      318,
+      389,
+      403,
+      422
+    ],
+    "identify": [
+      68
+    ],
+    "the": [
+      69,
+      80,
+      93,
+      116,
+      173,
+      183,
+      186,
+      201,
+      247,
+      289,
+      299,
+      325,
+      333,
+      352,
+      358,
+      370,
+      423
+    ],
+    "factors": [
+      70
+    ],
+    "that": [
+      71
+    ],
+    "shaped": [
+      72
+    ],
+    "clinician,": [
+      73
+    ],
+    "patient,": [
+      74
+    ],
+    "administrative": [
+      76,
+      170
+    ],
+    "stakeholder": [
+      77,
+      165
+    ],
+    "REAL": [
+      81,
+      326,
+      359
+    ],
+    "System,": [
+      82
+    ],
+    "medical": [
+      86,
+      99
+    ],
+    "VR": [
+      87,
+      100,
+      152
+    ],
+    "platform": [
+      88
+    ],
+    "representing,": [
+      89
+    ],
+    "our": [
+      91,
+      263,
+      367,
+      397,
+      406
+    ],
+    "knowledge,": [
+      92
+    ],
+    "largest": [
+      94
+    ],
+    "documented": [
+      95
+    ],
+    "single-company": [
+      96
+    ],
+    "investment": [
+      97,
+      344
+    ],
+    "date.": [
+      102
+    ],
+    "Methods:": [
+      103
+    ],
+    "Using": [
+      104
+    ],
+    "collaborative": [
+      106
+    ],
+    "autoethnographic": [
+      107
+    ],
+    "methodology": [
+      108
+    ],
+    "grounded": [
+      109
+    ],
+    "Anderson's": [
+      111
+    ],
+    "criteria": [
+      112
+    ],
+    "analytic": [
+      114
+    ],
+    "autoethnography,": [
+      115
+    ],
+    "3": [
+      117,
+      164
+    ],
+    "authors": [
+      118,
+      184
+    ],
+    "drew": [
+      119
+    ],
+    "on": [
+      120
+    ],
+    "their": [
+      121
+    ],
+    "direct": [
+      122
+    ],
+    "professional": [
+      123,
+      204
+    ],
+    "experience": [
+      124
+    ],
+    "as": [
+      125,
+      129,
+      200,
+      399
+    ],
+    "Penumbra": [
+      126
+    ],
+    "employees": [
+      127
+    ],
+    "an": [
+      130,
+      195
+    ],
+    "advisor": [
+      131
+    ],
+    "hundreds": [
+      133
+    ],
+    "organizations": [
+      137
+    ],
+    "over": [
+      138
+    ],
+    "several": [
+      139,
+      416
+    ],
+    "years.": [
+      140
+    ],
+    "We": [
+      141,
+      411
+    ],
+    "applied": [
+      142
+    ],
+    "deductive": [
+      143
+    ],
+    "coding": [
+      144
+    ],
+    "categories": [
+      145
+    ],
+    "drawn": [
+      146
+    ],
+    "scoping": [
+      149
+    ],
+    "review": [
+      150
+    ],
+    "implementation": [
+      153
+    ],
+    "care,": [
+      156
+    ],
+    "corresponding": [
+      157
+    ],
+    "established": [
+      159
+    ],
+    "technology": [
+      160
+    ],
+    "acceptance": [
+      161
+    ],
+    "constructs,": [
+      162
+    ],
+    "groups:": [
+      166
+    ],
+    "clinicians,": [
+      167,
+      240
+    ],
+    "patients,": [
+      168
+    ],
+    "decision-makers.": [
+      171
+    ],
+    "As": [
+      172
+    ],
+    "underlying": [
+      174
+    ],
+    "use": [
+      175,
+      235
+    ],
+    "issue": [
+      177
+    ],
+    "tracking": [
+      178
+    ],
+    "became": [
+      180
+    ],
+    "inaccessible": [
+      181
+    ],
+    "after": [
+      185
+    ],
+    "division's": [
+      187
+    ],
+    "2024": [
+      188
+    ],
+    "closure,": [
+      189
+    ],
+    "quantitative": [
+      190
+    ],
+    "claims": [
+      191
+    ],
+    "not": [
+      192,
+      331,
+      362,
+      395
+    ],
+    "attributable": [
+      193,
+      388
+    ],
+    "external": [
+      196
+    ],
+    "source": [
+      197
+    ],
+    "are": [
+      198
+    ],
+    "reported": [
+      199,
+      250
+    ],
+    "authors'": [
+      202
+    ],
+    "retrospective": [
+      203
+    ],
+    "impressions": [
+      205
+    ],
+    "rather": [
+      206,
+      386
+    ],
+    "than": [
+      207,
+      387
+    ],
+    "verified": [
+      208
+    ],
+    "statistics.": [
+      209
+    ],
+    "Results:": [
+      210
+    ],
+    "Perceived": [
+      211
+    ],
+    "value": [
+      213,
+      350
+    ],
+    "patient": [
+      215,
+      356
+    ],
+    "motivation": [
+      216
+    ],
+    "were": [
+      217,
+      236,
+      260,
+      298,
+      382
+    ],
+    "key": [
+      218
+    ],
+    "facilitators": [
+      219
+    ],
+    "clinician": [
+      221
+    ],
+    "adoption,": [
+      222
+    ],
+    "experiences": [
+      224
+    ],
+    "varied": [
+      225
+    ],
+    "substantially": [
+      226
+    ],
+    "sites": [
+      228
+    ],
+    "individual": [
+      230,
+      353
+    ],
+    "clinicians.": [
+      231
+    ],
+    "Setup": [
+      232
+    ],
+    "manageable": [
+      237
+    ],
+    "most": [
+      239,
+      300
+    ],
+    "while": [
+      241
+    ],
+    "troubleshooting": [
+      242
+    ],
+    "during": [
+      243
+    ],
+    "technical": [
+      244
+    ],
+    "errors": [
+      245
+    ],
+    "was": [
+      246
+    ],
+    "more": [
+      248
+    ],
+    "consistently": [
+      249
+    ],
+    "hindrance;": [
+      251
+    ],
+    "both": [
+      252
+    ],
+    "persistence": [
+      253
+    ],
+    "through,": [
+      254
+    ],
+    "discontinuation": [
+      256
+    ],
+    "after,": [
+      257
+    ],
+    "such": [
+      258
+    ],
+    "episodes": [
+      259
+    ],
+    "observed": [
+      261
+    ],
+    "customer": [
+      264
+    ],
+    "base.": [
+      265
+    ],
+    "Additional": [
+      266
+    ],
+    "included": [
+      268
+    ],
+    "workflow": [
+      269
+    ],
+    "disruption,": [
+      270
+    ],
+    "ambiguity": [
+      271
+    ],
+    "device": [
+      273
+    ],
+    "ownership,": [
+      274
+    ],
+    "absence": [
+      275,
+      290
+    ],
+    "validated": [
+      277
+    ],
+    "assessment": [
+      278
+    ],
+    "metrics,": [
+      279
+    ],
+    "privacy": [
+      281
+    ],
+    "security": [
+      283
+    ],
+    "compliance": [
+      284
+    ],
+    "requirements.": [
+      285
+    ],
+    "Financial": [
+      286
+    ],
+    "disincentives,": [
+      287
+    ],
+    "particularly": [
+      288
+    ],
+    "reimbursement": [
+      292
+    ],
+    "pathways": [
+      293
+    ],
+    "under": [
+      294,
+      309
+    ],
+    "fee-for-service": [
+      295,
+      425
+    ],
+    "payment": [
+      296,
+      313
+    ],
+    "models,": [
+      297
+    ],
+    "decisive": [
+      301
+    ],
+    "barrier": [
+      302
+    ],
+    "widespread": [
+      304,
+      339
+    ],
+    "adoption;": [
+      305
+    ],
+    "operating": [
+      308
+    ],
+    "value-based": [
+      310
+    ],
+    "or": [
+      311
+    ],
+    "bundled": [
+      312
+    ],
+    "models": [
+      314
+    ],
+    "appeared": [
+      315
+    ],
+    "better": [
+      316
+    ],
+    "positioned": [
+      317
+    ],
+    "justify": [
+      319
+    ],
+    "adoption.": [
+      320,
+      340,
+      365
+    ],
+    "Applying": [
+      321
+    ],
+    "standard": [
+      322
+    ],
+    "technology-diffusion": [
+      323
+    ],
+    "benchmarks,": [
+      324
+    ],
+    "System's": [
+      327
+    ],
+    "estimated": [
+      328
+    ],
+    "deployment": [
+      329
+    ],
+    "did": [
+      330,
+      361
+    ],
+    "approach": [
+      332
+    ],
+    "market": [
+      334
+    ],
+    "penetration": [
+      335
+    ],
+    "typically": [
+      336
+    ],
+    "associated": [
+      337
+    ],
+    "with": [
+      338,
+      417
+    ],
+    "Conclusions:": [
+      341
+    ],
+    "substantial": [
+      343
+    ],
+    "sustained": [
+      348
+    ],
+    "at": [
+      351,
+      436
+    ],
+    "site": [
+      354
+    ],
+    "levels,": [
+      357
+    ],
+    "System": [
+      360
+    ],
+    "achieve": [
+      363
+    ],
+    "Mapping": [
+      366
+    ],
+    "findings": [
+      368,
+      398
+    ],
+    "onto": [
+      369
+    ],
+    "nonadoption,": [
+      371,
+      404
+    ],
+    "abandonment,": [
+      372
+    ],
+    "scale-up,": [
+      373
+    ],
+    "spread,": [
+      374
+    ],
+    "sustainability": [
+      376
+    ],
+    "(NASSS)": [
+      377
+    ],
+    "framework": [
+      378
+    ],
+    "suggests": [
+      379
+    ],
+    "these": [
+      380
+    ],
+    "multidomain": [
+      383
+    ],
+    "structural": [
+      385
+    ],
+    "any": [
+      390
+    ],
+    "single": [
+      391
+    ],
+    "factor;": [
+      392
+    ],
+    "we": [
+      393
+    ],
+    "do": [
+      394
+    ],
+    "interpret": [
+      396
+    ],
+    "excluding": [
+      400
+    ],
+    "product-related": [
+      401
+    ],
+    "contributions": [
+      402
+    ],
+    "which": [
+      405
+    ],
+    "own": [
+      407
+    ],
+    "results": [
+      408
+    ],
+    "also": [
+      409
+    ],
+    "document.": [
+      410
+    ],
+    "offer": [
+      412
+    ],
+    "7": [
+      413
+    ],
+    "candidate": [
+      414
+    ],
+    "lessons,": [
+      415
+    ],
+    "explicit": [
+      418
+    ],
+    "scope": [
+      419
+    ],
+    "tied": [
+      421
+    ],
+    "US": [
+      424
+    ],
+    "system,": [
+      426
+    ],
+    "developers": [
+      428
+    ],
+    "pursuing": [
+      432
+    ],
+    "delivery": [
+      435
+    ],
+    "scale.": [
+      437
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-12T1749Z",
+    "discovered_on": "2026-12-12",
+    "source": "openalex",
+    "facet": "F5",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22digital+literacy%22+OR+%22digital+skills%22+OR+%22digital+competence%22+OR+%22employee+training%22+OR+%22technology+acceptance%22+OR+%22technology+adoption%22+OR+%22knowledge+management%22+OR+intranet+OR+%22digitale+Kompetenz%22+OR+%22digitale+Kompetenzen%22+OR+Wissensmanagement%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-12-05%2Cto_publication_date%3A2026-12-12%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "not_met",
+      "facet": "unclear",
+      "impact": "met",
+      "digital_lever": "not_met"
+    },
+    "exclusion_signals": [
+      "wrong_population",
+      "digital_as_treatment"
+    ],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

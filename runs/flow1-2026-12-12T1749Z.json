@@ -1,0 +1,83 @@
+{
+  "id": "flow1-2026-12-12T1749Z",
+  "record_type": "run",
+  "schema_version": "1",
+  "flow": "flow1",
+  "started_at": "2026-12-12T17:49:33Z",
+  "ended_at": "2026-12-12T17:51:18Z",
+  "scope_version": "0.4",
+  "limits": {
+    "facet": "F5",
+    "published_from": "2026-12-05",
+    "published_to": "2026-12-12"
+  },
+  "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22digital+literacy%22+OR+%22digital+skills%22+OR+%22digital+competence%22+OR+%22employee+training%22+OR+%22technology+acceptance%22+OR+%22technology+adoption%22+OR+%22knowledge+management%22+OR+intranet+OR+%22digitale+Kompetenz%22+OR+%22digitale+Kompetenzen%22+OR+Wissensmanagement%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-12-05%2Cto_publication_date%3A2026-12-12%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100",
+  "counts": {
+    "hits": 49,
+    "duplicates": 18,
+    "candidates": 31,
+    "without_doi": 2,
+    "without_abstract": 0,
+    "screened": 31,
+    "passed_screening": 6,
+    "sources": 0,
+    "findings": 0
+  },
+  "record_ids": [
+    "C-W7164354460",
+    "C-W7211966089",
+    "C-W7220085951",
+    "C-W7239952705",
+    "C-W7242592166",
+    "C-W7242861295",
+    "C-W7244468084",
+    "C-W7246064788",
+    "C-W7246608702",
+    "C-W7247016055",
+    "C-W7247462755",
+    "C-W7247535307",
+    "C-W7247623023",
+    "C-W7247690218",
+    "C-W7247694016",
+    "C-W7248819485",
+    "C-W7248838972",
+    "C-W7248843915",
+    "C-W7248849187",
+    "C-W7249705074",
+    "C-W7249733619",
+    "C-W7249815442",
+    "C-W7249883467",
+    "C-W7249916782",
+    "C-W7250204487",
+    "C-W7250209982",
+    "C-W7250249316",
+    "C-W7250250655",
+    "C-W7250351302",
+    "C-W7250365223",
+    "C-W7250432567"
+  ],
+  "start_commit": "6d2aca5a0839d9576442a54f676c9a3ec50dcefd",
+  "models": [
+    {
+      "subagent": "dex-cross-checker",
+      "model": "claude-sonnet-5-5",
+      "effort": "high"
+    },
+    {
+      "subagent": "dex-finding-extractor",
+      "model": "claude-fable-5-2",
+      "effort": "high"
+    },
+    {
+      "subagent": "dex-recommender",
+      "model": "claude-sonnet-5-5",
+      "effort": "medium"
+    },
+    {
+      "subagent": "dex-screener",
+      "model": "claude-haiku-5-5",
+      "effort": "medium"
+    }
+  ],
+  "errors": []
+}

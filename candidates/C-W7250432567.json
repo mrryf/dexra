@@ -1,0 +1,486 @@
+{
+  "id": "C-W7250432567",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7250432567",
+  "title": "The Role of Digital Leadership in Building Multigenerational Employee Resilience Facing Artificial Intelligence Transformation: A Systematic Literature Review",
+  "authors": [
+    "Ahmad Rais Habib"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-09",
+  "type": "review",
+  "language": "en",
+  "doi": null,
+  "url": "https://ecbis.net/index.php/go/article/view/815",
+  "found_on": "Economics and Business Journal (ECBIS)",
+  "abstract_inverted_index": {
+    "Artificial": [
+      0
+    ],
+    "intelligence": [
+      1
+    ],
+    "(AI)": [
+      2
+    ],
+    "transformation": [
+      3
+    ],
+    "has": [
+      4
+    ],
+    "fundamentally": [
+      5
+    ],
+    "reshaped": [
+      6
+    ],
+    "organizational": [
+      7,
+      156
+    ],
+    "workflows,": [
+      8
+    ],
+    "decision-making": [
+      9
+    ],
+    "structures,": [
+      10
+    ],
+    "and": [
+      11,
+      30,
+      43,
+      89,
+      94,
+      126,
+      130,
+      150
+    ],
+    "human-technology": [
+      12
+    ],
+    "interactions,": [
+      13
+    ],
+    "presenting": [
+      14
+    ],
+    "complex": [
+      15
+    ],
+    "adaptation": [
+      16
+    ],
+    "challenges": [
+      17
+    ],
+    "for": [
+      18
+    ],
+    "firms": [
+      19
+    ],
+    "managing": [
+      20
+    ],
+    "a": [
+      21,
+      69
+    ],
+    "multigenerational": [
+      22,
+      63
+    ],
+    "workforce.": [
+      23
+    ],
+    "Disparities": [
+      24
+    ],
+    "in": [
+      25,
+      119,
+      167
+    ],
+    "digital": [
+      26,
+      35,
+      57,
+      106,
+      137,
+      148
+    ],
+    "literacy,": [
+      27
+    ],
+    "career": [
+      28
+    ],
+    "expectations,": [
+      29
+    ],
+    "vulnerability": [
+      31
+    ],
+    "to": [
+      32,
+      50,
+      161
+    ],
+    "technostress": [
+      33
+    ],
+    "versus": [
+      34
+    ],
+    "burnout": [
+      36
+    ],
+    "across": [
+      37,
+      62,
+      91
+    ],
+    "generational": [
+      38,
+      143
+    ],
+    "cohorts": [
+      39
+    ],
+    "require": [
+      40
+    ],
+    "an": [
+      41
+    ],
+    "inclusive": [
+      42,
+      109,
+      164
+    ],
+    "adaptive": [
+      44
+    ],
+    "leadership": [
+      45,
+      58,
+      107,
+      149
+    ],
+    "paradigm.": [
+      46
+    ],
+    "This": [
+      47
+    ],
+    "study": [
+      48,
+      141
+    ],
+    "aims": [
+      49
+    ],
+    "synthesize": [
+      51
+    ],
+    "contemporary": [
+      52
+    ],
+    "peer-reviewed": [
+      53,
+      83
+    ],
+    "literature": [
+      54
+    ],
+    "examining": [
+      55
+    ],
+    "how": [
+      56
+    ],
+    "fosters": [
+      59
+    ],
+    "employee": [
+      60
+    ],
+    "resilience": [
+      61,
+      110,
+      151
+    ],
+    "teams": [
+      64
+    ],
+    "amid": [
+      65
+    ],
+    "AI": [
+      66,
+      169
+    ],
+    "disruption.": [
+      67
+    ],
+    "Employing": [
+      68
+    ],
+    "Systematic": [
+      70
+    ],
+    "Literature": [
+      71
+    ],
+    "Review": [
+      72
+    ],
+    "(SLR)": [
+      73
+    ],
+    "guided": [
+      74
+    ],
+    "by": [
+      75
+    ],
+    "the": [
+      76,
+      168
+    ],
+    "PRISMA": [
+      77
+    ],
+    "2020": [
+      78
+    ],
+    "protocol,": [
+      79
+    ],
+    "this": [
+      80,
+      140
+    ],
+    "review": [
+      81
+    ],
+    "evaluates": [
+      82
+    ],
+    "journal": [
+      84
+    ],
+    "articles": [
+      85
+    ],
+    "published": [
+      86
+    ],
+    "between": [
+      87
+    ],
+    "2021": [
+      88
+    ],
+    "2026": [
+      90
+    ],
+    "Scopus,": [
+      92
+    ],
+    "ScienceDirect,": [
+      93
+    ],
+    "Web": [
+      95
+    ],
+    "of": [
+      96,
+      100
+    ],
+    "Science.": [
+      97
+    ],
+    "Thematic": [
+      98
+    ],
+    "synthesis": [
+      99
+    ],
+    "32": [
+      101
+    ],
+    "selected": [
+      102
+    ],
+    "studies": [
+      103
+    ],
+    "reveals": [
+      104
+    ],
+    "that": [
+      105
+    ],
+    "strengthens": [
+      108
+    ],
+    "through": [
+      111
+    ],
+    "three": [
+      112
+    ],
+    "primary": [
+      113
+    ],
+    "mechanisms:": [
+      114
+    ],
+    "cultivating": [
+      115
+    ],
+    "psychological": [
+      116
+    ],
+    "safety": [
+      117
+    ],
+    "anchored": [
+      118
+    ],
+    "human-AI": [
+      120
+    ],
+    "augmentation": [
+      121
+    ],
+    "framing,": [
+      122
+    ],
+    "orchestrating": [
+      123
+    ],
+    "personalized": [
+      124
+    ],
+    "reskilling": [
+      125
+    ],
+    "cross-generational": [
+      127
+    ],
+    "reverse": [
+      128
+    ],
+    "mentoring,": [
+      129
+    ],
+    "enforcing": [
+      131
+    ],
+    "human-centric": [
+      132
+    ],
+    "algorithmic": [
+      133
+    ],
+    "governance": [
+      134
+    ],
+    "with": [
+      135,
+      158
+    ],
+    "healthy": [
+      136
+    ],
+    "boundaries.": [
+      138
+    ],
+    "Theoretically,": [
+      139
+    ],
+    "integrates": [
+      142
+    ],
+    "cohort": [
+      144
+    ],
+    "dynamics": [
+      145
+    ],
+    "into": [
+      146
+    ],
+    "strategic": [
+      147
+    ],
+    "frameworks.": [
+      152
+    ],
+    "Practically,": [
+      153
+    ],
+    "it": [
+      154
+    ],
+    "equips": [
+      155
+    ],
+    "leaders": [
+      157
+    ],
+    "actionable": [
+      159
+    ],
+    "strategies": [
+      160
+    ],
+    "build": [
+      162
+    ],
+    "sustainable,": [
+      163
+    ],
+    "talent": [
+      165
+    ],
+    "ecosystems": [
+      166
+    ],
+    "era.": [
+      170
+    ]
+  },
+  "no_doi": true,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-12T1749Z",
+    "discovered_on": "2026-12-12",
+    "source": "openalex",
+    "facet": "F5",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22digital+literacy%22+OR+%22digital+skills%22+OR+%22digital+competence%22+OR+%22employee+training%22+OR+%22technology+acceptance%22+OR+%22technology+adoption%22+OR+%22knowledge+management%22+OR+intranet+OR+%22digitale+Kompetenz%22+OR+%22digitale+Kompetenzen%22+OR+Wissensmanagement%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-12-05%2Cto_publication_date%3A2026-12-12%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "met",
+      "facet": "met",
+      "impact": "unclear",
+      "digital_lever": "not_met"
+    },
+    "exclusion_signals": [],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

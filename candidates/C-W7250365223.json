@@ -1,0 +1,601 @@
+{
+  "id": "C-W7250365223",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7250365223",
+  "title": "AI-ENABLED DIGITAL TRANSFORMATION AND LIVELIHOOD RESILIENCE OF THE MARGINALISED SECTOR IN MUMBAI METROPOLITAN REGION",
+  "authors": [
+    "Anjali Kalse",
+    "Kuldeep Bhalerao",
+    "Shahida Bawa",
+    "Nishat Haveri"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-11",
+  "type": "article",
+  "language": "en",
+  "doi": "10.5281/zenodo.25080452",
+  "url": "https://doi.org/10.5281/zenodo.25080452",
+  "found_on": "Zenodo (CERN European Organization for Nuclear Research)",
+  "abstract_inverted_index": {
+    "Artificial": [
+      0,
+      214
+    ],
+    "Intelligence": [
+      1
+    ],
+    "(AI)": [
+      2
+    ],
+    "and": [
+      3,
+      14,
+      28,
+      64,
+      70,
+      90,
+      105,
+      125,
+      160,
+      191,
+      201
+    ],
+    "digital": [
+      4,
+      45,
+      50,
+      57,
+      68,
+      114,
+      117,
+      122,
+      178,
+      185
+    ],
+    "technologies": [
+      5
+    ],
+    "are": [
+      6
+    ],
+    "increasingly": [
+      7
+    ],
+    "influencing": [
+      8
+    ],
+    "employment,": [
+      9
+    ],
+    "entrepreneurship,financial": [
+      10
+    ],
+    "services,": [
+      11,
+      188
+    ],
+    "market": [
+      12
+    ],
+    "access": [
+      13,
+      41
+    ],
+    "public": [
+      15
+    ],
+    "service": [
+      16,
+      120
+    ],
+    "delivery.": [
+      17
+    ],
+    "For": [
+      18
+    ],
+    "marginalised": [
+      19,
+      77,
+      103,
+      209
+    ],
+    "communities,": [
+      20
+    ],
+    "these": [
+      21,
+      134
+    ],
+    "technologiescan": [
+      22
+    ],
+    "potentially": [
+      23
+    ],
+    "create": [
+      24
+    ],
+    "new": [
+      25
+    ],
+    "livelihood": [
+      26,
+      74,
+      106,
+      126,
+      138
+    ],
+    "opportunities": [
+      27
+    ],
+    "strengthen": [
+      29
+    ],
+    "the": [
+      30,
+      37,
+      54,
+      80
+    ],
+    "ability": [
+      31
+    ],
+    "to": [
+      32,
+      42,
+      131,
+      155
+    ],
+    "cope": [
+      33
+    ],
+    "with": [
+      34,
+      73
+    ],
+    "economicdisruptions.": [
+      35
+    ],
+    "At": [
+      36
+    ],
+    "same": [
+      38
+    ],
+    "time,": [
+      39
+    ],
+    "unequal": [
+      40
+    ],
+    "devices,": [
+      43
+    ],
+    "connectivity,": [
+      44
+    ],
+    "skills,": [
+      46,
+      157
+    ],
+    "affordable": [
+      47,
+      187
+    ],
+    "services": [
+      48,
+      159
+    ],
+    "andtrustworthy": [
+      49
+    ],
+    "systems": [
+      51
+    ],
+    "can": [
+      52,
+      148,
+      196
+    ],
+    "limit": [
+      53
+    ],
+    "benefits": [
+      55
+    ],
+    "of": [
+      56,
+      66,
+      182
+    ],
+    "transformation.": [
+      58
+    ],
+    "The": [
+      59,
+      85,
+      110,
+      173,
+      193
+    ],
+    "present": [
+      60
+    ],
+    "study": [
+      61,
+      86,
+      111
+    ],
+    "examines": [
+      62
+    ],
+    "thescope": [
+      63
+    ],
+    "challenges": [
+      65
+    ],
+    "AI-enabled": [
+      67,
+      119
+    ],
+    "transformation": [
+      69,
+      179
+    ],
+    "its": [
+      71
+    ],
+    "relationship": [
+      72
+    ],
+    "resilience": [
+      75
+    ],
+    "amongthe": [
+      76
+    ],
+    "sector": [
+      78
+    ],
+    "in": [
+      79,
+      108,
+      211
+    ],
+    "Mumbai": [
+      81,
+      225
+    ],
+    "Metropolitan": [
+      82,
+      226
+    ],
+    "Region": [
+      83
+    ],
+    "(MMR).": [
+      84
+    ],
+    "proposes": [
+      87
+    ],
+    "a": [
+      88,
+      99
+    ],
+    "quantitative,descriptive": [
+      89
+    ],
+    "analytical": [
+      91
+    ],
+    "research": [
+      92
+    ],
+    "design": [
+      93,
+      203
+    ],
+    "using": [
+      94
+    ],
+    "primary": [
+      95
+    ],
+    "data": [
+      96
+    ],
+    "collected": [
+      97
+    ],
+    "through": [
+      98,
+      153
+    ],
+    "structured": [
+      100
+    ],
+    "questionnairefrom": [
+      101
+    ],
+    "selected": [
+      102
+    ],
+    "workers": [
+      104
+    ],
+    "groups": [
+      107
+    ],
+    "MMR.": [
+      109,
+      212
+    ],
+    "focuses": [
+      112
+    ],
+    "on": [
+      113
+    ],
+    "literacy,": [
+      115
+    ],
+    "AIawareness,": [
+      116
+    ],
+    "access,": [
+      118,
+      184
+    ],
+    "adoption,": [
+      121
+    ],
+    "financial": [
+      123,
+      158
+    ],
+    "inclusion": [
+      124
+    ],
+    "resilience.": [
+      127,
+      139
+    ],
+    "Thepaper": [
+      128
+    ],
+    "develops": [
+      129
+    ],
+    "hypotheses": [
+      130
+    ],
+    "examine": [
+      132
+    ],
+    "whether": [
+      133
+    ],
+    "factors": [
+      135
+    ],
+    "significantly": [
+      136
+    ],
+    "influence": [
+      137
+    ],
+    "Recentpolicy": [
+      140
+    ],
+    "evidence": [
+      141
+    ],
+    "from": [
+      142
+    ],
+    "NITI": [
+      143
+    ],
+    "Aayog": [
+      144
+    ],
+    "emphasises": [
+      145
+    ],
+    "that": [
+      146,
+      166,
+      176
+    ],
+    "AI": [
+      147,
+      190
+    ],
+    "support": [
+      149,
+      197
+    ],
+    "India‘s": [
+      150
+    ],
+    "informal": [
+      151
+    ],
+    "workforce": [
+      152
+    ],
+    "betteraccess": [
+      154
+    ],
+    "markets,": [
+      156
+    ],
+    "social": [
+      161
+    ],
+    "protection,": [
+      162
+    ],
+    "while": [
+      163
+    ],
+    "also": [
+      164
+    ],
+    "cautioning": [
+      165
+    ],
+    "technology": [
+      167,
+      183
+    ],
+    "alonewill": [
+      168
+    ],
+    "not": [
+      169
+    ],
+    "remove": [
+      170
+    ],
+    "structural": [
+      171
+    ],
+    "barriers.": [
+      172
+    ],
+    "paper": [
+      174
+    ],
+    "argues": [
+      175
+    ],
+    "inclusive": [
+      177
+    ],
+    "requires": [
+      180
+    ],
+    "acombination": [
+      181
+    ],
+    "capability,": [
+      186
+    ],
+    "responsible": [
+      189
+    ],
+    "institutionalsupport.": [
+      192
+    ],
+    "proposed": [
+      194
+    ],
+    "framework": [
+      195
+    ],
+    "future": [
+      198
+    ],
+    "empirical": [
+      199
+    ],
+    "testing": [
+      200
+    ],
+    "policy": [
+      202
+    ],
+    "for": [
+      204
+    ],
+    "building": [
+      205
+    ],
+    "moreresilient": [
+      206
+    ],
+    "livelihoods": [
+      207
+    ],
+    "among": [
+      208
+    ],
+    "communities": [
+      210
+    ],
+    "Keywords:": [
+      213
+    ],
+    "Intelligence,": [
+      215
+    ],
+    "Digital": [
+      216,
+      218,
+      228
+    ],
+    "Transformation,": [
+      217
+    ],
+    "Inclusion,": [
+      219
+    ],
+    "Livelihood": [
+      220
+    ],
+    "Resilience,Marginalised": [
+      221
+    ],
+    "Sector,": [
+      222
+    ],
+    "Informal": [
+      223
+    ],
+    "Workers,": [
+      224
+    ],
+    "Region,": [
+      227
+    ],
+    "Financial": [
+      229
+    ],
+    "Inclusion.": [
+      230
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-12T1749Z",
+    "discovered_on": "2026-12-12",
+    "source": "openalex",
+    "facet": "F5",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22digital+literacy%22+OR+%22digital+skills%22+OR+%22digital+competence%22+OR+%22employee+training%22+OR+%22technology+acceptance%22+OR+%22technology+adoption%22+OR+%22knowledge+management%22+OR+intranet+OR+%22digitale+Kompetenz%22+OR+%22digitale+Kompetenzen%22+OR+Wissensmanagement%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-12-05%2Cto_publication_date%3A2026-12-12%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "not_met",
+      "facet": "met",
+      "impact": "not_met",
+      "digital_lever": "unclear"
+    },
+    "exclusion_signals": [
+      "wrong_population"
+    ],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

@@ -1,0 +1,1154 @@
+{
+  "id": "C-W7247623023",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7247623023",
+  "title": "Employees’ Intention to Use Digital Banking Through ERP Systems in Indian SMEs: An Exploratory Acceptance Model Informed by the Technology Acceptance Model, Using PLS-SEM",
+  "authors": [
+    "Baiju J. Nair",
+    "Rishabh Shekhar",
+    "Baskar B"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-07",
+  "type": "article",
+  "language": "en",
+  "doi": "10.3390/fintech5040117",
+  "url": "https://doi.org/10.3390/fintech5040117",
+  "found_on": "FinTech",
+  "abstract_inverted_index": {
+    "Background:": [
+      0
+    ],
+    "Banks": [
+      1
+    ],
+    "increasingly": [
+      2
+    ],
+    "expose": [
+      3
+    ],
+    "application": [
+      4,
+      64
+    ],
+    "programming": [
+      5
+    ],
+    "interfaces": [
+      6
+    ],
+    "(APIs)": [
+      7
+    ],
+    "that": [
+      8,
+      268
+    ],
+    "connect": [
+      9
+    ],
+    "directly": [
+      10,
+      305
+    ],
+    "to": [
+      11,
+      34,
+      155,
+      207
+    ],
+    "enterprise": [
+      12
+    ],
+    "resource": [
+      13
+    ],
+    "planning": [
+      14
+    ],
+    "(ERP)": [
+      15
+    ],
+    "systems,": [
+      16
+    ],
+    "yet": [
+      17
+    ],
+    "little": [
+      18
+    ],
+    "is": [
+      19,
+      100,
+      182,
+      233,
+      343
+    ],
+    "known": [
+      20,
+      504
+    ],
+    "about": [
+      21
+    ],
+    "what": [
+      22
+    ],
+    "shapes": [
+      23
+    ],
+    "the": [
+      24,
+      43,
+      63,
+      67,
+      79,
+      106,
+      152,
+      164,
+      183,
+      189,
+      230,
+      263,
+      277,
+      335,
+      339,
+      365,
+      421,
+      428,
+      431,
+      441,
+      449,
+      470,
+      500
+    ],
+    "willingness": [
+      25
+    ],
+    "of": [
+      26,
+      66,
+      105,
+      169,
+      180,
+      198,
+      226,
+      281,
+      296,
+      316,
+      332,
+      338,
+      353,
+      370,
+      381,
+      420,
+      430,
+      433,
+      439,
+      482,
+      491
+    ],
+    "employees": [
+      27,
+      113,
+      473
+    ],
+    "in": [
+      28,
+      119,
+      425,
+      508
+    ],
+    "small": [
+      29,
+      122
+    ],
+    "and": [
+      30,
+      59,
+      90,
+      94,
+      123,
+      130,
+      151,
+      157,
+      196,
+      216,
+      222,
+      258,
+      301,
+      321,
+      355,
+      379,
+      392,
+      435,
+      446,
+      448,
+      468,
+      505
+    ],
+    "medium": [
+      31,
+      124
+    ],
+    "enterprises": [
+      32,
+      125
+    ],
+    "(SMEs)": [
+      33
+    ],
+    "use": [
+      35,
+      199,
+      227,
+      282,
+      297,
+      317,
+      333,
+      354,
+      382
+    ],
+    "banking": [
+      36,
+      49,
+      141,
+      172
+    ],
+    "functions": [
+      37
+    ],
+    "inside": [
+      38
+    ],
+    "their": [
+      39
+    ],
+    "ERP.": [
+      40
+    ],
+    "In": [
+      41,
+      276,
+      364
+    ],
+    "India,": [
+      42
+    ],
+    "Account": [
+      44
+    ],
+    "Aggregator": [
+      45
+    ],
+    "framework": [
+      46,
+      58
+    ],
+    "extends": [
+      47
+    ],
+    "open": [
+      48,
+      51
+    ],
+    "into": [
+      50,
+      218
+    ],
+    "finance": [
+      52
+    ],
+    "through": [
+      53,
+      127
+    ],
+    "consent-based": [
+      54
+    ],
+    "data": [
+      55,
+      252,
+      255
+    ],
+    "sharing.": [
+      56
+    ],
+    "This": [
+      57
+    ],
+    "bank-API": [
+      60
+    ],
+    "integration": [
+      61
+    ],
+    "form": [
+      62
+    ],
+    "context": [
+      65
+    ],
+    "study;": [
+      68
+    ],
+    "neither": [
+      69
+    ],
+    "was": [
+      70,
+      84,
+      283,
+      292,
+      497
+    ],
+    "measured.": [
+      71
+    ],
+    "Methods:": [
+      72
+    ],
+    "An": [
+      73
+    ],
+    "exploratory": [
+      74
+    ],
+    "acceptance": [
+      75,
+      168,
+      220,
+      287,
+      304,
+      323,
+      356,
+      481,
+      487
+    ],
+    "model": [
+      76,
+      211,
+      423
+    ],
+    "informed": [
+      77
+    ],
+    "by": [
+      78,
+      488
+    ],
+    "Technology": [
+      80
+    ],
+    "Acceptance": [
+      81
+    ],
+    "Model": [
+      82
+    ],
+    "(TAM)": [
+      83
+    ],
+    "developed,": [
+      85
+    ],
+    "with": [
+      86,
+      138,
+      147,
+      242,
+      266,
+      271,
+      286,
+      294,
+      303,
+      314,
+      322,
+      437,
+      455
+    ],
+    "perceived": [
+      87,
+      95,
+      167,
+      224,
+      480
+    ],
+    "risk": [
+      88,
+      434
+    ],
+    "(reverse-coded": [
+      89
+    ],
+    "labelled": [
+      91
+    ],
+    "Risk": [
+      92,
+      309
+    ],
+    "Assurance)": [
+      93
+    ],
+    "security": [
+      96,
+      436
+    ],
+    "as": [
+      97,
+      173,
+      235,
+      407,
+      414
+    ],
+    "antecedents;": [
+      98
+    ],
+    "it": [
+      99
+    ],
+    "not": [
+      101,
+      145,
+      188,
+      201,
+      348,
+      413,
+      475,
+      486
+    ],
+    "a": [
+      102,
+      174,
+      236,
+      259,
+      465
+    ],
+    "conventional": [
+      103
+    ],
+    "test": [
+      104
+    ],
+    "extended": [
+      107
+    ],
+    "TAM.": [
+      108
+    ],
+    "Data": [
+      109
+    ],
+    "came": [
+      110
+    ],
+    "from": [
+      111
+    ],
+    "258": [
+      112
+    ],
+    "at": [
+      114
+    ],
+    "managerial": [
+      115
+    ],
+    "level": [
+      116
+    ],
+    "or": [
+      117,
+      143
+    ],
+    "above": [
+      118
+    ],
+    "Indian": [
+      120,
+      476
+    ],
+    "micro,": [
+      121
+    ],
+    "recruited": [
+      126
+    ],
+    "snowball": [
+      128
+    ],
+    "sampling": [
+      129
+    ],
+    "measured": [
+      131
+    ],
+    "on": [
+      132,
+      250,
+      453,
+      464
+    ],
+    "seven-point": [
+      133
+    ],
+    "scales.": [
+      134
+    ],
+    "Respondents": [
+      135
+    ],
+    "needed": [
+      136
+    ],
+    "experience": [
+      137
+    ],
+    "ERP": [
+      139
+    ],
+    "software,": [
+      140
+    ],
+    "software": [
+      142
+    ],
+    "both,": [
+      144
+    ],
+    "necessarily": [
+      146
+    ],
+    "integrated": [
+      148
+    ],
+    "bank-API–ERP": [
+      149,
+      492
+    ],
+    "functionality,": [
+      150
+    ],
+    "items": [
+      153
+    ],
+    "refer": [
+      154
+    ],
+    "“ERP": [
+      156
+    ],
+    "digital": [
+      158,
+      171,
+      484
+    ],
+    "banking”": [
+      159
+    ],
+    "without": [
+      160
+    ],
+    "mentioning": [
+      161
+    ],
+    "APIs,": [
+      162
+    ],
+    "so": [
+      163,
+      389
+    ],
+    "study": [
+      165
+    ],
+    "measures": [
+      166
+    ],
+    "ERP-embedded": [
+      170,
+      483
+    ],
+    "largely": [
+      175
+    ],
+    "prospective": [
+      176
+    ],
+    "technology.": [
+      177
+    ],
+    "The": [
+      178,
+      209,
+      327,
+      398,
+      417,
+      459,
+      494
+    ],
+    "unit": [
+      179
+    ],
+    "analysis": [
+      181,
+      261
+    ],
+    "individual": [
+      184
+    ],
+    "employee’s": [
+      185
+    ],
+    "behavioural": [
+      186
+    ],
+    "intention,": [
+      187,
+      377
+    ],
+    "organisation’s": [
+      190
+    ],
+    "adoption": [
+      191
+    ],
+    "decision.": [
+      192
+    ],
+    "Attitude,": [
+      193
+    ],
+    "usefulness,": [
+      194
+    ],
+    "intention": [
+      195,
+      217
+    ],
+    "ease": [
+      197,
+      225,
+      280,
+      295,
+      315,
+      331,
+      380,
+      438
+    ],
+    "did": [
+      200
+    ],
+    "meet": [
+      202
+    ],
+    "discriminant-validity": [
+      203
+    ],
+    "criteria": [
+      204
+    ],
+    "(HTMT": [
+      205,
+      361
+    ],
+    "up": [
+      206
+    ],
+    "0.965).": [
+      208
+    ],
+    "primary": [
+      210,
+      278,
+      422,
+      495
+    ],
+    "therefore": [
+      212,
+      405
+    ],
+    "combines": [
+      213
+    ],
+    "attitude,": [
+      214,
+      376
+    ],
+    "usefulness": [
+      215,
+      378
+    ],
+    "one": [
+      219
+    ],
+    "construct": [
+      221,
+      393
+    ],
+    "keeps": [
+      223
+    ],
+    "(PEOU)": [
+      228
+    ],
+    "separate;": [
+      229
+    ],
+    "full": [
+      231,
+      264,
+      367
+    ],
+    "TAM": [
+      232
+    ],
+    "reported": [
+      234
+    ],
+    "supplementary": [
+      237,
+      366
+    ],
+    "comparison.": [
+      238
+    ],
+    "Models": [
+      239
+    ],
+    "were": [
+      240,
+      256,
+      334,
+      357,
+      373,
+      383,
+      503
+    ],
+    "estimated": [
+      241
+    ],
+    "partial": [
+      243,
+      350
+    ],
+    "least": [
+      244
+    ],
+    "squares": [
+      245
+    ],
+    "structural": [
+      246
+    ],
+    "equation": [
+      247
+    ],
+    "modelling": [
+      248
+    ],
+    "(PLS-SEM)": [
+      249
+    ],
+    "respondent-level": [
+      251
+    ],
+    "(no": [
+      253
+    ],
+    "simulated": [
+      254
+    ],
+    "used),": [
+      257
+    ],
+    "sensitivity": [
+      260
+    ],
+    "compared": [
+      262
+    ],
+    "sample": [
+      265
+    ],
+    "samples": [
+      267
+    ],
+    "exclude": [
+      269
+    ],
+    "respondents": [
+      270,
+      454
+    ],
+    "uniform": [
+      272,
+      456
+    ],
+    "answer": [
+      273
+    ],
+    "patterns.": [
+      274
+    ],
+    "Results:": [
+      275
+    ],
+    "model,": [
+      279
+    ],
+    "strongly": [
+      284
+    ],
+    "associated": [
+      285,
+      293
+    ],
+    "(β": [
+      288,
+      298,
+      306,
+      318,
+      324
+    ],
+    "=": [
+      289,
+      299,
+      307,
+      319,
+      325,
+      362
+    ],
+    "0.741).": [
+      290
+    ],
+    "Security": [
+      291
+    ],
+    "0.421)": [
+      300
+    ],
+    "weakly": [
+      302
+    ],
+    "0.132).": [
+      308
+    ],
+    "Assurance": [
+      310
+    ],
+    "had": [
+      311
+    ],
+    "smaller": [
+      312
+    ],
+    "associations": [
+      313,
+      329,
+      408,
+      419,
+      432
+    ],
+    "0.183)": [
+      320
+    ],
+    "0.107).": [
+      326
+    ],
+    "indirect": [
+      328
+    ],
+    "via": [
+      330
+    ],
+    "larger": [
+      336
+    ],
+    "part": [
+      337
+    ],
+    "total": [
+      340
+    ],
+    "associations,": [
+      341
+    ],
+    "which": [
+      342
+    ],
+    "compatible": [
+      344
+    ],
+    "with,": [
+      345
+    ],
+    "but": [
+      346,
+      375
+    ],
+    "does": [
+      347
+    ],
+    "establish,": [
+      349
+    ],
+    "mediation.": [
+      351
+    ],
+    "Ease": [
+      352
+    ],
+    "only": [
+      358
+    ],
+    "marginally": [
+      359
+    ],
+    "distinct": [
+      360
+    ],
+    "0.893).": [
+      363
+    ],
+    "TAM,": [
+      368
+    ],
+    "seven": [
+      369
+    ],
+    "eight": [
+      371
+    ],
+    "paths": [
+      372,
+      399,
+      443
+    ],
+    "significant,": [
+      374
+    ],
+    "highly": [
+      384
+    ],
+    "correlated": [
+      385
+    ],
+    "(full-collinearity": [
+      386
+    ],
+    "VIFs": [
+      387
+    ],
+    "3.6–7.6),": [
+      388
+    ],
+    "common-method": [
+      390
+    ],
+    "variance": [
+      391
+    ],
+    "overlap": [
+      394
+    ],
+    "cannot": [
+      395
+    ],
+    "be": [
+      396
+    ],
+    "separated.": [
+      397
+    ],
+    "among": [
+      400,
+      409
+    ],
+    "these": [
+      401
+    ],
+    "four": [
+      402
+    ],
+    "constructs": [
+      403
+    ],
+    "are": [
+      404,
+      461
+    ],
+    "read": [
+      406
+    ],
+    "closely": [
+      410
+    ],
+    "related": [
+      411
+    ],
+    "perceptions,": [
+      412
+    ],
+    "separate": [
+      415
+    ],
+    "effects.": [
+      416
+    ],
+    "core": [
+      418
+    ],
+    "held": [
+      424
+    ],
+    "all": [
+      426
+    ],
+    "samples;": [
+      427
+    ],
+    "size": [
+      429
+    ],
+    "use,": [
+      440
+    ],
+    "extension": [
+      442
+    ],
+    "H1,": [
+      444
+    ],
+    "H2": [
+      445
+    ],
+    "H8,": [
+      447
+    ],
+    "R2": [
+      450
+    ],
+    "values": [
+      451
+    ],
+    "depended": [
+      452
+    ],
+    "answers.": [
+      457
+    ],
+    "Conclusions:": [
+      458
+    ],
+    "findings": [
+      460
+    ],
+    "associational,": [
+      462
+    ],
+    "rest": [
+      463
+    ],
+    "non-probability": [
+      466
+    ],
+    "sample,": [
+      467
+    ],
+    "describe": [
+      469,
+      479
+    ],
+    "surveyed": [
+      471
+    ],
+    "managerial-level": [
+      472
+    ],
+    "only,": [
+      474
+    ],
+    "SMEs.": [
+      477
+    ],
+    "They": [
+      478
+    ],
+    "banking,": [
+      485
+    ],
+    "experienced": [
+      489
+    ],
+    "users": [
+      490
+    ],
+    "integration.": [
+      493
+    ],
+    "specification": [
+      496
+    ],
+    "formed": [
+      498
+    ],
+    "after": [
+      499
+    ],
+    "validity": [
+      501
+    ],
+    "results": [
+      502
+    ],
+    "needs": [
+      506
+    ],
+    "confirmation": [
+      507
+    ],
+    "an": [
+      509
+    ],
+    "independent": [
+      510
+    ],
+    "sample.": [
+      511
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-12T1749Z",
+    "discovered_on": "2026-12-12",
+    "source": "openalex",
+    "facet": "F5",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22digital+literacy%22+OR+%22digital+skills%22+OR+%22digital+competence%22+OR+%22employee+training%22+OR+%22technology+acceptance%22+OR+%22technology+adoption%22+OR+%22knowledge+management%22+OR+intranet+OR+%22digitale+Kompetenz%22+OR+%22digitale+Kompetenzen%22+OR+Wissensmanagement%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-12-05%2Cto_publication_date%3A2026-12-12%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "met",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "met"
+    },
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Consider inclusion",
+    "reason": "The study uses a survey of 258 managerial-level employees in Indian micro, small and medium enterprises. It asks how perceived ease of use, security and risk relate to their acceptance of digital banking functions built into ERP software. It meets the work context, facet (F5, technology acceptance) and impact (usage) criteria. The digital lever criterion is also met: ease of use and security are properties of a provided software tool, so the remedy test places a remedy in the digital workplace (simpler, more secure tools). The case stays open for two reasons. The tool is a finance and banking function, which may count as an industry- or task-specific tool under the exclusions, although ERP is general office software and the sample is not tied to one industry. The technology is also largely prospective, since respondents did not necessarily use integrated banking functions, and the findings are associational. The abstract itself says the study covers only the surveyed managerial-level employees and not Indian SMEs in general. Caution, cultural cohort: the sample comes from India, outside Europe and North America. This is not a ground for rejection."
+  },
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

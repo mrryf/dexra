@@ -1,0 +1,545 @@
+{
+  "id": "C-W7250250655",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7250250655",
+  "title": "Smart Farming in Agriculture Using Artificial Intelligence: Applications, Benefits and Barriers to Adoption",
+  "authors": [
+    "Jyoti Kailas Hande"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-10",
+  "type": "article",
+  "language": "en",
+  "doi": "10.55041/ijcope.ngtdac.051",
+  "url": "https://doi.org/10.55041/ijcope.ngtdac.051",
+  "found_on": "International Journal of Creative and Open Research in Engineering and Management",
+  "abstract_inverted_index": {
+    "Farmers": [
+      0
+    ],
+    "today": [
+      1
+    ],
+    "must": [
+      2
+    ],
+    "grow": [
+      3
+    ],
+    "more": [
+      4
+    ],
+    "food": [
+      5
+    ],
+    "using": [
+      6,
+      27,
+      61
+    ],
+    "less": [
+      7,
+      9
+    ],
+    "water,": [
+      8
+    ],
+    "land": [
+      10
+    ],
+    "and": [
+      11,
+      33,
+      56,
+      79,
+      81,
+      122,
+      127,
+      141,
+      169,
+      173
+    ],
+    "fewer": [
+      12
+    ],
+    "workers,": [
+      13
+    ],
+    "while": [
+      14
+    ],
+    "the": [
+      15,
+      83
+    ],
+    "climate": [
+      16
+    ],
+    "becomes": [
+      17
+    ],
+    "harder": [
+      18
+    ],
+    "to": [
+      19,
+      24,
+      36,
+      163
+    ],
+    "predict.": [
+      20
+    ],
+    "Smart": [
+      21,
+      177
+    ],
+    "farming": [
+      22
+    ],
+    "tries": [
+      23
+    ],
+    "help": [
+      25,
+      154
+    ],
+    "by": [
+      26,
+      171
+    ],
+    "Artificial": [
+      28,
+      179
+    ],
+    "Intelligence": [
+      29
+    ],
+    "(AI),": [
+      30
+    ],
+    "sensors,": [
+      31
+    ],
+    "drones": [
+      32
+    ],
+    "mobile": [
+      34
+    ],
+    "apps": [
+      35
+    ],
+    "guide": [
+      37
+    ],
+    "farm": [
+      38,
+      125,
+      146
+    ],
+    "decisions.": [
+      39
+    ],
+    "This": [
+      40
+    ],
+    "paper": [
+      41,
+      149
+    ],
+    "explains,": [
+      42
+    ],
+    "in": [
+      43,
+      50,
+      72,
+      101,
+      166
+    ],
+    "simple": [
+      44
+    ],
+    "terms,": [
+      45
+    ],
+    "how": [
+      46,
+      95
+    ],
+    "AI": [
+      47,
+      100,
+      152
+    ],
+    "is": [
+      48
+    ],
+    "used": [
+      49
+    ],
+    "farming,": [
+      51
+    ],
+    "what": [
+      52,
+      57
+    ],
+    "benefits": [
+      53
+    ],
+    "it": [
+      54
+    ],
+    "brings,": [
+      55
+    ],
+    "stops": [
+      58
+    ],
+    "farmers": [
+      59,
+      129
+    ],
+    "from": [
+      60
+    ],
+    "it,": [
+      62
+    ],
+    "with": [
+      63,
+      99
+    ],
+    "a": [
+      64,
+      89
+    ],
+    "focus": [
+      65
+    ],
+    "on": [
+      66,
+      94
+    ],
+    "small": [
+      67,
+      96
+    ],
+    "farms": [
+      68,
+      97
+    ],
+    "such": [
+      69
+    ],
+    "as": [
+      70
+    ],
+    "those": [
+      71
+    ],
+    "India.": [
+      73
+    ],
+    "The": [
+      74,
+      131,
+      148
+    ],
+    "study": [
+      75
+    ],
+    "reviews": [
+      76
+    ],
+    "published": [
+      77
+    ],
+    "research": [
+      78,
+      90
+    ],
+    "reports": [
+      80
+    ],
+    "groups": [
+      82
+    ],
+    "findings": [
+      84
+    ],
+    "into": [
+      85
+    ],
+    "themes.": [
+      86
+    ],
+    "It": [
+      87,
+      108
+    ],
+    "highlights": [
+      88
+    ],
+    "gap:": [
+      91
+    ],
+    "little": [
+      92
+    ],
+    "evidence": [
+      93
+    ],
+    "fare": [
+      98
+    ],
+    "real": [
+      102
+    ],
+    "field": [
+      103
+    ],
+    "conditions": [
+      104
+    ],
+    "over": [
+      105
+    ],
+    "several": [
+      106
+    ],
+    "seasons.": [
+      107
+    ],
+    "finds": [
+      109
+    ],
+    "five": [
+      110
+    ],
+    "main": [
+      111
+    ],
+    "uses": [
+      112
+    ],
+    "of": [
+      113,
+      186
+    ],
+    "AI:": [
+      114
+    ],
+    "spotting": [
+      115
+    ],
+    "crop": [
+      116
+    ],
+    "diseases,": [
+      117
+    ],
+    "predicting": [
+      118
+    ],
+    "yield,": [
+      119
+    ],
+    "saving": [
+      120
+    ],
+    "water": [
+      121
+    ],
+    "inputs,": [
+      123
+    ],
+    "running": [
+      124
+    ],
+    "machines,": [
+      126
+    ],
+    "giving": [
+      128
+    ],
+    "advice.": [
+      130
+    ],
+    "biggest": [
+      132
+    ],
+    "obstacles": [
+      133
+    ],
+    "are": [
+      134,
+      160
+    ],
+    "cost,": [
+      135
+    ],
+    "weak": [
+      136
+    ],
+    "internet,": [
+      137
+    ],
+    "low": [
+      138
+    ],
+    "digital": [
+      139
+    ],
+    "skills": [
+      140
+    ],
+    "worries": [
+      142
+    ],
+    "about": [
+      143
+    ],
+    "who": [
+      144
+    ],
+    "owns": [
+      145
+    ],
+    "data.": [
+      147
+    ],
+    "concludes": [
+      150
+    ],
+    "that": [
+      151
+    ],
+    "can": [
+      153
+    ],
+    "farmers,": [
+      155
+    ],
+    "but": [
+      156
+    ],
+    "only": [
+      157
+    ],
+    "if": [
+      158
+    ],
+    "tools": [
+      159
+    ],
+    "cheap,": [
+      161
+    ],
+    "easy": [
+      162
+    ],
+    "use,": [
+      164
+    ],
+    "available": [
+      165
+    ],
+    "local": [
+      167
+    ],
+    "languages": [
+      168
+    ],
+    "backed": [
+      170
+    ],
+    "training": [
+      172
+    ],
+    "good": [
+      174
+    ],
+    "policy.": [
+      175
+    ],
+    "Keywords": [
+      176
+    ],
+    "farming;": [
+      178
+    ],
+    "Intelligence;": [
+      180
+    ],
+    "Precision": [
+      181
+    ],
+    "agriculture;": [
+      182,
+      189,
+      193
+    ],
+    "Machine": [
+      183
+    ],
+    "learning;": [
+      184
+    ],
+    "Internet": [
+      185
+    ],
+    "Things;": [
+      187
+    ],
+    "Digital": [
+      188
+    ],
+    "Small": [
+      190
+    ],
+    "farmers;": [
+      191
+    ],
+    "Sustainable": [
+      192
+    ],
+    "Research": [
+      194
+    ],
+    "gap": [
+      195
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-12T1749Z",
+    "discovered_on": "2026-12-12",
+    "source": "openalex",
+    "facet": "F5",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22digital+literacy%22+OR+%22digital+skills%22+OR+%22digital+competence%22+OR+%22employee+training%22+OR+%22technology+acceptance%22+OR+%22technology+adoption%22+OR+%22knowledge+management%22+OR+intranet+OR+%22digitale+Kompetenz%22+OR+%22digitale+Kompetenzen%22+OR+Wissensmanagement%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-12-05%2Cto_publication_date%3A2026-12-12%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "not_met",
+      "facet": "met",
+      "impact": "unclear",
+      "digital_lever": "unclear"
+    },
+    "exclusion_signals": [
+      "wrong_population"
+    ],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

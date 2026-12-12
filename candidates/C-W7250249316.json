@@ -1,0 +1,476 @@
+{
+  "id": "C-W7250249316",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7250249316",
+  "title": "The relationship between knowledge management and job performance in Vietnamese business and finance libraries: The mediating role of job satisfaction",
+  "authors": [
+    "Quan Hoang Nguyen Tran"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-10",
+  "type": "article",
+  "language": "en",
+  "doi": "10.1080/08963568.2026.2775180",
+  "url": "https://doi.org/10.1080/08963568.2026.2775180",
+  "found_on": "Journal of Business & Finance Librarianship",
+  "abstract_inverted_index": {
+    "This": [
+      0,
+      150
+    ],
+    "study": [
+      1,
+      151
+    ],
+    "examines": [
+      2
+    ],
+    "the": [
+      3,
+      53,
+      69,
+      127,
+      140,
+      161,
+      200
+    ],
+    "relationships": [
+      4,
+      51,
+      128,
+      142,
+      178
+    ],
+    "between": [
+      5
+    ],
+    "knowledge": [
+      6,
+      73,
+      87,
+      130,
+      144
+    ],
+    "management": [
+      7,
+      157
+    ],
+    "(KM),": [
+      8
+    ],
+    "job": [
+      9,
+      12,
+      46,
+      107,
+      123,
+      170
+    ],
+    "satisfaction,": [
+      10,
+      108
+    ],
+    "and": [
+      11,
+      19,
+      44,
+      66,
+      75,
+      83,
+      132,
+      136,
+      155,
+      168,
+      190,
+      196
+    ],
+    "performance": [
+      13,
+      43,
+      97,
+      116
+    ],
+    "among": [
+      14,
+      59,
+      165
+    ],
+    "employees": [
+      15
+    ],
+    "in": [
+      16,
+      52,
+      193
+    ],
+    "Vietnamese": [
+      17,
+      54,
+      64,
+      194
+    ],
+    "business": [
+      18,
+      65,
+      195
+    ],
+    "finance": [
+      20,
+      67,
+      197
+    ],
+    "libraries.": [
+      21
+    ],
+    "Although": [
+      22
+    ],
+    "KM": [
+      23,
+      101,
+      154,
+      166,
+      189
+    ],
+    "is": [
+      24,
+      32,
+      110
+    ],
+    "relevant": [
+      25
+    ],
+    "to": [
+      26,
+      34,
+      41,
+      153
+    ],
+    "knowledge-intensive": [
+      27
+    ],
+    "library": [
+      28,
+      55,
+      156
+    ],
+    "services,": [
+      29
+    ],
+    "further": [
+      30,
+      120
+    ],
+    "research": [
+      31,
+      158
+    ],
+    "needed": [
+      33
+    ],
+    "understand": [
+      35
+    ],
+    "how": [
+      36
+    ],
+    "its": [
+      37
+    ],
+    "distinct": [
+      38
+    ],
+    "dimensions": [
+      39,
+      102,
+      167
+    ],
+    "relate": [
+      40
+    ],
+    "employee": [
+      42,
+      180,
+      191
+    ],
+    "whether": [
+      45
+    ],
+    "satisfaction": [
+      47,
+      124,
+      171
+    ],
+    "statistically": [
+      48,
+      91,
+      125,
+      148
+    ],
+    "mediates": [
+      49,
+      126
+    ],
+    "these": [
+      50
+    ],
+    "context.": [
+      56
+    ],
+    "Collecting": [
+      57
+    ],
+    "data": [
+      58
+    ],
+    "486": [
+      60
+    ],
+    "librarians": [
+      61
+    ],
+    "from": [
+      62
+    ],
+    "15": [
+      63
+    ],
+    "libraries,": [
+      68,
+      198
+    ],
+    "findings": [
+      70,
+      183
+    ],
+    "indicate": [
+      71
+    ],
+    "that": [
+      72,
+      122
+    ],
+    "dissemination": [
+      74,
+      131
+    ],
+    "utilization": [
+      76,
+      133
+    ],
+    "are": [
+      77,
+      103,
+      146
+    ],
+    "positively": [
+      78,
+      104,
+      112
+    ],
+    "associated": [
+      79,
+      105,
+      113
+    ],
+    "with": [
+      80,
+      95,
+      106,
+      114,
+      134,
+      179
+    ],
+    "both": [
+      81,
+      115
+    ],
+    "task": [
+      82,
+      135
+    ],
+    "contextual": [
+      84,
+      137
+    ],
+    "performance,": [
+      85,
+      138
+    ],
+    "while": [
+      86,
+      199
+    ],
+    "acquisition": [
+      88,
+      145
+    ],
+    "has": [
+      89
+    ],
+    "no": [
+      90
+    ],
+    "significant": [
+      92
+    ],
+    "direct": [
+      93
+    ],
+    "association": [
+      94
+    ],
+    "either": [
+      96
+    ],
+    "dimension.": [
+      98
+    ],
+    "All": [
+      99
+    ],
+    "three": [
+      100
+    ],
+    "which": [
+      109
+    ],
+    "also": [
+      111
+    ],
+    "dimensions.": [
+      117
+    ],
+    "Mediation": [
+      118
+    ],
+    "analysis": [
+      119
+    ],
+    "indicates": [
+      121
+    ],
+    "of": [
+      129,
+      163,
+      176
+    ],
+    "whereas": [
+      139
+    ],
+    "indirect": [
+      141
+    ],
+    "involving": [
+      143
+    ],
+    "not": [
+      147
+    ],
+    "significant.": [
+      149
+    ],
+    "contributes": [
+      152
+    ],
+    "by": [
+      159
+    ],
+    "demonstrating": [
+      160
+    ],
+    "importance": [
+      162
+    ],
+    "distinguishing": [
+      164
+    ],
+    "examining": [
+      169
+    ],
+    "as": [
+      172
+    ],
+    "a": [
+      173
+    ],
+    "potential": [
+      174
+    ],
+    "mediator": [
+      175
+    ],
+    "their": [
+      177
+    ],
+    "performance.": [
+      181
+    ],
+    "The": [
+      182
+    ],
+    "provide": [
+      184
+    ],
+    "context-specific": [
+      185
+    ],
+    "evidence": [
+      186
+    ],
+    "for": [
+      187
+    ],
+    "understanding": [
+      188
+    ],
+    "outcomes": [
+      192
+    ],
+    "cross-sectional": [
+      201
+    ],
+    "design": [
+      202
+    ],
+    "limits": [
+      203
+    ],
+    "causal": [
+      204
+    ],
+    "interpretation.": [
+      205
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-12T1749Z",
+    "discovered_on": "2026-12-12",
+    "source": "openalex",
+    "facet": "F5",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22digital+literacy%22+OR+%22digital+skills%22+OR+%22digital+competence%22+OR+%22employee+training%22+OR+%22technology+acceptance%22+OR+%22technology+adoption%22+OR+%22knowledge+management%22+OR+intranet+OR+%22digitale+Kompetenz%22+OR+%22digitale+Kompetenzen%22+OR+Wissensmanagement%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-12-05%2Cto_publication_date%3A2026-12-12%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "unclear",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "unclear"
+    },
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Consider inclusion",
+    "reason": "This cross-sectional survey of 486 librarians in 15 Vietnamese business and finance libraries asks how three knowledge management dimensions (acquisition, dissemination, utilization) relate to task and contextual job performance. It also tests whether job satisfaction mediates those links. The facet (F5, knowledge management) and the impact (job satisfaction and performance) are met. The recommendation stays open on digital_lever, which screening left unclear. Enablement to manage knowledge is a lever in the scope, but the abstract never says whether KM means provided digital tools or systems, or organisational knowledge-sharing practice. If it is the latter, the remedy would lie in how the organisation behaves and the remedy test would point to rejection. The work_context criterion is also unclear: the staff are employees at work, but librarianship may not count as general office or knowledge work. Cautions: Cultural cohort, because the sample is from Vietnam, outside Europe and North America (not a ground for rejection). Single industry, because the sample comes from libraries, a business and finance library setting, with a general KM subject (not a ground for rejection). Narrow evidence does not apply, because the sample is large and spans 15 sites."
+  },
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

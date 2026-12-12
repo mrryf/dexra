@@ -1,0 +1,645 @@
+{
+  "id": "C-W7248849187",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7248849187",
+  "title": "Adoption of electronic dental records among Jordanian dentists: a cross-sectional TAM-based study",
+  "authors": [
+    "Alaa Fawwaz Dalky",
+    "Saja Al-Rawash",
+    "Haitham Khatatbeh",
+    "Mohammed Sa'd ALBashtawy",
+    "A. Pakai",
+    "Omar Al Omari",
+    "Moawiah Khatatbeh",
+    "Sa’d ALBashtawy"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-08",
+  "type": "article",
+  "language": "en",
+  "doi": "10.1186/s12911-026-03885-4",
+  "url": "https://doi.org/10.1186/s12911-026-03885-4",
+  "found_on": "BMC Medical Informatics and Decision Making",
+  "abstract_inverted_index": {
+    "The": [
+      0,
+      59,
+      105,
+      232
+    ],
+    "electronic": [
+      1,
+      86
+    ],
+    "dental": [
+      2,
+      30,
+      55,
+      186
+    ],
+    "records": [
+      3
+    ],
+    "(EDR)": [
+      4
+    ],
+    "systems": [
+      5,
+      223
+    ],
+    "in": [
+      6,
+      9,
+      28,
+      57,
+      120,
+      155
+    ],
+    "Jordan": [
+      7
+    ],
+    "are": [
+      8,
+      135
+    ],
+    "their": [
+      10,
+      36
+    ],
+    "early": [
+      11
+    ],
+    "stages": [
+      12
+    ],
+    "of": [
+      13,
+      35,
+      48,
+      107,
+      126,
+      131,
+      151,
+      172,
+      183,
+      206,
+      234
+    ],
+    "implementation.": [
+      14
+    ],
+    "This": [
+      15
+    ],
+    "cross-sectional": [
+      16,
+      40
+    ],
+    "study": [
+      17,
+      41
+    ],
+    "aims": [
+      18
+    ],
+    "to": [
+      19,
+      23,
+      101,
+      192,
+      229
+    ],
+    "explore": [
+      20
+    ],
+    "the": [
+      21,
+      65,
+      121,
+      166,
+      247
+    ],
+    "extent": [
+      22
+    ],
+    "which": [
+      24
+    ],
+    "dentists": [
+      25,
+      50
+    ],
+    "utilize": [
+      26
+    ],
+    "EDRs": [
+      27
+    ],
+    "Jordanian": [
+      29
+    ],
+    "clinics": [
+      31,
+      56,
+      187
+    ],
+    "and": [
+      32,
+      53,
+      70,
+      94,
+      133,
+      153,
+      169,
+      197,
+      203,
+      214
+    ],
+    "identify": [
+      33
+    ],
+    "predictors": [
+      34,
+      137
+    ],
+    "adoption.": [
+      37
+    ],
+    "A": [
+      38,
+      181
+    ],
+    "descriptive,": [
+      39
+    ],
+    "was": [
+      42,
+      62,
+      72,
+      112
+    ],
+    "conducted": [
+      43
+    ],
+    "using": [
+      44,
+      74,
+      165,
+      189
+    ],
+    "a": [
+      45
+    ],
+    "convenience": [
+      46
+    ],
+    "sample": [
+      47
+    ],
+    "450": [
+      49
+    ],
+    "from": [
+      51,
+      64,
+      98
+    ],
+    "public": [
+      52
+    ],
+    "private": [
+      54
+    ],
+    "Jordan.": [
+      58
+    ],
+    "survey": [
+      60,
+      87
+    ],
+    "tool": [
+      61
+    ],
+    "derived": [
+      63
+    ],
+    "Technology": [
+      66
+    ],
+    "Acceptance": [
+      67
+    ],
+    "Model": [
+      68
+    ],
+    "(TAM),": [
+      69
+    ],
+    "reliability": [
+      71
+    ],
+    "assessed": [
+      73
+    ],
+    "Cronbach’s": [
+      75
+    ],
+    "alpha": [
+      76
+    ],
+    "(PU:": [
+      77
+    ],
+    "0.77;": [
+      78
+    ],
+    "PEOU:": [
+      79
+    ],
+    "0.78).": [
+      80
+    ],
+    "Data": [
+      81
+    ],
+    "were": [
+      82,
+      175
+    ],
+    "collected": [
+      83
+    ],
+    "via": [
+      84
+    ],
+    "an": [
+      85
+    ],
+    "distributed": [
+      88
+    ],
+    "through": [
+      89
+    ],
+    "professional": [
+      90
+    ],
+    "networks,": [
+      91
+    ],
+    "clinic": [
+      92
+    ],
+    "owners,": [
+      93
+    ],
+    "social": [
+      95
+    ],
+    "media": [
+      96
+    ],
+    "groups": [
+      97
+    ],
+    "July": [
+      99,
+      102
+    ],
+    "7th": [
+      100
+    ],
+    "30th,": [
+      103
+    ],
+    "2023.": [
+      104
+    ],
+    "prevalence": [
+      106
+    ],
+    "EDR": [
+      108,
+      139,
+      159,
+      163,
+      173,
+      191,
+      222,
+      226,
+      235
+    ],
+    "use": [
+      109,
+      174,
+      207
+    ],
+    "among": [
+      110
+    ],
+    "participants": [
+      111
+    ],
+    "59.78%": [
+      113
+    ],
+    "(": [
+      114
+    ],
+    "n": [
+      115
+    ],
+    "=": [
+      116
+    ],
+    "269).": [
+      117
+    ],
+    "Education,": [
+      118
+    ],
+    "role": [
+      119
+    ],
+    "clinic,": [
+      122
+    ],
+    "work": [
+      123
+    ],
+    "sector,": [
+      124
+    ],
+    "number": [
+      125
+    ],
+    "patients": [
+      127
+    ],
+    "per": [
+      128
+    ],
+    "day,": [
+      129
+    ],
+    "type": [
+      130
+    ],
+    "workplace,": [
+      132
+    ],
+    "setting": [
+      134
+    ],
+    "significant": [
+      136
+    ],
+    "for": [
+      138
+    ],
+    "usage.": [
+      140
+    ],
+    "Dentists": [
+      141
+    ],
+    "aged": [
+      142
+    ],
+    "30": [
+      143
+    ],
+    "or": [
+      144
+    ],
+    "younger,": [
+      145
+    ],
+    "with": [
+      146,
+      177
+    ],
+    "fewer": [
+      147
+    ],
+    "than": [
+      148
+    ],
+    "10": [
+      149
+    ],
+    "years": [
+      150
+    ],
+    "experience,": [
+      152
+    ],
+    "working": [
+      154
+    ],
+    "centers": [
+      156
+    ],
+    "reported": [
+      157,
+      188
+    ],
+    "higher": [
+      158,
+      178
+    ],
+    "system": [
+      160,
+      227
+    ],
+    "utilization.": [
+      161
+    ],
+    "Utilizing": [
+      162
+    ],
+    "alone,": [
+      164
+    ],
+    "Crpton": [
+      167
+    ],
+    "system,": [
+      168
+    ],
+    "longer": [
+      170
+    ],
+    "duration": [
+      171
+    ],
+    "associated": [
+      176
+    ],
+    "utilization": [
+      179,
+      228
+    ],
+    "scores.": [
+      180
+    ],
+    "total": [
+      182
+    ],
+    "111": [
+      184
+    ],
+    "(24.67%)": [
+      185
+    ],
+    "only": [
+      190
+    ],
+    "record": [
+      193
+    ],
+    "patient": [
+      194
+    ],
+    "lifestyle": [
+      195
+    ],
+    "habits": [
+      196
+    ],
+    "behaviors.": [
+      198
+    ],
+    "With": [
+      199
+    ],
+    "perceived": [
+      200,
+      204
+    ],
+    "usefulness": [
+      201
+    ],
+    "(PU)": [
+      202
+    ],
+    "ease": [
+      205
+    ],
+    "(PEOU)": [
+      208
+    ],
+    "acting": [
+      209
+    ],
+    "as": [
+      210
+    ],
+    "key": [
+      211
+    ],
+    "drivers,": [
+      212
+    ],
+    "decision-makers": [
+      213
+    ],
+    "healthcare": [
+      215
+    ],
+    "managers": [
+      216
+    ],
+    "can": [
+      217
+    ],
+    "evaluate": [
+      218
+    ],
+    "dentists’": [
+      219,
+      239
+    ],
+    "beliefs": [
+      220,
+      240
+    ],
+    "regarding": [
+      221
+    ],
+    "that": [
+      224
+    ],
+    "affect": [
+      225
+    ],
+    "intervene": [
+      230
+    ],
+    "appropriately.": [
+      231
+    ],
+    "introduction": [
+      233
+    ],
+    "“technology”": [
+      236
+    ],
+    "without": [
+      237
+    ],
+    "taking": [
+      238
+    ],
+    "may": [
+      241
+    ],
+    "introduce": [
+      242
+    ],
+    "new": [
+      243
+    ],
+    "operational": [
+      244
+    ],
+    "errors": [
+      245
+    ],
+    "into": [
+      246
+    ],
+    "organization.": [
+      248
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-12T1749Z",
+    "discovered_on": "2026-12-12",
+    "source": "openalex",
+    "facet": "F5",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22digital+literacy%22+OR+%22digital+skills%22+OR+%22digital+competence%22+OR+%22employee+training%22+OR+%22technology+acceptance%22+OR+%22technology+adoption%22+OR+%22knowledge+management%22+OR+intranet+OR+%22digitale+Kompetenz%22+OR+%22digitale+Kompetenzen%22+OR+Wissensmanagement%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-12-05%2Cto_publication_date%3A2026-12-12%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "not_met",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "met"
+    },
+    "exclusion_signals": [
+      "wrong_population"
+    ],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

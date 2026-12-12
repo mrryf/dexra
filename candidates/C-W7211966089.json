@@ -1,0 +1,952 @@
+{
+  "id": "C-W7211966089",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7211966089",
+  "title": "Transforming strategic green resources into corporate sustainability performance through green innovation in Indonesia’s palm oil industry",
+  "authors": [
+    "Muhamaad Firdaus",
+    "Mafizatun Nurhayati",
+    "Mochamad Soelton"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-09",
+  "type": "article",
+  "language": "en",
+  "doi": "10.1007/s43621-026-05500-y",
+  "url": "https://doi.org/10.1007/s43621-026-05500-y",
+  "found_on": "Discover Sustainability",
+  "abstract_inverted_index": {
+    "This": [
+      0
+    ],
+    "study": [
+      1,
+      60,
+      108,
+      317,
+      354
+    ],
+    "examines": [
+      2
+    ],
+    "the": [
+      3,
+      24,
+      46,
+      55,
+      59,
+      107,
+      128,
+      134,
+      138,
+      158,
+      161,
+      167,
+      198,
+      311,
+      353,
+      374,
+      381,
+      403,
+      441
+    ],
+    "direct": [
+      4,
+      199,
+      337
+    ],
+    "and": [
+      5,
+      14,
+      42,
+      101,
+      147,
+      163,
+      180,
+      221,
+      280,
+      338,
+      349,
+      373,
+      421,
+      435
+    ],
+    "indirect": [
+      6,
+      264
+    ],
+    "relationships": [
+      7,
+      105
+    ],
+    "of": [
+      8,
+      27,
+      48,
+      84,
+      96,
+      137,
+      160,
+      201,
+      322,
+      383
+    ],
+    "Green": [
+      9,
+      12,
+      15,
+      28,
+      171,
+      181,
+      202,
+      213,
+      222,
+      235,
+      238,
+      247,
+      267,
+      272,
+      281,
+      292,
+      356
+    ],
+    "Human": [
+      10,
+      172,
+      239,
+      293
+    ],
+    "Capital,": [
+      11
+    ],
+    "Capability,": [
+      13
+    ],
+    "Knowledge": [
+      16,
+      203,
+      223,
+      282
+    ],
+    "Management": [
+      17,
+      204,
+      224,
+      283
+    ],
+    "with": [
+      18,
+      68,
+      192,
+      234,
+      252,
+      330,
+      387,
+      426
+    ],
+    "perceived": [
+      19,
+      193,
+      253,
+      331,
+      432
+    ],
+    "Corporate": [
+      20,
+      194,
+      254,
+      332
+    ],
+    "Sustainability": [
+      21,
+      195,
+      255,
+      333
+    ],
+    "Performance": [
+      22,
+      256,
+      334
+    ],
+    "through": [
+      23,
+      71,
+      266,
+      335
+    ],
+    "mediating": [
+      25
+    ],
+    "role": [
+      26
+    ],
+    "Innovation": [
+      29,
+      248,
+      268,
+      357
+    ],
+    "within": [
+      30
+    ],
+    "a": [
+      31,
+      85,
+      153,
+      319,
+      359,
+      366
+    ],
+    "single": [
+      32
+    ],
+    "company": [
+      33,
+      405
+    ],
+    "operating": [
+      34
+    ],
+    "in": [
+      35,
+      54,
+      310,
+      402
+    ],
+    "Indonesia's": [
+      36
+    ],
+    "palm": [
+      37,
+      89,
+      443
+    ],
+    "oil": [
+      38,
+      90,
+      444
+    ],
+    "industry,": [
+      39
+    ],
+    "where": [
+      40
+    ],
+    "regulatory": [
+      41
+    ],
+    "certification": [
+      43
+    ],
+    "pressures": [
+      44
+    ],
+    "heighten": [
+      45
+    ],
+    "importance": [
+      47,
+      382
+    ],
+    "understanding": [
+      49,
+      321
+    ],
+    "organisational": [
+      50,
+      73,
+      97,
+      326,
+      346,
+      395,
+      419
+    ],
+    "sustainability": [
+      51,
+      69,
+      102,
+      409,
+      416,
+      433
+    ],
+    "practices.": [
+      52
+    ],
+    "Grounded": [
+      53,
+      309
+    ],
+    "Natural": [
+      56,
+      312
+    ],
+    "Resource-Based": [
+      57,
+      313
+    ],
+    "View,": [
+      58
+    ],
+    "investigates": [
+      61
+    ],
+    "whether": [
+      62
+    ],
+    "heterogeneous": [
+      63,
+      324
+    ],
+    "green": [
+      64,
+      98,
+      325,
+      347,
+      350,
+      394,
+      423
+    ],
+    "resources": [
+      65,
+      327
+    ],
+    "are": [
+      66,
+      328
+    ],
+    "associated": [
+      67,
+      191,
+      233,
+      251,
+      329
+    ],
+    "performance": [
+      70
+    ],
+    "distinct": [
+      72
+    ],
+    "pathways.": [
+      74,
+      340
+    ],
+    "A": [
+      75,
+      140
+    ],
+    "cross-sectional": [
+      76
+    ],
+    "quantitative": [
+      77
+    ],
+    "survey": [
+      78
+    ],
+    "was": [
+      79,
+      125,
+      149,
+      205,
+      241,
+      249
+    ],
+    "conducted": [
+      80
+    ],
+    "among": [
+      81,
+      106
+    ],
+    "145": [
+      82
+    ],
+    "employees": [
+      83
+    ],
+    "publicly": [
+      86
+    ],
+    "listed": [
+      87
+    ],
+    "Indonesian": [
+      88
+    ],
+    "company.": [
+      91
+    ],
+    "Respondents": [
+      92
+    ],
+    "reported": [
+      93
+    ],
+    "their": [
+      94
+    ],
+    "perceptions": [
+      95
+    ],
+    "resources,": [
+      99
+    ],
+    "innovation,": [
+      100
+    ],
+    "performance.": [
+      103
+    ],
+    "The": [
+      104,
+      120,
+      299,
+      369,
+      397
+    ],
+    "constructs": [
+      109
+    ],
+    "were": [
+      110,
+      189,
+      231,
+      269
+    ],
+    "examined": [
+      111,
+      151
+    ],
+    "using": [
+      112
+    ],
+    "Partial": [
+      113
+    ],
+    "Least": [
+      114
+    ],
+    "Squares": [
+      115
+    ],
+    "Structural": [
+      116
+    ],
+    "Equation": [
+      117
+    ],
+    "Modeling": [
+      118
+    ],
+    "(PLS-SEM).": [
+      119
+    ],
+    "original": [
+      121
+    ],
+    "33-indicator": [
+      122,
+      169,
+      371
+    ],
+    "measurement": [
+      123,
+      162
+    ],
+    "model": [
+      124,
+      372
+    ],
+    "retained": [
+      126
+    ],
+    "as": [
+      127,
+      152,
+      358
+    ],
+    "primary": [
+      129,
+      168,
+      370
+    ],
+    "analytical": [
+      130
+    ],
+    "specification": [
+      131
+    ],
+    "to": [
+      132,
+      156,
+      415,
+      440
+    ],
+    "preserve": [
+      133
+    ],
+    "conceptual": [
+      135,
+      388
+    ],
+    "coverage": [
+      136,
+      389
+    ],
+    "constructs.": [
+      139
+    ],
+    "30-indicator": [
+      141,
+      376
+    ],
+    "alternative": [
+      142,
+      375
+    ],
+    "specification,": [
+      143
+    ],
+    "excluding": [
+      144
+    ],
+    "X2.8,": [
+      145
+    ],
+    "X3.3,": [
+      146
+    ],
+    "X3.4,": [
+      148
+    ],
+    "additionally": [
+      150
+    ],
+    "sensitivity": [
+      154,
+      377
+    ],
+    "analysis": [
+      155,
+      378
+    ],
+    "assess": [
+      157
+    ],
+    "robustness": [
+      159
+    ],
+    "structural": [
+      164
+    ],
+    "results.": [
+      165
+    ],
+    "In": [
+      166
+    ],
+    "model,": [
+      170
+    ],
+    "Capital": [
+      173,
+      240,
+      294
+    ],
+    "(β": [
+      174,
+      183,
+      215,
+      225,
+      257,
+      274,
+      284
+    ],
+    "=": [
+      175,
+      178,
+      184,
+      187,
+      211,
+      216,
+      219,
+      226,
+      245,
+      258,
+      275,
+      278,
+      285,
+      288,
+      297,
+      304
+    ],
+    "0.145,": [
+      176
+    ],
+    "p": [
+      177,
+      186,
+      210,
+      218,
+      228,
+      244,
+      260,
+      277,
+      287,
+      296
+    ],
+    "0.021)": [
+      179
+    ],
+    "Capability": [
+      182,
+      214,
+      273
+    ],
+    "0.302,": [
+      185
+    ],
+    "0.003)": [
+      188
+    ],
+    "positively": [
+      190,
+      232,
+      250
+    ],
+    "Performance,": [
+      196
+    ],
+    "whereas": [
+      197
+    ],
+    "association": [
+      200
+    ],
+    "not": [
+      206,
+      242,
+      291,
+      437
+    ],
+    "statistically": [
+      207
+    ],
+    "significant": [
+      208
+    ],
+    "(": [
+      209,
+      243,
+      295
+    ],
+    "0.133).": [
+      212
+    ],
+    "0.297,": [
+      217
+    ],
+    "0.008)": [
+      220
+    ],
+    "0.512,": [
+      227
+    ],
+    "<": [
+      229,
+      261
+    ],
+    "0.001)": [
+      230
+    ],
+    "Innovation,": [
+      236
+    ],
+    "while": [
+      237
+    ],
+    "0.458).": [
+      246
+    ],
+    "0.362,": [
+      259
+    ],
+    "0.001).": [
+      262
+    ],
+    "Significant": [
+      263
+    ],
+    "associations": [
+      265
+    ],
+    "identified": [
+      270
+    ],
+    "for": [
+      271
+    ],
+    "0.108,": [
+      276
+    ],
+    "0.041)": [
+      279
+    ],
+    "0.186,": [
+      286
+    ],
+    "0.002),": [
+      289
+    ],
+    "but": [
+      290
+    ],
+    "0.473).": [
+      298
+    ],
+    "GC–GKM": [
+      300
+    ],
+    "discriminant-validity": [
+      301
+    ],
+    "concern": [
+      302,
+      431
+    ],
+    "(HTMT": [
+      303
+    ],
+    "0.926)": [
+      305
+    ],
+    "warrants": [
+      306
+    ],
+    "cautious": [
+      307
+    ],
+    "interpretation.": [
+      308
+    ],
+    "View": [
+      314
+    ],
+    "(NRBV),": [
+      315
+    ],
+    "this": [
+      316
+    ],
+    "advances": [
+      318
+    ],
+    "resource-specific": [
+      320,
+      408
+    ],
+    "how": [
+      323
+    ],
+    "differentiated": [
+      336
+    ],
+    "innovation-mediated": [
+      339
+    ],
+    "By": [
+      341
+    ],
+    "distinguishing": [
+      342
+    ],
+    "employee-embedded": [
+      343
+    ],
+    "environmental": [
+      344,
+      413
+    ],
+    "competencies,": [
+      345
+    ],
+    "capabilities,": [
+      348,
+      420
+    ],
+    "knowledge-management": [
+      351,
+      424
+    ],
+    "processes,": [
+      352
+    ],
+    "highlights": [
+      355
+    ],
+    "potentially": [
+      360
+    ],
+    "resource-contingent": [
+      361
+    ],
+    "conversion": [
+      362
+    ],
+    "mechanism": [
+      363
+    ],
+    "rather": [
+      364
+    ],
+    "than": [
+      365
+    ],
+    "universal": [
+      367
+    ],
+    "mediator.": [
+      368
+    ],
+    "further": [
+      379,
+      447
+    ],
+    "demonstrate": [
+      380
+    ],
+    "balancing": [
+      384
+    ],
+    "discriminant": [
+      385
+    ],
+    "validity": [
+      386
+    ],
+    "when": [
+      390
+    ],
+    "assessing": [
+      391
+    ],
+    "closely": [
+      392
+    ],
+    "related": [
+      393
+    ],
+    "resources.": [
+      396
+    ],
+    "findings": [
+      398
+    ],
+    "suggest": [
+      399
+    ],
+    "that": [
+      400
+    ],
+    "managers": [
+      401
+    ],
+    "studied": [
+      404
+    ],
+    "may": [
+      406
+    ],
+    "consider": [
+      407
+    ],
+    "strategies:": [
+      410
+    ],
+    "applying": [
+      411
+    ],
+    "employees'": [
+      412
+    ],
+    "competencies": [
+      414
+    ],
+    "practices,": [
+      417
+    ],
+    "strengthening": [
+      418
+    ],
+    "linking": [
+      422
+    ],
+    "processes": [
+      425
+    ],
+    "innovation": [
+      427
+    ],
+    "activities.": [
+      428
+    ],
+    "These": [
+      429
+    ],
+    "implications": [
+      430
+    ],
+    "outcomes": [
+      434
+    ],
+    "should": [
+      436
+    ],
+    "be": [
+      438
+    ],
+    "generalised": [
+      439
+    ],
+    "wider": [
+      442
+    ],
+    "industry": [
+      445
+    ],
+    "without": [
+      446
+    ],
+    "evidence.": [
+      448
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-12T1749Z",
+    "discovered_on": "2026-12-12",
+    "source": "openalex",
+    "facet": "F5",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22digital+literacy%22+OR+%22digital+skills%22+OR+%22digital+competence%22+OR+%22employee+training%22+OR+%22technology+acceptance%22+OR+%22technology+adoption%22+OR+%22knowledge+management%22+OR+intranet+OR+%22digitale+Kompetenz%22+OR+%22digitale+Kompetenzen%22+OR+Wissensmanagement%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-12-05%2Cto_publication_date%3A2026-12-12%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "unclear",
+      "facet": "not_met",
+      "impact": "unclear",
+      "digital_lever": "not_met"
+    },
+    "exclusion_signals": [],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

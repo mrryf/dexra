@@ -1,0 +1,405 @@
+{
+  "id": "C-W7246608702",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7246608702",
+  "title": "Competency-Based Talent Management: A Conceptual Framework for Building High-Performance Organizations",
+  "authors": [
+    "Sushma Yadav"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-06",
+  "type": "preprint",
+  "language": "en",
+  "doi": "10.33774/coe-2026-0xpjp",
+  "url": "https://doi.org/10.33774/coe-2026-0xpjp",
+  "found_on": null,
+  "abstract_inverted_index": {
+    "This": [
+      0
+    ],
+    "paper": [
+      1,
+      56,
+      139
+    ],
+    "explores": [
+      2
+    ],
+    "the": [
+      3,
+      27,
+      45
+    ],
+    "role": [
+      4
+    ],
+    "of": [
+      5
+    ],
+    "Competency-Based": [
+      6
+    ],
+    "Talent": [
+      7
+    ],
+    "Management": [
+      8
+    ],
+    "in": [
+      9
+    ],
+    "building": [
+      10
+    ],
+    "high-performance": [
+      11
+    ],
+    "organizations.": [
+      12
+    ],
+    "In": [
+      13
+    ],
+    "today's": [
+      14
+    ],
+    "competitive": [
+      15
+    ],
+    "business": [
+      16
+    ],
+    "environment,": [
+      17
+    ],
+    "organizations": [
+      18,
+      120
+    ],
+    "need": [
+      19
+    ],
+    "to": [
+      20,
+      30,
+      38,
+      130
+    ],
+    "identify,": [
+      21
+    ],
+    "develop,": [
+      22
+    ],
+    "and": [
+      23,
+      52,
+      71,
+      77,
+      96,
+      110,
+      135,
+      144
+    ],
+    "retain": [
+      24
+    ],
+    "employees": [
+      25
+    ],
+    "with": [
+      26,
+      86
+    ],
+    "right": [
+      28
+    ],
+    "competencies": [
+      29,
+      85
+    ],
+    "achieve": [
+      31
+    ],
+    "sustainable": [
+      32
+    ],
+    "organizational": [
+      33,
+      53,
+      87,
+      98
+    ],
+    "performance.": [
+      34
+    ],
+    "The": [
+      35,
+      55,
+      100,
+      113,
+      138
+    ],
+    "study": [
+      36,
+      101
+    ],
+    "aims": [
+      37
+    ],
+    "develop": [
+      39,
+      131
+    ],
+    "a": [
+      40,
+      103,
+      132
+    ],
+    "conceptual": [
+      41,
+      104
+    ],
+    "framework": [
+      42,
+      115
+    ],
+    "that": [
+      43
+    ],
+    "explains": [
+      44
+    ],
+    "relationship": [
+      46
+    ],
+    "between": [
+      47
+    ],
+    "competency-based": [
+      48,
+      123
+    ],
+    "talent": [
+      49,
+      67,
+      78,
+      127
+    ],
+    "management": [
+      50,
+      128
+    ],
+    "practices": [
+      51,
+      124
+    ],
+    "effectiveness.": [
+      54,
+      99
+    ],
+    "focuses": [
+      57
+    ],
+    "on": [
+      58,
+      107
+    ],
+    "key": [
+      59
+    ],
+    "dimensions": [
+      60
+    ],
+    "such": [
+      61
+    ],
+    "as": [
+      62
+    ],
+    "competency": [
+      63,
+      65
+    ],
+    "identification,": [
+      64
+    ],
+    "mapping,": [
+      66
+    ],
+    "acquisition,": [
+      68
+    ],
+    "employee": [
+      69,
+      84,
+      91
+    ],
+    "training": [
+      70
+    ],
+    "development,": [
+      72,
+      76
+    ],
+    "performance": [
+      73
+    ],
+    "management,": [
+      74
+    ],
+    "career": [
+      75
+    ],
+    "retention.": [
+      79
+    ],
+    "It": [
+      80
+    ],
+    "highlights": [
+      81
+    ],
+    "how": [
+      82,
+      119
+    ],
+    "aligning": [
+      83
+    ],
+    "goals": [
+      88
+    ],
+    "can": [
+      89,
+      121
+    ],
+    "improve": [
+      90
+    ],
+    "productivity,": [
+      92
+    ],
+    "job": [
+      93
+    ],
+    "performance,": [
+      94
+    ],
+    "engagement,": [
+      95
+    ],
+    "overall": [
+      97
+    ],
+    "adopts": [
+      102
+    ],
+    "approach": [
+      105
+    ],
+    "based": [
+      106
+    ],
+    "existing": [
+      108
+    ],
+    "literature": [
+      109
+    ],
+    "theoretical": [
+      111
+    ],
+    "perspectives.": [
+      112
+    ],
+    "proposed": [
+      114
+    ],
+    "provides": [
+      116
+    ],
+    "insights": [
+      117
+    ],
+    "into": [
+      118,
+      125
+    ],
+    "integrate": [
+      122
+    ],
+    "their": [
+      126
+    ],
+    "strategies": [
+      129
+    ],
+    "skilled,": [
+      133
+    ],
+    "adaptable,": [
+      134
+    ],
+    "high-performing": [
+      136
+    ],
+    "workforce.": [
+      137
+    ],
+    "also": [
+      140
+    ],
+    "discusses": [
+      141
+    ],
+    "managerial": [
+      142
+    ],
+    "implications": [
+      143
+    ],
+    "suggests": [
+      145
+    ],
+    "directions": [
+      146
+    ],
+    "for": [
+      147
+    ],
+    "future": [
+      148
+    ],
+    "research.": [
+      149
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-12T1749Z",
+    "discovered_on": "2026-12-12",
+    "source": "openalex",
+    "facet": "F5",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22digital+literacy%22+OR+%22digital+skills%22+OR+%22digital+competence%22+OR+%22employee+training%22+OR+%22technology+acceptance%22+OR+%22technology+adoption%22+OR+%22knowledge+management%22+OR+intranet+OR+%22digitale+Kompetenz%22+OR+%22digitale+Kompetenzen%22+OR+Wissensmanagement%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-12-05%2Cto_publication_date%3A2026-12-12%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "met",
+      "facet": "not_met",
+      "impact": "unclear",
+      "digital_lever": "not_met"
+    },
+    "exclusion_signals": [],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

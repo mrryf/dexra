@@ -1,0 +1,1073 @@
+{
+  "id": "C-W7239952705",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7239952705",
+  "title": "Building a Technology-Ready Rehabilitation Workforce in the United Kingdom: Cross-Sectional Survey of Technology Use, Education, and Training Priorities",
+  "authors": [
+    "Holly Blake",
+    "Angela Thornton",
+    "Victoria Abbott-Fleming",
+    "Vasileios Georgopoulos",
+    "Sue Dean"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-09",
+  "type": "article",
+  "language": "en",
+  "doi": "10.2196/95922",
+  "url": "https://doi.org/10.2196/95922",
+  "found_on": "JMIR Rehabilitation and Assistive Technologies",
+  "abstract_inverted_index": {
+    "BACKGROUND:": [
+      0
+    ],
+    "Rehabilitation": [
+      1,
+      42
+    ],
+    "technologies": [
+      2,
+      185,
+      224,
+      244
+    ],
+    "are": [
+      3
+    ],
+    "increasingly": [
+      4
+    ],
+    "central": [
+      5
+    ],
+    "to": [
+      6,
+      14,
+      33,
+      48,
+      77,
+      115,
+      142,
+      253,
+      269,
+      362,
+      397,
+      404,
+      418
+    ],
+    "UK": [
+      7,
+      74,
+      91,
+      110,
+      347
+    ],
+    "health": [
+      8,
+      191
+    ],
+    "and": [
+      9,
+      19,
+      38,
+      69,
+      103,
+      125,
+      129,
+      144,
+      146,
+      155,
+      181,
+      195,
+      213,
+      225,
+      258,
+      266,
+      272,
+      289,
+      303,
+      312,
+      336,
+      355,
+      378,
+      391,
+      399,
+      422
+    ],
+    "social": [
+      10,
+      130
+    ],
+    "care,": [
+      11
+    ],
+    "offering": [
+      12
+    ],
+    "opportunities": [
+      13
+    ],
+    "enhance": [
+      15
+    ],
+    "independence,": [
+      16
+    ],
+    "improve": [
+      17
+    ],
+    "outcomes,": [
+      18
+    ],
+    "reduce": [
+      20
+    ],
+    "pressure": [
+      21
+    ],
+    "on": [
+      22
+    ],
+    "National": [
+      23
+    ],
+    "Health": [
+      24
+    ],
+    "Service": [
+      25
+    ],
+    "(NHS)": [
+      26
+    ],
+    "services.": [
+      27
+    ],
+    "However,": [
+      28
+    ],
+    "adoption": [
+      29
+    ],
+    "remains": [
+      30
+    ],
+    "variable": [
+      31,
+      36
+    ],
+    "due": [
+      32
+    ],
+    "structural": [
+      34
+    ],
+    "barriers,": [
+      35,
+      68
+    ],
+    "access,": [
+      37
+    ],
+    "inconsistent": [
+      39,
+      263
+    ],
+    "workforce": [
+      40,
+      76
+    ],
+    "training.": [
+      41
+    ],
+    "professionals": [
+      43,
+      93
+    ],
+    "often": [
+      44
+    ],
+    "report": [
+      45
+    ],
+    "limited": [
+      46,
+      287
+    ],
+    "exposure": [
+      47
+    ],
+    "emerging": [
+      49,
+      205,
+      364
+    ],
+    "technologies,": [
+      50,
+      206,
+      286,
+      398
+    ],
+    "creating": [
+      51
+    ],
+    "a": [
+      52,
+      82,
+      97,
+      174,
+      367,
+      411
+    ],
+    "skills": [
+      53
+    ],
+    "gap": [
+      54
+    ],
+    "that": [
+      55
+    ],
+    "hinders": [
+      56
+    ],
+    "effective": [
+      57,
+      425
+    ],
+    "implementation.": [
+      58
+    ],
+    "OBJECTIVE:": [
+      59
+    ],
+    "This": [
+      60
+    ],
+    "study": [
+      61
+    ],
+    "examined": [
+      62
+    ],
+    "current": [
+      63
+    ],
+    "technology": [
+      64,
+      139
+    ],
+    "use,": [
+      65,
+      140
+    ],
+    "prior": [
+      66
+    ],
+    "training,": [
+      67,
+      353
+    ],
+    "training": [
+      70,
+      147,
+      241,
+      257,
+      309
+    ],
+    "priorities": [
+      71
+    ],
+    "within": [
+      72,
+      386
+    ],
+    "the": [
+      73,
+      243,
+      295,
+      316,
+      359
+    ],
+    "rehabilitation": [
+      75,
+      92,
+      111,
+      178,
+      314,
+      369,
+      428
+    ],
+    "inform": [
+      78
+    ],
+    "strategies": [
+      79,
+      417
+    ],
+    "for": [
+      80,
+      221,
+      227,
+      242,
+      329,
+      413
+    ],
+    "building": [
+      81
+    ],
+    "technology‑ready": [
+      83,
+      368
+    ],
+    "system.": [
+      84
+    ],
+    "METHODS:": [
+      85
+    ],
+    "An": [
+      86
+    ],
+    "open,": [
+      87
+    ],
+    "cross‑sectional": [
+      88
+    ],
+    "survey": [
+      89,
+      118
+    ],
+    "of": [
+      90,
+      138,
+      169,
+      177,
+      204,
+      256,
+      343,
+      427
+    ],
+    "was": [
+      94,
+      119,
+      216,
+      219
+    ],
+    "conducted": [
+      95
+    ],
+    "using": [
+      96,
+      153,
+      163
+    ],
+    "self‑administered": [
+      98
+    ],
+    "online": [
+      99,
+      188
+    ],
+    "questionnaire": [
+      100
+    ],
+    "incorporating": [
+      101
+    ],
+    "closed-": [
+      102
+    ],
+    "open‑ended": [
+      104
+    ],
+    "items.": [
+      105
+    ],
+    "Adults": [
+      106
+    ],
+    "working": [
+      107
+    ],
+    "in": [
+      108,
+      291,
+      352,
+      375
+    ],
+    "any": [
+      109
+    ],
+    "setting": [
+      112
+    ],
+    "were": [
+      113,
+      151,
+      161,
+      198,
+      305,
+      315
+    ],
+    "eligible": [
+      114
+    ],
+    "participate.": [
+      116
+    ],
+    "The": [
+      117
+    ],
+    "distributed": [
+      120
+    ],
+    "via": [
+      121
+    ],
+    "professional": [
+      122
+    ],
+    "networks,": [
+      123
+    ],
+    "clinical": [
+      124
+    ],
+    "academic": [
+      126
+    ],
+    "mailing": [
+      127
+    ],
+    "lists,": [
+      128
+    ],
+    "media.": [
+      131
+    ],
+    "Data": [
+      132
+    ],
+    "collected": [
+      133
+    ],
+    "included": [
+      134,
+      250
+    ],
+    "demographic": [
+      135
+    ],
+    "characteristics,": [
+      136
+    ],
+    "patterns": [
+      137
+    ],
+    "barriers": [
+      141,
+      249
+    ],
+    "implementation,": [
+      143
+    ],
+    "education": [
+      145
+    ],
+    "priorities.": [
+      148,
+      310
+    ],
+    "Quantitative": [
+      149
+    ],
+    "data": [
+      150,
+      160
+    ],
+    "analyzed": [
+      152
+    ],
+    "descriptive": [
+      154
+    ],
+    "inferential": [
+      156
+    ],
+    "statistics,": [
+      157
+    ],
+    "while": [
+      158
+    ],
+    "qualitative": [
+      159
+    ],
+    "explored": [
+      162
+    ],
+    "content": [
+      164
+    ],
+    "analysis.": [
+      165
+    ],
+    "RESULTS:": [
+      166
+    ],
+    "A": [
+      167
+    ],
+    "total": [
+      168
+    ],
+    "405": [
+      170
+    ],
+    "respondents": [
+      171,
+      233
+    ],
+    "participated,": [
+      172
+    ],
+    "representing": [
+      173
+    ],
+    "wide": [
+      175
+    ],
+    "range": [
+      176
+    ],
+    "professions,": [
+      179
+    ],
+    "settings,": [
+      180
+    ],
+    "experience": [
+      182
+    ],
+    "levels.": [
+      183
+    ],
+    "Foundational": [
+      184
+    ],
+    "such": [
+      186
+    ],
+    "as": [
+      187,
+      307
+    ],
+    "resources,": [
+      189
+    ],
+    "electronic": [
+      190
+    ],
+    "records": [
+      192
+    ],
+    "(EHRs),": [
+      193
+    ],
+    "telehealth,": [
+      194,
+      300
+    ],
+    "secure": [
+      196
+    ],
+    "messaging": [
+      197
+    ],
+    "most": [
+      199,
+      317
+    ],
+    "commonly": [
+      200
+    ],
+    "used;": [
+      201
+    ],
+    "however,": [
+      202
+    ],
+    "uptake": [
+      203
+    ],
+    "including": [
+      207,
+      281
+    ],
+    "wearable": [
+      208,
+      298
+    ],
+    "devices,": [
+      209,
+      299
+    ],
+    "virtual": [
+      210
+    ],
+    "reality,": [
+      211
+    ],
+    "robotics,": [
+      212
+    ],
+    "AI": [
+      214
+    ],
+    "tools,": [
+      215
+    ],
+    "limited.": [
+      217
+    ],
+    "Confidence": [
+      218
+    ],
+    "highest": [
+      220
+    ],
+    "routinely": [
+      222
+    ],
+    "used": [
+      223
+    ],
+    "lowest": [
+      226
+    ],
+    "advanced": [
+      228
+    ],
+    "or": [
+      229,
+      238
+    ],
+    "specialized": [
+      230
+    ],
+    "tools.": [
+      231
+    ],
+    "Most": [
+      232
+    ],
+    "reported": [
+      234
+    ],
+    "having": [
+      235
+    ],
+    "received": [
+      236
+    ],
+    "little": [
+      237
+    ],
+    "no": [
+      239
+    ],
+    "formal": [
+      240
+    ],
+    "they": [
+      245
+    ],
+    "currently": [
+      246
+    ],
+    "use.": [
+      247
+    ],
+    "Key": [
+      248
+    ],
+    "insufficient": [
+      251
+    ],
+    "access": [
+      252,
+      396
+    ],
+    "equipment,": [
+      254
+    ],
+    "lack": [
+      255
+    ],
+    "technical": [
+      259
+    ],
+    "support,": [
+      260
+    ],
+    "time": [
+      261
+    ],
+    "constraints,": [
+      262
+    ],
+    "organizational": [
+      264,
+      356
+    ],
+    "backing,": [
+      265
+    ],
+    "challenges": [
+      267
+    ],
+    "related": [
+      268
+    ],
+    "digital": [
+      270,
+      344,
+      384,
+      420
+    ],
+    "literacy": [
+      271
+    ],
+    "patient": [
+      273,
+      292
+    ],
+    "suitability.": [
+      274
+    ],
+    "Qualitative": [
+      275
+    ],
+    "findings": [
+      276,
+      409
+    ],
+    "highlighted": [
+      277
+    ],
+    "additional": [
+      278
+    ],
+    "system‑level": [
+      279
+    ],
+    "obstacles,": [
+      280
+    ],
+    "fragmented": [
+      282
+    ],
+    "information": [
+      283,
+      403
+    ],
+    "about": [
+      284
+    ],
+    "available": [
+      285
+    ],
+    "interoperability,": [
+      288
+    ],
+    "inequities": [
+      290
+    ],
+    "access.": [
+      293
+    ],
+    "Across": [
+      294
+    ],
+    "sample,": [
+      296
+    ],
+    "AI,": [
+      297
+    ],
+    "patient‑facing": [
+      301
+    ],
+    "apps,": [
+      302
+    ],
+    "EHRs": [
+      304
+    ],
+    "identified": [
+      306
+    ],
+    "top": [
+      308
+    ],
+    "Neurological": [
+      311
+    ],
+    "musculoskeletal": [
+      313
+    ],
+    "frequently": [
+      318
+    ],
+    "prioritized": [
+      319
+    ],
+    "practice": [
+      320
+    ],
+    "areas": [
+      321
+    ],
+    "requiring": [
+      322
+    ],
+    "technology‑related": [
+      323
+    ],
+    "education.": [
+      324
+    ],
+    "Respondents": [
+      325
+    ],
+    "expressed": [
+      326
+    ],
+    "strong": [
+      327
+    ],
+    "preferences": [
+      328
+    ],
+    "flexible": [
+      330
+    ],
+    "learning": [
+      331,
+      393
+    ],
+    "formats,": [
+      332
+    ],
+    "particularly": [
+      333
+    ],
+    "online,": [
+      334
+    ],
+    "blended,": [
+      335
+    ],
+    "webinar‑based": [
+      337
+    ],
+    "approaches.": [
+      338
+    ],
+    "CONCLUSIONS:": [
+      339
+    ],
+    "Despite": [
+      340
+    ],
+    "increasing": [
+      341
+    ],
+    "integration": [
+      342
+    ],
+    "tools": [
+      345
+    ],
+    "into": [
+      346
+    ],
+    "rehabilitation,": [
+      348
+    ],
+    "substantial": [
+      349
+    ],
+    "gaps": [
+      350
+    ],
+    "remain": [
+      351
+    ],
+    "confidence,": [
+      354
+    ],
+    "readiness,": [
+      357
+    ],
+    "limiting": [
+      358
+    ],
+    "workforce's": [
+      360
+    ],
+    "capacity": [
+      361
+    ],
+    "adopt": [
+      363
+    ],
+    "technologies.": [
+      365,
+      429
+    ],
+    "Building": [
+      366
+    ],
+    "system": [
+      370
+    ],
+    "will": [
+      371
+    ],
+    "require": [
+      372
+    ],
+    "coordinated": [
+      373
+    ],
+    "investment": [
+      374
+    ],
+    "education,": [
+      376
+    ],
+    "infrastructure,": [
+      377
+    ],
+    "ongoing": [
+      379
+    ],
+    "support.": [
+      380
+    ],
+    "Priorities": [
+      381
+    ],
+    "include": [
+      382
+    ],
+    "embedding": [
+      383
+    ],
+    "competencies": [
+      385
+    ],
+    "preregistration": [
+      387
+    ],
+    "curricula,": [
+      388
+    ],
+    "expanding": [
+      389
+    ],
+    "postgraduate": [
+      390
+    ],
+    "workplace": [
+      392
+    ],
+    "opportunities,": [
+      394
+    ],
+    "improving": [
+      395
+    ],
+    "establishing": [
+      400
+    ],
+    "clearer,": [
+      401
+    ],
+    "centralized": [
+      402
+    ],
+    "support": [
+      405,
+      423
+    ],
+    "evidence‑based": [
+      406
+    ],
+    "decision‑making.": [
+      407
+    ],
+    "These": [
+      408
+    ],
+    "provide": [
+      410
+    ],
+    "foundation": [
+      412
+    ],
+    "developing": [
+      414
+    ],
+    "targeted,": [
+      415
+    ],
+    "workforce‑wide": [
+      416
+    ],
+    "strengthen": [
+      419
+    ],
+    "capability": [
+      421
+    ],
+    "equitable,": [
+      424
+    ],
+    "implementation": [
+      426
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-12T1749Z",
+    "discovered_on": "2026-12-12",
+    "source": "openalex",
+    "facet": "F5",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22digital+literacy%22+OR+%22digital+skills%22+OR+%22digital+competence%22+OR+%22employee+training%22+OR+%22technology+acceptance%22+OR+%22technology+adoption%22+OR+%22knowledge+management%22+OR+intranet+OR+%22digitale+Kompetenz%22+OR+%22digitale+Kompetenzen%22+OR+Wissensmanagement%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-12-05%2Cto_publication_date%3A2026-12-12%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "not_met",
+      "facet": "met",
+      "impact": "unclear",
+      "digital_lever": "unclear"
+    },
+    "exclusion_signals": [
+      "wrong_population"
+    ],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

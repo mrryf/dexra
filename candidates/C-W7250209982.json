@@ -1,0 +1,392 @@
+{
+  "id": "C-W7250209982",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7250209982",
+  "title": "Algorithmic Accountability, Data Privacy, and the Evolving Strategic Role of HR Professionals",
+  "authors": [
+    "Gavande Punam"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-10",
+  "type": "article",
+  "language": "en",
+  "doi": "10.55041/ijcope.ngtdac.046",
+  "url": "https://doi.org/10.55041/ijcope.ngtdac.046",
+  "found_on": "International Journal of Creative and Open Research in Engineering and Management",
+  "abstract_inverted_index": {
+    "The": [
+      0
+    ],
+    "increasing": [
+      1
+    ],
+    "use": [
+      2
+    ],
+    "of": [
+      3,
+      69,
+      87
+    ],
+    "artificial": [
+      4
+    ],
+    "intelligence": [
+      5
+    ],
+    "and": [
+      6,
+      23,
+      38,
+      46,
+      60,
+      72,
+      100,
+      109
+    ],
+    "automated": [
+      7
+    ],
+    "decision-making": [
+      8
+    ],
+    "systems": [
+      9
+    ],
+    "in": [
+      10,
+      75
+    ],
+    "human": [
+      11
+    ],
+    "resource": [
+      12
+    ],
+    "management": [
+      13
+    ],
+    "has": [
+      14
+    ],
+    "created": [
+      15
+    ],
+    "new": [
+      16
+    ],
+    "challenges": [
+      17
+    ],
+    "related": [
+      18
+    ],
+    "to": [
+      19,
+      82,
+      105
+    ],
+    "accountability,": [
+      20
+    ],
+    "data": [
+      21,
+      62,
+      73,
+      102
+    ],
+    "privacy,": [
+      22,
+      59
+    ],
+    "ethical": [
+      24,
+      97
+    ],
+    "governance.": [
+      25
+    ],
+    "Organizations": [
+      26
+    ],
+    "are": [
+      27
+    ],
+    "increasingly": [
+      28
+    ],
+    "relying": [
+      29
+    ],
+    "on": [
+      30
+    ],
+    "algorithms": [
+      31
+    ],
+    "for": [
+      32,
+      94
+    ],
+    "recruitment,": [
+      33
+    ],
+    "employee": [
+      34,
+      58,
+      107
+    ],
+    "evaluation,": [
+      35
+    ],
+    "performance": [
+      36
+    ],
+    "monitoring,": [
+      37
+    ],
+    "workforce": [
+      39
+    ],
+    "planning.": [
+      40
+    ],
+    "Although": [
+      41
+    ],
+    "these": [
+      42
+    ],
+    "technologies": [
+      43
+    ],
+    "improve": [
+      44
+    ],
+    "efficiency": [
+      45
+    ],
+    "support": [
+      47
+    ],
+    "data-driven": [
+      48
+    ],
+    "decisions,": [
+      49
+    ],
+    "they": [
+      50
+    ],
+    "also": [
+      51
+    ],
+    "raise": [
+      52
+    ],
+    "concerns": [
+      53
+    ],
+    "about": [
+      54
+    ],
+    "algorithmic": [
+      55,
+      70
+    ],
+    "bias,": [
+      56
+    ],
+    "transparency,": [
+      57
+    ],
+    "responsible": [
+      61
+    ],
+    "handling.": [
+      63
+    ],
+    "This": [
+      64
+    ],
+    "study": [
+      65
+    ],
+    "examines": [
+      66
+    ],
+    "the": [
+      67,
+      83,
+      92
+    ],
+    "importance": [
+      68
+    ],
+    "accountability": [
+      71
+    ],
+    "privacy": [
+      74
+    ],
+    "modern": [
+      76
+    ],
+    "HR": [
+      77,
+      88,
+      131
+    ],
+    "practices,": [
+      78
+    ],
+    "with": [
+      79
+    ],
+    "particular": [
+      80
+    ],
+    "attention": [
+      81
+    ],
+    "changing": [
+      84
+    ],
+    "strategic": [
+      85
+    ],
+    "responsibilities": [
+      86
+    ],
+    "professionals.": [
+      89
+    ],
+    "It": [
+      90
+    ],
+    "highlights": [
+      91
+    ],
+    "need": [
+      93
+    ],
+    "transparent": [
+      95
+    ],
+    "decision-making,": [
+      96
+    ],
+    "technology": [
+      98
+    ],
+    "adoption,": [
+      99
+    ],
+    "appropriate": [
+      101
+    ],
+    "protection": [
+      103
+    ],
+    "measures": [
+      104
+    ],
+    "build": [
+      106
+    ],
+    "trust": [
+      108
+    ],
+    "ensure": [
+      110
+    ],
+    "fair": [
+      111
+    ],
+    "workplace": [
+      112
+    ],
+    "practices.": [
+      113
+    ],
+    "Keywords:": [
+      114
+    ],
+    "Algorithmic": [
+      115,
+      124
+    ],
+    "Accountability,": [
+      116
+    ],
+    "Data": [
+      117
+    ],
+    "Privacy,": [
+      118
+    ],
+    "Human": [
+      119
+    ],
+    "Resource": [
+      120
+    ],
+    "Management,": [
+      121
+    ],
+    "Artificial": [
+      122
+    ],
+    "Intelligence,": [
+      123
+    ],
+    "Bias,": [
+      125
+    ],
+    "Ethical": [
+      126
+    ],
+    "Governance,": [
+      127
+    ],
+    "Employee": [
+      128
+    ],
+    "Monitoring,": [
+      129
+    ],
+    "Strategic": [
+      130
+    ],
+    "Management.": [
+      132
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-12T1749Z",
+    "discovered_on": "2026-12-12",
+    "source": "openalex",
+    "facet": "F5",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22digital+literacy%22+OR+%22digital+skills%22+OR+%22digital+competence%22+OR+%22employee+training%22+OR+%22technology+acceptance%22+OR+%22technology+adoption%22+OR+%22knowledge+management%22+OR+intranet+OR+%22digitale+Kompetenz%22+OR+%22digitale+Kompetenzen%22+OR+Wissensmanagement%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-12-05%2Cto_publication_date%3A2026-12-12%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "unclear",
+      "facet": "met",
+      "impact": "not_met",
+      "digital_lever": "not_met"
+    },
+    "exclusion_signals": [],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

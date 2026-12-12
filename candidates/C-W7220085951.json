@@ -1,0 +1,682 @@
+{
+  "id": "C-W7220085951",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7220085951",
+  "title": "Industrial education in the age of Industry 4.0: A bibliometric and thematic review of workforce readiness, technical-vocational pedagogy, and skills development",
+  "authors": [
+    "George P. Compasivo"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-10",
+  "type": "article",
+  "language": "en",
+  "doi": "10.31893/multirev.2027382",
+  "url": "https://doi.org/10.31893/multirev.2027382",
+  "found_on": "Multidisciplinary Reviews",
+  "abstract_inverted_index": {
+    "Industrial": [
+      0,
+      31,
+      132,
+      231
+    ],
+    "Education": [
+      1,
+      32,
+      133,
+      232
+    ],
+    "is": [
+      2
+    ],
+    "increasingly": [
+      3
+    ],
+    "positioned": [
+      4
+    ],
+    "at": [
+      5
+    ],
+    "the": [
+      6,
+      21,
+      47,
+      188,
+      212,
+      257
+    ],
+    "intersection": [
+      7
+    ],
+    "of": [
+      8,
+      30,
+      71,
+      117
+    ],
+    "technical-vocational": [
+      9,
+      56
+    ],
+    "pedagogy,": [
+      10,
+      57
+    ],
+    "Industry": [
+      11,
+      52,
+      144
+    ],
+    "4.0,": [
+      12,
+      53,
+      145
+    ],
+    "workforce": [
+      13,
+      54,
+      179,
+      220,
+      252
+    ],
+    "readiness,": [
+      14,
+      55
+    ],
+    "and": [
+      15,
+      27,
+      58,
+      78,
+      84,
+      96,
+      106,
+      150,
+      163,
+      168,
+      172,
+      177,
+      195,
+      200,
+      206,
+      224,
+      250,
+      266,
+      272
+    ],
+    "skills": [
+      16,
+      59,
+      142,
+      237
+    ],
+    "development.": [
+      17,
+      60,
+      180
+    ],
+    "This": [
+      18
+    ],
+    "study": [
+      19
+    ],
+    "mapped": [
+      20
+    ],
+    "development,": [
+      22,
+      143,
+      221
+    ],
+    "conceptual": [
+      23
+    ],
+    "organization,": [
+      24
+    ],
+    "collaborative": [
+      25
+    ],
+    "structure,": [
+      26
+    ],
+    "intellectual": [
+      28
+    ],
+    "foundations": [
+      29
+    ],
+    "scholarship": [
+      33,
+      134
+    ],
+    "published": [
+      34,
+      74
+    ],
+    "from": [
+      35,
+      65,
+      123,
+      215
+    ],
+    "2015": [
+      36,
+      127
+    ],
+    "to": [
+      37,
+      42,
+      51,
+      88,
+      128
+    ],
+    "2025,": [
+      38
+    ],
+    "a": [
+      39,
+      68,
+      184
+    ],
+    "period": [
+      40
+    ],
+    "selected": [
+      41,
+      198
+    ],
+    "capture": [
+      43
+    ],
+    "recent": [
+      44
+    ],
+    "developments": [
+      45
+    ],
+    "in": [
+      46,
+      49,
+      126,
+      130,
+      138,
+      187
+    ],
+    "field": [
+      48,
+      111,
+      213,
+      242
+    ],
+    "relation": [
+      50
+    ],
+    "Bibliographic": [
+      61
+    ],
+    "records": [
+      62
+    ],
+    "were": [
+      63,
+      86
+    ],
+    "retrieved": [
+      64
+    ],
+    "Scopus,": [
+      66
+    ],
+    "yielding": [
+      67
+    ],
+    "final": [
+      69
+    ],
+    "corpus": [
+      70
+    ],
+    "758": [
+      72
+    ],
+    "documents": [
+      73,
+      125
+    ],
+    "across": [
+      75,
+      269
+    ],
+    "374": [
+      76
+    ],
+    "sources": [
+      77,
+      95
+    ],
+    "authored": [
+      79
+    ],
+    "by": [
+      80
+    ],
+    "2,156": [
+      81
+    ],
+    "scholars.": [
+      82
+    ],
+    "Bibliometrix/Biblioshiny": [
+      83
+    ],
+    "VOSviewer": [
+      85
+    ],
+    "used": [
+      87
+    ],
+    "examine": [
+      89
+    ],
+    "publication": [
+      90,
+      120
+    ],
+    "growth,": [
+      91
+    ],
+    "citation": [
+      92
+    ],
+    "performance,": [
+      93
+    ],
+    "influential": [
+      94
+    ],
+    "contributors,": [
+      97
+    ],
+    "country": [
+      98
+    ],
+    "collaboration,": [
+      99,
+      265
+    ],
+    "keyword": [
+      100
+    ],
+    "co-occurrence,": [
+      101
+    ],
+    "trend": [
+      102
+    ],
+    "topics,": [
+      103
+    ],
+    "bibliographic": [
+      104,
+      204
+    ],
+    "coupling,": [
+      105
+    ],
+    "source": [
+      107
+    ],
+    "co-citation": [
+      108,
+      207
+    ],
+    "networks.": [
+      109,
+      202
+    ],
+    "The": [
+      110,
+      227,
+      254
+    ],
+    "demonstrated": [
+      112
+    ],
+    "an": [
+      113,
+      240
+    ],
+    "annual": [
+      114
+    ],
+    "growth": [
+      115
+    ],
+    "rate": [
+      116
+    ],
+    "21.91%,": [
+      118
+    ],
+    "with": [
+      119,
+      244
+    ],
+    "output": [
+      121
+    ],
+    "increasing": [
+      122
+    ],
+    "24": [
+      124
+    ],
+    "174": [
+      129
+    ],
+    "2025.": [
+      131
+    ],
+    "was": [
+      135
+    ],
+    "strongly": [
+      136
+    ],
+    "anchored": [
+      137
+    ],
+    "TVET,": [
+      139
+    ],
+    "VET,": [
+      140
+    ],
+    "employability,": [
+      141,
+      247
+    ],
+    "work-based": [
+      146
+    ],
+    "learning,": [
+      147,
+      176,
+      249
+    ],
+    "vocational": [
+      148,
+      216
+    ],
+    "education,": [
+      149,
+      217
+    ],
+    "digital": [
+      151,
+      178
+    ],
+    "skills.": [
+      152
+    ],
+    "Keyword": [
+      153
+    ],
+    "mapping": [
+      154
+    ],
+    "revealed": [
+      155
+    ],
+    "five": [
+      156
+    ],
+    "interconnected": [
+      157
+    ],
+    "thematic": [
+      158
+    ],
+    "clusters": [
+      159
+    ],
+    "centered": [
+      160
+    ],
+    "on": [
+      161
+    ],
+    "sustainable": [
+      162,
+      251
+    ],
+    "green": [
+      164
+    ],
+    "skills,": [
+      165
+    ],
+    "technological": [
+      166,
+      245
+    ],
+    "transformation": [
+      167
+    ],
+    "curriculum": [
+      169
+    ],
+    "responsiveness,": [
+      170
+    ],
+    "employability": [
+      171
+    ],
+    "labor-market": [
+      173,
+      222
+    ],
+    "preparation,": [
+      174
+    ],
+    "work-integrated": [
+      175
+    ],
+    "Malaysian": [
+      181
+    ],
+    "institutions": [
+      182
+    ],
+    "occupied": [
+      183
+    ],
+    "prominent": [
+      185
+    ],
+    "position": [
+      186
+    ],
+    "corpus,": [
+      189
+    ],
+    "while": [
+      190
+    ],
+    "international": [
+      191
+    ],
+    "collaboration": [
+      192
+    ],
+    "remained": [
+      193
+    ],
+    "uneven": [
+      194
+    ],
+    "concentrated": [
+      196
+    ],
+    "among": [
+      197
+    ],
+    "countries": [
+      199
+    ],
+    "institutional": [
+      201
+    ],
+    "Source-level": [
+      203
+    ],
+    "coupling": [
+      205
+    ],
+    "analyses": [
+      208
+    ],
+    "further": [
+      209
+    ],
+    "showed": [
+      210
+    ],
+    "that": [
+      211,
+      230
+    ],
+    "draws": [
+      214
+    ],
+    "educational": [
+      218,
+      273
+    ],
+    "technology,": [
+      219
+    ],
+    "research,": [
+      223
+    ],
+    "industry-linked": [
+      225
+    ],
+    "learning.": [
+      226
+    ],
+    "findings": [
+      228
+    ],
+    "indicate": [
+      229
+    ],
+    "has": [
+      233
+    ],
+    "developed": [
+      234
+    ],
+    "beyond": [
+      235
+    ],
+    "conventional": [
+      236
+    ],
+    "training": [
+      238
+    ],
+    "into": [
+      239
+    ],
+    "interdisciplinary": [
+      241
+    ],
+    "concerned": [
+      243
+    ],
+    "adaptation,": [
+      246
+    ],
+    "workplace": [
+      248
+    ],
+    "preparation.": [
+      253
+    ],
+    "review": [
+      255
+    ],
+    "identifies": [
+      256
+    ],
+    "need": [
+      258
+    ],
+    "for": [
+      259
+    ],
+    "stronger": [
+      260
+    ],
+    "theoretical": [
+      261
+    ],
+    "integration,": [
+      262
+    ],
+    "geographically": [
+      263
+    ],
+    "inclusive": [
+      264
+    ],
+    "comparative": [
+      267
+    ],
+    "research": [
+      268
+    ],
+    "diverse": [
+      270
+    ],
+    "industrial": [
+      271
+    ],
+    "contexts.": [
+      274
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-12T1749Z",
+    "discovered_on": "2026-12-12",
+    "source": "openalex",
+    "facet": "F5",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22digital+literacy%22+OR+%22digital+skills%22+OR+%22digital+competence%22+OR+%22employee+training%22+OR+%22technology+acceptance%22+OR+%22technology+adoption%22+OR+%22knowledge+management%22+OR+intranet+OR+%22digitale+Kompetenz%22+OR+%22digitale+Kompetenzen%22+OR+Wissensmanagement%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-12-05%2Cto_publication_date%3A2026-12-12%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "not_met",
+      "facet": "unclear",
+      "impact": "not_met",
+      "digital_lever": "not_met"
+    },
+    "exclusion_signals": [
+      "wrong_population"
+    ],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

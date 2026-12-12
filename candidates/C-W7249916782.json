@@ -1,0 +1,589 @@
+{
+  "id": "C-W7249916782",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7249916782",
+  "title": "The Effect of Internal Corporate Social Responsibility on Employee Job Satisfaction in the Semiconductor Manufacturing Sector: The Moderating Role of Employee Participation",
+  "authors": [
+    "Jeffrey S.S. Cheah",
+    "Foong Yinn Dorng",
+    "Ali Vafaei Zadeh",
+    "Davoud Nikbin"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-09",
+  "type": "article",
+  "language": "en",
+  "doi": "10.1002/csr.71228",
+  "url": "https://doi.org/10.1002/csr.71228",
+  "found_on": "Corporate Social Responsibility and Environmental Management",
+  "abstract_inverted_index": {
+    "This": [
+      0,
+      184
+    ],
+    "research": [
+      1,
+      33
+    ],
+    "studies": [
+      2
+    ],
+    "the": [
+      3,
+      20,
+      26,
+      90,
+      93,
+      114,
+      131,
+      135,
+      143,
+      147,
+      210,
+      220,
+      223,
+      229
+    ],
+    "influence": [
+      4
+    ],
+    "of": [
+      5,
+      29,
+      92,
+      117,
+      130,
+      190,
+      222,
+      231
+    ],
+    "internal": [
+      6,
+      193,
+      232
+    ],
+    "corporate": [
+      7
+    ],
+    "social": [
+      8,
+      82,
+      215
+    ],
+    "responsibility": [
+      9
+    ],
+    "(CSR)": [
+      10
+    ],
+    "practices": [
+      11,
+      195
+    ],
+    "on": [
+      12,
+      25
+    ],
+    "employee": [
+      13,
+      30,
+      69,
+      111,
+      161,
+      180
+    ],
+    "job": [
+      14,
+      78,
+      170,
+      198
+    ],
+    "satisfaction": [
+      15,
+      199
+    ],
+    "among": [
+      16
+    ],
+    "employees": [
+      17,
+      52
+    ],
+    "working": [
+      18,
+      53
+    ],
+    "in": [
+      19,
+      54,
+      58,
+      120,
+      142,
+      200
+    ],
+    "semiconductor": [
+      21,
+      55,
+      151
+    ],
+    "manufacturing": [
+      22,
+      56,
+      152,
+      204
+    ],
+    "sector,": [
+      23
+    ],
+    "focusing": [
+      24
+    ],
+    "moderating": [
+      27
+    ],
+    "role": [
+      28
+    ],
+    "participation.": [
+      31
+    ],
+    "The": [
+      32,
+      60,
+      150
+    ],
+    "employs": [
+      34
+    ],
+    "a": [
+      35,
+      187,
+      201,
+      235
+    ],
+    "quantitative": [
+      36
+    ],
+    "approach,": [
+      37
+    ],
+    "utilising": [
+      38
+    ],
+    "partial": [
+      39
+    ],
+    "least": [
+      40
+    ],
+    "squares": [
+      41
+    ],
+    "structural": [
+      42
+    ],
+    "equation": [
+      43
+    ],
+    "modelling": [
+      44
+    ],
+    "(PLS‐SEM)": [
+      45
+    ],
+    "to": [
+      46,
+      146,
+      168,
+      197
+    ],
+    "analyse": [
+      47
+    ],
+    "data": [
+      48
+    ],
+    "collected": [
+      49
+    ],
+    "from": [
+      50
+    ],
+    "243": [
+      51
+    ],
+    "companies": [
+      57
+    ],
+    "Malaysia.": [
+      59
+    ],
+    "findings": [
+      61
+    ],
+    "show": [
+      62
+    ],
+    "that": [
+      63,
+      209
+    ],
+    "health": [
+      64,
+      156
+    ],
+    "and": [
+      65,
+      71,
+      73,
+      113,
+      134,
+      157,
+      163,
+      165,
+      178,
+      206
+    ],
+    "safety,": [
+      66,
+      158
+    ],
+    "work‐life": [
+      67,
+      159
+    ],
+    "balance,": [
+      68,
+      160
+    ],
+    "training": [
+      70,
+      162,
+      181
+    ],
+    "development,": [
+      72,
+      164
+    ],
+    "labour": [
+      74,
+      138,
+      166
+    ],
+    "relations": [
+      75,
+      88,
+      139,
+      167
+    ],
+    "positively": [
+      76
+    ],
+    "affect": [
+      77
+    ],
+    "satisfaction,": [
+      79
+    ],
+    "aligned": [
+      80
+    ],
+    "with": [
+      81,
+      137
+    ],
+    "exchange": [
+      83,
+      216
+    ],
+    "theory's": [
+      84
+    ],
+    "reciprocity": [
+      85,
+      211
+    ],
+    "principle.": [
+      86
+    ],
+    "Labour": [
+      87
+    ],
+    "is": [
+      89
+    ],
+    "strongest": [
+      91
+    ],
+    "four.": [
+      94
+    ],
+    "Social": [
+      95
+    ],
+    "dialogue": [
+      96
+    ],
+    "shows": [
+      97,
+      208
+    ],
+    "no": [
+      98
+    ],
+    "significant": [
+      99
+    ],
+    "effect,": [
+      100
+    ],
+    "which": [
+      101
+    ],
+    "may": [
+      102
+    ],
+    "reflect": [
+      103
+    ],
+    "hierarchical": [
+      104
+    ],
+    "organisational": [
+      105
+    ],
+    "structures,": [
+      106
+    ],
+    "limited": [
+      107
+    ],
+    "opportunities": [
+      108
+    ],
+    "for": [
+      109
+    ],
+    "genuine": [
+      110
+    ],
+    "voice,": [
+      112
+    ],
+    "weak": [
+      115
+    ],
+    "position": [
+      116
+    ],
+    "collective": [
+      118
+    ],
+    "representation": [
+      119
+    ],
+    "Malaysian": [
+      121
+    ],
+    "electronics": [
+      122
+    ],
+    "manufacturing.": [
+      123
+    ],
+    "Employee": [
+      124
+    ],
+    "participation": [
+      125
+    ],
+    "does": [
+      126
+    ],
+    "not": [
+      127
+    ],
+    "moderate": [
+      128
+    ],
+    "any": [
+      129
+    ],
+    "five": [
+      132
+    ],
+    "relationships,": [
+      133
+    ],
+    "interaction": [
+      136
+    ],
+    "was": [
+      140
+    ],
+    "estimated": [
+      141
+    ],
+    "direction": [
+      144
+    ],
+    "opposite": [
+      145
+    ],
+    "one": [
+      148
+    ],
+    "hypothesised.": [
+      149
+    ],
+    "industry": [
+      153
+    ],
+    "should": [
+      154
+    ],
+    "prioritise": [
+      155
+    ],
+    "strengthen": [
+      169
+    ],
+    "satisfaction.": [
+      171
+    ],
+    "Flexible": [
+      172
+    ],
+    "work": [
+      173
+    ],
+    "policies,": [
+      174
+    ],
+    "strong": [
+      175
+    ],
+    "safety": [
+      176
+    ],
+    "measures,": [
+      177
+    ],
+    "continuous": [
+      179
+    ],
+    "are": [
+      182
+    ],
+    "recommended.": [
+      183
+    ],
+    "study": [
+      185
+    ],
+    "contributes": [
+      186
+    ],
+    "dimension‐level": [
+      188
+    ],
+    "account": [
+      189
+    ],
+    "how": [
+      191
+    ],
+    "distinct": [
+      192
+    ],
+    "CSR": [
+      194,
+      233
+    ],
+    "relate": [
+      196
+    ],
+    "high‐pressure,": [
+      202
+    ],
+    "technology‐intensive": [
+      203
+    ],
+    "setting,": [
+      205
+    ],
+    "it": [
+      207
+    ],
+    "mechanism": [
+      212
+    ],
+    "proposed": [
+      213
+    ],
+    "by": [
+      214
+    ],
+    "theory": [
+      217
+    ],
+    "operates": [
+      218
+    ],
+    "at": [
+      219,
+      228
+    ],
+    "level": [
+      221,
+      230
+    ],
+    "individual": [
+      224
+    ],
+    "practice": [
+      225
+    ],
+    "rather": [
+      226
+    ],
+    "than": [
+      227
+    ],
+    "as": [
+      234
+    ],
+    "whole.": [
+      236
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-12T1749Z",
+    "discovered_on": "2026-12-12",
+    "source": "openalex",
+    "facet": "F5",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22digital+literacy%22+OR+%22digital+skills%22+OR+%22digital+competence%22+OR+%22employee+training%22+OR+%22technology+acceptance%22+OR+%22technology+adoption%22+OR+%22knowledge+management%22+OR+intranet+OR+%22digitale+Kompetenz%22+OR+%22digitale+Kompetenzen%22+OR+Wissensmanagement%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-12-05%2Cto_publication_date%3A2026-12-12%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "not_met",
+      "facet": "not_met",
+      "impact": "met",
+      "digital_lever": "not_met"
+    },
+    "exclusion_signals": [
+      "wrong_population"
+    ],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

@@ -541,9 +541,9 @@
     "reason": "This is a conceptual framework paper with no empirical sample. It treats AI as an organisational operating condition and asks how AI-enabled decision-making, automation, human–AI collaboration and AI-mediated learning change leadership, work arrangements and learning. The outcomes it names are organisational performance, workforce adaptability and human agency. Work context, facet (F2, AI in knowledge work) and impact (performance-related) are plausibly met. The digital_lever criterion, which screening left unclear, tips the value. The cause is the integration of AI systems, which is a property of the provided digital workplace. The framing is broad and organisational, though, and it does not name a specific tool property or a specific problem. So the remedy test cannot be applied cleanly. The reviewer should check that the paper is not mainly about leadership or organisational transformation as the lever, since that would put it outside the scope. The abstract also does not say what kind of workforce is meant, which is not a ground for exclusion. No caution applies: there is no sample, so there is no cultural cohort, single industry or narrow evidence issue."
   },
   "decision": {
-    "status": "Rejected",
-    "decided_by": "mrryf",
-    "decided_on": "2026-12-12",
-    "note": "Not approved in the checklist of pull request #31."
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
   }
 }

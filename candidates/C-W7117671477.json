@@ -929,9 +929,9 @@
     "reason": "The study is a questionnaire survey of 204 software engineering practitioners in 38 countries. It asks how they use generative AI tools, what benefits and challenges they see, how organisations put the tools in place, and what they expect for their roles. The criterion that tips the recommendation is the profession-bound exclusion. The subject is generative AI in software engineering, and the tasks examined (implementation, verification and validation, maintenance) are specific to that profession, not general office or knowledge work. The sample is not just a general subject drawn from one industry. Screening left work_context and digital_lever as unclear. The abstract names tool access, training and governance only as how organisations roll out the tools, not as a cause tested against an effect. That leaves the lever unresolved, but it does not change the outcome. The reported effects are mostly perceived benefits, which are usage- and performance-related, with some job-loss concern. The remedy test does not rescue it, because the study does not isolate a property of the digital workplace as the cause. No caution applies. The sample is international, not a single non-Western cohort. It is not a single-site study with a very small sample. Its single-profession focus is handled above as an exclusion."
   },
   "decision": {
-    "status": "Rejected",
-    "decided_by": "mrryf",
-    "decided_on": "2026-12-12",
-    "note": "Not approved in the checklist of pull request #31."
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
   }
 }

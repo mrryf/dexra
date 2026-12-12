@@ -785,9 +785,9 @@
     "reason": "This is a broad overview of how AI, including machine learning, language processing, robotic process automation and possible future general AI, is used across business functions. It also covers the governance and ethical challenges of adopting AI. The study does not examine employees at work or any psychological, performance or usage effect on them. Its outcomes are organisational efficiency, cost and competitiveness, so the work_context and impact criteria are not met, and the three criteria screening left unclear (facet, impact, digital_lever) do not resolve in its favour either. Employees appear only in passing, in remarks on workforce displacement and reskilling, and displacement concerns fall under the scope's exclusion on job-loss fear. The remedy test points to corporate strategy and governance, not to the provided digital workplace. No caution applies: the abstract names no sample, region or industry."
   },
   "decision": {
-    "status": "Rejected",
-    "decided_by": "mrryf",
-    "decided_on": "2026-12-12",
-    "note": "Not approved in the checklist of pull request #31."
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
   }
 }

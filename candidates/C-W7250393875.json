@@ -725,9 +725,9 @@
     "reason": "This conceptual paper reviews policy and institutional documents. It builds a framework linking AI-enabled Industry 5.0 to national economic resilience, social inclusion and sustainability in India. It also proposes a five-point policy roadmap. The criterion that tips the recommendation is digital_lever, which screening left unclear. The cause under study is a macro-level technology and policy shift, not a property of the digital workplace as provided to employees. The remedy test puts remedies in national skilling programmes, adoption incentives, regulation and innovation clusters, all outside the provided digital workplace. work_context and impact are also not met. The paper does not study employees in their work or any psychological effect on them. Its productivity claims are economy-level. Facet F2 (AI) matches only on topic. Caution, cultural cohort: the setting is India, outside Europe and North America. This is noted only and is not a ground for rejection."
   },
   "decision": {
-    "status": "Rejected",
-    "decided_by": "mrryf",
-    "decided_on": "2026-12-12",
-    "note": "Not approved in the checklist of pull request #31."
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
   }
 }

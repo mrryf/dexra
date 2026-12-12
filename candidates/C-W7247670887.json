@@ -877,9 +877,9 @@
     "reason": "This is an editorial introducing one journal issue. It does not report a single study. Its central question is how organizational learning potential becomes meaningful outcomes, and most of the contributions it summarizes concern causes outside the provided digital workplace: investment in training, workforce diversity, and learning-supportive organizational conditions linked to citizenship behavior. Two contributions touch the scope, on knowledge management system adoption and on AI in corporate training. They are only brief summaries within a broader learning-theory frame, so the digital_lever criterion, which screening left unclear, tips the verdict. A remedy for the problem under study would lie in how the organization is managed, through HR development, diversity management and learning culture, so the remedy test places it outside the scope. Cautions: the summarized samples come from Sri Lanka, India and Korea, which are outside Europe and North America. The editorial itself has no sample, and this is not a ground for rejection."
   },
   "decision": {
-    "status": "Rejected",
-    "decided_by": "mrryf",
-    "decided_on": "2026-12-12",
-    "note": "Not approved in the checklist of pull request #31."
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
   }
 }

@@ -550,9 +550,9 @@
     "reason": "The article is a narrative literature review of how generative AI changes the structure of employment in Indonesia. It covers shifting human roles, task composition, job risks, and unequal access to economic opportunity, all seen as social change. Screening left work_context, impact and digital_lever as unclear, and a closer reading settles them against the scope. The outcomes are labour-market and occupational shifts, not psychological, performance-related or usage-related effects on employees. The remedies it names (skills readiness, organisational governance, education, worker protection policy) fall under the remedy test's organisational, HR and policy side, not in the tools provided to employees. That leaves the digital_lever criterion unmet. The job-loss and displacement theme also touches the exclusion on fear of job loss through AI. Cultural cohort caution: the context is Indonesia, outside Europe and North America. This is not a ground for rejection here, and the other cautions do not apply."
   },
   "decision": {
-    "status": "Rejected",
-    "decided_by": "mrryf",
-    "decided_on": "2026-12-12",
-    "note": "Not approved in the checklist of pull request #31."
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
   }
 }

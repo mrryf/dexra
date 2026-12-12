@@ -451,9 +451,9 @@
     "reason": "The study is a broad, firm-level assessment of managing people through algorithmic and AI tools. It reports how widely algorithmic management is used, the productivity gains from generative AI in writing tasks, and four risk groups: discriminatory errors, excessive personal data collection, unclear accountability and a digital skills shortage. Screening left the digital_lever criterion `unclear`, and a closer reading tips it against inclusion. The cause under study is algorithmic management as a way of managing staff, which falls under the exclusions for HR systems, people analytics and digital monitoring, not under the tools provided to employees. The remedy test points the same way. The proposed remedy is a governance model of human oversight, algorithmic transparency and regular audits, which lies in how the organisation manages people and not in a more usable or simpler digital workplace. The psychological and employee-experience side is also thin, because the abstract speaks only of the 'position of employees' and of firm-level productivity. Caution, cultural cohort: the policy recommendations are for Uzbekistan, outside Europe and North America, but the abstract does not make clear whether the evidence itself comes from there. This does not change the value. The single-industry and narrow-evidence cautions do not apply."
   },
   "decision": {
-    "status": "Rejected",
-    "decided_by": "mrryf",
-    "decided_on": "2026-12-12",
-    "note": "Not approved in the checklist of pull request #31."
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
   }
 }

@@ -360,9 +360,9 @@
     "reason": "The study uses six manager interviews and policy documents to look at what helps or hinders organisations in making AI part of daily operations in the UAE. It frames this at organisational level, with the Technology–Organization–Environment framework and the Technology Acceptance Model. The criterion that tips it is digital_lever, which screening left unclear. Most of the conditions it names are leadership commitment, environmental and regulatory pressure, investment and governance, and these lie outside the provided digital workplace. Skills gaps, fragmented systems and data readiness do touch the digital workplace. Under the remedy test, though, the stated remedy is to align investment, workforce, governance and priorities, which is organisational management. Work_context and impact are also thin, because the study does not examine employees' experience or any effect on them. Its usage outcome is organisational assimilation, not employee adoption. Caution, cultural cohort: the sample comes from outside Europe and North America (UAE), which is not a ground for rejection. Caution, narrow evidence: the sample is small (six interviews), but it spans six organizations rather than one site, so the rule for rejecting on narrow evidence does not apply."
   },
   "decision": {
-    "status": "Rejected",
-    "decided_by": "mrryf",
-    "decided_on": "2026-12-12",
-    "note": "Not approved in the checklist of pull request #31."
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
   }
 }

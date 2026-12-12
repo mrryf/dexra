@@ -570,9 +570,9 @@
     "reason": "The study is a review of 66 studies. It uses conservation of resources theory to explain how generative AI and algorithmic management threaten digital and creative workers. It traces a path from technostress, AI anxiety and job insecurity through burnout to withdrawal and turnover. The criterion that tips it is digital_lever, which screening left unclear. The cause under study is fear for skills, careers and jobs through AI, which the scope excludes as fear of job loss through AI or automation, because the digital workplace cannot act on it. The remedy test points the same way. The abstract places the moderating resources in personal capacities (psychological capital, mindfulness, employability) and in organisational support, training and transparency, so a remedy would lie in how people and the organisation behave, not in the provided tools. Work_context is also unclear, because the subjects are digital, creative and platform workers, not general office or knowledge workers. Caution on single industry: the work is framed for the digital cultural and creative industries. That is not a ground for rejection here, but it adds to the doubt about the population. The abstract does not say where the 66 studies were conducted. It only calls for research on emerging digital-culture markets, so no cultural-cohort caution can be confirmed."
   },
   "decision": {
-    "status": "Rejected",
-    "decided_by": "mrryf",
-    "decided_on": "2026-12-12",
-    "note": "Not approved in the checklist of pull request #31."
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
   }
 }

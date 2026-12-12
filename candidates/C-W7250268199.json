@@ -583,9 +583,9 @@
     "reason": "This narrative review of mostly 2020 to 2026 studies looks at why productivity gains from generative AI in organizations have not come with matching gains in intellectual autonomy and well-being. It proposes a theoretical model that treats these as separate outcomes. The facet (F2, AI in knowledge work) and the impact (performance and well-being) are met. Screening left work_context and digital_lever as unclear, and work_context stays open because the abstract only says 'organizations' and 'workplace'. The remedy test tips the recommendation. The model's proposed explanatory factors are reflective engagement and organizational management conditions, so a remedy would lie in how people and the organization behave and are managed, not in the tools provided. The review also finds that AI judged only on efficiency is insufficient, which points the same way. The cause therefore sits mostly outside the provided digital workplace. The model is untested, and the review says its selection is not systematic. No caution applies, since there is no sample, industry or site. If the reviewer reads the cause as the AI tool itself, this could be reconsidered as 'Consider inclusion'."
   },
   "decision": {
-    "status": "Rejected",
-    "decided_by": "mrryf",
-    "decided_on": "2026-12-12",
-    "note": "Not approved in the checklist of pull request #31."
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
   }
 }

@@ -540,9 +540,9 @@
     "reason": "This narrative review synthesises 69 sources on governing generative AI in employment and public-administration decisions. It sets out eight harm mechanisms and links them to accountability orders and controls such as oversight, contestation and remedy. The digital_lever criterion tips the recommendation. The problem is a lack of institutional accountability, not a property of the digital tools provided to employees. The remedy test therefore places the remedy in governance, legal and organisational controls and in HR and decision policy, which lie outside the provided digital workplace. The work_context and impact criteria are also weak. The subjects are applicants, civil servants and citizens affected by decisions, not employees working with tools, and the abstract names no measured psychological, performance or usage effect. Screening left these criteria as unclear. The facet match (F2, AI) rests on search terms alone. No caution applies: there is no sample, and the abstract names no industry and no non-Western cohort."
   },
   "decision": {
-    "status": "Rejected",
-    "decided_by": "mrryf",
-    "decided_on": "2026-12-12",
-    "note": "Not approved in the checklist of pull request #31."
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
   }
 }

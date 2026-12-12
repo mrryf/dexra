@@ -394,9 +394,9 @@
     "reason": "The study surveys 159 IT professionals in India. It tests how AI-driven algorithmic management (efficiency, surveillance and worker well-being) shapes gig and hybrid work cultures, with well-being as the mediator. The digital_lever criterion, which screening left unclear, tips the result. The cause is a way of managing and monitoring people, and the study's own conclusion is that autonomy and transparency should replace control. By the remedy test, a remedy would lie in management practice, work design and the work arrangement, not in the tools provided. The subject also falls under the exclusions for digital monitoring and for remote or hybrid and gig work as a form of work. Cautions: the sample is from India, outside Europe and North America, which is not a ground for rejection. The sample is from one industry, IT, which is also not a ground for rejection. The evidence is not narrow, because there is no sign of a single site or a very small sample."
   },
   "decision": {
-    "status": "Rejected",
-    "decided_by": "mrryf",
-    "decided_on": "2026-12-12",
-    "note": "Not approved in the checklist of pull request #31."
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
   }
 }

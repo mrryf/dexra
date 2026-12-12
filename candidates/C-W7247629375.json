@@ -640,9 +640,9 @@
     "reason": "The study links two independent surveys, one of managers and one of employees, in Polish public organisations. It asks whether an organisation's reported AI status (non-use or adoption stage) matches employees' professional use of generative AI. Work context, facet (F2, AI in knowledge work) and impact (usage) are met. The open point is the digital lever, which screening left unclear. The factor studied is how organisations report AI provision, not a property of the tools themselves. The remedy the authors point to is better assessment of use, plus training, support and safe-use guidance, which is enablement and so inside the digital workplace. The study does not establish causes, and its focus is the validity of an organisational label, so the reviewer should confirm the lever fits. Caution, single industry: the sample comes only from public-sector organisations, but the subject (GenAI use) is general, so this is not a ground for rejection. The cultural-cohort caution does not apply because Poland is in Europe. The narrow-evidence caution does not apply because the samples span 63 organisations and 220 employees."
   },
   "decision": {
-    "status": "Rejected",
-    "decided_by": "mrryf",
-    "decided_on": "2026-12-12",
-    "note": "Not approved in the checklist of pull request #31."
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
   }
 }

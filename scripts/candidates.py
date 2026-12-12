@@ -183,8 +183,15 @@ def numbers(root: Path, run_id: str) -> str:
     """The numbers of the run, counted here so that nobody counts them by hand."""
     manifest = load_json(root / "runs" / f"{run_id}.json")
     limits, counts = manifest["limits"], manifest["counts"]
-    lines = [f"- Facet: {limits['facet']}",
-             f"- Published: {limits['published_from']} to {limits['published_to']}"]
+    searches = manifest.get("searches")
+    if searches:  # a run over several facets
+        lines = [f"- Facets: {', '.join(search['facet'] for search in searches)}",
+                 f"- Published: {limits['published_from']} to {limits['published_to']}"]
+        lines += [f"- {search['facet']}: {search['hits']} hits, {search['duplicates']} duplicates, "
+                  f"{search['new']} new" for search in searches]
+    else:
+        lines = [f"- Facet: {limits['facet']}",
+                 f"- Published: {limits['published_from']} to {limits['published_to']}"]
     lines += [f"- {label}: {counts[key]}" for label, key in COUNTS]
     values = [(record["recommendation"] or {}).get("value") for _, record in candidates_of_run(root, run_id)
               if (record["screening"] or {}).get("passed")]

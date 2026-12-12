@@ -18,6 +18,10 @@ Usage:
 checklist   Prints the checklist of the run as Markdown, for the description
             of the pull request: one line per candidate that passed screening,
             with its recommendation, the reason and a link to the source.
+            The candidates are ordered by recommendation. A candidate rated
+            "Recommend rejection" is listed without the reason, which stays in
+            its record. A checklist too long for the description of a pull
+            request is refused and not shortened.
 apply       Reads the description of the pull request from FILE and writes the
             decisions into the candidate records.
             "Review complete" ticked: a ticked candidate becomes Approved, a
@@ -29,8 +33,9 @@ apply       Reads the description of the pull request from FILE and writes the
 
 Output: one line per changed or kept record on standard output, messages on
 standard error.
-Exit codes: 0 done; 1 the checklist was refused and nothing was written;
-2 could not run.
+Exit codes: 0 done; 1 the checklist was refused (apply: nothing was written;
+checklist: it is too long for the description of a pull request); 2 could
+not run.
 """
 from __future__ import annotations
 
@@ -47,6 +52,17 @@ from dexra_records import is_date, load_json  # noqa: E402
 START = "<!-- decisions:start -->"
 END = "<!-- decisions:end -->"
 COMPLETE = "Review complete"
+# The order of the checklist. A value that is not listed comes last.
+ORDER = ["Recommend inclusion", "Consider inclusion", "Recommend rejection"]
+# Listed as a short line without the reason; the reason stays in the record.
+SHORT = {"Recommend rejection"}
+# GitHub holds 65,536 characters in the description of a pull request. The
+# numbers of the run stand before the checklist, so the checklist stays below.
+LIMIT = 60000
+
+
+class TooLong(Exception):
+    pass
 CANDIDATE_LINE = re.compile(r"- \[([ xX])\] (C-[A-Za-z0-9]+) · ")
 COMPLETE_LINE = re.compile(r"- \[([ xX])\] " + COMPLETE + r"\b")
 
@@ -57,34 +73,45 @@ def one_line(text: str) -> str:
 
 def checklist(root: Path, run_id: str) -> str:
     lines = [START, "## Decisions", ""]
-    rows = []
+    groups: dict[str, list[str]] = {}
     for _, record in candidates_of_run(root, run_id):
         if not (record["screening"] or {}).get("passed"):
             continue
         recommendation = record["recommendation"] or {}
+        value = recommendation.get("value", "No recommendation")
         title = one_line(record["title"]).replace("[", "\\[").replace("]", "\\]")
         year = f" ({record['publication_year']})" if record["publication_year"] else ""
         # The facets the study is about, and the facet of the search that found it.
         content = ", ".join(record["screening"].get("facets") or [])
         search = f"search {record['discovery']['facet']}"
         facets = f"{content} ({search})" if content else search
-        rows.append(f"- [ ] {record['id']} · **{recommendation.get('value', 'No recommendation')}** · "
-                    f"[{title}](<{record['url']}>){year} · {facets}"
-                    f"<br>{one_line(recommendation.get('reason', ''))}")
-    if not rows:
+        row = f"- [ ] {record['id']} · **{value}** · [{title}](<{record['url']}>){year} · {facets}"
+        if value not in SHORT:
+            row += f"<br>{one_line(recommendation.get('reason', ''))}"
+        groups.setdefault(value, []).append(row)
+    if not groups:
         return "\n".join(lines + ["No candidate of this run passed screening. There is nothing to decide.", END])
     lines += [
         f"Tick every candidate you approve. Then tick \"{COMPLETE}\". Every candidate without a tick "
         "is then recorded as Rejected; its record stays, so that it is not found again.",
         "",
-        *rows,
+        "The candidates are ordered by recommendation. A candidate rated Recommend rejection is listed "
+        "without the reason; the reason stands in its record under `candidates/`.",
         "",
+    ]
+    for value in [value for value in ORDER if value in groups] + sorted(set(groups) - set(ORDER)):
+        lines += [f"### {value} ({len(groups[value])})", "", *groups[value], ""]
+    lines += [
         "When you are done:",
         "",
         f"- [ ] {COMPLETE}: record my decisions",
         END,
     ]
-    return "\n".join(lines)
+    text = "\n".join(lines)
+    if len(text) > LIMIT:
+        raise TooLong(f"the checklist has {len(text)} characters; more than {LIMIT} do not fit into the "
+                      "description of a pull request together with the numbers of the run")
+    return text
 
 
 def read_checklist(body: str) -> tuple[dict[str, bool], bool] | None:
@@ -172,7 +199,11 @@ def main(argv: list[str] | None = None) -> int:
             if not args.run_id or not RUN_ID.fullmatch(args.run_id):
                 print("decisions: --run-id must look like flow1-2026-12-11T0930Z", file=sys.stderr)
                 return 2
-            print(checklist(root, args.run_id))
+            try:
+                print(checklist(root, args.run_id))
+            except TooLong as err:
+                print(f"refused: {err}", file=sys.stderr)
+                return 1
             return 0
         if (args.body_file is None or args.pull_request is None or args.pull_request < 1
                 or not args.decided_by.strip() or not is_date(args.decided_on)):

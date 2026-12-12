@@ -3,6 +3,7 @@ import contextlib
 import io
 import json
 import unittest
+from unittest import mock
 
 from fixtures import RepoCase  # first: makes the scripts importable
 
@@ -57,6 +58,21 @@ class Checklist(RepoCase):
         self.assertIn("(2026) · F2, F4 (search F4)<br>", text)  # the facets the study is about, then the search facet
         self.assertNotIn("C-W300", text)
         self.assertEqual(text.count("- [ ] Review complete"), 1)
+
+        # Ordered by recommendation, whatever the ids; a rejection is one short line without the reason.
+        self.write("candidates", self.candidate(
+            id="C-W050", openalex_id="W050", doi="10.1234/example.050",
+            recommendation={"value": "Recommend rejection", "reason": "The remedy is organisational."}))
+        text = quiet(decisions.main, ["checklist", "--run-id", RUN, "--root", str(self.root)])[1]
+        self.assertLess(text.index("### Consider inclusion (2)"), text.index("### Recommend rejection (1)"))
+        self.assertLess(text.index("C-W200"), text.index("C-W050"))
+        self.assertIn("- [ ] C-W050 · **Recommend rejection** · [Information overload in hybrid meetings]"
+                      "(<https://doi.org/10.1234/example.100>) (2026) · search F4\n", text)
+        self.assertNotIn("The remedy is organisational.", text)
+
+        # A checklist that does not fit into the description of a pull request is refused, not shortened.
+        with mock.patch.object(decisions, "LIMIT", 200):
+            self.assertEqual(quiet(decisions.main, ["checklist", "--run-id", RUN, "--root", str(self.root)]), (1, ""))
 
     def test_ticks_become_decisions_only_when_the_review_is_complete(self):
         self.assertEqual(self.apply(self.body(ticked=["C-W100"])), (0, ""))

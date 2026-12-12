@@ -110,6 +110,12 @@ class Refused(RepoCase):
             ("key in the query", "runs", dict(RUN, query="https://api.openalex.org/works?api_key=SECRET"),
              "query: must be recorded without the API key"),
             ("end before start", "runs", dict(RUN, ended_at="2026-12-11T08:00:00Z"), "ended_at: lies before started_at"),
+            ("flow1 run without query, facet or searches", "runs", dict(RUN, query=None),
+             "a flow1 run records its query and its facet, or one search per facet"),
+            ("searches next to a single query", "runs",
+             dict(RUN, searches=[{"facet": "F1", "query": "https://api.openalex.org/works?filter=x",
+                                  "hits": 1, "duplicates": 0, "new": 1}]),
+             "a run with searches records no single query and no single facet"),
         ])
 
     def test_broken_json_and_wrong_file_name(self):

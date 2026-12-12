@@ -665,9 +665,9 @@
     "reason": "The study surveys 656 employees in 149 work units. It asks whether favorable views of generative AI relate to technology insecurity and then to anxiety about using AI at work, and whether leader-reported organizational ambidexterity changes the first link. Work context, facet (F2, AI in knowledge work) and impact (usage-related and strain effects) are met. The open point is the digital_lever criterion, which screening left unclear. The cause examined is employees' own appraisal of GenAI, not a property of the tools as provided, and the moderator is an organizational trait. The abstract does not say whether technology insecurity means strain from the tools or fear of job loss through AI, which the scope excludes. On the remedy test, a remedy for AI use anxiety could lie in enabling employees to use the AI tools, which is inside the scope. It could equally lie in organizational climate or leadership, which is outside it, so the test does not settle the case. The reviewer should decide this. No caution applies: the abstract gives no sample country and no industry, and the sample is not a very small single site. The authors call the moderation suggestive and the indirect explanation exploratory, and the effects are sensitive to the measurement specification. That affects evidence strength but is not a scope reason."
   },
   "decision": {
-    "status": "",
-    "decided_by": "",
-    "decided_on": "",
-    "note": ""
+    "status": "Rejected",
+    "decided_by": "mrryf",
+    "decided_on": "2026-12-12",
+    "note": "Not approved in the checklist of pull request #31."
   }
 }

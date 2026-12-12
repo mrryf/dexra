@@ -425,9 +425,9 @@
     "reason": "This conceptual paper builds a model, drawing on Conservation of Resources theory and a wellbeing-oriented HRM framework. The model explains how AI adoption creates resource gain and loss spirals that lead to lasting employee wellbeing trajectories. Work context, facet (F2) and impact are met, and screening left the digital lever unclear. The remedy test tips the recommendation. The paper treats AI adoption as a general event and places what shapes wellbeing in HRM systems (employee participation, a continuous learning culture, work design) and in personal resources (self-efficacy, learning orientation, job crafting skills). It offers practitioners guidance to support wellbeing through HRM. A remedy would therefore lie in organisational management, culture, work design and personal development, not in the tools or their enablement. That places the paper outside the scope even though the trigger is digital. No caution applies: it is a theory contribution with no sample, so there is no cultural cohort, single industry or narrow-evidence concern."
   },
   "decision": {
-    "status": "",
-    "decided_by": "",
-    "decided_on": "",
-    "note": ""
+    "status": "Rejected",
+    "decided_by": "mrryf",
+    "decided_on": "2026-12-12",
+    "note": "Not approved in the checklist of pull request #31."
   }
 }

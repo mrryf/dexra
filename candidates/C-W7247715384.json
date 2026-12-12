@@ -471,9 +471,9 @@
     "reason": "The study uses a secondary analysis of survey data from 805 professionals in Jakarta. It applies the Task-Technology Fit framework to compare how public and private sector workers use generative AI for documentation, administrative, analytical and creative-technical tasks. It also looks at the concerns behind skepticism: over-reliance, less interpersonal communication and software distraction. Work context, facet (F2, AI in knowledge work) and impact (usage, with some strain-like concerns) are met. The criterion that tips the value is digital_lever, which screening left unclear. The cause is the fit between AI tools and task demands, which is a tool property, but the main contrast is between sectors, which is institutional. The remedy, aligning AI capabilities with task demands, lies partly in the tools and their enablement and partly in management, so the remedy test does not clearly reject it. The reviewer should decide whether tool-task fit counts as a property of the provided digital workplace. Caution, cultural cohort: the sample comes from Indonesia, outside Europe and North America, which is not a ground for rejection. The single-industry and narrow-evidence cautions do not apply, because the sample spans seven sub-sectors and is not small."
   },
   "decision": {
-    "status": "",
-    "decided_by": "",
-    "decided_on": "",
-    "note": ""
+    "status": "Rejected",
+    "decided_by": "mrryf",
+    "decided_on": "2026-12-12",
+    "note": "Not approved in the checklist of pull request #31."
   }
 }

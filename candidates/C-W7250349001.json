@@ -500,9 +500,9 @@
     "reason": "This scoping review of 23 publications maps how generative AI use changes knowledge workers' skill levels, roles and competencies. It covers weaker skills among junior staff and the loss of mentorship and social learning. Screening left the impact criterion `unclear`. Skill retention is only loosely a performance-related effect, and the abstract names no psychological outcome or measured productivity or usage effect. The remedy test decides the case. The abstract points to management and HR measures: human resource governance, critical verification as a core competency, and protected AI-free collaboration spaces. These lie in how people and the organisation are managed, not in a more usable, simpler or better-enabled digital workplace. The problem arises while a provided AI tool is used, but a remedy would lie outside the digital workplace, so the candidate falls outside the scope. No caution applies. The abstract gives no sample, so there is no cultural-cohort or single-industry concern, and this is not a small single-site study."
   },
   "decision": {
-    "status": "",
-    "decided_by": "",
-    "decided_on": "",
-    "note": ""
+    "status": "Rejected",
+    "decided_by": "mrryf",
+    "decided_on": "2026-12-12",
+    "note": "Not approved in the checklist of pull request #31."
   }
 }

@@ -595,9 +595,9 @@
     "reason": "This is a non-systematic review of 17 articles on how generative AI and large language models change leadership, managerial decision-making and human–AI collaboration. It covers managers' shifting roles, the risks of overreliance and reduced accountability, and some effects on team autonomy and the meaning of work. Screening left digital_lever as unclear, and that criterion tips the recommendation. The problems it names are about how managers lead and govern AI-supported work, and about responsible use. The remedy test therefore places a remedy in leadership, governance and work design, not in a more reliable, simpler or better-enabled digital workplace. This matches the scope's near miss on leader digital competence, where the lever is leadership. The subject is also the managerial role, not employees' psychological response to tools they are given. The other three criteria (work context, facet F2, impact) look met. No caution applies: the study is a review with no single-site sample, no non-Western cohort and no single industry."
   },
   "decision": {
-    "status": "",
-    "decided_by": "",
-    "decided_on": "",
-    "note": ""
+    "status": "Rejected",
+    "decided_by": "mrryf",
+    "decided_on": "2026-12-12",
+    "note": "Not approved in the checklist of pull request #31."
   }
 }

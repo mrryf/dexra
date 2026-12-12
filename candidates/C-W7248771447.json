@@ -578,9 +578,9 @@
     "reason": "The review synthesises 20 studies on AI used in human resource management (AI-HRM). It looks at how adoption turns into organisational performance and decision quality, and it frames this through governance, readiness and institutional conditions in public-sector settings. The criterion that tips it is digital_lever, which screening left unclear. The cause under study is an HR system and its responsible-AI governance, not a property of the digital workplace as provided to employees, and the scope excludes HR systems and HR policies. The work_context criterion is also doubtful, because the AI mainly supports HR decisions about staff rather than the daily work of employees. The remedy test points the same way. The remedies named are phased implementation, data governance, human oversight and employee participation, and these lie in organisational management and HR practice. AI-literacy training is the only remedy that comes close to enablement, and it is a side element. Caution, cultural cohort: the evidence comes partly from Asia, the Middle East and Africa, with a stated focus on developing-country public sectors. This is named only and is not a ground for rejection."
   },
   "decision": {
-    "status": "",
-    "decided_by": "",
-    "decided_on": "",
-    "note": ""
+    "status": "Rejected",
+    "decided_by": "mrryf",
+    "decided_on": "2026-12-12",
+    "note": "Not approved in the checklist of pull request #31."
   }
 }

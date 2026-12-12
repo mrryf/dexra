@@ -1,0 +1,591 @@
+{
+  "id": "C-W7250268199",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7250268199",
+  "title": "La Paradoja de la Productividad con Inteligencia Artificial y sus Implicaciones para la Autonomía Intelectual y el Bienestar Humano",
+  "authors": [
+    "A. Noël",
+    "Erasmo Miranda Bojórquez",
+    "Cecilia Yuniva Espinoza Báez"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-10",
+  "type": "article",
+  "language": "en",
+  "doi": "10.63371/ic.v5.n4.a2009",
+  "url": "https://doi.org/10.63371/ic.v5.n4.a2009",
+  "found_on": "Ibero Ciencias - Revista Científica y Académica",
+  "abstract_inverted_index": {
+    "The": [
+      0,
+      81,
+      95,
+      137,
+      161,
+      181,
+      190
+    ],
+    "adoption": [
+      1
+    ],
+    "of": [
+      2,
+      68,
+      106,
+      115,
+      130,
+      204,
+      224
+    ],
+    "generative": [
+      3
+    ],
+    "artificial": [
+      4,
+      166
+    ],
+    "intelligence": [
+      5,
+      167
+    ],
+    "in": [
+      6,
+      47,
+      102
+    ],
+    "organizations": [
+      7
+    ],
+    "created": [
+      8
+    ],
+    "new": [
+      9
+    ],
+    "opportunities": [
+      10
+    ],
+    "to": [
+      11,
+      26,
+      34,
+      196
+    ],
+    "improve": [
+      12
+    ],
+    "performance": [
+      13
+    ],
+    "while": [
+      14
+    ],
+    "raising": [
+      15
+    ],
+    "questions": [
+      16
+    ],
+    "about": [
+      17
+    ],
+    "intellectual": [
+      18,
+      48,
+      89,
+      142
+    ],
+    "autonomy": [
+      19
+    ],
+    "and": [
+      20,
+      31,
+      50,
+      65,
+      72,
+      79,
+      92,
+      109,
+      117,
+      133,
+      144,
+      149,
+      153,
+      178,
+      186,
+      207
+    ],
+    "human": [
+      21,
+      134,
+      179
+    ],
+    "well-being.": [
+      22,
+      94
+    ],
+    "This": [
+      23
+    ],
+    "article": [
+      24,
+      125
+    ],
+    "aimed": [
+      25
+    ],
+    "critically": [
+      27
+    ],
+    "integrate": [
+      28
+    ],
+    "scientific": [
+      29
+    ],
+    "evidence": [
+      30
+    ],
+    "management": [
+      32,
+      155
+    ],
+    "perspectives": [
+      33
+    ],
+    "examine": [
+      35
+    ],
+    "why": [
+      36
+    ],
+    "productivity": [
+      37,
+      99,
+      132
+    ],
+    "improvements": [
+      38
+    ],
+    "have": [
+      39
+    ],
+    "not": [
+      40,
+      194
+    ],
+    "necessarily": [
+      41
+    ],
+    "been": [
+      42
+    ],
+    "accompanied": [
+      43
+    ],
+    "by": [
+      44
+    ],
+    "equivalent": [
+      45
+    ],
+    "outcomes": [
+      46,
+      111
+    ],
+    "capabilities": [
+      49
+    ],
+    "working": [
+      51
+    ],
+    "conditions.": [
+      52
+    ],
+    "A": [
+      53
+    ],
+    "narrative": [
+      54
+    ],
+    "review": [
+      55,
+      73,
+      162
+    ],
+    "with": [
+      56
+    ],
+    "conceptual": [
+      57,
+      128,
+      217
+    ],
+    "integration": [
+      58
+    ],
+    "was": [
+      59,
+      83,
+      172
+    ],
+    "conducted": [
+      60
+    ],
+    "using": [
+      61
+    ],
+    "a": [
+      62,
+      127,
+      215,
+      221
+    ],
+    "purposive": [
+      63
+    ],
+    "selection": [
+      64
+    ],
+    "comparative": [
+      66
+    ],
+    "analysis": [
+      67,
+      96
+    ],
+    "theoretical,": [
+      69
+    ],
+    "experimental,": [
+      70
+    ],
+    "observational,": [
+      71
+    ],
+    "studies": [
+      74,
+      192
+    ],
+    "published": [
+      75
+    ],
+    "primarily": [
+      76
+    ],
+    "between": [
+      77
+    ],
+    "2020": [
+      78
+    ],
+    "2026.": [
+      80
+    ],
+    "literature": [
+      82
+    ],
+    "organized": [
+      84
+    ],
+    "into": [
+      85
+    ],
+    "four": [
+      86
+    ],
+    "themes:": [
+      87
+    ],
+    "productivity,": [
+      88,
+      141
+    ],
+    "engagement,": [
+      90
+    ],
+    "collaboration,": [
+      91
+    ],
+    "workplace": [
+      93
+    ],
+    "identified": [
+      97
+    ],
+    "heterogeneous": [
+      98
+    ],
+    "gains,": [
+      100
+    ],
+    "differences": [
+      101
+    ],
+    "the": [
+      103,
+      124,
+      205,
+      208
+    ],
+    "critical": [
+      104,
+      216
+    ],
+    "monitoring": [
+      105
+    ],
+    "technology-generated": [
+      107
+    ],
+    "responses,": [
+      108
+    ],
+    "mixed": [
+      110
+    ],
+    "concerning": [
+      112
+    ],
+    "motivation,": [
+      113
+    ],
+    "diversity": [
+      114
+    ],
+    "ideas,": [
+      116
+    ],
+    "work": [
+      118
+    ],
+    "design.": [
+      119
+    ],
+    "As": [
+      120
+    ],
+    "its": [
+      121,
+      176
+    ],
+    "main": [
+      122
+    ],
+    "contribution,": [
+      123
+    ],
+    "developed": [
+      126
+    ],
+    "model": [
+      129,
+      138,
+      183
+    ],
+    "organizational": [
+      131,
+      154,
+      177
+    ],
+    "capability": [
+      135
+    ],
+    "expansion.": [
+      136
+    ],
+    "distinguished": [
+      139
+    ],
+    "operational": [
+      140
+    ],
+    "autonomy,": [
+      143
+    ],
+    "well-being": [
+      145
+    ],
+    "as": [
+      146,
+      157,
+      214
+    ],
+    "non-equivalent": [
+      147
+    ],
+    "outcomes,": [
+      148
+    ],
+    "proposed": [
+      150,
+      182
+    ],
+    "reflective": [
+      151
+    ],
+    "engagement": [
+      152
+    ],
+    "conditions": [
+      156
+    ],
+    "potential": [
+      158
+    ],
+    "explanatory": [
+      159
+    ],
+    "factors.": [
+      160
+    ],
+    "suggested": [
+      163
+    ],
+    "that": [
+      164
+    ],
+    "assessing": [
+      165
+    ],
+    "exclusively": [
+      168
+    ],
+    "through": [
+      169
+    ],
+    "efficiency": [
+      170
+    ],
+    "measures": [
+      171
+    ],
+    "insufficient": [
+      173
+    ],
+    "for": [
+      174
+    ],
+    "understanding": [
+      175
+    ],
+    "implications.": [
+      180
+    ],
+    "remained": [
+      184
+    ],
+    "theoretical": [
+      185
+    ],
+    "awaits": [
+      187
+    ],
+    "empirical": [
+      188
+    ],
+    "testing.": [
+      189
+    ],
+    "selected": [
+      191
+    ],
+    "were": [
+      193
+    ],
+    "intended": [
+      195
+    ],
+    "constitute": [
+      197
+    ],
+    "an": [
+      198
+    ],
+    "exhaustive": [
+      199
+    ],
+    "or": [
+      200
+    ],
+    "systematically": [
+      201
+    ],
+    "screened": [
+      202
+    ],
+    "representation": [
+      203
+    ],
+    "literature,": [
+      206
+    ],
+    "findings": [
+      209
+    ],
+    "should": [
+      210
+    ],
+    "therefore": [
+      211
+    ],
+    "be": [
+      212
+    ],
+    "understood": [
+      213
+    ],
+    "synthesis": [
+      218
+    ],
+    "rather": [
+      219
+    ],
+    "than": [
+      220
+    ],
+    "pooled": [
+      222
+    ],
+    "estimate": [
+      223
+    ],
+    "technological": [
+      225
+    ],
+    "effects.": [
+      226
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-12T1724Z",
+    "discovered_on": "2026-12-12",
+    "source": "openalex",
+    "facet": "F2",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22generative+AI%22+OR+%22generative+artificial+intelligence%22+OR+%22AI+assistant%22+OR+%22AI+adoption%22+OR+%22human-AI+collaboration%22+OR+%22AI+anxiety%22+OR+%22AI+awareness%22+OR+%22algorithmic+management%22+OR+%22generative+KI%22+OR+%22k%C3%BCnstliche+Intelligenz%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-12-05%2Cto_publication_date%3A2026-12-12%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "unclear",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "unclear"
+    },
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Recommend rejection",
+    "reason": "This narrative review of mostly 2020 to 2026 studies looks at why productivity gains from generative AI in organizations have not come with matching gains in intellectual autonomy and well-being. It proposes a theoretical model that treats these as separate outcomes. The facet (F2, AI in knowledge work) and the impact (performance and well-being) are met. Screening left work_context and digital_lever as unclear, and work_context stays open because the abstract only says 'organizations' and 'workplace'. The remedy test tips the recommendation. The model's proposed explanatory factors are reflective engagement and organizational management conditions, so a remedy would lie in how people and the organization behave and are managed, not in the tools provided. The review also finds that AI judged only on efficiency is insufficient, which points the same way. The cause therefore sits mostly outside the provided digital workplace. The model is untested, and the review says its selection is not systematic. No caution applies, since there is no sample, industry or site. If the reviewer reads the cause as the AI tool itself, this could be reconsidered as 'Consider inclusion'."
+  },
+  "decision": {
+    "status": "Rejected",
+    "decided_by": "mrryf",
+    "decided_on": "2026-12-12",
+    "note": "Not approved in the checklist of pull request #31."
+  }
+}

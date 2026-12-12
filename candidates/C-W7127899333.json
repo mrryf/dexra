@@ -1,0 +1,405 @@
+{
+  "id": "C-W7127899333",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7127899333",
+  "title": "Envisioning the Future of Social Work Practice in the Age of Artificial Intelligence: Perceptions, Challenges, and Institutional Support",
+  "authors": [
+    "Hajari Ahmed. M. Alayshi"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-10",
+  "type": "preprint",
+  "language": "en",
+  "doi": "10.2139/ssrn.6181692",
+  "url": "https://doi.org/10.2139/ssrn.6181692",
+  "found_on": "SSRN Electronic Journal",
+  "abstract_inverted_index": {
+    "Artificial": [
+      0
+    ],
+    "intelligence": [
+      1
+    ],
+    "(AI)": [
+      2
+    ],
+    "is": [
+      3,
+      19,
+      61
+    ],
+    "significantly": [
+      4
+    ],
+    "transforming": [
+      5
+    ],
+    "healthcare": [
+      6
+    ],
+    "institutions": [
+      7
+    ],
+    "and": [
+      8,
+      69,
+      82,
+      85,
+      89,
+      102,
+      118
+    ],
+    "social": [
+      9,
+      17,
+      22,
+      44,
+      51,
+      138
+    ],
+    "welfare": [
+      10
+    ],
+    "centres.": [
+      11
+    ],
+    "The": [
+      12,
+      56,
+      73,
+      106,
+      125
+    ],
+    "adoption": [
+      13,
+      84
+    ],
+    "of": [
+      14,
+      41,
+      111
+    ],
+    "AI": [
+      15,
+      42,
+      60,
+      83,
+      122,
+      136
+    ],
+    "in": [
+      16,
+      53,
+      121,
+      137
+    ],
+    "work": [
+      18,
+      45,
+      139
+    ],
+    "impeded": [
+      20
+    ],
+    "by": [
+      21,
+      47,
+      140
+    ],
+    "workers'": [
+      23
+    ],
+    "reluctance": [
+      24
+    ],
+    "to": [
+      25,
+      91,
+      133
+    ],
+    "integrate": [
+      26
+    ],
+    "new": [
+      27,
+      142
+    ],
+    "technologies,": [
+      28
+    ],
+    "an": [
+      29,
+      62
+    ],
+    "issue": [
+      30
+    ],
+    "that": [
+      31,
+      59
+    ],
+    "has": [
+      32
+    ],
+    "received": [
+      33
+    ],
+    "limited": [
+      34
+    ],
+    "attention.": [
+      35
+    ],
+    "This": [
+      36
+    ],
+    "study": [
+      37,
+      107
+    ],
+    "investigates": [
+      38
+    ],
+    "the": [
+      39,
+      109,
+      146
+    ],
+    "integration": [
+      40
+    ],
+    "into": [
+      43
+    ],
+    "practice": [
+      46
+    ],
+    "surveying": [
+      48
+    ],
+    "124": [
+      49
+    ],
+    "licensed": [
+      50
+    ],
+    "workers": [
+      52
+    ],
+    "Saudi": [
+      54
+    ],
+    "Arabia.": [
+      55
+    ],
+    "findings": [
+      57
+    ],
+    "indicate": [
+      58
+    ],
+    "effective": [
+      63
+    ],
+    "instrument": [
+      64
+    ],
+    "for": [
+      65
+    ],
+    "enhancing": [
+      66
+    ],
+    "administrative": [
+      67
+    ],
+    "efficiency": [
+      68
+    ],
+    "facilitating": [
+      70
+    ],
+    "risk": [
+      71
+    ],
+    "prediction.": [
+      72
+    ],
+    "result": [
+      74
+    ],
+    "further": [
+      75
+    ],
+    "shows": [
+      76
+    ],
+    "significant": [
+      77,
+      94
+    ],
+    "correlations": [
+      78
+    ],
+    "between": [
+      79,
+      86
+    ],
+    "institutional": [
+      80,
+      104
+    ],
+    "readiness": [
+      81
+    ],
+    "ethical": [
+      87,
+      98,
+      115
+    ],
+    "concerns": [
+      88,
+      95
+    ],
+    "resistance": [
+      90
+    ],
+    "automation.": [
+      92
+    ],
+    "However,": [
+      93
+    ],
+    "emerged": [
+      96
+    ],
+    "regarding": [
+      97
+    ],
+    "implications,": [
+      99
+    ],
+    "client": [
+      100
+    ],
+    "privacy,": [
+      101
+    ],
+    "insufficient": [
+      103
+    ],
+    "preparedness.": [
+      105
+    ],
+    "highlights": [
+      108
+    ],
+    "necessity": [
+      110
+    ],
+    "strategic": [
+      112
+    ],
+    "training": [
+      113
+    ],
+    "investment,": [
+      114
+    ],
+    "framework": [
+      116
+    ],
+    "establishment,": [
+      117
+    ],
+    "practitioner": [
+      119
+    ],
+    "involvement": [
+      120
+    ],
+    "policy": [
+      123
+    ],
+    "development.": [
+      124
+    ],
+    "paper": [
+      126
+    ],
+    "adds": [
+      127
+    ],
+    "a": [
+      128
+    ],
+    "global": [
+      129
+    ],
+    "perspective": [
+      130
+    ],
+    "on": [
+      131
+    ],
+    "how": [
+      132
+    ],
+    "effectively": [
+      134
+    ],
+    "use": [
+      135
+    ],
+    "providing": [
+      141
+    ],
+    "empirical": [
+      143
+    ],
+    "evidence": [
+      144
+    ],
+    "from": [
+      145
+    ],
+    "Middle": [
+      147
+    ],
+    "Eastern": [
+      148
+    ],
+    "region.": [
+      149
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-12T1724Z",
+    "discovered_on": "2026-12-12",
+    "source": "openalex",
+    "facet": "F2",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22generative+AI%22+OR+%22generative+artificial+intelligence%22+OR+%22AI+assistant%22+OR+%22AI+adoption%22+OR+%22human-AI+collaboration%22+OR+%22AI+anxiety%22+OR+%22AI+awareness%22+OR+%22algorithmic+management%22+OR+%22generative+KI%22+OR+%22k%C3%BCnstliche+Intelligenz%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-12-05%2Cto_publication_date%3A2026-12-12%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "not_met",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "unclear"
+    },
+    "exclusion_signals": [
+      "wrong_population"
+    ],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

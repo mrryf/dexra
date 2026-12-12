@@ -1,0 +1,1551 @@
+{
+  "id": "C-W7250364289",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7250364289",
+  "title": "Artificial Intelligence and Its Impact on Employment, Productivity and Economic Growth in India: Opportunities and Challenges (2020 – 2026)",
+  "authors": [
+    "Raju Ghanshyam Shrirame, Rupali Tilakchand Bopche"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-11",
+  "type": "article",
+  "language": "en",
+  "doi": "10.5281/zenodo.25078569",
+  "url": "https://doi.org/10.5281/zenodo.25078569",
+  "found_on": "Zenodo (CERN European Organization for Nuclear Research)",
+  "abstract_inverted_index": {
+    "AbstractArtificial": [
+      0
+    ],
+    "Intelligence": [
+      1,
+      77
+    ],
+    "(AI)": [
+      2
+    ],
+    "has": [
+      3,
+      615
+    ],
+    "emerged": [
+      4
+    ],
+    "as": [
+      5,
+      307,
+      317,
+      507
+    ],
+    "one": [
+      6
+    ],
+    "of": [
+      7,
+      17,
+      49,
+      106,
+      119,
+      134,
+      177,
+      237,
+      265,
+      277,
+      324,
+      330,
+      383,
+      396,
+      402,
+      409,
+      416,
+      429,
+      445,
+      523,
+      533,
+      623
+    ],
+    "the": [
+      8,
+      13,
+      46,
+      101,
+      117,
+      131,
+      154,
+      175,
+      180,
+      272,
+      283,
+      300,
+      303,
+      325,
+      328,
+      335,
+      342,
+      381,
+      393,
+      400,
+      404,
+      407,
+      414,
+      417,
+      427,
+      443,
+      530,
+      604,
+      616,
+      640,
+      675
+    ],
+    "most": [
+      9
+    ],
+    "significant": [
+      10
+    ],
+    "technologicaldevelopments": [
+      11
+    ],
+    "influencing": [
+      12
+    ],
+    "structure": [
+      14
+    ],
+    "and": [
+      15,
+      41,
+      53,
+      70,
+      78,
+      89,
+      97,
+      123,
+      147,
+      160,
+      166,
+      173,
+      194,
+      203,
+      210,
+      217,
+      225,
+      239,
+      245,
+      253,
+      270,
+      279,
+      282,
+      312,
+      332,
+      341,
+      385,
+      413,
+      442,
+      453,
+      474,
+      483,
+      497,
+      567,
+      571,
+      574,
+      576,
+      651,
+      659
+    ],
+    "performance": [
+      16
+    ],
+    "modern": [
+      18
+    ],
+    "economies.": [
+      19
+    ],
+    "Its": [
+      20,
+      79
+    ],
+    "applicationsin": [
+      21
+    ],
+    "machine": [
+      22
+    ],
+    "learning,": [
+      23
+    ],
+    "natural": [
+      24
+    ],
+    "language": [
+      25
+    ],
+    "processing,": [
+      26
+    ],
+    "robotics,": [
+      27
+    ],
+    "predictive": [
+      28
+    ],
+    "analytics,": [
+      29
+    ],
+    "computer": [
+      30
+    ],
+    "visionand": [
+      31
+    ],
+    "generative": [
+      32
+    ],
+    "AI": [
+      33,
+      50,
+      113,
+      135,
+      162,
+      287,
+      366,
+      376,
+      397,
+      430,
+      477,
+      534,
+      564,
+      607,
+      614,
+      661
+    ],
+    "are": [
+      34,
+      502,
+      535,
+      608
+    ],
+    "transforming": [
+      35
+    ],
+    "production": [
+      36,
+      470
+    ],
+    "systems,": [
+      37
+    ],
+    "business": [
+      38
+    ],
+    "operations,": [
+      39
+    ],
+    "publicadministration": [
+      40
+    ],
+    "labour": [
+      42,
+      66,
+      121,
+      159
+    ],
+    "markets.": [
+      43
+    ],
+    "In": [
+      44,
+      373,
+      449,
+      462,
+      472
+    ],
+    "India,": [
+      45
+    ],
+    "growing": [
+      47
+    ],
+    "adoption": [
+      48,
+      114,
+      184,
+      520
+    ],
+    "between": [
+      51,
+      94,
+      157,
+      197
+    ],
+    "2020": [
+      52
+    ],
+    "2026has": [
+      54
+    ],
+    "created": [
+      55
+    ],
+    "new": [
+      56,
+      389,
+      420,
+      446
+    ],
+    "opportunities": [
+      57,
+      579,
+      669
+    ],
+    "for": [
+      58,
+      293,
+      388,
+      580
+    ],
+    "economic": [
+      59,
+      98,
+      124,
+      234,
+      254,
+      267,
+      432,
+      531,
+      628,
+      672
+    ],
+    "development": [
+      60,
+      285,
+      444,
+      673
+    ],
+    "while": [
+      61,
+      358
+    ],
+    "raising": [
+      62
+    ],
+    "important": [
+      63,
+      621
+    ],
+    "questionsconcerning": [
+      64
+    ],
+    "employment,": [
+      65
+    ],
+    "productivity,": [
+      67,
+      437
+    ],
+    "income": [
+      68
+    ],
+    "distribution": [
+      69
+    ],
+    "inclusive": [
+      71,
+      634,
+      660
+    ],
+    "growth.": [
+      72
+    ],
+    "Thepresent": [
+      73
+    ],
+    "study,": [
+      74
+    ],
+    "entitled": [
+      75
+    ],
+    "“Artificial": [
+      76
+    ],
+    "Impact": [
+      80
+    ],
+    "on": [
+      81,
+      222,
+      399
+    ],
+    "Employment,": [
+      82
+    ],
+    "Productivity": [
+      83
+    ],
+    "andEconomic": [
+      84
+    ],
+    "Growth": [
+      85
+    ],
+    "in": [
+      86,
+      100,
+      126,
+      136,
+      188,
+      436,
+      489
+    ],
+    "India:": [
+      87
+    ],
+    "Opportunities": [
+      88
+    ],
+    "Challenges": [
+      90
+    ],
+    "(2020–2026),”": [
+      91
+    ],
+    "examines": [
+      92
+    ],
+    "therelationship": [
+      93
+    ],
+    "technological": [
+      95,
+      201,
+      346,
+      352,
+      584,
+      652,
+      668
+    ],
+    "advancement": [
+      96
+    ],
+    "transformation": [
+      99,
+      626
+    ],
+    "Indianeconomy.": [
+      102
+    ],
+    "The": [
+      103,
+      212,
+      256,
+      321,
+      362,
+      423,
+      526,
+      611
+    ],
+    "principal": [
+      104
+    ],
+    "purpose": [
+      105
+    ],
+    "this": [
+      107
+    ],
+    "research": [
+      108,
+      219,
+      326,
+      424,
+      566
+    ],
+    "is": [
+      109,
+      151,
+      230,
+      259,
+      664
+    ],
+    "to": [
+      110,
+      153,
+      250,
+      345,
+      431,
+      590,
+      601,
+      618,
+      633
+    ],
+    "analyse": [
+      111
+    ],
+    "how": [
+      112,
+      351,
+      638
+    ],
+    "influencesemployment": [
+      115
+    ],
+    "patterns,": [
+      116
+    ],
+    "nature": [
+      118,
+      401
+    ],
+    "work,": [
+      120
+    ],
+    "productivity": [
+      122
+    ],
+    "growth": [
+      125,
+      337,
+      433,
+      635
+    ],
+    "India.": [
+      127
+    ],
+    "Thestudy": [
+      128
+    ],
+    "also": [
+      129
+    ],
+    "investigates": [
+      130
+    ],
+    "sector-wise": [
+      132
+    ],
+    "implications": [
+      133
+    ],
+    "agriculture,": [
+      137,
+      450
+    ],
+    "manufacturing,": [
+      138,
+      463
+    ],
+    "banking,financial": [
+      139
+    ],
+    "services,": [
+      140,
+      476
+    ],
+    "information": [
+      141,
+      229,
+      316
+    ],
+    "technology,": [
+      142
+    ],
+    "education,": [
+      143
+    ],
+    "healthcare,": [
+      144
+    ],
+    "retail": [
+      145
+    ],
+    "trade": [
+      146
+    ],
+    "logistics.": [
+      148
+    ],
+    "Particular": [
+      149
+    ],
+    "attention": [
+      150
+    ],
+    "given": [
+      152,
+      589
+    ],
+    "changing": [
+      155
+    ],
+    "relationship": [
+      156
+    ],
+    "human": [
+      158,
+      551,
+      645
+    ],
+    "intelligenttechnologies.": [
+      161
+    ],
+    "can": [
+      163,
+      354,
+      456,
+      466,
+      478
+    ],
+    "automate": [
+      164
+    ],
+    "repetitive": [
+      165
+    ],
+    "routine": [
+      167
+    ],
+    "tasks,": [
+      168,
+      403
+    ],
+    "reduce": [
+      169
+    ],
+    "operational": [
+      170
+    ],
+    "costs,": [
+      171
+    ],
+    "improvedecision-making": [
+      172
+    ],
+    "increase": [
+      174
+    ],
+    "efficiency": [
+      176
+    ],
+    "production.": [
+      178
+    ],
+    "At": [
+      179
+    ],
+    "same": [
+      181
+    ],
+    "time,": [
+      182
+    ],
+    "its": [
+      183,
+      631
+    ],
+    "maycreate": [
+      185
+    ],
+    "employment": [
+      186,
+      394,
+      421,
+      549,
+      649
+    ],
+    "displacement": [
+      187
+    ],
+    "selected": [
+      189,
+      260
+    ],
+    "occupations,": [
+      190,
+      375
+    ],
+    "alter": [
+      191
+    ],
+    "skill": [
+      192
+    ],
+    "requirements": [
+      193
+    ],
+    "widen": [
+      195
+    ],
+    "thegap": [
+      196
+    ],
+    "workers": [
+      198,
+      581
+    ],
+    "possessing": [
+      199
+    ],
+    "advanced": [
+      200
+    ],
+    "skills": [
+      202
+    ],
+    "those": [
+      204
+    ],
+    "with": [
+      205,
+      548,
+      644,
+      648,
+      654
+    ],
+    "limited": [
+      206
+    ],
+    "access": [
+      207
+    ],
+    "todigital": [
+      208
+    ],
+    "education": [
+      209,
+      490
+    ],
+    "training.": [
+      211
+    ],
+    "study": [
+      213,
+      304,
+      363,
+      527,
+      612
+    ],
+    "adopts": [
+      214
+    ],
+    "a": [
+      215,
+      308,
+      318
+    ],
+    "descriptive": [
+      216
+    ],
+    "analytical": [
+      218
+    ],
+    "designbased": [
+      220
+    ],
+    "primarily": [
+      221
+    ],
+    "secondary": [
+      223
+    ],
+    "data": [
+      224,
+      292,
+      510
+    ],
+    "published": [
+      226
+    ],
+    "literature.": [
+      227
+    ],
+    "Relevant": [
+      228
+    ],
+    "drawn": [
+      231
+    ],
+    "fromgovernment": [
+      232
+    ],
+    "publications,": [
+      233
+    ],
+    "surveys,": [
+      235
+    ],
+    "reports": [
+      236
+    ],
+    "national": [
+      238
+    ],
+    "international": [
+      240
+    ],
+    "institutions,research": [
+      241
+    ],
+    "articles,": [
+      242
+    ],
+    "policy": [
+      243,
+      662
+    ],
+    "documents": [
+      244
+    ],
+    "other": [
+      246
+    ],
+    "credible": [
+      247
+    ],
+    "sources": [
+      248
+    ],
+    "relating": [
+      249
+    ],
+    "AI,": [
+      251
+    ],
+    "employment,productivity": [
+      252
+    ],
+    "development.": [
+      255,
+      629
+    ],
+    "period": [
+      257,
+      311
+    ],
+    "2020–2026": [
+      258
+    ],
+    "because": [
+      261
+    ],
+    "it": [
+      262
+    ],
+    "covers": [
+      263
+    ],
+    "theexpansion": [
+      264
+    ],
+    "digital": [
+      266,
+      508,
+      561
+    ],
+    "activities": [
+      268
+    ],
+    "during": [
+      269,
+      674
+    ],
+    "after": [
+      271
+    ],
+    "COVID-19": [
+      273
+    ],
+    "pandemic,": [
+      274
+    ],
+    "theincreasing": [
+      275
+    ],
+    "use": [
+      276
+    ],
+    "automation": [
+      278,
+      465,
+      643
+    ],
+    "data-driven": [
+      280
+    ],
+    "technologies,": [
+      281
+    ],
+    "rapid": [
+      284
+    ],
+    "ofgenerative": [
+      286
+    ],
+    "applications.": [
+      288
+    ],
+    "Since": [
+      289
+    ],
+    "complete": [
+      290
+    ],
+    "annual": [
+      291
+    ],
+    "2026": [
+      294,
+      306
+    ],
+    "may": [
+      295,
+      377,
+      492
+    ],
+    "not": [
+      296,
+      536
+    ],
+    "be": [
+      297,
+      588
+    ],
+    "available": [
+      298
+    ],
+    "at": [
+      299
+    ],
+    "timeof": [
+      301
+    ],
+    "analysis,": [
+      302
+    ],
+    "treats": [
+      305
+    ],
+    "partial": [
+      309
+    ],
+    "observation": [
+      310
+    ],
+    "avoids": [
+      313
+    ],
+    "presenting": [
+      314
+    ],
+    "incomplete": [
+      315
+    ],
+    "full-year": [
+      319
+    ],
+    "outcome.": [
+      320
+    ],
+    "theoretical": [
+      322
+    ],
+    "foundation": [
+      323
+    ],
+    "drawsupon": [
+      327
+    ],
+    "theory": [
+      329,
+      340
+    ],
+    "innovation": [
+      331,
+      353
+    ],
+    "creative": [
+      333
+    ],
+    "destruction,": [
+      334
+    ],
+    "Solow": [
+      336
+    ],
+    "framework,": [
+      338
+    ],
+    "humancapital": [
+      339
+    ],
+    "task-based": [
+      343
+    ],
+    "approach": [
+      344
+    ],
+    "change.": [
+      347,
+      585
+    ],
+    "These": [
+      348
+    ],
+    "perspectives": [
+      349
+    ],
+    "helpexplain": [
+      350
+    ],
+    "improve": [
+      355,
+      380,
+      467,
+      493
+    ],
+    "productive": [
+      356
+    ],
+    "capacity": [
+      357,
+      415
+    ],
+    "simultaneouslytransforming": [
+      359
+    ],
+    "occupational": [
+      360
+    ],
+    "structures.": [
+      361
+    ],
+    "recognises": [
+      364
+    ],
+    "that": [
+      365,
+      529,
+      545,
+      603
+    ],
+    "exposure": [
+      367
+    ],
+    "does": [
+      368
+    ],
+    "notautomatically": [
+      369
+    ],
+    "imply": [
+      370
+    ],
+    "job": [
+      371
+    ],
+    "elimination.": [
+      372
+    ],
+    "several": [
+      374
+    ],
+    "complement": [
+      378
+    ],
+    "humancapabilities,": [
+      379
+    ],
+    "quality": [
+      382,
+      468
+    ],
+    "work": [
+      384
+    ],
+    "create": [
+      386
+    ],
+    "demand": [
+      387
+    ],
+    "professional": [
+      390
+    ],
+    "skills.": [
+      391
+    ],
+    "Therefore,": [
+      392
+    ],
+    "consequences": [
+      395
+    ],
+    "depend": [
+      398
+    ],
+    "speed": [
+      405
+    ],
+    "ofadoption,": [
+      406
+    ],
+    "availability": [
+      408
+    ],
+    "training,": [
+      410
+    ],
+    "institutional": [
+      411,
+      498
+    ],
+    "preparedness": [
+      412
+    ],
+    "economyto": [
+      418
+    ],
+    "generate": [
+      419
+    ],
+    "opportunities.": [
+      422
+    ],
+    "further": [
+      425
+    ],
+    "explores": [
+      426
+    ],
+    "potentialcontribution": [
+      428
+    ],
+    "through": [
+      434
+    ],
+    "improvements": [
+      435
+    ],
+    "innovation,resource": [
+      438
+    ],
+    "allocation,": [
+      439
+    ],
+    "industrial": [
+      440
+    ],
+    "competitiveness": [
+      441
+    ],
+    "products": [
+      447
+    ],
+    "andservices.": [
+      448
+    ],
+    "AI-based": [
+      451
+    ],
+    "forecasting": [
+      452
+    ],
+    "precision": [
+      454
+    ],
+    "farming": [
+      455
+    ],
+    "support": [
+      457,
+      569
+    ],
+    "farmers": [
+      458
+    ],
+    "inmaking": [
+      459
+    ],
+    "informed": [
+      460
+    ],
+    "decisions.": [
+      461
+    ],
+    "intelligent": [
+      464
+    ],
+    "controland": [
+      469
+    ],
+    "efficiency.": [
+      471,
+      499
+    ],
+    "banking": [
+      473
+    ],
+    "financial": [
+      475
+    ],
+    "strengthen": [
+      479,
+      560
+    ],
+    "risk": [
+      480
+    ],
+    "assessment,fraud": [
+      481
+    ],
+    "detection": [
+      482
+    ],
+    "customer": [
+      484
+    ],
+    "services.": [
+      485
+    ],
+    "Similarly,": [
+      486
+    ],
+    "AI-supported": [
+      487
+    ],
+    "applications": [
+      488
+    ],
+    "andhealthcare": [
+      491
+    ],
+    "service": [
+      494
+    ],
+    "delivery,": [
+      495
+    ],
+    "accessibility": [
+      496
+    ],
+    "However,these": [
+      500
+    ],
+    "benefits": [
+      501,
+      532
+    ],
+    "accompanied": [
+      503
+    ],
+    "by": [
+      504,
+      583
+    ],
+    "challenges": [
+      505
+    ],
+    "such": [
+      506
+    ],
+    "inequality,": [
+      509
+    ],
+    "privacy": [
+      511
+    ],
+    "concerns,algorithmic": [
+      512
+    ],
+    "bias,": [
+      513
+    ],
+    "cyber": [
+      514
+    ],
+    "security": [
+      515
+    ],
+    "risks,": [
+      516
+    ],
+    "inadequate": [
+      517
+    ],
+    "infrastructure,": [
+      518,
+      562
+    ],
+    "high": [
+      519
+    ],
+    "costs": [
+      521
+    ],
+    "andshortages": [
+      522
+    ],
+    "skilled": [
+      524
+    ],
+    "workers.": [
+      525
+    ],
+    "argues": [
+      528
+    ],
+    "automaticor": [
+      537
+    ],
+    "equally": [
+      538
+    ],
+    "distributed.": [
+      539
+    ],
+    "Their": [
+      540
+    ],
+    "realization": [
+      541
+    ],
+    "requires": [
+      542
+    ],
+    "coordinated": [
+      543
+    ],
+    "policies": [
+      544
+    ],
+    "combine": [
+      546
+    ],
+    "technologicalinnovation": [
+      547
+    ],
+    "generation,": [
+      550
+    ],
+    "capital": [
+      552
+    ],
+    "development,": [
+      553,
+      568
+    ],
+    "social": [
+      554,
+      655
+    ],
+    "protection": [
+      555
+    ],
+    "andresponsible": [
+      556
+    ],
+    "regulation.": [
+      557
+    ],
+    "India": [
+      558
+    ],
+    "must": [
+      559
+    ],
+    "promote": [
+      563
+    ],
+    "education,encourage": [
+      565
+    ],
+    "small": [
+      570,
+      599
+    ],
+    "medium": [
+      572
+    ],
+    "enterprises,": [
+      573
+    ],
+    "expanddeskilling": [
+      575
+    ],
+    "up": [
+      577
+    ],
+    "skilling": [
+      578
+    ],
+    "affected": [
+      582
+    ],
+    "Specialattention": [
+      586
+    ],
+    "should": [
+      587
+    ],
+    "rural": [
+      591
+    ],
+    "areas,": [
+      592
+    ],
+    "informal": [
+      593
+    ],
+    "workers,": [
+      594
+    ],
+    "women,": [
+      595
+    ],
+    "economically": [
+      596
+    ],
+    "weaker": [
+      597
+    ],
+    "sectionsand": [
+      598
+    ],
+    "enterprises": [
+      600
+    ],
+    "ensure": [
+      602
+    ],
+    "gains": [
+      605
+    ],
+    "from": [
+      606
+    ],
+    "broadly": [
+      609
+    ],
+    "shared.": [
+      610
+    ],
+    "concludesthat": [
+      613
+    ],
+    "potential": [
+      617
+    ],
+    "become": [
+      619
+    ],
+    "an": [
+      620
+    ],
+    "driver": [
+      622
+    ],
+    "India's": [
+      624
+    ],
+    "structural": [
+      625
+    ],
+    "andlong-term": [
+      627
+    ],
+    "Nevertheless,": [
+      630
+    ],
+    "contribution": [
+      632
+    ],
+    "will": [
+      636
+    ],
+    "dependon": [
+      637
+    ],
+    "effectively": [
+      639
+    ],
+    "country": [
+      641
+    ],
+    "balances": [
+      642
+    ],
+    "capabilities,": [
+      646
+    ],
+    "productivityimprovement": [
+      647
+    ],
+    "security,": [
+      650
+    ],
+    "progress": [
+      653
+    ],
+    "equity.": [
+      656
+    ],
+    "Ahuman-centered,": [
+      657
+    ],
+    "skill-oriented": [
+      658
+    ],
+    "framework": [
+      663
+    ],
+    "therefore": [
+      665
+    ],
+    "essential": [
+      666
+    ],
+    "forconverting": [
+      667
+    ],
+    "into": [
+      670
+    ],
+    "sustainable": [
+      671
+    ],
+    "periodunder": [
+      676
+    ],
+    "consideration.": [
+      677
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-12T1724Z",
+    "discovered_on": "2026-12-12",
+    "source": "openalex",
+    "facet": "F2",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22generative+AI%22+OR+%22generative+artificial+intelligence%22+OR+%22AI+assistant%22+OR+%22AI+adoption%22+OR+%22human-AI+collaboration%22+OR+%22AI+anxiety%22+OR+%22AI+awareness%22+OR+%22algorithmic+management%22+OR+%22generative+KI%22+OR+%22k%C3%BCnstliche+Intelligenz%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-12-05%2Cto_publication_date%3A2026-12-12%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "unclear",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "not_met"
+    },
+    "exclusion_signals": [],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

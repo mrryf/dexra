@@ -1,0 +1,637 @@
+{
+  "id": "C-W7250338186",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7250338186",
+  "title": "The AI-Augmented Chemist: Imagining the Future of Medicinal Chemistry",
+  "authors": [
+    "John G. Woodland"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-11",
+  "type": "book-chapter",
+  "language": "en",
+  "doi": "10.1021/bk-2026-1544.ch007",
+  "url": "https://doi.org/10.1021/bk-2026-1544.ch007",
+  "found_on": null,
+  "abstract_inverted_index": {
+    "Artificial": [
+      0
+    ],
+    "intelligence": [
+      1
+    ],
+    "(AI)": [
+      2
+    ],
+    "is": [
+      3,
+      154,
+      161,
+      171
+    ],
+    "transforming": [
+      4,
+      162
+    ],
+    "research": [
+      5
+    ],
+    "and": [
+      6,
+      22,
+      52,
+      73,
+      97,
+      111,
+      138,
+      146,
+      177,
+      188,
+      202,
+      206,
+      224
+    ],
+    "professional": [
+      7
+    ],
+    "practice": [
+      8
+    ],
+    "across": [
+      9,
+      81
+    ],
+    "the": [
+      10,
+      17,
+      36,
+      82,
+      107,
+      116,
+      140,
+      163,
+      212,
+      229,
+      232
+    ],
+    "chemical": [
+      11,
+      167
+    ],
+    "sciences,": [
+      12
+    ],
+    "raising": [
+      13
+    ],
+    "important": [
+      14
+    ],
+    "questions": [
+      15,
+      34
+    ],
+    "about": [
+      16
+    ],
+    "future": [
+      18,
+      233
+    ],
+    "roles": [
+      19
+    ],
+    "of": [
+      20,
+      38,
+      49,
+      118,
+      142,
+      165,
+      179,
+      214,
+      231
+    ],
+    "chemists": [
+      21,
+      158
+    ],
+    "their": [
+      23,
+      166
+    ],
+    "required": [
+      24
+    ],
+    "competencies": [
+      25
+    ],
+    "in": [
+      26,
+      62,
+      121,
+      132
+    ],
+    "an": [
+      27
+    ],
+    "AI-enabled": [
+      28,
+      175,
+      244
+    ],
+    "workplace.": [
+      29
+    ],
+    "This": [
+      30
+    ],
+    "chapter": [
+      31,
+      66,
+      150,
+      210
+    ],
+    "explores": [
+      32
+    ],
+    "these": [
+      33,
+      215
+    ],
+    "through": [
+      35
+    ],
+    "lens": [
+      37
+    ],
+    "medicinal": [
+      39,
+      83,
+      157
+    ],
+    "chemistry,": [
+      40
+    ],
+    "a": [
+      41,
+      46,
+      54,
+      103,
+      133
+    ],
+    "discipline": [
+      42
+    ],
+    "that": [
+      43,
+      152,
+      228
+    ],
+    "has": [
+      44
+    ],
+    "become": [
+      45,
+      191
+    ],
+    "leading": [
+      47
+    ],
+    "area": [
+      48
+    ],
+    "AI": [
+      50,
+      72,
+      127,
+      153
+    ],
+    "adoption": [
+      51
+    ],
+    "provides": [
+      53
+    ],
+    "valuable": [
+      55
+    ],
+    "case": [
+      56,
+      104
+    ],
+    "study": [
+      57,
+      105
+    ],
+    "for": [
+      58,
+      86,
+      217
+    ],
+    "understanding": [
+      59
+    ],
+    "broader": [
+      60
+    ],
+    "changes": [
+      61
+    ],
+    "scientific": [
+      63,
+      98,
+      200,
+      250
+    ],
+    "work.": [
+      64
+    ],
+    "The": [
+      65,
+      149,
+      209
+    ],
+    "examines": [
+      67
+    ],
+    "how": [
+      68,
+      126
+    ],
+    "machine": [
+      69
+    ],
+    "learning,": [
+      70
+    ],
+    "generative": [
+      71
+    ],
+    "large": [
+      74
+    ],
+    "language": [
+      75
+    ],
+    "models": [
+      76
+    ],
+    "(LLMs)": [
+      77
+    ],
+    "are": [
+      78,
+      129
+    ],
+    "being": [
+      79,
+      130
+    ],
+    "integrated": [
+      80
+    ],
+    "chemistry": [
+      84,
+      218
+    ],
+    "workflow": [
+      85
+    ],
+    "target": [
+      87
+    ],
+    "identification,": [
+      88
+    ],
+    "virtual": [
+      89
+    ],
+    "screening,": [
+      90
+    ],
+    "molecular": [
+      91
+    ],
+    "design,": [
+      92,
+      222
+    ],
+    "property": [
+      93
+    ],
+    "prediction,": [
+      94
+    ],
+    "synthesis": [
+      95
+    ],
+    "planning": [
+      96
+    ],
+    "knowledge": [
+      99,
+      242
+    ],
+    "management.": [
+      100
+    ],
+    "Drawing": [
+      101
+    ],
+    "on": [
+      102,
+      199
+    ],
+    "from": [
+      106
+    ],
+    "Holistic": [
+      108
+    ],
+    "Drug": [
+      109
+    ],
+    "Discovery": [
+      110
+    ],
+    "Development": [
+      112
+    ],
+    "(H3D)": [
+      113
+    ],
+    "Centre": [
+      114
+    ],
+    "at": [
+      115
+    ],
+    "University": [
+      117
+    ],
+    "Cape": [
+      119
+    ],
+    "Town": [
+      120
+    ],
+    "South": [
+      122
+    ],
+    "Africa,": [
+      123
+    ],
+    "it": [
+      124
+    ],
+    "illustrates": [
+      125
+    ],
+    "tools": [
+      128,
+      246
+    ],
+    "implemented": [
+      131
+    ],
+    "real-world": [
+      134
+    ],
+    "drug": [
+      135
+    ],
+    "discovery": [
+      136
+    ],
+    "environment": [
+      137
+    ],
+    "highlights": [
+      139
+    ],
+    "importance": [
+      141
+    ],
+    "capacity": [
+      143
+    ],
+    "strengthening,": [
+      144
+    ],
+    "training": [
+      145
+    ],
+    "critical": [
+      147
+    ],
+    "evaluation.": [
+      148
+    ],
+    "argues": [
+      151
+    ],
+    "not": [
+      155
+    ],
+    "replacing": [
+      156
+    ],
+    "but": [
+      159
+    ],
+    "rather": [
+      160
+    ],
+    "nature": [
+      164
+    ],
+    "expertise;": [
+      168
+    ],
+    "current": [
+      169
+    ],
+    "evidence": [
+      170
+    ],
+    "more": [
+      172
+    ],
+    "consistent": [
+      173
+    ],
+    "with": [
+      174,
+      182,
+      243
+    ],
+    "augmentation": [
+      176
+    ],
+    "redistribution": [
+      178
+    ],
+    "tasks": [
+      180,
+      190
+    ],
+    "than": [
+      181
+    ],
+    "wholesale": [
+      183
+    ],
+    "replacement.": [
+      184
+    ],
+    "As": [
+      185
+    ],
+    "routine": [
+      186
+    ],
+    "information-processing": [
+      187
+    ],
+    "predictive": [
+      189
+    ],
+    "increasingly": [
+      192
+    ],
+    "automated,": [
+      193
+    ],
+    "greater": [
+      194
+    ],
+    "emphasis": [
+      195
+    ],
+    "will": [
+      196,
+      234
+    ],
+    "be": [
+      197,
+      235
+    ],
+    "placed": [
+      198
+    ],
+    "judgment": [
+      201
+    ],
+    "reasoning,": [
+      203
+    ],
+    "data": [
+      204
+    ],
+    "literacy": [
+      205
+    ],
+    "interdisciplinary": [
+      207
+    ],
+    "collaboration.": [
+      208
+    ],
+    "considers": [
+      211
+    ],
+    "implications": [
+      213
+    ],
+    "developments": [
+      216
+    ],
+    "education,": [
+      219
+    ],
+    "including": [
+      220
+    ],
+    "curriculum": [
+      221
+    ],
+    "pedagogy": [
+      223
+    ],
+    "assessment.": [
+      225
+    ],
+    "It": [
+      226
+    ],
+    "concludes": [
+      227
+    ],
+    "chemist": [
+      230
+    ],
+    "distinguished": [
+      236
+    ],
+    "by": [
+      237
+    ],
+    "effectively": [
+      238
+    ],
+    "combining": [
+      239
+    ],
+    "deep": [
+      240
+    ],
+    "disciplinary": [
+      241
+    ],
+    "computational": [
+      245
+    ],
+    "to": [
+      247
+    ],
+    "address": [
+      248
+    ],
+    "complex": [
+      249
+    ],
+    "challenges.": [
+      251
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-12T1724Z",
+    "discovered_on": "2026-12-12",
+    "source": "openalex",
+    "facet": "F2",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22generative+AI%22+OR+%22generative+artificial+intelligence%22+OR+%22AI+assistant%22+OR+%22AI+adoption%22+OR+%22human-AI+collaboration%22+OR+%22AI+anxiety%22+OR+%22AI+awareness%22+OR+%22algorithmic+management%22+OR+%22generative+KI%22+OR+%22k%C3%BCnstliche+Intelligenz%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-12-05%2Cto_publication_date%3A2026-12-12%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "not_met",
+      "facet": "met",
+      "impact": "not_met",
+      "digital_lever": "unclear"
+    },
+    "exclusion_signals": [
+      "wrong_population"
+    ],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

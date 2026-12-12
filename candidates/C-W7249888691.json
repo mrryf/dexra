@@ -1,0 +1,424 @@
+{
+  "id": "C-W7249888691",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7249888691",
+  "title": "Destructive leadership in algorithmically managed remote work",
+  "authors": [
+    "Sila Can Demir",
+    "Selin Metin Camgöz",
+    "Irem Metin Orta"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-09",
+  "type": "book-chapter",
+  "language": "en",
+  "doi": "10.1093/9780198958338.003.0043",
+  "url": "https://doi.org/10.1093/9780198958338.003.0043",
+  "found_on": "Oxford University Press eBooks",
+  "abstract_inverted_index": {
+    "This": [
+      0
+    ],
+    "chapter": [
+      1,
+      18
+    ],
+    "explores": [
+      2
+    ],
+    "how": [
+      3,
+      20,
+      130
+    ],
+    "destructive": [
+      4,
+      64,
+      111
+    ],
+    "leadership": [
+      5,
+      65,
+      131
+    ],
+    "develops": [
+      6
+    ],
+    "in": [
+      7,
+      137
+    ],
+    "algorithmically": [
+      8
+    ],
+    "managed": [
+      9
+    ],
+    "remote": [
+      10,
+      21,
+      50,
+      92
+    ],
+    "work": [
+      11,
+      22,
+      51,
+      93
+    ],
+    "environments.": [
+      12
+    ],
+    "Using": [
+      13
+    ],
+    "a": [
+      14,
+      126
+    ],
+    "conceptual": [
+      15
+    ],
+    "model,": [
+      16
+    ],
+    "the": [
+      17,
+      24,
+      89,
+      106
+    ],
+    "examines": [
+      19
+    ],
+    "impacts": [
+      23
+    ],
+    "experiences": [
+      25,
+      134
+    ],
+    "and": [
+      26,
+      31,
+      56,
+      66,
+      74,
+      84,
+      99,
+      104,
+      132,
+      147
+    ],
+    "behaviors": [
+      27
+    ],
+    "of": [
+      28,
+      63,
+      72
+    ],
+    "leaders,": [
+      29
+    ],
+    "followers,": [
+      30
+    ],
+    "their": [
+      32
+    ],
+    "environment.": [
+      33
+    ],
+    "By": [
+      34
+    ],
+    "combining": [
+      35
+    ],
+    "Padilla": [
+      36
+    ],
+    "et": [
+      37
+    ],
+    "al.": [
+      38
+    ],
+    "(2007)’s": [
+      39
+    ],
+    "toxic": [
+      40
+    ],
+    "triangle": [
+      41
+    ],
+    "framework": [
+      42
+    ],
+    "with": [
+      43,
+      53
+    ],
+    "Foucault’s": [
+      44
+    ],
+    "panopticon": [
+      45
+    ],
+    "metaphor,": [
+      46
+    ],
+    "we": [
+      47
+    ],
+    "suggest": [
+      48
+    ],
+    "that": [
+      49,
+      78
+    ],
+    "environments": [
+      52
+    ],
+    "surveillance": [
+      54,
+      82
+    ],
+    "systems": [
+      55
+    ],
+    "algorithmic": [
+      57,
+      79
+    ],
+    "decision-making": [
+      58
+    ],
+    "tools": [
+      59
+    ],
+    "can": [
+      60
+    ],
+    "conceal": [
+      61
+    ],
+    "signs": [
+      62
+    ],
+    "encourage": [
+      67
+    ],
+    "subtler,": [
+      68
+    ],
+    "less": [
+      69
+    ],
+    "accountable": [
+      70
+    ],
+    "forms": [
+      71
+    ],
+    "control": [
+      73
+    ],
+    "manipulation.": [
+      75
+    ],
+    "We": [
+      76
+    ],
+    "propose": [
+      77
+    ],
+    "management": [
+      80
+    ],
+    "makes": [
+      81,
+      105
+    ],
+    "routine": [
+      83
+    ],
+    "reduces": [
+      85
+    ],
+    "leader": [
+      86
+    ],
+    "accountability.": [
+      87
+    ],
+    "At": [
+      88
+    ],
+    "same": [
+      90
+    ],
+    "time,": [
+      91
+    ],
+    "increases": [
+      94
+    ],
+    "followers’": [
+      95
+    ],
+    "psychological": [
+      96
+    ],
+    "stress,": [
+      97
+    ],
+    "technostress,": [
+      98
+    ],
+    "emotional": [
+      100
+    ],
+    "exhaustion,": [
+      101
+    ],
+    "erodes": [
+      102
+    ],
+    "trust,": [
+      103
+    ],
+    "followers": [
+      107
+    ],
+    "more": [
+      108
+    ],
+    "susceptible": [
+      109
+    ],
+    "to": [
+      110
+    ],
+    "leadership.": [
+      112
+    ],
+    "The": [
+      113
+    ],
+    "chapter’s": [
+      114
+    ],
+    "propositions": [
+      115
+    ],
+    "outline": [
+      116
+    ],
+    "theoretically": [
+      117
+    ],
+    "grounded": [
+      118
+    ],
+    "pathways": [
+      119
+    ],
+    "for": [
+      120,
+      144
+    ],
+    "future": [
+      121,
+      148
+    ],
+    "research.": [
+      122,
+      149
+    ],
+    "Overall,": [
+      123
+    ],
+    "it": [
+      124
+    ],
+    "offers": [
+      125
+    ],
+    "new": [
+      127
+    ],
+    "perspective": [
+      128
+    ],
+    "on": [
+      129
+    ],
+    "follower": [
+      133
+    ],
+    "are": [
+      135
+    ],
+    "reshaped": [
+      136
+    ],
+    "digitally": [
+      138
+    ],
+    "mediated": [
+      139
+    ],
+    "workplaces,": [
+      140
+    ],
+    "highlighting": [
+      141
+    ],
+    "important": [
+      142
+    ],
+    "implications": [
+      143
+    ],
+    "theory,": [
+      145
+    ],
+    "practice,": [
+      146
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-12T1724Z",
+    "discovered_on": "2026-12-12",
+    "source": "openalex",
+    "facet": "F2",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22generative+AI%22+OR+%22generative+artificial+intelligence%22+OR+%22AI+assistant%22+OR+%22AI+adoption%22+OR+%22human-AI+collaboration%22+OR+%22AI+anxiety%22+OR+%22AI+awareness%22+OR+%22algorithmic+management%22+OR+%22generative+KI%22+OR+%22k%C3%BCnstliche+Intelligenz%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-12-05%2Cto_publication_date%3A2026-12-12%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "met",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "unclear"
+    },
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Recommend rejection",
+    "reason": "This conceptual chapter asks how destructive leadership arises in remote work that is run by algorithmic management and surveillance. It proposes that remote work raises followers' stress, technostress and exhaustion, and that algorithmic oversight lowers leader accountability. The digital_lever criterion tips the recommendation, and screening left it unclear. The cause under study is leadership behaviour, together with remote work as a work arrangement and digital monitoring. The scope excludes all three. The remedy test puts the remedy in leadership, accountability and how people are managed, not in the tools or infrastructure provided to employees. That places the chapter outside the scope although it passed screening. No caution applies: the abstract gives no sample and no industry, and it describes no empirical study."
+  },
+  "decision": {
+    "status": "Rejected",
+    "decided_by": "mrryf",
+    "decided_on": "2026-12-12",
+    "note": "Not approved in the checklist of pull request #31."
+  }
+}

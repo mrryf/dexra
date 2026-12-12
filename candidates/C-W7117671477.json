@@ -1,0 +1,937 @@
+{
+  "id": "C-W7117671477",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7117671477",
+  "title": "Generative AI adoption in software engineering practice: An international survey",
+  "authors": [
+    "Görkem Giray",
+    "Onur Demirörs",
+    "Marcos Kalinowski",
+    "Daniel Méndez"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-05",
+  "type": "article",
+  "language": "en",
+  "doi": "10.1016/j.jss.2026.113194",
+  "url": "https://doi.org/10.1016/j.jss.2026.113194",
+  "found_on": "Journal of Systems and Software",
+  "abstract_inverted_index": {
+    "Context:": [
+      0
+    ],
+    "Generative": [
+      1
+    ],
+    "Artificial": [
+      2
+    ],
+    "Intelligence": [
+      3
+    ],
+    "(GenAI)": [
+      4
+    ],
+    "tools": [
+      5,
+      84,
+      174,
+      259
+    ],
+    "are": [
+      6,
+      150,
+      178
+    ],
+    "being": [
+      7
+    ],
+    "increasingly": [
+      8
+    ],
+    "adopted": [
+      9
+    ],
+    "by": [
+      10
+    ],
+    "practitioners": [
+      11,
+      135
+    ],
+    "in": [
+      12,
+      35,
+      66,
+      160,
+      203,
+      210,
+      328
+    ],
+    "software": [
+      13
+    ],
+    "engineering": [
+      14,
+      245
+    ],
+    "(SE),": [
+      15
+    ],
+    "promising": [
+      16
+    ],
+    "support": [
+      17,
+      209
+    ],
+    "for": [
+      18,
+      186
+    ],
+    "several": [
+      19
+    ],
+    "SE": [
+      20,
+      93,
+      112,
+      183,
+      330
+    ],
+    "activities.": [
+      21
+    ],
+    "Despite": [
+      22
+    ],
+    "increasing": [
+      23
+    ],
+    "adoption,": [
+      24,
+      75
+    ],
+    "we": [
+      25,
+      350
+    ],
+    "still": [
+      26
+    ],
+    "lack": [
+      27,
+      220
+    ],
+    "empirical": [
+      28
+    ],
+    "evidence": [
+      29
+    ],
+    "on": [
+      30,
+      92,
+      274,
+      280
+    ],
+    "how": [
+      31
+    ],
+    "GenAI": [
+      32,
+      64,
+      74,
+      173,
+      286,
+      323
+    ],
+    "is": [
+      33,
+      324
+    ],
+    "used": [
+      34
+    ],
+    "practice,": [
+      36,
+      331
+    ],
+    "the": [
+      37,
+      41,
+      61,
+      70,
+      96,
+      161
+    ],
+    "benefits": [
+      38,
+      78
+    ],
+    "it": [
+      39,
+      43,
+      267
+    ],
+    "provides,": [
+      40
+    ],
+    "challenges": [
+      42,
+      237
+    ],
+    "introduces,": [
+      44
+    ],
+    "and": [
+      45,
+      49,
+      79,
+      85,
+      87,
+      95,
+      118,
+      126,
+      146,
+      175,
+      189,
+      193,
+      213,
+      223,
+      250,
+      253,
+      260,
+      277,
+      282,
+      303,
+      311,
+      341,
+      346,
+      365
+    ],
+    "its": [
+      46
+    ],
+    "broader": [
+      47
+    ],
+    "organizational": [
+      48
+    ],
+    "societal": [
+      50
+    ],
+    "implications.": [
+      51
+    ],
+    "Objective:": [
+      52
+    ],
+    "This": [
+      53
+    ],
+    "study": [
+      54
+    ],
+    "aims": [
+      55
+    ],
+    "to": [
+      56,
+      108,
+      121,
+      157,
+      263,
+      287,
+      361
+    ],
+    "provide": [
+      57
+    ],
+    "an": [
+      58
+    ],
+    "overview": [
+      59
+    ],
+    "of": [
+      60,
+      63,
+      73,
+      83,
+      172,
+      255,
+      258,
+      368
+    ],
+    "status": [
+      62,
+      72
+    ],
+    "adoption": [
+      65,
+      171,
+      356
+    ],
+    "SE.": [
+      67
+    ],
+    "It": [
+      68
+    ],
+    "investigates": [
+      69
+    ],
+    "(1)": [
+      71
+    ],
+    "(2)": [
+      76
+    ],
+    "associated": [
+      77
+    ],
+    "challenges,": [
+      80
+    ],
+    "(3)": [
+      81
+    ],
+    "institutionalization": [
+      82
+    ],
+    "techniques,": [
+      86
+    ],
+    "(4)": [
+      88
+    ],
+    "anticipated": [
+      89
+    ],
+    "long-term": [
+      90
+    ],
+    "impacts": [
+      91
+    ],
+    "professionals": [
+      94
+    ],
+    "community.": [
+      97
+    ],
+    "Methods:": [
+      98
+    ],
+    "We": [
+      99,
+      129
+    ],
+    "conducted": [
+      100
+    ],
+    "a": [
+      101,
+      169,
+      271
+    ],
+    "questionnaire-based": [
+      102
+    ],
+    "survey": [
+      103,
+      115
+    ],
+    "distributed": [
+      104
+    ],
+    "across": [
+      105,
+      136
+    ],
+    "38": [
+      106,
+      137
+    ],
+    "countries": [
+      107
+    ],
+    "collect": [
+      109
+    ],
+    "insights": [
+      110
+    ],
+    "from": [
+      111,
+      134
+    ],
+    "practitioners.": [
+      113
+    ],
+    "The": [
+      114,
+      148,
+      166,
+      318
+    ],
+    "combined": [
+      116
+    ],
+    "closed-ended": [
+      117
+    ],
+    "open-ended": [
+      119
+    ],
+    "questions": [
+      120
+    ],
+    "capture": [
+      122
+    ],
+    "both": [
+      123
+    ],
+    "quantitative": [
+      124
+    ],
+    "trends": [
+      125
+    ],
+    "qualitative": [
+      127
+    ],
+    "insights.": [
+      128
+    ],
+    "received": [
+      130
+    ],
+    "204": [
+      131
+    ],
+    "valid": [
+      132
+    ],
+    "responses": [
+      133,
+      140
+    ],
+    "countries.": [
+      138
+    ],
+    "Qualitative": [
+      139
+    ],
+    "were": [
+      141
+    ],
+    "analyzed": [
+      142
+    ],
+    "using": [
+      143
+    ],
+    "systematic": [
+      144,
+      359
+    ],
+    "coding": [
+      145
+    ],
+    "categorization.": [
+      147
+    ],
+    "findings": [
+      149,
+      227,
+      307,
+      319
+    ],
+    "reported": [
+      151
+    ],
+    "together": [
+      152
+    ],
+    "with": [
+      153,
+      270
+    ],
+    "bootstrap": [
+      154
+    ],
+    "confidence": [
+      155
+    ],
+    "intervals": [
+      156
+    ],
+    "characterize": [
+      158
+    ],
+    "uncertainty": [
+      159
+    ],
+    "observed": [
+      162,
+      315
+    ],
+    "sample": [
+      163
+    ],
+    "statistics.": [
+      164
+    ],
+    "Results:": [
+      165
+    ],
+    "results": [
+      167
+    ],
+    "indicate": [
+      168
+    ],
+    "wide": [
+      170
+    ],
+    "that": [
+      176,
+      322
+    ],
+    "they": [
+      177
+    ],
+    "deeply": [
+      179
+    ],
+    "integrated": [
+      180
+    ],
+    "into": [
+      181
+    ],
+    "daily": [
+      182
+    ],
+    "work,": [
+      184,
+      212
+    ],
+    "particularly": [
+      185
+    ],
+    "implementation,": [
+      187
+    ],
+    "verification": [
+      188
+    ],
+    "validation,": [
+      190
+    ],
+    "personal": [
+      191
+    ],
+    "assistance,": [
+      192
+    ],
+    "maintenance-related": [
+      194
+    ],
+    "tasks.": [
+      195
+    ],
+    "Practitioners": [
+      196,
+      284
+    ],
+    "perceive": [
+      197
+    ],
+    "substantial": [
+      198
+    ],
+    "benefits,": [
+      199
+    ],
+    "most": [
+      200,
+      218
+    ],
+    "notably": [
+      201
+    ],
+    "reduction": [
+      202
+    ],
+    "cycle": [
+      204
+    ],
+    "time,": [
+      205
+    ],
+    "quality": [
+      206,
+      224
+    ],
+    "improvements,": [
+      207
+    ],
+    "enhanced": [
+      208
+    ],
+    "knowledge": [
+      211
+    ],
+    "productivity": [
+      214,
+      222
+    ],
+    "gains;": [
+      215
+    ],
+    "however,": [
+      216
+    ],
+    "as": [
+      217,
+      349
+    ],
+    "organizations": [
+      219
+    ],
+    "objective": [
+      221
+    ],
+    "metrics,": [
+      225
+    ],
+    "these": [
+      226,
+      306
+    ],
+    "reflect": [
+      228,
+      308
+    ],
+    "practitioner": [
+      229
+    ],
+    "sentiment": [
+      230
+    ],
+    "rather": [
+      231,
+      289,
+      313
+    ],
+    "than": [
+      232,
+      290,
+      314
+    ],
+    "independently": [
+      233
+    ],
+    "validated": [
+      234
+    ],
+    "outcomes.": [
+      235,
+      316
+    ],
+    "Significant": [
+      236
+    ],
+    "persist,": [
+      238
+    ],
+    "including": [
+      239
+    ],
+    "incorrect": [
+      240
+    ],
+    "or": [
+      241
+    ],
+    "unreliable": [
+      242
+    ],
+    "outputs,": [
+      243
+    ],
+    "prompt": [
+      244
+    ],
+    "difficulties,": [
+      246
+    ],
+    "validation": [
+      247
+    ],
+    "overhead,": [
+      248
+    ],
+    "security": [
+      249
+    ],
+    "privacy": [
+      251
+    ],
+    "concerns,": [
+      252
+    ],
+    "risks": [
+      254
+    ],
+    "overreliance.": [
+      256
+    ],
+    "Institutionalization": [
+      257
+    ],
+    "techniques": [
+      261
+    ],
+    "seems": [
+      262
+    ],
+    "be": [
+      264
+    ],
+    "common,": [
+      265
+    ],
+    "but": [
+      266,
+      335
+    ],
+    "varies": [
+      268
+    ],
+    "considerably,": [
+      269
+    ],
+    "strong": [
+      272
+    ],
+    "focus": [
+      273
+    ],
+    "tool": [
+      275
+    ],
+    "access": [
+      276
+    ],
+    "less": [
+      278
+    ],
+    "emphasis": [
+      279
+    ],
+    "training": [
+      281
+    ],
+    "governance.": [
+      283
+    ],
+    "expect": [
+      285
+    ],
+    "redefine": [
+      288
+    ],
+    "replace": [
+      291
+    ],
+    "their": [
+      292
+    ],
+    "roles,": [
+      293
+    ],
+    "while": [
+      294
+    ],
+    "expressing": [
+      295
+    ],
+    "moderate": [
+      296
+    ],
+    "concern": [
+      297
+    ],
+    "about": [
+      298
+    ],
+    "possible": [
+      299
+    ],
+    "job": [
+      300
+    ],
+    "market": [
+      301
+    ],
+    "contraction": [
+      302
+    ],
+    "skill": [
+      304
+    ],
+    "shifts;": [
+      305
+    ],
+    "current": [
+      309
+    ],
+    "perceptions": [
+      310
+    ],
+    "anticipations": [
+      312
+    ],
+    "Conclusion:": [
+      317
+    ],
+    "further": [
+      320
+    ],
+    "corroborate": [
+      321
+    ],
+    "receiving": [
+      325
+    ],
+    "much": [
+      326
+    ],
+    "attention": [
+      327
+    ],
+    "industrial": [
+      329
+    ],
+    "delivering": [
+      332
+    ],
+    "perceived": [
+      333
+    ],
+    "value,": [
+      334
+    ],
+    "also": [
+      336
+    ],
+    "introducing": [
+      337
+    ],
+    "new": [
+      338
+    ],
+    "technical,": [
+      339
+    ],
+    "organizational,": [
+      340
+    ],
+    "socio-technical": [
+      342
+    ],
+    "challenges.": [
+      343
+    ],
+    "Practitioners,": [
+      344
+    ],
+    "organizations,": [
+      345
+    ],
+    "even": [
+      347
+    ],
+    "governments,": [
+      348
+    ],
+    "argue,": [
+      351
+    ],
+    "must": [
+      352
+    ],
+    "move": [
+      353
+    ],
+    "beyond": [
+      354
+    ],
+    "ad-hoc": [
+      355
+    ],
+    "towards": [
+      357
+    ],
+    "more": [
+      358
+    ],
+    "approaches": [
+      360
+    ],
+    "ensure": [
+      362
+    ],
+    "successful,": [
+      363
+    ],
+    "sustainable,": [
+      364
+    ],
+    "responsible": [
+      366
+    ],
+    "integration": [
+      367
+    ],
+    "GenAI.": [
+      369
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-12T1724Z",
+    "discovered_on": "2026-12-12",
+    "source": "openalex",
+    "facet": "F2",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22generative+AI%22+OR+%22generative+artificial+intelligence%22+OR+%22AI+assistant%22+OR+%22AI+adoption%22+OR+%22human-AI+collaboration%22+OR+%22AI+anxiety%22+OR+%22AI+awareness%22+OR+%22algorithmic+management%22+OR+%22generative+KI%22+OR+%22k%C3%BCnstliche+Intelligenz%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-12-05%2Cto_publication_date%3A2026-12-12%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "unclear",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "unclear"
+    },
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Recommend rejection",
+    "reason": "The study is a questionnaire survey of 204 software engineering practitioners in 38 countries. It asks how they use generative AI tools, what benefits and challenges they see, how organisations put the tools in place, and what they expect for their roles. The criterion that tips the recommendation is the profession-bound exclusion. The subject is generative AI in software engineering, and the tasks examined (implementation, verification and validation, maintenance) are specific to that profession, not general office or knowledge work. The sample is not just a general subject drawn from one industry. Screening left work_context and digital_lever as unclear. The abstract names tool access, training and governance only as how organisations roll out the tools, not as a cause tested against an effect. That leaves the lever unresolved, but it does not change the outcome. The reported effects are mostly perceived benefits, which are usage- and performance-related, with some job-loss concern. The remedy test does not rescue it, because the study does not isolate a property of the digital workplace as the cause. No caution applies. The sample is international, not a single non-Western cohort. It is not a single-site study with a very small sample. Its single-profession focus is handled above as an exclusion."
+  },
+  "decision": {
+    "status": "Rejected",
+    "decided_by": "mrryf",
+    "decided_on": "2026-12-12",
+    "note": "Not approved in the checklist of pull request #31."
+  }
+}

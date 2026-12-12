@@ -1,0 +1,885 @@
+{
+  "id": "C-W7247670887",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7247670887",
+  "title": "From learning potential to meaningful outcomes: conditions, mechanisms and transformation",
+  "authors": [
+    "Nataša Rupčić"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-08",
+  "type": "article",
+  "language": "en",
+  "doi": "10.1108/tlo-09-2026-387",
+  "url": "https://doi.org/10.1108/tlo-09-2026-387",
+  "found_on": "The Learning Organization",
+  "abstract_inverted_index": {
+    "The": [
+      0,
+      137,
+      261
+    ],
+    "contributions": [
+      1
+    ],
+    "to": [
+      2,
+      19,
+      84,
+      111,
+      159,
+      163,
+      189,
+      233,
+      236,
+      250,
+      274,
+      290,
+      317,
+      332,
+      355
+    ],
+    "Issue": [
+      3
+    ],
+    "5": [
+      4
+    ],
+    "of": [
+      5,
+      87,
+      101,
+      105,
+      130,
+      143
+    ],
+    "Volume": [
+      6
+    ],
+    "33": [
+      7
+    ],
+    "examine": [
+      8,
+      77,
+      178,
+      309
+    ],
+    "learning": [
+      9,
+      24,
+      28,
+      65,
+      184,
+      211,
+      252,
+      278,
+      318,
+      347,
+      360
+    ],
+    "across": [
+      10
+    ],
+    "different": [
+      11,
+      363
+    ],
+    "contexts,": [
+      12
+    ],
+    "levels": [
+      13,
+      326,
+      364
+    ],
+    "and": [
+      14,
+      26,
+      35,
+      81,
+      107,
+      125,
+      147,
+      152,
+      170,
+      214,
+      238,
+      258,
+      271,
+      284,
+      293,
+      302,
+      314,
+      324,
+      327,
+      357,
+      366
+    ],
+    "forms,": [
+      15
+    ],
+    "but": [
+      16,
+      44,
+      228,
+      276
+    ],
+    "collectively": [
+      17
+    ],
+    "point": [
+      18
+    ],
+    "an": [
+      20
+    ],
+    "important": [
+      21,
+      40
+    ],
+    "distinction": [
+      22
+    ],
+    "between": [
+      23,
+      209,
+      255
+    ],
+    "potential": [
+      25,
+      55,
+      279
+    ],
+    "meaningful": [
+      27
+    ],
+    "outcomes.": [
+      29
+    ],
+    "Knowledge,": [
+      30
+    ],
+    "technology,": [
+      31
+    ],
+    "diversity,": [
+      32
+    ],
+    "supportive": [
+      33
+    ],
+    "conditions": [
+      34,
+      181,
+      283
+    ],
+    "training": [
+      36,
+      154,
+      313
+    ],
+    "opportunities": [
+      37
+    ],
+    "may": [
+      38
+    ],
+    "provide": [
+      39
+    ],
+    "foundations": [
+      41
+    ],
+    "for": [
+      42
+    ],
+    "learning,": [
+      43,
+      149
+    ],
+    "their": [
+      45,
+      192,
+      231,
+      300
+    ],
+    "value": [
+      46
+    ],
+    "ultimately": [
+      47
+    ],
+    "depends": [
+      48,
+      280
+    ],
+    "on": [
+      49,
+      197,
+      281
+    ],
+    "the": [
+      50,
+      85,
+      99,
+      128,
+      140,
+      198,
+      204,
+      207,
+      239,
+      268,
+      321,
+      343
+    ],
+    "mechanisms": [
+      51,
+      285
+    ],
+    "that": [
+      52,
+      182,
+      264,
+      286,
+      346
+    ],
+    "transform": [
+      53
+    ],
+    "this": [
+      54,
+      133
+    ],
+    "into": [
+      56
+    ],
+    "application,": [
+      57
+    ],
+    "performance,": [
+      58
+    ],
+    "continued": [
+      59
+    ],
+    "growth": [
+      60
+    ],
+    "and,": [
+      61
+    ],
+    "under": [
+      62
+    ],
+    "appropriate": [
+      63
+    ],
+    "conditions,": [
+      64
+    ],
+    "at": [
+      66,
+      320,
+      362
+    ],
+    "higher": [
+      67
+    ],
+    "organizational": [
+      68,
+      180,
+      210,
+      215,
+      251,
+      325,
+      333
+    ],
+    "levels.": [
+      69
+    ],
+    "Konalingam,": [
+      70
+    ],
+    "Thangavadivel,": [
+      71
+    ],
+    "Sivapalan,": [
+      72
+    ],
+    "Kengatharan": [
+      73
+    ],
+    "&": [
+      74,
+      175,
+      306
+    ],
+    "Umanakenan": [
+      75
+    ],
+    "(2026)": [
+      76,
+      115,
+      177,
+      242,
+      308
+    ],
+    "how": [
+      78,
+      117,
+      220,
+      244,
+      310,
+      328
+    ],
+    "knowledge": [
+      79,
+      88
+    ],
+    "acquisition": [
+      80
+    ],
+    "sharing": [
+      82
+    ],
+    "contribute": [
+      83,
+      234,
+      249
+    ],
+    "adoption": [
+      86
+    ],
+    "management": [
+      89
+    ],
+    "systems": [
+      90
+    ],
+    "(KMS)": [
+      91
+    ],
+    "among": [
+      92
+    ],
+    "corporate": [
+      93,
+      123
+    ],
+    "employees": [
+      94,
+      188
+    ],
+    "in": [
+      95,
+      132,
+      145,
+      312
+    ],
+    "Sri": [
+      96
+    ],
+    "Lanka,": [
+      97
+    ],
+    "highlighting": [
+      98
+    ],
+    "importance": [
+      100
+    ],
+    "perceived": [
+      102
+    ],
+    "usefulness,": [
+      103
+    ],
+    "ease": [
+      104
+    ],
+    "use": [
+      106
+    ],
+    "employees'": [
+      108,
+      226
+    ],
+    "individual": [
+      109
+    ],
+    "responses": [
+      110
+    ],
+    "technological": [
+      112
+    ],
+    "change.": [
+      113
+    ],
+    "Asemota": [
+      114
+    ],
+    "examines": [
+      116,
+      243
+    ],
+    "artificial": [
+      118
+    ],
+    "intelligence": [
+      119
+    ],
+    "(AI)": [
+      120
+    ],
+    "is": [
+      121,
+      297
+    ],
+    "transforming": [
+      122
+    ],
+    "education": [
+      124
+    ],
+    "training,": [
+      126
+    ],
+    "tracing": [
+      127
+    ],
+    "evolution": [
+      129
+    ],
+    "research": [
+      131
+    ],
+    "rapidly": [
+      134,
+      199
+    ],
+    "developing": [
+      135
+    ],
+    "field.": [
+      136
+    ],
+    "study": [
+      138,
+      205,
+      344
+    ],
+    "highlights": [
+      139
+    ],
+    "growing": [
+      141
+    ],
+    "role": [
+      142
+    ],
+    "AI": [
+      144,
+      164
+    ],
+    "personalized": [
+      146
+    ],
+    "adaptive": [
+      148
+    ],
+    "workforce": [
+      150,
+      245
+    ],
+    "development": [
+      151,
+      315
+    ],
+    "professional": [
+      153
+    ],
+    "while": [
+      155
+    ],
+    "also": [
+      156,
+      186,
+      229
+    ],
+    "drawing": [
+      157
+    ],
+    "attention": [
+      158
+    ],
+    "emerging": [
+      160
+    ],
+    "challenges": [
+      161
+    ],
+    "related": [
+      162
+    ],
+    "literacy,": [
+      165
+    ],
+    "employee": [
+      166
+    ],
+    "engagement,": [
+      167
+    ],
+    "ethics,": [
+      168
+    ],
+    "governance": [
+      169
+    ],
+    "effective": [
+      171
+    ],
+    "human-AI": [
+      172
+    ],
+    "collaboration.": [
+      173
+    ],
+    "Goel": [
+      174
+    ],
+    "Singh": [
+      176
+    ],
+    "whether": [
+      179
+    ],
+    "facilitate": [
+      183
+    ],
+    "can": [
+      185,
+      248,
+      266
+    ],
+    "encourage": [
+      187
+    ],
+    "go": [
+      190
+    ],
+    "beyond": [
+      191
+    ],
+    "formally": [
+      193
+    ],
+    "prescribed": [
+      194
+    ],
+    "roles.": [
+      195
+    ],
+    "Focusing": [
+      196
+    ],
+    "evolving": [
+      200
+    ],
+    "Indian": [
+      201
+    ],
+    "EdTech": [
+      202
+    ],
+    "sector,": [
+      203
+    ],
+    "explores": [
+      206
+    ],
+    "relationship": [
+      208
+    ],
+    "capabilities": [
+      212,
+      227
+    ],
+    "(OLC)": [
+      213
+    ],
+    "citizenship": [
+      216
+    ],
+    "behavior": [
+      217
+    ],
+    "(OCB),": [
+      218
+    ],
+    "showing": [
+      219
+    ],
+    "learning-supportive": [
+      221
+    ],
+    "environments": [
+      222
+    ],
+    "not": [
+      223,
+      349
+    ],
+    "only": [
+      224
+    ],
+    "strengthen": [
+      225
+    ],
+    "foster": [
+      230
+    ],
+    "willingness": [
+      232
+    ],
+    "voluntarily": [
+      235
+    ],
+    "colleagues": [
+      237
+    ],
+    "organization.": [
+      240
+    ],
+    "Moyano": [
+      241
+    ],
+    "diversity": [
+      246,
+      265
+    ],
+    "(WFD)": [
+      247
+    ],
+    "(OL),": [
+      253
+    ],
+    "distinguishing": [
+      254
+    ],
+    "demographic,": [
+      256
+    ],
+    "functional": [
+      257
+    ],
+    "cognitive": [
+      259
+    ],
+    "diversity.": [
+      260
+    ],
+    "review": [
+      262
+    ],
+    "shows": [
+      263,
+      345
+    ],
+    "broaden": [
+      267
+    ],
+    "knowledge,": [
+      269
+    ],
+    "experiences": [
+      270
+    ],
+    "perspectives": [
+      272
+    ],
+    "available": [
+      273
+    ],
+    "organizations,": [
+      275
+    ],
+    "its": [
+      277
+    ],
+    "enabling": [
+      282
+    ],
+    "allow": [
+      287
+    ],
+    "these": [
+      288,
+      329
+    ],
+    "differences": [
+      289
+    ],
+    "be": [
+      291
+    ],
+    "voiced": [
+      292
+    ],
+    "exchanged.": [
+      294
+    ],
+    "However,": [
+      295
+    ],
+    "caution": [
+      296
+    ],
+    "suggested": [
+      298
+    ],
+    "regarding": [
+      299
+    ],
+    "integration": [
+      301
+    ],
+    "retention.": [
+      303
+    ],
+    "Subsequently,": [
+      304
+    ],
+    "Oh": [
+      305
+    ],
+    "Kim": [
+      307
+    ],
+    "investment": [
+      311
+    ],
+    "contributes": [
+      316
+    ],
+    "processes": [
+      319,
+      330
+    ],
+    "individual,": [
+      322
+    ],
+    "group": [
+      323
+    ],
+    "relate": [
+      331
+    ],
+    "performance": [
+      334
+    ],
+    "over": [
+      335
+    ],
+    "time.": [
+      336
+    ],
+    "Using": [
+      337
+    ],
+    "longitudinal": [
+      338
+    ],
+    "data": [
+      339
+    ],
+    "from": [
+      340,
+      353,
+      370
+    ],
+    "Korean": [
+      341
+    ],
+    "firms,": [
+      342
+    ],
+    "does": [
+      348
+    ],
+    "simply": [
+      350
+    ],
+    "progress": [
+      351
+    ],
+    "linearly": [
+      352
+    ],
+    "individuals": [
+      354
+    ],
+    "groups": [
+      356
+    ],
+    "organizations.": [
+      358
+    ],
+    "Instead,": [
+      359
+    ],
+    "activities": [
+      361
+    ],
+    "influence": [
+      365
+    ],
+    "reinforce": [
+      367
+    ],
+    "one": [
+      368
+    ],
+    "Downloaded": [
+      369
+    ],
+    "www.": [
+      371
+    ],
+    "emerald.": [
+      372
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-12T1724Z",
+    "discovered_on": "2026-12-12",
+    "source": "openalex",
+    "facet": "F2",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22generative+AI%22+OR+%22generative+artificial+intelligence%22+OR+%22AI+assistant%22+OR+%22AI+adoption%22+OR+%22human-AI+collaboration%22+OR+%22AI+anxiety%22+OR+%22AI+awareness%22+OR+%22algorithmic+management%22+OR+%22generative+KI%22+OR+%22k%C3%BCnstliche+Intelligenz%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-12-05%2Cto_publication_date%3A2026-12-12%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "met",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "unclear"
+    },
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Recommend rejection",
+    "reason": "This is an editorial introducing one journal issue. It does not report a single study. Its central question is how organizational learning potential becomes meaningful outcomes, and most of the contributions it summarizes concern causes outside the provided digital workplace: investment in training, workforce diversity, and learning-supportive organizational conditions linked to citizenship behavior. Two contributions touch the scope, on knowledge management system adoption and on AI in corporate training. They are only brief summaries within a broader learning-theory frame, so the digital_lever criterion, which screening left unclear, tips the verdict. A remedy for the problem under study would lie in how the organization is managed, through HR development, diversity management and learning culture, so the remedy test places it outside the scope. Cautions: the summarized samples come from Sri Lanka, India and Korea, which are outside Europe and North America. The editorial itself has no sample, and this is not a ground for rejection."
+  },
+  "decision": {
+    "status": "Rejected",
+    "decided_by": "mrryf",
+    "decided_on": "2026-12-12",
+    "note": "Not approved in the checklist of pull request #31."
+  }
+}

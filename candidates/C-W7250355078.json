@@ -1,0 +1,673 @@
+{
+  "id": "C-W7250355078",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7250355078",
+  "title": "Generative AI acceptance and apprehension about using AI at work: a cross-level study of technology insecurity and organizational ambidexterity",
+  "authors": [
+    "Xiaokai Li",
+    "Yinghe Wang",
+    "徐治"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-11",
+  "type": "article",
+  "language": "en",
+  "doi": "10.3389/fpsyt.2026.1999176",
+  "url": "https://doi.org/10.3389/fpsyt.2026.1999176",
+  "found_on": "Frontiers in Psychiatry",
+  "abstract_inverted_index": {
+    "Introduction": [
+      0
+    ],
+    "Employees": [
+      1
+    ],
+    "may": [
+      2
+    ],
+    "evaluate": [
+      3
+    ],
+    "generative": [
+      4
+    ],
+    "AI": [
+      5,
+      14,
+      93,
+      99,
+      121,
+      139
+    ],
+    "(GenAI)": [
+      6
+    ],
+    "favorably": [
+      7
+    ],
+    "while": [
+      8
+    ],
+    "still": [
+      9
+    ],
+    "feeling": [
+      10
+    ],
+    "apprehensive": [
+      11
+    ],
+    "about": [
+      12,
+      87
+    ],
+    "using": [
+      13
+    ],
+    "at": [
+      15,
+      168
+    ],
+    "work.": [
+      16
+    ],
+    "Drawing": [
+      17
+    ],
+    "on": [
+      18
+    ],
+    "job": [
+      19
+    ],
+    "demands–resources": [
+      20
+    ],
+    "(JD-R)": [
+      21
+    ],
+    "theory,": [
+      22
+    ],
+    "we": [
+      23,
+      74
+    ],
+    "examine": [
+      24
+    ],
+    "whether": [
+      25
+    ],
+    "the": [
+      26,
+      98,
+      113,
+      125,
+      152,
+      165,
+      177,
+      184,
+      194,
+      203,
+      207,
+      237,
+      241
+    ],
+    "association": [
+      27,
+      51,
+      128,
+      134,
+      167
+    ],
+    "between": [
+      28,
+      52,
+      135
+    ],
+    "favorable": [
+      29,
+      53
+    ],
+    "GenAI": [
+      30,
+      104,
+      136,
+      213
+    ],
+    "appraisals": [
+      31,
+      54
+    ],
+    "and": [
+      32,
+      55,
+      124,
+      138,
+      151,
+      162,
+      173,
+      186,
+      246
+    ],
+    "technology": [
+      33,
+      58,
+      110
+    ],
+    "insecurity": [
+      34,
+      111,
+      116
+    ],
+    "varies": [
+      35
+    ],
+    "with": [
+      36,
+      97,
+      109,
+      120
+    ],
+    "leader-reported": [
+      37,
+      230
+    ],
+    "organizational": [
+      38
+    ],
+    "ambidexterity.": [
+      39
+    ],
+    "Conservation": [
+      40
+    ],
+    "of": [
+      41,
+      48,
+      92
+    ],
+    "resources": [
+      42
+    ],
+    "(COR)": [
+      43
+    ],
+    "theory": [
+      44
+    ],
+    "informs": [
+      45
+    ],
+    "our": [
+      46
+    ],
+    "prediction": [
+      47
+    ],
+    "an": [
+      49,
+      218
+    ],
+    "indirect": [
+      50,
+      127,
+      166,
+      248
+    ],
+    "apprehension": [
+      56,
+      86,
+      253
+    ],
+    "through": [
+      57
+    ],
+    "insecurity.": [
+      59
+    ],
+    "Methods": [
+      60
+    ],
+    "Using": [
+      61
+    ],
+    "matched": [
+      62
+    ],
+    "survey": [
+      63
+    ],
+    "data": [
+      64
+    ],
+    "from": [
+      65
+    ],
+    "656": [
+      66
+    ],
+    "employees": [
+      67
+    ],
+    "nested": [
+      68
+    ],
+    "within": [
+      69
+    ],
+    "149": [
+      70
+    ],
+    "leader-linked": [
+      71
+    ],
+    "work": [
+      72
+    ],
+    "units,": [
+      73
+    ],
+    "tested": [
+      75,
+      204
+    ],
+    "a": [
+      76
+    ],
+    "cross-level": [
+      77
+    ],
+    "first-stage": [
+      78
+    ],
+    "moderated": [
+      79
+    ],
+    "mediation": [
+      80
+    ],
+    "model.": [
+      81
+    ],
+    "The": [
+      82,
+      131,
+      234
+    ],
+    "outcome": [
+      83
+    ],
+    "was": [
+      84,
+      106,
+      117,
+      129,
+      149,
+      155,
+      171
+    ],
+    "self-reported": [
+      85
+    ],
+    "actual": [
+      88
+    ],
+    "or": [
+      89
+    ],
+    "anticipated": [
+      90
+    ],
+    "use": [
+      91,
+      100,
+      122,
+      140
+    ],
+    "in": [
+      94,
+      112,
+      193,
+      206
+    ],
+    "general,": [
+      95
+    ],
+    "assessed": [
+      96
+    ],
+    "anxiety": [
+      101,
+      141
+    ],
+    "scale.": [
+      102
+    ],
+    "Results": [
+      103
+    ],
+    "acceptance": [
+      105,
+      137,
+      214
+    ],
+    "positively": [
+      107,
+      118
+    ],
+    "associated": [
+      108,
+      119
+    ],
+    "observed-score": [
+      114
+    ],
+    "models;": [
+      115
+    ],
+    "anxiety,": [
+      123
+    ],
+    "statistical": [
+      126
+    ],
+    "positive.": [
+      130
+    ],
+    "adjusted": [
+      132
+    ],
+    "within-unit": [
+      133
+    ],
+    "remained": [
+      142,
+      174
+    ],
+    "positive": [
+      143
+    ],
+    "after": [
+      144,
+      223
+    ],
+    "excluding": [
+      145,
+      224
+    ],
+    "uniform": [
+      146,
+      225
+    ],
+    "responders,": [
+      147
+    ],
+    "but": [
+      148,
+      198
+    ],
+    "smaller": [
+      150,
+      172
+    ],
+    "zero-order": [
+      153
+    ],
+    "correlation": [
+      154
+    ],
+    "no": [
+      156
+    ],
+    "longer": [
+      157
+    ],
+    "statistically": [
+      158
+    ],
+    "significant.": [
+      159
+    ],
+    "After": [
+      160
+    ],
+    "screening": [
+      161
+    ],
+    "company": [
+      163
+    ],
+    "adjustment,": [
+      164
+    ],
+    "mean": [
+      169
+    ],
+    "ambidexterity": [
+      170,
+      231
+    ],
+    "positive,": [
+      175
+    ],
+    "whereas": [
+      176
+    ],
+    "reduced-model": [
+      178
+    ],
+    "acceptance–apprehension": [
+      179
+    ],
+    "interval": [
+      180
+    ],
+    "included": [
+      181,
+      191
+    ],
+    "zero.": [
+      182
+    ],
+    "For": [
+      183
+    ],
+    "interaction": [
+      185
+    ],
+    "moderated-mediation": [
+      187
+    ],
+    "index,": [
+      188
+    ],
+    "finite-company": [
+      189
+    ],
+    "intervals": [
+      190
+    ],
+    "zero": [
+      192
+    ],
+    "primary": [
+      195
+    ],
+    "full-sample": [
+      196
+    ],
+    "model": [
+      197
+    ],
+    "were": [
+      199
+    ],
+    "entirely": [
+      200
+    ],
+    "negative": [
+      201
+    ],
+    "across": [
+      202
+    ],
+    "specifications": [
+      205
+    ],
+    "screened": [
+      208
+    ],
+    "sample.": [
+      209
+    ],
+    "Latent": [
+      210
+    ],
+    "correlations": [
+      211
+    ],
+    "involving": [
+      212
+    ],
+    "reversed": [
+      215
+    ],
+    "sign": [
+      216
+    ],
+    "under": [
+      217
+    ],
+    "equal-loading": [
+      219
+    ],
+    "orthogonal-factor": [
+      220
+    ],
+    "specification,": [
+      221
+    ],
+    "including": [
+      222
+    ],
+    "responders.": [
+      226
+    ],
+    "Discussion": [
+      227
+    ],
+    "Moderation": [
+      228
+    ],
+    "by": [
+      229
+    ],
+    "remains": [
+      232,
+      261
+    ],
+    "suggestive.": [
+      233
+    ],
+    "sensitivity": [
+      235
+    ],
+    "to": [
+      236,
+      256,
+      262
+    ],
+    "measurement": [
+      238
+    ],
+    "specification": [
+      239
+    ],
+    "leaves": [
+      240
+    ],
+    "underlying": [
+      242
+    ],
+    "appraisal–insecurity": [
+      243
+    ],
+    "direction": [
+      244
+    ],
+    "unresolved": [
+      245
+    ],
+    "its": [
+      247
+    ],
+    "explanation": [
+      249
+    ],
+    "exploratory.": [
+      250
+    ],
+    "Whether": [
+      251
+    ],
+    "this": [
+      252
+    ],
+    "is": [
+      254
+    ],
+    "related": [
+      255
+    ],
+    "broader": [
+      257
+    ],
+    "mental": [
+      258
+    ],
+    "health": [
+      259
+    ],
+    "outcomes": [
+      260
+    ],
+    "be": [
+      263
+    ],
+    "tested.": [
+      264
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-12T1724Z",
+    "discovered_on": "2026-12-12",
+    "source": "openalex",
+    "facet": "F2",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22generative+AI%22+OR+%22generative+artificial+intelligence%22+OR+%22AI+assistant%22+OR+%22AI+adoption%22+OR+%22human-AI+collaboration%22+OR+%22AI+anxiety%22+OR+%22AI+awareness%22+OR+%22algorithmic+management%22+OR+%22generative+KI%22+OR+%22k%C3%BCnstliche+Intelligenz%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-12-05%2Cto_publication_date%3A2026-12-12%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "met",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "unclear"
+    },
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Consider inclusion",
+    "reason": "The study surveys 656 employees in 149 work units. It asks whether favorable views of generative AI relate to technology insecurity and then to anxiety about using AI at work, and whether leader-reported organizational ambidexterity changes the first link. Work context, facet (F2, AI in knowledge work) and impact (usage-related and strain effects) are met. The open point is the digital_lever criterion, which screening left unclear. The cause examined is employees' own appraisal of GenAI, not a property of the tools as provided, and the moderator is an organizational trait. The abstract does not say whether technology insecurity means strain from the tools or fear of job loss through AI, which the scope excludes. On the remedy test, a remedy for AI use anxiety could lie in enabling employees to use the AI tools, which is inside the scope. It could equally lie in organizational climate or leadership, which is outside it, so the test does not settle the case. The reviewer should decide this. No caution applies: the abstract gives no sample country and no industry, and the sample is not a very small single site. The authors call the moderation suggestive and the indirect explanation exploratory, and the effects are sensitive to the measurement specification. That affects evidence strength but is not a scope reason."
+  },
+  "decision": {
+    "status": "Approved",
+    "decided_by": "mrryf",
+    "decided_on": "2026-12-12",
+    "note": "Approved in the checklist of pull request #31."
+  }
+}

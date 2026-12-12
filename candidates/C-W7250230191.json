@@ -1,0 +1,462 @@
+{
+  "id": "C-W7250230191",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7250230191",
+  "title": "A GENERATIVE AI-BASED MODEL FOR ENHANCING EMPLOYEE PERFORMANCE IN HIGHER EDUCATION INSTITUTIONS: INTEGRATING JOB CRAFTING",
+  "authors": [
+    "Winda Ardiani",
+    "Ezzah Nahrizah",
+    "Ilham Mubaraq Ritonga"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-08",
+  "type": "article",
+  "language": "en",
+  "doi": "10.36987/ecobi.v13i2.10301",
+  "url": "https://doi.org/10.36987/ecobi.v13i2.10301",
+  "found_on": "ECOBISMA (JURNAL EKONOMI BISNIS DAN MANAJEMEN)",
+  "abstract_inverted_index": {
+    "PURPOSE": [
+      0
+    ],
+    "–": [
+      1,
+      110
+    ],
+    "This": [
+      2,
+      59
+    ],
+    "study": [
+      3,
+      60
+    ],
+    "aims": [
+      4
+    ],
+    "to": [
+      5,
+      77,
+      101
+    ],
+    "examine": [
+      6,
+      102
+    ],
+    "the": [
+      7,
+      25,
+      33,
+      42,
+      49,
+      103,
+      164
+    ],
+    "effect": [
+      8,
+      26,
+      34,
+      122,
+      149,
+      174
+    ],
+    "of": [
+      9,
+      27,
+      35,
+      45
+    ],
+    "Generative": [
+      10
+    ],
+    "Artificial": [
+      11
+    ],
+    "Intelligence": [
+      12
+    ],
+    "(GenAI)": [
+      13
+    ],
+    "usage": [
+      14,
+      29,
+      53,
+      116,
+      168,
+      185
+    ],
+    "on": [
+      15,
+      30,
+      38,
+      123,
+      150
+    ],
+    "employee": [
+      16,
+      39,
+      55,
+      124,
+      151,
+      170,
+      188
+    ],
+    "performance": [
+      17,
+      125,
+      152,
+      189
+    ],
+    "at": [
+      18,
+      83
+    ],
+    "Universitas": [
+      19,
+      84
+    ],
+    "Harapan": [
+      20,
+      85
+    ],
+    "Medan.": [
+      21,
+      86
+    ],
+    "It": [
+      22
+    ],
+    "also": [
+      23,
+      143
+    ],
+    "investigates": [
+      24
+    ],
+    "GenAI": [
+      28,
+      52,
+      115,
+      167,
+      184
+    ],
+    "job": [
+      31,
+      36,
+      46,
+      133,
+      160,
+      195
+    ],
+    "crafting,": [
+      32
+    ],
+    "crafting": [
+      37,
+      47,
+      134,
+      142,
+      161
+    ],
+    "performance,": [
+      40
+    ],
+    "and": [
+      41,
+      54,
+      80,
+      105,
+      120,
+      132,
+      147,
+      169,
+      192
+    ],
+    "mediating": [
+      43
+    ],
+    "role": [
+      44
+    ],
+    "in": [
+      48
+    ],
+    "relationship": [
+      50,
+      165
+    ],
+    "between": [
+      51,
+      166
+    ],
+    "performance.": [
+      56,
+      171
+    ],
+    "METHODOLOGY": [
+      57
+    ],
+    "-": [
+      58
+    ],
+    "uses": [
+      61,
+      90
+    ],
+    "a": [
+      62,
+      118,
+      145
+    ],
+    "quantitative": [
+      63
+    ],
+    "approach": [
+      64
+    ],
+    "with": [
+      65
+    ],
+    "an": [
+      66
+    ],
+    "explanatory": [
+      67
+    ],
+    "research": [
+      68
+    ],
+    "design.": [
+      69
+    ],
+    "Data": [
+      70
+    ],
+    "are": [
+      71,
+      95
+    ],
+    "collected": [
+      72
+    ],
+    "through": [
+      73,
+      194
+    ],
+    "structured": [
+      74
+    ],
+    "questionnaires": [
+      75
+    ],
+    "distributed": [
+      76
+    ],
+    "active": [
+      78
+    ],
+    "lecturers": [
+      79
+    ],
+    "educational": [
+      81
+    ],
+    "staff": [
+      82
+    ],
+    "The": [
+      87,
+      93,
+      111,
+      172
+    ],
+    "sampling": [
+      88
+    ],
+    "technique": [
+      89
+    ],
+    "total": [
+      91
+    ],
+    "sampling.": [
+      92
+    ],
+    "data": [
+      94
+    ],
+    "analyzed": [
+      96
+    ],
+    "using": [
+      97
+    ],
+    "regression-based": [
+      98
+    ],
+    "path": [
+      99
+    ],
+    "analysis": [
+      100
+    ],
+    "direct": [
+      104,
+      173
+    ],
+    "indirect": [
+      106
+    ],
+    "relationships": [
+      107
+    ],
+    "among": [
+      108
+    ],
+    "variables.FINDING": [
+      109
+    ],
+    "results": [
+      112
+    ],
+    "show": [
+      113
+    ],
+    "that": [
+      114,
+      183
+    ],
+    "has": [
+      117,
+      144
+    ],
+    "positive": [
+      119,
+      146
+    ],
+    "significant": [
+      121,
+      148
+    ],
+    "(β": [
+      126,
+      135,
+      153
+    ],
+    "=": [
+      127,
+      130,
+      136,
+      154
+    ],
+    "0.184;": [
+      128
+    ],
+    "p": [
+      129,
+      138,
+      156
+    ],
+    "0.030)": [
+      131
+    ],
+    "0.462;": [
+      137
+    ],
+    "<": [
+      139,
+      157
+    ],
+    "0.001).": [
+      140,
+      158
+    ],
+    "Job": [
+      141
+    ],
+    "0.487;": [
+      155
+    ],
+    "Furthermore,": [
+      159
+    ],
+    "significantly": [
+      162
+    ],
+    "mediates": [
+      163
+    ],
+    "remains": [
+      175
+    ],
+    "significant,": [
+      176
+    ],
+    "indicating": [
+      177
+    ],
+    "partial": [
+      178
+    ],
+    "mediation.": [
+      179
+    ],
+    "These": [
+      180
+    ],
+    "findings": [
+      181
+    ],
+    "suggest": [
+      182
+    ],
+    "can": [
+      186
+    ],
+    "improve": [
+      187
+    ],
+    "both": [
+      190
+    ],
+    "directly": [
+      191
+    ],
+    "indirectly": [
+      193
+    ],
+    "crafting.": [
+      196
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-12T1724Z",
+    "discovered_on": "2026-12-12",
+    "source": "openalex",
+    "facet": "F2",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22generative+AI%22+OR+%22generative+artificial+intelligence%22+OR+%22AI+assistant%22+OR+%22AI+adoption%22+OR+%22human-AI+collaboration%22+OR+%22AI+anxiety%22+OR+%22AI+awareness%22+OR+%22algorithmic+management%22+OR+%22generative+KI%22+OR+%22k%C3%BCnstliche+Intelligenz%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-12-05%2Cto_publication_date%3A2026-12-12%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "not_met",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "unclear"
+    },
+    "exclusion_signals": [
+      "wrong_population"
+    ],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

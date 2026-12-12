@@ -1,0 +1,570 @@
+{
+  "id": "C-W7250335421",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7250335421",
+  "title": "Social differences in AI use and preferences for human oversight",
+  "authors": [
+    "Jie Wang"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-11",
+  "type": "article",
+  "language": "en",
+  "doi": "10.3389/fpsyg.2026.1945928",
+  "url": "https://doi.org/10.3389/fpsyg.2026.1945928",
+  "found_on": "Frontiers in Psychology",
+  "abstract_inverted_index": {
+    "Generative": [
+      0
+    ],
+    "artificial": [
+      1
+    ],
+    "intelligence": [
+      2
+    ],
+    "(AI)": [
+      3
+    ],
+    "is": [
+      4,
+      9
+    ],
+    "spreading": [
+      5
+    ],
+    "unevenly,": [
+      6
+    ],
+    "but": [
+      7,
+      97
+    ],
+    "it": [
+      8,
+      17
+    ],
+    "not": [
+      10,
+      98
+    ],
+    "clear": [
+      11
+    ],
+    "whether": [
+      12
+    ],
+    "the": [
+      13,
+      20,
+      62,
+      68
+    ],
+    "people": [
+      14,
+      21
+    ],
+    "who": [
+      15,
+      22
+    ],
+    "use": [
+      16,
+      40,
+      93,
+      108
+    ],
+    "are": [
+      18
+    ],
+    "also": [
+      19
+    ],
+    "want": [
+      23,
+      122
+    ],
+    "to": [
+      24,
+      121,
+      124,
+      148,
+      171
+    ],
+    "keep": [
+      25
+    ],
+    "decisions": [
+      26,
+      144
+    ],
+    "in": [
+      27,
+      206
+    ],
+    "human": [
+      28,
+      50,
+      142
+    ],
+    "hands.": [
+      29
+    ],
+    "We": [
+      30
+    ],
+    "set": [
+      31
+    ],
+    "three": [
+      32
+    ],
+    "responses": [
+      33
+    ],
+    "side": [
+      34
+    ],
+    "by": [
+      35
+    ],
+    "side—large": [
+      36
+    ],
+    "language": [
+      37
+    ],
+    "model": [
+      38
+    ],
+    "(LLM)": [
+      39
+    ],
+    "at": [
+      41
+    ],
+    "work,": [
+      42
+    ],
+    "concern": [
+      43,
+      193
+    ],
+    "about": [
+      44,
+      88
+    ],
+    "job": [
+      45,
+      89
+    ],
+    "cuts,": [
+      46
+    ],
+    "and": [
+      47,
+      84,
+      94,
+      111,
+      133,
+      161,
+      178,
+      190,
+      194,
+      201
+    ],
+    "preference": [
+      48,
+      96,
+      140
+    ],
+    "for": [
+      49,
+      81,
+      141,
+      175
+    ],
+    "final": [
+      51,
+      126,
+      143
+    ],
+    "decision": [
+      52,
+      195
+    ],
+    "authority—and": [
+      53
+    ],
+    "ask": [
+      54
+    ],
+    "how": [
+      55
+    ],
+    "each": [
+      56
+    ],
+    "varies": [
+      57
+    ],
+    "with": [
+      58,
+      137
+    ],
+    "social": [
+      59,
+      199
+    ],
+    "position.": [
+      60
+    ],
+    "In": [
+      61,
+      173
+    ],
+    "2024": [
+      63
+    ],
+    "Ada": [
+      64
+    ],
+    "Lovelace–Turing": [
+      65
+    ],
+    "survey": [
+      66
+    ],
+    "of": [
+      67,
+      75,
+      106
+    ],
+    "United": [
+      69
+    ],
+    "Kingdom": [
+      70
+    ],
+    "(UK)": [
+      71
+    ],
+    "(3,513": [
+      72
+    ],
+    "respondents),": [
+      73
+    ],
+    "26.0%": [
+      74
+    ],
+    "paid": [
+      76
+    ],
+    "workers": [
+      77
+    ],
+    "used": [
+      78
+    ],
+    "an": [
+      79
+    ],
+    "LLM": [
+      80
+    ],
+    "routine": [
+      82
+    ],
+    "tasks": [
+      83
+    ],
+    "43.0%": [
+      85
+    ],
+    "were": [
+      86,
+      112
+    ],
+    "concerned": [
+      87
+    ],
+    "cuts.": [
+      90
+    ],
+    "Education": [
+      91
+    ],
+    "divided": [
+      92
+    ],
+    "authority": [
+      95,
+      196
+    ],
+    "job-cut": [
+      99
+    ],
+    "concern:": [
+      100
+    ],
+    "lower-qualified": [
+      101
+    ],
+    "respondents": [
+      102,
+      136
+    ],
+    "had": [
+      103
+    ],
+    "lower": [
+      104
+    ],
+    "odds": [
+      105
+    ],
+    "work": [
+      107
+    ],
+    "(OR": [
+      109
+    ],
+    "0.42)": [
+      110
+    ],
+    "10.84": [
+      113
+    ],
+    "percentage": [
+      114
+    ],
+    "points": [
+      115
+    ],
+    "more": [
+      116
+    ],
+    "likely": [
+      117
+    ],
+    "(95%": [
+      118
+    ],
+    "CI": [
+      119
+    ],
+    "5.11–16.57)": [
+      120
+    ],
+    "humans": [
+      123
+    ],
+    "make": [
+      125
+    ],
+    "decisions.": [
+      127
+    ],
+    "This": [
+      128
+    ],
+    "gap": [
+      129
+    ],
+    "widened": [
+      130
+    ],
+    "between": [
+      131
+    ],
+    "2022": [
+      132
+    ],
+    "2024;": [
+      134
+    ],
+    "among": [
+      135
+    ],
+    "no": [
+      138
+    ],
+    "qualifications,": [
+      139
+    ],
+    "rose": [
+      145
+    ],
+    "from": [
+      146
+    ],
+    "46.5%": [
+      147
+    ],
+    "63.6%.": [
+      149
+    ],
+    "Across": [
+      150
+    ],
+    "32": [
+      151
+    ],
+    "countries,": [
+      152
+    ],
+    "job-change": [
+      153
+    ],
+    "expectations": [
+      154
+    ],
+    "tracked": [
+      155
+    ],
+    "both": [
+      156
+    ],
+    "improvement": [
+      157
+    ],
+    "(r": [
+      158,
+      163
+    ],
+    "=": [
+      159,
+      164
+    ],
+    "0.93)": [
+      160
+    ],
+    "replacement": [
+      162
+    ],
+    "0.84)": [
+      165
+    ],
+    "expectations,": [
+      166
+    ],
+    "while": [
+      167
+    ],
+    "nervousness": [
+      168
+    ],
+    "was": [
+      169
+    ],
+    "unrelated": [
+      170
+    ],
+    "either.": [
+      172
+    ],
+    "Organisation": [
+      174
+    ],
+    "Economic": [
+      176
+    ],
+    "Co-operation": [
+      177
+    ],
+    "Development": [
+      179
+    ],
+    "(OECD)": [
+      180
+    ],
+    "workplace": [
+      181
+    ],
+    "data,": [
+      182
+    ],
+    "finance": [
+      183
+    ],
+    "led": [
+      184
+    ],
+    "manufacturing": [
+      185
+    ],
+    "on": [
+      186
+    ],
+    "AI": [
+      187
+    ],
+    "adoption,": [
+      188
+    ],
+    "visibility": [
+      189
+    ],
+    "training.": [
+      191
+    ],
+    "Use,": [
+      192
+    ],
+    "follow": [
+      197
+    ],
+    "different": [
+      198
+    ],
+    "lines": [
+      200
+    ],
+    "should": [
+      202
+    ],
+    "be": [
+      203
+    ],
+    "measured": [
+      204
+    ],
+    "separately": [
+      205
+    ],
+    "digital-inequality": [
+      207
+    ],
+    "research.": [
+      208
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-12T1724Z",
+    "discovered_on": "2026-12-12",
+    "source": "openalex",
+    "facet": "F2",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22generative+AI%22+OR+%22generative+artificial+intelligence%22+OR+%22AI+assistant%22+OR+%22AI+adoption%22+OR+%22human-AI+collaboration%22+OR+%22AI+anxiety%22+OR+%22AI+awareness%22+OR+%22algorithmic+management%22+OR+%22generative+KI%22+OR+%22k%C3%BCnstliche+Intelligenz%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-12-05%2Cto_publication_date%3A2026-12-12%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "met",
+      "facet": "met",
+      "impact": "unclear",
+      "digital_lever": "not_met"
+    },
+    "exclusion_signals": [],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

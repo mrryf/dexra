@@ -1,0 +1,340 @@
+{
+  "id": "C-W7250241477",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7250241477",
+  "title": "Ethical Challenges and Human Competence in AI-Mediated Work Environments: A Critical Perspective",
+  "authors": [
+    "Manjeet Singh",
+    "Thakur Anmol Patyal",
+    "B. Abhinav"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-10",
+  "type": "book-chapter",
+  "language": "en",
+  "doi": "10.4018/979-8-2600-1538-4.ch002",
+  "url": "https://doi.org/10.4018/979-8-2600-1538-4.ch002",
+  "found_on": "Advances in computational intelligence and robotics book series",
+  "abstract_inverted_index": {
+    "Artificial": [
+      0
+    ],
+    "intelligence": [
+      1
+    ],
+    "(AI)": [
+      2
+    ],
+    "is": [
+      3,
+      34
+    ],
+    "increasingly": [
+      4
+    ],
+    "embedded": [
+      5
+    ],
+    "in": [
+      6
+    ],
+    "organizational": [
+      7
+    ],
+    "work": [
+      8,
+      30,
+      108
+    ],
+    "and": [
+      9,
+      27,
+      47,
+      62,
+      84,
+      105
+    ],
+    "decision-making.": [
+      10
+    ],
+    "This": [
+      11
+    ],
+    "chapter": [
+      12,
+      71
+    ],
+    "examines": [
+      13
+    ],
+    "a": [
+      14
+    ],
+    "less": [
+      15
+    ],
+    "visible": [
+      16
+    ],
+    "risk": [
+      17
+    ],
+    "of": [
+      18
+    ],
+    "AI": [
+      19,
+      33,
+      68,
+      87,
+      104
+    ],
+    "adoption:": [
+      20
+    ],
+    "dependence": [
+      21
+    ],
+    "that": [
+      22,
+      52
+    ],
+    "can": [
+      23,
+      102
+    ],
+    "weaken": [
+      24
+    ],
+    "human": [
+      25,
+      54
+    ],
+    "competence": [
+      26
+    ],
+    "make": [
+      28
+    ],
+    "essential": [
+      29
+    ],
+    "vulnerable": [
+      31
+    ],
+    "when": [
+      32,
+      109
+    ],
+    "unreliable": [
+      35
+    ],
+    "or": [
+      36,
+      66
+    ],
+    "unavailable.": [
+      37
+    ],
+    "It": [
+      38,
+      50
+    ],
+    "analyses": [
+      39
+    ],
+    "bias,": [
+      40,
+      46
+    ],
+    "transparency,": [
+      41
+    ],
+    "accountability,": [
+      42,
+      83
+    ],
+    "surveillance,": [
+      43
+    ],
+    "deskilling,": [
+      44
+    ],
+    "automation": [
+      45
+    ],
+    "excessive": [
+      48
+    ],
+    "reliance.": [
+      49
+    ],
+    "argues": [
+      51
+    ],
+    "meaningful": [
+      53
+    ],
+    "oversight": [
+      55
+    ],
+    "requires": [
+      56
+    ],
+    "knowledge,": [
+      57
+    ],
+    "contextual": [
+      58
+    ],
+    "judgment,": [
+      59
+    ],
+    "ethical": [
+      60,
+      81
+    ],
+    "reasoning,": [
+      61
+    ],
+    "authority": [
+      63
+    ],
+    "to": [
+      64
+    ],
+    "question": [
+      65
+    ],
+    "override": [
+      67
+    ],
+    "outputs.": [
+      69
+    ],
+    "The": [
+      70
+    ],
+    "proposes": [
+      72
+    ],
+    "the": [
+      73
+    ],
+    "Human": [
+      74
+    ],
+    "Competence–Oversight–Resilience": [
+      75
+    ],
+    "(HCOR)": [
+      76
+    ],
+    "Framework,": [
+      77
+    ],
+    "connecting": [
+      78
+    ],
+    "competence,": [
+      79
+    ],
+    "evaluation,": [
+      80
+    ],
+    "intervention,": [
+      82
+    ],
+    "resilience.": [
+      85
+    ],
+    "Responsible": [
+      86
+    ],
+    "integration": [
+      88
+    ],
+    "should": [
+      89
+    ],
+    "therefore": [
+      90
+    ],
+    "be": [
+      91
+    ],
+    "assessed": [
+      92
+    ],
+    "not": [
+      93
+    ],
+    "only": [
+      94
+    ],
+    "by": [
+      95,
+      99
+    ],
+    "efficiency,": [
+      96
+    ],
+    "but": [
+      97
+    ],
+    "also": [
+      98
+    ],
+    "whether": [
+      100
+    ],
+    "employees": [
+      101
+    ],
+    "govern": [
+      103
+    ],
+    "continue": [
+      106
+    ],
+    "critical": [
+      107
+    ],
+    "support": [
+      110
+    ],
+    "fails.": [
+      111
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-12T1724Z",
+    "discovered_on": "2026-12-12",
+    "source": "openalex",
+    "facet": "F2",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22generative+AI%22+OR+%22generative+artificial+intelligence%22+OR+%22AI+assistant%22+OR+%22AI+adoption%22+OR+%22human-AI+collaboration%22+OR+%22AI+anxiety%22+OR+%22AI+awareness%22+OR+%22algorithmic+management%22+OR+%22generative+KI%22+OR+%22k%C3%BCnstliche+Intelligenz%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-12-05%2Cto_publication_date%3A2026-12-12%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "met",
+      "facet": "met",
+      "impact": "unclear",
+      "digital_lever": "met"
+    },
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Recommend rejection",
+    "reason": "The chapter is a conceptual, critical piece on dependence on AI in organisational work. It argues that over-reliance, deskilling and automation bias erode human competence and leave work exposed when AI fails. It proposes the HCOR framework, which links competence, oversight, accountability and resilience. Work context (employees) and facet F2 (AI in knowledge work) are met. The impact criterion stays unclear, because the abstract names no psychological, performance or usage effect that it examines. The remedy test tips the recommendation. The framework places the remedy in how people and organisations behave: building competence, giving employees authority to question or override AI, assigning accountability, and governance and ethics. These are personal development, work design and governance measures, not changes to the tools or infrastructure provided. The abstract also covers surveillance and general AI ethics, which are excluded or only loosely related to the core. No caution applies, because the abstract describes no sample, region or industry."
+  },
+  "decision": {
+    "status": "Approved",
+    "decided_by": "mrryf",
+    "decided_on": "2026-12-12",
+    "note": "Approved in the checklist of pull request #31."
+  }
+}

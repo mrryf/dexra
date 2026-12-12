@@ -1,0 +1,433 @@
+{
+  "id": "C-W7247616607",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7247616607",
+  "title": "A resource-based model of employee wellbeing trajectories in AI adoption",
+  "authors": [
+    "Hongmin Yan",
+    "Ashlea C. Troth",
+    "Paula Ann Brough"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-07",
+  "type": "article",
+  "language": "en",
+  "doi": "10.1016/j.hrmr.2026.101194",
+  "url": "https://doi.org/10.1016/j.hrmr.2026.101194",
+  "found_on": "Human Resource Management Review",
+  "abstract_inverted_index": {
+    "Despite": [
+      0
+    ],
+    "growing": [
+      1
+    ],
+    "interest": [
+      2
+    ],
+    "in": [
+      3,
+      11,
+      49,
+      106,
+      135
+    ],
+    "the": [
+      4,
+      27,
+      50,
+      95
+    ],
+    "implications": [
+      5
+    ],
+    "of": [
+      6,
+      33,
+      52
+    ],
+    "Artificial": [
+      7
+    ],
+    "Intelligence": [
+      8
+    ],
+    "(AI)": [
+      9
+    ],
+    "adoption": [
+      10,
+      54
+    ],
+    "organisations,": [
+      12
+    ],
+    "theoretical": [
+      13
+    ],
+    "explanations": [
+      14
+    ],
+    "for": [
+      15,
+      141,
+      146
+    ],
+    "its": [
+      16
+    ],
+    "effects": [
+      17,
+      60
+    ],
+    "on": [
+      18,
+      25,
+      61,
+      132
+    ],
+    "employee": [
+      19,
+      62,
+      104,
+      133,
+      152
+    ],
+    "wellbeing": [
+      20,
+      69,
+      89,
+      134,
+      153
+    ],
+    "remain": [
+      21
+    ],
+    "surprisingly": [
+      22
+    ],
+    "underdeveloped.": [
+      23
+    ],
+    "Drawing": [
+      24
+    ],
+    "both": [
+      26
+    ],
+    "wellbeing-oriented": [
+      28
+    ],
+    "HRM": [
+      29,
+      101,
+      155
+    ],
+    "framework": [
+      30
+    ],
+    "and": [
+      31,
+      47,
+      57,
+      77,
+      112,
+      115,
+      123,
+      144
+    ],
+    "Conservation": [
+      32
+    ],
+    "Resources": [
+      34
+    ],
+    "(COR)": [
+      35
+    ],
+    "theory,": [
+      36
+    ],
+    "we": [
+      37
+    ],
+    "develop": [
+      38,
+      86
+    ],
+    "a": [
+      39
+    ],
+    "conceptual": [
+      40
+    ],
+    "model": [
+      41,
+      129
+    ],
+    "to": [
+      42,
+      149
+    ],
+    "explain": [
+      43
+    ],
+    "how": [
+      44
+    ],
+    "resource": [
+      45,
+      75,
+      84,
+      117
+    ],
+    "threats": [
+      46
+    ],
+    "opportunities": [
+      48
+    ],
+    "context": [
+      51
+    ],
+    "AI": [
+      53,
+      107,
+      157
+    ],
+    "produce": [
+      55
+    ],
+    "lasting": [
+      56
+    ],
+    "sometimes": [
+      58
+    ],
+    "paradoxical": [
+      59
+    ],
+    "wellbeing.": [
+      63
+    ],
+    "We": [
+      64,
+      91
+    ],
+    "theorise": [
+      65,
+      93
+    ],
+    "that": [
+      66,
+      94
+    ],
+    "these": [
+      67
+    ],
+    "divergent": [
+      68
+    ],
+    "trajectories": [
+      70
+    ],
+    "are": [
+      71
+    ],
+    "driven": [
+      72
+    ],
+    "by": [
+      73,
+      99
+    ],
+    "self-reinforcing": [
+      74
+    ],
+    "gain": [
+      76
+    ],
+    "loss": [
+      78
+    ],
+    "spirals,": [
+      79
+    ],
+    "via": [
+      80
+    ],
+    "which": [
+      81
+    ],
+    "initial": [
+      82
+    ],
+    "AI-related": [
+      83,
+      124
+    ],
+    "changes": [
+      85
+    ],
+    "into": [
+      87
+    ],
+    "enduring": [
+      88
+    ],
+    "outcomes.": [
+      90
+    ],
+    "further": [
+      92
+    ],
+    "process": [
+      96
+    ],
+    "is": [
+      97
+    ],
+    "shaped": [
+      98
+    ],
+    "organisational": [
+      100
+    ],
+    "systems": [
+      102
+    ],
+    "(i.e.,": [
+      103
+    ],
+    "participation": [
+      105
+    ],
+    "implementations,": [
+      108
+    ],
+    "continuous": [
+      109
+    ],
+    "learning": [
+      110,
+      121
+    ],
+    "culture,": [
+      111
+    ],
+    "work": [
+      113
+    ],
+    "design)": [
+      114
+    ],
+    "individual": [
+      116
+    ],
+    "reservoirs": [
+      118
+    ],
+    "(AI-related": [
+      119
+    ],
+    "self-efficacy,": [
+      120
+    ],
+    "orientation,": [
+      122
+    ],
+    "job": [
+      125
+    ],
+    "crafting": [
+      126
+    ],
+    "skills).": [
+      127
+    ],
+    "Our": [
+      128
+    ],
+    "advances": [
+      130
+    ],
+    "theory": [
+      131
+    ],
+    "AI-integrated": [
+      136
+    ],
+    "workplaces,": [
+      137
+    ],
+    "offers": [
+      138
+    ],
+    "testable": [
+      139
+    ],
+    "propositions": [
+      140
+    ],
+    "future": [
+      142
+    ],
+    "researchers,": [
+      143
+    ],
+    "guidance": [
+      145
+    ],
+    "practitioners": [
+      147
+    ],
+    "aiming": [
+      148
+    ],
+    "support": [
+      150
+    ],
+    "sustainable": [
+      151
+    ],
+    "through": [
+      154
+    ],
+    "during": [
+      156
+    ],
+    "adoption.": [
+      158
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-12T1724Z",
+    "discovered_on": "2026-12-12",
+    "source": "openalex",
+    "facet": "F2",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22generative+AI%22+OR+%22generative+artificial+intelligence%22+OR+%22AI+assistant%22+OR+%22AI+adoption%22+OR+%22human-AI+collaboration%22+OR+%22AI+anxiety%22+OR+%22AI+awareness%22+OR+%22algorithmic+management%22+OR+%22generative+KI%22+OR+%22k%C3%BCnstliche+Intelligenz%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-12-05%2Cto_publication_date%3A2026-12-12%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "met",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "unclear"
+    },
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Recommend rejection",
+    "reason": "This conceptual paper builds a model, drawing on Conservation of Resources theory and a wellbeing-oriented HRM framework. The model explains how AI adoption creates resource gain and loss spirals that lead to lasting employee wellbeing trajectories. Work context, facet (F2) and impact are met, and screening left the digital lever unclear. The remedy test tips the recommendation. The paper treats AI adoption as a general event and places what shapes wellbeing in HRM systems (employee participation, a continuous learning culture, work design) and in personal resources (self-efficacy, learning orientation, job crafting skills). It offers practitioners guidance to support wellbeing through HRM. A remedy would therefore lie in organisational management, culture, work design and personal development, not in the tools or their enablement. That places the paper outside the scope even though the trigger is digital. No caution applies: it is a theory contribution with no sample, so there is no cultural cohort, single industry or narrow-evidence concern."
+  },
+  "decision": {
+    "status": "Rejected",
+    "decided_by": "mrryf",
+    "decided_on": "2026-12-12",
+    "note": "Not approved in the checklist of pull request #31."
+  }
+}

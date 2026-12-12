@@ -1,0 +1,2757 @@
+{
+  "id": "C-W7250404613",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7250404613",
+  "title": "Examining the Relationship between Mindful Leadership and Project Performance: The Mediating Role of AI Self-Efficacy and the Moderating Role of Project Complexity",
+  "authors": [
+    "Eman Jaffery",
+    "Umar Khatab Khan",
+    "Muhammad Haroon Malik",
+    "Fatima Jaffery",
+    "Wajid Ali Hasnain"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-08",
+  "type": "article",
+  "language": "en",
+  "doi": "10.63544/jbii.v5i12.320",
+  "url": "https://doi.org/10.63544/jbii.v5i12.320",
+  "found_on": "Journal of Business Insight and Innovation",
+  "abstract_inverted_index": {
+    "The": [
+      0,
+      95,
+      110,
+      181,
+      217,
+      378,
+      386,
+      416,
+      524,
+      557,
+      582,
+      633,
+      651,
+      1241,
+      1291,
+      1328,
+      1336
+    ],
+    "rapid": [
+      1
+    ],
+    "integration": [
+      2
+    ],
+    "of": [
+      3,
+      18,
+      52,
+      59,
+      163,
+      186,
+      270,
+      279,
+      311,
+      325,
+      380,
+      389,
+      399,
+      418,
+      430,
+      456,
+      482,
+      491,
+      527,
+      536,
+      560,
+      571,
+      584,
+      608,
+      638,
+      653,
+      664,
+      699,
+      764,
+      788,
+      815,
+      839,
+      883,
+      890,
+      935,
+      952,
+      960,
+      985,
+      988,
+      992,
+      1097,
+      1114,
+      1143,
+      1199,
+      1209,
+      1212,
+      1243,
+      1293,
+      1303,
+      1332,
+      1339
+    ],
+    "artificial": [
+      4,
+      357,
+      756,
+      1098,
+      1333
+    ],
+    "intelligence": [
+      5,
+      420,
+      757,
+      1099,
+      1334
+    ],
+    "(AI)": [
+      6
+    ],
+    "into": [
+      7
+    ],
+    "project": [
+      8,
+      27,
+      46,
+      60,
+      75,
+      121,
+      137,
+      148,
+      151,
+      164,
+      190,
+      210,
+      241,
+      251,
+      425,
+      627,
+      688,
+      880,
+      887,
+      1101,
+      1136,
+      1239
+    ],
+    "management": [
+      9
+    ],
+    "has": [
+      10
+    ],
+    "transformed": [
+      11
+    ],
+    "traditional": [
+      12
+    ],
+    "organizational": [
+      13,
+      244
+    ],
+    "practices,": [
+      14
+    ],
+    "emphasizing": [
+      15
+    ],
+    "the": [
+      16,
+      40,
+      49,
+      56,
+      145,
+      160,
+      167,
+      187,
+      200,
+      450,
+      836,
+      986,
+      1132,
+      1207,
+      1210
+    ],
+    "importance": [
+      17
+    ],
+    "effective": [
+      19
+    ],
+    "leadership": [
+      20,
+      44,
+      116,
+      205,
+      227,
+      878,
+      1262
+    ],
+    "and": [
+      21,
+      33,
+      45,
+      55,
+      69,
+      83,
+      91,
+      118,
+      126,
+      142,
+      150,
+      192,
+      209,
+      236,
+      243,
+      273,
+      281,
+      300,
+      313,
+      333,
+      365,
+      383,
+      401,
+      421,
+      433,
+      458,
+      493,
+      520,
+      554,
+      563,
+      573,
+      657,
+      666,
+      687,
+      702,
+      732,
+      767,
+      772,
+      791,
+      808,
+      818,
+      829,
+      862,
+      879,
+      886,
+      893,
+      926,
+      931,
+      955,
+      962,
+      1108,
+      1146,
+      1164,
+      1179,
+      1237,
+      1248,
+      1267,
+      1279,
+      1308
+    ],
+    "technological": [
+      22,
+      207
+    ],
+    "competence": [
+      23
+    ],
+    "in": [
+      24,
+      78,
+      87,
+      189,
+      194,
+      246,
+      303,
+      449,
+      480,
+      532,
+      566,
+      629,
+      660,
+      690,
+      730,
+      835,
+      858,
+      1167,
+      1203,
+      1216,
+      1263,
+      1310,
+      1317
+    ],
+    "achieving": [
+      25
+    ],
+    "successful": [
+      26
+    ],
+    "outcomes.": [
+      28
+    ],
+    "Drawing": [
+      29
+    ],
+    "on": [
+      30,
+      166,
+      264,
+      424,
+      517,
+      832,
+      922,
+      1100,
+      1105,
+      1276,
+      1296
+    ],
+    "self-efficacy": [
+      31,
+      54,
+      128,
+      134,
+      332,
+      1064,
+      1309
+    ],
+    "theory": [
+      32
+    ],
+    "job": [
+      34,
+      328
+    ],
+    "demands–resources": [
+      35
+    ],
+    "theory,": [
+      36
+    ],
+    "this": [
+      37
+    ],
+    "study": [
+      38,
+      198
+    ],
+    "examines": [
+      39
+    ],
+    "relationship": [
+      41,
+      146,
+      171
+    ],
+    "between": [
+      42,
+      147
+    ],
+    "mindful": [
+      43,
+      115,
+      168
+    ],
+    "performance,": [
+      47
+    ],
+    "considering": [
+      48
+    ],
+    "mediating": [
+      50
+    ],
+    "role": [
+      51,
+      58,
+      659,
+      1242,
+      1338
+    ],
+    "AI": [
+      53,
+      127,
+      133,
+      195,
+      229,
+      295,
+      331,
+      334,
+      1201,
+      1311
+    ],
+    "moderating": [
+      57,
+      161
+    ],
+    "complexity.": [
+      61,
+      888
+    ],
+    "A": [
+      62,
+      323,
+      760,
+      811,
+      982,
+      1270,
+      1299
+    ],
+    "quantitative,": [
+      63
+    ],
+    "cross-sectional": [
+      64
+    ],
+    "research": [
+      65,
+      692
+    ],
+    "design": [
+      66
+    ],
+    "was": [
+      67,
+      172
+    ],
+    "employed,": [
+      68
+    ],
+    "data": [
+      70,
+      96
+    ],
+    "were": [
+      71,
+      97
+    ],
+    "collected": [
+      72
+    ],
+    "from": [
+      73,
+      308,
+      393,
+      1172
+    ],
+    "210": [
+      74
+    ],
+    "professionals": [
+      76
+    ],
+    "working": [
+      77
+    ],
+    "technology": [
+      79,
+      85,
+      1062
+    ],
+    "firms,": [
+      80
+    ],
+    "software": [
+      81
+    ],
+    "houses,": [
+      82
+    ],
+    "information": [
+      84
+    ],
+    "organizations": [
+      86,
+      223
+    ],
+    "Pakistan": [
+      88,
+      394
+    ],
+    "using": [
+      89,
+      107,
+      723
+    ],
+    "convenience": [
+      90,
+      953
+    ],
+    "purposive": [
+      92,
+      956
+    ],
+    "sampling": [
+      93,
+      954
+    ],
+    "techniques.": [
+      94
+    ],
+    "analysed": [
+      98
+    ],
+    "through": [
+      99,
+      336,
+      1206
+    ],
+    "partial": [
+      100,
+      724
+    ],
+    "least": [
+      101,
+      725
+    ],
+    "squares": [
+      102,
+      726
+    ],
+    "structural": [
+      103,
+      182,
+      727
+    ],
+    "equation": [
+      104,
+      728
+    ],
+    "modelling": [
+      105
+    ],
+    "(PLS-SEM)": [
+      106
+    ],
+    "SmartPLS": [
+      108
+    ],
+    "4.": [
+      109
+    ],
+    "empirical": [
+      111
+    ],
+    "findings": [
+      112,
+      218
+    ],
+    "demonstrate": [
+      113
+    ],
+    "that": [
+      114
+    ],
+    "significantly": [
+      117
+    ],
+    "positively": [
+      119,
+      135
+    ],
+    "predicts": [
+      120,
+      136
+    ],
+    "performance": [
+      122,
+      138,
+      152,
+      170,
+      191,
+      242,
+      834,
+      1133,
+      1137
+    ],
+    "(β": [
+      123,
+      129,
+      139,
+      153,
+      175
+    ],
+    "=": [
+      124,
+      130,
+      140,
+      154,
+      157,
+      176,
+      179
+    ],
+    ".300)": [
+      125
+    ],
+    ".425).": [
+      131
+    ],
+    "Furthermore,": [
+      132
+    ],
+    ".415)": [
+      141
+    ],
+    "partially": [
+      143
+    ],
+    "mediates": [
+      144
+    ],
+    "complexity": [
+      149,
+      165,
+      211,
+      329,
+      628
+    ],
+    ".128,": [
+      155
+    ],
+    "p": [
+      156,
+      178
+    ],
+    ".001).": [
+      158
+    ],
+    "However,": [
+      159
+    ],
+    "effect": [
+      162
+    ],
+    "leadership–project": [
+      169
+    ],
+    "statistically": [
+      173
+    ],
+    "insignificant": [
+      174
+    ],
+    "−.039,": [
+      177
+    ],
+    ".237).": [
+      180
+    ],
+    "model": [
+      183,
+      763,
+      1302
+    ],
+    "explains": [
+      184
+    ],
+    "61.4%": [
+      185
+    ],
+    "variance": [
+      188
+    ],
+    "40.0%": [
+      193
+    ],
+    "self-efficacy.": [
+      196,
+      769,
+      1340
+    ],
+    "This": [
+      197
+    ],
+    "extends": [
+      199
+    ],
+    "existing": [
+      201
+    ],
+    "literature": [
+      202,
+      361,
+      1272
+    ],
+    "by": [
+      203
+    ],
+    "integrating": [
+      204
+    ],
+    "mindfulness,": [
+      206,
+      1233
+    ],
+    "confidence,": [
+      208
+    ],
+    "within": [
+      212
+    ],
+    "a": [
+      213,
+      337,
+      359,
+      789,
+      1066,
+      1264
+    ],
+    "unified": [
+      214
+    ],
+    "analytical": [
+      215
+    ],
+    "framework.": [
+      216,
+      635
+    ],
+    "provide": [
+      219
+    ],
+    "practical": [
+      220
+    ],
+    "implications": [
+      221,
+      1331
+    ],
+    "for": [
+      222,
+      298,
+      356,
+      928,
+      1138
+    ],
+    "to": [
+      224,
+      239,
+      827
+    ],
+    "prioritize": [
+      225
+    ],
+    "mindfulness-based": [
+      226
+    ],
+    "development,": [
+      228
+    ],
+    "competency": [
+      230
+    ],
+    "training,": [
+      231
+    ],
+    "psychological": [
+      232,
+      661,
+      1304
+    ],
+    "safety,": [
+      233
+    ],
+    "continuous": [
+      234
+    ],
+    "learning,": [
+      235
+    ],
+    "reflective": [
+      237
+    ],
+    "decision-making": [
+      238
+    ],
+    "enhance": [
+      240
+    ],
+    "adaptability": [
+      245
+    ],
+    "increasingly": [
+      247
+    ],
+    "complex,": [
+      248
+    ],
+    "technologically": [
+      249
+    ],
+    "driven": [
+      250
+    ],
+    "environments.": [
+      252
+    ],
+    "References": [
+      253
+    ],
+    "Ahmad,": [
+      254,
+      286,
+      442,
+      469
+    ],
+    "F.,": [
+      255,
+      287,
+      470,
+      1018,
+      1253
+    ],
+    "Jingdong,": [
+      256
+    ],
+    "Y.,": [
+      257,
+      617
+    ],
+    "&": [
+      258,
+      290,
+      319,
+      348,
+      374,
+      411,
+      471,
+      509,
+      546,
+      598,
+      622,
+      646,
+      679,
+      712,
+      745,
+      780,
+      802,
+      853,
+      871,
+      912,
+      946,
+      971,
+      994,
+      1001,
+      1023,
+      1051,
+      1070,
+      1091,
+      1116,
+      1126,
+      1154,
+      1193,
+      1227,
+      1256,
+      1286,
+      1324
+    ],
+    "Ali,": [
+      259,
+      291,
+      346,
+      367,
+      406,
+      437,
+      464,
+      498,
+      503,
+      541,
+      1019,
+      1024
+    ],
+    "W.": [
+      260,
+      292,
+      586,
+      1025
+    ],
+    "(2024).": [
+      261,
+      352,
+      415,
+      474,
+      512,
+      748,
+      875,
+      1054,
+      1197,
+      1231,
+      1260,
+      1290,
+      1327
+    ],
+    "Digital": [
+      262,
+      271,
+      274
+    ],
+    "Transformation": [
+      263
+    ],
+    "Firm": [
+      265
+    ],
+    "Business": [
+      266,
+      400,
+      457,
+      492,
+      572,
+      1011
+    ],
+    "Performance:": [
+      267,
+      385
+    ],
+    "Mediating": [
+      268,
+      387,
+      525,
+      558
+    ],
+    "Roles": [
+      269
+    ],
+    "Innovation": [
+      272,
+      1115
+    ],
+    "Competencies.": [
+      275
+    ],
+    "International": [
+      276,
+      397,
+      427,
+      454,
+      569,
+      606,
+      636,
+      697,
+      933,
+      990
+    ],
+    "Research": [
+      277,
+      428,
+      701,
+      771
+    ],
+    "Journal": [
+      278,
+      310,
+      398,
+      429,
+      455,
+      490,
+      570,
+      607,
+      637,
+      663,
+      698,
+      814,
+      838,
+      889,
+      934,
+      959,
+      991,
+      1113,
+      1142
+    ],
+    "Management": [
+      280,
+      312,
+      402,
+      459,
+      494,
+      529,
+      537,
+      574,
+      1181
+    ],
+    "Social": [
+      282,
+      431,
+      667
+    ],
+    "Sciences,": [
+      283,
+      341,
+      403,
+      460,
+      575
+    ],
+    "5(3),": [
+      284
+    ],
+    "450–474.": [
+      285
+    ],
+    "Khurshid,": [
+      288
+    ],
+    "K.,": [
+      289,
+      901,
+      1048,
+      1079,
+      1083
+    ],
+    "(2025).": [
+      293,
+      322,
+      444,
+      550,
+      716,
+      1095
+    ],
+    "Multidimensional": [
+      294
+    ],
+    "Readiness": [
+      296,
+      448,
+      478
+    ],
+    "Framework": [
+      297
+    ],
+    "Small": [
+      299
+    ],
+    "Medium-sized": [
+      301
+    ],
+    "Enterprises": [
+      302
+    ],
+    "an": [
+      304
+    ],
+    "Emerging": [
+      305
+    ],
+    "Economy:": [
+      306
+    ],
+    "Evidence": [
+      307,
+      392
+    ],
+    "Pakistan.": [
+      309,
+      1173
+    ],
+    "Research,": [
+      314,
+      495,
+      896
+    ],
+    "12(2),": [
+      315
+    ],
+    "130–163.": [
+      316
+    ],
+    "Akben,": [
+      317
+    ],
+    "M.,": [
+      318,
+      597,
+      615,
+      1022,
+      1081,
+      1086,
+      1151,
+      1187,
+      1224
+    ],
+    "Dong,": [
+      320
+    ],
+    "S.": [
+      321,
+      548,
+      944,
+      949,
+      1085,
+      1088
+    ],
+    "paradox": [
+      324
+    ],
+    "fit:": [
+      326
+    ],
+    "How": [
+      327,
+      717
+    ],
+    "shapes": [
+      330
+    ],
+    "adoption": [
+      335,
+      758,
+      1202
+    ],
+    "curvilinear": [
+      338
+    ],
+    "mechanism.": [
+      339
+    ],
+    "Behavioral": [
+      340
+    ],
+    "15(12),": [
+      342
+    ],
+    "Article": [
+      343,
+      706,
+      865,
+      939,
+      1119,
+      1219
+    ],
+    "1659.": [
+      344
+    ],
+    "https://doi.org/10.3390/bs15121659": [
+      345
+    ],
+    "W.,": [
+      347,
+      368,
+      407,
+      438,
+      465,
+      499,
+      542,
+      645,
+      742,
+      1020
+    ],
+    "Khan,": [
+      349,
+      408,
+      439,
+      466,
+      500,
+      1221,
+      1228
+    ],
+    "A.": [
+      350,
+      409,
+      440,
+      467,
+      501,
+      549,
+      579,
+      624,
+      783,
+      804,
+      874,
+      1089,
+      1195,
+      1229,
+      1258
+    ],
+    "Z.": [
+      351
+    ],
+    "Factors": [
+      353,
+      479
+    ],
+    "influencing": [
+      354
+    ],
+    "readiness": [
+      355
+    ],
+    "intelligence:": [
+      358
+    ],
+    "systematic": [
+      360,
+      983,
+      1271
+    ],
+    "review.": [
+      362,
+      1273
+    ],
+    "Data": [
+      363
+    ],
+    "Science": [
+      364
+    ],
+    "Management.": [
+      366,
+      1039
+    ],
+    "Jaffery,": [
+      369
+    ],
+    "E.,": [
+      370,
+      711,
+      905
+    ],
+    "Malik,": [
+      371,
+      543
+    ],
+    "M.": [
+      372,
+      414,
+      504,
+      511,
+      544,
+      600,
+      649,
+      715,
+      914,
+      1128,
+      1288
+    ],
+    "H.,": [
+      373,
+      545,
+      619,
+      621,
+      970,
+      1090
+    ],
+    "Kausar,": [
+      375
+    ],
+    "T.": [
+      376,
+      868,
+      869,
+      873,
+      973
+    ],
+    "(2026).": [
+      377,
+      1004
+    ],
+    "Role": [
+      379,
+      388,
+      526,
+      559,
+      882,
+      1029
+    ],
+    "Organizational": [
+      381,
+      521
+    ],
+    "Capability": [
+      382
+    ],
+    "Operational": [
+      384
+    ],
+    "Sustainability": [
+      390
+    ],
+    "Commitment:": [
+      391
+    ],
+    "Food": [
+      395
+    ],
+    "Industry.": [
+      396
+    ],
+    "7(7),": [
+      404
+    ],
+    "320–336.": [
+      405
+    ],
+    "Z.,": [
+      410,
+      441,
+      468,
+      502
+    ],
+    "Qureshi,": [
+      412
+    ],
+    "I.": [
+      413
+    ],
+    "influence": [
+      417,
+      1292
+    ],
+    "emotional": [
+      419
+    ],
+    "team": [
+      422
+    ],
+    "building": [
+      423
+    ],
+    "success.": [
+      426
+    ],
+    "Sciences": [
+      432
+    ],
+    "Humanities,": [
+      434
+    ],
+    "3(1),": [
+      435
+    ],
+    "616–641.": [
+      436
+    ],
+    "F.": [
+      443,
+      473
+    ],
+    "Exploring": [
+      445
+    ],
+    "Artificial": [
+      446,
+      476,
+      515,
+      917,
+      1031
+    ],
+    "Intelligence": [
+      447,
+      477,
+      516,
+      918,
+      1032
+    ],
+    "Public": [
+      451,
+      483,
+      703
+    ],
+    "Sector": [
+      452,
+      484
+    ],
+    "Organization.": [
+      453
+    ],
+    "6(02),": [
+      461
+    ],
+    "2025,": [
+      462
+    ],
+    "32–33.": [
+      463
+    ],
+    "Mahmood,": [
+      472
+    ],
+    "Critical": [
+      475
+    ],
+    "Context": [
+      481
+    ],
+    "Organizations:": [
+      485
+    ],
+    "An": [
+      486,
+      694
+    ],
+    "Expert": [
+      487
+    ],
+    "Opinion": [
+      488
+    ],
+    "Survey.": [
+      489
+    ],
+    "3(3),": [
+      496
+    ],
+    "85–112.": [
+      497
+    ],
+    "A.,": [
+      505,
+      709,
+      945,
+      1016,
+      1050,
+      1189,
+      1192
+    ],
+    "ul": [
+      506
+    ],
+    "Amin,": [
+      507
+    ],
+    "N.,": [
+      508,
+      1046,
+      1226
+    ],
+    "Kamran,": [
+      510
+    ],
+    "Influence": [
+      513
+    ],
+    "Of": [
+      514,
+      1030
+    ],
+    "Cost": [
+      518,
+      528
+    ],
+    "Efficiency": [
+      519
+    ],
+    "Performance": [
+      522
+    ],
+    "with": [
+      523
+    ],
+    "Control": [
+      530
+    ],
+    "Systems": [
+      531
+    ],
+    "Transformational": [
+      533
+    ],
+    "Organizations.": [
+      534,
+      568
+    ],
+    "Bulletin": [
+      535
+    ],
+    "Review,": [
+      538,
+      736
+    ],
+    "2(1),": [
+      539
+    ],
+    "59–91.": [
+      540
+    ],
+    "Shah,": [
+      547
+    ],
+    "Coaching": [
+      551
+    ],
+    "Leadership": [
+      552,
+      861,
+      1163,
+      1278
+    ],
+    "Styles": [
+      553
+    ],
+    "Project": [
+      555,
+      639,
+      860,
+      1160,
+      1169
+    ],
+    "Success:": [
+      556
+    ],
+    "Team": [
+      561,
+      564
+    ],
+    "Communication": [
+      562
+    ],
+    "Empowerment": [
+      565
+    ],
+    "IT": [
+      567,
+      1238
+    ],
+    "6(04),": [
+      576
+    ],
+    "11–36.": [
+      577
+    ],
+    "Bandura,": [
+      578
+    ],
+    "(1997).": [
+      580
+    ],
+    "Self-efficacy:": [
+      581
+    ],
+    "exercise": [
+      583
+    ],
+    "control.": [
+      585
+    ],
+    "H.": [
+      587,
+      747
+    ],
+    "Freeman.": [
+      588
+    ],
+    "Becker,": [
+      589
+    ],
+    "J.-M.,": [
+      590
+    ],
+    "Cheah,": [
+      591
+    ],
+    "J.-H.,": [
+      592
+    ],
+    "Gholamzade,": [
+      593
+    ],
+    "R.,": [
+      594,
+      779,
+      799,
+      847,
+      1000
+    ],
+    "Ringle,": [
+      595
+    ],
+    "C.": [
+      596,
+      782
+    ],
+    "Sarstedt,": [
+      599
+    ],
+    "(2023).": [
+      601,
+      856,
+      1026
+    ],
+    "PLS-SEM's": [
+      602
+    ],
+    "most": [
+      603
+    ],
+    "wanted": [
+      604
+    ],
+    "guidance.": [
+      605
+    ],
+    "Contemporary": [
+      609
+    ],
+    "Hospitality": [
+      610
+    ],
+    "Management,": [
+      611,
+      640,
+      774,
+      819,
+      840,
+      937,
+      996,
+      1249,
+      1277
+    ],
+    "35(1),": [
+      612
+    ],
+    "321–346.": [
+      613
+    ],
+    "Bosch-Rekveldt,": [
+      614
+    ],
+    "Jongkind,": [
+      616
+    ],
+    "Mooi,": [
+      618
+    ],
+    "Bakker,": [
+      620
+    ],
+    "Verbraeck,": [
+      623
+    ],
+    "(2011).": [
+      625,
+      824,
+      974
+    ],
+    "Grasping": [
+      626
+    ],
+    "large": [
+      630
+    ],
+    "engineering": [
+      631
+    ],
+    "projects:": [
+      632
+    ],
+    "TOE": [
+      634
+    ],
+    "29(6),": [
+      641
+    ],
+    "728–739.": [
+      642
+    ],
+    "Brown,": [
+      643
+    ],
+    "K.": [
+      644,
+      1094,
+      1230
+    ],
+    "Ryan,": [
+      647
+    ],
+    "R.": [
+      648,
+      849,
+      948,
+      1078
+    ],
+    "(2003).": [
+      650
+    ],
+    "benefits": [
+      652
+    ],
+    "being": [
+      654
+    ],
+    "present:": [
+      655
+    ],
+    "Mindfulness": [
+      656,
+      857
+    ],
+    "its": [
+      658,
+      830
+    ],
+    "well-being.": [
+      662
+    ],
+    "Personality": [
+      665
+    ],
+    "Psychology,": [
+      668
+    ],
+    "84(4),": [
+      669
+    ],
+    "822–848.": [
+      670
+    ],
+    "Capaldo,": [
+      671
+    ],
+    "G.,": [
+      672,
+      907,
+      1125
+    ],
+    "Capone,": [
+      673
+    ],
+    "V.,": [
+      674,
+      1123
+    ],
+    "Babiak,": [
+      675
+    ],
+    "J.,": [
+      676,
+      968,
+      1222,
+      1285,
+      1323
+    ],
+    "Bajcar,": [
+      677
+    ],
+    "B.,": [
+      678,
+      801
+    ],
+    "Kuchta,": [
+      680
+    ],
+    "D.": [
+      681,
+      778,
+      915,
+      1129
+    ],
+    "(2021).": [
+      682,
+      805,
+      916,
+      1130
+    ],
+    "Efficacy": [
+      683
+    ],
+    "beliefs,": [
+      684
+    ],
+    "empowering": [
+      685
+    ],
+    "leadership,": [
+      686,
+      807
+    ],
+    "success": [
+      689
+    ],
+    "public": [
+      691
+    ],
+    "centers:": [
+      693
+    ],
+    "Italian-Polish": [
+      695
+    ],
+    "study.": [
+      696
+    ],
+    "Environmental": [
+      700
+    ],
+    "Health,": [
+      704
+    ],
+    "18(13),": [
+      705
+    ],
+    "6763.": [
+      707
+    ],
+    "Castillo,": [
+      708
+    ],
+    "Rescalvo-Martin,": [
+      710
+    ],
+    "Karatepe,": [
+      713
+    ],
+    "O.": [
+      714
+    ],
+    "is": [
+      718
+    ],
+    "common": [
+      719
+    ],
+    "method": [
+      720
+    ],
+    "bias": [
+      721
+    ],
+    "addressed": [
+      722
+    ],
+    "modeling": [
+      729
+    ],
+    "hospitality": [
+      731
+    ],
+    "tourism": [
+      733
+    ],
+    "research?": [
+      734
+    ],
+    "Tourism": [
+      735
+    ],
+    "81(1),": [
+      737
+    ],
+    "204–228.": [
+      738
+    ],
+    "Chang,": [
+      739
+    ],
+    "P.-C.,": [
+      740
+    ],
+    "Zhang,": [
+      741
+    ],
+    "Cai,": [
+      743
+    ],
+    "Q.,": [
+      744
+    ],
+    "Guo,": [
+      746
+    ],
+    "Does": [
+      749
+    ],
+    "AI-driven": [
+      750
+    ],
+    "technostress": [
+      751
+    ],
+    "promote": [
+      752
+    ],
+    "or": [
+      753
+    ],
+    "hinder": [
+      754
+    ],
+    "employees'": [
+      755
+    ],
+    "intention?": [
+      759
+    ],
+    "moderated": [
+      761,
+      1300
+    ],
+    "mediation": [
+      762,
+      1301
+    ],
+    "affective": [
+      765
+    ],
+    "reactions": [
+      766
+    ],
+    "technical": [
+      768
+    ],
+    "Psychology": [
+      770
+    ],
+    "Behavior": [
+      773
+    ],
+    "17,": [
+      775
+    ],
+    "413–427.": [
+      776
+    ],
+    "Compeau,": [
+      777
+    ],
+    "Higgins,": [
+      781
+    ],
+    "(1995).": [
+      784
+    ],
+    "Computer": [
+      785
+    ],
+    "self-efficacy:": [
+      786
+    ],
+    "Development": [
+      787
+    ],
+    "measure": [
+      790
+    ],
+    "initial": [
+      792
+    ],
+    "test.": [
+      793
+    ],
+    "MIS": [
+      794
+    ],
+    "Quarterly,": [
+      795
+    ],
+    "19(2),": [
+      796
+    ],
+    "189–211.": [
+      797
+    ],
+    "Damayanti,": [
+      798
+    ],
+    "Hartono,": [
+      800
+    ],
+    "Wijaya,": [
+      803
+    ],
+    "Complexity,": [
+      806
+    ],
+    "megaproject": [
+      809
+    ],
+    "performance:": [
+      810
+    ],
+    "configuration": [
+      812
+    ],
+    "analysis.": [
+      813
+    ],
+    "Industrial": [
+      816,
+      1177
+    ],
+    "Engineering": [
+      817,
+      1178
+    ],
+    "14(3),": [
+      820
+    ],
+    "570–603.": [
+      821
+    ],
+    "Dane,": [
+      822
+    ],
+    "E.": [
+      823
+    ],
+    "Paying": [
+      825
+    ],
+    "attention": [
+      826
+    ],
+    "mindfulness": [
+      828
+    ],
+    "effects": [
+      831
+    ],
+    "task": [
+      833
+    ],
+    "workplace.": [
+      837
+    ],
+    "37(4),": [
+      841
+    ],
+    "997–1018.": [
+      842
+    ],
+    "Daniel,": [
+      843
+    ],
+    "C.,": [
+      844,
+      909,
+      1255
+    ],
+    "Hülsheger,": [
+      845
+    ],
+    "U.": [
+      846
+    ],
+    "Kudesia,": [
+      848
+    ],
+    "S.,": [
+      850,
+      852,
+      1153,
+      1185
+    ],
+    "Sankaran,": [
+      851
+    ],
+    "Wang,": [
+      854
+    ],
+    "L.": [
+      855,
+      1053
+    ],
+    "projects.": [
+      859,
+      989,
+      1141
+    ],
+    "Society,": [
+      863,
+      1217,
+      1318
+    ],
+    "4,": [
+      864
+    ],
+    "100086.": [
+      866
+    ],
+    "Doan,": [
+      867
+    ],
+    "T.,": [
+      870,
+      911
+    ],
+    "Trinh,": [
+      872
+    ],
+    "Linking": [
+      876
+    ],
+    "transformational": [
+      877
+    ],
+    "success:": [
+      881,
+      1240
+    ],
+    "work": [
+      884,
+      1235,
+      1294
+    ],
+    "engagement": [
+      885
+    ],
+    "Eastern": [
+      891
+    ],
+    "European": [
+      892,
+      1176,
+      1274
+    ],
+    "Central": [
+      894
+    ],
+    "Asian": [
+      895
+    ],
+    "11(2),": [
+      897
+    ],
+    "320–331.": [
+      898
+    ],
+    "Dwivedi,": [
+      899,
+      1092
+    ],
+    "Y.": [
+      900,
+      1093
+    ],
+    "Hughes,": [
+      902,
+      1075
+    ],
+    "L.,": [
+      903,
+      1076
+    ],
+    "Ismagilova,": [
+      904
+    ],
+    "Aarts,": [
+      906
+    ],
+    "Coombs,": [
+      908
+    ],
+    "Crick,": [
+      910
+    ],
+    "Williams,": [
+      913,
+      972
+    ],
+    "(AI):": [
+      919
+    ],
+    "Multidisciplinary": [
+      920
+    ],
+    "perspectives": [
+      921,
+      1104
+    ],
+    "emerging": [
+      923
+    ],
+    "challenges,": [
+      924
+    ],
+    "opportunities,": [
+      925
+    ],
+    "agenda": [
+      927
+    ],
+    "research,": [
+      929
+    ],
+    "practice": [
+      930
+    ],
+    "policy.": [
+      932
+    ],
+    "Information": [
+      936,
+      1071,
+      1246
+    ],
+    "57,": [
+      938
+    ],
+    "101994.": [
+      940
+    ],
+    "Etikan,": [
+      941
+    ],
+    "I.,": [
+      942
+    ],
+    "Musa,": [
+      943
+    ],
+    "Alkassim,": [
+      947
+    ],
+    "(2016).": [
+      950
+    ],
+    "Comparison": [
+      951
+    ],
+    "sampling.": [
+      957
+    ],
+    "American": [
+      958
+    ],
+    "Theoretical": [
+      961
+    ],
+    "Applied": [
+      963
+    ],
+    "Statistics,": [
+      964
+    ],
+    "5(1),": [
+      965
+    ],
+    "1–4.": [
+      966
+    ],
+    "Geraldi,": [
+      967
+    ],
+    "Maylor,": [
+      969
+    ],
+    "Now,": [
+      975
+    ],
+    "let's": [
+      976
+    ],
+    "make": [
+      977
+    ],
+    "it": [
+      978
+    ],
+    "really": [
+      979
+    ],
+    "complex": [
+      980,
+      1006,
+      1009
+    ],
+    "(complicated):": [
+      981
+    ],
+    "review": [
+      984
+    ],
+    "complexities": [
+      987
+    ],
+    "Operations": [
+      993,
+      1180
+    ],
+    "Production": [
+      995
+    ],
+    "31(9),": [
+      997
+    ],
+    "966–990.": [
+      998
+    ],
+    "Gottfredson,": [
+      999
+    ],
+    "Crane,": [
+      1002
+    ],
+    "B.": [
+      1003,
+      1284,
+      1322
+    ],
+    "Navigating": [
+      1005
+    ],
+    "environments": [
+      1007
+    ],
+    "requires": [
+      1008
+    ],
+    "leaders.": [
+      1010
+    ],
+    "Horizons,": [
+      1012
+    ],
+    "69(3),": [
+      1013
+    ],
+    "419–432.": [
+      1014
+    ],
+    "Hafeez,": [
+      1015
+    ],
+    "Asghar,": [
+      1017
+    ],
+    "Rashid,": [
+      1021
+    ],
+    "Laws": [
+      1027
+    ],
+    "Governed": [
+      1028
+    ],
+    "And": [
+      1033
+    ],
+    "Machine": [
+      1034
+    ],
+    "Learning": [
+      1035
+    ],
+    "In": [
+      1036,
+      1174
+    ],
+    "Supply": [
+      1037
+    ],
+    "Chain": [
+      1038
+    ],
+    "Russian": [
+      1040
+    ],
+    "Law": [
+      1041
+    ],
+    "Journal,": [
+      1042
+    ],
+    "11(4),": [
+      1043
+    ],
+    "955–962.": [
+      1044
+    ],
+    "Hampel,": [
+      1045
+    ],
+    "Sassenberg,": [
+      1047
+    ],
+    "Scholl,": [
+      1049
+    ],
+    "Ditrich,": [
+      1052
+    ],
+    "Enactive": [
+      1055
+    ],
+    "mastery": [
+      1056
+    ],
+    "experience": [
+      1057
+    ],
+    "improves": [
+      1058
+    ],
+    "attitudes": [
+      1059
+    ],
+    "towards": [
+      1060
+    ],
+    "digital": [
+      1061
+    ],
+    "via": [
+      1063
+    ],
+    "-": [
+      1065
+    ],
+    "pre-registered": [
+      1067
+    ],
+    "quasi-experiment.": [
+      1068
+    ],
+    "Behaviour": [
+      1069
+    ],
+    "Technology,": [
+      1072,
+      1147
+    ],
+    "43(2),": [
+      1073
+    ],
+    "298–311.": [
+      1074
+    ],
+    "Mavi,": [
+      1077
+    ],
+    "Aghajani,": [
+      1080
+    ],
+    "Fitzpatrick,": [
+      1082
+    ],
+    "Gunaratnege,": [
+      1084
+    ],
+    "Shekarabi,": [
+      1087
+    ],
+    "Impact": [
+      1096
+    ],
+    "management:": [
+      1102
+    ],
+    "Multi-expert": [
+      1103
+    ],
+    "advancing": [
+      1106
+    ],
+    "knowledge": [
+      1107
+    ],
+    "driving": [
+      1109
+    ],
+    "innovation": [
+      1110
+    ],
+    "toward": [
+      1111
+    ],
+    "PM2030.": [
+      1112
+    ],
+    "Knowledge,": [
+      1117
+    ],
+    "10(5),": [
+      1118
+    ],
+    "100772.": [
+      1120
+    ],
+    "Ingle,": [
+      1121
+    ],
+    "P.": [
+      1122,
+      1259
+    ],
+    "Mahesh,": [
+      1124
+    ],
+    "Deepak,": [
+      1127
+    ],
+    "Identifying": [
+      1131
+    ],
+    "areas": [
+      1134
+    ],
+    "affecting": [
+      1135
+    ],
+    "Indian": [
+      1139
+    ],
+    "construction": [
+      1140
+    ],
+    "Engineering,": [
+      1144
+    ],
+    "Design": [
+      1145
+    ],
+    "19(1),": [
+      1148
+    ],
+    "1–20.": [
+      1149
+    ],
+    "Iqbal,": [
+      1150
+    ],
+    "Ho,": [
+      1152
+    ],
+    "Qadeer,": [
+      1155
+    ],
+    "N.": [
+      1156,
+      1191,
+      1196
+    ],
+    "(2025,": [
+      1157
+    ],
+    "July).": [
+      1158
+    ],
+    "Driving": [
+      1159
+    ],
+    "Excellence:": [
+      1161
+    ],
+    "Mindful": [
+      1162
+    ],
+    "Knowledge": [
+      1165
+    ],
+    "Dynamics": [
+      1166
+    ],
+    "Fostering": [
+      1168
+    ],
+    "Performance.": [
+      1170
+    ],
+    "Perspective": [
+      1171
+    ],
+    "8th": [
+      1175
+    ],
+    "Conference,": [
+      1182
+    ],
+    "https://doi.org/10.46254/EU08.20250248": [
+      1183
+    ],
+    "Ivanov,": [
+      1184
+    ],
+    "Soliman,": [
+      1186
+    ],
+    "Tuomi,": [
+      1188
+    ],
+    "Alkathiri,": [
+      1190
+    ],
+    "Al-Alawi,": [
+      1194
+    ],
+    "Drivers": [
+      1198
+    ],
+    "generative": [
+      1200
+    ],
+    "higher": [
+      1204
+    ],
+    "education": [
+      1205
+    ],
+    "lens": [
+      1208
+    ],
+    "Theory": [
+      1211
+    ],
+    "Planned": [
+      1213
+    ],
+    "Behaviour.": [
+      1214
+    ],
+    "Technology": [
+      1215,
+      1247,
+      1316
+    ],
+    "77,": [
+      1218,
+      1319
+    ],
+    "102521.": [
+      1220
+    ],
+    "Jaafar,": [
+      1223
+    ],
+    "Mubarak,": [
+      1225
+    ],
+    "Employee": [
+      1232
+    ],
+    "innovative": [
+      1234
+    ],
+    "behaviour,": [
+      1236
+    ],
+    "inclusive": [
+      1244
+    ],
+    "leadership.": [
+      1245
+    ],
+    "25(2),": [
+      1250
+    ],
+    "145–159.": [
+      1251
+    ],
+    "Kiluange,": [
+      1252
+    ],
+    "Rouco,": [
+      1254
+    ],
+    "Silva,": [
+      1257
+    ],
+    "Military": [
+      1261
+    ],
+    "VUCA": [
+      1265
+    ],
+    "environment": [
+      1266
+    ],
+    "BANI": [
+      1268
+    ],
+    "scenario:": [
+      1269
+    ],
+    "Conference": [
+      1275
+    ],
+    "Governance,": [
+      1280
+    ],
+    "20(1),": [
+      1281
+    ],
+    "641–652.": [
+      1282
+    ],
+    "Kim,": [
+      1283,
+      1287,
+      1321
+    ],
+    "J.": [
+      1289,
+      1326
+    ],
+    "overload": [
+      1295
+    ],
+    "cybersecurity": [
+      1297
+    ],
+    "behavior:": [
+      1298
+    ],
+    "contract": [
+      1305
+    ],
+    "breach,": [
+      1306
+    ],
+    "burnout,": [
+      1307
+    ],
+    "learning": [
+      1312
+    ],
+    "such": [
+      1313
+    ],
+    "as": [
+      1314
+    ],
+    "ChatGPT.": [
+      1315
+    ],
+    "102543.": [
+      1320
+    ],
+    "Lee,": [
+      1325
+    ],
+    "mental": [
+      1329
+    ],
+    "health": [
+      1330
+    ],
+    "adoption:": [
+      1335
+    ],
+    "crucial": [
+      1337
+    ],
+    "H": [
+      1341
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-12T1724Z",
+    "discovered_on": "2026-12-12",
+    "source": "openalex",
+    "facet": "F2",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22generative+AI%22+OR+%22generative+artificial+intelligence%22+OR+%22AI+assistant%22+OR+%22AI+adoption%22+OR+%22human-AI+collaboration%22+OR+%22AI+anxiety%22+OR+%22AI+awareness%22+OR+%22algorithmic+management%22+OR+%22generative+KI%22+OR+%22k%C3%BCnstliche+Intelligenz%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-12-05%2Cto_publication_date%3A2026-12-12%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "met",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "not_met"
+    },
+    "exclusion_signals": [],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

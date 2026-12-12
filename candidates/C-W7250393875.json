@@ -1,0 +1,733 @@
+{
+  "id": "C-W7250393875",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7250393875",
+  "title": "ARTIFICIAL INTELLIGENCE AND INDUSTRY 5.0: CATALYSING A HUMAN-CENTRIC, RESILIENT, AND INCLUSIVE ECONOMIC ECOSYSTEM FOR VIKSIT BHARAT 2047",
+  "authors": [
+    "Rajendra B. Patil",
+    "Ranjana S. Kurhade"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-11",
+  "type": "article",
+  "language": "en",
+  "doi": "10.5281/zenodo.25081977",
+  "url": "https://doi.org/10.5281/zenodo.25081977",
+  "found_on": "Zenodo (CERN European Organization for Nuclear Research)",
+  "abstract_inverted_index": {
+    "Industry": [
+      0,
+      14,
+      60,
+      115,
+      213,
+      265
+    ],
+    "5.0": [
+      1,
+      61,
+      116,
+      214
+    ],
+    "represents": [
+      2
+    ],
+    "a": [
+      3,
+      17,
+      82,
+      189
+    ],
+    "paradigm": [
+      4
+    ],
+    "shift": [
+      5
+    ],
+    "that": [
+      6
+    ],
+    "moves": [
+      7
+    ],
+    "beyond": [
+      8
+    ],
+    "the": [
+      9,
+      32,
+      39,
+      55,
+      63,
+      70,
+      73,
+      99,
+      104,
+      107
+    ],
+    "efficiency-driven,": [
+      10
+    ],
+    "technology-centric": [
+      11
+    ],
+    "orientation": [
+      12
+    ],
+    "of": [
+      13,
+      23,
+      34,
+      42,
+      57,
+      76,
+      85,
+      121,
+      239
+    ],
+    "4.0": [
+      15
+    ],
+    "toward": [
+      16
+    ],
+    "human-centric,": [
+      18
+    ],
+    "resilient,": [
+      19
+    ],
+    "and": [
+      20,
+      25,
+      45,
+      48,
+      59,
+      66,
+      90,
+      103,
+      127,
+      140,
+      144,
+      154,
+      164,
+      179,
+      192,
+      202,
+      208,
+      222,
+      241,
+      247,
+      254
+    ],
+    "sustainable": [
+      21
+    ],
+    "model": [
+      22
+    ],
+    "industrial": [
+      24
+    ],
+    "economic": [
+      26,
+      65,
+      123
+    ],
+    "development.": [
+      27
+    ],
+    "Artificial": [
+      28,
+      263
+    ],
+    "Intelligence": [
+      29
+    ],
+    "(AI)": [
+      30
+    ],
+    "occupies": [
+      31
+    ],
+    "core": [
+      33
+    ],
+    "this": [
+      35
+    ],
+    "transition,": [
+      36
+    ],
+    "functioning": [
+      37
+    ],
+    "as": [
+      38,
+      96,
+      231,
+      236
+    ],
+    "principal": [
+      40
+    ],
+    "enabler": [
+      41
+    ],
+    "adaptive,": [
+      43
+    ],
+    "personalised,": [
+      44
+    ],
+    "worker-augmented": [
+      46
+    ],
+    "production": [
+      47
+    ],
+    "service": [
+      49
+    ],
+    "systems.": [
+      50
+    ],
+    "This": [
+      51
+    ],
+    "conceptual": [
+      52
+    ],
+    "paper": [
+      53,
+      108,
+      187
+    ],
+    "examines": [
+      54,
+      132
+    ],
+    "convergence": [
+      56
+    ],
+    "AI": [
+      58,
+      227
+    ],
+    "within": [
+      62
+    ],
+    "Indian": [
+      64,
+      136
+    ],
+    "policy": [
+      67,
+      91,
+      191
+    ],
+    "context,": [
+      68
+    ],
+    "situating": [
+      69
+    ],
+    "discussion": [
+      71
+    ],
+    "against": [
+      72
+    ],
+    "national": [
+      74
+    ],
+    "vision": [
+      75
+    ],
+    "Viksit": [
+      77,
+      269
+    ],
+    "Bharat": [
+      78,
+      270
+    ],
+    "2047.": [
+      79
+    ],
+    "Drawing": [
+      80
+    ],
+    "on": [
+      81
+    ],
+    "structured": [
+      83
+    ],
+    "review": [
+      84
+    ],
+    "institutional": [
+      86,
+      193
+    ],
+    "reports,": [
+      87
+    ],
+    "academic": [
+      88
+    ],
+    "literature,": [
+      89
+    ],
+    "documents": [
+      92
+    ],
+    "from": [
+      93
+    ],
+    "bodies": [
+      94
+    ],
+    "such": [
+      95
+    ],
+    "NITI": [
+      97
+    ],
+    "Aayog,": [
+      98
+    ],
+    "World": [
+      100
+    ],
+    "Economic": [
+      101
+    ],
+    "Forum,": [
+      102
+    ],
+    "European": [
+      105
+    ],
+    "Commission,": [
+      106
+    ],
+    "develops": [
+      109
+    ],
+    "an": [
+      110,
+      232,
+      237
+    ],
+    "integrated": [
+      111
+    ],
+    "framework": [
+      112
+    ],
+    "linking": [
+      113
+    ],
+    "AI-enabled": [
+      114
+    ],
+    "practices": [
+      117
+    ],
+    "to": [
+      118,
+      211,
+      220
+    ],
+    "three": [
+      119
+    ],
+    "pillars": [
+      120
+    ],
+    "resilience:": [
+      122
+    ],
+    "resilience,": [
+      124
+    ],
+    "social": [
+      125
+    ],
+    "inclusion,": [
+      126
+    ],
+    "environmental": [
+      128
+    ],
+    "sustainability.": [
+      129
+    ],
+    "It": [
+      130
+    ],
+    "further": [
+      131
+    ],
+    "sector-specific": [
+      133
+    ],
+    "applications": [
+      134
+    ],
+    "across": [
+      135
+    ],
+    "manufacturing,": [
+      137
+    ],
+    "Micro,": [
+      138
+    ],
+    "Small": [
+      139
+    ],
+    "Medium": [
+      141
+    ],
+    "Enterprises": [
+      142
+    ],
+    "(MSMEs),": [
+      143
+    ],
+    "services,": [
+      145
+    ],
+    "showing": [
+      146
+    ],
+    "how": [
+      147
+    ],
+    "collaborative": [
+      148
+    ],
+    "robotics,": [
+      149
+    ],
+    "generative": [
+      150
+    ],
+    "AI,": [
+      151
+    ],
+    "predictive": [
+      152
+    ],
+    "analytics,": [
+      153
+    ],
+    "human-AI": [
+      155
+    ],
+    "teaming": [
+      156
+    ],
+    "can": [
+      157
+    ],
+    "enhance": [
+      158
+    ],
+    "productivity": [
+      159
+    ],
+    "while": [
+      160
+    ],
+    "preserving": [
+      161
+    ],
+    "human": [
+      162
+    ],
+    "agency": [
+      163
+    ],
+    "employment": [
+      165
+    ],
+    "dignity.": [
+      166
+    ],
+    "Key": [
+      167
+    ],
+    "constraints": [
+      168
+    ],
+    "identified": [
+      169
+    ],
+    "include": [
+      170
+    ],
+    "digital": [
+      171
+    ],
+    "infrastructure": [
+      172
+    ],
+    "gaps,": [
+      173
+    ],
+    "skilling": [
+      174,
+      196
+    ],
+    "deficits,": [
+      175
+    ],
+    "data": [
+      176
+    ],
+    "governance": [
+      177
+    ],
+    "ambiguity,": [
+      178
+    ],
+    "disproportionate": [
+      180
+    ],
+    "capital": [
+      181
+    ],
+    "intensity": [
+      182
+    ],
+    "for": [
+      183,
+      250
+    ],
+    "small": [
+      184
+    ],
+    "enterprises.": [
+      185
+    ],
+    "The": [
+      186,
+      217
+    ],
+    "proposes": [
+      188
+    ],
+    "five-point": [
+      190
+    ],
+    "roadmap": [
+      194
+    ],
+    "covering": [
+      195
+    ],
+    "ecosystems,": [
+      197
+    ],
+    "MSME-focused": [
+      198
+    ],
+    "adoption": [
+      199,
+      228
+    ],
+    "incentives,": [
+      200
+    ],
+    "ethical": [
+      201
+    ],
+    "regulatory": [
+      203
+    ],
+    "guardrails,": [
+      204
+    ],
+    "public-private": [
+      205
+    ],
+    "innovation": [
+      206
+    ],
+    "clusters,": [
+      207
+    ],
+    "green-AI": [
+      209
+    ],
+    "integration": [
+      210
+    ],
+    "operationalise": [
+      212
+    ],
+    "in": [
+      215
+    ],
+    "India.": [
+      216
+    ],
+    "study": [
+      218
+    ],
+    "contributes": [
+      219
+    ],
+    "Commerce": [
+      221
+    ],
+    "Economics": [
+      223
+    ],
+    "scholarship": [
+      224
+    ],
+    "by": [
+      225
+    ],
+    "reframing": [
+      226
+    ],
+    "not": [
+      229
+    ],
+    "merely": [
+      230
+    ],
+    "efficiency": [
+      233
+    ],
+    "tool": [
+      234
+    ],
+    "but": [
+      235
+    ],
+    "instrument": [
+      238
+    ],
+    "inclusive": [
+      240
+    ],
+    "resilient": [
+      242
+    ],
+    "nation-building,": [
+      243
+    ],
+    "offering": [
+      244
+    ],
+    "conceptually": [
+      245
+    ],
+    "grounded": [
+      246
+    ],
+    "policy-relevant": [
+      248
+    ],
+    "insights": [
+      249
+    ],
+    "academicians,": [
+      251
+    ],
+    "industry": [
+      252
+    ],
+    "practitioners,": [
+      253
+    ],
+    "policymakers": [
+      255
+    ],
+    "engaged": [
+      256
+    ],
+    "with": [
+      257
+    ],
+    "India's": [
+      258
+    ],
+    "transformative": [
+      259
+    ],
+    "growth": [
+      260
+    ],
+    "agenda.": [
+      261
+    ],
+    "Keywords:": [
+      262
+    ],
+    "Intelligence;": [
+      264
+    ],
+    "5.0;": [
+      266
+    ],
+    "Resilient": [
+      267
+    ],
+    "Economy;": [
+      268
+    ],
+    "2047;": [
+      271
+    ],
+    "Human-Centric": [
+      272
+    ],
+    "Innovation;": [
+      273
+    ],
+    "Inclusive": [
+      274
+    ],
+    "Growth": [
+      275
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-12T1724Z",
+    "discovered_on": "2026-12-12",
+    "source": "openalex",
+    "facet": "F2",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22generative+AI%22+OR+%22generative+artificial+intelligence%22+OR+%22AI+assistant%22+OR+%22AI+adoption%22+OR+%22human-AI+collaboration%22+OR+%22AI+anxiety%22+OR+%22AI+awareness%22+OR+%22algorithmic+management%22+OR+%22generative+KI%22+OR+%22k%C3%BCnstliche+Intelligenz%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-12-05%2Cto_publication_date%3A2026-12-12%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "unclear",
+      "facet": "met",
+      "impact": "unclear",
+      "digital_lever": "unclear"
+    },
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Recommend rejection",
+    "reason": "This conceptual paper reviews policy and institutional documents. It builds a framework linking AI-enabled Industry 5.0 to national economic resilience, social inclusion and sustainability in India. It also proposes a five-point policy roadmap. The criterion that tips the recommendation is digital_lever, which screening left unclear. The cause under study is a macro-level technology and policy shift, not a property of the digital workplace as provided to employees. The remedy test puts remedies in national skilling programmes, adoption incentives, regulation and innovation clusters, all outside the provided digital workplace. work_context and impact are also not met. The paper does not study employees in their work or any psychological effect on them. Its productivity claims are economy-level. Facet F2 (AI) matches only on topic. Caution, cultural cohort: the setting is India, outside Europe and North America. This is noted only and is not a ground for rejection."
+  },
+  "decision": {
+    "status": "Rejected",
+    "decided_by": "mrryf",
+    "decided_on": "2026-12-12",
+    "note": "Not approved in the checklist of pull request #31."
+  }
+}

@@ -1,0 +1,477 @@
+{
+  "id": "S-W7248781324",
+  "record_type": "source",
+  "schema_version": "1",
+  "candidate_id": "C-W7248781324",
+  "openalex_id": "W7248781324",
+  "title": "Artificial Intelligence and Employees’ Psychological Well-being in the Workplace: A Systematic Review",
+  "authors": [
+    "Moch Athallah Aldiansyah Aldiansyah",
+    "Olievia Prabandini Mulyana"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-07",
+  "type": "review",
+  "language": "en",
+  "doi": "10.12928/jehcp.vi.33010",
+  "no_doi": false,
+  "url": "https://doi.org/10.12928/jehcp.vi.33010",
+  "found_on": "Journal of Educational Health and Community Psychology",
+  "research_tier": 1,
+  "abstract_inverted_index": {
+    "The": [
+      0
+    ],
+    "integration": [
+      1
+    ],
+    "of": [
+      2,
+      85,
+      110,
+      166,
+      172
+    ],
+    "artificial": [
+      3
+    ],
+    "intelligence": [
+      4
+    ],
+    "(AI)": [
+      5
+    ],
+    "into": [
+      6
+    ],
+    "the": [
+      7,
+      52,
+      159,
+      163,
+      180
+    ],
+    "workplace": [
+      8,
+      26,
+      95,
+      140,
+      167
+    ],
+    "raises": [
+      9
+    ],
+    "questions": [
+      10
+    ],
+    "about": [
+      11
+    ],
+    "its": [
+      12
+    ],
+    "implications": [
+      13,
+      165
+    ],
+    "for": [
+      14,
+      128
+    ],
+    "employee": [
+      15,
+      174
+    ],
+    "psychological": [
+      16,
+      30,
+      164
+    ],
+    "well-being.": [
+      17,
+      141
+    ],
+    "This": [
+      18
+    ],
+    "systematic": [
+      19
+    ],
+    "review": [
+      20,
+      53,
+      71
+    ],
+    "synthesized": [
+      21,
+      66
+    ],
+    "evidence": [
+      22
+    ],
+    "on": [
+      23,
+      46
+    ],
+    "associations": [
+      24,
+      125
+    ],
+    "between": [
+      25
+    ],
+    "AI": [
+      27,
+      80,
+      86,
+      105,
+      133,
+      145,
+      150,
+      168
+    ],
+    "and": [
+      28,
+      32,
+      42,
+      51,
+      82,
+      94,
+      96,
+      108,
+      122,
+      154,
+      176
+    ],
+    "employees’": [
+      29
+    ],
+    "outcomes": [
+      31
+    ],
+    "examined": [
+      33,
+      73
+    ],
+    "factors": [
+      34
+    ],
+    "associated": [
+      35,
+      88,
+      115,
+      138
+    ],
+    "with": [
+      36,
+      58,
+      89,
+      116,
+      139
+    ],
+    "variation": [
+      37
+    ],
+    "in": [
+      38,
+      56,
+      99
+    ],
+    "these": [
+      39
+    ],
+    "relationships.": [
+      40
+    ],
+    "Scopus": [
+      41
+    ],
+    "PubMed": [
+      43
+    ],
+    "were": [
+      44,
+      65,
+      87,
+      114,
+      126
+    ],
+    "searched": [
+      45
+    ],
+    "[insert": [
+      47
+    ],
+    "final": [
+      48
+    ],
+    "search": [
+      49
+    ],
+    "date],": [
+      50
+    ],
+    "was": [
+      54,
+      72,
+      135
+    ],
+    "reported": [
+      55
+    ],
+    "accordance": [
+      57
+    ],
+    "PRISMA": [
+      59
+    ],
+    "2020.": [
+      60
+    ],
+    "Eleven": [
+      61
+    ],
+    "primary": [
+      62
+    ],
+    "quantitative": [
+      63
+    ],
+    "studies": [
+      64
+    ],
+    "narratively,": [
+      67
+    ],
+    "while": [
+      68
+    ],
+    "one": [
+      69
+    ],
+    "scoping": [
+      70
+    ],
+    "separately.": [
+      74
+    ],
+    "Findings": [
+      75
+    ],
+    "varied": [
+      76
+    ],
+    "across": [
+      77,
+      170
+    ],
+    "studies.": [
+      78
+    ],
+    "Actual": [
+      79
+    ],
+    "use": [
+      81,
+      134,
+      146
+    ],
+    "personalized": [
+      83
+    ],
+    "appropriation": [
+      84
+    ],
+    "greater": [
+      90
+    ],
+    "work": [
+      91
+    ],
+    "meaningfulness,": [
+      92
+    ],
+    "engagement,": [
+      93
+    ],
+    "social": [
+      97
+    ],
+    "well-being": [
+      98
+    ],
+    "several": [
+      100
+    ],
+    "samples.": [
+      101
+    ],
+    "AI-related": [
+      102
+    ],
+    "job": [
+      103,
+      152
+    ],
+    "insecurity,": [
+      104
+    ],
+    "awareness,": [
+      106
+    ],
+    "technostress,": [
+      107
+    ],
+    "fear": [
+      109
+    ],
+    "being": [
+      111
+    ],
+    "left": [
+      112
+    ],
+    "behind": [
+      113
+    ],
+    "adverse": [
+      117
+    ],
+    "outcomes,": [
+      118
+    ],
+    "including": [
+      119
+    ],
+    "anxiety,": [
+      120,
+      147
+    ],
+    "exhaustion,": [
+      121
+    ],
+    "burnout.": [
+      123
+    ],
+    "Some": [
+      124
+    ],
+    "nonsignificant;": [
+      127
+    ],
+    "example,": [
+      129
+    ],
+    "need": [
+      130
+    ],
+    "satisfaction": [
+      131
+    ],
+    "during": [
+      132
+    ],
+    "not": [
+      136
+    ],
+    "significantly": [
+      137
+    ],
+    "Examined": [
+      142
+    ],
+    "moderators": [
+      143
+    ],
+    "included": [
+      144
+    ],
+    "technological": [
+      148
+    ],
+    "or": [
+      149,
+      183
+    ],
+    "self-efficacy,": [
+      151
+    ],
+    "crafting,": [
+      153
+    ],
+    "human–AI": [
+      155
+    ],
+    "collaboration": [
+      156
+    ],
+    "quality.": [
+      157
+    ],
+    "Overall,": [
+      158
+    ],
+    "findings": [
+      160
+    ],
+    "suggest": [
+      161
+    ],
+    "that": [
+      162
+    ],
+    "vary": [
+      169
+    ],
+    "forms": [
+      171
+    ],
+    "use,": [
+      173
+    ],
+    "experiences,": [
+      175
+    ],
+    "contextual": [
+      177
+    ],
+    "conditions.": [
+      178
+    ],
+    "However,": [
+      179
+    ],
+    "predominantly": [
+      181
+    ],
+    "cross-sectional": [
+      182
+    ],
+    "short-lagged": [
+      184
+    ],
+    "self-report": [
+      185
+    ],
+    "designs": [
+      186
+    ],
+    "limit": [
+      187
+    ],
+    "causal": [
+      188
+    ],
+    "inference.": [
+      189
+    ]
+  },
+  "discovered_on": "2026-12-12",
+  "status": "Approved",
+  "approved_by": "mrryf",
+  "approved_on": "2026-12-12",
+  "integration": {
+    "run_id": "flow2-2026-12-12T1821Z",
+    "integrated_on": "2026-12-12"
+  }
+}

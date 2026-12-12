@@ -1,0 +1,27 @@
+{
+  "id": "F-W7250544012-01",
+  "record_type": "finding",
+  "schema_version": "1",
+  "source_id": "S-W7250544012",
+  "research_question": "Do technostress and digital fatigue affect employee performance, directly and through employee resilience?",
+  "claim": "Neither technostress nor digital fatigue had a significant direct effect on employee performance, and employee resilience did not significantly mediate their relationship with performance.",
+  "method": "Quantitative study using PLS-SEM (SmartPLS) with bootstrapping",
+  "sample": "Employees of PT Infomedia Nusantara; sample size not stated",
+  "region": null,
+  "context": "A single company (PT Infomedia Nusantara); digital work environment",
+  "facet": "F4",
+  "impact_type": "Organisational",
+  "lever_type": "Informationsfluss",
+  "direction": "No significant direct or indirect effect of technostress or digital fatigue on performance",
+  "limitations": null,
+  "agent_note": "Facet: the finding has two causes, and F4 is the one facet that covers both (digital fatigue is an F4 term; the abstract does not say which technostress creators were measured, so F3 is equally possible for that part). Lever type: the abstract names no lever; Informationsfluss is the closest fit to F4, not something the abstract states. Region is null because the abstract names no country; the company name and the Indonesian title suggest Indonesia. The abstract gives no sample size and no sector.",
+  "quote": "neither technostress nor digital fatigue has a significant direct effect on employee performance. The indirect effect test also shows that employee resilience does not significantly mediate the relationship between technostress and digital fatigue with employee performance",
+  "cross_check": {
+    "result": "agrees",
+    "note": null
+  },
+  "extraction": {
+    "run_id": "flow2-2026-12-12T1821Z",
+    "extracted_on": "2026-12-12"
+  }
+}

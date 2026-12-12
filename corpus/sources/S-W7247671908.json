@@ -1,0 +1,493 @@
+{
+  "id": "S-W7247671908",
+  "record_type": "source",
+  "schema_version": "1",
+  "candidate_id": "C-W7247671908",
+  "openalex_id": "W7247671908",
+  "title": "I Use AI, But I Don’t Trust You To: Double Standards in Generative AI Usage in Collaboration",
+  "authors": [
+    "Hui Li",
+    "Jie Gu",
+    "Jian Mou"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-07",
+  "type": "article",
+  "language": "en",
+  "doi": "10.6084/m9.figshare.35238529",
+  "no_doi": false,
+  "url": "https://doi.org/10.6084/m9.figshare.35238529",
+  "found_on": "Figshare",
+  "research_tier": 1,
+  "abstract_inverted_index": {
+    "Generative": [
+      0
+    ],
+    "AI": [
+      1
+    ],
+    "(GenAI)": [
+      2
+    ],
+    "has": [
+      3
+    ],
+    "rapidly": [
+      4
+    ],
+    "diffused": [
+      5
+    ],
+    "into": [
+      6
+    ],
+    "knowledge": [
+      7
+    ],
+    "work,": [
+      8
+    ],
+    "introducing": [
+      9
+    ],
+    "a": [
+      10,
+      69
+    ],
+    "new": [
+      11
+    ],
+    "basis": [
+      12
+    ],
+    "on": [
+      13,
+      41
+    ],
+    "which": [
+      14
+    ],
+    "individuals": [
+      15,
+      89
+    ],
+    "may": [
+      16,
+      22
+    ],
+    "evaluate": [
+      17
+    ],
+    "potential": [
+      18
+    ],
+    "collaborators.": [
+      19,
+      111
+    ],
+    "GenAI": [
+      20,
+      36,
+      49,
+      65,
+      181
+    ],
+    "use": [
+      21,
+      37,
+      95
+    ],
+    "signal": [
+      23
+    ],
+    "enhanced": [
+      24
+    ],
+    "capability": [
+      25,
+      51,
+      101
+    ],
+    "while": [
+      26
+    ],
+    "evoking": [
+      27
+    ],
+    "concerns": [
+      28
+    ],
+    "about": [
+      29,
+      34
+    ],
+    "reduced": [
+      30
+    ],
+    "control,": [
+      31
+    ],
+    "raising": [
+      32
+    ],
+    "questions": [
+      33
+    ],
+    "how": [
+      35,
+      48
+    ],
+    "reshapes": [
+      38
+    ],
+    "collaboration.": [
+      39
+    ],
+    "Drawing": [
+      40
+    ],
+    "optimistic": [
+      42
+    ],
+    "bias": [
+      43
+    ],
+    "theory,": [
+      44
+    ],
+    "this": [
+      45,
+      130
+    ],
+    "study": [
+      46,
+      171
+    ],
+    "examines": [
+      47
+    ],
+    "agentic": [
+      50,
+      100
+    ],
+    "and": [
+      52,
+      78,
+      117,
+      159,
+      163
+    ],
+    "controllability": [
+      53,
+      113
+    ],
+    "loss": [
+      54,
+      114
+    ],
+    "perceptions": [
+      55
+    ],
+    "shape": [
+      56
+    ],
+    "individuals’": [
+      57
+    ],
+    "divergent": [
+      58
+    ],
+    "evaluations": [
+      59
+    ],
+    "of": [
+      60,
+      96,
+      109,
+      123,
+      141,
+      180
+    ],
+    "their": [
+      61,
+      103
+    ],
+    "own": [
+      62,
+      104
+    ],
+    "versus": [
+      63
+    ],
+    "others’": [
+      64
+    ],
+    "use.": [
+      66,
+      182
+    ],
+    "We": [
+      67
+    ],
+    "conducted": [
+      68
+    ],
+    "2": [
+      70,
+      72
+    ],
+    "×": [
+      71
+    ],
+    "between-subject": [
+      73
+    ],
+    "experiment": [
+      74
+    ],
+    "with": [
+      75,
+      156
+    ],
+    "245": [
+      76
+    ],
+    "participants": [
+      77
+    ],
+    "analyzed": [
+      79
+    ],
+    "the": [
+      80,
+      94,
+      138,
+      167,
+      177
+    ],
+    "data": [
+      81
+    ],
+    "using": [
+      82
+    ],
+    "structural": [
+      83
+    ],
+    "equation": [
+      84
+    ],
+    "modeling.": [
+      85
+    ],
+    "Results": [
+      86
+    ],
+    "reveal": [
+      87
+    ],
+    "that": [
+      88,
+      147
+    ],
+    "exhibit": [
+      90
+    ],
+    "double": [
+      91,
+      149
+    ],
+    "standards": [
+      92,
+      150
+    ],
+    "regarding": [
+      93
+    ],
+    "GenAI.": [
+      97
+    ],
+    "Individuals’": [
+      98
+    ],
+    "perceived": [
+      99
+    ],
+    "drives": [
+      102
+    ],
+    "adoption": [
+      105
+    ],
+    "but": [
+      106
+    ],
+    "not": [
+      107
+    ],
+    "acceptance": [
+      108
+    ],
+    "GenAI-using": [
+      110,
+      124
+    ],
+    "Perceived": [
+      112
+    ],
+    "triggers": [
+      115
+    ],
+    "emotional": [
+      116
+    ],
+    "cognitive": [
+      118
+    ],
+    "distrust,": [
+      119
+    ],
+    "leading": [
+      120
+    ],
+    "to": [
+      121,
+      176
+    ],
+    "avoidance": [
+      122
+    ],
+    "collaborators,": [
+      125
+    ],
+    "though": [
+      126
+    ],
+    "self-adoption": [
+      127
+    ],
+    "intention": [
+      128
+    ],
+    "mitigates": [
+      129
+    ],
+    "distrust.": [
+      131
+    ],
+    "Using": [
+      132
+    ],
+    "agent-based": [
+      133
+    ],
+    "modeling,": [
+      134
+    ],
+    "we": [
+      135
+    ],
+    "further": [
+      136
+    ],
+    "simulated": [
+      137
+    ],
+    "dynamic": [
+      139
+    ],
+    "evolution": [
+      140
+    ],
+    "organizational": [
+      142
+    ],
+    "collaboration": [
+      143,
+      152
+    ],
+    "networks.": [
+      144
+    ],
+    "Simulations": [
+      145
+    ],
+    "show": [
+      146
+    ],
+    "these": [
+      148
+    ],
+    "erode": [
+      151
+    ],
+    "networks": [
+      153
+    ],
+    "over": [
+      154
+    ],
+    "time,": [
+      155
+    ],
+    "network": [
+      157
+    ],
+    "density": [
+      158
+    ],
+    "clustering": [
+      160
+    ],
+    "coefficient": [
+      161
+    ],
+    "declining": [
+      162
+    ],
+    "assortativity": [
+      164
+    ],
+    "increasing,": [
+      165
+    ],
+    "deepening": [
+      166
+    ],
+    "user/non-user": [
+      168
+    ],
+    "divide.": [
+      169
+    ],
+    "This": [
+      170
+    ],
+    "extends": [
+      172
+    ],
+    "human-AI": [
+      173
+    ],
+    "interaction": [
+      174
+    ],
+    "research": [
+      175
+    ],
+    "social": [
+      178
+    ],
+    "consequences": [
+      179
+    ]
+  },
+  "discovered_on": "2026-12-12",
+  "status": "Approved",
+  "approved_by": "mrryf",
+  "approved_on": "2026-12-12",
+  "integration": {
+    "run_id": "flow2-2026-12-12T1821Z",
+    "integrated_on": "2026-12-12"
+  }
+}

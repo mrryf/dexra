@@ -1,0 +1,27 @@
+{
+  "id": "F-W7225827096-02",
+  "record_type": "finding",
+  "schema_version": "1",
+  "source_id": "S-W7225827096",
+  "research_question": "How are information overload, system overload and communication overload associated with agentic AI dependence, and what role do system attributes (reliability, flexibility, integrability) and trust in agentic AI play?",
+  "claim": "Flexibility of the agentic AI system was, unexpectedly, negatively associated with dependence on it. The authors take this to indicate that customizable systems may be associated with greater preservation of human agency.",
+  "method": "survey",
+  "sample": "292 employees",
+  "region": null,
+  "context": "Organizations in which employees use AI tools with agentic or semi-agentic workplace functions",
+  "facet": "F2",
+  "impact_type": "Nutzung",
+  "lever_type": "Software",
+  "direction": "more system flexibility, less dependence on agentic AI",
+  "limitations": null,
+  "agent_note": "Facet F2 because the cause here is an attribute of the AI system itself. Lever type Software chosen over Werkzeug because flexibility is a design property of the system. The abstract reports no results for reliability, and integrability appears only in the trust moderation.",
+  "quote": "Flexibility unexpectedly showed a negative association with dependence, indicating that customizable systems may be associated with greater preservation of human agency.",
+  "cross_check": {
+    "result": "agrees",
+    "note": null
+  },
+  "extraction": {
+    "run_id": "flow2-2026-12-12T1821Z",
+    "extracted_on": "2026-12-12"
+  }
+}

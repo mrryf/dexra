@@ -1,0 +1,27 @@
+{
+  "id": "F-W7247671908-03",
+  "record_type": "finding",
+  "schema_version": "1",
+  "source_id": "S-W7247671908",
+  "research_question": null,
+  "claim": "In agent-based simulations of organisational collaboration networks, the double standards on GenAI use erode the networks over time: density and clustering decline and assortativity rises, deepening the divide between users and non-users.",
+  "method": "Agent-based modeling (simulation)",
+  "sample": null,
+  "region": null,
+  "context": "Organisational collaboration networks",
+  "facet": "F2",
+  "impact_type": "Organisational",
+  "lever_type": "Werkzeug",
+  "direction": "double standards on GenAI use, lower network density and clustering, higher assortativity, deeper user/non-user divide",
+  "limitations": null,
+  "agent_note": "This result comes from a simulation, not from observed collaboration networks. The abstract does not name this as a limitation, so it is recorded here and in the method field only.",
+  "quote": "Simulations show that these double standards erode collaboration networks over time, with network density and clustering coefficient declining and assortativity increasing, deepening the user/non-user divide.",
+  "cross_check": {
+    "result": "agrees",
+    "note": null
+  },
+  "extraction": {
+    "run_id": "flow2-2026-12-12T1821Z",
+    "extracted_on": "2026-12-12"
+  }
+}

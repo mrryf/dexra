@@ -1,0 +1,27 @@
+{
+  "id": "F-W7247629375-03",
+  "record_type": "finding",
+  "schema_version": "1",
+  "source_id": "S-W7247629375",
+  "research_question": "How well does an organisation's reported AI adoption stage correspond to employees' professional use of generative AI in public organisations?",
+  "claim": "A more advanced reported AI adoption stage showed a positive but statistically uncertain association with employees' professional GenAI use (OR = 1.18; 95% CI 0.87 to 1.61). The adoption stage was not shown to be a reliable signal of employee use.",
+  "method": "Two independently collected surveys (employees and managerial respondents) linked by conservative exact organisational matching; logistic generalised estimating equation",
+  "sample": "220 employees in 63 organisations",
+  "region": "Poland",
+  "context": "Public organisations",
+  "facet": "F2",
+  "impact_type": "Nutzung",
+  "lever_type": "Werkzeug",
+  "direction": "Higher adoption stage, positive point estimate for GenAI use, but confidence interval includes no association",
+  "limitations": "The estimate remained uncertain; the findings do not establish the causes of the observed discrepancies.",
+  "agent_note": "This is an inconclusive result, not evidence of no association. Lever type Werkzeug was chosen as for the AI-use comparison; the fit is weak because the study tests correspondence between levels, not a lever.",
+  "quote": "The adoption-stage point estimate was positive but remained uncertain",
+  "cross_check": {
+    "result": "agrees",
+    "note": null
+  },
+  "extraction": {
+    "run_id": "flow2-2026-12-12T1821Z",
+    "extracted_on": "2026-12-12"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "id": "F-W7247629375-01",
+  "record_type": "finding",
+  "schema_version": "1",
+  "source_id": "S-W7247629375",
+  "research_question": "How well do organisation-level reports of AI status correspond to employees' professional use of generative AI in public organisations?",
+  "claim": "In organisations whose managerial respondents reported no AI use, 28.38% of employees still named identifiable GenAI tools they use professionally, and at least one such user was found in 61.11% of these organisations. A reported non-use label therefore has limited ability to rule out employee GenAI use.",
+  "method": "Two independently collected surveys (employees and managerial respondents) linked by conservative exact organisational matching; descriptive prevalence analysis",
+  "sample": "148 employees in 36 organisations reported as not using AI",
+  "region": "Poland",
+  "context": "Public organisations",
+  "facet": "F2",
+  "impact_type": "Nutzung",
+  "lever_type": "Befähigung",
+  "direction": "Reported organisational AI non-use, yet over a quarter of employees use GenAI professionally",
+  "limitations": "The findings do not establish the causes of the observed discrepancies between organisational reports and employee use.",
+  "agent_note": "Lever type is a weak fit: the study measures how well an organisational label matches employee practice and tests no lever. Befähigung was chosen because the abstract's practical implication names training, support and safe-use guidance needs; Werkzeug would be the alternative.",
+  "quote": "Among employees of organisations reported as not using AI, 28.38% named identifiable GenAI tools used professionally.",
+  "cross_check": {
+    "result": "agrees",
+    "note": null
+  },
+  "extraction": {
+    "run_id": "flow2-2026-12-12T1821Z",
+    "extracted_on": "2026-12-12"
+  }
+}

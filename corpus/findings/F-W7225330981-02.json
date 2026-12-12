@@ -1,0 +1,27 @@
+{
+  "id": "F-W7225330981-02",
+  "record_type": "finding",
+  "schema_version": "1",
+  "source_id": "S-W7225330981",
+  "research_question": null,
+  "claim": "Work-life imbalance and communication overload are intermediate factors that aggravate the symptoms of digital fatigue among IT professionals in hybrid work.",
+  "method": "Quantitative study with a structured survey; correlation analysis, regression modelling and descriptive statistics",
+  "sample": "250 IT professionals",
+  "region": null,
+  "context": "Hybrid work in the IT sector",
+  "facet": "F4",
+  "impact_type": "Belastung",
+  "lever_type": "Informationsfluss",
+  "direction": "More communication overload and work-life imbalance, more digital fatigue",
+  "limitations": null,
+  "agent_note": "'Intermediate factors' is the abstract's wording; it does not say whether a mediation analysis was run. Only communication overload is a property of the digital workplace; work-life imbalance lies outside it. The lever type 'Informationsfluss' refers to the communication overload part.",
+  "quote": "Also, the work-life imbalance and the overload of communication are intermediate factors that aggravate the symptoms of digital fatigue.",
+  "cross_check": {
+    "result": "agrees",
+    "note": null
+  },
+  "extraction": {
+    "run_id": "flow2-2026-12-12T1821Z",
+    "extracted_on": "2026-12-12"
+  }
+}

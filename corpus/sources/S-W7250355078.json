@@ -1,0 +1,655 @@
+{
+  "id": "S-W7250355078",
+  "record_type": "source",
+  "schema_version": "1",
+  "candidate_id": "C-W7250355078",
+  "openalex_id": "W7250355078",
+  "title": "Generative AI acceptance and apprehension about using AI at work: a cross-level study of technology insecurity and organizational ambidexterity",
+  "authors": [
+    "Xiaokai Li",
+    "Yinghe Wang",
+    "徐治"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-11",
+  "type": "article",
+  "language": "en",
+  "doi": "10.3389/fpsyt.2026.1999176",
+  "no_doi": false,
+  "url": "https://doi.org/10.3389/fpsyt.2026.1999176",
+  "found_on": "Frontiers in Psychiatry",
+  "research_tier": 1,
+  "abstract_inverted_index": {
+    "Introduction": [
+      0
+    ],
+    "Employees": [
+      1
+    ],
+    "may": [
+      2
+    ],
+    "evaluate": [
+      3
+    ],
+    "generative": [
+      4
+    ],
+    "AI": [
+      5,
+      14,
+      93,
+      99,
+      121,
+      139
+    ],
+    "(GenAI)": [
+      6
+    ],
+    "favorably": [
+      7
+    ],
+    "while": [
+      8
+    ],
+    "still": [
+      9
+    ],
+    "feeling": [
+      10
+    ],
+    "apprehensive": [
+      11
+    ],
+    "about": [
+      12,
+      87
+    ],
+    "using": [
+      13
+    ],
+    "at": [
+      15,
+      168
+    ],
+    "work.": [
+      16
+    ],
+    "Drawing": [
+      17
+    ],
+    "on": [
+      18
+    ],
+    "job": [
+      19
+    ],
+    "demands–resources": [
+      20
+    ],
+    "(JD-R)": [
+      21
+    ],
+    "theory,": [
+      22
+    ],
+    "we": [
+      23,
+      74
+    ],
+    "examine": [
+      24
+    ],
+    "whether": [
+      25
+    ],
+    "the": [
+      26,
+      98,
+      113,
+      125,
+      152,
+      165,
+      177,
+      184,
+      194,
+      203,
+      207,
+      237,
+      241
+    ],
+    "association": [
+      27,
+      51,
+      128,
+      134,
+      167
+    ],
+    "between": [
+      28,
+      52,
+      135
+    ],
+    "favorable": [
+      29,
+      53
+    ],
+    "GenAI": [
+      30,
+      104,
+      136,
+      213
+    ],
+    "appraisals": [
+      31,
+      54
+    ],
+    "and": [
+      32,
+      55,
+      124,
+      138,
+      151,
+      162,
+      173,
+      186,
+      246
+    ],
+    "technology": [
+      33,
+      58,
+      110
+    ],
+    "insecurity": [
+      34,
+      111,
+      116
+    ],
+    "varies": [
+      35
+    ],
+    "with": [
+      36,
+      97,
+      109,
+      120
+    ],
+    "leader-reported": [
+      37,
+      230
+    ],
+    "organizational": [
+      38
+    ],
+    "ambidexterity.": [
+      39
+    ],
+    "Conservation": [
+      40
+    ],
+    "of": [
+      41,
+      48,
+      92
+    ],
+    "resources": [
+      42
+    ],
+    "(COR)": [
+      43
+    ],
+    "theory": [
+      44
+    ],
+    "informs": [
+      45
+    ],
+    "our": [
+      46
+    ],
+    "prediction": [
+      47
+    ],
+    "an": [
+      49,
+      218
+    ],
+    "indirect": [
+      50,
+      127,
+      166,
+      248
+    ],
+    "apprehension": [
+      56,
+      86,
+      253
+    ],
+    "through": [
+      57
+    ],
+    "insecurity.": [
+      59
+    ],
+    "Methods": [
+      60
+    ],
+    "Using": [
+      61
+    ],
+    "matched": [
+      62
+    ],
+    "survey": [
+      63
+    ],
+    "data": [
+      64
+    ],
+    "from": [
+      65
+    ],
+    "656": [
+      66
+    ],
+    "employees": [
+      67
+    ],
+    "nested": [
+      68
+    ],
+    "within": [
+      69
+    ],
+    "149": [
+      70
+    ],
+    "leader-linked": [
+      71
+    ],
+    "work": [
+      72
+    ],
+    "units,": [
+      73
+    ],
+    "tested": [
+      75,
+      204
+    ],
+    "a": [
+      76
+    ],
+    "cross-level": [
+      77
+    ],
+    "first-stage": [
+      78
+    ],
+    "moderated": [
+      79
+    ],
+    "mediation": [
+      80
+    ],
+    "model.": [
+      81
+    ],
+    "The": [
+      82,
+      131,
+      234
+    ],
+    "outcome": [
+      83
+    ],
+    "was": [
+      84,
+      106,
+      117,
+      129,
+      149,
+      155,
+      171
+    ],
+    "self-reported": [
+      85
+    ],
+    "actual": [
+      88
+    ],
+    "or": [
+      89
+    ],
+    "anticipated": [
+      90
+    ],
+    "use": [
+      91,
+      100,
+      122,
+      140
+    ],
+    "in": [
+      94,
+      112,
+      193,
+      206
+    ],
+    "general,": [
+      95
+    ],
+    "assessed": [
+      96
+    ],
+    "anxiety": [
+      101,
+      141
+    ],
+    "scale.": [
+      102
+    ],
+    "Results": [
+      103
+    ],
+    "acceptance": [
+      105,
+      137,
+      214
+    ],
+    "positively": [
+      107,
+      118
+    ],
+    "associated": [
+      108,
+      119
+    ],
+    "observed-score": [
+      114
+    ],
+    "models;": [
+      115
+    ],
+    "anxiety,": [
+      123
+    ],
+    "statistical": [
+      126
+    ],
+    "positive.": [
+      130
+    ],
+    "adjusted": [
+      132
+    ],
+    "within-unit": [
+      133
+    ],
+    "remained": [
+      142,
+      174
+    ],
+    "positive": [
+      143
+    ],
+    "after": [
+      144,
+      223
+    ],
+    "excluding": [
+      145,
+      224
+    ],
+    "uniform": [
+      146,
+      225
+    ],
+    "responders,": [
+      147
+    ],
+    "but": [
+      148,
+      198
+    ],
+    "smaller": [
+      150,
+      172
+    ],
+    "zero-order": [
+      153
+    ],
+    "correlation": [
+      154
+    ],
+    "no": [
+      156
+    ],
+    "longer": [
+      157
+    ],
+    "statistically": [
+      158
+    ],
+    "significant.": [
+      159
+    ],
+    "After": [
+      160
+    ],
+    "screening": [
+      161
+    ],
+    "company": [
+      163
+    ],
+    "adjustment,": [
+      164
+    ],
+    "mean": [
+      169
+    ],
+    "ambidexterity": [
+      170,
+      231
+    ],
+    "positive,": [
+      175
+    ],
+    "whereas": [
+      176
+    ],
+    "reduced-model": [
+      178
+    ],
+    "acceptance–apprehension": [
+      179
+    ],
+    "interval": [
+      180
+    ],
+    "included": [
+      181,
+      191
+    ],
+    "zero.": [
+      182
+    ],
+    "For": [
+      183
+    ],
+    "interaction": [
+      185
+    ],
+    "moderated-mediation": [
+      187
+    ],
+    "index,": [
+      188
+    ],
+    "finite-company": [
+      189
+    ],
+    "intervals": [
+      190
+    ],
+    "zero": [
+      192
+    ],
+    "primary": [
+      195
+    ],
+    "full-sample": [
+      196
+    ],
+    "model": [
+      197
+    ],
+    "were": [
+      199
+    ],
+    "entirely": [
+      200
+    ],
+    "negative": [
+      201
+    ],
+    "across": [
+      202
+    ],
+    "specifications": [
+      205
+    ],
+    "screened": [
+      208
+    ],
+    "sample.": [
+      209
+    ],
+    "Latent": [
+      210
+    ],
+    "correlations": [
+      211
+    ],
+    "involving": [
+      212
+    ],
+    "reversed": [
+      215
+    ],
+    "sign": [
+      216
+    ],
+    "under": [
+      217
+    ],
+    "equal-loading": [
+      219
+    ],
+    "orthogonal-factor": [
+      220
+    ],
+    "specification,": [
+      221
+    ],
+    "including": [
+      222
+    ],
+    "responders.": [
+      226
+    ],
+    "Discussion": [
+      227
+    ],
+    "Moderation": [
+      228
+    ],
+    "by": [
+      229
+    ],
+    "remains": [
+      232,
+      261
+    ],
+    "suggestive.": [
+      233
+    ],
+    "sensitivity": [
+      235
+    ],
+    "to": [
+      236,
+      256,
+      262
+    ],
+    "measurement": [
+      238
+    ],
+    "specification": [
+      239
+    ],
+    "leaves": [
+      240
+    ],
+    "underlying": [
+      242
+    ],
+    "appraisal–insecurity": [
+      243
+    ],
+    "direction": [
+      244
+    ],
+    "unresolved": [
+      245
+    ],
+    "its": [
+      247
+    ],
+    "explanation": [
+      249
+    ],
+    "exploratory.": [
+      250
+    ],
+    "Whether": [
+      251
+    ],
+    "this": [
+      252
+    ],
+    "is": [
+      254
+    ],
+    "related": [
+      255
+    ],
+    "broader": [
+      257
+    ],
+    "mental": [
+      258
+    ],
+    "health": [
+      259
+    ],
+    "outcomes": [
+      260
+    ],
+    "be": [
+      263
+    ],
+    "tested.": [
+      264
+    ]
+  },
+  "discovered_on": "2026-12-12",
+  "status": "Approved",
+  "approved_by": "mrryf",
+  "approved_on": "2026-12-12",
+  "integration": {
+    "run_id": "flow2-2026-12-12T1821Z",
+    "integrated_on": "2026-12-12"
+  }
+}

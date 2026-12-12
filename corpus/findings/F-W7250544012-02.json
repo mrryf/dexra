@@ -1,0 +1,27 @@
+{
+  "id": "F-W7250544012-02",
+  "record_type": "finding",
+  "schema_version": "1",
+  "source_id": "S-W7250544012",
+  "research_question": "Do technostress and digital fatigue affect employee performance, directly and through employee resilience?",
+  "claim": "Digital fatigue had a positive and significant effect on employee resilience, while technostress had no significant effect on it. Employee resilience in turn had a positive and significant effect on employee performance.",
+  "method": "Quantitative study using PLS-SEM (SmartPLS) with bootstrapping",
+  "sample": "Employees of PT Infomedia Nusantara; sample size not stated",
+  "region": null,
+  "context": "A single company (PT Infomedia Nusantara); digital work environment",
+  "facet": "F4",
+  "impact_type": "Positiv",
+  "lever_type": "Informationsfluss",
+  "direction": "More digital fatigue, more resilience; technostress not significantly related to resilience; more resilience, more performance",
+  "limitations": null,
+  "agent_note": "The positive effect of digital fatigue on resilience is counterintuitive; the abstract reports it without explanation. Impact type: resilience is not among the scope's impact terms; Positiv is the closest, as resilience is a positive psychological resource. The resilience-to-performance path would be Organisational, but its cause is not a property of the digital workplace. Lever type: the abstract names no lever; Informationsfluss is the closest fit to F4. The model explains 25.7% of the variance in resilience. Region is null because the abstract names no country.",
+  "quote": "digital fatigue has a positive and significant effect on employee resilience, while employee resilience has a positive and significant effect on employee performance. However, technostress does not have a significant effect on employee resilience",
+  "cross_check": {
+    "result": "agrees",
+    "note": null
+  },
+  "extraction": {
+    "run_id": "flow2-2026-12-12T1821Z",
+    "extracted_on": "2026-12-12"
+  }
+}

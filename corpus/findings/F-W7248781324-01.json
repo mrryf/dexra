@@ -1,0 +1,27 @@
+{
+  "id": "F-W7248781324-01",
+  "record_type": "finding",
+  "schema_version": "1",
+  "source_id": "S-W7248781324",
+  "research_question": "What associations exist between workplace AI and employees' psychological outcomes, and which factors are associated with variation in these relationships?",
+  "claim": "In several of the reviewed samples, actual use of AI at work and personalized appropriation of AI were associated with greater work meaningfulness, engagement, and workplace and social well-being.",
+  "method": "systematic review reported in accordance with PRISMA 2020, with narrative synthesis",
+  "sample": "eleven primary quantitative studies synthesized narratively; one scoping review examined separately",
+  "region": null,
+  "context": "AI in the workplace; employees",
+  "facet": "F2",
+  "impact_type": "Positiv",
+  "lever_type": "Werkzeug",
+  "direction": "more actual AI use and personalized appropriation of AI, more meaningfulness, engagement and well-being",
+  "limitations": "Predominantly cross-sectional or short-lagged self-report designs limit causal inference. Findings varied across studies and some associations were nonsignificant; for example, need satisfaction during AI use was not significantly associated with workplace well-being.",
+  "agent_note": "Lever type 'Werkzeug' chosen because the cause is the AI tool as used at work; 'Software' would also fit. The abstract names examined moderators (AI use anxiety, technological or AI self-efficacy, job crafting, human-AI collaboration quality) but does not say what they did, so they are not extracted as a finding. The abstract's overall conclusion, that the psychological implications vary across forms of use, employee experiences and contextual conditions, is not extracted separately because it summarises this finding and the second one. The abstract contains an unfilled placeholder for the search date ('[insert final search date]'), which suggests an unfinished manuscript.",
+  "quote": "Actual AI use and personalized appropriation of AI were associated with greater work meaningfulness, engagement, and workplace and social well-being in several samples.",
+  "cross_check": {
+    "result": "agrees",
+    "note": null
+  },
+  "extraction": {
+    "run_id": "flow2-2026-12-12T1821Z",
+    "extracted_on": "2026-12-12"
+  }
+}

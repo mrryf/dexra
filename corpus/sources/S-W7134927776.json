@@ -1,0 +1,530 @@
+{
+  "id": "S-W7134927776",
+  "record_type": "source",
+  "schema_version": "1",
+  "candidate_id": "C-W7134927776",
+  "openalex_id": "W7134927776",
+  "title": "The structure of digital detox, techno-overload, and their work and personality correlates in knowledge workers: A network analysis",
+  "authors": [
+    "Ema Štánerová",
+    "Eva Rošková",
+    "Milica Schraggeová"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-11-01",
+  "type": "article",
+  "language": "en",
+  "doi": "10.1016/j.actpsy.2026.108226",
+  "no_doi": false,
+  "url": "https://doi.org/10.1016/j.actpsy.2026.108226",
+  "found_on": "Acta Psychologica",
+  "research_tier": 1,
+  "abstract_inverted_index": {
+    "Knowledge": [
+      0
+    ],
+    "workers": [
+      1,
+      71
+    ],
+    "operate": [
+      2
+    ],
+    "in": [
+      3,
+      171
+    ],
+    "technology-saturated": [
+      4
+    ],
+    "environments,": [
+      5
+    ],
+    "making": [
+      6
+    ],
+    "digital": [
+      7,
+      41,
+      85,
+      122,
+      181,
+      197
+    ],
+    "detox": [
+      8,
+      86,
+      123,
+      198,
+      202
+    ],
+    "a": [
+      9,
+      75,
+      88,
+      126,
+      133,
+      205
+    ],
+    "potentially": [
+      10
+    ],
+    "important": [
+      11
+    ],
+    "strategy": [
+      12,
+      130
+    ],
+    "for": [
+      13,
+      117
+    ],
+    "coping": [
+      14
+    ],
+    "with": [
+      15,
+      100,
+      107,
+      145,
+      152,
+      157
+    ],
+    "techno-overload.": [
+      16
+    ],
+    "However,": [
+      17
+    ],
+    "its": [
+      18
+    ],
+    "position": [
+      19,
+      91
+    ],
+    "within": [
+      20,
+      92,
+      188,
+      204
+    ],
+    "the": [
+      21,
+      37,
+      93,
+      137,
+      167,
+      172,
+      177,
+      196,
+      212
+    ],
+    "broader": [
+      22,
+      206
+    ],
+    "interplay": [
+      23
+    ],
+    "of": [
+      24,
+      136,
+      179,
+      215
+    ],
+    "work-related": [
+      25,
+      44,
+      183,
+      218
+    ],
+    "and": [
+      26,
+      49,
+      51,
+      59,
+      72,
+      102,
+      104,
+      109,
+      128,
+      154,
+      159,
+      163,
+      185,
+      210,
+      217
+    ],
+    "personality": [
+      27,
+      56
+    ],
+    "factors": [
+      28
+    ],
+    "remains": [
+      29
+    ],
+    "unclear.": [
+      30
+    ],
+    "The": [
+      31,
+      81,
+      192
+    ],
+    "present": [
+      32
+    ],
+    "study": [
+      33,
+      193
+    ],
+    "aimed": [
+      34
+    ],
+    "to": [
+      35,
+      195
+    ],
+    "examine": [
+      36
+    ],
+    "structural": [
+      38
+    ],
+    "relationships": [
+      39,
+      112
+    ],
+    "among": [
+      40
+    ],
+    "detox,": [
+      42,
+      182
+    ],
+    "techno-overload,": [
+      43,
+      180
+    ],
+    "variables": [
+      45
+    ],
+    "(burnout,": [
+      46
+    ],
+    "work": [
+      47,
+      190
+    ],
+    "engagement,": [
+      48,
+      110,
+      162
+    ],
+    "performance),": [
+      50
+    ],
+    "personality-related": [
+      52
+    ],
+    "resources": [
+      53
+    ],
+    "(Big": [
+      54
+    ],
+    "Five": [
+      55
+    ],
+    "traits,": [
+      57
+    ],
+    "resilience,": [
+      58
+    ],
+    "self-control)": [
+      60
+    ],
+    "using": [
+      61,
+      74
+    ],
+    "network": [
+      62,
+      79,
+      208
+    ],
+    "analysis.": [
+      63
+    ],
+    "Data": [
+      64
+    ],
+    "were": [
+      65
+    ],
+    "collected": [
+      66
+    ],
+    "from": [
+      67
+    ],
+    "413": [
+      68
+    ],
+    "Slovak": [
+      69
+    ],
+    "knowledge": [
+      70
+    ],
+    "analyzed": [
+      73
+    ],
+    "regularized": [
+      76
+    ],
+    "partial": [
+      77
+    ],
+    "correlation": [
+      78
+    ],
+    "approach.": [
+      80
+    ],
+    "results": [
+      82
+    ],
+    "indicated": [
+      83
+    ],
+    "that": [
+      84,
+      121
+    ],
+    "occupied": [
+      87
+    ],
+    "relatively": [
+      89
+    ],
+    "peripheral": [
+      90
+    ],
+    "network.": [
+      94,
+      138,
+      173
+    ],
+    "Although": [
+      95
+    ],
+    "it": [
+      96
+    ],
+    "demonstrated": [
+      97
+    ],
+    "negative": [
+      98,
+      155
+    ],
+    "associations": [
+      99,
+      106,
+      156
+    ],
+    "burnout": [
+      101
+    ],
+    "conscientiousness": [
+      103
+    ],
+    "positive": [
+      105,
+      150
+    ],
+    "self-control": [
+      108
+    ],
+    "these": [
+      111
+    ],
+    "remained": [
+      113
+    ],
+    "weak": [
+      114
+    ],
+    "after": [
+      115
+    ],
+    "controlling": [
+      116
+    ],
+    "other": [
+      118
+    ],
+    "variables,": [
+      119,
+      184
+    ],
+    "suggesting": [
+      120
+    ],
+    "may": [
+      124
+    ],
+    "be": [
+      125
+    ],
+    "complementary": [
+      127
+    ],
+    "context-dependent": [
+      129
+    ],
+    "rather": [
+      131
+    ],
+    "than": [
+      132
+    ],
+    "central": [
+      134,
+      169
+    ],
+    "component": [
+      135
+    ],
+    "In": [
+      139
+    ],
+    "contrast,": [
+      140
+    ],
+    "techno-overload": [
+      141
+    ],
+    "was": [
+      142
+    ],
+    "positively": [
+      143
+    ],
+    "associated": [
+      144
+    ],
+    "burnout,": [
+      146
+    ],
+    "while": [
+      147
+    ],
+    "engagement": [
+      148
+    ],
+    "showed": [
+      149
+    ],
+    "links": [
+      151
+    ],
+    "resilience": [
+      153
+    ],
+    "performance": [
+      158,
+      164
+    ],
+    "burnout.": [
+      160
+    ],
+    "Resilience,": [
+      161
+    ],
+    "emerged": [
+      165
+    ],
+    "as": [
+      166
+    ],
+    "most": [
+      168
+    ],
+    "nodes": [
+      170
+    ],
+    "These": [
+      174
+    ],
+    "findings": [
+      175
+    ],
+    "highlight": [
+      176
+    ],
+    "interconnectedness": [
+      178
+    ],
+    "individual": [
+      186,
+      216
+    ],
+    "characteristics": [
+      187
+    ],
+    "ICT-intensive": [
+      189
+    ],
+    "environments.": [
+      191
+    ],
+    "contributes": [
+      194
+    ],
+    "literature": [
+      199
+    ],
+    "by": [
+      200
+    ],
+    "situating": [
+      201
+    ],
+    "behaviors": [
+      203
+    ],
+    "multivariate": [
+      207
+    ],
+    "framework": [
+      209
+    ],
+    "identifying": [
+      211
+    ],
+    "relative": [
+      213
+    ],
+    "centrality": [
+      214
+    ],
+    "factors.": [
+      219
+    ]
+  },
+  "discovered_on": "2026-12-12",
+  "status": "Approved",
+  "approved_by": "mrryf",
+  "approved_on": "2026-12-12",
+  "integration": {
+    "run_id": "flow2-2026-12-12T1821Z",
+    "integrated_on": "2026-12-12"
+  }
+}

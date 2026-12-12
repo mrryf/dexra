@@ -1,0 +1,27 @@
+{
+  "id": "F-W7247671908-02",
+  "record_type": "finding",
+  "schema_version": "1",
+  "source_id": "S-W7247671908",
+  "research_question": "How do perceptions of generative AI's agentic capability and of controllability loss shape people's differing evaluations of their own versus others' GenAI use?",
+  "claim": "Perceived loss of controllability triggers emotional and cognitive distrust, which leads to avoidance of collaborators who use GenAI. A person's own intention to adopt GenAI mitigates this distrust.",
+  "method": "2 × 2 between-subject experiment, analysed with structural equation modeling",
+  "sample": "245 participants",
+  "region": null,
+  "context": "Collaboration in knowledge work with generative AI",
+  "facet": "F2",
+  "impact_type": "Organisational",
+  "lever_type": "Werkzeug",
+  "direction": "more perceived controllability loss, more distrust and avoidance of GenAI-using collaborators; own adoption intention weakens the distrust",
+  "limitations": null,
+  "agent_note": "No impact type fits distrust and avoidance of collaborators exactly. Organisational was chosen because the outcome concerns collaboration; Nutzung would be the alternative, since the outcome is acceptance of others' GenAI use. The abstract does not say whether participants are employees.",
+  "quote": "Perceived controllability loss triggers emotional and cognitive distrust, leading to avoidance of GenAI-using collaborators, though self-adoption intention mitigates this distrust.",
+  "cross_check": {
+    "result": "agrees",
+    "note": null
+  },
+  "extraction": {
+    "run_id": "flow2-2026-12-12T1821Z",
+    "extracted_on": "2026-12-12"
+  }
+}

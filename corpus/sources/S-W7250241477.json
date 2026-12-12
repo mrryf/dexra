@@ -1,0 +1,322 @@
+{
+  "id": "S-W7250241477",
+  "record_type": "source",
+  "schema_version": "1",
+  "candidate_id": "C-W7250241477",
+  "openalex_id": "W7250241477",
+  "title": "Ethical Challenges and Human Competence in AI-Mediated Work Environments: A Critical Perspective",
+  "authors": [
+    "Manjeet Singh",
+    "Thakur Anmol Patyal",
+    "B. Abhinav"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-10",
+  "type": "book-chapter",
+  "language": "en",
+  "doi": "10.4018/979-8-2600-1538-4.ch002",
+  "no_doi": false,
+  "url": "https://doi.org/10.4018/979-8-2600-1538-4.ch002",
+  "found_on": "Advances in computational intelligence and robotics book series",
+  "research_tier": 1,
+  "abstract_inverted_index": {
+    "Artificial": [
+      0
+    ],
+    "intelligence": [
+      1
+    ],
+    "(AI)": [
+      2
+    ],
+    "is": [
+      3,
+      34
+    ],
+    "increasingly": [
+      4
+    ],
+    "embedded": [
+      5
+    ],
+    "in": [
+      6
+    ],
+    "organizational": [
+      7
+    ],
+    "work": [
+      8,
+      30,
+      108
+    ],
+    "and": [
+      9,
+      27,
+      47,
+      62,
+      84,
+      105
+    ],
+    "decision-making.": [
+      10
+    ],
+    "This": [
+      11
+    ],
+    "chapter": [
+      12,
+      71
+    ],
+    "examines": [
+      13
+    ],
+    "a": [
+      14
+    ],
+    "less": [
+      15
+    ],
+    "visible": [
+      16
+    ],
+    "risk": [
+      17
+    ],
+    "of": [
+      18
+    ],
+    "AI": [
+      19,
+      33,
+      68,
+      87,
+      104
+    ],
+    "adoption:": [
+      20
+    ],
+    "dependence": [
+      21
+    ],
+    "that": [
+      22,
+      52
+    ],
+    "can": [
+      23,
+      102
+    ],
+    "weaken": [
+      24
+    ],
+    "human": [
+      25,
+      54
+    ],
+    "competence": [
+      26
+    ],
+    "make": [
+      28
+    ],
+    "essential": [
+      29
+    ],
+    "vulnerable": [
+      31
+    ],
+    "when": [
+      32,
+      109
+    ],
+    "unreliable": [
+      35
+    ],
+    "or": [
+      36,
+      66
+    ],
+    "unavailable.": [
+      37
+    ],
+    "It": [
+      38,
+      50
+    ],
+    "analyses": [
+      39
+    ],
+    "bias,": [
+      40,
+      46
+    ],
+    "transparency,": [
+      41
+    ],
+    "accountability,": [
+      42,
+      83
+    ],
+    "surveillance,": [
+      43
+    ],
+    "deskilling,": [
+      44
+    ],
+    "automation": [
+      45
+    ],
+    "excessive": [
+      48
+    ],
+    "reliance.": [
+      49
+    ],
+    "argues": [
+      51
+    ],
+    "meaningful": [
+      53
+    ],
+    "oversight": [
+      55
+    ],
+    "requires": [
+      56
+    ],
+    "knowledge,": [
+      57
+    ],
+    "contextual": [
+      58
+    ],
+    "judgment,": [
+      59
+    ],
+    "ethical": [
+      60,
+      81
+    ],
+    "reasoning,": [
+      61
+    ],
+    "authority": [
+      63
+    ],
+    "to": [
+      64
+    ],
+    "question": [
+      65
+    ],
+    "override": [
+      67
+    ],
+    "outputs.": [
+      69
+    ],
+    "The": [
+      70
+    ],
+    "proposes": [
+      72
+    ],
+    "the": [
+      73
+    ],
+    "Human": [
+      74
+    ],
+    "Competence–Oversight–Resilience": [
+      75
+    ],
+    "(HCOR)": [
+      76
+    ],
+    "Framework,": [
+      77
+    ],
+    "connecting": [
+      78
+    ],
+    "competence,": [
+      79
+    ],
+    "evaluation,": [
+      80
+    ],
+    "intervention,": [
+      82
+    ],
+    "resilience.": [
+      85
+    ],
+    "Responsible": [
+      86
+    ],
+    "integration": [
+      88
+    ],
+    "should": [
+      89
+    ],
+    "therefore": [
+      90
+    ],
+    "be": [
+      91
+    ],
+    "assessed": [
+      92
+    ],
+    "not": [
+      93
+    ],
+    "only": [
+      94
+    ],
+    "by": [
+      95,
+      99
+    ],
+    "efficiency,": [
+      96
+    ],
+    "but": [
+      97
+    ],
+    "also": [
+      98
+    ],
+    "whether": [
+      100
+    ],
+    "employees": [
+      101
+    ],
+    "govern": [
+      103
+    ],
+    "continue": [
+      106
+    ],
+    "critical": [
+      107
+    ],
+    "support": [
+      110
+    ],
+    "fails.": [
+      111
+    ]
+  },
+  "discovered_on": "2026-12-12",
+  "status": "Approved",
+  "approved_by": "mrryf",
+  "approved_on": "2026-12-12",
+  "integration": {
+    "run_id": "flow2-2026-12-12T1821Z",
+    "integrated_on": "2026-12-12"
+  }
+}

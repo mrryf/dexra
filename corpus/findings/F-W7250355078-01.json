@@ -1,0 +1,27 @@
+{
+  "id": "F-W7250355078-01",
+  "record_type": "finding",
+  "schema_version": "1",
+  "source_id": "S-W7250355078",
+  "research_question": "Is there an indirect association between favorable appraisals of generative AI and apprehension about using AI at work through technology insecurity?",
+  "claim": "In the observed-score models, higher GenAI acceptance was associated with more technology insecurity, insecurity was associated with more AI use anxiety, and the statistical indirect association was positive. The result was sensitive to the measurement specification, so the authors treat the direction of the appraisal-insecurity link as unresolved and the indirect explanation as exploratory.",
+  "method": "Matched employee and leader survey; cross-level first-stage moderated mediation model",
+  "sample": "656 employees nested within 149 leader-linked work units",
+  "region": null,
+  "context": null,
+  "facet": "F2",
+  "impact_type": "Belastung",
+  "lever_type": "Werkzeug",
+  "direction": "more GenAI acceptance, more technology insecurity; more insecurity, more AI use anxiety; not robust to the measurement specification",
+  "limitations": "Latent correlations involving GenAI acceptance reversed sign under an equal-loading orthogonal-factor specification. After excluding uniform responders the acceptance-anxiety association was smaller and the zero-order correlation was no longer statistically significant. After screening and company adjustment the indirect association was smaller, and the reduced-model acceptance-apprehension interval included zero. The outcome is self-reported. Whether the apprehension relates to broader mental health outcomes is untested.",
+  "agent_note": "Facet F2 chosen because the object is generative AI, although techno-insecurity is listed in the scope among the technostress creators (F3 and F4). The abstract does not define technology insecurity; if it means fear of job loss through AI, the scope exclusion on that topic would apply, which the reviewer may want to check. The outcome is anxiety about using AI in general, not GenAI specifically. The study examines no lever; Werkzeug is the nearest value because the predictor is the appraisal of a GenAI tool.",
+  "quote": "GenAI acceptance was positively associated with technology insecurity in the observed-score models; insecurity was positively associated with AI use anxiety, and the statistical indirect association was positive.",
+  "cross_check": {
+    "result": "agrees",
+    "note": null
+  },
+  "extraction": {
+    "run_id": "flow2-2026-12-12T1821Z",
+    "extracted_on": "2026-12-12"
+  }
+}

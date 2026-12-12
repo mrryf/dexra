@@ -1,0 +1,27 @@
+{
+  "id": "F-W7224881116-01",
+  "record_type": "finding",
+  "schema_version": "1",
+  "source_id": "S-W7224881116",
+  "research_question": "What are the level, sources and consequences of technostress among employees of the financial sector in Indore, Madhya Pradesh?",
+  "claim": "Techno-overload, techno-invasion, techno-insecurity and techno-complexity each significantly predicted work exhaustion among financial-sector employees, together with R2 = .385, whereas techno-uncertainty did not. Techno-overload was the strongest stressor by mean score.",
+  "method": "Structured questionnaire survey; multiple regression",
+  "sample": "384 employees from public sector banks, private sector banks, non-banking financial companies and insurance firms, and co-operative and small finance banks",
+  "region": "Indore, Madhya Pradesh, India",
+  "context": "Banking and financial services sector",
+  "facet": "F4",
+  "impact_type": "Belastung",
+  "lever_type": "Informationsfluss",
+  "direction": "more techno-overload, techno-invasion, techno-insecurity and techno-complexity, more work exhaustion; no effect of techno-uncertainty",
+  "limitations": null,
+  "agent_note": "The finding spans four technostress creators that belong to both F3 and F4. F4 and Informationsfluss were chosen because techno-overload is reported as the strongest stressor; techno-complexity would point to F3 and Software. Techno-insecurity is among the predictors; the abstract does not say whether it means fear of job loss through technology, which the scope excludes.",
+  "quote": "Multiple regression showed that techno-overload, techno-invasion, techno-insecurity and techno-complexity significantly predicted work exhaustion (R2 = .385), whereas techno-uncertainty did not.",
+  "cross_check": {
+    "result": "agrees",
+    "note": null
+  },
+  "extraction": {
+    "run_id": "flow2-2026-12-12T1821Z",
+    "extracted_on": "2026-12-12"
+  }
+}

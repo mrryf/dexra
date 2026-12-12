@@ -1,0 +1,27 @@
+{
+  "id": "F-W7225827096-03",
+  "record_type": "finding",
+  "schema_version": "1",
+  "source_id": "S-W7225827096",
+  "research_question": "How are information overload, system overload and communication overload associated with agentic AI dependence, and what role do system attributes (reliability, flexibility, integrability) and trust in agentic AI play?",
+  "claim": "Trust in agentic AI moderated the associations: it weakened the positive association between information overload and dependence, and it strengthened a positive association involving communication overload and high integrability.",
+  "method": "survey",
+  "sample": "292 employees",
+  "region": null,
+  "context": "Organizations in which employees use AI tools with agentic or semi-agentic workplace functions",
+  "facet": "F4",
+  "impact_type": "Nutzung",
+  "lever_type": "Informationsfluss",
+  "direction": "higher trust: weaker link between information overload and dependence, stronger link involving communication overload and integrability",
+  "limitations": null,
+  "agent_note": "The abstract's wording of the first moderation ('between communication overload and high integrability') is unclear: it names no outcome, and it may mean the associations of communication overload and of integrability with dependence. The claim keeps the abstract's wording and does not resolve it. Trust is a moderator, not the cause; the facet follows the overload causes (F4), though F2 would also be defensible.",
+  "quote": "it strengthened the positive association between communication overload and high integrability, while weakening the positive association between information overload and dependence",
+  "cross_check": {
+    "result": "agrees",
+    "note": null
+  },
+  "extraction": {
+    "run_id": "flow2-2026-12-12T1821Z",
+    "extracted_on": "2026-12-12"
+  }
+}

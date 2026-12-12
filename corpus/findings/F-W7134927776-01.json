@@ -1,0 +1,27 @@
+{
+  "id": "F-W7134927776-01",
+  "record_type": "finding",
+  "schema_version": "1",
+  "source_id": "S-W7134927776",
+  "research_question": "What are the structural relationships among digital detox, techno-overload, work-related variables (burnout, work engagement, performance) and personality-related resources (Big Five traits, resilience, self-control) in knowledge workers?",
+  "claim": "In a network of work-related and personality variables among knowledge workers, techno-overload was positively associated with burnout.",
+  "method": "network analysis (regularized partial correlation network)",
+  "sample": "413 Slovak knowledge workers",
+  "region": "Slovakia",
+  "context": "knowledge work in ICT-intensive work environments",
+  "facet": "F4",
+  "impact_type": "Belastung",
+  "lever_type": "Informationsfluss",
+  "direction": "more techno-overload, more burnout",
+  "limitations": null,
+  "agent_note": "The abstract gives no strength for this association and does not name the data collection design. Techno-overload is assigned to F4 as a technostress creator listed in that facet's search terms. The abstract also reports that resilience, engagement and performance were the most central nodes; this is not extracted as a finding of its own because it does not concern a facet of the digital workplace.",
+  "quote": "techno-overload was positively associated with burnout",
+  "cross_check": {
+    "result": "agrees",
+    "note": null
+  },
+  "extraction": {
+    "run_id": "flow2-2026-12-12T1821Z",
+    "extracted_on": "2026-12-12"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "id": "F-W7250241477-02",
+  "record_type": "finding",
+  "schema_version": "1",
+  "source_id": "S-W7250241477",
+  "research_question": null,
+  "claim": "The chapter argues that meaningful human oversight of AI requires knowledge, contextual judgment, ethical reasoning and the authority to question or override AI outputs.",
+  "method": "conceptual analysis (book chapter, critical perspective)",
+  "sample": null,
+  "region": null,
+  "context": "AI embedded in organizational work and decision-making",
+  "facet": "F2",
+  "impact_type": "Organisational",
+  "lever_type": "Befähigung",
+  "direction": "meaningful oversight depends on employee competence and authority to override AI",
+  "limitations": null,
+  "agent_note": "This is a normative argument, not an empirical result. The authority to override AI is an organisational matter outside the provided digital workplace; only the knowledge and judgment part maps to Befähigung. Organisational is the closest impact type, as for the first finding.",
+  "quote": "meaningful human oversight requires knowledge, contextual judgment, ethical reasoning, and authority to question or override AI outputs",
+  "cross_check": {
+    "result": "agrees",
+    "note": null
+  },
+  "extraction": {
+    "run_id": "flow2-2026-12-12T1821Z",
+    "extracted_on": "2026-12-12"
+  }
+}

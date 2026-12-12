@@ -1,0 +1,582 @@
+{
+  "id": "S-W7225330981",
+  "record_type": "source",
+  "schema_version": "1",
+  "candidate_id": "C-W7225330981",
+  "openalex_id": "W7225330981",
+  "title": "Examining the Influence of Digital Exhaustion on Employee Engagement in Hybrid Work Environments: An Empirical Study of the IT Sector",
+  "authors": [
+    "Vartika Singh",
+    "Harshit Williams"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-11-05",
+  "type": "article",
+  "language": "en",
+  "doi": "10.62823/ijarcmss/9.4(i).9615",
+  "no_doi": false,
+  "url": "https://doi.org/10.62823/ijarcmss/9.4(i).9615",
+  "found_on": "International Journal of Advanced Research in Commerce Management & Social Science",
+  "research_tier": 1,
+  "abstract_inverted_index": {
+    "With": [
+      0
+    ],
+    "rapid": [
+      1
+    ],
+    "shift": [
+      2
+    ],
+    "to": [
+      3,
+      13,
+      193,
+      213,
+      215
+    ],
+    "hybrid": [
+      4,
+      33,
+      36,
+      94,
+      186,
+      224
+    ],
+    "work": [
+      5
+    ],
+    "in": [
+      6,
+      22,
+      48,
+      93,
+      97,
+      134,
+      184
+    ],
+    "the": [
+      7,
+      15,
+      27,
+      54,
+      85,
+      98,
+      106,
+      135,
+      138,
+      162,
+      166,
+      175,
+      216
+    ],
+    "Information": [
+      8
+    ],
+    "Technology": [
+      9
+    ],
+    "(IT)": [
+      10
+    ],
+    "sector": [
+      11
+    ],
+    "thanks": [
+      12
+    ],
+    "COVID-19,": [
+      14
+    ],
+    "reliance": [
+      16,
+      41
+    ],
+    "on": [
+      17,
+      90,
+      147
+    ],
+    "digital": [
+      18,
+      49,
+      69,
+      88,
+      178,
+      196,
+      222
+    ],
+    "platforms": [
+      19
+    ],
+    "and": [
+      20,
+      29,
+      59,
+      76,
+      129,
+      154,
+      165,
+      201,
+      219,
+      227,
+      236
+    ],
+    "tools": [
+      21
+    ],
+    "organizations": [
+      23
+    ],
+    "has": [
+      24,
+      143
+    ],
+    "increased.": [
+      25
+    ],
+    "Despite": [
+      26
+    ],
+    "flexibility": [
+      28
+    ],
+    "work-life": [
+      30,
+      163
+    ],
+    "balance": [
+      31
+    ],
+    "that": [
+      32,
+      173
+    ],
+    "is": [
+      34,
+      37,
+      53,
+      80
+    ],
+    "providing,": [
+      35
+    ],
+    "also": [
+      38
+    ],
+    "introducing": [
+      39
+    ],
+    "a": [
+      40,
+      65,
+      102,
+      144,
+      185
+    ],
+    "of": [
+      42,
+      56,
+      67,
+      87,
+      124,
+      137,
+      168,
+      177
+    ],
+    "technology": [
+      43
+    ],
+    "systems": [
+      44,
+      205
+    ],
+    "by": [
+      45,
+      117,
+      159
+    ],
+    "employees,": [
+      46
+    ],
+    "resulting": [
+      47
+    ],
+    "exhaustion.": [
+      50
+    ],
+    "Digital": [
+      51,
+      141
+    ],
+    "exhaustion": [
+      52,
+      89,
+      142
+    ],
+    "state": [
+      55
+    ],
+    "psychological,": [
+      57
+    ],
+    "emotional": [
+      58
+    ],
+    "cognitive": [
+      60
+    ],
+    "overload": [
+      61,
+      167
+    ],
+    "we": [
+      62
+    ],
+    "suffer": [
+      63
+    ],
+    "as": [
+      64,
+      157
+    ],
+    "consequence": [
+      66
+    ],
+    "constant": [
+      68,
+      71,
+      74
+    ],
+    "activity,": [
+      70
+    ],
+    "online": [
+      72
+    ],
+    "interaction,": [
+      73
+    ],
+    "connection": [
+      75
+    ],
+    "technological": [
+      77
+    ],
+    "overload.": [
+      78
+    ],
+    "This": [
+      79
+    ],
+    "an": [
+      81
+    ],
+    "empirical": [
+      82
+    ],
+    "study": [
+      83,
+      104,
+      211
+    ],
+    "about": [
+      84
+    ],
+    "effects": [
+      86
+    ],
+    "employees'": [
+      91,
+      207
+    ],
+    "engagement": [
+      92
+    ],
+    "working": [
+      95,
+      187
+    ],
+    "conditions": [
+      96
+    ],
+    "IT-company.": [
+      99
+    ],
+    "It": [
+      100
+    ],
+    "was": [
+      101
+    ],
+    "quantitative": [
+      103
+    ],
+    "with": [
+      105,
+      195
+    ],
+    "primary": [
+      107
+    ],
+    "data": [
+      108,
+      139
+    ],
+    "obtained": [
+      109
+    ],
+    "from": [
+      110
+    ],
+    "250": [
+      111
+    ],
+    "respondents": [
+      112
+    ],
+    "who": [
+      113
+    ],
+    "were": [
+      114,
+      132
+    ],
+    "IT": [
+      115
+    ],
+    "professionals": [
+      116
+    ],
+    "using": [
+      118
+    ],
+    "structured": [
+      119
+    ],
+    "survey": [
+      120
+    ],
+    "tools.": [
+      121
+    ],
+    "Analytical": [
+      122
+    ],
+    "techniques": [
+      123
+    ],
+    "correlation": [
+      125
+    ],
+    "analysis,": [
+      126
+    ],
+    "regression": [
+      127
+    ],
+    "modelling": [
+      128
+    ],
+    "descriptive": [
+      130
+    ],
+    "statistics": [
+      131
+    ],
+    "used": [
+      133
+    ],
+    "interpretation": [
+      136
+    ],
+    "collected.": [
+      140
+    ],
+    "significant": [
+      145
+    ],
+    "impact": [
+      146
+    ],
+    "employee": [
+      148,
+      152
+    ],
+    "engagement,": [
+      149
+    ],
+    "workplace": [
+      150
+    ],
+    "productivity,": [
+      151
+    ],
+    "motivation,": [
+      153
+    ],
+    "job": [
+      155
+    ],
+    "satisfaction,": [
+      156
+    ],
+    "evidenced": [
+      158
+    ],
+    "results.": [
+      160
+    ],
+    "Also,": [
+      161
+    ],
+    "imbalance": [
+      164
+    ],
+    "communication": [
+      169,
+      199
+    ],
+    "are": [
+      170
+    ],
+    "intermediate": [
+      171
+    ],
+    "factors": [
+      172
+    ],
+    "aggravate": [
+      174
+    ],
+    "symptoms": [
+      176
+    ],
+    "fatigue.": [
+      179
+    ],
+    "To": [
+      180
+    ],
+    "keep": [
+      181
+    ],
+    "employees": [
+      182
+    ],
+    "engaged": [
+      183
+    ],
+    "model,": [
+      188
+    ],
+    "enterprises": [
+      189
+    ],
+    "must": [
+      190
+    ],
+    "establish": [
+      191
+    ],
+    "measures": [
+      192
+    ],
+    "cope": [
+      194
+    ],
+    "well-being,": [
+      197
+    ],
+    "implement": [
+      198
+    ],
+    "models,": [
+      200
+    ],
+    "develop": [
+      202
+    ],
+    "all-round": [
+      203
+    ],
+    "support": [
+      204
+    ],
+    "for": [
+      206,
+      233
+    ],
+    "psychological": [
+      208
+    ],
+    "needs.": [
+      209
+    ],
+    "The": [
+      210
+    ],
+    "helps": [
+      212
+    ],
+    "add": [
+      214
+    ],
+    "academic": [
+      217
+    ],
+    "discussion": [
+      218
+    ],
+    "debate": [
+      220
+    ],
+    "around": [
+      221
+    ],
+    "fatigue,": [
+      223
+    ],
+    "workforce": [
+      225
+    ],
+    "management": [
+      226
+    ],
+    "leadership,": [
+      228
+    ],
+    "while": [
+      229
+    ],
+    "offering": [
+      230
+    ],
+    "actionable": [
+      231
+    ],
+    "recommendations": [
+      232
+    ],
+    "HR": [
+      234
+    ],
+    "practitioners": [
+      235
+    ],
+    "organizational": [
+      237
+    ],
+    "leadership.": [
+      238
+    ]
+  },
+  "discovered_on": "2026-12-12",
+  "status": "Approved",
+  "approved_by": "mrryf",
+  "approved_on": "2026-12-12",
+  "integration": {
+    "run_id": "flow2-2026-12-12T1821Z",
+    "integrated_on": "2026-12-12"
+  }
+}

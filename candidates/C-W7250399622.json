@@ -1,0 +1,645 @@
+{
+  "id": "C-W7250399622",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7250399622",
+  "title": "Impact of Artificial Intelligence Adoption on Business Productivity and Employment Opportunities in India",
+  "authors": [
+    "Daya Shanker Kanaujia"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-11",
+  "type": "article",
+  "language": "en",
+  "doi": "10.5281/zenodo.25090775",
+  "url": "https://doi.org/10.5281/zenodo.25090775",
+  "found_on": "Zenodo (CERN European Organization for Nuclear Research)",
+  "abstract_inverted_index": {
+    "Artificial": [
+      0
+    ],
+    "intelligence": [
+      1
+    ],
+    "(AI)": [
+      2
+    ],
+    "is": [
+      3,
+      76,
+      193,
+      217,
+      229
+    ],
+    "increasingly": [
+      4
+    ],
+    "being": [
+      5
+    ],
+    "incorporated": [
+      6
+    ],
+    "into": [
+      7
+    ],
+    "business": [
+      8,
+      29,
+      102
+    ],
+    "processes": [
+      9
+    ],
+    "through": [
+      10
+    ],
+    "machine": [
+      11
+    ],
+    "learning,": [
+      12
+    ],
+    "natural-language": [
+      13
+    ],
+    "processing,": [
+      14
+    ],
+    "computer": [
+      15
+    ],
+    "vision,": [
+      16
+    ],
+    "predictive": [
+      17
+    ],
+    "analytics,": [
+      18
+    ],
+    "intelligent": [
+      19
+    ],
+    "automation": [
+      20
+    ],
+    "and": [
+      21,
+      42,
+      64,
+      68,
+      104,
+      122,
+      127,
+      141,
+      154,
+      167,
+      184,
+      189,
+      197,
+      201,
+      205,
+      234,
+      242
+    ],
+    "generative": [
+      22
+    ],
+    "AI": [
+      23,
+      52,
+      100,
+      134,
+      152,
+      227
+    ],
+    "applications.": [
+      24
+    ],
+    "These": [
+      25
+    ],
+    "technologies": [
+      26
+    ],
+    "may": [
+      27,
+      53
+    ],
+    "improve": [
+      28
+    ],
+    "productivity": [
+      30,
+      87,
+      103,
+      232
+    ],
+    "by": [
+      31
+    ],
+    "reducing": [
+      32
+    ],
+    "processing": [
+      33
+    ],
+    "time,": [
+      34,
+      51
+    ],
+    "supporting": [
+      35
+    ],
+    "decisions,": [
+      36
+    ],
+    "improving": [
+      37
+    ],
+    "quality,": [
+      38
+    ],
+    "enabling": [
+      39
+    ],
+    "product": [
+      40
+    ],
+    "innovation": [
+      41
+    ],
+    "reallocating": [
+      43
+    ],
+    "employees": [
+      44
+    ],
+    "towards": [
+      45
+    ],
+    "higher-value": [
+      46
+    ],
+    "activities.": [
+      47
+    ],
+    "At": [
+      48
+    ],
+    "the": [
+      49,
+      66,
+      97,
+      149,
+      168
+    ],
+    "same": [
+      50
+    ],
+    "substitute": [
+      54
+    ],
+    "for": [
+      55,
+      224
+    ],
+    "selected": [
+      56,
+      120
+    ],
+    "tasks,": [
+      57
+    ],
+    "alter": [
+      58
+    ],
+    "occupational": [
+      59
+    ],
+    "structures,": [
+      60
+    ],
+    "change": [
+      61
+    ],
+    "skill": [
+      62
+    ],
+    "requirements": [
+      63
+    ],
+    "affect": [
+      65
+    ],
+    "number": [
+      67
+    ],
+    "quality": [
+      69
+    ],
+    "of": [
+      70,
+      86,
+      148,
+      170
+    ],
+    "jobs.": [
+      71
+    ],
+    "The": [
+      72,
+      131,
+      173,
+      191
+    ],
+    "net": [
+      73,
+      164
+    ],
+    "employment": [
+      74,
+      105,
+      166,
+      240
+    ],
+    "effect": [
+      75
+    ],
+    "therefore": [
+      77
+    ],
+    "an": [
+      78,
+      83,
+      220
+    ],
+    "empirical": [
+      79
+    ],
+    "question": [
+      80
+    ],
+    "rather": [
+      81,
+      211
+    ],
+    "than": [
+      82,
+      212
+    ],
+    "automatic": [
+      84
+    ],
+    "consequence": [
+      85
+    ],
+    "growth.": [
+      88
+    ],
+    "This": [
+      89
+    ],
+    "paper": [
+      90,
+      192
+    ],
+    "develops": [
+      91
+    ],
+    "a": [
+      92,
+      111,
+      146,
+      194
+    ],
+    "quantitative": [
+      93
+    ],
+    "framework": [
+      94,
+      132
+    ],
+    "to": [
+      95,
+      218,
+      239
+    ],
+    "examine": [
+      96
+    ],
+    "relationship": [
+      98,
+      150
+    ],
+    "between": [
+      99,
+      151
+    ],
+    "adoption,": [
+      101
+    ],
+    "opportunities": [
+      106
+    ],
+    "in": [
+      107,
+      119,
+      203
+    ],
+    "India.": [
+      108
+    ],
+    "It": [
+      109
+    ],
+    "specifies": [
+      110
+    ],
+    "two-wave": [
+      112
+    ],
+    "firm-level": [
+      113
+    ],
+    "panel": [
+      114,
+      178
+    ],
+    "design": [
+      115,
+      196
+    ],
+    "covering": [
+      116
+    ],
+    "360": [
+      117
+    ],
+    "firms": [
+      118
+    ],
+    "manufacturing": [
+      121
+    ],
+    "service": [
+      123
+    ],
+    "clusters,": [
+      124
+    ],
+    "with": [
+      125,
+      231
+    ],
+    "baseline": [
+      126
+    ],
+    "twelve-month": [
+      128
+    ],
+    "follow-up": [
+      129
+    ],
+    "observations.": [
+      130
+    ],
+    "distinguishes": [
+      133
+    ],
+    "adoption": [
+      135,
+      139,
+      153,
+      228
+    ],
+    "intensity": [
+      136
+    ],
+    "from": [
+      137
+    ],
+    "simple": [
+      138
+    ],
+    "status": [
+      140
+    ],
+    "considers": [
+      142
+    ],
+    "staff": [
+      143
+    ],
+    "training": [
+      144
+    ],
+    "as": [
+      145
+    ],
+    "moderator": [
+      147
+    ],
+    "skilled-job": [
+      155
+    ],
+    "share.": [
+      156
+    ],
+    "Outcomes": [
+      157
+    ],
+    "include": [
+      158
+    ],
+    "real": [
+      159
+    ],
+    "value": [
+      160
+    ],
+    "added": [
+      161
+    ],
+    "per": [
+      162
+    ],
+    "worker,": [
+      163
+    ],
+    "full-time-equivalent": [
+      165
+    ],
+    "share": [
+      169
+    ],
+    "skilled": [
+      171
+    ],
+    "employment.": [
+      172
+    ],
+    "analysis": [
+      174
+    ],
+    "includes": [
+      175
+    ],
+    "descriptive": [
+      176
+    ],
+    "statistics,": [
+      177
+    ],
+    "estimation,": [
+      179
+    ],
+    "interaction": [
+      180
+    ],
+    "analysis,": [
+      181
+    ],
+    "robustness": [
+      182
+    ],
+    "checks": [
+      183
+    ],
+    "safeguards": [
+      185
+    ],
+    "against": [
+      186
+    ],
+    "selection": [
+      187
+    ],
+    "bias": [
+      188
+    ],
+    "attrition.": [
+      190
+    ],
+    "research": [
+      195
+    ],
+    "analytical": [
+      198
+    ],
+    "framework,": [
+      199
+    ],
+    "conceptual": [
+      200
+    ],
+    "methodological": [
+      202
+    ],
+    "scope,": [
+      204
+    ],
+    "its": [
+      206
+    ],
+    "hypotheses": [
+      207
+    ],
+    "are": [
+      208
+    ],
+    "theoretical": [
+      209
+    ],
+    "propositions": [
+      210
+    ],
+    "estimated": [
+      213
+    ],
+    "effects.": [
+      214
+    ],
+    "Its": [
+      215
+    ],
+    "contribution": [
+      216
+    ],
+    "provide": [
+      219
+    ],
+    "India-focused,": [
+      221
+    ],
+    "measurable": [
+      222
+    ],
+    "approach": [
+      223
+    ],
+    "assessing": [
+      225
+    ],
+    "whether": [
+      226
+    ],
+    "associated": [
+      230
+    ],
+    "improvement": [
+      233
+    ],
+    "how": [
+      235
+    ],
+    "these": [
+      236
+    ],
+    "gains": [
+      237
+    ],
+    "relate": [
+      238
+    ],
+    "composition": [
+      241
+    ],
+    "workforce": [
+      243
+    ],
+    "development.": [
+      244
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-12T1724Z",
+    "discovered_on": "2026-12-12",
+    "source": "openalex",
+    "facet": "F2",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22generative+AI%22+OR+%22generative+artificial+intelligence%22+OR+%22AI+assistant%22+OR+%22AI+adoption%22+OR+%22human-AI+collaboration%22+OR+%22AI+anxiety%22+OR+%22AI+awareness%22+OR+%22algorithmic+management%22+OR+%22generative+KI%22+OR+%22k%C3%BCnstliche+Intelligenz%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-12-05%2Cto_publication_date%3A2026-12-12%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "unclear",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "unclear"
+    },
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Recommend rejection",
+    "reason": "The paper sets out a design for a two-wave panel of 360 Indian firms in manufacturing and service clusters. It would test whether the intensity of AI adoption relates to value added per worker, net full-time-equivalent employment and the share of skilled jobs, with staff training as a moderator. Two criteria screening left `unclear` tip this to rejection. Work context: the unit of analysis is the firm and its headcount, not employees' experience at work, and the manufacturing sample is not white-collar or knowledge work. Digital lever: the outcomes are labour-market and economic, and the remedy test puts any remedy in workforce development, training and employment policy, not in the tools provided to employees. The study has no psychological outcome, and the abstract states that its hypotheses are theoretical propositions, so it reports no estimated effects. Caution, cultural cohort: the sample comes from India, outside Europe and North America. This is not a ground for rejection."
+  },
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

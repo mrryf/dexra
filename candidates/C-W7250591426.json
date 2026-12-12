@@ -1,0 +1,605 @@
+{
+  "id": "C-W7250591426",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7250591426",
+  "title": "Employee Promotion Prediction Decision Support Framework using Multidimensional Performance Career Integration Model with Shapley Additive Explanations and Knowledge Graph Evidence",
+  "authors": [
+    "Deni Sulaeman",
+    "Sinung Suakanto",
+    "Hanif Fakhrurroja"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-10",
+  "type": "article",
+  "language": "en",
+  "doi": null,
+  "url": "https://jutif.if.unsoed.ac.id/index.php/jurnal/article/view/6017",
+  "found_on": "Jurnal Teknik Informatika (Jutif)",
+  "abstract_inverted_index": {
+    "Promotion": [
+      0
+    ],
+    "decisions": [
+      1
+    ],
+    "shape": [
+      2
+    ],
+    "employee": [
+      3
+    ],
+    "careers": [
+      4
+    ],
+    "and": [
+      5,
+      17,
+      24,
+      78,
+      111,
+      128,
+      162,
+      183,
+      199
+    ],
+    "organizational": [
+      6,
+      69,
+      129,
+      208
+    ],
+    "capability,": [
+      7
+    ],
+    "yet": [
+      8
+    ],
+    "human-resource": [
+      9
+    ],
+    "assessments": [
+      10
+    ],
+    "often": [
+      11
+    ],
+    "remain": [
+      12
+    ],
+    "fragmented": [
+      13
+    ],
+    "across": [
+      14,
+      76
+    ],
+    "performance,": [
+      15
+    ],
+    "behavioral,": [
+      16
+    ],
+    "psychological": [
+      18,
+      135
+    ],
+    "sources,": [
+      19
+    ],
+    "increasing": [
+      20
+    ],
+    "inconsistency,": [
+      21
+    ],
+    "audit": [
+      22
+    ],
+    "risk,": [
+      23
+    ],
+    "false-negative": [
+      25
+    ],
+    "rates": [
+      26
+    ],
+    "when": [
+      27
+    ],
+    "panels": [
+      28
+    ],
+    "lack": [
+      29
+    ],
+    "integrated": [
+      30
+    ],
+    "evidence.": [
+      31
+    ],
+    "This": [
+      32
+    ],
+    "study": [
+      33,
+      187
+    ],
+    "addresses": [
+      34
+    ],
+    "the": [
+      35,
+      92,
+      186
+    ],
+    "explainability": [
+      36
+    ],
+    "gap": [
+      37
+    ],
+    "in": [
+      38
+    ],
+    "promotion": [
+      39
+    ],
+    "prediction": [
+      40
+    ],
+    "by": [
+      41
+    ],
+    "presenting": [
+      42
+    ],
+    "a": [
+      43,
+      65,
+      83,
+      102,
+      115,
+      138,
+      189
+    ],
+    "Multidimensional": [
+      44
+    ],
+    "Performance-Career": [
+      45
+    ],
+    "Integration": [
+      46
+    ],
+    "Model": [
+      47
+    ],
+    "(MPCIM)": [
+      48
+    ],
+    "decision-support": [
+      49,
+      204
+    ],
+    "pipeline": [
+      50,
+      192
+    ],
+    "that": [
+      51,
+      126,
+      193
+    ],
+    "combines": [
+      52
+    ],
+    "Shapley": [
+      53
+    ],
+    "Additive": [
+      54
+    ],
+    "Explanations": [
+      55
+    ],
+    "(SHAP)": [
+      56
+    ],
+    "for": [
+      57,
+      68,
+      168,
+      206
+    ],
+    "transparent": [
+      58
+    ],
+    "feature": [
+      59
+    ],
+    "attribution": [
+      60
+    ],
+    "with": [
+      61
+    ],
+    "relational": [
+      62
+    ],
+    "evidence": [
+      63
+    ],
+    "from": [
+      64,
+      73
+    ],
+    "knowledge": [
+      66
+    ],
+    "graph": [
+      67,
+      163,
+      196
+    ],
+    "context.": [
+      70
+    ],
+    "Anonymized": [
+      71
+    ],
+    "records": [
+      72
+    ],
+    "2,692": [
+      74
+    ],
+    "employees": [
+      75
+    ],
+    "2023": [
+      77
+    ],
+    "2024": [
+      79,
+      93
+    ],
+    "were": [
+      80
+    ],
+    "evaluated": [
+      81
+    ],
+    "under": [
+      82
+    ],
+    "strict": [
+      84
+    ],
+    "time-based": [
+      85
+    ],
+    "protocol": [
+      86
+    ],
+    "to": [
+      87,
+      150
+    ],
+    "limit": [
+      88
+    ],
+    "temporal": [
+      89
+    ],
+    "leakage.": [
+      90
+    ],
+    "On": [
+      91
+    ],
+    "hold-out": [
+      94
+    ],
+    "set,": [
+      95
+    ],
+    "an": [
+      96
+    ],
+    "Extreme": [
+      97
+    ],
+    "Gradient": [
+      98
+    ],
+    "Boosting": [
+      99
+    ],
+    "classifier": [
+      100
+    ],
+    "achieved": [
+      101
+    ],
+    "0.8115": [
+      103
+    ],
+    "F1-score,": [
+      104
+    ],
+    "0.7559": [
+      105
+    ],
+    "precision,": [
+      106
+    ],
+    "0.8760": [
+      107
+    ],
+    "recall,": [
+      108
+    ],
+    "0.9843": [
+      109
+    ],
+    "ROC-AUC,": [
+      110
+    ],
+    "0.8669": [
+      112
+    ],
+    "PR-AUC": [
+      113
+    ],
+    "at": [
+      114
+    ],
+    "preset": [
+      116
+    ],
+    "threshold": [
+      117
+    ],
+    "of": [
+      118,
+      148
+    ],
+    "τ": [
+      119
+    ],
+    "=": [
+      120
+    ],
+    "0.60.": [
+      121
+    ],
+    "Global": [
+      122
+    ],
+    "SHAP": [
+      123,
+      161
+    ],
+    "importance": [
+      124
+    ],
+    "indicated": [
+      125
+    ],
+    "tenure": [
+      127
+    ],
+    "placement": [
+      130
+    ],
+    "dominated": [
+      131
+    ],
+    "predicted": [
+      132
+    ],
+    "scores,": [
+      133
+    ],
+    "while": [
+      134
+    ],
+    "readiness": [
+      136
+    ],
+    "remained": [
+      137
+    ],
+    "material": [
+      139
+    ],
+    "contributor.": [
+      140
+    ],
+    "Knowledge-graph": [
+      141
+    ],
+    "centrality": [
+      142
+    ],
+    "features": [
+      143
+    ],
+    "yielded": [
+      144
+    ],
+    "consistent": [
+      145
+    ],
+    "F1-score": [
+      146
+    ],
+    "uplifts": [
+      147
+    ],
+    "up": [
+      149
+    ],
+    "10.54%": [
+      151
+    ],
+    "on": [
+      152
+    ],
+    "tree-based": [
+      153
+    ],
+    "models.": [
+      154
+    ],
+    "A": [
+      155
+    ],
+    "Generative": [
+      156
+    ],
+    "AI": [
+      157
+    ],
+    "narrative": [
+      158
+    ],
+    "layer": [
+      159
+    ],
+    "synthesizes": [
+      160
+    ],
+    "signals": [
+      164
+    ],
+    "into": [
+      165
+    ],
+    "audit-ready": [
+      166
+    ],
+    "briefs": [
+      167
+    ],
+    "non-technical": [
+      169
+    ],
+    "stakeholders.": [
+      170
+    ],
+    "The": [
+      171
+    ],
+    "framework": [
+      172
+    ],
+    "is": [
+      173
+    ],
+    "positioned": [
+      174
+    ],
+    "as": [
+      175
+    ],
+    "decision": [
+      176
+    ],
+    "support": [
+      177
+    ],
+    "rather": [
+      178
+    ],
+    "than": [
+      179
+    ],
+    "automation.": [
+      180
+    ],
+    "For": [
+      181
+    ],
+    "informatics": [
+      182
+    ],
+    "computer": [
+      184
+    ],
+    "science,": [
+      185
+    ],
+    "contributes": [
+      188
+    ],
+    "reproducible,": [
+      190
+    ],
+    "governance-oriented": [
+      191
+    ],
+    "links": [
+      194
+    ],
+    "prediction,": [
+      195
+    ],
+    "analytics,": [
+      197
+    ],
+    "explainability,": [
+      198
+    ],
+    "human-centered": [
+      200
+    ],
+    "narration": [
+      201
+    ],
+    "advancing": [
+      202
+    ],
+    "responsible": [
+      203
+    ],
+    "systems": [
+      205
+    ],
+    "high-stakes": [
+      207
+    ],
+    "data.": [
+      209
+    ]
+  },
+  "no_doi": true,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-12T1724Z",
+    "discovered_on": "2026-12-12",
+    "source": "openalex",
+    "facet": "F2",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22generative+AI%22+OR+%22generative+artificial+intelligence%22+OR+%22AI+assistant%22+OR+%22AI+adoption%22+OR+%22human-AI+collaboration%22+OR+%22AI+anxiety%22+OR+%22AI+awareness%22+OR+%22algorithmic+management%22+OR+%22generative+KI%22+OR+%22k%C3%BCnstliche+Intelligenz%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-12-05%2Cto_publication_date%3A2026-12-12%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "met",
+      "facet": "not_met",
+      "impact": "not_met",
+      "digital_lever": "not_met"
+    },
+    "exclusion_signals": [],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

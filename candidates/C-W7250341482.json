@@ -1,0 +1,2571 @@
+{
+  "id": "C-W7250341482",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7250341482",
+  "title": "From Innovation Leadership to Innovation Climate: The Micro-Foundational Role of Employee Intellectual Agility in Resource-Constrained Manufacturing Firms",
+  "authors": [
+    "Abid Ahmad",
+    "Shafaat Ullah",
+    "Imran Khan",
+    "Mariya Razzaghian",
+    "Ullah Nauman"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-07",
+  "type": "article",
+  "language": "en",
+  "doi": "10.63544/jbii.v5i12.319",
+  "url": "https://doi.org/10.63544/jbii.v5i12.319",
+  "found_on": "Journal of Business Insight and Innovation",
+  "abstract_inverted_index": {
+    "Drawing": [
+      0
+    ],
+    "on": [
+      1,
+      17,
+      295,
+      420,
+      522,
+      603,
+      720,
+      841,
+      907
+    ],
+    "social": [
+      2
+    ],
+    "cognitive": [
+      3,
+      48,
+      201,
+      223,
+      425,
+      487,
+      578
+    ],
+    "theory": [
+      4
+    ],
+    "and": [
+      5,
+      123,
+      134,
+      158,
+      166,
+      225,
+      237,
+      246,
+      262,
+      271,
+      325,
+      355,
+      362,
+      389,
+      428,
+      474,
+      552,
+      584,
+      611,
+      635,
+      689,
+      693,
+      717,
+      729,
+      785,
+      838,
+      856,
+      874,
+      920,
+      946,
+      1037,
+      1048,
+      1077,
+      1090,
+      1102,
+      1108,
+      1147,
+      1155,
+      1185,
+      1210
+    ],
+    "dynamic": [
+      6,
+      519
+    ],
+    "capability": [
+      7
+    ],
+    "theory,": [
+      8
+    ],
+    "this": [
+      9
+    ],
+    "study": [
+      10,
+      34,
+      211,
+      230,
+      575,
+      845
+    ],
+    "investigates": [
+      11
+    ],
+    "the": [
+      12,
+      22,
+      40,
+      82,
+      161,
+      181,
+      189,
+      193,
+      210,
+      329,
+      421,
+      464,
+      518,
+      607,
+      658,
+      662,
+      817,
+      939,
+      1112,
+      1145
+    ],
+    "influence": [
+      13,
+      903
+    ],
+    "of": [
+      14,
+      25,
+      180,
+      192,
+      195,
+      268,
+      276,
+      291,
+      300,
+      304,
+      332,
+      337,
+      367,
+      394,
+      469,
+      478,
+      494,
+      517,
+      530,
+      555,
+      576,
+      600,
+      609,
+      615,
+      637,
+      661,
+      665,
+      699,
+      703,
+      727,
+      782,
+      816,
+      819,
+      835,
+      846,
+      854,
+      882,
+      904,
+      917,
+      941,
+      952,
+      972,
+      994,
+      1012,
+      1045,
+      1053,
+      1074,
+      1144,
+      1153,
+      1182
+    ],
+    "innovation": [
+      15,
+      19,
+      41,
+      120,
+      126,
+      150,
+      164,
+      167,
+      184,
+      197,
+      244,
+      272,
+      690,
+      775,
+      870,
+      1046,
+      1103
+    ],
+    "leadership": [
+      16,
+      121,
+      165,
+      261,
+      353,
+      656,
+      743,
+      906,
+      1036
+    ],
+    "organizational": [
+      18,
+      54,
+      196,
+      204,
+      242,
+      546,
+      601,
+      604
+    ],
+    "climate": [
+      20,
+      127,
+      151,
+      168,
+      919,
+      1047,
+      1101
+    ],
+    "through": [
+      21,
+      91,
+      113,
+      434,
+      777,
+      987
+    ],
+    "mediating": [
+      23,
+      697,
+      915
+    ],
+    "role": [
+      24,
+      267,
+      468,
+      608,
+      698,
+      781,
+      916,
+      1073
+    ],
+    "employee": [
+      26,
+      135,
+      145,
+      269,
+      470,
+      745,
+      774,
+      875
+    ],
+    "intellectual": [
+      27,
+      136,
+      146,
+      387,
+      461,
+      1050
+    ],
+    "agility": [
+      28,
+      137,
+      147,
+      388,
+      688
+    ],
+    "in": [
+      29,
+      39,
+      78,
+      183,
+      248,
+      383,
+      439,
+      463,
+      691,
+      723,
+      810,
+      924,
+      938,
+      949,
+      963,
+      1023,
+      1080,
+      1084,
+      1105,
+      1111,
+      1187
+    ],
+    "resource-constrained": [
+      30,
+      249
+    ],
+    "manufacturing": [
+      31,
+      79,
+      214,
+      1086,
+      1106
+    ],
+    "firms.": [
+      32
+    ],
+    "The": [
+      33,
+      116,
+      175,
+      229,
+      266,
+      298,
+      350,
+      467,
+      515,
+      598,
+      696,
+      833,
+      902,
+      914,
+      1009,
+      1072,
+      1180
+    ],
+    "addresses": [
+      35
+    ],
+    "a": [
+      36,
+      64,
+      95,
+      207,
+      638
+    ],
+    "critical": [
+      37
+    ],
+    "gap": [
+      38
+    ],
+    "management": [
+      42,
+      391,
+      1078
+    ],
+    "literature": [
+      43,
+      360,
+      1146
+    ],
+    "by": [
+      44,
+      198,
+      549
+    ],
+    "examining": [
+      45
+    ],
+    "how": [
+      46
+    ],
+    "individual": [
+      47,
+      200
+    ],
+    "capabilities": [
+      49,
+      776
+    ],
+    "contribute": [
+      50
+    ],
+    "to": [
+      51,
+      71,
+      240,
+      570,
+      640
+    ],
+    "developing": [
+      52,
+      1119
+    ],
+    "an": [
+      53,
+      545
+    ],
+    "environment": [
+      55
+    ],
+    "that": [
+      56,
+      119,
+      213
+    ],
+    "supports": [
+      57
+    ],
+    "innovation.": [
+      58
+    ],
+    "A": [
+      59,
+      358,
+      573,
+      632,
+      748,
+      803,
+      843,
+      877,
+      965,
+      1041,
+      1118,
+      1141
+    ],
+    "quantitative": [
+      60
+    ],
+    "research": [
+      61
+    ],
+    "approach": [
+      62
+    ],
+    "employing": [
+      63
+    ],
+    "two-wave,": [
+      65
+    ],
+    "time-lagged": [
+      66
+    ],
+    "survey": [
+      67
+    ],
+    "design": [
+      68
+    ],
+    "was": [
+      69
+    ],
+    "adopted": [
+      70
+    ],
+    "collect": [
+      72
+    ],
+    "data": [
+      73,
+      99
+    ],
+    "from": [
+      74,
+      525
+    ],
+    "311": [
+      75
+    ],
+    "employees": [
+      76
+    ],
+    "working": [
+      77
+    ],
+    "firms": [
+      80,
+      215,
+      837
+    ],
+    "at": [
+      81
+    ],
+    "Hayatabad": [
+      83
+    ],
+    "Industrial": [
+      84,
+      721,
+      847
+    ],
+    "Estate,": [
+      85
+    ],
+    "Peshawar,": [
+      86
+    ],
+    "Pakistan.": [
+      87,
+      724,
+      950
+    ],
+    "Respondents": [
+      88
+    ],
+    "were": [
+      89,
+      103
+    ],
+    "selected": [
+      90
+    ],
+    "purposive": [
+      92
+    ],
+    "sampling,": [
+      93
+    ],
+    "with": [
+      94,
+      203,
+      431
+    ],
+    "two-month": [
+      96
+    ],
+    "interval": [
+      97
+    ],
+    "between": [
+      98,
+      163,
+      352
+    ],
+    "collection": [
+      100
+    ],
+    "waves.": [
+      101
+    ],
+    "Data": [
+      102
+    ],
+    "analysed": [
+      104
+    ],
+    "using": [
+      105
+    ],
+    "partial": [
+      106
+    ],
+    "least": [
+      107
+    ],
+    "squares": [
+      108
+    ],
+    "structural": [
+      109,
+      812
+    ],
+    "equation": [
+      110,
+      813
+    ],
+    "modelling": [
+      111
+    ],
+    "(PLS-SEM)": [
+      112
+    ],
+    "SmartPLS": [
+      114
+    ],
+    "3.": [
+      115
+    ],
+    "findings": [
+      117,
+      187
+    ],
+    "reveal": [
+      118
+    ],
+    "significantly": [
+      122
+    ],
+    "positively": [
+      124,
+      148
+    ],
+    "predicts": [
+      125,
+      149
+    ],
+    "(β": [
+      128,
+      138,
+      152,
+      169
+    ],
+    "=": [
+      129,
+      139,
+      153,
+      170
+    ],
+    ".318,": [
+      130
+    ],
+    "p": [
+      131,
+      141,
+      155,
+      172
+    ],
+    "<": [
+      132,
+      142,
+      156,
+      173
+    ],
+    ".001)": [
+      133,
+      157
+    ],
+    ".641,": [
+      140
+    ],
+    ".001).": [
+      143,
+      174
+    ],
+    "Furthermore,": [
+      144
+    ],
+    ".463,": [
+      154
+    ],
+    "partially": [
+      159
+    ],
+    "mediates": [
+      160
+    ],
+    "relationship": [
+      162,
+      351
+    ],
+    ".297,": [
+      171
+    ],
+    "proposed": [
+      176
+    ],
+    "model": [
+      177
+    ],
+    "explains": [
+      178
+    ],
+    "56.2%": [
+      179
+    ],
+    "variance": [
+      182
+    ],
+    "climate.": [
+      185,
+      205,
+      273
+    ],
+    "These": [
+      186
+    ],
+    "advance": [
+      188
+    ],
+    "theoretical": [
+      190
+    ],
+    "understanding": [
+      191
+    ],
+    "micro-foundations": [
+      194
+    ],
+    "connecting": [
+      199
+    ],
+    "adaptability": [
+      202
+    ],
+    "From": [
+      206,
+      567
+    ],
+    "practical": [
+      208
+    ],
+    "perspective,": [
+      209
+    ],
+    "recommends": [
+      212
+    ],
+    "promote": [
+      216
+    ],
+    "innovation-oriented": [
+      217
+    ],
+    "leadership,": [
+      218,
+      869,
+      1209
+    ],
+    "operational": [
+      219
+    ],
+    "autonomy,": [
+      220
+    ],
+    "continuous": [
+      221
+    ],
+    "learning,": [
+      222
+    ],
+    "flexibility,": [
+      224,
+      579
+    ],
+    "collaborative": [
+      226
+    ],
+    "knowledge-sharing": [
+      227
+    ],
+    "practices.": [
+      228,
+      392
+    ],
+    "provides": [
+      231
+    ],
+    "valuable": [
+      232
+    ],
+    "insights": [
+      233
+    ],
+    "for": [
+      234,
+      806,
+      1149
+    ],
+    "industrial": [
+      235
+    ],
+    "managers": [
+      236
+    ],
+    "policymakers": [
+      238
+    ],
+    "seeking": [
+      239
+    ],
+    "strengthen": [
+      241
+    ],
+    "adaptability,": [
+      243
+    ],
+    "capabilities,": [
+      245,
+      471
+    ],
+    "competitiveness": [
+      247
+    ],
+    "emerging": [
+      250
+    ],
+    "economies.": [
+      251
+    ],
+    "References": [
+      252
+    ],
+    "Afsar,": [
+      253
+    ],
+    "B.,": [
+      254
+    ],
+    "&": [
+      255,
+      286,
+      318,
+      346,
+      375,
+      396,
+      412,
+      456,
+      510,
+      540,
+      563,
+      594,
+      626,
+      649,
+      683,
+      736,
+      768,
+      799,
+      828,
+      863,
+      898,
+      933,
+      978,
+      996,
+      1005,
+      1031,
+      1055,
+      1066,
+      1096,
+      1135,
+      1165,
+      1201
+    ],
+    "Umrani,": [
+      256
+    ],
+    "W.": [
+      257,
+      830
+    ],
+    "A.": [
+      258,
+      458,
+      484,
+      763,
+      771
+    ],
+    "(2020).": [
+      259,
+      597,
+      1138
+    ],
+    "Transformational": [
+      260,
+      868
+    ],
+    "innovative": [
+      263,
+      380,
+      571,
+      585,
+      746,
+      911,
+      918,
+      984,
+      1039
+    ],
+    "work": [
+      264,
+      381,
+      912,
+      985
+    ],
+    "behavior:": [
+      265,
+      747,
+      913,
+      990,
+      1040
+    ],
+    "empowerment": [
+      270
+    ],
+    "European": [
+      274,
+      365
+    ],
+    "Journal": [
+      275,
+      303,
+      336,
+      366,
+      393,
+      477,
+      529,
+      554,
+      614,
+      702,
+      726,
+      815,
+      853,
+      881,
+      951,
+      971,
+      993,
+      1052,
+      1152
+    ],
+    "Innovation": [
+      277,
+      301,
+      368,
+      1054,
+      1100,
+      1139
+    ],
+    "Management,": [
+      278,
+      369,
+      398,
+      884
+    ],
+    "23(3),": [
+      279
+    ],
+    "402–428.": [
+      280
+    ],
+    "https://doi.org/10.1108/EJIM-12-2018-0257": [
+      281
+    ],
+    "Ahmad,": [
+      282,
+      931
+    ],
+    "A.,": [
+      283,
+      405,
+      446,
+      505,
+      509,
+      827,
+      889,
+      895,
+      932,
+      1030,
+      1130,
+      1198
+    ],
+    "Wadood,": [
+      284
+    ],
+    "F.,": [
+      285,
+      403,
+      409,
+      622,
+      1200
+    ],
+    "Khan,": [
+      287,
+      899,
+      929
+    ],
+    "I.": [
+      288
+    ],
+    "(2024).": [
+      289,
+      739,
+      936,
+      1069
+    ],
+    "Influence": [
+      290
+    ],
+    "Generative": [
+      292
+    ],
+    "Artificial": [
+      293
+    ],
+    "Intelligence": [
+      294
+    ],
+    "HR": [
+      296
+    ],
+    "Practices:": [
+      297
+    ],
+    "Role": [
+      299
+    ],
+    "Climate.": [
+      302
+    ],
+    "Asian": [
+      305
+    ],
+    "Development": [
+      306,
+      945,
+      1089
+    ],
+    "Studies,": [
+      307,
+      557
+    ],
+    "13(4),": [
+      308
+    ],
+    "110–125.": [
+      309
+    ],
+    "https://doi.org/10.62345/jads.2024.13.4.9": [
+      310
+    ],
+    "Alavi,": [
+      311
+    ],
+    "S.,": [
+      312,
+      451,
+      759,
+      897,
+      1061,
+      1063,
+      1134
+    ],
+    "Abd.": [
+      313
+    ],
+    "Wahab,": [
+      314
+    ],
+    "D.,": [
+      315
+    ],
+    "Muhamad,": [
+      316
+    ],
+    "N.,": [
+      317,
+      536,
+      562,
+      676,
+      891,
+      1161
+    ],
+    "Arbab": [
+      319
+    ],
+    "Shirani,": [
+      320
+    ],
+    "B.": [
+      321
+    ],
+    "(2014).": [
+      322
+    ],
+    "Organic": [
+      323
+    ],
+    "structure": [
+      324
+    ],
+    "organisational": [
+      326,
+      356
+    ],
+    "learning": [
+      327,
+      547
+    ],
+    "as": [
+      328
+    ],
+    "main": [
+      330
+    ],
+    "antecedents": [
+      331
+    ],
+    "workforce": [
+      333
+    ],
+    "agility.": [
+      334,
+      1051
+    ],
+    "International": [
+      335,
+      880,
+      970
+    ],
+    "Production": [
+      338
+    ],
+    "Research,": [
+      339,
+      705
+    ],
+    "52(21),": [
+      340
+    ],
+    "6273–6295.": [
+      341
+    ],
+    "Alblooshi,": [
+      342
+    ],
+    "M.,": [
+      343,
+      345,
+      501,
+      539,
+      674,
+      678,
+      682,
+      798,
+      1095
+    ],
+    "Shamsuzzaman,": [
+      344
+    ],
+    "Haridy,": [
+      347
+    ],
+    "S.": [
+      348,
+      448,
+      596,
+      761,
+      766,
+      770,
+      900,
+      980,
+      1033
+    ],
+    "(2021).": [
+      349,
+      686
+    ],
+    "styles": [
+      354
+    ],
+    "innovation:": [
+      357,
+      523
+    ],
+    "systematic": [
+      359,
+      1142
+    ],
+    "review": [
+      361,
+      1143
+    ],
+    "narrative": [
+      363
+    ],
+    "synthesis.": [
+      364
+    ],
+    "24(2),": [
+      370
+    ],
+    "338–370.": [
+      371
+    ],
+    "https://doi.org/10.1108/EJIM-11-2019-0339": [
+      372
+    ],
+    "Ali,": [
+      373
+    ],
+    "H.,": [
+      374,
+      507,
+      764,
+      1132
+    ],
+    "Kamran,": [
+      376
+    ],
+    "M.": [
+      377,
+      416,
+      538,
+      762,
+      801,
+      1029,
+      1137,
+      1204
+    ],
+    "(2026).": [
+      378,
+      459,
+      566,
+      711,
+      1008,
+      1169
+    ],
+    "Fostering": [
+      379
+    ],
+    "behaviour": [
+      382
+    ],
+    "SMEs:": [
+      384
+    ],
+    "Exploring": [
+      385
+    ],
+    "employees’": [
+      386,
+      909,
+      983
+    ],
+    "knowledge": [
+      390,
+      612,
+      783
+    ],
+    "Information": [
+      395
+    ],
+    "Knowledge": [
+      397
+    ],
+    "25(3),": [
+      399
+    ],
+    "2550097.": [
+      400
+    ],
+    "https://doi.org/10.1142/S0219649225500972": [
+      401
+    ],
+    "AlReshaid,": [
+      402
+    ],
+    "Erturk,": [
+      404
+    ],
+    "Alkhayyat,": [
+      406
+    ],
+    "R.,": [
+      407,
+      767,
+      825
+    ],
+    "Abdallah,": [
+      408
+    ],
+    "Abidi,": [
+      410
+    ],
+    "O.,": [
+      411
+    ],
+    "De": [
+      413
+    ],
+    "La": [
+      414
+    ],
+    "Roche,": [
+      415
+    ],
+    "(2025).": [
+      417,
+      514,
+      652,
+      772,
+      832,
+      901,
+      981,
+      1099
+    ],
+    "Are": [
+      418
+    ],
+    "we": [
+      419
+    ],
+    "same": [
+      422
+    ],
+    "wavelength?": [
+      423
+    ],
+    "Supervisor-subordinate": [
+      424
+    ],
+    "style": [
+      426
+    ],
+    "congruence": [
+      427
+    ],
+    "its": [
+      429
+    ],
+    "association": [
+      430
+    ],
+    "supervisors’": [
+      432
+    ],
+    "self-awareness": [
+      433
+    ],
+    "leader": [
+      435,
+      577,
+      582,
+      989
+    ],
+    "member": [
+      436
+    ],
+    "exchange.": [
+      437
+    ],
+    "Frontiers": [
+      438,
+      923,
+      1022
+    ],
+    "Psychology,": [
+      440,
+      495,
+      588,
+      925,
+      1024,
+      1157
+    ],
+    "16,": [
+      441,
+      926
+    ],
+    "1583837.": [
+      442
+    ],
+    "https://doi.org/10.3389/fpsyg.2025.1583837": [
+      443
+    ],
+    "Alzeiby,": [
+      444
+    ],
+    "E.": [
+      445
+    ],
+    "Vishnoi,": [
+      447
+    ],
+    "K.,": [
+      449,
+      503,
+      862
+    ],
+    "Dash,": [
+      450
+    ],
+    "Papa,": [
+      452
+    ],
+    "G.,": [
+      453,
+      455,
+      593
+    ],
+    "Bosco,": [
+      454
+    ],
+    "Kurucz,": [
+      457
+    ],
+    "Revisiting": [
+      460
+    ],
+    "capital": [
+      462
+    ],
+    "digital": [
+      465,
+      472,
+      742
+    ],
+    "workplaces:": [
+      466
+    ],
+    "infrastructure": [
+      473
+    ],
+    "platform": [
+      475
+    ],
+    "literacy.": [
+      476
+    ],
+    "Intellectual": [
+      479,
+      616,
+      687
+    ],
+    "Capital,": [
+      480,
+      617
+    ],
+    "1–23.": [
+      481
+    ],
+    "https://doi.org/10.1108/JIC-06-2025-0264": [
+      482
+    ],
+    "Bandura,": [
+      483
+    ],
+    "(2001).": [
+      485
+    ],
+    "Social": [
+      486,
+      1124
+    ],
+    "theory:": [
+      488
+    ],
+    "An": [
+      489,
+      991
+    ],
+    "agentic": [
+      490
+    ],
+    "perspective.": [
+      491,
+      752,
+      1121
+    ],
+    "Annual": [
+      492
+    ],
+    "Review": [
+      493
+    ],
+    "52(1),": [
+      496
+    ],
+    "1–26.": [
+      497
+    ],
+    "https://doi.org/10.1146/annurev.psych.52.1.1": [
+      498
+    ],
+    "Ben": [
+      499
+    ],
+    "Selma,": [
+      500
+    ],
+    "Bouzinab,": [
+      502
+    ],
+    "Papadopoulos,": [
+      504
+    ],
+    "Chebbi,": [
+      506
+    ],
+    "Labouze-Nasica,": [
+      508
+    ],
+    "Desmarteau,": [
+      511
+    ],
+    "R.": [
+      512,
+      865
+    ],
+    "H.": [
+      513,
+      1007
+    ],
+    "effect": [
+      516,
+      599
+    ],
+    "capabilities'": [
+      520
+    ],
+    "microfoundations": [
+      521
+    ],
+    "Insights": [
+      524
+    ],
+    "crossing": [
+      526
+    ],
+    "levels.": [
+      527
+    ],
+    "Euromed": [
+      528
+    ],
+    "Business,": [
+      531
+    ],
+    "20(3),": [
+      532
+    ],
+    "882–899.": [
+      533
+    ],
+    "https://doi.org/10.1108/EMJB-10-2023-0269": [
+      534
+    ],
+    "Bontis,": [
+      535
+    ],
+    "Crossan,": [
+      537
+    ],
+    "Hulland,": [
+      541
+    ],
+    "J.": [
+      542,
+      592,
+      624,
+      651,
+      1098,
+      1203
+    ],
+    "(2002).": [
+      543
+    ],
+    "Managing": [
+      544
+    ],
+    "system": [
+      548,
+      751
+    ],
+    "aligning": [
+      550
+    ],
+    "stocks": [
+      551
+    ],
+    "flows.": [
+      553
+    ],
+    "Management": [
+      556,
+      995
+    ],
+    "39(4),": [
+      558
+    ],
+    "437–469.": [
+      559
+    ],
+    "https://doi.org/10.1111/1467-6486.t01-1-00299": [
+      560
+    ],
+    "Cangialosi,": [
+      561
+    ],
+    "Odoardi,": [
+      564,
+      1195
+    ],
+    "C.": [
+      565,
+      797,
+      1168
+    ],
+    "flexible": [
+      568
+    ],
+    "leaders": [
+      569
+    ],
+    "followers:": [
+      572
+    ],
+    "multilevel": [
+      574,
+      878
+    ],
+    "psychological": [
+      580,
+      921
+    ],
+    "empowerment,": [
+      581
+    ],
+    "identification": [
+      583
+    ],
+    "behavior.": [
+      586
+    ],
+    "Military": [
+      587
+    ],
+    "1–14.": [
+      589
+    ],
+    "https://doi.org/10.1080/08995605.2026.2664919": [
+      590
+    ],
+    "Cegarra-Navarro,": [
+      591
+    ],
+    "Martelo-Landroguez,": [
+      595
+    ],
+    "memory": [
+      602
+    ],
+    "agility:": [
+      605
+    ],
+    "Testing": [
+      606
+    ],
+    "counter-knowledge": [
+      610
+    ],
+    "application.": [
+      613
+    ],
+    "21(3),": [
+      618
+    ],
+    "459–479.": [
+      619
+    ],
+    "https://doi.org/10.1016/j.jbusres.2019.11.045": [
+      620
+    ],
+    "Contreras,": [
+      621
+    ],
+    "Espinosa,": [
+      623
+    ],
+    "C.,": [
+      625,
+      1196
+    ],
+    "Dornberger,": [
+      627
+    ],
+    "U.": [
+      628,
+      831
+    ],
+    "(2022).": [
+      629,
+      1034
+    ],
+    "Innovational": [
+      630
+    ],
+    "Leadership:": [
+      631
+    ],
+    "new": [
+      633,
+      663,
+      804
+    ],
+    "construct": [
+      634
+    ],
+    "validation": [
+      636
+    ],
+    "scale": [
+      639
+    ],
+    "measure": [
+      641
+    ],
+    "it.": [
+      642
+    ],
+    "Estudios": [
+      643
+    ],
+    "Gerenciales,": [
+      644
+    ],
+    "38(163),": [
+      645
+    ],
+    "151–160.": [
+      646
+    ],
+    "Cui,": [
+      647
+    ],
+    "L.,": [
+      648
+    ],
+    "Mo,": [
+      650
+    ],
+    "How": [
+      653,
+      740,
+      1015,
+      1170
+    ],
+    "does": [
+      654,
+      741
+    ],
+    "supportive": [
+      655,
+      905
+    ],
+    "impact": [
+      657,
+      840
+    ],
+    "safety": [
+      659
+    ],
+    "behaviors": [
+      660
+    ],
+    "generation": [
+      664
+    ],
+    "construction": [
+      666
+    ],
+    "workers?.": [
+      667
+    ],
+    "Behavioral": [
+      668,
+      753
+    ],
+    "Sciences,": [
+      669,
+      754,
+      954
+    ],
+    "15(2),": [
+      670
+    ],
+    "110.": [
+      671
+    ],
+    "https://doi.org/10.3390/bs15020110": [
+      672
+    ],
+    "Dabić,": [
+      673
+    ],
+    "Stojčić,": [
+      675
+    ],
+    "Simić,": [
+      677
+    ],
+    "Potocan,": [
+      679
+    ],
+    "V.,": [
+      680
+    ],
+    "Slavković,": [
+      681
+    ],
+    "Nedelko,": [
+      684
+    ],
+    "Z.": [
+      685,
+      1068
+    ],
+    "micro": [
+      692
+    ],
+    "small": [
+      694,
+      1107
+    ],
+    "businesses:": [
+      695
+    ],
+    "entrepreneurial": [
+      700
+    ],
+    "leadership.": [
+      701,
+      787
+    ],
+    "Business": [
+      704,
+      789
+    ],
+    "123,": [
+      706
+    ],
+    "683–695.": [
+      707
+    ],
+    "https://doi.org/10.1016/j.jbusres.2020.10.013": [
+      708
+    ],
+    "Fatima,": [
+      709
+    ],
+    "N.": [
+      710,
+      861,
+      958
+    ],
+    "Energy": [
+      712
+    ],
+    "Sector": [
+      713,
+      1175
+    ],
+    "Inefficiencies,": [
+      714
+    ],
+    "Circular": [
+      715
+    ],
+    "Debt,": [
+      716
+    ],
+    "their": [
+      718,
+      839
+    ],
+    "Impact": [
+      719
+    ],
+    "Productivity": [
+      722
+    ],
+    "Advance": [
+      725,
+      852
+    ],
+    "Econometrics": [
+      728,
+      855
+    ],
+    "Finance,": [
+      730,
+      857
+    ],
+    "4(1),": [
+      731
+    ],
+    "1–12.": [
+      732
+    ],
+    "https://doi.org/10.63075/xfwans34": [
+      733
+    ],
+    "Gao,": [
+      734,
+      737
+    ],
+    "P.,": [
+      735
+    ],
+    "Y.": [
+      738
+    ],
+    "foster": [
+      744
+    ],
+    "cognitive–affective": [
+      749
+    ],
+    "processing": [
+      750
+    ],
+    "14(5),": [
+      755
+    ],
+    "362.": [
+      756
+    ],
+    "https://doi.org/10.3390/bs14050362": [
+      757
+    ],
+    "Guha,": [
+      758
+    ],
+    "Rabby,": [
+      760
+    ],
+    "Chowdhury,": [
+      765
+    ],
+    "Julee,": [
+      769
+    ],
+    "Enhancing": [
+      773
+    ],
+    "high-involvement": [
+      778
+    ],
+    "HRM:": [
+      779
+    ],
+    "Mediating": [
+      780
+    ],
+    "sharing": [
+      784
+    ],
+    "transformational": [
+      786
+    ],
+    "Future": [
+      788
+    ],
+    "Journal,": [
+      790
+    ],
+    "11(1),": [
+      791
+    ],
+    "59.": [
+      792
+    ],
+    "https://doi.org/10.1186/s43093-025-00482-1": [
+      793
+    ],
+    "Henseler,": [
+      794
+    ],
+    "J.,": [
+      795,
+      977,
+      1065
+    ],
+    "Ringle,": [
+      796
+    ],
+    "Sarstedt,": [
+      800
+    ],
+    "(2015).": [
+      802,
+      867,
+      959
+    ],
+    "criterion": [
+      805
+    ],
+    "assessing": [
+      807
+    ],
+    "discriminant": [
+      808
+    ],
+    "validity": [
+      809
+    ],
+    "variance-based": [
+      811
+    ],
+    "modeling.": [
+      814
+    ],
+    "Academy": [
+      818
+    ],
+    "Marketing": [
+      820
+    ],
+    "Science,": [
+      821
+    ],
+    "43(1),": [
+      822
+    ],
+    "115–135.": [
+      823
+    ],
+    "Ishrat,": [
+      824
+    ],
+    "Kamal,": [
+      826
+    ],
+    "Rehman,": [
+      829
+    ],
+    "determinants": [
+      834
+    ],
+    "exporting": [
+      836
+    ],
+    "profitability:": [
+      842
+    ],
+    "case": [
+      844
+    ],
+    "Estate": [
+      848
+    ],
+    "Hayatabad,": [
+      849
+    ],
+    "Khyber": [
+      850
+    ],
+    "Pakhtunkhwa.": [
+      851
+    ],
+    "3(3),": [
+      858
+    ],
+    "517–534.": [
+      859
+    ],
+    "Jaiswal,": [
+      860
+    ],
+    "Dhar,": [
+      864
+    ],
+    "L.": [
+      866,
+      1163
+    ],
+    "climate,": [
+      871
+    ],
+    "creative": [
+      872
+    ],
+    "self-efficacy": [
+      873
+    ],
+    "creativity:": [
+      876
+    ],
+    "study.": [
+      879
+    ],
+    "Hospitality": [
+      883
+    ],
+    "51,": [
+      885
+    ],
+    "30–41.": [
+      886
+    ],
+    "https://doi.org/10.1016/j.ijhm.2015.08.002": [
+      887
+    ],
+    "Jameel,": [
+      888
+    ],
+    "Sahito,": [
+      890
+    ],
+    "Guo,": [
+      892
+    ],
+    "W.,": [
+      893
+    ],
+    "Hussain,": [
+      894
+    ],
+    "Kanwel,": [
+      896
+    ],
+    "hospitality": [
+      908
+    ],
+    "green": [
+      910
+    ],
+    "empowerment.": [
+      922
+    ],
+    "1565408.": [
+      927
+    ],
+    "https://doi.org/10.3389/fpsyg.2025.1565408": [
+      928
+    ],
+    "I.,": [
+      930
+    ],
+    "Ullah,": [
+      934
+    ],
+    "K.": [
+      935
+    ],
+    "Sustainability": [
+      937
+    ],
+    "Face": [
+      940
+    ],
+    "Economic": [
+      942
+    ],
+    "Growth,": [
+      943
+    ],
+    "Financial": [
+      944
+    ],
+    "CO2": [
+      947
+    ],
+    "Emissions": [
+      948
+    ],
+    "Managerial": [
+      953
+    ],
+    "18(4),": [
+      955
+    ],
+    "47–66.": [
+      956
+    ],
+    "Kock,": [
+      957
+    ],
+    "Common": [
+      960
+    ],
+    "method": [
+      961
+    ],
+    "bias": [
+      962
+    ],
+    "PLS-SEM:": [
+      964
+    ],
+    "full": [
+      966
+    ],
+    "collinearity": [
+      967
+    ],
+    "assessment": [
+      968
+    ],
+    "approach.": [
+      969
+    ],
+    "E-Collaboration,": [
+      973
+    ],
+    "11(4),": [
+      974
+    ],
+    "1–10.": [
+      975
+    ],
+    "Liehr,": [
+      976
+    ],
+    "Hauff,": [
+      979
+    ],
+    "Promoting": [
+      982
+    ],
+    "behavior": [
+      986
+    ],
+    "innovation-specific": [
+      988
+    ],
+    "AMO-approach.": [
+      992
+    ],
+    "Organization,": [
+      997
+    ],
+    "31(1),": [
+      998
+    ],
+    "215–232.": [
+      999
+    ],
+    "https://doi.org/10.1017/jmo.2024.57": [
+      1000
+    ],
+    "Liu,": [
+      1001
+    ],
+    "Y.,": [
+      1002
+    ],
+    "Qu,": [
+      1003
+    ],
+    "X.,": [
+      1004
+    ],
+    "Lei,": [
+      1006
+    ],
+    "dark": [
+      1010
+    ],
+    "side": [
+      1011
+    ],
+    "team": [
+      1013,
+      1016,
+      1020
+    ],
+    "dynamics:": [
+      1014
+    ],
+    "differential": [
+      1017
+    ],
+    "atmosphere": [
+      1018
+    ],
+    "undermines": [
+      1019
+    ],
+    "creativity.": [
+      1021
+    ],
+    "17,": [
+      1025
+    ],
+    "1658508.": [
+      1026
+    ],
+    "https://doi.org/10.3389/fpsyg.2026.1658508": [
+      1027
+    ],
+    "Malibari,": [
+      1028
+    ],
+    "Bajaba,": [
+      1032
+    ],
+    "Entrepreneurial": [
+      1035
+    ],
+    "employees'": [
+      1038,
+      1049
+    ],
+    "sequential": [
+      1042
+    ],
+    "mediation": [
+      1043
+    ],
+    "analysis": [
+      1044
+    ],
+    "Knowledge,": [
+      1056
+    ],
+    "7(4),": [
+      1057
+    ],
+    "100255.": [
+      1058
+    ],
+    "https://doi.org/10.1016/j.jik.2022.100255": [
+      1059
+    ],
+    "Mehmood,": [
+      1060
+    ],
+    "Nazir,": [
+      1062,
+      1067
+    ],
+    "Fan,": [
+      1064
+    ],
+    "Navigating": [
+      1070
+    ],
+    "sustainability:": [
+      1071
+    ],
+    "government": [
+      1075
+    ],
+    "regulations": [
+      1076
+    ],
+    "commitment": [
+      1079
+    ],
+    "enhancing": [
+      1081
+    ],
+    "environmental": [
+      1082
+    ],
+    "performance": [
+      1083,
+      1104
+    ],
+    "Pakistan’s": [
+      1085
+    ],
+    "sector.": [
+      1087
+    ],
+    "Environment,": [
+      1088
+    ],
+    "Sustainability,": [
+      1091
+    ],
+    "1–30.": [
+      1092
+    ],
+    "https://doi.org/10.1007/s10668-024-05798-6": [
+      1093
+    ],
+    "Nakate,": [
+      1094
+    ],
+    "Kwonyike,": [
+      1097
+    ],
+    "medium": [
+      1109
+    ],
+    "enterprises": [
+      1110
+    ],
+    "Greater": [
+      1113
+    ],
+    "Kampala": [
+      1114
+    ],
+    "Metropolitan": [
+      1115
+    ],
+    "Area,": [
+      1116
+    ],
+    "Uganda:": [
+      1117
+    ],
+    "country": [
+      1120
+    ],
+    "African": [
+      1122
+    ],
+    "Quarterly": [
+      1123
+    ],
+    "Science": [
+      1125
+    ],
+    "Review,": [
+      1126,
+      1191
+    ],
+    "2(4),": [
+      1127
+    ],
+    "803–814.": [
+      1128
+    ],
+    "Newman,": [
+      1129
+    ],
+    "Round,": [
+      1131
+    ],
+    "Wang,": [
+      1133
+    ],
+    "Mount,": [
+      1136
+    ],
+    "climate:": [
+      1140
+    ],
+    "agenda": [
+      1148
+    ],
+    "future": [
+      1150
+    ],
+    "research.": [
+      1151
+    ],
+    "Occupational": [
+      1154
+    ],
+    "Organizational": [
+      1156
+    ],
+    "93(1),": [
+      1158
+    ],
+    "73–109.": [
+      1159
+    ],
+    "Nguyen,": [
+      1160
+    ],
+    "Tuan,": [
+      1162
+    ],
+    "T.,": [
+      1164
+    ],
+    "Khai,": [
+      1166
+    ],
+    "D.": [
+      1167
+    ],
+    "Illegitimate": [
+      1171
+    ],
+    "Tasks": [
+      1172
+    ],
+    "Inhibit": [
+      1173
+    ],
+    "Public": [
+      1174,
+      1189
+    ],
+    "Employees'": [
+      1176
+    ],
+    "Innovative": [
+      1177
+    ],
+    "Work": [
+      1178
+    ],
+    "Behavior:": [
+      1179
+    ],
+    "Roles": [
+      1181
+    ],
+    "Cognitive": [
+      1183
+    ],
+    "Flexibility": [
+      1184
+    ],
+    "Trust": [
+      1186
+    ],
+    "Leaders.": [
+      1188
+    ],
+    "Administration": [
+      1190
+    ],
+    "86(2),": [
+      1192
+    ],
+    "445–458.": [
+      1193
+    ],
+    "https://doi.org/10.1111/puar.70015": [
+      1194
+    ],
+    "Battistelli,": [
+      1197
+    ],
+    "Montani,": [
+      1199
+    ],
+    "Peiró,": [
+      1202
+    ],
+    "(2019).": [
+      1205
+    ],
+    "Affective": [
+      1206
+    ],
+    "commitment,": [
+      1207
+    ],
+    "participative": [
+      1208
+    ],
+    "employ": [
+      1211
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-12T1724Z",
+    "discovered_on": "2026-12-12",
+    "source": "openalex",
+    "facet": "F2",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22generative+AI%22+OR+%22generative+artificial+intelligence%22+OR+%22AI+assistant%22+OR+%22AI+adoption%22+OR+%22human-AI+collaboration%22+OR+%22AI+anxiety%22+OR+%22AI+awareness%22+OR+%22algorithmic+management%22+OR+%22generative+KI%22+OR+%22k%C3%BCnstliche+Intelligenz%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-12-05%2Cto_publication_date%3A2026-12-12%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "met",
+      "facet": "not_met",
+      "impact": "not_met",
+      "digital_lever": "not_met"
+    },
+    "exclusion_signals": [],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

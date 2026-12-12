@@ -1,0 +1,544 @@
+{
+  "id": "C-W7248843092",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7248843092",
+  "title": "WOMEN'S WORKERS' RIGHTS IN THE GIG ECONOMY: RECONSTRUCTION OF IJARAH AL-A'MAL CONTRACTS FOR PROTECTION AND JUSTICE IN INDONESIA",
+  "authors": [
+    "Azura Intan Aini",
+    "Ramadhan Razali"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-08",
+  "type": "article",
+  "language": "en",
+  "doi": "10.22373/10796",
+  "url": "https://doi.org/10.22373/10796",
+  "found_on": "Al-Mudharabah Jurnal Ekonomi dan Keuangan Syariah",
+  "abstract_inverted_index": {
+    "The": [
+      0,
+      98
+    ],
+    "rapid": [
+      1
+    ],
+    "expansion": [
+      2
+    ],
+    "of": [
+      3,
+      11,
+      28,
+      43,
+      56,
+      105,
+      119,
+      125
+    ],
+    "Indonesia’s": [
+      4
+    ],
+    "gig": [
+      5
+    ],
+    "economy": [
+      6
+    ],
+    "has": [
+      7
+    ],
+    "drawn": [
+      8
+    ],
+    "increasing": [
+      9
+    ],
+    "numbers": [
+      10
+    ],
+    "women": [
+      12
+    ],
+    "into": [
+      13,
+      146
+    ],
+    "app-based": [
+      14
+    ],
+    "work;": [
+      15
+    ],
+    "however,": [
+      16
+    ],
+    "\"partnership\"": [
+      17
+    ],
+    "classifications": [
+      18
+    ],
+    "exclude": [
+      19
+    ],
+    "them": [
+      20
+    ],
+    "from": [
+      21
+    ],
+    "statutory": [
+      22
+    ],
+    "protection": [
+      23,
+      187
+    ],
+    "under": [
+      24
+    ],
+    "Law": [
+      25
+    ],
+    "Number": [
+      26
+    ],
+    "13": [
+      27
+    ],
+    "2003": [
+      29
+    ],
+    "on": [
+      30
+    ],
+    "Manpower.": [
+      31
+    ],
+    "Consequently,": [
+      32
+    ],
+    "female": [
+      33
+    ],
+    "platform": [
+      34,
+      96
+    ],
+    "workers": [
+      35
+    ],
+    "face": [
+      36
+    ],
+    "structural": [
+      37
+    ],
+    "vulnerabilities": [
+      38
+    ],
+    "due": [
+      39
+    ],
+    "to": [
+      40,
+      64,
+      184
+    ],
+    "the": [
+      41,
+      54,
+      57,
+      103
+    ],
+    "absence": [
+      42
+    ],
+    "menstrual": [
+      44
+    ],
+    "leave,": [
+      45,
+      47
+    ],
+    "maternity": [
+      46
+    ],
+    "and": [
+      48,
+      82,
+      94,
+      113,
+      121,
+      135,
+      189
+    ],
+    "health": [
+      49,
+      137
+    ],
+    "insurance.": [
+      50
+    ],
+    "This": [
+      51
+    ],
+    "article": [
+      52
+    ],
+    "examines": [
+      53
+    ],
+    "reconstruction": [
+      55
+    ],
+    "ijārah": [
+      58
+    ],
+    "al-a‘māl": [
+      59
+    ],
+    "contract": [
+      60
+    ],
+    "in": [
+      61,
+      165,
+      194
+    ],
+    "Islamic": [
+      62,
+      88,
+      191
+    ],
+    "law": [
+      63
+    ],
+    "accommodate": [
+      65
+    ],
+    "gender-responsive": [
+      66,
+      181
+    ],
+    "labor": [
+      67,
+      92,
+      192
+    ],
+    "protections": [
+      68
+    ],
+    "within": [
+      69
+    ],
+    "non-standard": [
+      70
+    ],
+    "work": [
+      71,
+      160
+    ],
+    "arrangements.": [
+      72
+    ],
+    "Employing": [
+      73
+    ],
+    "a": [
+      74,
+      127,
+      158,
+      180
+    ],
+    "normative": [
+      75,
+      128
+    ],
+    "legal": [
+      76,
+      89,
+      186
+    ],
+    "research": [
+      77
+    ],
+    "method": [
+      78
+    ],
+    "with": [
+      79
+    ],
+    "statutory,": [
+      80
+    ],
+    "conceptual,": [
+      81
+    ],
+    "socio-legal": [
+      83
+    ],
+    "approaches,": [
+      84
+    ],
+    "this": [
+      85,
+      177
+    ],
+    "study": [
+      86,
+      178
+    ],
+    "analyzes": [
+      87
+    ],
+    "sources,": [
+      90
+    ],
+    "Indonesian": [
+      91
+    ],
+    "regulations,": [
+      93
+    ],
+    "digital": [
+      95,
+      174,
+      196
+    ],
+    "governance.": [
+      97
+    ],
+    "findings": [
+      99
+    ],
+    "demonstrate": [
+      100
+    ],
+    "that": [
+      101,
+      152
+    ],
+    "integrating": [
+      102
+    ],
+    "principles": [
+      104
+    ],
+    "ujrah": [
+      106
+    ],
+    "al-mithl": [
+      107
+    ],
+    "(equitable": [
+      108
+    ],
+    "wage),": [
+      109
+    ],
+    "substantive": [
+      110
+    ],
+    "justice": [
+      111
+    ],
+    "(‘adl),": [
+      112
+    ],
+    "maqāṣid": [
+      114
+    ],
+    "al-sharī‘ah—specifically": [
+      115
+    ],
+    "ḥifẓ": [
+      116,
+      122
+    ],
+    "al-nafs": [
+      117
+    ],
+    "(protection": [
+      118,
+      124
+    ],
+    "life)": [
+      120
+    ],
+    "al-nasl": [
+      123
+    ],
+    "lineage)—provides": [
+      126
+    ],
+    "foundation": [
+      129
+    ],
+    "for": [
+      130,
+      144
+    ],
+    "formulating": [
+      131
+    ],
+    "biological": [
+      132,
+      153
+    ],
+    "leave": [
+      133,
+      154
+    ],
+    "clauses": [
+      134,
+      141
+    ],
+    "ta‘āwun-based": [
+      136
+    ],
+    "coverage.": [
+      138
+    ],
+    "Technically,": [
+      139
+    ],
+    "these": [
+      140
+    ],
+    "are": [
+      142
+    ],
+    "designed": [
+      143
+    ],
+    "integration": [
+      145
+    ],
+    "platforms'": [
+      147
+    ],
+    "algorithmic": [
+      148
+    ],
+    "management": [
+      149
+    ],
+    "systems": [
+      150
+    ],
+    "so": [
+      151
+    ],
+    "is": [
+      155
+    ],
+    "recognized": [
+      156
+    ],
+    "as": [
+      157
+    ],
+    "protected": [
+      159
+    ],
+    "status": [
+      161
+    ],
+    "without": [
+      162
+    ],
+    "triggering": [
+      163
+    ],
+    "penalties": [
+      164
+    ],
+    "performance": [
+      166
+    ],
+    "evaluations": [
+      167
+    ],
+    "or": [
+      168
+    ],
+    "task": [
+      169
+    ],
+    "allocation.": [
+      170
+    ],
+    "Moving": [
+      171
+    ],
+    "beyond": [
+      172
+    ],
+    "generic": [
+      173
+    ],
+    "sharia": [
+      175
+    ],
+    "frameworks,": [
+      176
+    ],
+    "offers": [
+      179
+    ],
+    "contractual": [
+      182
+    ],
+    "mechanism": [
+      183
+    ],
+    "bridge": [
+      185
+    ],
+    "gaps": [
+      188
+    ],
+    "advance": [
+      190
+    ],
+    "jurisprudence": [
+      193
+    ],
+    "Indonesia's": [
+      195
+    ],
+    "economy.": [
+      197
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-12T1724Z",
+    "discovered_on": "2026-12-12",
+    "source": "openalex",
+    "facet": "F2",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22generative+AI%22+OR+%22generative+artificial+intelligence%22+OR+%22AI+assistant%22+OR+%22AI+adoption%22+OR+%22human-AI+collaboration%22+OR+%22AI+anxiety%22+OR+%22AI+awareness%22+OR+%22algorithmic+management%22+OR+%22generative+KI%22+OR+%22k%C3%BCnstliche+Intelligenz%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-12-05%2Cto_publication_date%3A2026-12-12%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "not_met",
+      "facet": "unclear",
+      "impact": "not_met",
+      "digital_lever": "not_met"
+    },
+    "exclusion_signals": [
+      "wrong_population"
+    ],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

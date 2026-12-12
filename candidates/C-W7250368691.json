@@ -1,0 +1,555 @@
+{
+  "id": "C-W7250368691",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7250368691",
+  "title": "Intelligent HR Process Automation and AI-Enabled Workforce Management: A Governance-Oriented Framework for Enterprise Digital Transformation",
+  "authors": [
+    "Arafa Suliman"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-10",
+  "type": "article",
+  "language": "en",
+  "doi": "10.64388/ire1726686",
+  "url": "https://doi.org/10.64388/ire1726686",
+  "found_on": "Iconic Research and Engineering Journals",
+  "abstract_inverted_index": {
+    "Enterprise": [
+      0
+    ],
+    "workforce": [
+      1,
+      83,
+      98
+    ],
+    "management": [
+      2
+    ],
+    "platforms": [
+      3
+    ],
+    "increasingly": [
+      4
+    ],
+    "combine": [
+      5
+    ],
+    "transactional": [
+      6
+    ],
+    "automation,": [
+      7
+    ],
+    "predictive": [
+      8
+    ],
+    "analytics": [
+      9
+    ],
+    "and": [
+      10,
+      27,
+      53,
+      60,
+      71,
+      74,
+      86,
+      104,
+      113,
+      125,
+      139,
+      152,
+      180,
+      191
+    ],
+    "generative": [
+      11,
+      72
+    ],
+    "artificial": [
+      12
+    ],
+    "intelligence": [
+      13
+    ],
+    "(AI).": [
+      14
+    ],
+    "The": [
+      15,
+      89,
+      159,
+      171
+    ],
+    "integration": [
+      16
+    ],
+    "of": [
+      17,
+      30,
+      41,
+      182,
+      193
+    ],
+    "these": [
+      18,
+      76
+    ],
+    "capabilities": [
+      19,
+      77
+    ],
+    "raises": [
+      20
+    ],
+    "questions": [
+      21
+    ],
+    "about": [
+      22
+    ],
+    "process": [
+      23
+    ],
+    "coordination,": [
+      24
+    ],
+    "decision": [
+      25,
+      121
+    ],
+    "authority": [
+      26
+    ],
+    "the": [
+      28,
+      46,
+      189,
+      194
+    ],
+    "governance": [
+      29
+    ],
+    "employment": [
+      31
+    ],
+    "outcomes.": [
+      32
+    ],
+    "This": [
+      33
+    ],
+    "conceptual": [
+      34,
+      164
+    ],
+    "paper": [
+      35
+    ],
+    "synthesises": [
+      36
+    ],
+    "a": [
+      37,
+      92,
+      114,
+      162,
+      183
+    ],
+    "purposively": [
+      38
+    ],
+    "selected": [
+      39
+    ],
+    "set": [
+      40
+    ],
+    "30": [
+      42
+    ],
+    "scholarly": [
+      43
+    ],
+    "publications": [
+      44
+    ],
+    "from": [
+      45
+    ],
+    "original": [
+      47
+    ],
+    "review,": [
+      48
+    ],
+    "predominantly": [
+      49
+    ],
+    "published": [
+      50
+    ],
+    "between": [
+      51
+    ],
+    "2020": [
+      52
+    ],
+    "2025,": [
+      54
+    ],
+    "supplemented": [
+      55
+    ],
+    "by": [
+      56
+    ],
+    "targeted": [
+      57
+    ],
+    "recent": [
+      58
+    ],
+    "scholarship": [
+      59
+    ],
+    "Saudi": [
+      61,
+      127
+    ],
+    "policy": [
+      62
+    ],
+    "sources.": [
+      63
+    ],
+    "It": [
+      64,
+      107
+    ],
+    "distinguishes": [
+      65
+    ],
+    "deterministic": [
+      66
+    ],
+    "workflow": [
+      67
+    ],
+    "execution,": [
+      68
+    ],
+    "probabilistic": [
+      69
+    ],
+    "inference": [
+      70
+    ],
+    "assistance,": [
+      73
+    ],
+    "relates": [
+      75
+    ],
+    "to": [
+      78,
+      177
+    ],
+    "recruitment,": [
+      79
+    ],
+    "employee": [
+      80,
+      123
+    ],
+    "services,": [
+      81
+    ],
+    "payroll,": [
+      82
+    ],
+    "planning,": [
+      84
+    ],
+    "learning": [
+      85
+    ],
+    "performance": [
+      87
+    ],
+    "management.": [
+      88
+    ],
+    "synthesis": [
+      90
+    ],
+    "proposes": [
+      91
+    ],
+    "governance-oriented": [
+      93
+    ],
+    "framework": [
+      94
+    ],
+    "that": [
+      95
+    ],
+    "links": [
+      96
+    ],
+    "authoritative": [
+      97
+    ],
+    "records,": [
+      99
+    ],
+    "event": [
+      100
+    ],
+    "orchestration,": [
+      101
+    ],
+    "technology": [
+      102
+    ],
+    "selection": [
+      103
+    ],
+    "risk-sensitive": [
+      105
+    ],
+    "authorisation.": [
+      106
+    ],
+    "further": [
+      108
+    ],
+    "identifies": [
+      109
+    ],
+    "four": [
+      110
+    ],
+    "testable": [
+      111
+    ],
+    "propositions": [
+      112
+    ],
+    "multidimensional": [
+      115
+    ],
+    "evaluation": [
+      116
+    ],
+    "approach": [
+      117
+    ],
+    "encompassing": [
+      118
+    ],
+    "operational": [
+      119
+    ],
+    "performance,": [
+      120
+    ],
+    "quality,": [
+      122
+    ],
+    "experience": [
+      124
+    ],
+    "accountability.": [
+      126
+    ],
+    "Arabian": [
+      128
+    ],
+    "enterprises": [
+      129
+    ],
+    "provide": [
+      130
+    ],
+    "an": [
+      131,
+      167
+    ],
+    "illustrative": [
+      132
+    ],
+    "implementation": [
+      133
+    ],
+    "context,": [
+      134
+    ],
+    "including": [
+      135
+    ],
+    "multilingual": [
+      136
+    ],
+    "service": [
+      137
+    ],
+    "delivery": [
+      138
+    ],
+    "personal": [
+      140
+    ],
+    "data": [
+      141
+    ],
+    "governance.": [
+      142
+    ],
+    "A": [
+      143
+    ],
+    "prospective": [
+      144
+    ],
+    "validation": [
+      145
+    ],
+    "protocol": [
+      146
+    ],
+    "specifies": [
+      147
+    ],
+    "comparison": [
+      148
+    ],
+    "conditions,": [
+      149
+    ],
+    "outcome": [
+      150
+    ],
+    "measures": [
+      151
+    ],
+    "safeguards": [
+      153
+    ],
+    "for": [
+      154
+    ],
+    "enterprise": [
+      155
+    ],
+    "HR": [
+      156
+    ],
+    "information": [
+      157
+    ],
+    "systems.": [
+      158
+    ],
+    "contribution": [
+      160
+    ],
+    "is": [
+      161
+    ],
+    "platform-level": [
+      163
+    ],
+    "synthesis,": [
+      165
+    ],
+    "not": [
+      166
+    ],
+    "empirically": [
+      168
+    ],
+    "validated": [
+      169
+    ],
+    "model.": [
+      170
+    ],
+    "bounded": [
+      172
+    ],
+    "source": [
+      173
+    ],
+    "selection,": [
+      174
+    ],
+    "variable": [
+      175
+    ],
+    "access": [
+      176
+    ],
+    "full": [
+      178
+    ],
+    "texts": [
+      179
+    ],
+    "absence": [
+      181
+    ],
+    "reproducible": [
+      184
+    ],
+    "historical": [
+      185
+    ],
+    "search": [
+      186
+    ],
+    "log": [
+      187
+    ],
+    "limit": [
+      188
+    ],
+    "strength": [
+      190
+    ],
+    "generalisability": [
+      192
+    ],
+    "findings.": [
+      195
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-12T1724Z",
+    "discovered_on": "2026-12-12",
+    "source": "openalex",
+    "facet": "F2",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22generative+AI%22+OR+%22generative+artificial+intelligence%22+OR+%22AI+assistant%22+OR+%22AI+adoption%22+OR+%22human-AI+collaboration%22+OR+%22AI+anxiety%22+OR+%22AI+awareness%22+OR+%22algorithmic+management%22+OR+%22generative+KI%22+OR+%22k%C3%BCnstliche+Intelligenz%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-12-05%2Cto_publication_date%3A2026-12-12%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "unclear",
+      "facet": "met",
+      "impact": "not_met",
+      "digital_lever": "not_met"
+    },
+    "exclusion_signals": [],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

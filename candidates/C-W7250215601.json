@@ -1,0 +1,793 @@
+{
+  "id": "C-W7250215601",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7250215601",
+  "title": "THE ROLE OF ARTIFICIAL INTELLIGENCE IN MODERN BUSINESS",
+  "authors": [
+    "Sharmin Akhter",
+    "Tayaba Akter"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-10",
+  "type": "article",
+  "language": "en",
+  "doi": "10.68263/bjar-8csd344s",
+  "url": "https://doi.org/10.68263/bjar-8csd344s",
+  "found_on": "British Journal of Advanced Research",
+  "abstract_inverted_index": {
+    "Artificial": [
+      0,
+      38
+    ],
+    "Intelligence": [
+      1,
+      40
+    ],
+    "(AI)": [
+      2
+    ],
+    "has": [
+      3
+    ],
+    "emerged": [
+      4
+    ],
+    "as": [
+      5,
+      60,
+      288
+    ],
+    "a": [
+      6,
+      77,
+      289
+    ],
+    "pivotal": [
+      7
+    ],
+    "driver": [
+      8
+    ],
+    "of": [
+      9,
+      37,
+      80
+    ],
+    "contemporary": [
+      10
+    ],
+    "business": [
+      11,
+      294
+    ],
+    "transformation,": [
+      12
+    ],
+    "enabling": [
+      13
+    ],
+    "organisations": [
+      14,
+      126
+    ],
+    "to": [
+      15,
+      34,
+      85,
+      127,
+      163,
+      191,
+      265
+    ],
+    "enhance": [
+      16,
+      150
+    ],
+    "operational": [
+      17,
+      183
+    ],
+    "efficiency,": [
+      18
+    ],
+    "decision-making,": [
+      19
+    ],
+    "innovation,": [
+      20,
+      216,
+      280
+    ],
+    "and": [
+      21,
+      53,
+      64,
+      71,
+      90,
+      109,
+      116,
+      129,
+      145,
+      176,
+      185,
+      199,
+      207,
+      217,
+      232,
+      244,
+      250,
+      263,
+      271,
+      283
+    ],
+    "competitive": [
+      22
+    ],
+    "advantage.": [
+      23
+    ],
+    "Its": [
+      24,
+      97
+    ],
+    "applications": [
+      25,
+      58,
+      98,
+      149
+    ],
+    "range": [
+      26
+    ],
+    "from": [
+      27,
+      87
+    ],
+    "Narrow": [
+      28,
+      42,
+      81
+    ],
+    "AI,": [
+      29,
+      82
+    ],
+    "designed": [
+      30
+    ],
+    "for": [
+      31,
+      213,
+      292
+    ],
+    "specific": [
+      32
+    ],
+    "tasks,": [
+      33
+    ],
+    "emerging": [
+      35,
+      206
+    ],
+    "concepts": [
+      36
+    ],
+    "General": [
+      39
+    ],
+    "(AGI).": [
+      41
+    ],
+    "AI": [
+      43,
+      226,
+      258,
+      274,
+      287
+    ],
+    "is": [
+      44
+    ],
+    "extensively": [
+      45
+    ],
+    "integrated": [
+      46
+    ],
+    "into": [
+      47
+    ],
+    "customer": [
+      48,
+      104,
+      136,
+      151,
+      281
+    ],
+    "service,": [
+      49
+    ],
+    "marketing,": [
+      50
+    ],
+    "finance,": [
+      51
+    ],
+    "logistics,": [
+      52
+    ],
+    "human": [
+      54,
+      131,
+      186
+    ],
+    "resource": [
+      55,
+      118
+    ],
+    "management": [
+      56
+    ],
+    "through": [
+      57
+    ],
+    "such": [
+      59
+    ],
+    "chatbots,": [
+      61
+    ],
+    "recommendation": [
+      62
+    ],
+    "systems,": [
+      63
+    ],
+    "fraud": [
+      65
+    ],
+    "detection,": [
+      66
+    ],
+    "thereby": [
+      67
+    ],
+    "improving": [
+      68
+    ],
+    "accuracy,": [
+      69
+    ],
+    "responsiveness,": [
+      70
+    ],
+    "cost": [
+      72
+    ],
+    "efficiency.": [
+      73
+    ],
+    "Machine": [
+      74
+    ],
+    "Learning": [
+      75
+    ],
+    "(ML),": [
+      76
+    ],
+    "major": [
+      78
+    ],
+    "component": [
+      79
+    ],
+    "enables": [
+      83,
+      125,
+      189
+    ],
+    "systems": [
+      84
+    ],
+    "learn": [
+      86
+    ],
+    "historical": [
+      88
+    ],
+    "data": [
+      89,
+      172
+    ],
+    "generate": [
+      91,
+      130
+    ],
+    "predictive": [
+      92,
+      100
+    ],
+    "insights": [
+      93
+    ],
+    "without": [
+      94
+    ],
+    "explicit": [
+      95
+    ],
+    "programming.": [
+      96
+    ],
+    "in": [
+      99
+    ],
+    "analytics,": [
+      101
+    ],
+    "demand": [
+      102
+    ],
+    "forecasting,": [
+      103
+    ],
+    "segmentation,": [
+      105
+    ],
+    "pricing,": [
+      106
+    ],
+    "risk": [
+      107
+    ],
+    "assessment,": [
+      108
+    ],
+    "supply": [
+      110
+    ],
+    "chain": [
+      111
+    ],
+    "optimisation": [
+      112
+    ],
+    "facilitate": [
+      113,
+      266
+    ],
+    "data-driven": [
+      114
+    ],
+    "decision-making": [
+      115
+    ],
+    "improved": [
+      117
+    ],
+    "allocation.": [
+      119
+    ],
+    "Similarly,": [
+      120
+    ],
+    "Natural": [
+      121
+    ],
+    "Language": [
+      122
+    ],
+    "Processing": [
+      123
+    ],
+    "(NLP)": [
+      124
+    ],
+    "interpret": [
+      128
+    ],
+    "language,": [
+      132
+    ],
+    "supporting": [
+      133
+    ],
+    "sentiment": [
+      134
+    ],
+    "analysis,": [
+      135
+    ],
+    "feedback": [
+      137
+    ],
+    "evaluation,": [
+      138
+    ],
+    "virtual": [
+      139
+    ],
+    "assistance,": [
+      140
+    ],
+    "automated": [
+      141
+    ],
+    "reporting,": [
+      142
+    ],
+    "document": [
+      143
+    ],
+    "processing,": [
+      144
+    ],
+    "contract": [
+      146
+    ],
+    "analysis.": [
+      147
+    ],
+    "These": [
+      148
+    ],
+    "engagement": [
+      152
+    ],
+    "while": [
+      153
+    ],
+    "reducing": [
+      154,
+      180
+    ],
+    "administrative": [
+      155
+    ],
+    "workloads.": [
+      156
+    ],
+    "Robotic": [
+      157
+    ],
+    "Process": [
+      158
+    ],
+    "Automation": [
+      159
+    ],
+    "(RPA)": [
+      160
+    ],
+    "further": [
+      161
+    ],
+    "contributes": [
+      162
+    ],
+    "organisational": [
+      164,
+      218,
+      278
+    ],
+    "efficiency": [
+      165
+    ],
+    "by": [
+      166
+    ],
+    "automating": [
+      167
+    ],
+    "repetitive,": [
+      168
+    ],
+    "rule-based": [
+      169
+    ],
+    "activities,": [
+      170
+    ],
+    "including": [
+      171
+    ],
+    "entry,": [
+      173
+    ],
+    "invoicing,": [
+      174
+    ],
+    "payroll,": [
+      175
+    ],
+    "order": [
+      177
+    ],
+    "processing.": [
+      178
+    ],
+    "By": [
+      179
+    ],
+    "processing": [
+      181
+    ],
+    "time,": [
+      182
+    ],
+    "costs,": [
+      184
+    ],
+    "error,": [
+      187
+    ],
+    "RPA": [
+      188
+    ],
+    "employees": [
+      190
+    ],
+    "concentrate": [
+      192
+    ],
+    "on": [
+      193
+    ],
+    "higher-value": [
+      194
+    ],
+    "activities": [
+      195
+    ],
+    "requiring": [
+      196
+    ],
+    "creativity,": [
+      197
+    ],
+    "judgement,": [
+      198
+    ],
+    "strategic": [
+      200,
+      214
+    ],
+    "capabilities.": [
+      201
+    ],
+    "Although": [
+      202
+    ],
+    "AGI": [
+      203
+    ],
+    "remains": [
+      204
+    ],
+    "an": [
+      205
+    ],
+    "unrealized": [
+      208
+    ],
+    "prospect,": [
+      209
+    ],
+    "its": [
+      210
+    ],
+    "potential": [
+      211
+    ],
+    "implications": [
+      212
+    ],
+    "management,": [
+      215
+    ],
+    "leadership": [
+      219
+    ],
+    "warrant": [
+      220
+    ],
+    "continued": [
+      221
+    ],
+    "consideration.": [
+      222
+    ],
+    "Despite": [
+      223
+    ],
+    "these": [
+      224
+    ],
+    "benefits,": [
+      225
+    ],
+    "adoption": [
+      227
+    ],
+    "presents": [
+      228
+    ],
+    "significant": [
+      229
+    ],
+    "ethical,": [
+      230
+    ],
+    "organisational,": [
+      231
+    ],
+    "technological": [
+      233
+    ],
+    "challenges.": [
+      234
+    ],
+    "Data": [
+      235
+    ],
+    "privacy,": [
+      236
+    ],
+    "algorithmic": [
+      237
+    ],
+    "bias,": [
+      238
+    ],
+    "transparency,": [
+      239
+    ],
+    "accountability,": [
+      240
+    ],
+    "cybersecurity,": [
+      241
+    ],
+    "workforce": [
+      242,
+      267
+    ],
+    "displacement,": [
+      243
+    ],
+    "implementation": [
+      245
+    ],
+    "costs": [
+      246
+    ],
+    "require": [
+      247
+    ],
+    "effective": [
+      248
+    ],
+    "governance": [
+      249
+    ],
+    "regulatory": [
+      251
+    ],
+    "compliance.": [
+      252
+    ],
+    "Organisations": [
+      253
+    ],
+    "must": [
+      254
+    ],
+    "therefore": [
+      255
+    ],
+    "prioritise": [
+      256
+    ],
+    "responsible": [
+      257
+    ],
+    "practices": [
+      259
+    ],
+    "alongside": [
+      260
+    ],
+    "employee": [
+      261
+    ],
+    "reskilling": [
+      262
+    ],
+    "upskilling": [
+      264
+    ],
+    "adaptation.": [
+      268
+    ],
+    "Overall,": [
+      269
+    ],
+    "strategically": [
+      270
+    ],
+    "responsibly": [
+      272
+    ],
+    "integrating": [
+      273
+    ],
+    "technologies": [
+      275
+    ],
+    "can": [
+      276
+    ],
+    "strengthen": [
+      277
+    ],
+    "resilience,": [
+      279
+    ],
+    "value,": [
+      282
+    ],
+    "sustainable": [
+      284
+    ],
+    "competitiveness,": [
+      285
+    ],
+    "positioning": [
+      286
+    ],
+    "critical": [
+      290
+    ],
+    "capability": [
+      291
+    ],
+    "long-term": [
+      293
+    ],
+    "success.": [
+      295
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-12T1724Z",
+    "discovered_on": "2026-12-12",
+    "source": "openalex",
+    "facet": "F2",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22generative+AI%22+OR+%22generative+artificial+intelligence%22+OR+%22AI+assistant%22+OR+%22AI+adoption%22+OR+%22human-AI+collaboration%22+OR+%22AI+anxiety%22+OR+%22AI+awareness%22+OR+%22algorithmic+management%22+OR+%22generative+KI%22+OR+%22k%C3%BCnstliche+Intelligenz%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-12-05%2Cto_publication_date%3A2026-12-12%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "unclear",
+      "facet": "unclear",
+      "impact": "unclear",
+      "digital_lever": "unclear"
+    },
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Recommend rejection",
+    "reason": "This is a broad overview of how AI, including machine learning, language processing, robotic process automation and possible future general AI, is used across business functions. It also covers the governance and ethical challenges of adopting AI. The study does not examine employees at work or any psychological, performance or usage effect on them. Its outcomes are organisational efficiency, cost and competitiveness, so the work_context and impact criteria are not met, and the three criteria screening left unclear (facet, impact, digital_lever) do not resolve in its favour either. Employees appear only in passing, in remarks on workforce displacement and reskilling, and displacement concerns fall under the scope's exclusion on job-loss fear. The remedy test points to corporate strategy and governance, not to the provided digital workplace. No caution applies: the abstract names no sample, region or industry."
+  },
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

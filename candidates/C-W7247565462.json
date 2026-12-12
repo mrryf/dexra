@@ -1,0 +1,440 @@
+{
+  "id": "C-W7247565462",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7247565462",
+  "title": "Artificial intelligence for social work: a scoping review",
+  "authors": [
+    "Bart Gajderowicz",
+    "Mark S. Fox"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-07",
+  "type": "article",
+  "language": "en",
+  "doi": "10.1332/27551768y2026d000000105",
+  "url": "https://doi.org/10.1332/27551768y2026d000000105",
+  "found_on": "European Social Work Research",
+  "abstract_inverted_index": {
+    "Artificial": [
+      0
+    ],
+    "intelligence": [
+      1
+    ],
+    "(AI)": [
+      2
+    ],
+    "use": [
+      3,
+      136
+    ],
+    "in": [
+      4,
+      28,
+      46,
+      59,
+      70,
+      141
+    ],
+    "social": [
+      5,
+      47,
+      60,
+      68,
+      154
+    ],
+    "work": [
+      6
+    ],
+    "practice,": [
+      7
+    ],
+    "education,": [
+      8
+    ],
+    "administration": [
+      9
+    ],
+    "and": [
+      10,
+      17,
+      26,
+      54,
+      62,
+      75,
+      101,
+      110,
+      120,
+      133,
+      145,
+      156
+    ],
+    "policy": [
+      11,
+      111
+    ],
+    "is": [
+      12,
+      64
+    ],
+    "expanding": [
+      13
+    ],
+    "through": [
+      14
+    ],
+    "generative": [
+      15
+    ],
+    "AI": [
+      16,
+      42,
+      58,
+      71,
+      90,
+      116,
+      150
+    ],
+    "decision-support": [
+      18
+    ],
+    "systems,": [
+      19
+    ],
+    "but": [
+      20,
+      123
+    ],
+    "these": [
+      21
+    ],
+    "tools": [
+      22
+    ],
+    "can": [
+      23
+    ],
+    "be": [
+      24
+    ],
+    "opaque": [
+      25
+    ],
+    "risky": [
+      27
+    ],
+    "high-stakes,": [
+      29
+    ],
+    "data-poor,": [
+      30
+    ],
+    "value-laden": [
+      31
+    ],
+    "or": [
+      32
+    ],
+    "context-sensitive": [
+      33
+    ],
+    "decisions.": [
+      34
+    ],
+    "This": [
+      35
+    ],
+    "scoping": [
+      36
+    ],
+    "review": [
+      37,
+      109
+    ],
+    "addresses": [
+      38
+    ],
+    "three": [
+      39
+    ],
+    "questions:": [
+      40
+    ],
+    "‘What": [
+      41,
+      49,
+      63
+    ],
+    "methods": [
+      43
+    ],
+    "are": [
+      44,
+      50
+    ],
+    "applied": [
+      45
+    ],
+    "work?’;": [
+      48,
+      61
+    ],
+    "the": [
+      51,
+      65
+    ],
+    "risks,": [
+      52
+    ],
+    "limitations": [
+      53
+    ],
+    "constraints": [
+      55
+    ],
+    "of": [
+      56,
+      67
+    ],
+    "using": [
+      57,
+      85
+    ],
+    "role": [
+      66
+    ],
+    "workers": [
+      69,
+      155
+    ],
+    "development,": [
+      72
+    ],
+    "evaluation,": [
+      73
+    ],
+    "governance": [
+      74
+    ],
+    "adoption?’": [
+      76
+    ],
+    "We": [
+      77
+    ],
+    "searched": [
+      78
+    ],
+    "Google": [
+      79
+    ],
+    "Scholar": [
+      80
+    ],
+    "from": [
+      81
+    ],
+    "2020": [
+      82
+    ],
+    "to": [
+      83
+    ],
+    "2026": [
+      84
+    ],
+    "14": [
+      86
+    ],
+    "queries": [
+      87
+    ],
+    "covering": [
+      88
+    ],
+    "16": [
+      89
+    ],
+    "technologies.": [
+      91
+    ],
+    "From": [
+      92
+    ],
+    "17,598": [
+      93
+    ],
+    "records,": [
+      94
+    ],
+    "2,327": [
+      95
+    ],
+    "were": [
+      96
+    ],
+    "retained": [
+      97
+    ],
+    "for": [
+      98,
+      103,
+      153
+    ],
+    "Tier-1": [
+      99
+    ],
+    "mapping": [
+      100
+    ],
+    "128": [
+      102
+    ],
+    "Tier-2": [
+      104
+    ],
+    "synthesis": [
+      105
+    ],
+    "across": [
+      106
+    ],
+    "empirical,": [
+      107
+    ],
+    "conceptual,": [
+      108
+    ],
+    "sources.": [
+      112
+    ],
+    "Results": [
+      113
+    ],
+    "show": [
+      114
+    ],
+    "that": [
+      115
+    ],
+    "supports": [
+      117
+    ],
+    "screening,": [
+      118
+    ],
+    "assessment": [
+      119
+    ],
+    "risk": [
+      121
+    ],
+    "prediction": [
+      122
+    ],
+    "raises": [
+      124
+    ],
+    "concerns": [
+      125
+    ],
+    "about": [
+      126
+    ],
+    "bias,": [
+      127
+    ],
+    "data": [
+      128
+    ],
+    "integrity,": [
+      129
+    ],
+    "ethics,": [
+      130
+    ],
+    "privacy,": [
+      131
+    ],
+    "transparency": [
+      132
+    ],
+    "accountability.": [
+      134
+    ],
+    "Responsible": [
+      135
+    ],
+    "requires": [
+      137
+    ],
+    "defined": [
+      138
+    ],
+    "practitioner": [
+      139
+    ],
+    "roles": [
+      140
+    ],
+    "co-design,": [
+      142
+    ],
+    "governance,": [
+      143
+    ],
+    "evaluation": [
+      144
+    ],
+    "monitoring,": [
+      146
+    ],
+    "supporting": [
+      147
+    ],
+    "our": [
+      148
+    ],
+    "proposed": [
+      149
+    ],
+    "stewardship": [
+      151
+    ],
+    "framework": [
+      152
+    ],
+    "engineers.": [
+      157
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-12T1724Z",
+    "discovered_on": "2026-12-12",
+    "source": "openalex",
+    "facet": "F2",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22generative+AI%22+OR+%22generative+artificial+intelligence%22+OR+%22AI+assistant%22+OR+%22AI+adoption%22+OR+%22human-AI+collaboration%22+OR+%22AI+anxiety%22+OR+%22AI+awareness%22+OR+%22algorithmic+management%22+OR+%22generative+KI%22+OR+%22k%C3%BCnstliche+Intelligenz%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-12-05%2Cto_publication_date%3A2026-12-12%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "not_met",
+      "facet": "met",
+      "impact": "unclear",
+      "digital_lever": "unclear"
+    },
+    "exclusion_signals": [
+      "wrong_population"
+    ],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

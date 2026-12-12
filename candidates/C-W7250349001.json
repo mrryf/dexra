@@ -1,0 +1,508 @@
+{
+  "id": "C-W7250349001",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7250349001",
+  "title": "Working Smarter or Losing Skills? How Artificial Intelligence Use Affects the Skill Level of Knowledge Workers",
+  "authors": [
+    "Neeraja Mathavu",
+    "Leonie Manzke"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-11",
+  "type": "article",
+  "language": "en",
+  "doi": "10.5617/issrj.14048",
+  "url": "https://doi.org/10.5617/issrj.14048",
+  "found_on": "Information Systems Student Research Journal",
+  "abstract_inverted_index": {
+    "The": [
+      0,
+      94
+    ],
+    "rapid": [
+      1
+    ],
+    "emergence": [
+      2
+    ],
+    "of": [
+      3,
+      75,
+      84,
+      135
+    ],
+    "Generative": [
+      4
+    ],
+    "AI": [
+      5
+    ],
+    "(GenAI)": [
+      6
+    ],
+    "has": [
+      7
+    ],
+    "transformed": [
+      8
+    ],
+    "the": [
+      9,
+      13,
+      81,
+      133
+    ],
+    "digital": [
+      10,
+      119
+    ],
+    "economy,": [
+      11
+    ],
+    "shifting": [
+      12
+    ],
+    "technological": [
+      14
+    ],
+    "paradigm": [
+      15
+    ],
+    "from": [
+      16
+    ],
+    "analytical": [
+      17
+    ],
+    "tools": [
+      18
+    ],
+    "to": [
+      19,
+      36,
+      129,
+      165
+    ],
+    "collaborative": [
+      20
+    ],
+    "systems": [
+      21
+    ],
+    "that": [
+      22
+    ],
+    "generate": [
+      23
+    ],
+    "original": [
+      24
+    ],
+    "content.": [
+      25
+    ],
+    "These": [
+      26
+    ],
+    "technologies": [
+      27
+    ],
+    "have": [
+      28
+    ],
+    "democratized": [
+      29
+    ],
+    "high-level": [
+      30
+    ],
+    "computational": [
+      31
+    ],
+    "support,": [
+      32
+    ],
+    "enabling": [
+      33
+    ],
+    "non-technical": [
+      34
+    ],
+    "professionals": [
+      35
+    ],
+    "perform": [
+      37
+    ],
+    "complex": [
+      38
+    ],
+    "tasks": [
+      39
+    ],
+    "previously": [
+      40
+    ],
+    "outside": [
+      41
+    ],
+    "their": [
+      42
+    ],
+    "existing": [
+      43
+    ],
+    "skill": [
+      44,
+      66,
+      89
+    ],
+    "sets.": [
+      45
+    ],
+    "Despite": [
+      46
+    ],
+    "immediate": [
+      47
+    ],
+    "productivity": [
+      48
+    ],
+    "gains,": [
+      49
+    ],
+    "integrating": [
+      50
+    ],
+    "GenAI": [
+      51,
+      85,
+      122
+    ],
+    "into": [
+      52
+    ],
+    "professional": [
+      53
+    ],
+    "workflows": [
+      54
+    ],
+    "creates": [
+      55
+    ],
+    "a": [
+      56,
+      125,
+      157
+    ],
+    "critical": [
+      57,
+      154
+    ],
+    "“Performance-Competence": [
+      58
+    ],
+    "Gap”,": [
+      59
+    ],
+    "where": [
+      60
+    ],
+    "higher": [
+      61
+    ],
+    "output": [
+      62
+    ],
+    "masks": [
+      63
+    ],
+    "declining": [
+      64
+    ],
+    "independent": [
+      65
+    ],
+    "retention.": [
+      67
+    ],
+    "Motivated": [
+      68
+    ],
+    "by": [
+      69,
+      152
+    ],
+    "these": [
+      70
+    ],
+    "phenomena,": [
+      71
+    ],
+    "this": [
+      72
+    ],
+    "scoping": [
+      73
+    ],
+    "review": [
+      74
+    ],
+    "23": [
+      76
+    ],
+    "peer-reviewed": [
+      77
+    ],
+    "publications": [
+      78
+    ],
+    "systematically": [
+      79
+    ],
+    "maps": [
+      80
+    ],
+    "socio-technical": [
+      82
+    ],
+    "impact": [
+      83
+    ],
+    "on": [
+      86
+    ],
+    "knowledge": [
+      87,
+      138
+    ],
+    "workers’": [
+      88
+    ],
+    "levels,": [
+      90
+    ],
+    "roles": [
+      91
+    ],
+    "and": [
+      92,
+      103,
+      132,
+      160,
+      168
+    ],
+    "competencies.": [
+      93
+    ],
+    "findings": [
+      95
+    ],
+    "reveal": [
+      96
+    ],
+    "an": [
+      97
+    ],
+    "“inverse-skill": [
+      98
+    ],
+    "bias”": [
+      99
+    ],
+    "differentially": [
+      100
+    ],
+    "affecting": [
+      101
+    ],
+    "novices": [
+      102
+    ],
+    "experts:": [
+      104
+    ],
+    "as": [
+      105,
+      156
+    ],
+    "junior": [
+      106
+    ],
+    "workers": [
+      107
+    ],
+    "bypass": [
+      108
+    ],
+    "foundational": [
+      109
+    ],
+    "“scut": [
+      110
+    ],
+    "work”,": [
+      111
+    ],
+    "they": [
+      112
+    ],
+    "miss": [
+      113
+    ],
+    "essential": [
+      114
+    ],
+    "developmental": [
+      115
+    ],
+    "opportunities.": [
+      116
+    ],
+    "Furthermore,": [
+      117
+    ],
+    "isolated": [
+      118
+    ],
+    "interactions": [
+      120
+    ],
+    "with": [
+      121
+    ],
+    "agents": [
+      123
+    ],
+    "trigger": [
+      124
+    ],
+    "social": [
+      126,
+      169
+    ],
+    "paradox": [
+      127
+    ],
+    "leading": [
+      128
+    ],
+    "“mentorship": [
+      130
+    ],
+    "decay”": [
+      131
+    ],
+    "severing": [
+      134
+    ],
+    "vital": [
+      136
+    ],
+    "organizational": [
+      137,
+      142
+    ],
+    "ties.": [
+      139
+    ],
+    "To": [
+      140
+    ],
+    "safeguard": [
+      141
+    ],
+    "resilience,": [
+      143
+    ],
+    "management": [
+      144
+    ],
+    "must": [
+      145
+    ],
+    "transition": [
+      146
+    ],
+    "toward": [
+      147
+    ],
+    "active": [
+      148
+    ],
+    "human": [
+      149
+    ],
+    "resource": [
+      150
+    ],
+    "governance": [
+      151
+    ],
+    "institutionalizing": [
+      153
+    ],
+    "verification": [
+      155
+    ],
+    "core": [
+      158
+    ],
+    "competency": [
+      159
+    ],
+    "protecting": [
+      161
+    ],
+    "“AI-free”": [
+      162
+    ],
+    "collaboration": [
+      163
+    ],
+    "spaces": [
+      164
+    ],
+    "preserve": [
+      166
+    ],
+    "human-centric": [
+      167
+    ],
+    "learning.": [
+      170
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-12T1724Z",
+    "discovered_on": "2026-12-12",
+    "source": "openalex",
+    "facet": "F2",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22generative+AI%22+OR+%22generative+artificial+intelligence%22+OR+%22AI+assistant%22+OR+%22AI+adoption%22+OR+%22human-AI+collaboration%22+OR+%22AI+anxiety%22+OR+%22AI+awareness%22+OR+%22algorithmic+management%22+OR+%22generative+KI%22+OR+%22k%C3%BCnstliche+Intelligenz%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-12-05%2Cto_publication_date%3A2026-12-12%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "met",
+      "facet": "met",
+      "impact": "unclear",
+      "digital_lever": "met"
+    },
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Recommend rejection",
+    "reason": "This scoping review of 23 publications maps how generative AI use changes knowledge workers' skill levels, roles and competencies. It covers weaker skills among junior staff and the loss of mentorship and social learning. Screening left the impact criterion `unclear`. Skill retention is only loosely a performance-related effect, and the abstract names no psychological outcome or measured productivity or usage effect. The remedy test decides the case. The abstract points to management and HR measures: human resource governance, critical verification as a core competency, and protected AI-free collaboration spaces. These lie in how people and the organisation are managed, not in a more usable, simpler or better-enabled digital workplace. The problem arises while a provided AI tool is used, but a remedy would lie outside the digital workplace, so the candidate falls outside the scope. No caution applies. The abstract gives no sample, so there is no cultural-cohort or single-industry concern, and this is not a small single-site study."
+  },
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

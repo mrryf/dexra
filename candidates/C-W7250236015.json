@@ -1,0 +1,467 @@
+{
+  "id": "C-W7250236015",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7250236015",
+  "title": "Employee Motivation in Algorithmically Managed Workplaces: A Conceptual Review through Organisational Behaviour Theories",
+  "authors": [
+    "Tanveer Qureshi"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-10",
+  "type": "article",
+  "language": "en",
+  "doi": "10.62823/ijgrit.9769",
+  "url": "https://doi.org/10.62823/ijgrit.9769",
+  "found_on": "International Journal of Global Research Innovations & Technology (IJGRIT)",
+  "abstract_inverted_index": {
+    "The": [
+      0,
+      85
+    ],
+    "modern": [
+      1
+    ],
+    "workplace": [
+      2
+    ],
+    "is": [
+      3,
+      75,
+      116,
+      123
+    ],
+    "driven": [
+      4
+    ],
+    "by": [
+      5
+    ],
+    "algorithmic": [
+      6,
+      151
+    ],
+    "measures": [
+      7,
+      131
+    ],
+    "which": [
+      8
+    ],
+    "measure,": [
+      9
+    ],
+    "predict,": [
+      10
+    ],
+    "and": [
+      11,
+      19,
+      31,
+      59,
+      87,
+      106,
+      141
+    ],
+    "decide": [
+      12
+    ],
+    "on": [
+      13,
+      103
+    ],
+    "things": [
+      14
+    ],
+    "rather": [
+      15,
+      161
+    ],
+    "than": [
+      16,
+      162
+    ],
+    "having": [
+      17
+    ],
+    "policies": [
+      18
+    ],
+    "rules": [
+      20
+    ],
+    "alone.": [
+      21
+    ],
+    "HR": [
+      22
+    ],
+    "used": [
+      23
+    ],
+    "to": [
+      24,
+      29
+    ],
+    "use": [
+      25
+    ],
+    "many": [
+      26
+    ],
+    "different": [
+      27
+    ],
+    "ways": [
+      28,
+      62
+    ],
+    "motivate": [
+      30
+    ],
+    "retain": [
+      32
+    ],
+    "their": [
+      33,
+      101
+    ],
+    "workers": [
+      34
+    ],
+    "some": [
+      35
+    ],
+    "time": [
+      36
+    ],
+    "ago.": [
+      37
+    ],
+    "But": [
+      38
+    ],
+    "the": [
+      39,
+      48,
+      60,
+      81
+    ],
+    "advent": [
+      40
+    ],
+    "of": [
+      41,
+      63,
+      89,
+      132
+    ],
+    "Artificial": [
+      42
+    ],
+    "Intelligence": [
+      43
+    ],
+    "(AI)": [
+      44
+    ],
+    "has": [
+      45
+    ],
+    "really": [
+      46
+    ],
+    "disrupted": [
+      47
+    ],
+    "dynamics": [
+      49
+    ],
+    "in": [
+      50
+    ],
+    "such": [
+      51,
+      135
+    ],
+    "a": [
+      52,
+      97
+    ],
+    "way": [
+      53
+    ],
+    "that": [
+      54,
+      157
+    ],
+    "there": [
+      55
+    ],
+    "have": [
+      56,
+      66
+    ],
+    "been": [
+      57,
+      67
+    ],
+    "layoffs": [
+      58
+    ],
+    "traditional": [
+      61
+    ],
+    "motivating": [
+      64
+    ],
+    "employees": [
+      65,
+      149
+    ],
+    "re-evaluated.": [
+      68
+    ],
+    "Just": [
+      69
+    ],
+    "like": [
+      70
+    ],
+    "all": [
+      71
+    ],
+    "other": [
+      72
+    ],
+    "domains,": [
+      73
+    ],
+    "AI": [
+      74
+    ],
+    "also": [
+      76
+    ],
+    "fast": [
+      77
+    ],
+    "getting": [
+      78
+    ],
+    "integrated": [
+      79
+    ],
+    "into": [
+      80
+    ],
+    "performance": [
+      82,
+      91,
+      109
+    ],
+    "management": [
+      83,
+      152
+    ],
+    "systems.": [
+      84
+    ],
+    "effectiveness": [
+      86,
+      165
+    ],
+    "impartiality": [
+      88
+    ],
+    "AI-driven": [
+      90
+    ],
+    "metrics": [
+      92
+    ],
+    "are": [
+      93
+    ],
+    "frequently": [
+      94
+    ],
+    "marketed,": [
+      95
+    ],
+    "but": [
+      96
+    ],
+    "closer": [
+      98
+    ],
+    "look": [
+      99
+    ],
+    "at": [
+      100
+    ],
+    "effects": [
+      102
+    ],
+    "employee": [
+      104,
+      121
+    ],
+    "motivation": [
+      105,
+      122
+    ],
+    "long-term": [
+      107
+    ],
+    "organisational": [
+      108,
+      164
+    ],
+    "from": [
+      110
+    ],
+    "an": [
+      111
+    ],
+    "Organisational": [
+      112,
+      119
+    ],
+    "Behaviour": [
+      113
+    ],
+    "(OB)": [
+      114
+    ],
+    "standpoint": [
+      115
+    ],
+    "necessary.": [
+      117
+    ],
+    "In": [
+      118
+    ],
+    "Behaviour,": [
+      120
+    ],
+    "not": [
+      124
+    ],
+    "only": [
+      125
+    ],
+    "associated": [
+      126
+    ],
+    "with": [
+      127
+    ],
+    "financial": [
+      128
+    ],
+    "factors": [
+      129
+    ],
+    "or": [
+      130
+    ],
+    "productivity.": [
+      133
+    ],
+    "Factors": [
+      134
+    ],
+    "as": [
+      136
+    ],
+    "autonomy,": [
+      137
+    ],
+    "equity,": [
+      138
+    ],
+    "appreciation,": [
+      139
+    ],
+    "significance,": [
+      140
+    ],
+    "psychological": [
+      142
+    ],
+    "safety": [
+      143
+    ],
+    "significantly": [
+      144
+    ],
+    "affect": [
+      145
+    ],
+    "motivation.": [
+      146
+    ],
+    "Understanding": [
+      147
+    ],
+    "how": [
+      148
+    ],
+    "interpret": [
+      150
+    ],
+    "becomes": [
+      153
+    ],
+    "vital": [
+      154
+    ],
+    "for": [
+      155
+    ],
+    "ensuring": [
+      156
+    ],
+    "technological": [
+      158
+    ],
+    "innovation": [
+      159
+    ],
+    "supports": [
+      160
+    ],
+    "hinders": [
+      163
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-12T1724Z",
+    "discovered_on": "2026-12-12",
+    "source": "openalex",
+    "facet": "F2",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22generative+AI%22+OR+%22generative+artificial+intelligence%22+OR+%22AI+assistant%22+OR+%22AI+adoption%22+OR+%22human-AI+collaboration%22+OR+%22AI+anxiety%22+OR+%22AI+awareness%22+OR+%22algorithmic+management%22+OR+%22generative+KI%22+OR+%22k%C3%BCnstliche+Intelligenz%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-12-05%2Cto_publication_date%3A2026-12-12%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "met",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "not_met"
+    },
+    "exclusion_signals": [],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

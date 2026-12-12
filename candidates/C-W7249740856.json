@@ -1,0 +1,197 @@
+{
+  "id": "C-W7249740856",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7249740856",
+  "title": "Artificial Intelligence in Human Resource Management: A Secondary-Data-Based Assessment of Employee Performance and Organizational Sustainability in Uttarakhand's Emerging Business Ecosystem",
+  "authors": [
+    "Shantanu Bishnoi",
+    "Nagendra Pal Singh"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-09",
+  "type": "book-chapter",
+  "language": "en",
+  "doi": "10.5281/zenodo.25007306",
+  "url": "https://doi.org/10.5281/zenodo.25007306",
+  "found_on": "Zenodo (CERN European Organization for Nuclear Research)",
+  "abstract_inverted_index": {
+    "This": [
+      0
+    ],
+    "chapter": [
+      1
+    ],
+    "explores": [
+      2
+    ],
+    "the": [
+      3
+    ],
+    "role": [
+      4
+    ],
+    "of": [
+      5
+    ],
+    "Artificial": [
+      6
+    ],
+    "Intelligence": [
+      7
+    ],
+    "(AI)": [
+      8
+    ],
+    "in": [
+      9,
+      24
+    ],
+    "Human": [
+      10
+    ],
+    "Resource": [
+      11
+    ],
+    "Management": [
+      12
+    ],
+    "(HRM)": [
+      13
+    ],
+    "and": [
+      14,
+      21,
+      41,
+      51
+    ],
+    "its": [
+      15
+    ],
+    "potential": [
+      16
+    ],
+    "contribution": [
+      17
+    ],
+    "to": [
+      18
+    ],
+    "employee": [
+      19,
+      39,
+      49
+    ],
+    "performance": [
+      20,
+      42
+    ],
+    "organizational": [
+      22
+    ],
+    "sustainability": [
+      23
+    ],
+    "Uttarakhand’s": [
+      25
+    ],
+    "emerging": [
+      26
+    ],
+    "business": [
+      27
+    ],
+    "ecosystem.": [
+      28
+    ],
+    "Based": [
+      29
+    ],
+    "on": [
+      30
+    ],
+    "secondary": [
+      31
+    ],
+    "data,": [
+      32
+    ],
+    "it": [
+      33
+    ],
+    "examines": [
+      34
+    ],
+    "AI-enabled": [
+      35
+    ],
+    "recruitment,": [
+      36
+    ],
+    "workforce": [
+      37
+    ],
+    "planning,": [
+      38
+    ],
+    "development,": [
+      40
+    ],
+    "management": [
+      43
+    ],
+    "while": [
+      44
+    ],
+    "emphasizing": [
+      45
+    ],
+    "ethical": [
+      46
+    ],
+    "governance,": [
+      47
+    ],
+    "transparency,": [
+      48
+    ],
+    "trust,": [
+      50
+    ],
+    "responsible": [
+      52
+    ],
+    "AI": [
+      53
+    ],
+    "adoption.": [
+      54
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-12T1724Z",
+    "discovered_on": "2026-12-12",
+    "source": "openalex",
+    "facet": "F2",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22generative+AI%22+OR+%22generative+artificial+intelligence%22+OR+%22AI+assistant%22+OR+%22AI+adoption%22+OR+%22human-AI+collaboration%22+OR+%22AI+anxiety%22+OR+%22AI+awareness%22+OR+%22algorithmic+management%22+OR+%22generative+KI%22+OR+%22k%C3%BCnstliche+Intelligenz%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-12-05%2Cto_publication_date%3A2026-12-12%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "unclear",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "not_met"
+    },
+    "exclusion_signals": [],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

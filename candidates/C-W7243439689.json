@@ -1,0 +1,544 @@
+{
+  "id": "C-W7243439689",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7243439689",
+  "title": "Ethical AI Adoption in Archipelagic MSME Discourse: A Dynamic Cultural-TOE Framework Informed by Malay Indigenous Wisdom",
+  "authors": [
+    "Firmansyah Kusasi",
+    "Myrna Sofia",
+    "Mirza Ayunda Pratiwi",
+    "Nurul Ain Mustakim",
+    "Nur Hazwani Binti Mohamad Roseli"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-05",
+  "type": "article",
+  "language": "en",
+  "doi": "10.59784/glosains.v7i6.1026",
+  "url": "https://doi.org/10.59784/glosains.v7i6.1026",
+  "found_on": "Glosains Jurnal Sains Global Indonesia",
+  "abstract_inverted_index": {
+    "Background:": [
+      0
+    ],
+    "Generative": [
+      1
+    ],
+    "artificial": [
+      2
+    ],
+    "intelligence": [
+      3
+    ],
+    "(AI)": [
+      4
+    ],
+    "can": [
+      5
+    ],
+    "automate": [
+      6
+    ],
+    "tasks": [
+      7
+    ],
+    "or": [
+      8
+    ],
+    "support": [
+      9
+    ],
+    "workers.": [
+      10
+    ],
+    "In": [
+      11
+    ],
+    "public": [
+      12,
+      97
+    ],
+    "discussions": [
+      13
+    ],
+    "about": [
+      14,
+      181
+    ],
+    "micro,": [
+      15
+    ],
+    "small,": [
+      16
+    ],
+    "and": [
+      17,
+      33,
+      70,
+      76,
+      113,
+      133,
+      148,
+      186
+    ],
+    "medium": [
+      18
+    ],
+    "enterprises": [
+      19
+    ],
+    "(MSMEs)": [
+      20
+    ],
+    "in": [
+      21,
+      49
+    ],
+    "Indonesian": [
+      22
+    ],
+    "island": [
+      23,
+      35
+    ],
+    "settings,": [
+      24
+    ],
+    "speakers": [
+      25,
+      60
+    ],
+    "described": [
+      26
+    ],
+    "capital": [
+      27
+    ],
+    "constraints,": [
+      28
+    ],
+    "foreign-currency": [
+      29
+    ],
+    "software": [
+      30
+    ],
+    "subscription": [
+      31
+    ],
+    "fees,": [
+      32
+    ],
+    "unequal": [
+      34
+    ],
+    "connectivity.": [
+      36
+    ],
+    "These": [
+      37
+    ],
+    "constraints": [
+      38
+    ],
+    "provide": [
+      39
+    ],
+    "a": [
+      40,
+      72,
+      90
+    ],
+    "context": [
+      41
+    ],
+    "for": [
+      42
+    ],
+    "examining": [
+      43
+    ],
+    "the": [
+      44,
+      77,
+      119
+    ],
+    "role": [
+      45
+    ],
+    "of": [
+      46,
+      95
+    ],
+    "local": [
+      47,
+      176
+    ],
+    "values": [
+      48
+    ],
+    "AI": [
+      50
+    ],
+    "adoption": [
+      51
+    ],
+    "decisions.": [
+      52
+    ],
+    "Objective:": [
+      53
+    ],
+    "This": [
+      54
+    ],
+    "study": [
+      55,
+      83
+    ],
+    "aims": [
+      56
+    ],
+    "to": [
+      57,
+      89,
+      121,
+      160
+    ],
+    "examine": [
+      58
+    ],
+    "how": [
+      59
+    ],
+    "appraise": [
+      61
+    ],
+    "AI,": [
+      62
+    ],
+    "interpret": [
+      63
+    ],
+    "those": [
+      64
+    ],
+    "appraisals": [
+      65
+    ],
+    "through": [
+      66,
+      174
+    ],
+    "Malay": [
+      67,
+      122,
+      143
+    ],
+    "indigenous": [
+      68
+    ],
+    "wisdom,": [
+      69
+    ],
+    "develop": [
+      71
+    ],
+    "conceptual": [
+      73
+    ],
+    "process": [
+      74
+    ],
+    "model": [
+      75
+    ],
+    "Dynamic": [
+      78,
+      166
+    ],
+    "Cultural-TOE": [
+      79,
+      167
+    ],
+    "Framework.": [
+      80
+    ],
+    "Methods:": [
+      81
+    ],
+    "The": [
+      82,
+      103,
+      137,
+      150,
+      165
+    ],
+    "used": [
+      84
+    ],
+    "an": [
+      85,
+      170
+    ],
+    "interpretive": [
+      86
+    ],
+    "qualitative": [
+      87
+    ],
+    "approach": [
+      88
+    ],
+    "large": [
+      91
+    ],
+    "corpus": [
+      92
+    ],
+    "(Big": [
+      93
+    ],
+    "Qual)": [
+      94
+    ],
+    "64": [
+      96
+    ],
+    "digital": [
+      98
+    ],
+    "discourse": [
+      99
+    ],
+    "transcripts": [
+      100
+    ],
+    "(>250,000": [
+      101
+    ],
+    "words).": [
+      102
+    ],
+    "Gioia": [
+      104
+    ],
+    "three-tier": [
+      105
+    ],
+    "data": [
+      106,
+      129
+    ],
+    "structure": [
+      107
+    ],
+    "organised": [
+      108
+    ],
+    "15": [
+      109
+    ],
+    "concepts,": [
+      110
+    ],
+    "five": [
+      111
+    ],
+    "themes": [
+      112,
+      120
+    ],
+    "three": [
+      114
+    ],
+    "dimensions.": [
+      115
+    ],
+    "Hermeneutic": [
+      116
+    ],
+    "interpretation": [
+      117
+    ],
+    "related": [
+      118
+    ],
+    "cultural": [
+      123,
+      172
+    ],
+    "texts.": [
+      124
+    ],
+    "Results:": [
+      125
+    ],
+    "Speakers": [
+      126
+    ],
+    "discussed": [
+      127
+    ],
+    "customer": [
+      128
+    ],
+    "protection,": [
+      130
+    ],
+    "employee": [
+      131
+    ],
+    "upskilling": [
+      132
+    ],
+    "frugal": [
+      134
+    ],
+    "prompt": [
+      135
+    ],
+    "experimentation.": [
+      136
+    ],
+    "analysis": [
+      138
+    ],
+    "read": [
+      139
+    ],
+    "these": [
+      140
+    ],
+    "patterns": [
+      141
+    ],
+    "alongside": [
+      142
+    ],
+    "teachings": [
+      144
+    ],
+    "on": [
+      145
+    ],
+    "trustworthiness,": [
+      146
+    ],
+    "justice": [
+      147
+    ],
+    "thrift.": [
+      149
+    ],
+    "Grounded": [
+      151
+    ],
+    "Process": [
+      152
+    ],
+    "Model": [
+      153
+    ],
+    "proposes": [
+      154,
+      169
+    ],
+    "four": [
+      155
+    ],
+    "phases": [
+      156
+    ],
+    "from": [
+      157
+    ],
+    "initial": [
+      158
+    ],
+    "disruption": [
+      159
+    ],
+    "prospective": [
+      161
+    ],
+    "maritime": [
+      162
+    ],
+    "resilience.": [
+      163
+    ],
+    "Conclusion:": [
+      164
+    ],
+    "Framework": [
+      168
+    ],
+    "active": [
+      171
+    ],
+    "filter": [
+      173
+    ],
+    "which": [
+      175
+    ],
+    "norms": [
+      177
+    ],
+    "may": [
+      178
+    ],
+    "shape": [
+      179
+    ],
+    "judgements": [
+      180
+    ],
+    "technological": [
+      182
+    ],
+    "benefits,": [
+      183
+    ],
+    "organisational": [
+      184
+    ],
+    "responsibilities": [
+      185
+    ],
+    "community": [
+      187
+    ],
+    "cooperation.": [
+      188
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-12T1724Z",
+    "discovered_on": "2026-12-12",
+    "source": "openalex",
+    "facet": "F2",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22generative+AI%22+OR+%22generative+artificial+intelligence%22+OR+%22AI+assistant%22+OR+%22AI+adoption%22+OR+%22human-AI+collaboration%22+OR+%22AI+anxiety%22+OR+%22AI+awareness%22+OR+%22algorithmic+management%22+OR+%22generative+KI%22+OR+%22k%C3%BCnstliche+Intelligenz%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-12-05%2Cto_publication_date%3A2026-12-12%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "unclear",
+      "facet": "met",
+      "impact": "unclear",
+      "digital_lever": "not_met"
+    },
+    "exclusion_signals": [],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

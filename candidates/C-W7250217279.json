@@ -1,0 +1,844 @@
+{
+  "id": "C-W7250217279",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7250217279",
+  "title": "Occupations exposed to generative AI and formal employment in Brazil: hires and separations from 2022 to 2026",
+  "authors": [
+    "Willian Wistuba Melo da Cunha"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-10",
+  "type": "preprint",
+  "language": "en",
+  "doi": "10.5281/zenodo.25044933",
+  "url": "https://doi.org/10.5281/zenodo.25044933",
+  "found_on": "Zenodo (CERN European Organization for Nuclear Research)",
+  "abstract_inverted_index": {
+    "A": [
+      0
+    ],
+    "Stanford": [
+      1
+    ],
+    "study": [
+      2,
+      52,
+      156
+    ],
+    "using": [
+      3,
+      44
+    ],
+    "U.S.": [
+      4,
+      155,
+      173
+    ],
+    "payroll": [
+      5
+    ],
+    "data": [
+      6,
+      326,
+      362
+    ],
+    "finds": [
+      7
+    ],
+    "its": [
+      8
+    ],
+    "results": [
+      9
+    ],
+    "consistent": [
+      10,
+      238
+    ],
+    "with": [
+      11,
+      234,
+      239,
+      304
+    ],
+    "the": [
+      12,
+      22,
+      28,
+      36,
+      59,
+      84,
+      92,
+      124,
+      154,
+      172,
+      178,
+      201,
+      220,
+      223,
+      227,
+      244,
+      256,
+      263,
+      271,
+      281,
+      289,
+      330,
+      349
+    ],
+    "hypothesis": [
+      13
+    ],
+    "that": [
+      14,
+      117,
+      170,
+      262,
+      321,
+      347
+    ],
+    "generative": [
+      15,
+      293,
+      336
+    ],
+    "artificial": [
+      16
+    ],
+    "intelligence": [
+      17
+    ],
+    "has": [
+      18,
+      213
+    ],
+    "begun": [
+      19
+    ],
+    "to": [
+      20,
+      104,
+      131,
+      161,
+      320,
+      332,
+      335
+    ],
+    "affect": [
+      21
+    ],
+    "employment": [
+      23,
+      300
+    ],
+    "of": [
+      24,
+      62,
+      98,
+      144,
+      219,
+      249,
+      255,
+      280,
+      283,
+      297
+    ],
+    "young": [
+      25,
+      188
+    ],
+    "workers": [
+      26,
+      101,
+      189
+    ],
+    "in": [
+      27,
+      40,
+      83,
+      91,
+      153,
+      163,
+      226,
+      288,
+      308,
+      312,
+      322,
+      353
+    ],
+    "most": [
+      29,
+      93
+    ],
+    "exposed": [
+      30,
+      86,
+      94,
+      229
+    ],
+    "occupations.": [
+      31
+    ],
+    "This": [
+      32
+    ],
+    "article": [
+      33
+    ],
+    "examines": [
+      34
+    ],
+    "whether": [
+      35
+    ],
+    "same": [
+      37
+    ],
+    "pattern": [
+      38,
+      134
+    ],
+    "appears": [
+      39,
+      139
+    ],
+    "Brazilian": [
+      41,
+      325
+    ],
+    "formal": [
+      42
+    ],
+    "employment,": [
+      43
+    ],
+    "Novo": [
+      45
+    ],
+    "CAGED,": [
+      46
+    ],
+    "RAIS": [
+      47
+    ],
+    "and": [
+      48,
+      65,
+      75,
+      88,
+      115,
+      136,
+      200,
+      270,
+      311,
+      338,
+      358,
+      363
+    ],
+    "PNAD": [
+      49
+    ],
+    "Contínua.": [
+      50
+    ],
+    "The": [
+      51,
+      107,
+      133,
+      258,
+      324
+    ],
+    "is": [
+      53,
+      237
+    ],
+    "descriptive:": [
+      54
+    ],
+    "it": [
+      55,
+      137,
+      194
+    ],
+    "compares": [
+      56
+    ],
+    "occupations": [
+      57,
+      145,
+      251,
+      275
+    ],
+    "by": [
+      58,
+      81,
+      89,
+      126,
+      146,
+      204
+    ],
+    "ILO": [
+      60
+    ],
+    "index": [
+      61,
+      273,
+      279
+    ],
+    "potential": [
+      63
+    ],
+    "exposure": [
+      64,
+      272,
+      340
+    ],
+    "does": [
+      66,
+      181,
+      195,
+      295
+    ],
+    "not": [
+      67,
+      176,
+      182,
+      196,
+      328
+    ],
+    "measure": [
+      68
+    ],
+    "AI": [
+      69,
+      147,
+      339
+    ],
+    "adoption.": [
+      70
+    ],
+    "Between": [
+      71
+    ],
+    "Nov": [
+      72,
+      76
+    ],
+    "2021–Oct": [
+      73
+    ],
+    "2022": [
+      74
+    ],
+    "2025–Oct": [
+      77
+    ],
+    "2026,": [
+      78
+    ],
+    "hires": [
+      79,
+      231
+    ],
+    "grew": [
+      80,
+      232
+    ],
+    "18.2%": [
+      82
+    ],
+    "least": [
+      85,
+      228
+    ],
+    "quintile": [
+      87
+    ],
+    "2.4%": [
+      90
+    ],
+    "one,": [
+      95
+    ],
+    "a": [
+      96,
+      111,
+      184,
+      246
+    ],
+    "divergence": [
+      97,
+      186,
+      264,
+      331
+    ],
+    "13.4%;": [
+      99
+    ],
+    "among": [
+      100,
+      187,
+      191
+    ],
+    "aged": [
+      102
+    ],
+    "22": [
+      103,
+      160
+    ],
+    "25,": [
+      105,
+      162
+    ],
+    "17.8%.": [
+      106
+    ],
+    "intervals": [
+      108
+    ],
+    "rest": [
+      109
+    ],
+    "on": [
+      110
+    ],
+    "few": [
+      112,
+      247
+    ],
+    "occupational": [
+      113,
+      345
+    ],
+    "families": [
+      114,
+      118,
+      248
+    ],
+    "assume": [
+      116
+    ],
+    "are": [
+      119,
+      175
+    ],
+    "independent": [
+      120
+    ],
+    "(95%": [
+      121
+    ],
+    "CI": [
+      122
+    ],
+    "for": [
+      123,
+      210,
+      253
+    ],
+    "total": [
+      125
+    ],
+    "clustered": [
+      127
+    ],
+    "score": [
+      128
+    ],
+    "bootstrap:": [
+      129
+    ],
+    "3.9%": [
+      130
+    ],
+    "22.5%).": [
+      132
+    ],
+    "appears,": [
+      135
+    ],
+    "also": [
+      138
+    ],
+    "under": [
+      140
+    ],
+    "an": [
+      141,
+      164,
+      278
+    ],
+    "alternative": [
+      142
+    ],
+    "ranking": [
+      143
+    ],
+    "usage": [
+      148
+    ],
+    "per": [
+      149
+    ],
+    "worker,": [
+      150
+    ],
+    "built": [
+      151
+    ],
+    "as": [
+      152,
+      277
+    ],
+    "(-16.2%": [
+      157
+    ],
+    "at": [
+      158,
+      285
+    ],
+    "ages": [
+      159
+    ],
+    "exploratory": [
+      165
+    ],
+    "analysis),": [
+      166
+    ],
+    "but": [
+      167
+    ],
+    "two": [
+      168
+    ],
+    "features": [
+      169,
+      346
+    ],
+    "support": [
+      171
+    ],
+    "reading": [
+      174
+    ],
+    "confirmed:": [
+      177
+    ],
+    "direct": [
+      179
+    ],
+    "test": [
+      180
+    ],
+    "show": [
+      183,
+      314
+    ],
+    "larger": [
+      185,
+      309
+    ],
+    "than": [
+      190
+    ],
+    "adults,": [
+      192
+    ],
+    "although": [
+      193
+    ],
+    "rule": [
+      197
+    ],
+    "one": [
+      198,
+      305
+    ],
+    "out,": [
+      199
+    ],
+    "estimate": [
+      202
+    ],
+    "falls": [
+      203
+    ],
+    "half": [
+      205
+    ],
+    "or": [
+      206
+    ],
+    "more": [
+      207,
+      240
+    ],
+    "when": [
+      208
+    ],
+    "controlling": [
+      209
+    ],
+    "teleworkability,": [
+      211
+    ],
+    "which": [
+      212,
+      236
+    ],
+    "little": [
+      214
+    ],
+    "common": [
+      215
+    ],
+    "support.": [
+      216
+    ],
+    "About": [
+      217
+    ],
+    "70%": [
+      218
+    ],
+    "difference": [
+      221
+    ],
+    "tracks": [
+      222
+    ],
+    "separations": [
+      224
+    ],
+    "component:": [
+      225
+    ],
+    "group,": [
+      230
+    ],
+    "together": [
+      233
+    ],
+    "separations,": [
+      235
+    ],
+    "replacement": [
+      241
+    ],
+    "hiring.": [
+      242
+    ],
+    "In": [
+      243
+    ],
+    "aggregate,": [
+      245
+    ],
+    "manual": [
+      250
+    ],
+    "account": [
+      252
+    ],
+    "much": [
+      254
+    ],
+    "difference.": [
+      257
+    ],
+    "monthly": [
+      259
+    ],
+    "series": [
+      260
+    ],
+    "suggests": [
+      261
+    ],
+    "began": [
+      265
+    ],
+    "before": [
+      266,
+      292
+    ],
+    "ChatGPT": [
+      267
+    ],
+    "was": [
+      268
+    ],
+    "released,": [
+      269
+    ],
+    "ranks": [
+      274
+    ],
+    "almost": [
+      276
+    ],
+    "importance": [
+      282
+    ],
+    "computers": [
+      284
+    ],
+    "work,": [
+      286
+    ],
+    "measured": [
+      287
+    ],
+    "United": [
+      290
+    ],
+    "States": [
+      291
+    ],
+    "AI,": [
+      294,
+      337
+    ],
+    "(correlation": [
+      296
+    ],
+    "0.87).": [
+      298
+    ],
+    "Formal": [
+      299
+    ],
+    "stock": [
+      301
+    ],
+    "measures": [
+      302
+    ],
+    "disagree": [
+      303
+    ],
+    "another": [
+      306
+    ],
+    "and,": [
+      307
+    ],
+    "establishments": [
+      310
+    ],
+    "PNAD,": [
+      313
+    ],
+    "no": [
+      315
+    ],
+    "relative": [
+      316
+    ],
+    "job": [
+      317
+    ],
+    "loss": [
+      318
+    ],
+    "comparable": [
+      319
+    ],
+    "hires.": [
+      323
+    ],
+    "do": [
+      327
+    ],
+    "allow": [
+      329
+    ],
+    "be": [
+      333,
+      343
+    ],
+    "attributed": [
+      334
+    ],
+    "indices": [
+      341
+    ],
+    "may": [
+      342
+    ],
+    "measuring": [
+      344
+    ],
+    "predate": [
+      348
+    ],
+    "technology": [
+      350
+    ],
+    "itself.": [
+      351
+    ],
+    "Available": [
+      352
+    ],
+    "Portuguese,": [
+      354
+    ],
+    "English,": [
+      355
+    ],
+    "Spanish,": [
+      356
+    ],
+    "German": [
+      357
+    ],
+    "French.": [
+      359
+    ],
+    "Code,": [
+      360
+    ],
+    "derived": [
+      361
+    ],
+    "frozen": [
+      364
+    ],
+    "protocol:": [
+      365
+    ],
+    "https://github.com/willianwistuba/ia-trabalho-br": [
+      366
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-12T1724Z",
+    "discovered_on": "2026-12-12",
+    "source": "openalex",
+    "facet": "F2",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22generative+AI%22+OR+%22generative+artificial+intelligence%22+OR+%22AI+assistant%22+OR+%22AI+adoption%22+OR+%22human-AI+collaboration%22+OR+%22AI+anxiety%22+OR+%22AI+awareness%22+OR+%22algorithmic+management%22+OR+%22generative+KI%22+OR+%22k%C3%BCnstliche+Intelligenz%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-12-05%2Cto_publication_date%3A2026-12-12%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "met",
+      "facet": "unclear",
+      "impact": "not_met",
+      "digital_lever": "not_met"
+    },
+    "exclusion_signals": [],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

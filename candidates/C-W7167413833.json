@@ -1,0 +1,603 @@
+{
+  "id": "C-W7167413833",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7167413833",
+  "title": "The Impact of Artificial Intelligence on Leadership Changes : An Analysis of E-Leadership and Large Language Models",
+  "authors": [
+    "Yasin Sahnoun",
+    "István Réthy"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-07",
+  "type": "article",
+  "language": "en",
+  "doi": "10.14513/tge-jres.00642",
+  "url": "https://doi.org/10.14513/tge-jres.00642",
+  "found_on": "Tér - Gazdaság - Ember/Journal of Region Economy and Society",
+  "abstract_inverted_index": {
+    "Purpose": [
+      0
+    ],
+    "–": [
+      1,
+      54,
+      135
+    ],
+    "The": [
+      2,
+      33,
+      91,
+      136
+    ],
+    "purpose": [
+      3
+    ],
+    "of": [
+      4,
+      14,
+      38,
+      47,
+      82,
+      87,
+      130,
+      156,
+      193,
+      237
+    ],
+    "this": [
+      5
+    ],
+    "study": [
+      6,
+      34
+    ],
+    "is": [
+      7,
+      56,
+      61,
+      74,
+      211,
+      218
+    ],
+    "to": [
+      8,
+      64,
+      75,
+      102,
+      114,
+      187,
+      225
+    ],
+    "identify": [
+      9
+    ],
+    "and": [
+      10,
+      16,
+      22,
+      44,
+      49,
+      60,
+      79,
+      89,
+      98,
+      106,
+      119,
+      154,
+      168,
+      180,
+      190,
+      206,
+      228,
+      240
+    ],
+    "analyze": [
+      11
+    ],
+    "the": [
+      12,
+      31,
+      36,
+      45,
+      50,
+      72,
+      117,
+      128,
+      131,
+      191,
+      196,
+      235
+    ],
+    "effects": [
+      13,
+      37
+    ],
+    "GenAI": [
+      15,
+      39,
+      97,
+      140,
+      159,
+      172
+    ],
+    "large": [
+      17
+    ],
+    "language": [
+      18
+    ],
+    "models": [
+      19
+    ],
+    "on": [
+      20,
+      40
+    ],
+    "leadership": [
+      21,
+      233
+    ],
+    "managerial": [
+      23,
+      42,
+      104
+    ],
+    "decision-making": [
+      24
+    ],
+    "as": [
+      25,
+      27,
+      151,
+      177,
+      242
+    ],
+    "well": [
+      26
+    ],
+    "human–AI": [
+      28,
+      107,
+      244
+    ],
+    "collaboration": [
+      29,
+      184
+    ],
+    "in": [
+      30,
+      85,
+      100,
+      110
+    ],
+    "workplace.": [
+      32
+    ],
+    "examines": [
+      35
+    ],
+    "leadership,": [
+      41
+    ],
+    "judgment,": [
+      43
+    ],
+    "nature": [
+      46
+    ],
+    "work": [
+      48
+    ],
+    "employee": [
+      51,
+      204
+    ],
+    "experience.": [
+      52
+    ],
+    "Design/methodology/approach": [
+      53
+    ],
+    "This": [
+      55,
+      216
+    ],
+    "a": [
+      57,
+      66,
+      77,
+      243
+    ],
+    "review": [
+      58,
+      81,
+      92,
+      137
+    ],
+    "article": [
+      59
+    ],
+    "not": [
+      62,
+      142
+    ],
+    "meant": [
+      63
+    ],
+    "be": [
+      65
+    ],
+    "systematic": [
+      67
+    ],
+    "or": [
+      68
+    ],
+    "comprehensive": [
+      69
+    ],
+    "review.": [
+      70,
+      133
+    ],
+    "Instead,": [
+      71
+    ],
+    "objective": [
+      73
+    ],
+    "provide": [
+      76
+    ],
+    "structured": [
+      78
+    ],
+    "transparent": [
+      80
+    ],
+    "recent": [
+      83
+    ],
+    "articles": [
+      84,
+      94,
+      126
+    ],
+    "Web": [
+      86
+    ],
+    "Science": [
+      88
+    ],
+    "Scopus.": [
+      90
+    ],
+    "targets": [
+      93
+    ],
+    "that": [
+      95,
+      139
+    ],
+    "address": [
+      96
+    ],
+    "LLMs": [
+      99
+    ],
+    "relation": [
+      101
+    ],
+    "e-leadership,": [
+      103
+    ],
+    "decision-making,": [
+      105
+    ],
+    "collaboration,": [
+      108
+    ],
+    "published": [
+      109
+    ],
+    "English": [
+      111
+    ],
+    "from": [
+      112
+    ],
+    "2023": [
+      113
+    ],
+    "2026.": [
+      115
+    ],
+    "From": [
+      116
+    ],
+    "screening": [
+      118
+    ],
+    "duplicate": [
+      120
+    ],
+    "removal": [
+      121
+    ],
+    "performed": [
+      122
+    ],
+    "by": [
+      123,
+      164
+    ],
+    "Rayyan,": [
+      124
+    ],
+    "17": [
+      125
+    ],
+    "formed": [
+      127
+    ],
+    "basis": [
+      129
+    ],
+    "thematic": [
+      132
+    ],
+    "Findings": [
+      134
+    ],
+    "finds": [
+      138
+    ],
+    "does": [
+      141
+    ],
+    "substitute": [
+      143
+    ],
+    "leadership;": [
+      144
+    ],
+    "it": [
+      145,
+      199,
+      210,
+      221
+    ],
+    "transforms": [
+      146
+    ],
+    "it.": [
+      147
+    ],
+    "Managers": [
+      148
+    ],
+    "increasingly": [
+      149
+    ],
+    "act": [
+      150
+    ],
+    "coordinators,": [
+      152
+    ],
+    "interpreters,": [
+      153
+    ],
+    "validators": [
+      155
+    ],
+    "AI-based": [
+      157
+    ],
+    "outputs.": [
+      158
+    ],
+    "provides": [
+      160
+    ],
+    "enhanced": [
+      161
+    ],
+    "decision": [
+      162
+    ],
+    "support": [
+      163,
+      201
+    ],
+    "expanding": [
+      165
+    ],
+    "information,": [
+      166
+    ],
+    "options,": [
+      167
+    ],
+    "analytical": [
+      169
+    ],
+    "capacity.": [
+      170
+    ],
+    "However,": [
+      171
+    ],
+    "also": [
+      173
+    ],
+    "introduces": [
+      174
+    ],
+    "risks,": [
+      175
+    ],
+    "such": [
+      176
+    ],
+    "overreliance,": [
+      178
+    ],
+    "hallucination,": [
+      179
+    ],
+    "reduced": [
+      181
+    ],
+    "accountability.": [
+      182
+    ],
+    "Human–AI": [
+      183
+    ],
+    "poses": [
+      185
+    ],
+    "risks": [
+      186
+    ],
+    "team": [
+      188
+    ],
+    "autonomy": [
+      189
+    ],
+    "meaning": [
+      192
+    ],
+    "work.": [
+      194
+    ],
+    "At": [
+      195
+    ],
+    "same": [
+      197
+    ],
+    "time,": [
+      198
+    ],
+    "can": [
+      200
+    ],
+    "knowledge": [
+      202
+    ],
+    "sharing,": [
+      203
+    ],
+    "capability,": [
+      205
+    ],
+    "task": [
+      207
+    ],
+    "performance": [
+      208
+    ],
+    "when": [
+      209
+    ],
+    "used": [
+      212
+    ],
+    "responsibly.": [
+      213
+    ],
+    "Originality": [
+      214
+    ],
+    "-": [
+      215
+    ],
+    "paper": [
+      217
+    ],
+    "unique": [
+      219
+    ],
+    "because": [
+      220
+    ],
+    "connects": [
+      222
+    ],
+    "Generative": [
+      223
+    ],
+    "AI": [
+      224
+    ],
+    "socio-technical": [
+      226
+    ],
+    "systems": [
+      227
+    ],
+    "e-leadership.": [
+      229
+    ],
+    "It": [
+      230
+    ],
+    "portrays": [
+      231
+    ],
+    "AI-enabled": [
+      232
+    ],
+    "through": [
+      234
+    ],
+    "lens": [
+      236
+    ],
+    "structuring,": [
+      238
+    ],
+    "interpreting,": [
+      239
+    ],
+    "governing,": [
+      241
+    ],
+    "system.": [
+      245
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-12T1724Z",
+    "discovered_on": "2026-12-12",
+    "source": "openalex",
+    "facet": "F2",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22generative+AI%22+OR+%22generative+artificial+intelligence%22+OR+%22AI+assistant%22+OR+%22AI+adoption%22+OR+%22human-AI+collaboration%22+OR+%22AI+anxiety%22+OR+%22AI+awareness%22+OR+%22algorithmic+management%22+OR+%22generative+KI%22+OR+%22k%C3%BCnstliche+Intelligenz%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-12-05%2Cto_publication_date%3A2026-12-12%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "met",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "unclear"
+    },
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Recommend rejection",
+    "reason": "This is a non-systematic review of 17 articles on how generative AI and large language models change leadership, managerial decision-making and human–AI collaboration. It covers managers' shifting roles, the risks of overreliance and reduced accountability, and some effects on team autonomy and the meaning of work. Screening left digital_lever as unclear, and that criterion tips the recommendation. The problems it names are about how managers lead and govern AI-supported work, and about responsible use. The remedy test therefore places a remedy in leadership, governance and work design, not in a more reliable, simpler or better-enabled digital workplace. This matches the scope's near miss on leader digital competence, where the lever is leadership. The subject is also the managerial role, not employees' psychological response to tools they are given. The other three criteria (work context, facet F2, impact) look met. No caution applies: the study is a review with no single-site sample, no non-Western cohort and no single industry."
+  },
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

@@ -1,0 +1,459 @@
+{
+  "id": "C-W7248843117",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7248843117",
+  "title": "EFFECTIVE AND NEGATIVE ASPECTS OF MANAGING PEOPLE THROUGH DIGITAL TECHNOLOGIES AND ARTIFICIAL INTELLIGENCE",
+  "authors": [
+    "Ibodullo Dilshod ugli Eshboyev",
+    "Shahzod Shuhrat ugli Ganiyev",
+    "Worldly Knowledge Publishing Centre"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-08",
+  "type": "article",
+  "language": "en",
+  "doi": "10.5281/zenodo.24967731",
+  "url": "https://doi.org/10.5281/zenodo.24967731",
+  "found_on": "HSR (London)",
+  "abstract_inverted_index": {
+    "The": [
+      0,
+      46,
+      70
+    ],
+    "article": [
+      1,
+      151
+    ],
+    "examines": [
+      2
+    ],
+    "the": [
+      3,
+      36,
+      42,
+      98,
+      115,
+      122,
+      125,
+      150
+    ],
+    "effective": [
+      4
+    ],
+    "and": [
+      5,
+      12,
+      24,
+      41,
+      58,
+      67,
+      107,
+      142,
+      166
+    ],
+    "negative": [
+      6
+    ],
+    "sides": [
+      7
+    ],
+    "of": [
+      8,
+      38,
+      44,
+      52,
+      64,
+      75,
+      82,
+      130,
+      137,
+      145,
+      156
+    ],
+    "using": [
+      9
+    ],
+    "digital": [
+      10,
+      146,
+      157
+    ],
+    "technologies": [
+      11
+    ],
+    "artificial": [
+      13
+    ],
+    "intelligence": [
+      14
+    ],
+    "(AI)": [
+      15
+    ],
+    "to": [
+      16
+    ],
+    "manage": [
+      17
+    ],
+    "people": [
+      18,
+      158
+    ],
+    "at": [
+      19,
+      89
+    ],
+    "work.": [
+      20
+    ],
+    "Drawing": [
+      21
+    ],
+    "on": [
+      22,
+      79,
+      112,
+      161
+    ],
+    "international": [
+      23
+    ],
+    "national": [
+      25
+    ],
+    "empirical": [
+      26
+    ],
+    "evidence,": [
+      27
+    ],
+    "it": [
+      28
+    ],
+    "assesses": [
+      29
+    ],
+    "how": [
+      30
+    ],
+    "algorithmic": [
+      31,
+      92,
+      133,
+      164
+    ],
+    "management": [
+      32,
+      93,
+      159
+    ],
+    "affects": [
+      33
+    ],
+    "labour": [
+      34
+    ],
+    "productivity,": [
+      35
+    ],
+    "quality": [
+      37
+    ],
+    "managerial": [
+      39
+    ],
+    "decisions": [
+      40
+    ],
+    "position": [
+      43
+    ],
+    "employees.": [
+      45
+    ],
+    "methods": [
+      47
+    ],
+    "combine": [
+      48
+    ],
+    "a": [
+      49,
+      61,
+      143,
+      153
+    ],
+    "comparative": [
+      50
+    ],
+    "analysis": [
+      51,
+      63
+    ],
+    "OECD,": [
+      53
+    ],
+    "World": [
+      54
+    ],
+    "Economic": [
+      55
+    ],
+    "Forum,": [
+      56
+    ],
+    "IMF": [
+      57
+    ],
+    "UNDP": [
+      59
+    ],
+    "data,": [
+      60,
+      139
+    ],
+    "content": [
+      62
+    ],
+    "experimental": [
+      65
+    ],
+    "studies": [
+      66
+    ],
+    "conceptual": [
+      68
+    ],
+    "modelling.": [
+      69
+    ],
+    "results": [
+      71
+    ],
+    "show": [
+      72
+    ],
+    "that": [
+      73
+    ],
+    "90%": [
+      74
+    ],
+    "US": [
+      76
+    ],
+    "firms": [
+      77,
+      83
+    ],
+    "and,": [
+      78
+    ],
+    "average,": [
+      80,
+      113
+    ],
+    "79%": [
+      81
+    ],
+    "in": [
+      84
+    ],
+    "four": [
+      85,
+      128
+    ],
+    "European": [
+      86
+    ],
+    "countries": [
+      87
+    ],
+    "use": [
+      88
+    ],
+    "least": [
+      90
+    ],
+    "one": [
+      91
+    ],
+    "tool.": [
+      94
+    ],
+    "Generative": [
+      95
+    ],
+    "AI": [
+      96
+    ],
+    "cuts": [
+      97
+    ],
+    "time": [
+      99
+    ],
+    "needed": [
+      100
+    ],
+    "for": [
+      101
+    ],
+    "professional": [
+      102
+    ],
+    "writing": [
+      103
+    ],
+    "tasks": [
+      104
+    ],
+    "by": [
+      105,
+      110
+    ],
+    "40%": [
+      106
+    ],
+    "raises": [
+      108
+    ],
+    "output": [
+      109
+    ],
+    "14%": [
+      111
+    ],
+    "with": [
+      114
+    ],
+    "largest": [
+      116
+    ],
+    "gains": [
+      117
+    ],
+    "among": [
+      118
+    ],
+    "novice": [
+      119
+    ],
+    "workers.": [
+      120
+    ],
+    "At": [
+      121
+    ],
+    "same": [
+      123
+    ],
+    "time,": [
+      124
+    ],
+    "study": [
+      126
+    ],
+    "identifies": [
+      127
+    ],
+    "groups": [
+      129
+    ],
+    "risks:": [
+      131
+    ],
+    "discriminatory": [
+      132
+    ],
+    "errors,": [
+      134
+    ],
+    "excessive": [
+      135
+    ],
+    "collection": [
+      136
+    ],
+    "personal": [
+      138
+    ],
+    "unclear": [
+      140
+    ],
+    "accountability": [
+      141
+    ],
+    "shortage": [
+      144
+    ],
+    "skills.": [
+      147
+    ],
+    "For": [
+      148
+    ],
+    "Uzbekistan,": [
+      149
+    ],
+    "proposes": [
+      152
+    ],
+    "balanced": [
+      154
+    ],
+    "model": [
+      155
+    ],
+    "built": [
+      160
+    ],
+    "human": [
+      162
+    ],
+    "oversight,": [
+      163
+    ],
+    "transparency": [
+      165
+    ],
+    "regular": [
+      167
+    ],
+    "audits.": [
+      168
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-12T1724Z",
+    "discovered_on": "2026-12-12",
+    "source": "openalex",
+    "facet": "F2",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22generative+AI%22+OR+%22generative+artificial+intelligence%22+OR+%22AI+assistant%22+OR+%22AI+adoption%22+OR+%22human-AI+collaboration%22+OR+%22AI+anxiety%22+OR+%22AI+awareness%22+OR+%22algorithmic+management%22+OR+%22generative+KI%22+OR+%22k%C3%BCnstliche+Intelligenz%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-12-05%2Cto_publication_date%3A2026-12-12%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "met",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "unclear"
+    },
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Recommend rejection",
+    "reason": "The study is a broad, firm-level assessment of managing people through algorithmic and AI tools. It reports how widely algorithmic management is used, the productivity gains from generative AI in writing tasks, and four risk groups: discriminatory errors, excessive personal data collection, unclear accountability and a digital skills shortage. Screening left the digital_lever criterion `unclear`, and a closer reading tips it against inclusion. The cause under study is algorithmic management as a way of managing staff, which falls under the exclusions for HR systems, people analytics and digital monitoring, not under the tools provided to employees. The remedy test points the same way. The proposed remedy is a governance model of human oversight, algorithmic transparency and regular audits, which lies in how the organisation manages people and not in a more usable or simpler digital workplace. The psychological and employee-experience side is also thin, because the abstract speaks only of the 'position of employees' and of firm-level productivity. Caution, cultural cohort: the policy recommendations are for Uzbekistan, outside Europe and North America, but the abstract does not make clear whether the evidence itself comes from there. This does not change the value. The single-industry and narrow-evidence cautions do not apply."
+  },
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

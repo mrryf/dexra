@@ -1,0 +1,648 @@
+{
+  "id": "C-W7247629375",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7247629375",
+  "title": "Organisational AI status as a signal of employee GenAI use: multi-source evidence from public organisations",
+  "authors": [
+    "Kacper Sieciński",
+    "Łukasz Popławski",
+    "Marian Oliński"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-08",
+  "type": "article",
+  "language": "en",
+  "doi": "10.1108/tg-09-2026-0704",
+  "url": "https://doi.org/10.1108/tg-09-2026-0704",
+  "found_on": "Transforming Government People Process and Policy",
+  "abstract_inverted_index": {
+    "Purpose": [
+      0
+    ],
+    "This": [
+      1
+    ],
+    "study": [
+      2
+    ],
+    "aims": [
+      3
+    ],
+    "to": [
+      4,
+      16,
+      151,
+      234
+    ],
+    "examine": [
+      5
+    ],
+    "how": [
+      6
+    ],
+    "well": [
+      7
+    ],
+    "organisation-level": [
+      8
+    ],
+    "reports": [
+      9,
+      198
+    ],
+    "of": [
+      10,
+      20,
+      43,
+      87,
+      110,
+      121,
+      146,
+      208,
+      211,
+      220,
+      228,
+      243,
+      252
+    ],
+    "artificial": [
+      11,
+      22
+    ],
+    "intelligence": [
+      12,
+      23
+    ],
+    "(AI)": [
+      13
+    ],
+    "status": [
+      14,
+      178
+    ],
+    "correspond": [
+      15
+    ],
+    "employees’": [
+      17
+    ],
+    "professional": [
+      18,
+      122
+    ],
+    "use": [
+      19,
+      124,
+      129,
+      223
+    ],
+    "generative": [
+      21
+    ],
+    "(GenAI)": [
+      24
+    ],
+    "in": [
+      25,
+      48,
+      63,
+      81,
+      108,
+      125
+    ],
+    "public": [
+      26,
+      50
+    ],
+    "organisations.": [
+      27,
+      83,
+      112
+    ],
+    "It": [
+      28
+    ],
+    "focuses": [
+      29
+    ],
+    "on": [
+      30
+    ],
+    "reported": [
+      31,
+      66,
+      89,
+      176,
+      212,
+      230
+    ],
+    "AI": [
+      32,
+      35,
+      128,
+      213,
+      231
+    ],
+    "non-use": [
+      33,
+      232
+    ],
+    "and": [
+      34,
+      45,
+      191,
+      202,
+      224
+    ],
+    "adoption": [
+      36
+    ],
+    "stage.": [
+      37
+    ],
+    "Design/methodology/approach": [
+      38
+    ],
+    "Two": [
+      39
+    ],
+    "independently": [
+      40
+    ],
+    "collected": [
+      41
+    ],
+    "surveys": [
+      42
+    ],
+    "employees": [
+      44,
+      62,
+      80,
+      86,
+      204
+    ],
+    "managerial": [
+      46
+    ],
+    "respondents": [
+      47
+    ],
+    "Polish": [
+      49
+    ],
+    "organisations": [
+      51,
+      65,
+      88,
+      126
+    ],
+    "were": [
+      52
+    ],
+    "linked": [
+      53
+    ],
+    "using": [
+      54,
+      69,
+      92
+    ],
+    "conservative": [
+      55
+    ],
+    "exact": [
+      56
+    ],
+    "organisational": [
+      57,
+      177,
+      185,
+      200
+    ],
+    "matching.": [
+      58
+    ],
+    "RQ1": [
+      59
+    ],
+    "covers": [
+      60
+    ],
+    "148": [
+      61
+    ],
+    "36": [
+      64
+    ],
+    "as": [
+      67,
+      90
+    ],
+    "not": [
+      68,
+      91,
+      248
+    ],
+    "AI.": [
+      70
+    ],
+    "RQ2": [
+      71
+    ],
+    "uses": [
+      72
+    ],
+    "a": [
+      73,
+      118,
+      229
+    ],
+    "logistic": [
+      74
+    ],
+    "generalised": [
+      75
+    ],
+    "estimating": [
+      76
+    ],
+    "equation": [
+      77
+    ],
+    "for": [
+      78
+    ],
+    "220": [
+      79
+    ],
+    "63": [
+      82
+    ],
+    "Findings": [
+      84
+    ],
+    "Among": [
+      85
+    ],
+    "AI,": [
+      93
+    ],
+    "28.38%": [
+      94
+    ],
+    "named": [
+      95
+    ],
+    "identifiable": [
+      96
+    ],
+    "GenAI": [
+      97,
+      123,
+      172,
+      222
+    ],
+    "tools": [
+      98
+    ],
+    "used": [
+      99
+    ],
+    "professionally.": [
+      100
+    ],
+    "At": [
+      101
+    ],
+    "least": [
+      102
+    ],
+    "one": [
+      103
+    ],
+    "such": [
+      104
+    ],
+    "user": [
+      105
+    ],
+    "was": [
+      106,
+      149,
+      159
+    ],
+    "observed": [
+      107,
+      254
+    ],
+    "61.11%": [
+      109
+    ],
+    "these": [
+      111
+    ],
+    "An": [
+      113
+    ],
+    "additional": [
+      114
+    ],
+    "within-linked-sample": [
+      115
+    ],
+    "comparison": [
+      116
+    ],
+    "found": [
+      117
+    ],
+    "higher": [
+      119
+    ],
+    "prevalence": [
+      120,
+      219
+    ],
+    "reporting": [
+      127
+    ],
+    "(48.28%": [
+      130
+    ],
+    "versus": [
+      131
+    ],
+    "28.38%;": [
+      132
+    ],
+    "difference": [
+      133
+    ],
+    "19.90": [
+      134
+    ],
+    "percentage": [
+      135,
+      141
+    ],
+    "points;": [
+      136
+    ],
+    "95%": [
+      137,
+      167
+    ],
+    "cluster-bootstrap": [
+      138
+    ],
+    "CI": [
+      139,
+      168
+    ],
+    "1.02–35.08": [
+      140
+    ],
+    "points),": [
+      142
+    ],
+    "although": [
+      143
+    ],
+    "the": [
+      144,
+      147,
+      152,
+      209,
+      218,
+      225,
+      250,
+      253
+    ],
+    "precision": [
+      145
+    ],
+    "contrast": [
+      148
+    ],
+    "sensitive": [
+      150
+    ],
+    "largest": [
+      153
+    ],
+    "organisation.": [
+      154
+    ],
+    "The": [
+      155,
+      239
+    ],
+    "adoption-stage": [
+      156
+    ],
+    "point": [
+      157
+    ],
+    "estimate": [
+      158
+    ],
+    "positive": [
+      160
+    ],
+    "but": [
+      161,
+      246
+    ],
+    "remained": [
+      162
+    ],
+    "uncertain": [
+      163
+    ],
+    "(OR": [
+      164
+    ],
+    "=": [
+      165
+    ],
+    "1.18;": [
+      166
+    ],
+    "0.87–1.61).": [
+      169
+    ],
+    "Practical": [
+      170
+    ],
+    "implications": [
+      171
+    ],
+    "assessment": [
+      173
+    ],
+    "should": [
+      174
+    ],
+    "combine": [
+      175
+    ],
+    "with": [
+      179,
+      217
+    ],
+    "independent": [
+      180,
+      197
+    ],
+    "employee-level": [
+      181
+    ],
+    "evidence.": [
+      182
+    ],
+    "A": [
+      183
+    ],
+    "single": [
+      184
+    ],
+    "label": [
+      186,
+      233
+    ],
+    "may": [
+      187
+    ],
+    "underestimate": [
+      188
+    ],
+    "training,": [
+      189
+    ],
+    "support": [
+      190
+    ],
+    "safe-use": [
+      192
+    ],
+    "guidance": [
+      193
+    ],
+    "needs.": [
+      194
+    ],
+    "Originality/value": [
+      195
+    ],
+    "Linking": [
+      196
+    ],
+    "from": [
+      199
+    ],
+    "representatives": [
+      201
+    ],
+    "their": [
+      203
+    ],
+    "distinguishes": [
+      205
+    ],
+    "two": [
+      206
+    ],
+    "aspects": [
+      207
+    ],
+    "informativeness": [
+      210
+    ],
+    "status:": [
+      214
+    ],
+    "its": [
+      215
+    ],
+    "association": [
+      216
+    ],
+    "employee": [
+      221,
+      237
+    ],
+    "limited": [
+      226
+    ],
+    "ability": [
+      227
+    ],
+    "rule": [
+      235
+    ],
+    "out": [
+      236
+    ],
+    "practices.": [
+      238
+    ],
+    "findings": [
+      240
+    ],
+    "identify": [
+      241
+    ],
+    "boundaries": [
+      242
+    ],
+    "cross-level": [
+      244
+    ],
+    "inference": [
+      245
+    ],
+    "do": [
+      247
+    ],
+    "establish": [
+      249
+    ],
+    "causes": [
+      251
+    ],
+    "discrepancies.": [
+      255
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-12T1724Z",
+    "discovered_on": "2026-12-12",
+    "source": "openalex",
+    "facet": "F2",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22generative+AI%22+OR+%22generative+artificial+intelligence%22+OR+%22AI+assistant%22+OR+%22AI+adoption%22+OR+%22human-AI+collaboration%22+OR+%22AI+anxiety%22+OR+%22AI+awareness%22+OR+%22algorithmic+management%22+OR+%22generative+KI%22+OR+%22k%C3%BCnstliche+Intelligenz%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-12-05%2Cto_publication_date%3A2026-12-12%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "met",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "unclear"
+    },
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Consider inclusion",
+    "reason": "The study links two independent surveys, one of managers and one of employees, in Polish public organisations. It asks whether an organisation's reported AI status (non-use or adoption stage) matches employees' professional use of generative AI. Work context, facet (F2, AI in knowledge work) and impact (usage) are met. The open point is the digital lever, which screening left unclear. The factor studied is how organisations report AI provision, not a property of the tools themselves. The remedy the authors point to is better assessment of use, plus training, support and safe-use guidance, which is enablement and so inside the digital workplace. The study does not establish causes, and its focus is the validity of an organisational label, so the reviewer should confirm the lever fits. Caution, single industry: the sample comes only from public-sector organisations, but the subject (GenAI use) is general, so this is not a ground for rejection. The cultural-cohort caution does not apply because Poland is in Europe. The narrow-evidence caution does not apply because the samples span 63 organisations and 220 employees."
+  },
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

@@ -1,0 +1,1635 @@
+{
+  "id": "C-W7235289695",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7235289695",
+  "title": "A Usability Comparison of Transport Method Alternatives for a Collaborative Disinfection Service Robot",
+  "authors": [
+    "Jong-Hyun Kim",
+    "Chang-Gi Lee",
+    "Eun-Kyoung Woo"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-10-31",
+  "type": "article",
+  "language": "en",
+  "doi": "10.5143/jesk.2026.45.5.563",
+  "url": "https://doi.org/10.5143/jesk.2026.45.5.563",
+  "found_on": "Journal of the Ergonomics Society of Korea",
+  "abstract_inverted_index": {
+    "Objective:": [
+      0
+    ],
+    "The": [
+      1,
+      184,
+      413,
+      678,
+      689
+    ],
+    "aim": [
+      2
+    ],
+    "of": [
+      3,
+      41,
+      91,
+      134,
+      142,
+      187,
+      221,
+      262,
+      377,
+      700,
+      723,
+      748
+    ],
+    "this": [
+      4,
+      356,
+      651,
+      665
+    ],
+    "study": [
+      5,
+      652
+    ],
+    "is": [
+      6,
+      137,
+      193
+    ],
+    "to": [
+      7,
+      30,
+      69,
+      81,
+      106,
+      289,
+      618
+    ],
+    "identify": [
+      8
+    ],
+    "pain": [
+      9,
+      43,
+      232,
+      273
+    ],
+    "points": [
+      10,
+      44,
+      274
+    ],
+    "in": [
+      11,
+      39,
+      79,
+      236,
+      267,
+      277,
+      382,
+      675
+    ],
+    "the": [
+      12,
+      25,
+      71,
+      88,
+      92,
+      113,
+      132,
+      154,
+      178,
+      219,
+      237,
+      263,
+      268,
+      278,
+      294,
+      328,
+      344,
+      364,
+      378,
+      386,
+      390,
+      394,
+      400,
+      420,
+      433,
+      445,
+      497,
+      503,
+      558,
+      574,
+      597,
+      602,
+      607,
+      621,
+      627,
+      639,
+      656,
+      660,
+      685,
+      696,
+      701,
+      743,
+      755
+    ],
+    "collaborative": [
+      13,
+      101,
+      179,
+      189,
+      226,
+      346,
+      726,
+      783
+    ],
+    "transport": [
+      14,
+      35,
+      94,
+      210,
+      280,
+      284,
+      372,
+      380,
+      415,
+      604,
+      687,
+      702
+    ],
+    "process": [
+      15
+    ],
+    "between": [
+      16
+    ],
+    "a": [
+      17,
+      48,
+      55,
+      139,
+      170,
+      188,
+      230,
+      254,
+      369,
+      692,
+      720,
+      765,
+      778
+    ],
+    "disinfection": [
+      18,
+      190,
+      199,
+      269,
+      365
+    ],
+    "service": [
+      19,
+      26,
+      98,
+      109,
+      191,
+      259,
+      752,
+      784
+    ],
+    "robot": [
+      20,
+      143,
+      192,
+      222,
+      246,
+      279,
+      296
+    ],
+    "and": [
+      21,
+      29,
+      32,
+      51,
+      77,
+      100,
+      108,
+      111,
+      123,
+      159,
+      167,
+      173,
+      206,
+      211,
+      229,
+      258,
+      282,
+      305,
+      327,
+      337,
+      339,
+      350,
+      389,
+      444,
+      473,
+      489,
+      530,
+      549,
+      554,
+      611,
+      616,
+      632,
+      728,
+      746,
+      754,
+      762
+    ],
+    "its": [
+      22,
+      198,
+      672
+    ],
+    "worker": [
+      23
+    ],
+    "using": [
+      24,
+      54,
+      355,
+      399
+    ],
+    "blueprinting": [
+      27,
+      260
+    ],
+    "technique,": [
+      28
+    ],
+    "compare": [
+      31
+    ],
+    "evaluate": [
+      33
+    ],
+    "three": [
+      34,
+      272,
+      283,
+      379,
+      504,
+      575,
+      640
+    ],
+    "method": [
+      36,
+      285,
+      416,
+      605
+    ],
+    "alternatives": [
+      37,
+      546,
+      624
+    ],
+    "proposed": [
+      38
+    ],
+    "light": [
+      40
+    ],
+    "these": [
+      42
+    ],
+    "(a": [
+      45
+    ],
+    "fixed": [
+      46
+    ],
+    "handle,": [
+      47
+    ],
+    "mobile": [
+      49,
+      434
+    ],
+    "cart,": [
+      50
+    ],
+    "detachable": [
+      52,
+      446
+    ],
+    "wheels),": [
+      53
+    ],
+    "usability": [
+      56,
+      90,
+      147,
+      161,
+      220,
+      312,
+      321,
+      353,
+      423,
+      610
+    ],
+    "evaluation": [
+      57,
+      148,
+      174,
+      354,
+      780
+    ],
+    "framework": [
+      58,
+      781
+    ],
+    "that": [
+      59,
+      120,
+      176,
+      479,
+      655,
+      663,
+      769
+    ],
+    "assembles": [
+      60
+    ],
+    "conventional": [
+      61,
+      146,
+      319
+    ],
+    "product-user": [
+      62,
+      171,
+      320
+    ],
+    "criteria": [
+      63,
+      67,
+      175,
+      322,
+      342
+    ],
+    "with": [
+      64,
+      360,
+      375,
+      403
+    ],
+    "two": [
+      65,
+      340,
+      623,
+      756
+    ],
+    "exploratory": [
+      66,
+      767
+    ],
+    "selected": [
+      68,
+      670
+    ],
+    "reflect": [
+      70,
+      177
+    ],
+    "robot-worker": [
+      72,
+      180,
+      345,
+      757
+    ],
+    "collaboration": [
+      73,
+      127,
+      136,
+      265
+    ],
+    "perspective": [
+      74
+    ],
+    "(Ergonomics/": [
+      75
+    ],
+    "Comfort": [
+      76
+    ],
+    "Reliability),": [
+      78
+    ],
+    "order": [
+      80
+    ],
+    "derive": [
+      82
+    ],
+    "an": [
+      83,
+      224,
+      705,
+      712
+    ],
+    "evidence-based": [
+      84
+    ],
+    "direction": [
+      85
+    ],
+    "for": [
+      86,
+      129,
+      234,
+      508,
+      552,
+      579,
+      625,
+      671,
+      741,
+      782
+    ],
+    "improving": [
+      87,
+      742
+    ],
+    "field": [
+      89,
+      744
+    ],
+    "robot's": [
+      93
+    ],
+    "method.": [
+      95
+    ],
+    "Background:": [
+      96
+    ],
+    "As": [
+      97
+    ],
+    "robots": [
+      99,
+      102,
+      119
+    ],
+    "(cobots)": [
+      103
+    ],
+    "become": [
+      104
+    ],
+    "central": [
+      105
+    ],
+    "manufacturing": [
+      107
+    ],
+    "industries,": [
+      110
+    ],
+    "as": [
+      112,
+      125,
+      151,
+      243,
+      245,
+      684,
+      711,
+      738,
+      777
+    ],
+    "emerging": [
+      114
+    ],
+    "Physical": [
+      115
+    ],
+    "AI": [
+      116
+    ],
+    "paradigm": [
+      117
+    ],
+    "envisions": [
+      118
+    ],
+    "perceive,": [
+      121
+    ],
+    "reason,": [
+      122
+    ],
+    "act": [
+      124
+    ],
+    "real-time": [
+      126
+    ],
+    "partners": [
+      128
+    ],
+    "human": [
+      130
+    ],
+    "workers,": [
+      131
+    ],
+    "quality": [
+      133,
+      727
+    ],
+    "worker-robot": [
+      135,
+      264
+    ],
+    "becoming": [
+      138
+    ],
+    "key": [
+      140
+    ],
+    "determinant": [
+      141
+    ],
+    "commercialization.": [
+      144
+    ],
+    "However,": [
+      145
+    ],
+    "tools": [
+      149
+    ],
+    "such": [
+      150
+    ],
+    "ISO": [
+      152,
+      325
+    ],
+    "9241-11,": [
+      153
+    ],
+    "System": [
+      155,
+      329
+    ],
+    "Usability": [
+      156,
+      330
+    ],
+    "Scale": [
+      157,
+      331
+    ],
+    "(SUS),": [
+      158,
+      332
+    ],
+    "Nielsen's": [
+      160
+    ],
+    "heuristics": [
+      162
+    ],
+    "have": [
+      163
+    ],
+    "largely": [
+      164
+    ],
+    "been": [
+      165,
+      241
+    ],
+    "developed": [
+      166,
+      288
+    ],
+    "studied": [
+      168
+    ],
+    "from": [
+      169,
+      324,
+      363
+    ],
+    "perspective,": [
+      172
+    ],
+    "relationship": [
+      181
+    ],
+    "remain": [
+      182
+    ],
+    "underdeveloped.": [
+      183
+    ],
+    "practical": [
+      185
+    ],
+    "value": [
+      186
+    ],
+    "determined": [
+      194
+    ],
+    "not": [
+      195,
+      636,
+      718
+    ],
+    "only": [
+      196
+    ],
+    "by": [
+      197,
+      203,
+      316,
+      432
+    ],
+    "performance": [
+      200
+    ],
+    "but": [
+      201,
+      561,
+      710
+    ],
+    "also": [
+      202
+    ],
+    "how": [
+      204
+    ],
+    "easily": [
+      205
+    ],
+    "safely": [
+      207
+    ],
+    "workers": [
+      208,
+      235
+    ],
+    "can": [
+      209,
+      735
+    ],
+    "prepare": [
+      212
+    ],
+    "it": [
+      213,
+      556,
+      668,
+      716
+    ],
+    "across": [
+      214
+    ],
+    "multiple": [
+      215
+    ],
+    "work": [
+      216,
+      270
+    ],
+    "sites,": [
+      217
+    ],
+    "yet": [
+      218
+    ],
+    "transport,": [
+      223
+    ],
+    "inherently": [
+      225
+    ],
+    "physical": [
+      227,
+      633
+    ],
+    "task": [
+      228,
+      373
+    ],
+    "recurring": [
+      231
+    ],
+    "point": [
+      233
+    ],
+    "field,": [
+      238
+    ],
+    "has": [
+      239
+    ],
+    "rarely": [
+      240
+    ],
+    "examined": [
+      242
+    ],
+    "systematically": [
+      244
+    ],
+    "navigation": [
+      247
+    ],
+    "or": [
+      248,
+      587,
+      725
+    ],
+    "manipulation": [
+      249
+    ],
+    "functions.": [
+      250
+    ],
+    "Method:": [
+      251
+    ],
+    "Based": [
+      252
+    ],
+    "on": [
+      253,
+      547,
+      695
+    ],
+    "customer": [
+      255
+    ],
+    "journey": [
+      256
+    ],
+    "map": [
+      257
+    ],
+    "analysis": [
+      261
+    ],
+    "scenario": [
+      266
+    ],
+    "process,": [
+      271
+    ],
+    "were": [
+      275,
+      287,
+      397,
+      506,
+      577
+    ],
+    "identified": [
+      276
+    ],
+    "stage,": [
+      281
+    ],
+    "prototypes": [
+      286
+    ],
+    "address": [
+      290
+    ],
+    "them": [
+      291
+    ],
+    "without": [
+      292
+    ],
+    "altering": [
+      293
+    ],
+    "existing": [
+      295
+    ],
+    "structure:": [
+      297
+    ],
+    "Type": [
+      298,
+      301,
+      306,
+      480,
+      487,
+      490,
+      538
+    ],
+    "A": [
+      299,
+      310,
+      352,
+      481,
+      539
+    ],
+    "(Handle),": [
+      300
+    ],
+    "B": [
+      302,
+      488
+    ],
+    "(Mobile": [
+      303
+    ],
+    "Cart),": [
+      304
+    ],
+    "C": [
+      307,
+      491
+    ],
+    "(Detachable": [
+      308
+    ],
+    "Wheels).": [
+      309
+    ],
+    "15-item": [
+      311
+    ],
+    "questionnaire": [
+      313
+    ],
+    "was": [
+      314,
+      358,
+      459,
+      540,
+      612,
+      669,
+      681
+    ],
+    "assembled": [
+      315
+    ],
+    "selecting": [
+      317
+    ],
+    "four": [
+      318
+    ],
+    "derived": [
+      323
+    ],
+    "9241-11": [
+      326
+    ],
+    "namely": [
+      333,
+      348
+    ],
+    "Effectiveness,": [
+      334
+    ],
+    "Efficiency,": [
+      335
+    ],
+    "Satisfaction,": [
+      336
+    ],
+    "Learnability,": [
+      338,
+      550
+    ],
+    "additional": [
+      341
+    ],
+    "reflecting": [
+      343
+    ],
+    "relationship,": [
+      347
+    ],
+    "Ergonomics/Comfort": [
+      349,
+      588,
+      644
+    ],
+    "Reliability.": [
+      351
+    ],
+    "instrument": [
+      357
+    ],
+    "conducted": [
+      359
+    ],
+    "ten": [
+      361
+    ],
+    "professionals": [
+      362
+    ],
+    "industry,": [
+      366
+    ],
+    "who": [
+      367
+    ],
+    "performed": [
+      368
+    ],
+    "standardized": [
+      370
+    ],
+    "3-meter": [
+      371
+    ],
+    "(attachment-movement-detachment)": [
+      374
+    ],
+    "each": [
+      376
+    ],
+    "methods": [
+      381
+    ],
+    "randomized": [
+      383
+    ],
+    "order.": [
+      384
+    ],
+    "Given": [
+      385
+    ],
+    "small": [
+      387
+    ],
+    "sample": [
+      388
+    ],
+    "ordinal": [
+      391
+    ],
+    "response": [
+      392
+    ],
+    "format,": [
+      393
+    ],
+    "collected": [
+      395
+    ],
+    "data": [
+      396
+    ],
+    "analyzed": [
+      398
+    ],
+    "Friedman": [
+      401
+    ],
+    "test": [
+      402
+    ],
+    "Holm-corrected": [
+      404,
+      474
+    ],
+    "Wilcoxon": [
+      405,
+      475
+    ],
+    "signed-rank": [
+      406,
+      476
+    ],
+    "post-hoc": [
+      407
+    ],
+    "comparisons": [
+      408,
+      477
+    ],
+    "(α": [
+      409
+    ],
+    "=": [
+      410,
+      426,
+      429,
+      439,
+      442,
+      451,
+      454,
+      464,
+      467,
+      471,
+      494,
+      511,
+      514,
+      518,
+      521,
+      525,
+      533,
+      536,
+      582,
+      585,
+      590,
+      593
+    ],
+    ".05).": [
+      411
+    ],
+    "Results:": [
+      412
+    ],
+    "handle-type": [
+      414,
+      603
+    ],
+    "(Type": [
+      417,
+      436,
+      448
+    ],
+    "A)": [
+      418
+    ],
+    "received": [
+      419,
+      557
+    ],
+    "highest": [
+      421,
+      559,
+      608
+    ],
+    "overall": [
+      422,
+      457,
+      609,
+      706
+    ],
+    "score": [
+      424
+    ],
+    "(M": [
+      425
+    ],
+    "4.43,": [
+      427
+    ],
+    "SD": [
+      428,
+      441,
+      453
+    ],
+    "0.19),": [
+      430
+    ],
+    "followed": [
+      431
+    ],
+    "cart": [
+      435
+    ],
+    "B,": [
+      437
+    ],
+    "M": [
+      438,
+      450
+    ],
+    "4.06,": [
+      440
+    ],
+    "0.18)": [
+      443
+    ],
+    "wheels": [
+      447
+    ],
+    "C,": [
+      449
+    ],
+    "3.94,": [
+      452
+    ],
+    "0.14).": [
+      455
+    ],
+    "This": [
+      456
+    ],
+    "difference": [
+      458,
+      564,
+      648,
+      707
+    ],
+    "statistically": [
+      460
+    ],
+    "significant": [
+      461,
+      500,
+      566,
+      571,
+      647
+    ],
+    "(Friedman": [
+      462
+    ],
+    "χ²(2)": [
+      463
+    ],
+    "13.40,": [
+      465
+    ],
+    "p": [
+      466,
+      493,
+      513,
+      520,
+      527,
+      535,
+      584,
+      592
+    ],
+    ".001,": [
+      468
+    ],
+    "Kendall's": [
+      469
+    ],
+    "W": [
+      470
+    ],
+    ".670),": [
+      472
+    ],
+    "showed": [
+      478,
+      645,
+      704
+    ],
+    "scored": [
+      482
+    ],
+    "significantly": [
+      483,
+      542,
+      613
+    ],
+    "higher": [
+      484,
+      543
+    ],
+    "than": [
+      485,
+      544,
+      620
+    ],
+    "both": [
+      486,
+      545
+    ],
+    "(both": [
+      492
+    ],
+    ".015).": [
+      495
+    ],
+    "At": [
+      496
+    ],
+    "criterion": [
+      498
+    ],
+    "level,": [
+      499
+    ],
+    "differences": [
+      501,
+      572
+    ],
+    "among": [
+      502,
+      573,
+      638,
+      649,
+      708
+    ],
+    "types": [
+      505,
+      576
+    ],
+    "found": [
+      507,
+      578
+    ],
+    "Effectiveness": [
+      509,
+      553
+    ],
+    "(χ²(2)": [
+      510,
+      517,
+      524,
+      532,
+      581,
+      589
+    ],
+    "7.09,": [
+      512
+    ],
+    ".029),": [
+      515
+    ],
+    "Efficiency": [
+      516,
+      548
+    ],
+    "10.72,": [
+      519
+    ],
+    ".005),": [
+      522
+    ],
+    "Learnability": [
+      523
+    ],
+    "15.06,": [
+      526
+    ],
+    "<": [
+      528
+    ],
+    ".001),": [
+      529
+    ],
+    "Reliability": [
+      531,
+      555,
+      690
+    ],
+    "7.72,": [
+      534
+    ],
+    ".021).": [
+      537
+    ],
+    "rated": [
+      541
+    ],
+    "whereas": [
+      551
+    ],
+    "mean": [
+      560
+    ],
+    "no": [
+      562,
+      646
+    ],
+    "pairwise": [
+      563
+    ],
+    "remained": [
+      565
+    ],
+    "after": [
+      567
+    ],
+    "Holm": [
+      568
+    ],
+    "correction.": [
+      569
+    ],
+    "No": [
+      570
+    ],
+    "Satisfaction": [
+      580
+    ],
+    "0.06,": [
+      583
+    ],
+    ".972)": [
+      586
+    ],
+    "3.49,": [
+      591
+    ],
+    ".175).": [
+      594
+    ],
+    "Conclusion:": [
+      595
+    ],
+    "Under": [
+      596
+    ],
+    "tested": [
+      598
+    ],
+    "short-distance,": [
+      599
+    ],
+    "single-trial": [
+      600
+    ],
+    "condition,": [
+      601
+    ],
+    "provided": [
+      606
+    ],
+    "more": [
+      614
+    ],
+    "efficient": [
+      615
+    ],
+    "easier": [
+      617
+    ],
+    "learn": [
+      619
+    ],
+    "other": [
+      622
+    ],
+    "transporting": [
+      626
+    ],
+    "25kg": [
+      628
+    ],
+    "robot,": [
+      629
+    ],
+    "while": [
+      630
+    ],
+    "emotional": [
+      631
+    ],
+    "comfort": [
+      634
+    ],
+    "did": [
+      635
+    ],
+    "differentiate": [
+      637
+    ],
+    "design": [
+      641,
+      739
+    ],
+    "alternatives.": [
+      642
+    ],
+    "Because": [
+      643
+    ],
+    "types,": [
+      650,
+      709
+    ],
+    "cannot": [
+      653
+    ],
+    "claim": [
+      654
+    ],
+    "handle": [
+      657,
+      679
+    ],
+    "type": [
+      658,
+      680
+    ],
+    "resolves": [
+      659
+    ],
+    "musculoskeletal": [
+      661
+    ],
+    "load": [
+      662
+    ],
+    "motivated": [
+      664
+    ],
+    "research;": [
+      666
+    ],
+    "rather,": [
+      667
+    ],
+    "clear": [
+      673
+    ],
+    "advantage": [
+      674
+    ],
+    "operational": [
+      676,
+      698
+    ],
+    "usability.": [
+      677
+    ],
+    "therefore": [
+      682
+    ],
+    "adopted": [
+      683
+    ],
+    "final": [
+      686
+    ],
+    "mechanism.": [
+      688
+    ],
+    "criterion,": [
+      691
+    ],
+    "single": [
+      693
+    ],
+    "item": [
+      694
+    ],
+    "perceived": [
+      697
+    ],
+    "consistency": [
+      699
+    ],
+    "part,": [
+      703
+    ],
+    "exploratory,": [
+      713
+    ],
+    "single-session": [
+      714
+    ],
+    "measure": [
+      715
+    ],
+    "does": [
+      717
+    ],
+    "constitute": [
+      719
+    ],
+    "validated": [
+      721
+    ],
+    "indicator": [
+      722
+    ],
+    "trust": [
+      724
+    ],
+    "requires": [
+      729
+    ],
+    "further": [
+      730
+    ],
+    "validation.": [
+      731
+    ],
+    "Application:": [
+      732
+    ],
+    "These": [
+      733
+    ],
+    "findings": [
+      734
+    ],
+    "be": [
+      736
+    ],
+    "used": [
+      737
+    ],
+    "guidelines": [
+      740
+    ],
+    "mobility": [
+      745
+    ],
+    "transportability": [
+      747
+    ],
+    "similarly": [
+      749
+    ],
+    "sized": [
+      750
+    ],
+    "(~25kg)": [
+      751
+    ],
+    "robots,": [
+      753
+    ],
+    "items": [
+      758
+    ],
+    "explored": [
+      759
+    ],
+    "here": [
+      760
+    ],
+    "(Ergonomics/Comfort": [
+      761
+    ],
+    "Reliability)": [
+      763
+    ],
+    "offer": [
+      764
+    ],
+    "preliminary,": [
+      766
+    ],
+    "lens": [
+      768
+    ],
+    "future": [
+      770
+    ],
+    "research": [
+      771
+    ],
+    "should": [
+      772
+    ],
+    "formally": [
+      773
+    ],
+    "validate": [
+      774
+    ],
+    "before": [
+      775
+    ],
+    "adoption": [
+      776
+    ],
+    "general-purpose": [
+      779
+    ],
+    "robots.": [
+      785
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-12T1251Z",
+    "discovered_on": "2026-12-12",
+    "source": "openalex",
+    "facet": "F3",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22techno-unreliability%22+OR+%22techno-complexity%22+OR+%22technology+hassles%22+OR+%22technical+difficulties%22+OR+%22technical+problems%22+OR+%22system+usability%22+OR+%22enterprise+software%22+OR+%22IT+support%22+OR+%22technische+St%C3%B6rungen%22+OR+%22IT-Support%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-10-17%2Cto_publication_date%3A2026-12-12%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "not_met",
+      "facet": "met",
+      "impact": "unclear",
+      "digital_lever": "unclear"
+    },
+    "exclusion_signals": [
+      "physical_effects"
+    ],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

@@ -1,0 +1,660 @@
+{
+  "id": "C-W7224522227",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7224522227",
+  "title": "Perceived Ease of Use and Actual System Usage as Drivers of Operational Efficiency: Evidence from the National Insurance Corporation of Tanzania",
+  "authors": [
+    "Rajabu Ramadhani Sanzi"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-10-29",
+  "type": "article",
+  "language": "en",
+  "doi": "10.47772/ijriss.2026.101000084",
+  "url": "https://doi.org/10.47772/ijriss.2026.101000084",
+  "found_on": "International Journal of Research and Innovation in Social Science",
+  "abstract_inverted_index": {
+    "Insurers": [
+      0
+    ],
+    "in": [
+      1,
+      8,
+      119,
+      225
+    ],
+    "emerging": [
+      2
+    ],
+    "markets": [
+      3
+    ],
+    "continue": [
+      4
+    ],
+    "to": [
+      5,
+      69,
+      201,
+      218
+    ],
+    "invest": [
+      6
+    ],
+    "heavily": [
+      7
+    ],
+    "information": [
+      9
+    ],
+    "technology": [
+      10
+    ],
+    "(IT),": [
+      11
+    ],
+    "yet": [
+      12
+    ],
+    "the": [
+      13,
+      28,
+      36,
+      52,
+      56,
+      117,
+      204
+    ],
+    "mechanism": [
+      14
+    ],
+    "through": [
+      15,
+      74,
+      178
+    ],
+    "which": [
+      16
+    ],
+    "such": [
+      17
+    ],
+    "investment": [
+      18
+    ],
+    "translates": [
+      19
+    ],
+    "into": [
+      20
+    ],
+    "operational": [
+      21,
+      53,
+      120,
+      174
+    ],
+    "performance": [
+      22,
+      224
+    ],
+    "remains": [
+      23
+    ],
+    "poorly": [
+      24
+    ],
+    "understood.": [
+      25
+    ],
+    "Drawing": [
+      26
+    ],
+    "on": [
+      27,
+      51,
+      255
+    ],
+    "Technology": [
+      29
+    ],
+    "Acceptance": [
+      30
+    ],
+    "Model": [
+      31
+    ],
+    "(TAM),": [
+      32
+    ],
+    "this": [
+      33
+    ],
+    "study": [
+      34
+    ],
+    "examines": [
+      35
+    ],
+    "effects": [
+      37
+    ],
+    "of": [
+      38,
+      43,
+      49,
+      55,
+      60,
+      116,
+      131,
+      180,
+      192,
+      222
+    ],
+    "perceived": [
+      39,
+      41,
+      154,
+      169
+    ],
+    "usefulness,": [
+      40
+    ],
+    "ease": [
+      42,
+      130,
+      179
+    ],
+    "use,": [
+      44
+    ],
+    "and": [
+      45,
+      89,
+      99,
+      103,
+      139,
+      194,
+      203,
+      248
+    ],
+    "actual": [
+      46,
+      140
+    ],
+    "system": [
+      47,
+      141,
+      195,
+      241,
+      250,
+      256
+    ],
+    "usage": [
+      48,
+      142,
+      196
+    ],
+    "IT": [
+      50,
+      238
+    ],
+    "efficiency": [
+      54,
+      175,
+      235
+    ],
+    "National": [
+      57
+    ],
+    "Insurance": [
+      58
+    ],
+    "Corporation": [
+      59
+    ],
+    "Tanzania": [
+      61
+    ],
+    "(NIC).": [
+      62
+    ],
+    "The": [
+      63,
+      78,
+      110,
+      164,
+      211
+    ],
+    "researcher": [
+      64
+    ],
+    "administered": [
+      65
+    ],
+    "a": [
+      66,
+      90,
+      219
+    ],
+    "cross-sectional": [
+      67
+    ],
+    "survey": [
+      68
+    ],
+    "89": [
+      70
+    ],
+    "headquarters": [
+      71
+    ],
+    "employees": [
+      72
+    ],
+    "selected": [
+      73
+    ],
+    "stratified": [
+      75
+    ],
+    "random": [
+      76
+    ],
+    "sampling.": [
+      77
+    ],
+    "data": [
+      79,
+      207
+    ],
+    "were": [
+      80,
+      108
+    ],
+    "analyzed": [
+      81
+    ],
+    "using": [
+      82
+    ],
+    "confirmatory": [
+      83
+    ],
+    "factor": [
+      84
+    ],
+    "analysis,": [
+      85
+    ],
+    "correlation,": [
+      86
+    ],
+    "multiple": [
+      87
+    ],
+    "regression,": [
+      88
+    ],
+    "supplementary": [
+      91
+    ],
+    "parallel": [
+      92
+    ],
+    "mediation": [
+      93,
+      165
+    ],
+    "analysis": [
+      94,
+      166
+    ],
+    "with": [
+      95,
+      173
+    ],
+    "bootstrapped": [
+      96
+    ],
+    "confidence": [
+      97
+    ],
+    "intervals,": [
+      98
+    ],
+    "both": [
+      100
+    ],
+    "common-method": [
+      101
+    ],
+    "variance": [
+      102,
+      118
+    ],
+    "differences": [
+      104
+    ],
+    "across": [
+      105
+    ],
+    "occupational": [
+      106
+    ],
+    "levels": [
+      107
+    ],
+    "assessed.": [
+      109
+    ],
+    "three": [
+      111
+    ],
+    "constructs": [
+      112
+    ],
+    "jointly": [
+      113
+    ],
+    "explained": [
+      114
+    ],
+    "39.6%": [
+      115
+    ],
+    "efficiency,": [
+      121
+    ],
+    "F(3,": [
+      122
+    ],
+    "85)": [
+      123
+    ],
+    "=": [
+      124,
+      134,
+      137,
+      144,
+      147,
+      159,
+      162,
+      184
+    ],
+    "18.60,": [
+      125
+    ],
+    "p": [
+      126,
+      136,
+      146,
+      161
+    ],
+    "<": [
+      127
+    ],
+    ".001.": [
+      128
+    ],
+    "Perceived": [
+      129
+    ],
+    "use": [
+      132,
+      181,
+      193,
+      251
+    ],
+    "(β": [
+      133,
+      143,
+      158
+    ],
+    ".438,": [
+      135
+    ],
+    ".002)": [
+      138
+    ],
+    ".287,": [
+      145
+    ],
+    ".040)": [
+      148
+    ],
+    "had": [
+      149
+    ],
+    "significant": [
+      150
+    ],
+    "independent": [
+      151
+    ],
+    "effects,": [
+      152
+    ],
+    "whereas": [
+      153
+    ],
+    "usefulness": [
+      155,
+      170
+    ],
+    "did": [
+      156
+    ],
+    "not": [
+      157
+    ],
+    "−.096,": [
+      160
+    ],
+    ".381).": [
+      163
+    ],
+    "indicated": [
+      167
+    ],
+    "that": [
+      168
+    ],
+    "was": [
+      171
+    ],
+    "associated": [
+      172
+    ],
+    "indirectly,": [
+      176
+    ],
+    "mainly": [
+      177
+    ],
+    "(indirect": [
+      182
+    ],
+    "effect": [
+      183
+    ],
+    "0.221,": [
+      185
+    ],
+    "95%": [
+      186
+    ],
+    "bootstrap": [
+      187
+    ],
+    "CI": [
+      188
+    ],
+    "[0.046,": [
+      189
+    ],
+    "0.409]).": [
+      190
+    ],
+    "Ease": [
+      191
+    ],
+    "were,": [
+      197
+    ],
+    "however,": [
+      198
+    ],
+    "empirically": [
+      199
+    ],
+    "difficult": [
+      200
+    ],
+    "separate,": [
+      202
+    ],
+    "cross-sectional,": [
+      205
+    ],
+    "self-reported": [
+      206
+    ],
+    "limit": [
+      208
+    ],
+    "causal": [
+      209
+    ],
+    "inference.": [
+      210
+    ],
+    "findings": [
+      212
+    ],
+    "extend": [
+      213
+    ],
+    "TAM": [
+      214
+    ],
+    "from": [
+      215,
+      237
+    ],
+    "behavioral": [
+      216
+    ],
+    "intention": [
+      217
+    ],
+    "function-level": [
+      220
+    ],
+    "measure": [
+      221
+    ],
+    "organizational": [
+      223
+    ],
+    "an": [
+      226
+    ],
+    "under-researched": [
+      227
+    ],
+    "African": [
+      228
+    ],
+    "insurance": [
+      229
+    ],
+    "context.": [
+      230
+    ],
+    "In": [
+      231
+    ],
+    "practice,": [
+      232
+    ],
+    "insurers": [
+      233
+    ],
+    "seeking": [
+      234
+    ],
+    "gains": [
+      236
+    ],
+    "should": [
+      239
+    ],
+    "prioritize": [
+      240
+    ],
+    "usability,": [
+      242
+    ],
+    "continuous": [
+      243
+    ],
+    "training,": [
+      244
+    ],
+    "responsive": [
+      245
+    ],
+    "technical": [
+      246
+    ],
+    "support,": [
+      247
+    ],
+    "routine": [
+      249
+    ],
+    "before": [
+      252
+    ],
+    "spending": [
+      253
+    ],
+    "more": [
+      254
+    ],
+    "capability.": [
+      257
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-12T1251Z",
+    "discovered_on": "2026-12-12",
+    "source": "openalex",
+    "facet": "F3",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22techno-unreliability%22+OR+%22techno-complexity%22+OR+%22technology+hassles%22+OR+%22technical+difficulties%22+OR+%22technical+problems%22+OR+%22system+usability%22+OR+%22enterprise+software%22+OR+%22IT+support%22+OR+%22technische+St%C3%B6rungen%22+OR+%22IT-Support%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-10-17%2Cto_publication_date%3A2026-12-12%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "met",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "met"
+    },
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Consider inclusion",
+    "reason": "The study surveys 89 headquarters employees of a Tanzanian insurer. It tests whether perceived usefulness, perceived ease of use and actual use of IT systems predict operational efficiency. Work context, facet F3 (system usability and support), a performance and usage impact, and a digital lever (system usability, plus training and technical support in the recommendations) all fit the scope, as screening found. Two points stay open. The outcome is organisation-level efficiency rather than any psychological effect on employees, which sits at the edge of a core about psychological effects. The abstract also does not say the sample is white-collar or knowledge work, though headquarters staff make that likely. A reviewer should confirm both."
+  },
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

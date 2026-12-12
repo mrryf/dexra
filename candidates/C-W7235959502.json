@@ -1,0 +1,643 @@
+{
+  "id": "C-W7235959502",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7235959502",
+  "title": "ANALYZING THE EFFECTIVENESS OF PERFORMANCE APPRAISAL SYSTEM USING STATISTICAL TOOLS",
+  "authors": [
+    "Roopa Temkar V",
+    "Chandrashekar N P",
+    "L Venkata Reddy",
+    "Leena N Shenoy"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-11-01",
+  "type": "book-chapter",
+  "language": "en",
+  "doi": "10.58532/nbennurv6b3505c7",
+  "url": "https://doi.org/10.58532/nbennurv6b3505c7",
+  "found_on": "Iterative International Publishers eBooks",
+  "abstract_inverted_index": {
+    "Performance": [
+      0
+    ],
+    "appraisal": [
+      1,
+      29,
+      57,
+      69,
+      105,
+      135,
+      181,
+      209,
+      221,
+      237
+    ],
+    "systems": [
+      2,
+      58
+    ],
+    "are": [
+      3
+    ],
+    "essential": [
+      4
+    ],
+    "organizational": [
+      5,
+      151
+    ],
+    "mechanisms": [
+      6
+    ],
+    "that": [
+      7,
+      179
+    ],
+    "help": [
+      8
+    ],
+    "evaluate": [
+      9,
+      130
+    ],
+    "employee": [
+      10,
+      42,
+      137,
+      185,
+      229,
+      245
+    ],
+    "performance,": [
+      11
+    ],
+    "improve": [
+      12
+    ],
+    "productivity,": [
+      13
+    ],
+    "and": [
+      14,
+      41,
+      52,
+      75,
+      78,
+      88,
+      99,
+      126,
+      187,
+      211,
+      226,
+      242,
+      247,
+      257
+    ],
+    "guide": [
+      15
+    ],
+    "development": [
+      16,
+      230
+    ],
+    "initiatives.": [
+      17
+    ],
+    "In": [
+      18
+    ],
+    "high-": [
+      19
+    ],
+    "footfall,": [
+      20
+    ],
+    "service-driven": [
+      21
+    ],
+    "environments": [
+      22
+    ],
+    "such": [
+      23
+    ],
+    "as": [
+      24
+    ],
+    "shopping": [
+      25
+    ],
+    "malls,": [
+      26
+    ],
+    "an": [
+      27
+    ],
+    "effective": [
+      28,
+      241
+    ],
+    "system": [
+      30,
+      182,
+      238,
+      251
+    ],
+    "plays": [
+      31
+    ],
+    "a": [
+      32,
+      201
+    ],
+    "crucial": [
+      33
+    ],
+    "role": [
+      34
+    ],
+    "in": [
+      35,
+      254
+    ],
+    "improving": [
+      36
+    ],
+    "operational": [
+      37
+    ],
+    "efficiency,": [
+      38
+    ],
+    "customer": [
+      39
+    ],
+    "satisfaction,": [
+      40
+    ],
+    "motivation.": [
+      43
+    ],
+    "This": [
+      44,
+      92
+    ],
+    "study": [
+      45,
+      93,
+      118,
+      214,
+      233
+    ],
+    "aims": [
+      46
+    ],
+    "to": [
+      47,
+      61,
+      129,
+      219
+    ],
+    "examine": [
+      48
+    ],
+    "the": [
+      49,
+      55,
+      63,
+      68,
+      76,
+      81,
+      95,
+      103,
+      117,
+      131,
+      180,
+      250
+    ],
+    "structure,": [
+      50
+    ],
+    "implementation,": [
+      51
+    ],
+    "effectiveness": [
+      53,
+      101
+    ],
+    "of": [
+      54,
+      65,
+      73,
+      80,
+      90,
+      102,
+      133
+    ],
+    "performance": [
+      56,
+      104,
+      134,
+      188,
+      236
+    ],
+    "also": [
+      59
+    ],
+    "seeks": [
+      60
+    ],
+    "identify": [
+      62
+    ],
+    "perceptions": [
+      64
+    ],
+    "employees": [
+      66,
+      113,
+      235
+    ],
+    "regarding": [
+      67
+    ],
+    "process,": [
+      70
+    ],
+    "their": [
+      71
+    ],
+    "level": [
+      72
+    ],
+    "involvement,": [
+      74
+    ],
+    "transparency": [
+      77
+    ],
+    "fairness": [
+      79
+    ],
+    "evaluations.": [
+      82
+    ],
+    "Study": [
+      83
+    ],
+    "Design:": [
+      84
+    ],
+    "Descriptive": [
+      85,
+      168
+    ],
+    "research": [
+      86
+    ],
+    "Place": [
+      87
+    ],
+    "Duration": [
+      89
+    ],
+    "Study:": [
+      91
+    ],
+    "examines": [
+      94
+    ],
+    "awareness,": [
+      96
+    ],
+    "transparency,": [
+      97,
+      222
+    ],
+    "fairness,": [
+      98,
+      223,
+      255
+    ],
+    "perceived": [
+      100
+    ],
+    "system.": [
+      106
+    ],
+    "Using": [
+      107
+    ],
+    "primary": [
+      108,
+      142
+    ],
+    "data": [
+      109,
+      143,
+      147
+    ],
+    "collected": [
+      110
+    ],
+    "from": [
+      111,
+      144,
+      148
+    ],
+    "94": [
+      112,
+      155
+    ],
+    "across": [
+      114
+    ],
+    "various": [
+      115
+    ],
+    "departments,": [
+      116
+    ],
+    "employs": [
+      119
+    ],
+    "descriptive": [
+      120
+    ],
+    "statistics,": [
+      121,
+      169
+    ],
+    "frequency": [
+      122
+    ],
+    "analysis,": [
+      123
+    ],
+    "correlation": [
+      124,
+      192
+    ],
+    "testing,": [
+      125
+    ],
+    "hypothesis": [
+      127
+    ],
+    "testing": [
+      128,
+      173
+    ],
+    "impact": [
+      132
+    ],
+    "on": [
+      136
+    ],
+    "productivity.": [
+      138,
+      212,
+      248
+    ],
+    "Methodology:": [
+      139
+    ],
+    "Data": [
+      140
+    ],
+    "type:": [
+      141
+    ],
+    "employees;": [
+      145
+    ],
+    "secondary": [
+      146
+    ],
+    "journals": [
+      149
+    ],
+    "&": [
+      150
+    ],
+    "documents.": [
+      152
+    ],
+    "Sample": [
+      153
+    ],
+    "size:": [
+      154
+    ],
+    "respondents": [
+      156
+    ],
+    "sampling": [
+      157
+    ],
+    "technique:": [
+      158
+    ],
+    "simple": [
+      159
+    ],
+    "random": [
+      160
+    ],
+    "sampling.": [
+      161
+    ],
+    "Research/Statistical": [
+      162
+    ],
+    "Tools:": [
+      163
+    ],
+    "Questionnaires": [
+      164
+    ],
+    "(likert-scale,": [
+      165
+    ],
+    "mcqs,": [
+      166
+    ],
+    "yes/no),": [
+      167
+    ],
+    "Pearson": [
+      170
+    ],
+    "correlation,": [
+      171
+    ],
+    "Hypothesis": [
+      172
+    ],
+    "(p-value": [
+      174
+    ],
+    "approach)": [
+      175
+    ],
+    "Results:": [
+      176
+    ],
+    "Results": [
+      177
+    ],
+    "indicate": [
+      178
+    ],
+    "significantly": [
+      183,
+      243
+    ],
+    "influences": [
+      184,
+      244
+    ],
+    "motivation": [
+      186,
+      246
+    ],
+    "outcomes.": [
+      189
+    ],
+    "A": [
+      190
+    ],
+    "pearson": [
+      191
+    ],
+    "score": [
+      193
+    ],
+    "(r": [
+      194
+    ],
+    "=": [
+      195
+    ],
+    "0.518,": [
+      196
+    ],
+    "p": [
+      197
+    ],
+    "<": [
+      198
+    ],
+    "0.01)": [
+      199
+    ],
+    "confirms": [
+      200
+    ],
+    "moderate": [
+      202
+    ],
+    "yet": [
+      203
+    ],
+    "statistically": [
+      204
+    ],
+    "significant": [
+      205
+    ],
+    "positive": [
+      206
+    ],
+    "relationship": [
+      207
+    ],
+    "between": [
+      208
+    ],
+    "practices": [
+      210
+    ],
+    "The": [
+      213,
+      232
+    ],
+    "concludes": [
+      215,
+      234
+    ],
+    "with": [
+      216,
+      228
+    ],
+    "actionable": [
+      217
+    ],
+    "recommendations": [
+      218
+    ],
+    "strengthen": [
+      220
+    ],
+    "feedback": [
+      224
+    ],
+    "quality,": [
+      225
+    ],
+    "alignment": [
+      227
+    ],
+    "Conclusion:": [
+      231
+    ],
+    "is": [
+      239
+    ],
+    "moderately": [
+      240
+    ],
+    "However,": [
+      249
+    ],
+    "requires": [
+      252
+    ],
+    "improvements": [
+      253
+    ],
+    "standardization,": [
+      256
+    ],
+    "communication.": [
+      258
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-12T1251Z",
+    "discovered_on": "2026-12-12",
+    "source": "openalex",
+    "facet": "F3",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22techno-unreliability%22+OR+%22techno-complexity%22+OR+%22technology+hassles%22+OR+%22technical+difficulties%22+OR+%22technical+problems%22+OR+%22system+usability%22+OR+%22enterprise+software%22+OR+%22IT+support%22+OR+%22technische+St%C3%B6rungen%22+OR+%22IT-Support%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-10-17%2Cto_publication_date%3A2026-12-12%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "unclear",
+      "facet": "not_met",
+      "impact": "met",
+      "digital_lever": "not_met"
+    },
+    "exclusion_signals": [],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

@@ -1,0 +1,784 @@
+{
+  "id": "C-W7223031608",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7223031608",
+  "title": "Deep Learning-Based Drowsiness Prediction System using Convolutional Neural Networks",
+  "authors": [
+    "Battina Maharshi",
+    "Wasif Mohammad",
+    "Anil Dharavath",
+    "Amit Kumar",
+    "Chaudhary Jayprakash",
+    "Faris Kp Muhammed"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-10-20",
+  "type": "article",
+  "language": "en",
+  "doi": "10.59256/indjcst.20260503041",
+  "url": "https://doi.org/10.59256/indjcst.20260503041",
+  "found_on": "Indian Journal of Computer Science and Technology",
+  "abstract_inverted_index": {
+    "The": [
+      0,
+      99,
+      139,
+      223,
+      302
+    ],
+    "high": [
+      1
+    ],
+    "frequency": [
+      2
+    ],
+    "of": [
+      3,
+      12,
+      67,
+      83,
+      89,
+      103,
+      116,
+      191,
+      232,
+      238,
+      254,
+      268,
+      288,
+      304
+    ],
+    "accidents": [
+      4
+    ],
+    "caused": [
+      5
+    ],
+    "by": [
+      6,
+      35
+    ],
+    "drowsiness": [
+      7,
+      18,
+      34,
+      62,
+      299
+    ],
+    "underscores": [
+      8
+    ],
+    "the": [
+      9,
+      65,
+      171,
+      187,
+      192,
+      205,
+      236,
+      250,
+      266,
+      274
+    ],
+    "critical": [
+      10
+    ],
+    "importance": [
+      11
+    ],
+    "implementing": [
+      13
+    ],
+    "efficient": [
+      14
+    ],
+    "systems": [
+      15
+    ],
+    "for": [
+      16,
+      32,
+      136,
+      146,
+      151,
+      158,
+      297
+    ],
+    "predicting": [
+      17,
+      137,
+      298
+    ],
+    "to": [
+      19,
+      60,
+      120,
+      128,
+      169,
+      174,
+      198,
+      277,
+      292,
+      308
+    ],
+    "protect": [
+      20
+    ],
+    "people": [
+      21
+    ],
+    "and": [
+      22,
+      53,
+      70,
+      91,
+      106,
+      110,
+      125,
+      130,
+      154,
+      164,
+      176,
+      183,
+      189,
+      200,
+      212,
+      221,
+      245,
+      252,
+      285,
+      316
+    ],
+    "avert": [
+      23
+    ],
+    "possible": [
+      24
+    ],
+    "catastrophe.": [
+      25
+    ],
+    "This": [
+      26
+    ],
+    "article": [
+      27
+    ],
+    "presents": [
+      28
+    ],
+    "a": [
+      29,
+      77,
+      81,
+      95,
+      113,
+      132,
+      208,
+      229
+    ],
+    "new": [
+      30
+    ],
+    "method": [
+      31,
+      257,
+      296
+    ],
+    "forecasting": [
+      33
+    ],
+    "utilizing": [
+      36,
+      48
+    ],
+    "advanced": [
+      37
+    ],
+    "deep": [
+      38,
+      269
+    ],
+    "learning": [
+      39,
+      270
+    ],
+    "methods,": [
+      40
+    ],
+    "such": [
+      41
+    ],
+    "as": [
+      42
+    ],
+    "Convolutional": [
+      43
+    ],
+    "Neural": [
+      44
+    ],
+    "Networks": [
+      45
+    ],
+    "(CNNs).": [
+      46
+    ],
+    "By": [
+      47,
+      75,
+      241
+    ],
+    "improvements": [
+      49
+    ],
+    "in": [
+      50,
+      258,
+      272,
+      300
+    ],
+    "computer": [
+      51
+    ],
+    "vision": [
+      52
+    ],
+    "artificial": [
+      54
+    ],
+    "intelligence,": [
+      55
+    ],
+    "our": [
+      56,
+      255
+    ],
+    "planned": [
+      57
+    ],
+    "system": [
+      58,
+      282
+    ],
+    "seeks": [
+      59
+    ],
+    "predict": [
+      61
+    ],
+    "accurately": [
+      63
+    ],
+    "through": [
+      64
+    ],
+    "analysis": [
+      66,
+      291
+    ],
+    "facial": [
+      68,
+      84,
+      289
+    ],
+    "cues": [
+      69
+    ],
+    "expressions": [
+      71
+    ],
+    "that": [
+      72
+    ],
+    "signal": [
+      73
+    ],
+    "fatigue.": [
+      74
+    ],
+    "combining": [
+      76
+    ],
+    "unique": [
+      78
+    ],
+    "dataset": [
+      79,
+      100,
+      211
+    ],
+    "containing": [
+      80
+    ],
+    "variety": [
+      82
+    ],
+    "pictures": [
+      85
+    ],
+    "showing": [
+      86
+    ],
+    "different": [
+      87,
+      309
+    ],
+    "levels": [
+      88
+    ],
+    "alertness": [
+      90
+    ],
+    "sleepiness,": [
+      92
+    ],
+    "we": [
+      93,
+      248
+    ],
+    "create": [
+      94,
+      129
+    ],
+    "strong": [
+      96
+    ],
+    "training": [
+      97
+    ],
+    "structure.": [
+      98
+    ],
+    "includes": [
+      101,
+      143
+    ],
+    "samples": [
+      102
+    ],
+    "both": [
+      104
+    ],
+    "closed": [
+      105
+    ],
+    "open": [
+      107
+    ],
+    "eyes,": [
+      108
+    ],
+    "yawning,": [
+      109
+    ],
+    "alertness,": [
+      111
+    ],
+    "offering": [
+      112
+    ],
+    "detailed": [
+      114
+    ],
+    "depiction": [
+      115
+    ],
+    "visual": [
+      117
+    ],
+    "signs": [
+      118
+    ],
+    "related": [
+      119
+    ],
+    "drowsiness.": [
+      121,
+      138,
+      319
+    ],
+    "We": [
+      122,
+      203
+    ],
+    "use": [
+      123
+    ],
+    "TensorFlow": [
+      124
+    ],
+    "Keras": [
+      126
+    ],
+    "libraries": [
+      127
+    ],
+    "train": [
+      131,
+      204
+    ],
+    "custom": [
+      133
+    ],
+    "CNN": [
+      134,
+      141
+    ],
+    "model": [
+      135,
+      206,
+      224
+    ],
+    "suggested": [
+      140,
+      256,
+      281
+    ],
+    "design": [
+      142
+    ],
+    "convolutional": [
+      144
+    ],
+    "layers": [
+      145,
+      150,
+      157,
+      185
+    ],
+    "extracting": [
+      147
+    ],
+    "features,": [
+      148
+    ],
+    "max-pooling": [
+      149
+    ],
+    "reducing": [
+      152,
+      273
+    ],
+    "dimensionality,": [
+      153
+    ],
+    "fully": [
+      155
+    ],
+    "connected": [
+      156
+    ],
+    "classification.": [
+      159
+    ],
+    "Methods": [
+      160
+    ],
+    "like": [
+      161,
+      311
+    ],
+    "randomly": [
+      162
+    ],
+    "flipping": [
+      163
+    ],
+    "rotating": [
+      165
+    ],
+    "data": [
+      166,
+      201
+    ],
+    "are": [
+      167
+    ],
+    "used": [
+      168
+    ],
+    "improve": [
+      170
+    ],
+    "model's": [
+      172
+    ],
+    "ability": [
+      173
+    ],
+    "generalize": [
+      175
+    ],
+    "reduce": [
+      177
+    ],
+    "overfitting.": [
+      178
+    ],
+    "Moreover,": [
+      179
+    ],
+    "incorporating": [
+      180
+    ],
+    "batch": [
+      181
+    ],
+    "normalization": [
+      182
+    ],
+    "dropout": [
+      184
+    ],
+    "improves": [
+      186
+    ],
+    "robustness": [
+      188
+    ],
+    "stability": [
+      190
+    ],
+    "model,": [
+      193
+    ],
+    "making": [
+      194
+    ],
+    "it": [
+      195
+    ],
+    "more": [
+      196
+    ],
+    "resistant": [
+      197
+    ],
+    "noise": [
+      199
+    ],
+    "variability.": [
+      202
+    ],
+    "on": [
+      207
+    ],
+    "carefully": [
+      209
+    ],
+    "selected": [
+      210
+    ],
+    "assess": [
+      213
+    ],
+    "its": [
+      214
+    ],
+    "performance": [
+      215
+    ],
+    "using": [
+      216
+    ],
+    "conventional": [
+      217
+    ],
+    "measures": [
+      218
+    ],
+    "including": [
+      219
+    ],
+    "accuracy": [
+      220,
+      231
+    ],
+    "loss.": [
+      222
+    ],
+    "showed": [
+      225
+    ],
+    "encouraging": [
+      226
+    ],
+    "outcomes,": [
+      227
+    ],
+    "reaching": [
+      228
+    ],
+    "validation": [
+      230
+    ],
+    "around": [
+      233
+    ],
+    "97.12%": [
+      234
+    ],
+    "at": [
+      235
+    ],
+    "end": [
+      237
+    ],
+    "41": [
+      239
+    ],
+    "epochs.": [
+      240
+    ],
+    "conducting": [
+      242
+    ],
+    "thorough": [
+      243
+    ],
+    "tests": [
+      244
+    ],
+    "confirming": [
+      246
+    ],
+    "it,": [
+      247
+    ],
+    "establish": [
+      249
+    ],
+    "effectiveness": [
+      251
+    ],
+    "dependability": [
+      253
+    ],
+    "effectively": [
+      259
+    ],
+    "identifying": [
+      260
+    ],
+    "tiredness": [
+      261
+    ],
+    "incidents.": [
+      262,
+      279
+    ],
+    "Our": [
+      263,
+      280
+    ],
+    "results": [
+      264
+    ],
+    "highlight": [
+      265
+    ],
+    "capability": [
+      267
+    ],
+    "techniques": [
+      271
+    ],
+    "dangers": [
+      275
+    ],
+    "linked": [
+      276
+    ],
+    "drowsiness-caused": [
+      278
+    ],
+    "utilizes": [
+      283
+    ],
+    "CNNs": [
+      284
+    ],
+    "takes": [
+      286
+    ],
+    "advantage": [
+      287
+    ],
+    "expression": [
+      290
+    ],
+    "provide": [
+      293
+    ],
+    "an": [
+      294
+    ],
+    "active": [
+      295
+    ],
+    "real-time.": [
+      301
+    ],
+    "consequences": [
+      303
+    ],
+    "this": [
+      305
+    ],
+    "study": [
+      306
+    ],
+    "apply": [
+      307
+    ],
+    "areas": [
+      310
+    ],
+    "transportation": [
+      312
+    ],
+    "safety,": [
+      313
+    ],
+    "workplace": [
+      314
+    ],
+    "productivity,": [
+      315
+    ],
+    "healthcare,": [
+      317
+    ],
+    "involving": [
+      318
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-12T1326Z",
+    "discovered_on": "2026-12-12",
+    "source": "openalex",
+    "facet": "F3",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22techno-unreliability%22+OR+%22techno-complexity%22+OR+%22technology+hassles%22+OR+%22technical+difficulties%22+OR+%22technical+problems%22+OR+%22system+usability%22+OR+%22enterprise+software%22+OR+%22IT+support%22+OR+%22technische+St%C3%B6rungen%22+OR+%22IT-Support%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-10-17%2Cto_publication_date%3A2026-12-12%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "not_met",
+      "facet": "not_met",
+      "impact": "not_met",
+      "digital_lever": "not_met"
+    },
+    "exclusion_signals": [],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

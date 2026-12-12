@@ -1,0 +1,518 @@
+{
+  "id": "C-W7225914545",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7225914545",
+  "title": "The Mediating Role of Cynicism in the Relationship Between ICT Hassle and Poor Communication with Employee Intention to Quit Among Healthcare Professionals",
+  "authors": [
+    "Mimoza Pira",
+    "Bujar Pira"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-11-01",
+  "type": "article",
+  "language": "en",
+  "doi": "10.2478/jeb-2026-0022",
+  "url": "https://doi.org/10.2478/jeb-2026-0022",
+  "found_on": "South East European Journal of Economics and Business",
+  "abstract_inverted_index": {
+    "This": [
+      0
+    ],
+    "study": [
+      1,
+      58
+    ],
+    "investigates": [
+      2
+    ],
+    "the": [
+      3,
+      34,
+      52,
+      105,
+      132,
+      149
+    ],
+    "direct": [
+      4
+    ],
+    "and": [
+      5,
+      13,
+      30,
+      62,
+      87,
+      144,
+      177,
+      187
+    ],
+    "indirect": [
+      6
+    ],
+    "effects": [
+      7
+    ],
+    "of": [
+      8,
+      128
+    ],
+    "ICT": [
+      9,
+      93
+    ],
+    "Hassle": [
+      10
+    ],
+    "(recurring": [
+      11
+    ],
+    "frustrations": [
+      12
+    ],
+    "disruptions,": [
+      14
+    ],
+    "such": [
+      15
+    ],
+    "as": [
+      16,
+      46,
+      115,
+      124,
+      161
+    ],
+    "technical": [
+      17
+    ],
+    "problems,": [
+      18
+    ],
+    "employees": [
+      19
+    ],
+    "experience": [
+      20
+    ],
+    "when": [
+      21
+    ],
+    "using": [
+      22,
+      76
+    ],
+    "digital": [
+      23,
+      61,
+      180
+    ],
+    "technologies": [
+      24
+    ],
+    "at": [
+      25,
+      173
+    ],
+    "work)": [
+      26
+    ],
+    "on": [
+      27,
+      33,
+      37
+    ],
+    "one": [
+      28
+    ],
+    "hand": [
+      29,
+      36
+    ],
+    "poor": [
+      31,
+      135
+    ],
+    "communication": [
+      32,
+      136,
+      154,
+      166,
+      175
+    ],
+    "other": [
+      35,
+      133
+    ],
+    "healthcare": [
+      38,
+      72,
+      191
+    ],
+    "professionals’": [
+      39
+    ],
+    "intention": [
+      40,
+      100,
+      139
+    ],
+    "to": [
+      41,
+      101,
+      104,
+      140,
+      168
+    ],
+    "quit,": [
+      42,
+      102
+    ],
+    "with": [
+      43,
+      98
+    ],
+    "cynicism": [
+      44
+    ],
+    "examined": [
+      45
+    ],
+    "a": [
+      47,
+      77,
+      125,
+      162
+    ],
+    "mediating": [
+      48
+    ],
+    "factor.": [
+      49
+    ],
+    "Grounded": [
+      50
+    ],
+    "in": [
+      51,
+      74,
+      119,
+      156
+    ],
+    "Job": [
+      53
+    ],
+    "Demands-Resources": [
+      54
+    ],
+    "(JD-R)": [
+      55
+    ],
+    "framework,": [
+      56
+    ],
+    "this": [
+      57,
+      120,
+      157
+    ],
+    "examines": [
+      59
+    ],
+    "how": [
+      60
+    ],
+    "communicative": [
+      63
+    ],
+    "demands": [
+      64
+    ],
+    "influence": [
+      65
+    ],
+    "retention.": [
+      66
+    ],
+    "Data": [
+      67
+    ],
+    "were": [
+      68
+    ],
+    "collected": [
+      69
+    ],
+    "from": [
+      70
+    ],
+    "319": [
+      71
+    ],
+    "professionals": [
+      73
+    ],
+    "Kosovo": [
+      75
+    ],
+    "stratified": [
+      78
+    ],
+    "cluster": [
+      79
+    ],
+    "sampling": [
+      80
+    ],
+    "approach": [
+      81
+    ],
+    "across": [
+      82
+    ],
+    "primary,": [
+      83
+    ],
+    "secondary,": [
+      84
+    ],
+    "tertiary": [
+      85
+    ],
+    "care,": [
+      86
+    ],
+    "support": [
+      88
+    ],
+    "services.": [
+      89
+    ],
+    "Analysis": [
+      90
+    ],
+    "revealed": [
+      91
+    ],
+    "that": [
+      92,
+      109,
+      152
+    ],
+    "hassle": [
+      94
+    ],
+    "was": [
+      95
+    ],
+    "directly": [
+      96,
+      143
+    ],
+    "associated": [
+      97
+    ],
+    "reduced": [
+      99
+    ],
+    "contrary": [
+      103
+    ],
+    "hypothesised": [
+      106
+    ],
+    "direction,": [
+      107
+    ],
+    "suggesting": [
+      108
+    ],
+    "ICT-related": [
+      110
+    ],
+    "disruptions": [
+      111
+    ],
+    "may": [
+      112
+    ],
+    "be": [
+      113
+    ],
+    "perceived": [
+      114
+    ],
+    "routine": [
+      116
+    ],
+    "or": [
+      117
+    ],
+    "manageable": [
+      118
+    ],
+    "context": [
+      121
+    ],
+    "rather": [
+      122
+    ],
+    "than": [
+      123
+    ],
+    "primary": [
+      126
+    ],
+    "driver": [
+      127
+    ],
+    "turnover": [
+      129,
+      169
+    ],
+    "intention.": [
+      130,
+      170
+    ],
+    "On": [
+      131
+    ],
+    "hand,": [
+      134
+    ],
+    "significantly": [
+      137
+    ],
+    "increased": [
+      138
+    ],
+    "quit": [
+      141
+    ],
+    "both": [
+      142
+    ],
+    "indirectly": [
+      145
+    ],
+    "through": [
+      146
+    ],
+    "cynicism,": [
+      147
+    ],
+    "highlighting": [
+      148
+    ],
+    "critical": [
+      150
+    ],
+    "role": [
+      151
+    ],
+    "organisational": [
+      153
+    ],
+    "plays": [
+      155
+    ],
+    "aspect.": [
+      158
+    ],
+    "Cynicism": [
+      159
+    ],
+    "emerged": [
+      160
+    ],
+    "key": [
+      163
+    ],
+    "variable": [
+      164
+    ],
+    "linking": [
+      165
+    ],
+    "breakdowns": [
+      167
+    ],
+    "Interventions": [
+      171
+    ],
+    "aimed": [
+      172
+    ],
+    "improving": [
+      174
+    ],
+    "practices": [
+      176
+    ],
+    "fostering": [
+      178
+    ],
+    "supportive": [
+      179
+    ],
+    "environments": [
+      181
+    ],
+    "are": [
+      182
+    ],
+    "essential": [
+      183
+    ],
+    "for": [
+      184
+    ],
+    "reducing": [
+      185
+    ],
+    "burnout": [
+      186
+    ],
+    "ultimately": [
+      188
+    ],
+    "retaining": [
+      189
+    ],
+    "skilled": [
+      190
+    ],
+    "professionals.": [
+      192
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-12T1326Z",
+    "discovered_on": "2026-12-12",
+    "source": "openalex",
+    "facet": "F3",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22techno-unreliability%22+OR+%22techno-complexity%22+OR+%22technology+hassles%22+OR+%22technical+difficulties%22+OR+%22technical+problems%22+OR+%22system+usability%22+OR+%22enterprise+software%22+OR+%22IT+support%22+OR+%22technische+St%C3%B6rungen%22+OR+%22IT-Support%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-10-17%2Cto_publication_date%3A2026-12-12%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "unclear",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "met"
+    },
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Consider inclusion",
+    "reason": "The study is a survey of 319 healthcare professionals in Kosovo. It tests whether ICT hassle (recurring technical problems with work technology) and poor communication raise their intention to quit, with cynicism as a mediator. ICT hassle fits facet F3, turnover intention is an organisational impact, and unreliable work technology is a cause that digital means can shape, so facet, impact and digital lever are met. The criterion that tips it is work_context, which screening left unclear. The scope limits the population to white-collar and knowledge work, and clinical and support staff in hospitals sit at the edge of that. The ICT hassle result also ran against the hypothesis (it was linked to lower intention to quit), and the main finding concerns organisational communication, which is not clearly a digital lever. The reviewer should decide whether this healthcare population counts as in scope."
+  },
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

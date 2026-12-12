@@ -1,0 +1,615 @@
+{
+  "id": "C-W7225045099",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7225045099",
+  "title": "Algorithmic Bias in HR Management: A Critical Inquiry into the Automation of Inequity",
+  "authors": [
+    "Kwan Hong Tan"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-11-01",
+  "type": "article",
+  "language": "en",
+  "doi": "10.5281/zenodo.23850812",
+  "url": "https://doi.org/10.5281/zenodo.23850812",
+  "found_on": "Zenodo (CERN European Organization for Nuclear Research)",
+  "abstract_inverted_index": {
+    "This": [
+      0
+    ],
+    "paper": [
+      1,
+      123
+    ],
+    "provides": [
+      2
+    ],
+    "a": [
+      3,
+      42,
+      126,
+      146,
+      169,
+      175,
+      206,
+      219,
+      222,
+      226
+    ],
+    "comprehensive": [
+      4
+    ],
+    "critical": [
+      5,
+      127,
+      154
+    ],
+    "analysis": [
+      6,
+      187
+    ],
+    "of": [
+      7,
+      37,
+      44,
+      94,
+      148,
+      163,
+      172,
+      178,
+      208
+    ],
+    "algorithmic": [
+      8,
+      56,
+      119,
+      142,
+      164
+    ],
+    "bias": [
+      9,
+      165
+    ],
+    "in": [
+      10,
+      21,
+      105,
+      117,
+      183
+    ],
+    "human": [
+      11
+    ],
+    "resource": [
+      12
+    ],
+    "management,": [
+      13
+    ],
+    "examining": [
+      14
+    ],
+    "how": [
+      15,
+      72
+    ],
+    "artificial": [
+      16
+    ],
+    "intelligence": [
+      17
+    ],
+    "(AI)": [
+      18
+    ],
+    "systems": [
+      19,
+      58
+    ],
+    "used": [
+      20
+    ],
+    "hiring,": [
+      22
+    ],
+    "promotions,": [
+      23
+    ],
+    "and": [
+      24,
+      29,
+      77,
+      100,
+      113,
+      140,
+      153,
+      195,
+      215,
+      237
+    ],
+    "performance": [
+      25,
+      137
+    ],
+    "management": [
+      26,
+      138
+    ],
+    "can": [
+      27
+    ],
+    "perpetuate": [
+      28
+    ],
+    "amplify": [
+      30
+    ],
+    "societal": [
+      31
+    ],
+    "biases.": [
+      32
+    ],
+    "Moving": [
+      33
+    ],
+    "beyond": [
+      34
+    ],
+    "conventional": [
+      35
+    ],
+    "discussions": [
+      36
+    ],
+    "bias,": [
+      38,
+      74,
+      76
+    ],
+    "this": [
+      39,
+      157
+    ],
+    "research": [
+      40,
+      158
+    ],
+    "introduces": [
+      41
+    ],
+    "series": [
+      43
+    ],
+    "novel": [
+      45
+    ],
+    "theoretical": [
+      46
+    ],
+    "frameworks": [
+      47
+    ],
+    "to": [
+      48,
+      81,
+      225,
+      231
+    ],
+    "uncover": [
+      49
+    ],
+    "the": [
+      50,
+      64,
+      84,
+      91,
+      101,
+      106,
+      111,
+      136,
+      141,
+      161,
+      184
+    ],
+    "deeper,": [
+      51
+    ],
+    "systemic": [
+      52
+    ],
+    "mechanisms": [
+      53
+    ],
+    "through": [
+      54
+    ],
+    "which": [
+      55,
+      70,
+      88,
+      109
+    ],
+    "HR": [
+      57,
+      107,
+      212
+    ],
+    "produce": [
+      59
+    ],
+    "inequitable": [
+      60
+    ],
+    "outcomes.": [
+      61
+    ],
+    "These": [
+      62
+    ],
+    "include": [
+      63
+    ],
+    "Sociotechnical": [
+      65
+    ],
+    "Bias": [
+      66
+    ],
+    "Amplification": [
+      67
+    ],
+    "Model": [
+      68
+    ],
+    "(SBAM),": [
+      69
+    ],
+    "explains": [
+      71
+    ],
+    "temporal": [
+      73
+    ],
+    "intersectional": [
+      75
+    ],
+    "feedback": [
+      78
+    ],
+    "loops": [
+      79
+    ],
+    "interact": [
+      80
+    ],
+    "compound": [
+      82
+    ],
+    "discrimination;": [
+      83
+    ],
+    "Algorithmic": [
+      85
+    ],
+    "Opacity": [
+      86
+    ],
+    "Paradox,": [
+      87
+    ],
+    "argues": [
+      89,
+      159
+    ],
+    "that": [
+      90,
+      160,
+      233
+    ],
+    "perceived": [
+      92
+    ],
+    "objectivity": [
+      93
+    ],
+    "AI": [
+      95
+    ],
+    "obscures": [
+      96
+    ],
+    "its": [
+      97
+    ],
+    "discriminatory": [
+      98
+    ],
+    "potential;": [
+      99
+    ],
+    "Fairness": [
+      102
+    ],
+    "Impossibility": [
+      103
+    ],
+    "Theorem": [
+      104
+    ],
+    "context,": [
+      108
+    ],
+    "demonstrates": [
+      110
+    ],
+    "mathematical": [
+      112
+    ],
+    "normative": [
+      114
+    ],
+    "trade-offs": [
+      115
+    ],
+    "inherent": [
+      116
+    ],
+    "any": [
+      118
+    ],
+    "fairness": [
+      120
+    ],
+    "definition.": [
+      121
+    ],
+    "The": [
+      122,
+      186
+    ],
+    "further": [
+      124
+    ],
+    "develops": [
+      125
+    ],
+    "perspective": [
+      128
+    ],
+    "by": [
+      129,
+      190
+    ],
+    "introducing": [
+      130
+    ],
+    "concepts": [
+      131
+    ],
+    "such": [
+      132
+    ],
+    "as": [
+      133
+    ],
+    "data": [
+      134
+    ],
+    "colonialism,": [
+      135
+    ],
+    "panopticon,": [
+      139
+    ],
+    "accountability": [
+      143
+    ],
+    "gap.": [
+      144
+    ],
+    "Through": [
+      145
+    ],
+    "synthesis": [
+      147
+    ],
+    "technical": [
+      149,
+      170
+    ],
+    "literature,": [
+      150
+    ],
+    "organizational": [
+      151
+    ],
+    "theory,": [
+      152
+    ],
+    "algorithm": [
+      155
+    ],
+    "studies,": [
+      156
+    ],
+    "challenge": [
+      162
+    ],
+    "is": [
+      166,
+      188
+    ],
+    "not": [
+      167
+    ],
+    "merely": [
+      168
+    ],
+    "problem": [
+      171
+    ],
+    "“debiasing”": [
+      173
+    ],
+    "but": [
+      174
+    ],
+    "fundamental": [
+      176
+    ],
+    "crisis": [
+      177
+    ],
+    "legitimacy": [
+      179
+    ],
+    "for": [
+      180,
+      211,
+      218
+    ],
+    "automated": [
+      181
+    ],
+    "decision-making": [
+      182
+    ],
+    "workplace.": [
+      185
+    ],
+    "supported": [
+      189
+    ],
+    "clearly": [
+      191
+    ],
+    "labelled": [
+      192
+    ],
+    "conceptual": [
+      193
+    ],
+    "diagrams": [
+      194
+    ],
+    "selected": [
+      196
+    ],
+    "empirical": [
+      197
+    ],
+    "findings": [
+      198
+    ],
+    "drawn": [
+      199
+    ],
+    "from": [
+      200,
+      221
+    ],
+    "published": [
+      201
+    ],
+    "research.": [
+      202
+    ],
+    "It": [
+      203
+    ],
+    "concludes": [
+      204
+    ],
+    "with": [
+      205
+    ],
+    "set": [
+      207
+    ],
+    "actionable": [
+      209
+    ],
+    "recommendations": [
+      210
+    ],
+    "leaders,": [
+      213
+    ],
+    "policymakers,": [
+      214
+    ],
+    "researchers,": [
+      216
+    ],
+    "advocating": [
+      217
+    ],
+    "shift": [
+      220
+    ],
+    "technical-fix": [
+      223
+    ],
+    "mindset": [
+      224
+    ],
+    "more": [
+      227
+    ],
+    "holistic,": [
+      228
+    ],
+    "human-centered": [
+      229
+    ],
+    "approach": [
+      230
+    ],
+    "governance": [
+      232
+    ],
+    "prioritizes": [
+      234
+    ],
+    "justice,": [
+      235
+    ],
+    "accountability,": [
+      236
+    ],
+    "equity.": [
+      238
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-12T1326Z",
+    "discovered_on": "2026-12-12",
+    "source": "openalex",
+    "facet": "F3",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22techno-unreliability%22+OR+%22techno-complexity%22+OR+%22technology+hassles%22+OR+%22technical+difficulties%22+OR+%22technical+problems%22+OR+%22system+usability%22+OR+%22enterprise+software%22+OR+%22IT+support%22+OR+%22technische+St%C3%B6rungen%22+OR+%22IT-Support%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-10-17%2Cto_publication_date%3A2026-12-12%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "unclear",
+      "facet": "met",
+      "impact": "unclear",
+      "digital_lever": "unclear"
+    },
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Recommend rejection",
+    "reason": "This is a conceptual and theoretical analysis of how AI systems used in HR (hiring, promotion, performance management) produce discriminatory outcomes, and it proposes governance and fairness frameworks. The impact criterion tips it. It examines inequity and the legitimacy of automated decisions, not a psychological, performance-related or usage-related effect on employees, and the abstract reports no employee strain or well-being outcome. Work context and digital lever are also unclear. The cause is the design and governance of HR algorithms, and the 'performance management panopticon' concept points toward the excluded area of digital monitoring and people analytics. Screening passed it on the facet (F2, algorithmic management), but on a closer reading it falls outside the scope."
+  },
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

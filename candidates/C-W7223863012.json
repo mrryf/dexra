@@ -1,0 +1,2627 @@
+{
+  "id": "C-W7223863012",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7223863012",
+  "title": "How to Choose the Right Water Filtration System for Commercial Buildings",
+  "authors": [
+    "Ultra Ultratec"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-10-27",
+  "type": "article",
+  "language": "en",
+  "doi": "10.5281/zenodo.23687514",
+  "url": "https://doi.org/10.5281/zenodo.23687514",
+  "found_on": "Zenodo (CERN European Organization for Nuclear Research)",
+  "abstract_inverted_index": {
+    "Water": [
+      0,
+      124,
+      226,
+      284,
+      286,
+      352,
+      444,
+      656,
+      659,
+      970,
+      1000,
+      1210,
+      1318
+    ],
+    "quality": [
+      1,
+      512,
+      971,
+      1022,
+      1218
+    ],
+    "is": [
+      2,
+      136,
+      219,
+      385,
+      401,
+      409,
+      575,
+      687,
+      747,
+      797,
+      828,
+      916,
+      1080,
+      1181,
+      1247,
+      1327
+    ],
+    "an": [
+      3,
+      112,
+      153,
+      354,
+      806,
+      1053
+    ],
+    "important": [
+      4,
+      386,
+      760
+    ],
+    "consideration": [
+      5
+    ],
+    "for": [
+      6,
+      35,
+      117,
+      161,
+      169,
+      260,
+      379,
+      429,
+      452,
+      552,
+      580,
+      609,
+      761,
+      852,
+      862,
+      1236,
+      1249
+    ],
+    "commercial": [
+      7,
+      132,
+      179,
+      453,
+      545,
+      610,
+      625,
+      637,
+      911,
+      1090,
+      1333
+    ],
+    "buildings,": [
+      8
+    ],
+    "including": [
+      9
+    ],
+    "offices,": [
+      10
+    ],
+    "hotels,": [
+      11,
+      618
+    ],
+    "restaurants,": [
+      12
+    ],
+    "hospitals,": [
+      13
+    ],
+    "educational": [
+      14
+    ],
+    "institutions,": [
+      15
+    ],
+    "and": [
+      16,
+      27,
+      29,
+      38,
+      67,
+      108,
+      173,
+      177,
+      265,
+      278,
+      323,
+      338,
+      414,
+      460,
+      483,
+      500,
+      513,
+      535,
+      538,
+      549,
+      568,
+      600,
+      620,
+      653,
+      670,
+      683,
+      756,
+      814,
+      822,
+      841,
+      856,
+      876,
+      913,
+      924,
+      930,
+      939,
+      957,
+      968,
+      979,
+      993,
+      1014,
+      1025,
+      1067,
+      1074,
+      1108,
+      1120,
+      1125,
+      1132,
+      1137,
+      1144,
+      1149,
+      1162,
+      1185,
+      1208,
+      1220,
+      1227,
+      1265,
+      1294
+    ],
+    "retail": [
+      17
+    ],
+    "facilities.": [
+      18
+    ],
+    "Clean": [
+      19
+    ],
+    "water": [
+      20,
+      44,
+      63,
+      77,
+      96,
+      114,
+      133,
+      140,
+      160,
+      168,
+      200,
+      205,
+      218,
+      237,
+      242,
+      302,
+      321,
+      344,
+      371,
+      400,
+      407,
+      511,
+      547,
+      554,
+      651,
+      680,
+      692,
+      702,
+      709,
+      792,
+      839,
+      866,
+      880,
+      915,
+      922,
+      937,
+      991,
+      1034,
+      1055,
+      1065,
+      1091,
+      1104,
+      1156,
+      1217,
+      1232,
+      1280,
+      1303,
+      1334
+    ],
+    "supports": [
+      21
+    ],
+    "daily": [
+      22,
+      645,
+      820
+    ],
+    "operations,": [
+      23
+    ],
+    "helps": [
+      24,
+      288
+    ],
+    "protect": [
+      25,
+      496
+    ],
+    "plumbing": [
+      26
+    ],
+    "equipment,": [
+      28,
+      194
+    ],
+    "contributes": [
+      30
+    ],
+    "to": [
+      31,
+      185,
+      251,
+      296,
+      387,
+      403,
+      495,
+      596,
+      663,
+      716,
+      727,
+      887,
+      982,
+      989,
+      1183,
+      1224,
+      1277
+    ],
+    "a": [
+      32,
+      51,
+      75,
+      81,
+      88,
+      131,
+      210,
+      292,
+      304,
+      370,
+      380,
+      410,
+      425,
+      457,
+      492,
+      577,
+      593,
+      701,
+      707,
+      741,
+      1089,
+      1113,
+      1198,
+      1317,
+      1331
+    ],
+    "better": [
+      33,
+      1194
+    ],
+    "experience": [
+      34
+    ],
+    "employees,": [
+      36
+    ],
+    "customers,": [
+      37
+    ],
+    "visitors.": [
+      39
+    ],
+    "However,": [
+      40,
+      700
+    ],
+    "choosing": [
+      41,
+      193
+    ],
+    "the": [
+      42,
+      139,
+      190,
+      196,
+      206,
+      222,
+      230,
+      257,
+      272,
+      282,
+      290,
+      300,
+      315,
+      320,
+      431,
+      439,
+      509,
+      514,
+      517,
+      520,
+      561,
+      569,
+      778,
+      790,
+      824,
+      831,
+      853,
+      898,
+      908,
+      936,
+      990,
+      1004,
+      1049,
+      1085,
+      1116,
+      1216,
+      1243,
+      1260,
+      1266
+    ],
+    "right": [
+      43,
+      432
+    ],
+    "filtration": [
+      45,
+      78,
+      134,
+      183,
+      274,
+      293,
+      448,
+      574,
+      783,
+      904,
+      1092,
+      1271,
+      1287
+    ],
+    "system": [
+      46,
+      135,
+      276,
+      294,
+      711,
+      743,
+      784,
+      795,
+      809,
+      905,
+      1158,
+      1179,
+      1272,
+      1290
+    ],
+    "requires": [
+      47
+    ],
+    "more": [
+      48
+    ],
+    "than": [
+      49,
+      892,
+      1197
+    ],
+    "selecting": [
+      50,
+      130,
+      430
+    ],
+    "filter": [
+      52,
+      505,
+      1098
+    ],
+    "based": [
+      53
+    ],
+    "on": [
+      54,
+      319,
+      508,
+      560,
+      871,
+      907
+    ],
+    "its": [
+      55
+    ],
+    "price": [
+      56,
+      1079
+    ],
+    "or": [
+      57,
+      83,
+      98,
+      236,
+      247,
+      358,
+      397,
+      584,
+      696,
+      772,
+      963,
+      1037,
+      1238,
+      1312
+    ],
+    "size.": [
+      58
+    ],
+    "Commercial": [
+      59,
+      443,
+      879,
+      1024,
+      1212
+    ],
+    "buildings": [
+      60,
+      180,
+      1213
+    ],
+    "have": [
+      61,
+      948,
+      1019
+    ],
+    "different": [
+      62,
+      147,
+      458,
+      868,
+      949,
+      1021
+    ],
+    "demands,": [
+      64
+    ],
+    "usage": [
+      65
+    ],
+    "patterns,": [
+      66
+    ],
+    "treatment": [
+      68,
+      115,
+      435,
+      469,
+      555,
+      742,
+      881,
+      965,
+      1001,
+      1039,
+      1056,
+      1245,
+      1335
+    ],
+    "requirements.": [
+      69,
+      317,
+      844,
+      950,
+      997,
+      1023,
+      1044,
+      1134,
+      1146
+    ],
+    "A": [
+      70,
+      163,
+      782,
+      794,
+      1178,
+      1270
+    ],
+    "small": [
+      71,
+      799
+    ],
+    "office": [
+      72,
+      154
+    ],
+    "may": [
+      73,
+      86,
+      155,
+      165,
+      181,
+      307,
+      327,
+      348,
+      360,
+      368,
+      377,
+      623,
+      737,
+      800,
+      864,
+      927,
+      947,
+      960,
+      1030,
+      1192
+    ],
+    "need": [
+      74,
+      157,
+      182,
+      250,
+      715,
+      928,
+      961
+    ],
+    "drinking": [
+      76,
+      159,
+      406,
+      546,
+      708,
+      1237
+    ],
+    "system,": [
+      79,
+      1114
+    ],
+    "while": [
+      80,
+      373,
+      805
+    ],
+    "hotel": [
+      82
+    ],
+    "manufacturing": [
+      84
+    ],
+    "facility": [
+      85,
+      106,
+      912
+    ],
+    "require": [
+      87,
+      146,
+      166,
+      349,
+      369,
+      613,
+      1031
+    ],
+    "combination": [
+      89,
+      433
+    ],
+    "of": [
+      90,
+      149,
+      434,
+      442,
+      516,
+      788,
+      833,
+      838,
+      910,
+      1084,
+      1088,
+      1127,
+      1330
+    ],
+    "sediment": [
+      91,
+      350,
+      929
+    ],
+    "filtration,": [
+      92,
+      932,
+      1033
+    ],
+    "activated": [
+      93,
+      363
+    ],
+    "carbon": [
+      94,
+      364,
+      527,
+      562,
+      931
+    ],
+    "treatment,": [
+      95
+    ],
+    "softening,": [
+      97,
+      1035
+    ],
+    "reverse": [
+      99,
+      381,
+      638
+    ],
+    "osmosis.": [
+      100
+    ],
+    "Understanding": [
+      101
+    ],
+    "these": [
+      102
+    ],
+    "differences": [
+      103
+    ],
+    "can": [
+      104,
+      606,
+      673,
+      810,
+      972,
+      1018,
+      1058,
+      1167
+    ],
+    "help": [
+      105,
+      270,
+      529,
+      674,
+      1059,
+      1168
+    ],
+    "managers": [
+      107
+    ],
+    "business": [
+      109
+    ],
+    "owners": [
+      110
+    ],
+    "choose": [
+      111
+    ],
+    "appropriate": [
+      113,
+      273,
+      412
+    ],
+    "solution": [
+      116,
+      579
+    ],
+    "their": [
+      118,
+      629,
+      1225,
+      1308
+    ],
+    "buildings.": [
+      119,
+      454
+    ],
+    "1.": [
+      120
+    ],
+    "Understand": [
+      121
+    ],
+    "Your": [
+      122
+    ],
+    "Building's": [
+      123,
+      899
+    ],
+    "Requirements": [
+      125
+    ],
+    "The": [
+      126,
+      421,
+      503,
+      902,
+      1076
+    ],
+    "first": [
+      127
+    ],
+    "step": [
+      128
+    ],
+    "in": [
+      129,
+      544,
+      678
+    ],
+    "identifying": [
+      137,
+      823
+    ],
+    "how": [
+      138,
+      203,
+      216,
+      914
+    ],
+    "will": [
+      141,
+      1233
+    ],
+    "be": [
+      142,
+      252,
+      419,
+      607,
+      717,
+      738,
+      786,
+      884,
+      986,
+      1234,
+      1257,
+      1275
+    ],
+    "used.": [
+      143
+    ],
+    "Different": [
+      144,
+      945
+    ],
+    "applications": [
+      145,
+      188,
+      611
+    ],
+    "levels": [
+      148
+    ],
+    "treatment.": [
+      150,
+      634
+    ],
+    "For": [
+      151,
+      342,
+      845,
+      1045
+    ],
+    "example,": [
+      152,
+      863
+    ],
+    "primarily": [
+      156,
+      666
+    ],
+    "filtered": [
+      158,
+      1231
+    ],
+    "employees.": [
+      162
+    ],
+    "restaurant": [
+      164
+    ],
+    "suitable": [
+      167,
+      734,
+      1248,
+      1325
+    ],
+    "drinking,": [
+      170
+    ],
+    "food": [
+      171,
+      975,
+      995,
+      1239
+    ],
+    "preparation,": [
+      172,
+      976,
+      1240
+    ],
+    "beverage": [
+      174
+    ],
+    "equipment.": [
+      175,
+      267,
+      502,
+      685
+    ],
+    "Hotels": [
+      176
+    ],
+    "large": [
+      178,
+      808
+    ],
+    "systems": [
+      184,
+      462,
+      548,
+      627,
+      640,
+      723,
+      846,
+      1040
+    ],
+    "support": [
+      186
+    ],
+    "multiple": [
+      187,
+      1286
+    ],
+    "throughout": [
+      189
+    ],
+    "property.": [
+      191
+    ],
+    "Before": [
+      192,
+      1111
+    ],
+    "consider": [
+      195,
+      642,
+      1215
+    ],
+    "following": [
+      197
+    ],
+    "factors:": [
+      198
+    ],
+    "Daily": [
+      199
+    ],
+    "consumption:": [
+      201
+    ],
+    "Estimate": [
+      202
+    ],
+    "much": [
+      204,
+      217
+    ],
+    "building": [
+      207,
+      231,
+      305,
+      893,
+      1010
+    ],
+    "uses": [
+      208,
+      592
+    ],
+    "during": [
+      209,
+      221,
+      802
+    ],
+    "typical": [
+      211
+    ],
+    "day.": [
+      212
+    ],
+    "Peak": [
+      213
+    ],
+    "demand:": [
+      214
+    ],
+    "Determine": [
+      215
+    ],
+    "required": [
+      220,
+      504,
+      1306
+    ],
+    "busiest": [
+      223
+    ],
+    "operating": [
+      224,
+      566,
+      649,
+      815,
+      835,
+      889,
+      1047,
+      1160
+    ],
+    "periods.": [
+      225
+    ],
+    "source:": [
+      227
+    ],
+    "Identify": [
+      228
+    ],
+    "whether": [
+      229,
+      399
+    ],
+    "receives": [
+      232
+    ],
+    "municipal": [
+      233
+    ],
+    "water,": [
+      234,
+      849,
+      952,
+      1008,
+      1011
+    ],
+    "groundwater,": [
+      235
+    ],
+    "from": [
+      238,
+      362,
+      603
+    ],
+    "another": [
+      239
+    ],
+    "source.": [
+      240
+    ],
+    "Required": [
+      241,
+      779
+    ],
+    "quality:": [
+      243
+    ],
+    "Establish": [
+      244
+    ],
+    "which": [
+      245
+    ],
+    "impurities": [
+      246
+    ],
+    "water-quality": [
+      248,
+      630
+    ],
+    "problems": [
+      249,
+      291,
+      695
+    ],
+    "addressed.": [
+      253,
+      718,
+      1269
+    ],
+    "Installation": [
+      254
+    ],
+    "space:": [
+      255
+    ],
+    "Check": [
+      256,
+      1206
+    ],
+    "available": [
+      258,
+      451,
+      1189
+    ],
+    "space": [
+      259
+    ],
+    "filters,": [
+      261,
+      498
+    ],
+    "storage": [
+      262,
+      857
+    ],
+    "tanks,": [
+      263
+    ],
+    "pumps,": [
+      264,
+      499
+    ],
+    "associated": [
+      266
+    ],
+    "These": [
+      268
+    ],
+    "details": [
+      269
+    ],
+    "determine": [
+      271
+    ],
+    "technology,": [
+      275
+    ],
+    "capacity,": [
+      277
+    ],
+    "configuration.": [
+      279
+    ],
+    "2.": [
+      280
+    ],
+    "Test": [
+      281
+    ],
+    "Incoming": [
+      283
+    ],
+    "Quality": [
+      285
+    ],
+    "testing": [
+      287,
+      326,
+      416,
+      1304
+    ],
+    "identify": [
+      289,
+      394,
+      1169
+    ],
+    "needs": [
+      295,
+      515
+    ],
+    "address.": [
+      297
+    ],
+    "Without": [
+      298
+    ],
+    "understanding": [
+      299
+    ],
+    "incoming": [
+      301,
+      510
+    ],
+    "quality,": [
+      303,
+      644,
+      1157
+    ],
+    "owner": [
+      306
+    ],
+    "purchase": [
+      308,
+      1078
+    ],
+    "equipment": [
+      309,
+      518,
+      754,
+      843,
+      882,
+      959,
+      980,
+      1017,
+      1061,
+      1326
+    ],
+    "that": [
+      310,
+      389,
+      612,
+      796,
+      1180,
+      1242,
+      1250
+    ],
+    "does": [
+      311,
+      392,
+      704,
+      766
+    ],
+    "not": [
+      312,
+      393,
+      576,
+      705,
+      767,
+      1274
+    ],
+    "adequately": [
+      313
+    ],
+    "meet": [
+      314
+    ],
+    "property's": [
+      316
+    ],
+    "Depending": [
+      318
+    ],
+    "source": [
+      322,
+      992
+    ],
+    "intended": [
+      324,
+      940,
+      1228
+    ],
+    "application,": [
+      325,
+      1309
+    ],
+    "include": [
+      328
+    ],
+    "total": [
+      329,
+      1086
+    ],
+    "dissolved": [
+      330,
+      375,
+      582,
+      598,
+      769
+    ],
+    "solids": [
+      331
+    ],
+    "(TDS),": [
+      332
+    ],
+    "hardness,": [
+      333,
+      665,
+      771
+    ],
+    "pH,": [
+      334
+    ],
+    "turbidity,": [
+      335
+    ],
+    "chlorine,": [
+      336,
+      531
+    ],
+    "iron,": [
+      337
+    ],
+    "other": [
+      339,
+      468,
+      484,
+      501,
+      553,
+      601,
+      621,
+      684
+    ],
+    "relevant": [
+      340,
+      689
+    ],
+    "parameters.": [
+      341
+    ],
+    "instance,": [
+      343
+    ],
+    "containing": [
+      345
+    ],
+    "suspended": [
+      346,
+      476
+    ],
+    "particles": [
+      347,
+      477
+    ],
+    "filtration.": [
+      351,
+      365
+    ],
+    "with": [
+      353,
+      467,
+      933,
+      1052,
+      1063,
+      1201,
+      1321
+    ],
+    "unpleasant": [
+      355
+    ],
+    "chlorine": [
+      356
+    ],
+    "taste": [
+      357
+    ],
+    "odor": [
+      359
+    ],
+    "benefit": [
+      361
+    ],
+    "High": [
+      366
+    ],
+    "hardness": [
+      367
+    ],
+    "softener,": [
+      372
+    ],
+    "excessive": [
+      374
+    ],
+    "salts": [
+      376,
+      599
+    ],
+    "call": [
+      378
+    ],
+    "osmosis": [
+      382,
+      590,
+      639,
+      860
+    ],
+    "system.": [
+      383,
+      1093
+    ],
+    "It": [
+      384,
+      605
+    ],
+    "understand": [
+      388
+    ],
+    "TDS": [
+      390
+    ],
+    "alone": [
+      391
+    ],
+    "every": [
+      395,
+      581
+    ],
+    "contaminant": [
+      396,
+      583
+    ],
+    "establish": [
+      398
+    ],
+    "safe": [
+      402,
+      1281
+    ],
+    "drink.": [
+      404
+    ],
+    "Where": [
+      405
+    ],
+    "safety": [
+      408,
+      996
+    ],
+    "concern,": [
+      411
+    ],
+    "microbiological": [
+      413,
+      745
+    ],
+    "chemical": [
+      415,
+      774
+    ],
+    "should": [
+      417,
+      641,
+      883,
+      985,
+      1095,
+      1154,
+      1256,
+      1273,
+      1299
+    ],
+    "also": [
+      418,
+      850,
+      1096,
+      1300
+    ],
+    "considered.": [
+      420
+    ],
+    "test": [
+      422
+    ],
+    "results": [
+      423
+    ],
+    "provide": [
+      424
+    ],
+    "practical": [
+      426
+    ],
+    "starting": [
+      427
+    ],
+    "point": [
+      428
+    ],
+    "technologies.": [
+      436
+    ],
+    "3.": [
+      437
+    ],
+    "Compare": [
+      438
+    ],
+    "Main": [
+      440
+    ],
+    "Types": [
+      441
+    ],
+    "Filtration": [
+      445,
+      472,
+      525
+    ],
+    "Systems": [
+      446,
+      588,
+      658
+    ],
+    "Several": [
+      447
+    ],
+    "technologies": [
+      449
+    ],
+    "are": [
+      450,
+      488,
+      541,
+      661,
+      759,
+      1296
+    ],
+    "Each": [
+      455
+    ],
+    "serves": [
+      456
+    ],
+    "purpose,": [
+      459
+    ],
+    "some": [
+      461
+    ],
+    "work": [
+      463
+    ],
+    "best": [
+      464
+    ],
+    "when": [
+      465,
+      628,
+      712,
+      731,
+      744,
+      826,
+      1305
+    ],
+    "combined": [
+      466,
+      964
+    ],
+    "stages.": [
+      470,
+      1288
+    ],
+    "Sediment": [
+      471,
+      473
+    ],
+    "filters": [
+      474,
+      528
+    ],
+    "remove": [
+      475,
+      768
+    ],
+    "such": [
+      478
+    ],
+    "as": [
+      479,
+      491,
+      550
+    ],
+    "dirt,": [
+      480
+    ],
+    "sand,": [
+      481
+    ],
+    "rust,": [
+      482
+    ],
+    "particulate": [
+      485
+    ],
+    "matter.": [
+      486
+    ],
+    "They": [
+      487,
+      540,
+      672,
+      736
+    ],
+    "often": [
+      489
+    ],
+    "installed": [
+      490
+    ],
+    "pretreatment": [
+      493,
+      551
+    ],
+    "stage": [
+      494
+    ],
+    "downstream": [
+      497
+    ],
+    "rating": [
+      506
+    ],
+    "depends": [
+      507,
+      559,
+      906
+    ],
+    "receiving": [
+      519
+    ],
+    "treated": [
+      521
+    ],
+    "water.": [
+      522,
+      604
+    ],
+    "Activated": [
+      523,
+      526
+    ],
+    "Carbon": [
+      524,
+      573
+    ],
+    "reduce": [
+      530,
+      597,
+      664
+    ],
+    "certain": [
+      532
+    ],
+    "organic": [
+      533
+    ],
+    "compounds,": [
+      534
+    ],
+    "unwanted": [
+      536
+    ],
+    "tastes": [
+      537
+    ],
+    "odors.": [
+      539
+    ],
+    "commonly": [
+      542
+    ],
+    "used": [
+      543,
+      917,
+      1235
+    ],
+    "processes.": [
+      556
+    ],
+    "Their": [
+      557
+    ],
+    "effectiveness": [
+      558
+    ],
+    "media,": [
+      563
+    ],
+    "contact": [
+      564
+    ],
+    "time,": [
+      565
+    ],
+    "conditions,": [
+      567
+    ],
+    "substances": [
+      570,
+      602
+    ],
+    "being": [
+      571,
+      1263,
+      1268
+    ],
+    "treated.": [
+      572
+    ],
+    "universal": [
+      578
+    ],
+    "microorganism.": [
+      585
+    ],
+    "Reverse": [
+      586,
+      589,
+      859
+    ],
+    "Osmosis": [
+      587
+    ],
+    "(RO)": [
+      591
+    ],
+    "semipermeable": [
+      594
+    ],
+    "membrane": [
+      595,
+      633,
+      877,
+      1100,
+      1121
+    ],
+    "useful": [
+      608
+    ],
+    "lower": [
+      614
+    ],
+    "dissolved-solids": [
+      615
+    ],
+    "concentrations.": [
+      616
+    ],
+    "Restaurants,": [
+      617
+    ],
+    "laboratories,": [
+      619
+    ],
+    "facilities": [
+      622
+    ],
+    "use": [
+      624,
+      724,
+      941
+    ],
+    "RO": [
+      626,
+      934
+    ],
+    "requirements": [
+      631,
+      890,
+      1222
+    ],
+    "justify": [
+      632,
+      942
+    ],
+    "Businesses": [
+      635,
+      1094,
+      1298
+    ],
+    "evaluating": [
+      636
+    ],
+    "feedwater": [
+      643,
+      872
+    ],
+    "production": [
+      646,
+      854
+    ],
+    "requirements,": [
+      647,
+      1107
+    ],
+    "pretreatment,": [
+      648,
+      750
+    ],
+    "pressure,": [
+      650,
+      874
+    ],
+    "recovery,": [
+      652
+    ],
+    "ongoing": [
+      654
+    ],
+    "maintenance.": [
+      655
+    ],
+    "Softening": [
+      657,
+      686
+    ],
+    "softeners": [
+      660
+    ],
+    "designed": [
+      662,
+      1041
+    ],
+    "caused": [
+      667
+    ],
+    "by": [
+      668,
+      818,
+      1187,
+      1307
+    ],
+    "calcium": [
+      669
+    ],
+    "magnesium.": [
+      671
+    ],
+    "control": [
+      675,
+      746
+    ],
+    "scale": [
+      676
+    ],
+    "formation": [
+      677
+    ],
+    "pipes,": [
+      679
+    ],
+    "heaters,": [
+      681
+    ],
+    "boilers,": [
+      682,
+      956
+    ],
+    "particularly": [
+      688
+    ],
+    "where": [
+      690,
+      935,
+      1140,
+      1254
+    ],
+    "hard": [
+      691
+    ],
+    "creates": [
+      693
+    ],
+    "maintenance": [
+      694,
+      758,
+      1295
+    ],
+    "affects": [
+      697
+    ],
+    "operational": [
+      698,
+      1068,
+      1176
+    ],
+    "efficiency.": [
+      699
+    ],
+    "softener": [
+      703
+    ],
+    "replace": [
+      706
+    ],
+    "purification": [
+      710
+    ],
+    "additional": [
+      713
+    ],
+    "contaminants": [
+      714,
+      1267
+    ],
+    "Ultraviolet": [
+      719
+    ],
+    "(UV)": [
+      720
+    ],
+    "Disinfection": [
+      721
+    ],
+    "UV": [
+      722,
+      752,
+      764
+    ],
+    "ultraviolet": [
+      725
+    ],
+    "light": [
+      726
+    ],
+    "inactivate": [
+      728
+    ],
+    "susceptible": [
+      729
+    ],
+    "microorganisms": [
+      730
+    ],
+    "operated": [
+      732
+    ],
+    "under": [
+      733
+    ],
+    "conditions.": [
+      735
+    ],
+    "incorporated": [
+      739
+    ],
+    "into": [
+      740
+    ],
+    "required.": [
+      748
+    ],
+    "Proper": [
+      749,
+      1289
+    ],
+    "correct": [
+      751
+    ],
+    "dosage,": [
+      753
+    ],
+    "sizing,": [
+      755
+    ],
+    "regular": [
+      757
+    ],
+    "effective": [
+      762
+    ],
+    "operation.": [
+      763
+    ],
+    "disinfection": [
+      765,
+      1133
+    ],
+    "salts,": [
+      770
+    ],
+    "most": [
+      773
+    ],
+    "contaminants.": [
+      775
+    ],
+    "4.": [
+      776
+    ],
+    "Calculate": [
+      777
+    ],
+    "System": [
+      780,
+      1337
+    ],
+    "Capacity": [
+      781
+    ],
+    "must": [
+      785,
+      1002,
+      1214
+    ],
+    "capable": [
+      787
+    ],
+    "meeting": [
+      789
+    ],
+    "building's": [
+      791
+    ],
+    "demand.": [
+      793
+    ],
+    "too": [
+      798
+    ],
+    "struggle": [
+      801
+    ],
+    "peak": [
+      803
+    ],
+    "usage,": [
+      804
+    ],
+    "unnecessarily": [
+      807
+    ],
+    "increase": [
+      811
+    ],
+    "initial": [
+      812,
+      1077
+    ],
+    "costs": [
+      813
+    ],
+    "expenses.": [
+      816
+    ],
+    "Start": [
+      817
+    ],
+    "estimating": [
+      819
+    ],
+    "consumption": [
+      821,
+      1136
+    ],
+    "times": [
+      825
+    ],
+    "demand": [
+      827
+    ],
+    "highest.": [
+      829
+    ],
+    "Consider": [
+      830,
+      897
+    ],
+    "number": [
+      832,
+      837
+    ],
+    "occupants,": [
+      834
+    ],
+    "hours,": [
+      836,
+      1161
+    ],
+    "outlets,": [
+      840
+    ],
+    "specific": [
+      842,
+      1005,
+      1261
+    ],
+    "supplying": [
+      847
+    ],
+    "purified": [
+      848
+    ],
+    "account": [
+      851
+    ],
+    "rate": [
+      855
+    ],
+    "capacity.": [
+      858
+    ],
+    "systems,": [
+      861
+    ],
+    "produce": [
+      865
+    ],
+    "at": [
+      867
+    ],
+    "rates": [
+      869
+    ],
+    "depending": [
+      870
+    ],
+    "temperature,": [
+      873
+    ],
+    "salinity,": [
+      875
+    ],
+    "condition.": [
+      878
+    ],
+    "selected": [
+      885,
+      987
+    ],
+    "according": [
+      886,
+      988
+    ],
+    "actual": [
+      888
+    ],
+    "rather": [
+      891
+    ],
+    "size": [
+      894
+    ],
+    "alone.": [
+      895
+    ],
+    "5.": [
+      896
+    ],
+    "Specific": [
+      900
+    ],
+    "Application": [
+      901
+    ],
+    "ideal": [
+      903
+    ],
+    "type": [
+      909
+    ],
+    "within": [
+      918
+    ],
+    "it.": [
+      919,
+      943
+    ],
+    "Offices:": [
+      920
+    ],
+    "Drinking": [
+      921,
+      951,
+      1007,
+      1209
+    ],
+    "stations": [
+      923
+    ],
+    "kitchen": [
+      925
+    ],
+    "areas": [
+      926,
+      946
+    ],
+    "analysis": [
+      938
+    ],
+    "Hotels:": [
+      944
+    ],
+    "kitchens,": [
+      953
+    ],
+    "laundry": [
+      954
+    ],
+    "facilities,": [
+      955
+    ],
+    "cooling": [
+      958
+    ],
+    "separate": [
+      962
+    ],
+    "solutions.": [
+      966
+    ],
+    "Restaurants": [
+      967
+    ],
+    "cafés:": [
+      969
+    ],
+    "affect": [
+      973
+    ],
+    "beverages,": [
+      974
+    ],
+    "ice": [
+      977
+    ],
+    "machines,": [
+      978
+    ],
+    "exposed": [
+      981
+    ],
+    "scale.": [
+      983
+    ],
+    "Treatment": [
+      984,
+      1319
+    ],
+    "applicable": [
+      994,
+      1223
+    ],
+    "Healthcare": [
+      998
+    ],
+    "facilities:": [
+      999,
+      1027
+    ],
+    "reflect": [
+      1003,
+      1155
+    ],
+    "use.": [
+      1006,
+      1229
+    ],
+    "general": [
+      1009
+    ],
+    "laboratory": [
+      1012
+    ],
+    "applications,": [
+      1013
+    ],
+    "specialized": [
+      1015
+    ],
+    "medical": [
+      1016
+    ],
+    "very": [
+      1020
+    ],
+    "industrial": [
+      1026
+    ],
+    "Larger": [
+      1028
+    ],
+    "operations": [
+      1029
+    ],
+    "high-flow": [
+      1032
+    ],
+    "RO,": [
+      1036
+    ],
+    "customized": [
+      1038
+    ],
+    "around": [
+      1042
+    ],
+    "process": [
+      1043
+    ],
+    "businesses": [
+      1046
+    ],
+    "across": [
+      1048
+    ],
+    "UAE,": [
+      1050
+    ],
+    "working": [
+      1051
+    ],
+    "experienced": [
+      1054
+    ],
+    "supplier": [
+      1057,
+      1117
+    ],
+    "align": [
+      1060
+    ],
+    "selection": [
+      1062
+    ],
+    "local": [
+      1064,
+      1310
+    ],
+    "conditions": [
+      1066
+    ],
+    "needs.": [
+      1069
+    ],
+    "6.": [
+      1070
+    ],
+    "Evaluate": [
+      1071
+    ],
+    "Operating": [
+      1072
+    ],
+    "Costs": [
+      1073
+    ],
+    "Maintenance": [
+      1075,
+      1142,
+      1152
+    ],
+    "only": [
+      1081,
+      1328
+    ],
+    "one": [
+      1082
+    ],
+    "part": [
+      1083,
+      1329
+    ],
+    "cost": [
+      1087,
+      1126
+    ],
+    "evaluate": [
+      1097
+    ],
+    "replacements,": [
+      1099
+    ],
+    "servicing,": [
+      1101
+    ],
+    "electricity": [
+      1102
+    ],
+    "consumption,": [
+      1103
+    ],
+    "use,": [
+      1105
+    ],
+    "cleaning": [
+      1106,
+      1131
+    ],
+    "technician": [
+      1109
+    ],
+    "support.": [
+      1110,
+      1151,
+      1204
+    ],
+    "purchasing": [
+      1112
+    ],
+    "ask": [
+      1115
+    ],
+    "about:": [
+      1118
+    ],
+    "Filter": [
+      1119
+    ],
+    "replacement": [
+      1122,
+      1190
+    ],
+    "intervals.": [
+      1123
+    ],
+    "Availability": [
+      1124
+    ],
+    "spare": [
+      1128
+    ],
+    "parts.": [
+      1129
+    ],
+    "Routine": [
+      1130
+    ],
+    "Energy": [
+      1135
+    ],
+    "wastewater": [
+      1138
+    ],
+    "production,": [
+      1139
+    ],
+    "applicable.": [
+      1141
+    ],
+    "access": [
+      1143
+    ],
+    "service": [
+      1145,
+      1203
+    ],
+    "Warranty": [
+      1147
+    ],
+    "coverage": [
+      1148
+    ],
+    "technical": [
+      1150
+    ],
+    "schedules": [
+      1153
+    ],
+    "design,": [
+      1159,
+      1291,
+      1338
+    ],
+    "manufacturer": [
+      1163
+    ],
+    "recommendations.": [
+      1164
+    ],
+    "Regular": [
+      1165
+    ],
+    "monitoring": [
+      1166
+    ],
+    "declining": [
+      1170
+    ],
+    "performance": [
+      1171
+    ],
+    "before": [
+      1172
+    ],
+    "it": [
+      1173,
+      1284
+    ],
+    "causes": [
+      1174
+    ],
+    "significant": [
+      1175
+    ],
+    "problems.": [
+      1177
+    ],
+    "easy": [
+      1182
+    ],
+    "maintain": [
+      1184
+    ],
+    "supported": [
+      1186
+    ],
+    "readily": [
+      1188
+    ],
+    "components": [
+      1191
+    ],
+    "offer": [
+      1193
+    ],
+    "long-term": [
+      1195
+    ],
+    "value": [
+      1196
+    ],
+    "cheaper": [
+      1199
+    ],
+    "unit": [
+      1200
+    ],
+    "limited": [
+      1202
+    ],
+    "7.": [
+      1205
+    ],
+    "Compliance": [
+      1207
+    ],
+    "Safety": [
+      1211
+    ],
+    "standards": [
+      1219
+    ],
+    "regulatory": [
+      1221
+    ],
+    "location": [
+      1226
+    ],
+    "If": [
+      1230
+    ],
+    "verify": [
+      1241
+    ],
+    "complete": [
+      1244
+    ],
+    "arrangement": [
+      1246
+    ],
+    "purpose.": [
+      1251
+    ],
+    "Equipment": [
+      1252
+    ],
+    "certifications,": [
+      1253
+    ],
+    "relevant,": [
+      1255
+    ],
+    "checked": [
+      1258
+    ],
+    "against": [
+      1259
+    ],
+    "claims": [
+      1262
+    ],
+    "made": [
+      1264
+    ],
+    "assumed": [
+      1276
+    ],
+    "make": [
+      1278
+    ],
+    "unsafe": [
+      1279
+    ],
+    "simply": [
+      1282
+    ],
+    "because": [
+      1283
+    ],
+    "contains": [
+      1285
+    ],
+    "installation,": [
+      1292,
+      1339
+    ],
+    "operation,": [
+      1293
+    ],
+    "essential.": [
+      1297
+    ],
+    "arrange": [
+      1301
+    ],
+    "periodic": [
+      1302
+    ],
+    "regulations,": [
+      1311
+    ],
+    "risk": [
+      1313
+    ],
+    "assessment.": [
+      1314
+    ],
+    "8.": [
+      1315
+    ],
+    "Choose": [
+      1316
+    ],
+    "Supplier": [
+      1320
+    ],
+    "Technical": [
+      1322
+    ],
+    "Expertise": [
+      1323
+    ],
+    "Selecting": [
+      1324
+    ],
+    "successful": [
+      1332
+    ],
+    "project.": [
+      1336
+    ],
+    "commissioning,": [
+      1340
+    ],
+    "maintenan": [
+      1341
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-12T1326Z",
+    "discovered_on": "2026-12-12",
+    "source": "openalex",
+    "facet": "F3",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22techno-unreliability%22+OR+%22techno-complexity%22+OR+%22technology+hassles%22+OR+%22technical+difficulties%22+OR+%22technical+problems%22+OR+%22system+usability%22+OR+%22enterprise+software%22+OR+%22IT+support%22+OR+%22technische+St%C3%B6rungen%22+OR+%22IT-Support%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-10-17%2Cto_publication_date%3A2026-12-12%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "not_met",
+      "facet": "not_met",
+      "impact": "not_met",
+      "digital_lever": "not_met"
+    },
+    "exclusion_signals": [],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

@@ -1,0 +1,599 @@
+{
+  "id": "C-W7240037610",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7240037610",
+  "title": "The Impact of AI-Induced Technostress on Organizational Citizenship Behavior: The Moderating Effect of Psychological Safety",
+  "authors": [
+    "Seong-Yeon Ryu",
+    "Ha-Jung Lee",
+    "Chae-Kwan Lim"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-11-01",
+  "type": "article",
+  "language": "en",
+  "doi": "10.47116/apjcri.2026.11.22",
+  "url": "https://doi.org/10.47116/apjcri.2026.11.22",
+  "found_on": "Asia-pacific Journal of Convergent Research Interchange",
+  "abstract_inverted_index": {
+    "This": [
+      0,
+      197
+    ],
+    "study": [
+      1,
+      198
+    ],
+    "empirically": [
+      2
+    ],
+    "examines": [
+      3
+    ],
+    "the": [
+      4,
+      22,
+      61,
+      94,
+      104,
+      113,
+      165,
+      187,
+      201,
+      225
+    ],
+    "effect": [
+      5,
+      115
+    ],
+    "of": [
+      6,
+      25,
+      69,
+      116,
+      149,
+      189,
+      227
+    ],
+    "technostress": [
+      7,
+      70,
+      108,
+      163,
+      191
+    ],
+    "arising": [
+      8
+    ],
+    "from": [
+      9,
+      35
+    ],
+    "generative": [
+      10,
+      228
+    ],
+    "artificial": [
+      11
+    ],
+    "intelligence": [
+      12
+    ],
+    "(AI)": [
+      13
+    ],
+    "adoption": [
+      14
+    ],
+    "on": [
+      15,
+      80,
+      118
+    ],
+    "organizational": [
+      16,
+      195
+    ],
+    "citizenship": [
+      17
+    ],
+    "behavior": [
+      18
+    ],
+    "(OCB),": [
+      19
+    ],
+    "and": [
+      20,
+      41,
+      50,
+      74,
+      109,
+      213
+    ],
+    "investigates": [
+      21
+    ],
+    "moderating": [
+      23,
+      95
+    ],
+    "role": [
+      24
+    ],
+    "psychological": [
+      26,
+      97,
+      130,
+      134,
+      171,
+      214
+    ],
+    "safety": [
+      27,
+      98,
+      135,
+      172
+    ],
+    "in": [
+      28,
+      224
+    ],
+    "this": [
+      29
+    ],
+    "relationship.": [
+      30
+    ],
+    "Survey": [
+      31
+    ],
+    "data": [
+      32
+    ],
+    "were": [
+      33
+    ],
+    "collected": [
+      34
+    ],
+    "314": [
+      36
+    ],
+    "employees": [
+      37
+    ],
+    "across": [
+      38
+    ],
+    "private": [
+      39
+    ],
+    "firms": [
+      40
+    ],
+    "public": [
+      42
+    ],
+    "institutions": [
+      43
+    ],
+    "that": [
+      44,
+      66,
+      133,
+      154
+    ],
+    "had": [
+      45
+    ],
+    "adopted": [
+      46
+    ],
+    "AI-based": [
+      47
+    ],
+    "information": [
+      48
+    ],
+    "technologies,": [
+      49
+    ],
+    "hierarchical": [
+      51
+    ],
+    "regression": [
+      52
+    ],
+    "analysis": [
+      53
+    ],
+    "was": [
+      54,
+      99
+    ],
+    "conducted": [
+      55
+    ],
+    "using": [
+      56
+    ],
+    "SPSS": [
+      57
+    ],
+    "29.0": [
+      58
+    ],
+    "to": [
+      59,
+      93,
+      101,
+      177,
+      200
+    ],
+    "test": [
+      60
+    ],
+    "hypotheses.": [
+      62
+    ],
+    "The": [
+      63,
+      120,
+      183
+    ],
+    "results": [
+      64
+    ],
+    "indicate": [
+      65
+    ],
+    "four": [
+      67
+    ],
+    "sub-dimensions": [
+      68,
+      122,
+      192
+    ],
+    "techno-overload,": [
+      71
+    ],
+    "techno-complexity,": [
+      72
+    ],
+    "techno-insecurity,": [
+      73
+    ],
+    "techno-uncertainty": [
+      75
+    ],
+    "exerted": [
+      76
+    ],
+    "significant": [
+      77,
+      89,
+      126
+    ],
+    "negative": [
+      78,
+      105,
+      114
+    ],
+    "effects": [
+      79,
+      128
+    ],
+    "OCB,": [
+      81,
+      110,
+      212
+    ],
+    "whereas": [
+      82
+    ],
+    "techno-invasion": [
+      83
+    ],
+    "did": [
+      84,
+      123
+    ],
+    "not": [
+      85,
+      124,
+      160
+    ],
+    "show": [
+      86,
+      125
+    ],
+    "a": [
+      87,
+      138,
+      143
+    ],
+    "statistically": [
+      88
+    ],
+    "effect.": [
+      90
+    ],
+    "With": [
+      91
+    ],
+    "regard": [
+      92
+    ],
+    "effect,": [
+      96
+    ],
+    "found": [
+      100
+    ],
+    "partially": [
+      102
+    ],
+    "moderate": [
+      103
+    ],
+    "relationship": [
+      106
+    ],
+    "between": [
+      107
+    ],
+    "specifically": [
+      111
+    ],
+    "buffering": [
+      112
+    ],
+    "techno-complexity": [
+      117
+    ],
+    "OCB.": [
+      119
+    ],
+    "remaining": [
+      121
+    ],
+    "interaction": [
+      127
+    ],
+    "with": [
+      129
+    ],
+    "safety,": [
+      131
+    ],
+    "suggesting": [
+      132
+    ],
+    "functions": [
+      136
+    ],
+    "as": [
+      137,
+      173
+    ],
+    "selective": [
+      139
+    ],
+    "moderator": [
+      140
+    ],
+    "rather": [
+      141
+    ],
+    "than": [
+      142
+    ],
+    "universal": [
+      144
+    ],
+    "buffer": [
+      145
+    ],
+    "against": [
+      146
+    ],
+    "all": [
+      147
+    ],
+    "forms": [
+      148
+    ],
+    "technostress.": [
+      150
+    ],
+    "These": [
+      151
+    ],
+    "findings": [
+      152,
+      184
+    ],
+    "suggest": [
+      153
+    ],
+    "organizations": [
+      155
+    ],
+    "undergoing": [
+      156
+    ],
+    "AI": [
+      157,
+      229
+    ],
+    "transformation": [
+      158
+    ],
+    "should": [
+      159
+    ],
+    "only": [
+      161
+    ],
+    "manage": [
+      162
+    ],
+    "at": [
+      164
+    ],
+    "individual": [
+      166
+    ],
+    "level,": [
+      167
+    ],
+    "but": [
+      168
+    ],
+    "also": [
+      169,
+      185
+    ],
+    "cultivate": [
+      170
+    ],
+    "an": [
+      174,
+      205
+    ],
+    "organizational-level": [
+      175
+    ],
+    "mechanism": [
+      176
+    ],
+    "sustain": [
+      178
+    ],
+    "employees'": [
+      179
+    ],
+    "voluntary": [
+      180
+    ],
+    "cooperative": [
+      181
+    ],
+    "behaviors.": [
+      182
+    ],
+    "highlight": [
+      186
+    ],
+    "importance": [
+      188
+    ],
+    "differentiating": [
+      190
+    ],
+    "when": [
+      193
+    ],
+    "designing": [
+      194
+    ],
+    "interventions.": [
+      196
+    ],
+    "contributes": [
+      199
+    ],
+    "literature": [
+      202
+    ],
+    "by": [
+      203
+    ],
+    "presenting": [
+      204
+    ],
+    "integrated": [
+      206
+    ],
+    "analytical": [
+      207
+    ],
+    "framework": [
+      208
+    ],
+    "linking": [
+      209
+    ],
+    "AI-induced": [
+      210
+    ],
+    "technostress,": [
+      211
+    ],
+    "safety.": [
+      215
+    ],
+    "It": [
+      216
+    ],
+    "offers": [
+      217
+    ],
+    "practical": [
+      218
+    ],
+    "implications": [
+      219
+    ],
+    "for": [
+      220
+    ],
+    "human": [
+      221
+    ],
+    "resource": [
+      222
+    ],
+    "management": [
+      223
+    ],
+    "era": [
+      226
+    ],
+    "adoption.": [
+      230
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-12T1326Z",
+    "discovered_on": "2026-12-12",
+    "source": "openalex",
+    "facet": "F3",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22techno-unreliability%22+OR+%22techno-complexity%22+OR+%22technology+hassles%22+OR+%22technical+difficulties%22+OR+%22technical+problems%22+OR+%22system+usability%22+OR+%22enterprise+software%22+OR+%22IT+support%22+OR+%22technische+St%C3%B6rungen%22+OR+%22IT-Support%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-10-17%2Cto_publication_date%3A2026-12-12%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "unclear",
+      "facet": "met",
+      "impact": "unclear",
+      "digital_lever": "met"
+    },
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Consider inclusion",
+    "reason": "The study is a survey of 314 employees in private firms and public institutions. It tests how technostress from generative AI adoption (overload, complexity, insecurity, uncertainty and invasion) affects organizational citizenship behavior. It also tests whether psychological safety buffers that effect. The cause is digital work (AI tools and technostress creators), so the facet and digital-lever criteria hold. The psychological-safety moderator is an organisational remedy, which the mixed-case rule includes for now. Two points stay open, as in screening. The abstract does not say the sample is white-collar or knowledge workers, so work context is only probable. Organizational citizenship behavior is a discretionary workplace behavior, so it fits the impact criterion only loosely as a performance-related effect. The reviewer should confirm both."
+  },
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

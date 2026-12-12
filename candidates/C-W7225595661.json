@@ -1,0 +1,524 @@
+{
+  "id": "C-W7225595661",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7225595661",
+  "title": "Pengembangan Sistem Penilaian Kinerja Karyawan Berbasis HRIS Menggunakan Metode Simple Additive Weighting (Studi Kasus: PT Cozi Mitra Mandiri)",
+  "authors": [
+    "Ananda Raihan Eka Prasetya",
+    "Muhammad Patria"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-11-08",
+  "type": "article",
+  "language": "en",
+  "doi": "10.30606/rjti.v5i3.4977",
+  "url": "https://doi.org/10.30606/rjti.v5i3.4977",
+  "found_on": "Riau Jurnal Teknik Informatika",
+  "abstract_inverted_index": {
+    "The": [
+      0,
+      66,
+      158
+    ],
+    "employee": [
+      1,
+      28
+    ],
+    "performance": [
+      2,
+      29
+    ],
+    "assessment": [
+      3,
+      30,
+      50,
+      162
+    ],
+    "at": [
+      4
+    ],
+    "PT": [
+      5
+    ],
+    "Cozi": [
+      6
+    ],
+    "Mitra": [
+      7
+    ],
+    "Mandiri": [
+      8
+    ],
+    "was": [
+      9,
+      68
+    ],
+    "previously": [
+      10
+    ],
+    "manual,": [
+      11
+    ],
+    "making": [
+      12
+    ],
+    "data": [
+      13
+    ],
+    "processing": [
+      14
+    ],
+    "and": [
+      15,
+      19,
+      52,
+      97,
+      115,
+      135,
+      167,
+      177
+    ],
+    "ranking": [
+      16,
+      98
+    ],
+    "less": [
+      17
+    ],
+    "efficient": [
+      18
+    ],
+    "prone": [
+      20
+    ],
+    "to": [
+      21,
+      133,
+      173
+    ],
+    "subjectivity.": [
+      22
+    ],
+    "This": [
+      23,
+      169
+    ],
+    "study": [
+      24,
+      170
+    ],
+    "develops": [
+      25
+    ],
+    "a": [
+      26,
+      34,
+      100,
+      174
+    ],
+    "web-based": [
+      27
+    ],
+    "system": [
+      31,
+      67,
+      159
+    ],
+    "integrated": [
+      32
+    ],
+    "into": [
+      33
+    ],
+    "Human": [
+      35
+    ],
+    "Resources": [
+      36
+    ],
+    "Information": [
+      37
+    ],
+    "System": [
+      38,
+      117
+    ],
+    "(HRIS)": [
+      39
+    ],
+    "using": [
+      40,
+      70
+    ],
+    "the": [
+      41,
+      58,
+      71,
+      75,
+      106,
+      116,
+      127,
+      148,
+      161
+    ],
+    "Simple": [
+      42
+    ],
+    "Additive": [
+      43
+    ],
+    "Weighting": [
+      44
+    ],
+    "(SAW)": [
+      45
+    ],
+    "method,": [
+      46
+    ],
+    "in": [
+      47,
+      84,
+      89,
+      147
+    ],
+    "which": [
+      48,
+      145
+    ],
+    "eleven": [
+      49
+    ],
+    "criteria": [
+      51
+    ],
+    "their": [
+      53
+    ],
+    "weights": [
+      54
+    ],
+    "were": [
+      55
+    ],
+    "determined": [
+      56
+    ],
+    "by": [
+      57
+    ],
+    "company's": [
+      59,
+      107
+    ],
+    "HR": [
+      60
+    ],
+    "division": [
+      61
+    ],
+    "based": [
+      62
+    ],
+    "on": [
+      63
+    ],
+    "company": [
+      64,
+      176
+    ],
+    "policy.": [
+      65
+    ],
+    "developed": [
+      69
+    ],
+    "SDLC": [
+      72
+    ],
+    "framework": [
+      73
+    ],
+    "with": [
+      74,
+      137
+    ],
+    "Kanban": [
+      76
+    ],
+    "method": [
+      77
+    ],
+    "(PHP,": [
+      78
+    ],
+    "MySQL).": [
+      79
+    ],
+    "Its": [
+      80
+    ],
+    "novelty": [
+      81
+    ],
+    "lies": [
+      82
+    ],
+    "not": [
+      83
+    ],
+    "applying": [
+      85
+    ],
+    "SAW": [
+      86,
+      95
+    ],
+    "alone,": [
+      87
+    ],
+    "but": [
+      88
+    ],
+    "integrating": [
+      90
+    ],
+    "attendance": [
+      91
+    ],
+    "data,": [
+      92
+    ],
+    "assessment,": [
+      93
+    ],
+    "automated": [
+      94
+    ],
+    "computation,": [
+      96
+    ],
+    "within": [
+      99
+    ],
+    "single": [
+      101,
+      175
+    ],
+    "HRIS": [
+      102
+    ],
+    "workflow": [
+      103
+    ],
+    "that": [
+      104
+    ],
+    "uses": [
+      105
+    ],
+    "operational": [
+      108
+    ],
+    "data.": [
+      109
+    ],
+    "Testing": [
+      110,
+      114
+    ],
+    "used": [
+      111
+    ],
+    "Black": [
+      112
+    ],
+    "Box": [
+      113
+    ],
+    "Usability": [
+      118
+    ],
+    "Scale": [
+      119
+    ],
+    "(SUS).": [
+      120
+    ],
+    "All": [
+      121
+    ],
+    "eight": [
+      122
+    ],
+    "functional": [
+      123
+    ],
+    "scenarios": [
+      124
+    ],
+    "passed": [
+      125
+    ],
+    "(100%),": [
+      126
+    ],
+    "preference": [
+      128
+    ],
+    "values": [
+      129
+    ],
+    "ranged": [
+      130
+    ],
+    "from": [
+      131
+    ],
+    "1.0000": [
+      132
+    ],
+    "0.4165,": [
+      134
+    ],
+    "SUS": [
+      136
+    ],
+    "10": [
+      138
+    ],
+    "respondents": [
+      139
+    ],
+    "obtained": [
+      140
+    ],
+    "an": [
+      141
+    ],
+    "average": [
+      142
+    ],
+    "of": [
+      143
+    ],
+    "68.75,": [
+      144
+    ],
+    "falls": [
+      146
+    ],
+    "marginally": [
+      149
+    ],
+    "acceptable": [
+      150
+    ],
+    "range": [
+      151
+    ],
+    "(grade": [
+      152
+    ],
+    "C,": [
+      153
+    ],
+    "adjective": [
+      154
+    ],
+    "rating": [
+      155
+    ],
+    "near": [
+      156
+    ],
+    "OK/Good).": [
+      157
+    ],
+    "makes": [
+      160
+    ],
+    "process": [
+      163
+    ],
+    "more": [
+      164
+    ],
+    "structured,": [
+      165
+    ],
+    "integrated,": [
+      166
+    ],
+    "automated.": [
+      168
+    ],
+    "is": [
+      171,
+      184
+    ],
+    "limited": [
+      172
+    ],
+    "ten": [
+      178
+    ],
+    "usability": [
+      179
+    ],
+    "respondents,": [
+      180
+    ],
+    "so": [
+      181
+    ],
+    "broader": [
+      182
+    ],
+    "validation": [
+      183
+    ],
+    "left": [
+      185
+    ],
+    "for": [
+      186
+    ],
+    "future": [
+      187
+    ],
+    "work.": [
+      188
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-12T1326Z",
+    "discovered_on": "2026-12-12",
+    "source": "openalex",
+    "facet": "F3",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22techno-unreliability%22+OR+%22techno-complexity%22+OR+%22technology+hassles%22+OR+%22technical+difficulties%22+OR+%22technical+problems%22+OR+%22system+usability%22+OR+%22enterprise+software%22+OR+%22IT+support%22+OR+%22technische+St%C3%B6rungen%22+OR+%22IT-Support%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-10-17%2Cto_publication_date%3A2026-12-12%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "met",
+      "facet": "met",
+      "impact": "unclear",
+      "digital_lever": "met"
+    },
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Recommend rejection",
+    "reason": "The study builds and tests a web-based HRIS module that scores and ranks employees for one Indonesian company. It combines attendance data with weighted criteria set by the HR division. Screening left the impact criterion as unclear, and on a closer reading it is not met. The study does not examine any psychological, performance-related or usage-related effect of digital work on employees. It only tests the software itself, with functional tests and a usability scale answered by ten respondents. The system also ranks employees using attendance and operational data, which falls under the excluded digital monitoring and people analytics. The abstract does not say whether the population is white-collar or knowledge work, and this does not change the recommendation."
+  },
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

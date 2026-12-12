@@ -1,0 +1,535 @@
+{
+  "id": "C-W7225019297",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7225019297",
+  "title": "A music-based digital intervention using superimposed binaural beats reduces systolic blood pressure in stressed working-aged adults: A preliminary randomized crossover trial",
+  "authors": [
+    "Pornsuree Kuvijitsuwan",
+    "Nawaporn Jitngam",
+    "Saifon Phatpaeng",
+    "Jeeranan Khunachiva",
+    "Pratchayapon Kammuang-lue",
+    "Jakkrit Klaphajone"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-10-31",
+  "type": "article",
+  "language": "en",
+  "doi": "10.47513/mmd.v18i4.1148",
+  "url": "https://doi.org/10.47513/mmd.v18i4.1148",
+  "found_on": "Music and Medicine",
+  "abstract_inverted_index": {
+    "Work-related": [
+      0
+    ],
+    "stress": [
+      1,
+      51,
+      177
+    ],
+    "is": [
+      2
+    ],
+    "a": [
+      3,
+      26,
+      72,
+      99
+    ],
+    "significant": [
+      4,
+      101,
+      130
+    ],
+    "contributor": [
+      5
+    ],
+    "to": [
+      6,
+      36,
+      106,
+      117,
+      124,
+      158,
+      183
+    ],
+    "cardiovascular": [
+      7
+    ],
+    "risk,": [
+      8
+    ],
+    "necessitating": [
+      9
+    ],
+    "effective": [
+      10
+    ],
+    "and": [
+      11,
+      31,
+      46,
+      66,
+      84,
+      179
+    ],
+    "convenient": [
+      12
+    ],
+    "non-pharmacological": [
+      13
+    ],
+    "interventions.": [
+      14
+    ],
+    "This": [
+      15
+    ],
+    "preliminary": [
+      16
+    ],
+    "randomized": [
+      17,
+      61
+    ],
+    "crossover": [
+      18
+    ],
+    "study": [
+      19
+    ],
+    "investigated": [
+      20
+    ],
+    "the": [
+      21,
+      107,
+      141,
+      171
+    ],
+    "short-term": [
+      22,
+      156
+    ],
+    "hemodynamic": [
+      23
+    ],
+    "efficacy": [
+      24,
+      163
+    ],
+    "of": [
+      25,
+      49,
+      92
+    ],
+    "web-based": [
+      27
+    ],
+    "prototype": [
+      28
+    ],
+    "delivering": [
+      29
+    ],
+    "music": [
+      30,
+      63,
+      68,
+      108,
+      160
+    ],
+    "superimposed": [
+      32
+    ],
+    "binaural": [
+      33
+    ],
+    "beats": [
+      34
+    ],
+    "(SBB)": [
+      35
+    ],
+    "inform": [
+      37
+    ],
+    "larger": [
+      38
+    ],
+    "study.": [
+      39
+    ],
+    "Twenty-eight": [
+      40
+    ],
+    "highly": [
+      41
+    ],
+    "stressed": [
+      42,
+      168
+    ],
+    "office": [
+      43
+    ],
+    "workers": [
+      44
+    ],
+    "(mean": [
+      45,
+      152
+    ],
+    "standard": [
+      47
+    ],
+    "deviation": [
+      48
+    ],
+    "Perceived": [
+      50
+    ],
+    "scale-10:": [
+      52
+    ],
+    "26.5": [
+      53
+    ],
+    "±": [
+      54
+    ],
+    "4.9)": [
+      55
+    ],
+    "completed": [
+      56
+    ],
+    "two": [
+      57
+    ],
+    "15-minute": [
+      58
+    ],
+    "interventions": [
+      59
+    ],
+    "in": [
+      60,
+      79,
+      103,
+      164
+    ],
+    "order:": [
+      62
+    ],
+    "with": [
+      64
+    ],
+    "SBB": [
+      65,
+      96
+    ],
+    "identical": [
+      67
+    ],
+    "alone,": [
+      69
+    ],
+    "separated": [
+      70
+    ],
+    "by": [
+      71
+    ],
+    "10-minute": [
+      73
+    ],
+    "washout.": [
+      74
+    ],
+    "Primary": [
+      75
+    ],
+    "outcomes": [
+      76,
+      91
+    ],
+    "were": [
+      77,
+      132
+    ],
+    "changes": [
+      78
+    ],
+    "Systolic": [
+      80
+    ],
+    "Blood": [
+      81
+    ],
+    "Pressure": [
+      82
+    ],
+    "(SBP)": [
+      83
+    ],
+    "Heart": [
+      85
+    ],
+    "Rate": [
+      86
+    ],
+    "variability": [
+      87
+    ],
+    "(HRV),": [
+      88
+    ],
+    "alongside": [
+      89
+    ],
+    "secondary": [
+      90
+    ],
+    "user": [
+      93,
+      147
+    ],
+    "feedback.": [
+      94
+    ],
+    "The": [
+      95
+    ],
+    "intervention": [
+      97
+    ],
+    "showed": [
+      98
+    ],
+    "statistically": [
+      100,
+      129
+    ],
+    "change": [
+      102
+    ],
+    "SBP": [
+      104,
+      166
+    ],
+    "compared": [
+      105
+    ],
+    "only": [
+      109
+    ],
+    "condition": [
+      110
+    ],
+    "(median": [
+      111
+    ],
+    "change:": [
+      112
+    ],
+    "-6": [
+      113
+    ],
+    "mmHg": [
+      114,
+      121
+    ],
+    "[IQR": [
+      115,
+      122
+    ],
+    "-11": [
+      116
+    ],
+    "11]": [
+      118
+    ],
+    "vs.": [
+      119
+    ],
+    "0": [
+      120
+    ],
+    "-5": [
+      123
+    ],
+    "4];": [
+      125
+    ],
+    "P=": [
+      126
+    ],
+    "0.024).": [
+      127
+    ],
+    "No": [
+      128
+    ],
+    "differences": [
+      131
+    ],
+    "observed": [
+      133
+    ],
+    "for": [
+      134,
+      174
+    ],
+    "DBP,": [
+      135
+    ],
+    "HR,": [
+      136
+    ],
+    "or": [
+      137
+    ],
+    "HRV": [
+      138
+    ],
+    "indices.": [
+      139
+    ],
+    "While": [
+      140
+    ],
+    "System": [
+      142
+    ],
+    "Usability": [
+      143
+    ],
+    "Scale": [
+      144
+    ],
+    "suggested": [
+      145
+    ],
+    "improvement,": [
+      146
+    ],
+    "satisfaction": [
+      148
+    ],
+    "was": [
+      149
+    ],
+    "rated": [
+      150
+    ],
+    "high": [
+      151
+    ],
+    "7.4/10).": [
+      153
+    ],
+    "In": [
+      154
+    ],
+    "conclusion,": [
+      155
+    ],
+    "exposure": [
+      157
+    ],
+    "SBB-embedded": [
+      159
+    ],
+    "demonstrated": [
+      161
+    ],
+    "acute": [
+      162
+    ],
+    "reducing": [
+      165
+    ],
+    "among": [
+      167
+    ],
+    "personnel,": [
+      169
+    ],
+    "supporting": [
+      170
+    ],
+    "prototype's": [
+      172
+    ],
+    "utilization": [
+      173
+    ],
+    "immediate": [
+      175
+    ],
+    "physiological": [
+      176
+    ],
+    "regulation": [
+      178
+    ],
+    "providing": [
+      180
+    ],
+    "proof-of-concept": [
+      181
+    ],
+    "data": [
+      182
+    ],
+    "guide": [
+      184
+    ],
+    "long": [
+      185
+    ],
+    "term,": [
+      186
+    ],
+    "larger-scale": [
+      187
+    ],
+    "clinical": [
+      188
+    ],
+    "trials.": [
+      189
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-12T1326Z",
+    "discovered_on": "2026-12-12",
+    "source": "openalex",
+    "facet": "F3",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22techno-unreliability%22+OR+%22techno-complexity%22+OR+%22technology+hassles%22+OR+%22technical+difficulties%22+OR+%22technical+problems%22+OR+%22system+usability%22+OR+%22enterprise+software%22+OR+%22IT+support%22+OR+%22technische+St%C3%B6rungen%22+OR+%22IT-Support%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-10-17%2Cto_publication_date%3A2026-12-12%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "met",
+      "facet": "not_met",
+      "impact": "unclear",
+      "digital_lever": "not_met"
+    },
+    "exclusion_signals": [
+      "digital_as_treatment",
+      "physical_effects"
+    ],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

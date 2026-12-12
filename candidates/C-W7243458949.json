@@ -1,0 +1,625 @@
+{
+  "id": "C-W7243458949",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7243458949",
+  "title": "A Systematic Review of Literature on Digital Human Resource Management Practices",
+  "authors": [
+    "Sulaiman Nasser Sulaiman Al Sibani",
+    "Ahmed Abdallah Mohammed Al Maawali",
+    "Mohammed Abdallah Rabia Al Mukhaini",
+    "Fatema Ahmed Sulaiman Al Farsi",
+    "Zainab Mohammed Abdullah Al Rawas",
+    "Chandra Sekhara Reddy Kamireddy"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-10-21",
+  "type": "review",
+  "language": "en",
+  "doi": "10.31033/ijemr/16.5.2026.1967",
+  "url": "https://doi.org/10.31033/ijemr/16.5.2026.1967",
+  "found_on": "International Journal of Engineering and Management Research",
+  "abstract_inverted_index": {
+    "Digitization": [
+      0
+    ],
+    "has": [
+      1
+    ],
+    "evolved": [
+      2
+    ],
+    "digital": [
+      3,
+      64,
+      68,
+      72,
+      75,
+      90,
+      136,
+      259
+    ],
+    "technologies": [
+      4
+    ],
+    "to": [
+      5,
+      96,
+      141,
+      195,
+      230,
+      249
+    ],
+    "the": [
+      6,
+      30,
+      50,
+      54,
+      88,
+      123,
+      132,
+      200,
+      231,
+      238,
+      250
+    ],
+    "extent": [
+      7
+    ],
+    "that": [
+      8,
+      135
+    ],
+    "Digital": [
+      9,
+      34,
+      61,
+      201,
+      234
+    ],
+    "Human": [
+      10
+    ],
+    "Resource": [
+      11
+    ],
+    "Management": [
+      12
+    ],
+    "(Digital": [
+      13
+    ],
+    "HRM)": [
+      14
+    ],
+    "is": [
+      15
+    ],
+    "being": [
+      16
+    ],
+    "regarded": [
+      17
+    ],
+    "as": [
+      18,
+      151,
+      153,
+      171
+    ],
+    "a": [
+      19,
+      166,
+      221
+    ],
+    "relevant": [
+      20,
+      38
+    ],
+    "critical": [
+      21
+    ],
+    "subdomain": [
+      22
+    ],
+    "of": [
+      23,
+      60,
+      126,
+      144,
+      156,
+      168,
+      186,
+      199,
+      224,
+      233,
+      258
+    ],
+    "current": [
+      24
+    ],
+    "organizational": [
+      25,
+      160,
+      256
+    ],
+    "management.": [
+      26
+    ],
+    "This": [
+      27
+    ],
+    "paper": [
+      28
+    ],
+    "reviews": [
+      29
+    ],
+    "existing": [
+      31,
+      51
+    ],
+    "literature": [
+      32,
+      133
+    ],
+    "on": [
+      33,
+      49
+    ],
+    "HRM": [
+      35,
+      62,
+      91,
+      127,
+      137,
+      202,
+      235
+    ],
+    "practice,": [
+      36
+    ],
+    "its": [
+      37
+    ],
+    "application,": [
+      39
+    ],
+    "impact,": [
+      40
+    ],
+    "issues": [
+      41,
+      185,
+      228
+    ],
+    "and": [
+      42,
+      46,
+      66,
+      70,
+      77,
+      80,
+      83,
+      103,
+      107,
+      119,
+      121,
+      159,
+      176,
+      184,
+      188,
+      215,
+      227,
+      236,
+      255
+    ],
+    "implications": [
+      43
+    ],
+    "for": [
+      44
+    ],
+    "organizations": [
+      45
+    ],
+    "employees.": [
+      47
+    ],
+    "Based": [
+      48
+    ],
+    "research": [
+      52,
+      242,
+      247
+    ],
+    "work": [
+      53
+    ],
+    "review": [
+      55,
+      163,
+      191,
+      219
+    ],
+    "investigates": [
+      56
+    ],
+    "five": [
+      57
+    ],
+    "major": [
+      58
+    ],
+    "dimensions": [
+      59
+    ],
+    "namely": [
+      63
+    ],
+    "recruitment": [
+      65,
+      98
+    ],
+    "selection,": [
+      67
+    ],
+    "training": [
+      69
+    ],
+    "development,": [
+      71
+    ],
+    "performance": [
+      73
+    ],
+    "management,": [
+      74,
+      79
+    ],
+    "compensation": [
+      76
+    ],
+    "benefits": [
+      78
+    ],
+    "employee": [
+      81,
+      104,
+      157,
+      179,
+      211,
+      251
+    ],
+    "self-service": [
+      82,
+      117
+    ],
+    "HRIS.": [
+      84
+    ],
+    "As": [
+      85
+    ],
+    "identified": [
+      86,
+      165
+    ],
+    "in": [
+      87,
+      245
+    ],
+    "literature,": [
+      89
+    ],
+    "practices": [
+      92,
+      138,
+      203
+    ],
+    "have": [
+      93
+    ],
+    "been": [
+      94
+    ],
+    "found": [
+      95
+    ],
+    "increase": [
+      97
+    ],
+    "efficiency,": [
+      99,
+      150
+    ],
+    "support": [
+      100,
+      122
+    ],
+    "flexible": [
+      101
+    ],
+    "learning": [
+      102
+    ],
+    "training,": [
+      105
+    ],
+    "monitor": [
+      106
+    ],
+    "evaluate": [
+      108
+    ],
+    "performance,": [
+      109
+    ],
+    "process": [
+      110
+    ],
+    "pay": [
+      111
+    ],
+    "quickly,": [
+      112
+    ],
+    "access": [
+      113
+    ],
+    "HR": [
+      114,
+      145,
+      260
+    ],
+    "services": [
+      115
+    ],
+    "through": [
+      116
+    ],
+    "applications": [
+      118
+    ],
+    "HRIS,": [
+      120
+    ],
+    "increased": [
+      124
+    ],
+    "efficiency": [
+      125
+    ],
+    "administrative": [
+      128,
+      149
+    ],
+    "processes.": [
+      129
+    ],
+    "In": [
+      130
+    ],
+    "addition,": [
+      131
+    ],
+    "suggest": [
+      134
+    ],
+    "can": [
+      139
+    ],
+    "lead": [
+      140
+    ],
+    "higher": [
+      142,
+      154
+    ],
+    "levels": [
+      143,
+      155
+    ],
+    "service": [
+      146
+    ],
+    "quality,": [
+      147
+    ],
+    "greater": [
+      148
+    ],
+    "well": [
+      152
+    ],
+    "satisfaction": [
+      158
+    ],
+    "effectiveness.": [
+      161
+    ],
+    "The": [
+      162,
+      190,
+      218
+    ],
+    "also": [
+      164,
+      192
+    ],
+    "number": [
+      167
+    ],
+    "challenges,": [
+      169
+    ],
+    "such": [
+      170
+    ],
+    "algorithmic": [
+      172
+    ],
+    "bias,": [
+      173
+    ],
+    "data": [
+      174,
+      216
+    ],
+    "privacy": [
+      175
+    ],
+    "security": [
+      177
+    ],
+    "issues,": [
+      178,
+      182
+    ],
+    "resistance,": [
+      180
+    ],
+    "technology": [
+      181,
+      253
+    ],
+    "technostress,": [
+      183
+    ],
+    "transparency": [
+      187
+    ],
+    "fairness.": [
+      189
+    ],
+    "highlights": [
+      193
+    ],
+    "that,": [
+      194
+    ],
+    "be": [
+      196,
+      205
+    ],
+    "effective,": [
+      197
+    ],
+    "adoption": [
+      198
+    ],
+    "should": [
+      204,
+      243
+    ],
+    "supported": [
+      206
+    ],
+    "by": [
+      207
+    ],
+    "physical": [
+      208
+    ],
+    "technology,": [
+      209
+    ],
+    "organization,": [
+      210
+    ],
+    "acceptance,": [
+      212
+    ],
+    "system": [
+      213
+    ],
+    "usability": [
+      214
+    ],
+    "governance.": [
+      217
+    ],
+    "offers": [
+      220
+    ],
+    "comprehensive": [
+      222
+    ],
+    "overview": [
+      223
+    ],
+    "key": [
+      225
+    ],
+    "trends": [
+      226
+    ],
+    "related": [
+      229,
+      248
+    ],
+    "practice": [
+      232
+    ],
+    "propose": [
+      237
+    ],
+    "areas": [
+      239
+    ],
+    "where": [
+      240
+    ],
+    "future": [
+      241
+    ],
+    "focus,": [
+      244
+    ],
+    "particular": [
+      246
+    ],
+    "perception,": [
+      252
+    ],
+    "acceptance": [
+      254
+    ],
+    "consequences": [
+      257
+    ],
+    "practices.": [
+      261
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-12T1326Z",
+    "discovered_on": "2026-12-12",
+    "source": "openalex",
+    "facet": "F3",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22techno-unreliability%22+OR+%22techno-complexity%22+OR+%22technology+hassles%22+OR+%22technical+difficulties%22+OR+%22technical+problems%22+OR+%22system+usability%22+OR+%22enterprise+software%22+OR+%22IT+support%22+OR+%22technische+St%C3%B6rungen%22+OR+%22IT-Support%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-10-17%2Cto_publication_date%3A2026-12-12%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "unclear",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "met"
+    },
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Consider inclusion",
+    "reason": "This systematic review looks at digital HR practices: e-recruitment, digital training, performance management, pay and benefits, and HRIS self-service. It covers their efficiency gains and their effects on employee satisfaction, technology acceptance and technostress. The tipping point is the work_context criterion, which screening left unclear. The abstract speaks of employees in general and never says they are white-collar or knowledge workers. It is also unclear whether the psychological effects on employees are a main object of study. Technostress, usability and acceptance appear only as side findings next to a mainly organisational and administrative focus. The lever is digital (HRIS and self-service software), so it is not the HR-programme exclusion, but the reviewer should check how close the paper sits to the core."
+  },
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

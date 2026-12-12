@@ -1,0 +1,577 @@
+{
+  "id": "C-W7250358268",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7250358268",
+  "title": "Beyond Location: How Remote Work Design, Job Engagement, and Home-Office Infrastructure Shape Perceived Employee Performance",
+  "authors": [
+    "Sadia Rashid",
+    "Uzma Rashid",
+    "Razia Sultana",
+    "Afshan Ali",
+    "Ishfaq Ahmad",
+    "Aqil Waqar Khan",
+    "Alamzeb Aamir",
+    "Ihtisham ul Haq",
+    "Danish Irfan",
+    "Khalid Zaman"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-01",
+  "type": "article",
+  "language": "en",
+  "doi": "10.1016/j.daerev.2026.300169",
+  "url": "https://doi.org/10.1016/j.daerev.2026.300169",
+  "found_on": "Digital & AI Economic Review",
+  "abstract_inverted_index": {
+    "The": [
+      0,
+      74,
+      102,
+      155,
+      187
+    ],
+    "widespread": [
+      1
+    ],
+    "adoption": [
+      2
+    ],
+    "of": [
+      3,
+      25,
+      43,
+      62,
+      78,
+      129,
+      145,
+      162,
+      183
+    ],
+    "remote": [
+      4,
+      26,
+      63,
+      106,
+      146,
+      173,
+      208
+    ],
+    "work": [
+      5,
+      27,
+      64,
+      107,
+      147,
+      174,
+      209
+    ],
+    "in": [
+      6,
+      225
+    ],
+    "Pakistan’s": [
+      7
+    ],
+    "IT": [
+      8,
+      54,
+      71,
+      194
+    ],
+    "sector": [
+      9
+    ],
+    "has": [
+      10
+    ],
+    "produced": [
+      11
+    ],
+    "both": [
+      12
+    ],
+    "positive": [
+      13
+    ],
+    "and": [
+      14,
+      49,
+      81,
+      96,
+      99,
+      114,
+      132,
+      149,
+      196,
+      204,
+      214,
+      223
+    ],
+    "negative": [
+      15
+    ],
+    "effects": [
+      16,
+      128
+    ],
+    "on": [
+      17,
+      34,
+      136
+    ],
+    "perceived": [
+      18,
+      120,
+      177
+    ],
+    "employee": [
+      19,
+      35,
+      121,
+      178
+    ],
+    "performance.": [
+      20,
+      122
+    ],
+    "Despite": [
+      21
+    ],
+    "the": [
+      22,
+      41,
+      53,
+      59,
+      127,
+      143,
+      160,
+      163,
+      169,
+      181,
+      226
+    ],
+    "increasing": [
+      23
+    ],
+    "prevalence": [
+      24
+    ],
+    "arrangements,": [
+      28
+    ],
+    "empirical": [
+      29
+    ],
+    "evidence": [
+      30
+    ],
+    "about": [
+      31
+    ],
+    "their": [
+      32
+    ],
+    "impact": [
+      33,
+      119
+    ],
+    "outcomes": [
+      36
+    ],
+    "remains": [
+      37
+    ],
+    "scarce,": [
+      38
+    ],
+    "especially": [
+      39
+    ],
+    "concerning": [
+      40
+    ],
+    "interplay": [
+      42
+    ],
+    "autonomy,": [
+      44,
+      108
+    ],
+    "digital": [
+      45,
+      109,
+      150,
+      216
+    ],
+    "tools,": [
+      46,
+      111
+    ],
+    "schedule": [
+      47
+    ],
+    "flexibility,": [
+      48
+    ],
+    "work-life": [
+      50
+    ],
+    "balance": [
+      51,
+      116,
+      134
+    ],
+    "within": [
+      52,
+      180
+    ],
+    "sector.": [
+      55
+    ],
+    "This": [
+      56,
+      166
+    ],
+    "research": [
+      57,
+      75,
+      167
+    ],
+    "elucidates": [
+      58
+    ],
+    "multidirectional": [
+      60
+    ],
+    "impacts": [
+      61
+    ],
+    "practices,": [
+      65
+    ],
+    "accompanied": [
+      66
+    ],
+    "by": [
+      67
+    ],
+    "a": [
+      68,
+      184,
+      201
+    ],
+    "regulated": [
+      69
+    ],
+    "home-office": [
+      70,
+      139
+    ],
+    "support": [
+      72,
+      140
+    ],
+    "framework.": [
+      73,
+      165
+    ],
+    "included": [
+      76
+    ],
+    "hundreds": [
+      77
+    ],
+    "technology": [
+      79
+    ],
+    "professionals": [
+      80
+    ],
+    "using": [
+      82
+    ],
+    "structural": [
+      83
+    ],
+    "equation": [
+      84
+    ],
+    "modeling": [
+      85
+    ],
+    "(SEM)": [
+      86
+    ],
+    "to": [
+      87,
+      199,
+      207
+    ],
+    "examine": [
+      88
+    ],
+    "complex": [
+      89
+    ],
+    "interactions": [
+      90
+    ],
+    "across": [
+      91
+    ],
+    "structures,": [
+      92
+    ],
+    "estimate": [
+      93
+    ],
+    "regression": [
+      94
+    ],
+    "equations,": [
+      95
+    ],
+    "incorporate": [
+      97
+    ],
+    "mediation": [
+      98
+    ],
+    "moderation": [
+      100
+    ],
+    "effects.": [
+      101
+    ],
+    "findings": [
+      103
+    ],
+    "indicate": [
+      104
+    ],
+    "that": [
+      105
+    ],
+    "communication": [
+      110,
+      151
+    ],
+    "flexible": [
+      112,
+      130
+    ],
+    "scheduling,": [
+      113
+    ],
+    "work–life": [
+      115,
+      133
+    ],
+    "policies": [
+      117,
+      218
+    ],
+    "positively": [
+      118
+    ],
+    "Service": [
+      123
+    ],
+    "involvement": [
+      124
+    ],
+    "substantially": [
+      125
+    ],
+    "buffers": [
+      126
+    ],
+    "scheduling": [
+      131
+    ],
+    "regulations": [
+      135
+    ],
+    "performance,": [
+      137
+    ],
+    "whereas": [
+      138
+    ],
+    "infrastructure": [
+      141
+    ],
+    "amplifies": [
+      142
+    ],
+    "influence": [
+      144
+    ],
+    "autonomy": [
+      148
+    ],
+    "tools": [
+      152
+    ],
+    "via": [
+      153,
+      171
+    ],
+    "moderation.": [
+      154
+    ],
+    "model": [
+      156
+    ],
+    "fit": [
+      157
+    ],
+    "indices": [
+      158
+    ],
+    "demonstrate": [
+      159
+    ],
+    "robustness": [
+      161
+    ],
+    "proposed": [
+      164
+    ],
+    "illustrates": [
+      168
+    ],
+    "mechanisms": [
+      170
+    ],
+    "which": [
+      172
+    ],
+    "practices": [
+      175
+    ],
+    "enhance": [
+      176
+    ],
+    "performance": [
+      179
+    ],
+    "setting": [
+      182
+    ],
+    "developing": [
+      185
+    ],
+    "economy.": [
+      186
+    ],
+    "results": [
+      188
+    ],
+    "provide": [
+      189
+    ],
+    "significant": [
+      190
+    ],
+    "guidance": [
+      191
+    ],
+    "for": [
+      192
+    ],
+    "policymakers,": [
+      193
+    ],
+    "professionals,": [
+      195
+    ],
+    "academic": [
+      197
+    ],
+    "institutions": [
+      198
+    ],
+    "adopt": [
+      200
+    ],
+    "flexible,": [
+      202
+    ],
+    "resource-oriented,": [
+      203
+    ],
+    "targeted": [
+      205
+    ],
+    "approach": [
+      206
+    ],
+    "systems.": [
+      210
+    ],
+    "Evidence,": [
+      211
+    ],
+    "organizational": [
+      212
+    ],
+    "initiatives,": [
+      213
+    ],
+    "national": [
+      215
+    ],
+    "workforce": [
+      217
+    ],
+    "ultimately": [
+      219
+    ],
+    "facilitate": [
+      220
+    ],
+    "sustained": [
+      221
+    ],
+    "productivity": [
+      222
+    ],
+    "capital": [
+      224
+    ],
+    "area.": [
+      227
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-12T1326Z",
+    "discovered_on": "2026-12-12",
+    "source": "openalex",
+    "facet": "F3",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22techno-unreliability%22+OR+%22techno-complexity%22+OR+%22technology+hassles%22+OR+%22technical+difficulties%22+OR+%22technical+problems%22+OR+%22system+usability%22+OR+%22enterprise+software%22+OR+%22IT+support%22+OR+%22technische+St%C3%B6rungen%22+OR+%22IT-Support%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-10-17%2Cto_publication_date%3A2026-12-12%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "met",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "unclear"
+    },
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Recommend rejection",
+    "reason": "The study uses structural equation modeling on technology professionals in Pakistan's IT sector. It tests how remote work design (autonomy, flexible scheduling, work-life balance policies, digital communication tools) affects perceived performance, with home-office IT support as a moderator. Employees, a performance outcome and a white-collar population all fit the scope. However, the scope excludes remote and hybrid work as a form of work for now, and remote work is the object of this study. The causes it tests are mostly organisational (scheduling, policies, autonomy) rather than digital design, so digital_lever, which screening left unclear, is at best only partly met. The digital tools and IT support appear only as secondary factors, so the exclusion tips the recommendation."
+  },
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

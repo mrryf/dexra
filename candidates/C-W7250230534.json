@@ -1,0 +1,790 @@
+{
+  "id": "C-W7250230534",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7250230534",
+  "title": "Fire Risk in the Textile and Garment Industry: A Critical Review and Integrated Risk Assessment Framework",
+  "authors": [
+    "Afshan Siddiqui",
+    "Caiping Wang",
+    "Mir Shabbar Ali",
+    "Muhammad Imran",
+    "Syed Rafid Ali Shah"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-10",
+  "type": "article",
+  "language": "en",
+  "doi": "10.3390/fire9120559",
+  "url": "https://doi.org/10.3390/fire9120559",
+  "found_on": "Fire",
+  "abstract_inverted_index": {
+    "Fire": [
+      0,
+      170,
+      232
+    ],
+    "safety": [
+      1,
+      21,
+      42
+    ],
+    "in": [
+      2,
+      142,
+      160,
+      217
+    ],
+    "textile": [
+      3,
+      307
+    ],
+    "and": [
+      4,
+      16,
+      29,
+      44,
+      58,
+      62,
+      70,
+      73,
+      77,
+      80,
+      84,
+      86,
+      109,
+      117,
+      124,
+      130,
+      175,
+      179,
+      183,
+      188,
+      193,
+      209,
+      221,
+      243,
+      247,
+      253,
+      256,
+      270,
+      295,
+      308
+    ],
+    "garment": [
+      5,
+      108,
+      161,
+      309
+    ],
+    "production": [
+      6
+    ],
+    "is": [
+      7,
+      260,
+      274
+    ],
+    "a": [
+      8,
+      261,
+      278
+    ],
+    "socio-technical": [
+      9
+    ],
+    "problem": [
+      10
+    ],
+    "shaped": [
+      11
+    ],
+    "by": [
+      12
+    ],
+    "combustible": [
+      13,
+      55
+    ],
+    "materials,": [
+      14
+    ],
+    "electrical": [
+      15
+    ],
+    "process": [
+      17
+    ],
+    "hazards,": [
+      18,
+      202,
+      241
+    ],
+    "building": [
+      19,
+      61
+    ],
+    "conditions,": [
+      20,
+      239
+    ],
+    "barriers,": [
+      22,
+      249
+    ],
+    "worker": [
+      23
+    ],
+    "behaviour,": [
+      24
+    ],
+    "management": [
+      25,
+      79
+    ],
+    "practices,": [
+      26
+    ],
+    "emergency": [
+      27,
+      82,
+      207,
+      250
+    ],
+    "preparedness,": [
+      28
+    ],
+    "regulatory": [
+      30
+    ],
+    "oversight.": [
+      31
+    ],
+    "This": [
+      32
+    ],
+    "critical": [
+      33
+    ],
+    "review": [
+      34,
+      96,
+      226,
+      286
+    ],
+    "synthesizes": [
+      35
+    ],
+    "research": [
+      36
+    ],
+    "on": [
+      37
+    ],
+    "fire-risk": [
+      38,
+      131,
+      147,
+      219
+    ],
+    "mechanisms,": [
+      39
+    ],
+    "assessment": [
+      40,
+      269
+    ],
+    "methods,": [
+      41
+    ],
+    "governance,": [
+      43
+    ],
+    "emerging": [
+      45
+    ],
+    "analytical": [
+      46
+    ],
+    "approaches,": [
+      47,
+      173
+    ],
+    "organizing": [
+      48
+    ],
+    "the": [
+      49,
+      95,
+      166,
+      218,
+      229,
+      289,
+      306
+    ],
+    "evidence": [
+      50,
+      99,
+      105,
+      198,
+      298
+    ],
+    "into": [
+      51
+    ],
+    "12": [
+      52
+    ],
+    "domains:": [
+      53
+    ],
+    "electrical;": [
+      54
+    ],
+    "materials;": [
+      56
+    ],
+    "machinery": [
+      57
+    ],
+    "process;": [
+      59
+    ],
+    "chemical;": [
+      60
+    ],
+    "spatial": [
+      63
+    ],
+    "conditions;": [
+      64
+    ],
+    "means": [
+      65
+    ],
+    "of": [
+      66
+    ],
+    "egress;": [
+      67
+    ],
+    "fire": [
+      68,
+      187,
+      203,
+      244
+    ],
+    "detection": [
+      69
+    ],
+    "protection;": [
+      71
+    ],
+    "inspection": [
+      72
+    ],
+    "maintenance;": [
+      74
+    ],
+    "human": [
+      75
+    ],
+    "factors": [
+      76
+    ],
+    "training;": [
+      78
+    ],
+    "organization;": [
+      81
+    ],
+    "response;": [
+      83
+    ],
+    "regulation": [
+      85
+    ],
+    "governance.": [
+      87
+    ],
+    "To": [
+      88
+    ],
+    "avoid": [
+      89
+    ],
+    "treating": [
+      90
+    ],
+    "unlike": [
+      91
+    ],
+    "settings": [
+      92
+    ],
+    "as": [
+      93,
+      277
+    ],
+    "equivalent,": [
+      94
+    ],
+    "distinguishes": [
+      97
+    ],
+    "three": [
+      98
+    ],
+    "tiers.": [
+      100
+    ],
+    "Tier": [
+      101,
+      120,
+      137
+    ],
+    "1": [
+      102
+    ],
+    "covers": [
+      103,
+      122,
+      139
+    ],
+    "direct": [
+      104
+    ],
+    "from": [
+      106
+    ],
+    "occupied": [
+      107,
+      134
+    ],
+    "apparel": [
+      110
+    ],
+    "factories,": [
+      111
+    ],
+    "including": [
+      112,
+      127,
+      145
+    ],
+    "factory": [
+      113,
+      268
+    ],
+    "inspections,": [
+      114
+    ],
+    "incident-related": [
+      115
+    ],
+    "studies,": [
+      116,
+      126
+    ],
+    "professional": [
+      118
+    ],
+    "assessments.": [
+      119
+    ],
+    "2": [
+      121
+    ],
+    "textile-process": [
+      123
+    ],
+    "cotton-storage": [
+      125
+    ],
+    "sensor-based": [
+      128
+    ],
+    "monitoring": [
+      129,
+      255
+    ],
+    "modelling": [
+      132
+    ],
+    "outside": [
+      133
+    ],
+    "garment-factory": [
+      135
+    ],
+    "settings.": [
+      136
+    ],
+    "3": [
+      138
+    ],
+    "methods": [
+      140
+    ],
+    "evaluated": [
+      141
+    ],
+    "non-textile": [
+      143
+    ],
+    "settings,": [
+      144
+    ],
+    "urban": [
+      146
+    ],
+    "prediction,": [
+      148
+    ],
+    "which": [
+      149
+    ],
+    "may": [
+      150
+    ],
+    "inform": [
+      151
+    ],
+    "method": [
+      152
+    ],
+    "development": [
+      153
+    ],
+    "but": [
+      154
+    ],
+    "does": [
+      155
+    ],
+    "not": [
+      156,
+      275
+    ],
+    "establish": [
+      157
+    ],
+    "predictive": [
+      158,
+      283,
+      300
+    ],
+    "validity": [
+      159
+    ],
+    "factories.": [
+      162
+    ],
+    "Across": [
+      163
+    ],
+    "these": [
+      164
+    ],
+    "tiers,": [
+      165
+    ],
+    "literature": [
+      167
+    ],
+    "includes": [
+      168
+    ],
+    "inspection-based": [
+      169
+    ],
+    "Risk": [
+      171,
+      233
+    ],
+    "Index": [
+      172
+    ],
+    "expert": [
+      174
+    ],
+    "multi-criteria": [
+      176
+    ],
+    "prioritization,": [
+      177
+    ],
+    "structural": [
+      178
+    ],
+    "probabilistic": [
+      180
+    ],
+    "modelling,": [
+      181
+    ],
+    "Bayesian": [
+      182
+    ],
+    "Bow-Tie": [
+      184
+    ],
+    "analysis,": [
+      185
+    ],
+    "computational": [
+      186
+    ],
+    "evacuation": [
+      189
+    ],
+    "simulation,": [
+      190
+    ],
+    "wireless": [
+      191
+    ],
+    "sensing,": [
+      192
+    ],
+    "machine": [
+      194
+    ],
+    "learning": [
+      195
+    ],
+    "methods.": [
+      196
+    ],
+    "The": [
+      197,
+      225,
+      285
+    ],
+    "indicates": [
+      199
+    ],
+    "that": [
+      200
+    ],
+    "ignition": [
+      201,
+      242
+    ],
+    "escalation,": [
+      204
+    ],
+    "protective-barrier": [
+      205
+    ],
+    "performance,": [
+      206
+    ],
+    "response,": [
+      208,
+      251
+    ],
+    "upstream": [
+      210
+    ],
+    "governance": [
+      211
+    ],
+    "conditions": [
+      212
+    ],
+    "operate": [
+      213
+    ],
+    "at": [
+      214
+    ],
+    "different": [
+      215,
+      223
+    ],
+    "points": [
+      216
+    ],
+    "pathway": [
+      220
+    ],
+    "require": [
+      222
+    ],
+    "interventions.": [
+      224
+    ],
+    "therefore": [
+      227
+    ],
+    "proposes": [
+      228
+    ],
+    "Integrated": [
+      230
+    ],
+    "Textile": [
+      231
+    ],
+    "Assessment": [
+      234
+    ],
+    "Framework": [
+      235
+    ],
+    "(ITFRAF),": [
+      236
+    ],
+    "linking": [
+      237
+    ],
+    "systemic": [
+      238
+    ],
+    "operational": [
+      240
+    ],
+    "development,": [
+      245
+    ],
+    "protective": [
+      246
+    ],
+    "life-safety": [
+      248
+    ],
+    "consequences,": [
+      252
+    ],
+    "cross-cutting": [
+      254
+    ],
+    "intervention": [
+      257
+    ],
+    "functions.": [
+      258
+    ],
+    "ITFRAF": [
+      259
+    ],
+    "conceptual": [
+      262
+    ],
+    "synthesis": [
+      263
+    ],
+    "intended": [
+      264
+    ],
+    "to": [
+      265
+    ],
+    "support": [
+      266
+    ],
+    "structured": [
+      267
+    ],
+    "future": [
+      271
+    ],
+    "research;": [
+      272
+    ],
+    "it": [
+      273
+    ],
+    "presented": [
+      276
+    ],
+    "quantitatively": [
+      279
+    ],
+    "validated": [
+      280,
+      297
+    ],
+    "or": [
+      281
+    ],
+    "universally": [
+      282
+    ],
+    "model.": [
+      284
+    ],
+    "also": [
+      287
+    ],
+    "identifies": [
+      288
+    ],
+    "need": [
+      290
+    ],
+    "for": [
+      291
+    ],
+    "stronger": [
+      292
+    ],
+    "longitudinal,": [
+      293
+    ],
+    "factory-level,": [
+      294
+    ],
+    "independently": [
+      296
+    ],
+    "before": [
+      299
+    ],
+    "performance": [
+      301
+    ],
+    "can": [
+      302
+    ],
+    "be": [
+      303
+    ],
+    "generalized": [
+      304
+    ],
+    "across": [
+      305
+    ],
+    "industry.": [
+      310
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-12T1326Z",
+    "discovered_on": "2026-12-12",
+    "source": "openalex",
+    "facet": "F3",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22techno-unreliability%22+OR+%22techno-complexity%22+OR+%22technology+hassles%22+OR+%22technical+difficulties%22+OR+%22technical+problems%22+OR+%22system+usability%22+OR+%22enterprise+software%22+OR+%22IT+support%22+OR+%22technische+St%C3%B6rungen%22+OR+%22IT-Support%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-10-17%2Cto_publication_date%3A2026-12-12%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "not_met",
+      "facet": "not_met",
+      "impact": "not_met",
+      "digital_lever": "not_met"
+    },
+    "exclusion_signals": [],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

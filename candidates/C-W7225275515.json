@@ -1,0 +1,549 @@
+{
+  "id": "C-W7225275515",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7225275515",
+  "title": "AttritionSense AI: An Intelligent Employee Attrition Prediction and Retention Recommendation System Using Random Forest",
+  "authors": [
+    "D. Anitha",
+    "Anitha E",
+    "Divya Dharshini V",
+    "ANBU PRIYADHARSHINI V"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-10-31",
+  "type": "article",
+  "language": "en",
+  "doi": "10.22214/ijraset.2026.85490",
+  "url": "https://doi.org/10.22214/ijraset.2026.85490",
+  "found_on": "International Journal for Research in Applied Science and Engineering Technology",
+  "abstract_inverted_index": {
+    "Employee": [
+      0
+    ],
+    "attrition": [
+      1,
+      31,
+      178
+    ],
+    "is": [
+      2,
+      13,
+      106,
+      188,
+      195
+    ],
+    "costly": [
+      3
+    ],
+    "for": [
+      4,
+      123,
+      197
+    ],
+    "organisations,": [
+      5
+    ],
+    "yet": [
+      6
+    ],
+    "HR": [
+      7,
+      54
+    ],
+    "teams": [
+      8
+    ],
+    "usually": [
+      9
+    ],
+    "learn": [
+      10
+    ],
+    "that": [
+      11,
+      28,
+      154
+    ],
+    "someone": [
+      12
+    ],
+    "leaving": [
+      14
+    ],
+    "only": [
+      15,
+      98
+    ],
+    "after": [
+      16
+    ],
+    "the": [
+      17,
+      30,
+      37,
+      51,
+      61,
+      81,
+      160,
+      169,
+      203,
+      206
+    ],
+    "resignation.": [
+      18
+    ],
+    "This": [
+      19
+    ],
+    "paper": [
+      20
+    ],
+    "presents": [
+      21
+    ],
+    "AttritionSense": [
+      22
+    ],
+    "AI,": [
+      23
+    ],
+    "a": [
+      24,
+      65,
+      70,
+      89,
+      94,
+      139,
+      143,
+      164,
+      183
+    ],
+    "role-based": [
+      25
+    ],
+    "web": [
+      26
+    ],
+    "application": [
+      27
+    ],
+    "predicts": [
+      29
+    ],
+    "risk": [
+      32,
+      67,
+      83,
+      161
+    ],
+    "of": [
+      33,
+      85,
+      102,
+      159,
+      174,
+      180,
+      185
+    ],
+    "an": [
+      34,
+      100,
+      115,
+      118,
+      126,
+      150,
+      172,
+      177
+    ],
+    "employee,": [
+      35,
+      87
+    ],
+    "explains": [
+      36
+    ],
+    "likely": [
+      38
+    ],
+    "drivers": [
+      39,
+      84
+    ],
+    "and": [
+      40,
+      69,
+      92,
+      117,
+      125,
+      149,
+      176,
+      201,
+      205
+    ],
+    "recommends": [
+      41
+    ],
+    "concrete": [
+      42
+    ],
+    "retention": [
+      43
+    ],
+    "actions.": [
+      44
+    ],
+    "A": [
+      45,
+      76,
+      133
+    ],
+    "Random": [
+      46
+    ],
+    "Forest": [
+      47
+    ],
+    "classifier,": [
+      48
+    ],
+    "trained": [
+      49
+    ],
+    "on": [
+      50
+    ],
+    "1,470-record": [
+      52
+    ],
+    "IBM": [
+      53
+    ],
+    "Analytics": [
+      55
+    ],
+    "dataset": [
+      56
+    ],
+    "with": [
+      57,
+      114
+    ],
+    "class-weight": [
+      58
+    ],
+    "balancing,": [
+      59
+    ],
+    "converts": [
+      60
+    ],
+    "predicted": [
+      62
+    ],
+    "probability": [
+      63
+    ],
+    "into": [
+      64
+    ],
+    "0–100": [
+      66
+    ],
+    "score": [
+      68
+    ],
+    "Low,": [
+      71
+    ],
+    "Medium": [
+      72
+    ],
+    "or": [
+      73
+    ],
+    "High": [
+      74
+    ],
+    "tier.": [
+      75
+    ],
+    "transparent": [
+      77
+    ],
+    "rule": [
+      78
+    ],
+    "layer": [
+      79
+    ],
+    "lists": [
+      80
+    ],
+    "specific": [
+      82
+    ],
+    "each": [
+      86
+    ],
+    "derives": [
+      88
+    ],
+    "growth-status": [
+      90
+    ],
+    "indicator": [
+      91
+    ],
+    "raises": [
+      93
+    ],
+    "Priority": [
+      95
+    ],
+    "Retention": [
+      96
+    ],
+    "alert": [
+      97
+    ],
+    "when": [
+      99
+    ],
+    "employee": [
+      101,
+      136
+    ],
+    "high": [
+      103,
+      109
+    ],
+    "growth": [
+      104
+    ],
+    "potential": [
+      105
+    ],
+    "also": [
+      107
+    ],
+    "at": [
+      108,
+      182
+    ],
+    "risk.": [
+      110
+    ],
+    "Prescriptive": [
+      111
+    ],
+    "action": [
+      112
+    ],
+    "plans": [
+      113
+    ],
+    "owner": [
+      116
+    ],
+    "urgency": [
+      119
+    ],
+    "target": [
+      120
+    ],
+    "are": [
+      121,
+      155
+    ],
+    "generated": [
+      122
+    ],
+    "HR,": [
+      124
+    ],
+    "executive": [
+      127
+    ],
+    "PDF": [
+      128
+    ],
+    "report": [
+      129
+    ],
+    "can": [
+      130
+    ],
+    "be": [
+      131
+    ],
+    "exported.": [
+      132
+    ],
+    "separate,": [
+      134
+    ],
+    "private": [
+      135
+    ],
+    "portal": [
+      137
+    ],
+    "offers": [
+      138
+    ],
+    "conversational": [
+      140
+    ],
+    "companion": [
+      141
+    ],
+    "(BuddyBot),": [
+      142
+    ],
+    "weekly": [
+      144
+    ],
+    "well-being": [
+      145
+    ],
+    "quiz,": [
+      146
+    ],
+    "relaxation": [
+      147
+    ],
+    "games": [
+      148
+    ],
+    "eightdimension": [
+      151
+    ],
+    "feedback": [
+      152
+    ],
+    "form": [
+      153
+    ],
+    "deliberately": [
+      156
+    ],
+    "kept": [
+      157
+    ],
+    "out": [
+      158
+    ],
+    "score.": [
+      162
+    ],
+    "On": [
+      163
+    ],
+    "stratified": [
+      165
+    ],
+    "20%": [
+      166
+    ],
+    "hold-out": [
+      167
+    ],
+    "set": [
+      168
+    ],
+    "model": [
+      170
+    ],
+    "reaches": [
+      171
+    ],
+    "ROC-AUC": [
+      173
+    ],
+    "0.798": [
+      175
+    ],
+    "recall": [
+      179
+    ],
+    "0.489": [
+      181
+    ],
+    "precision": [
+      184
+    ],
+    "0.479;": [
+      186
+    ],
+    "accuracy": [
+      187,
+      193
+    ],
+    "0.833.": [
+      189
+    ],
+    "We": [
+      190
+    ],
+    "discuss": [
+      191
+    ],
+    "why": [
+      192
+    ],
+    "alone": [
+      194
+    ],
+    "misleading": [
+      196
+    ],
+    "this": [
+      198
+    ],
+    "imbalanced": [
+      199
+    ],
+    "problem": [
+      200
+    ],
+    "list": [
+      202
+    ],
+    "limitations": [
+      204
+    ],
+    "planned": [
+      207
+    ],
+    "extensions.": [
+      208
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-12T1326Z",
+    "discovered_on": "2026-12-12",
+    "source": "openalex",
+    "facet": "F3",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22techno-unreliability%22+OR+%22techno-complexity%22+OR+%22technology+hassles%22+OR+%22technical+difficulties%22+OR+%22technical+problems%22+OR+%22system+usability%22+OR+%22enterprise+software%22+OR+%22IT+support%22+OR+%22technische+St%C3%B6rungen%22+OR+%22IT-Support%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-10-17%2Cto_publication_date%3A2026-12-12%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "unclear",
+      "facet": "not_met",
+      "impact": "unclear",
+      "digital_lever": "not_met"
+    },
+    "exclusion_signals": [],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

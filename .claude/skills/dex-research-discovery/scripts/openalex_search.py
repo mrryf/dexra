@@ -4,12 +4,19 @@ as candidate records.
 
 Usage:
     python3 openalex_search.py --facet F4 --weeks 4 [--run-id ID] [--dry-run]
+    python3 openalex_search.py --facet all --weeks 2 [--run-id ID] [--dry-run]
 
 The query is built from scope/scope.json: work context AND facet AND impact,
 in title or abstract. The facet and the time window are settings of the run.
 The complete result set is fetched, page by page. Hits that are technical
 duplicates of each other or of an existing candidate are dropped; the rest
 become candidate records with an empty decision.
+
+--facet all searches every facet of the scope file in one run, one query per
+facet, in the order of the scope file. All queries are fetched before a
+record is written, so that a failed query leaves nothing behind. A
+publication that more than one facet finds becomes one candidate; it carries
+the first facet that found it, and counts as a duplicate for the later ones.
 
 --dry-run searches and counts but writes nothing.
 
@@ -24,7 +31,9 @@ session. The environment sets OPENALEX_KEY_FROM_PROXY=1 for that. The script
 then needs no key and sends no Authorization header of its own.
 
 Output: one JSON object on standard output with the run id, the start time,
-the limits, the query and the counts. The same object is saved as
+the limits, the query and the counts. A run over all facets has "facets" and
+"searches" (facet, query and counts per facet) instead of "facet" and
+"query". The same object is saved as
 .work/<run id>/search.json; the last step of the flow hands that file to
 scripts/run_manifest.py.
 Exit codes: 0 done (also with zero hits); 2 could not start (no key, wrong
@@ -49,7 +58,7 @@ sys.path.insert(0, str(ROOT / "scripts"))
 
 from candidates import create_candidates  # noqa: E402
 from dedup import deduplicate, known  # noqa: E402
-from dexra_records import SCOPE_FILE, load_json, normalise_doi  # noqa: E402
+from dexra_records import SCOPE_FILE, load_json, normalise_doi, work_key  # noqa: E402
 
 API = "https://api.openalex.org/works"
 KEY_FILE = Path.home() / ".config" / "openalex" / "key"
@@ -58,6 +67,7 @@ PUBLICATION_TYPES = "article|review|preprint|book-chapter"
 FIELDS = ("id,doi,title,display_name,publication_year,publication_date,type,language,"
           "authorships,primary_location,abstract_inverted_index")
 PAGE_SIZE = 100
+ALL_FACETS = "all"
 
 
 class CannotStart(Exception):
@@ -163,36 +173,61 @@ def run(args, root: Path = ROOT, fetch=fetch_all, now: datetime.datetime | None 
         raise CannotStart(f"cannot read {SCOPE_FILE}: {err}") from None
     published_to = now.date()
     published_from = published_to - datetime.timedelta(weeks=args.weeks)
-    url = search_url(scope, args.facet, published_from.isoformat(), published_to.isoformat())
+    all_facets = args.facet == ALL_FACETS
+    facets = [item["id"] for item in scope["facets"]] if all_facets else [args.facet]
     run_id = args.run_id or now.strftime("flow1-%Y-%m-%dT%H%MZ")
     saved = root / ".work" / run_id / "search.json"
     if saved.exists() and not args.dry_run:
         raise CannotStart(f"a search with the run id {run_id} has already run; start again in a minute")
 
-    hits = [normalise(work) for work in fetch(url, read_key())]
-    kept, duplicates = deduplicate(hits, *known(root))
-    written = [] if args.dry_run else create_candidates(root, kept, {
-        "run_id": run_id,
-        "discovered_on": published_to.isoformat(),
-        "source": "openalex",
-        "facet": args.facet,
-        "query": url,
-    })
+    # Every query is fetched before a record is written: a query that fails leaves nothing behind.
+    key = read_key()
+    fetched = []
+    for facet in facets:
+        url = search_url(scope, facet, published_from.isoformat(), published_to.isoformat())
+        fetched.append((facet, url, [normalise(work) for work in fetch(url, key)]))
+
+    seen_dois, seen_ids, seen_works = known(root)
+    searches, all_kept, written = [], [], []
+    for facet, url, hits in fetched:
+        # What an earlier facet of this run kept counts as known for the later ones.
+        kept, duplicates = deduplicate(hits, seen_dois, seen_ids, seen_works)
+        for hit in kept:
+            seen_ids.add(hit["openalex_id"])
+            if hit["doi"] is not None:
+                seen_dois.add(hit["doi"])
+            work = work_key(hit["title"], hit["authors"])
+            if work is not None:
+                seen_works.add(work)
+        if not args.dry_run:
+            written += create_candidates(root, kept, {
+                "run_id": run_id,
+                "discovered_on": published_to.isoformat(),
+                "source": "openalex",
+                "facet": facet,
+                "query": url,
+            })
+        all_kept += kept
+        searches.append({"facet": facet, "query": url, "hits": len(hits),
+                         "duplicates": len(duplicates), "new": len(kept)})
     summary = {
         "run_id": run_id,
         "started_at": now.strftime("%Y-%m-%dT%H:%M:%SZ"),
-        "facet": args.facet,
+        "facet": None if all_facets else args.facet,
         "published_from": published_from.isoformat(),
         "published_to": published_to.isoformat(),
-        "query": url,
-        "hits": len(hits),
-        "duplicates": len(duplicates),
-        "new": len(kept),
-        "without_doi": sum(hit["doi"] is None for hit in kept),
-        "without_abstract": sum(hit["abstract_inverted_index"] is None for hit in kept),
+        "query": None if all_facets else searches[0]["query"],
+        "hits": sum(search["hits"] for search in searches),
+        "duplicates": sum(search["duplicates"] for search in searches),
+        "new": len(all_kept),
+        "without_doi": sum(hit["doi"] is None for hit in all_kept),
+        "without_abstract": sum(hit["abstract_inverted_index"] is None for hit in all_kept),
         "written": written,
         "dry_run": args.dry_run,
     }
+    if all_facets:
+        summary["facets"] = facets
+        summary["searches"] = searches
     if not args.dry_run:
         # Kept for the run manifest, so that nobody has to retype the query.
         saved.parent.mkdir(parents=True, exist_ok=True)
@@ -203,7 +238,8 @@ def run(args, root: Path = ROOT, fetch=fetch_all, now: datetime.datetime | None 
 
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description="Three-part keyword search in OpenAlex.")
-    parser.add_argument("--facet", required=True, choices=["F1", "F2", "F3", "F4", "F5"])
+    parser.add_argument("--facet", required=True, choices=["F1", "F2", "F3", "F4", "F5", ALL_FACETS],
+                        help="one facet, or 'all' for every facet of the scope file in one run")
     parser.add_argument("--weeks", required=True, type=int, help="time window: published in the last N weeks")
     parser.add_argument("--run-id", help="default: flow1-<start time in UTC>")
     parser.add_argument("--dry-run", action="store_true", help="search and count, write nothing")

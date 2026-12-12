@@ -60,13 +60,15 @@ class Flow1(GitCase):
         self.commit("no manifest yet")
         self.urls = []
 
-    def search(self, dry_run=False, now=NOW) -> dict:
+    def search(self, dry_run=False, now=NOW, facet="F4", fail_at=None) -> dict:
         def fetch(url, key):
             self.urls.append(url)
             self.assertEqual(key, KEY)
+            if fail_at is not None and len(self.urls) == fail_at:
+                raise openalex_search.OpenAlexError("no answer")
             return WORKS
 
-        args = argparse.Namespace(facet="F4", weeks=4, run_id=None, dry_run=dry_run)
+        args = argparse.Namespace(facet=facet, weeks=4, run_id=None, dry_run=dry_run)
         with mock.patch.dict(os.environ, {"OPENALEX_API_KEY": KEY}):
             # A cloud environment sets the switch; the test must not depend on where it runs.
             os.environ.pop(openalex_search.PROXY_SWITCH, None)
@@ -117,6 +119,35 @@ class Flow1(GitCase):
         manifest = json.loads((self.root / "runs" / f"{RUN}.json").read_text(encoding="utf-8"))
         self.assertEqual((manifest["query"], manifest["counts"]["hits"], manifest["counts"]["duplicates"]), (query, 3, 1))
         self.assertEqual(validate.validate(self.root), [])
+
+    def test_run_over_all_facets_writes_each_publication_once(self):
+        # A query that fails leaves nothing behind: every facet is fetched before a record is written.
+        with self.assertRaises(openalex_search.OpenAlexError):
+            self.search(facet="all", fail_at=3)
+        self.assertFalse((self.root / "candidates").exists())
+
+        self.urls.clear()
+        summary = self.search(facet="all")
+        self.assertEqual(len(self.urls), 5)  # one query per facet
+        self.assertEqual((summary["facet"], summary["query"], summary["facets"]),
+                         (None, None, ["F1", "F2", "F3", "F4", "F5"]))
+        self.assertEqual((summary["hits"], summary["duplicates"], summary["written"]), (15, 13, ["C-W1", "C-W3"]))
+        self.assertEqual([(s["facet"], s["hits"], s["duplicates"], s["new"]) for s in summary["searches"]],
+                         [("F1", 3, 1, 2)] + [(facet, 3, 3, 0) for facet in ("F2", "F3", "F4", "F5")])
+        # The record carries the first facet that found it, and that facet's query.
+        self.assertEqual((self.record(1)["discovery"]["facet"], self.record(1)["discovery"]["query"]),
+                         ("F1", self.urls[0]))
+
+        code, out = quiet(run_manifest.main, ["--search-summary", str(self.root / summary["summary_file"]),
+                                              "--ended-at", "2026-12-11T09:20:00Z",
+                                              "--base", "main", "--root", str(self.root)])
+        self.assertEqual(code, 0)
+        manifest = json.loads((self.root / "runs" / f"{RUN}.json").read_text(encoding="utf-8"))
+        self.assertEqual((manifest["query"], manifest["limits"]["facet"], len(manifest["searches"])), (None, None, 5))
+        self.assertEqual(validate.validate(self.root), [])
+        self.assertEqual(quiet(candidates.main, ["numbers", "--run-id", RUN, "--root", str(self.root)])[1].splitlines()[:4], [
+            "- Facets: F1, F2, F3, F4, F5", "- Published: 2026-11-13 to 2026-12-11",
+            "- F1: 3 hits, 1 duplicates, 2 new", "- F2: 3 hits, 3 duplicates, 0 new"])
 
     def test_key_comes_from_the_environment_or_the_proxy_adds_it(self):
         cases = [

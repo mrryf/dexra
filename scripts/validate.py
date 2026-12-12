@@ -53,8 +53,17 @@ def run_rules(record: dict) -> list[str]:
             problems.append(f"limits.{field}: is not a real date (YYYY-MM-DD)")
     if record["query"] is not None and "api_key" in record["query"].lower():
         problems.append("query: must be recorded without the API key")
-    if record["flow"] == "flow1" and (record["query"] is None or record["limits"]["facet"] is None):
-        problems.append("a flow1 run records its query and its facet")
+    searches = record.get("searches")
+    for search in searches or []:
+        if "api_key" in search["query"].lower():
+            problems.append("searches: a query must be recorded without the API key")
+    if searches:
+        if record["query"] is not None or record["limits"]["facet"] is not None:
+            problems.append("a run with searches records no single query and no single facet")
+        if len({search["facet"] for search in searches}) != len(searches):
+            problems.append("searches: each facet stands once")
+    elif record["flow"] == "flow1" and (record["query"] is None or record["limits"]["facet"] is None):
+        problems.append("a flow1 run records its query and its facet, or one search per facet")
     return problems
 
 

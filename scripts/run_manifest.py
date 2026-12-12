@@ -135,7 +135,9 @@ def build(args, root: Path) -> tuple[dict | None, list[str]]:
     for name, value in (("--published-from", args.published_from), ("--published-to", args.published_to)):
         if value is not None and not is_date(value):
             refused.append(f"{name} must be a date, YYYY-MM-DD")
-    if args.query is not None and "api_key" in args.query.lower():
+    searches = getattr(args, "searches", None)
+    queries = [args.query] + [search.get("query") for search in searches or []]
+    if any(query is not None and "api_key" in query.lower() for query in queries):
         refused.append("the query contains an API key; record it without the key")
     if refused:
         return None, refused
@@ -155,6 +157,7 @@ def build(args, root: Path) -> tuple[dict | None, list[str]]:
             "published_to": args.published_to,
         },
         "query": args.query,
+        **({"searches": searches} if searches else {}),
         "counts": {"hits": args.hits, "duplicates": args.duplicates, **found["counts"]},
         "record_ids": found["ids"],
         "start_commit": start_commit(root, args.base),
@@ -186,6 +189,7 @@ def main(argv: list[str] | None = None) -> int:
             summary = load_json(args.summary)
             args.run_id, args.started_at = summary["run_id"], summary["started_at"]
             args.facet, args.query = summary.get("facet"), summary.get("query")
+            args.searches = summary.get("searches")
             args.published_from, args.published_to = summary.get("published_from"), summary.get("published_to")
             args.hits, args.duplicates = summary.get("hits", 0), summary.get("duplicates", 0)
         if not args.run_id or not args.started_at:

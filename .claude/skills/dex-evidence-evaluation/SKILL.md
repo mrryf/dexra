@@ -121,6 +121,8 @@ You need `run_id` and `summary_file` from the discovery. In the commands below, 
       python3 "${CLAUDE_PROJECT_DIR}/scripts/decisions.py" checklist --run-id <run>
       ```
 
+    If the `checklist` command ends with exit code 1, the checklist is too long for the description of a pull request. Report the message and the branch of the run, and stop. Do not shorten the checklist yourself, and do not open the pull request without it.
+
     Build the body in a file from the output of the two commands and pass it as `<body file>`, so that numbers and checklist arrive unchanged. Do not retype them, and do not count anything yourself.
 
     The reviewer decides by ticking boxes in this checklist. Never tick or untick a box, and do not change the checklist once the pull request is open. Do not merge the pull request.

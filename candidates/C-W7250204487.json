@@ -1,0 +1,784 @@
+{
+  "id": "C-W7250204487",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7250204487",
+  "title": "Environmental Management Practices and Perceived Resource Efficiency in the Greek Hotel Sector: Evidence from a Cross-Sectional Survey",
+  "authors": [
+    "Stavros Kalogiannidis",
+    "Dimitrios Parris",
+    "Konstantinos G. Spinthiropoulos",
+    "Fotios Chatzitheodoridis",
+    "Olympia Papaevangelou"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-10",
+  "type": "article",
+  "language": "en",
+  "doi": "10.3390/tourhosp7120425",
+  "url": "https://doi.org/10.3390/tourhosp7120425",
+  "found_on": "Tourism and Hospitality",
+  "abstract_inverted_index": {
+    "Environmental": [
+      0
+    ],
+    "sustainability": [
+      1,
+      38
+    ],
+    "is": [
+      2,
+      66,
+      271
+    ],
+    "increasingly": [
+      3
+    ],
+    "important": [
+      4
+    ],
+    "in": [
+      5,
+      61,
+      92,
+      192
+    ],
+    "the": [
+      6,
+      29,
+      121,
+      190,
+      206,
+      222,
+      244,
+      286
+    ],
+    "hospitality": [
+      7
+    ],
+    "sector,": [
+      8
+    ],
+    "where": [
+      9
+    ],
+    "intensive": [
+      10
+    ],
+    "use": [
+      11
+    ],
+    "of": [
+      12,
+      69,
+      83,
+      173,
+      189,
+      252
+    ],
+    "energy,": [
+      13
+    ],
+    "water": [
+      14
+    ],
+    "and": [
+      15,
+      23,
+      52,
+      87,
+      109,
+      118,
+      153,
+      176,
+      221,
+      285
+    ],
+    "materials": [
+      16
+    ],
+    "makes": [
+      17
+    ],
+    "resource": [
+      18,
+      59,
+      194
+    ],
+    "efficiency": [
+      19,
+      60,
+      169
+    ],
+    "both": [
+      20
+    ],
+    "an": [
+      21,
+      24
+    ],
+    "environmental": [
+      22,
+      40,
+      43,
+      47,
+      253
+    ],
+    "economic": [
+      25
+    ],
+    "concern.": [
+      26
+    ],
+    "Drawing": [
+      27
+    ],
+    "on": [
+      28
+    ],
+    "Resource-Based": [
+      30
+    ],
+    "View,": [
+      31
+    ],
+    "this": [
+      32
+    ],
+    "study": [
+      33
+    ],
+    "examines": [
+      34
+    ],
+    "how": [
+      35,
+      70
+    ],
+    "five": [
+      36,
+      183,
+      197
+    ],
+    "organizational": [
+      37
+    ],
+    "resources—overall": [
+      39
+    ],
+    "management": [
+      41
+    ],
+    "practices,": [
+      42
+    ],
+    "policy": [
+      44,
+      231,
+      254
+    ],
+    "implementation,": [
+      45
+    ],
+    "employee": [
+      46
+    ],
+    "awareness,": [
+      48
+    ],
+    "green": [
+      49,
+      202
+    ],
+    "technology": [
+      50,
+      203
+    ],
+    "adoption": [
+      51,
+      204
+    ],
+    "managerial": [
+      53,
+      292
+    ],
+    "commitment—are": [
+      54
+    ],
+    "jointly": [
+      55,
+      185,
+      227
+    ],
+    "associated": [
+      56
+    ],
+    "with": [
+      57,
+      102,
+      146
+    ],
+    "perceived": [
+      58,
+      193
+    ],
+    "Greek": [
+      62,
+      94
+    ],
+    "hotels.": [
+      63
+    ],
+    "The": [
+      64,
+      182,
+      250,
+      275
+    ],
+    "outcome": [
+      65
+    ],
+    "employees’": [
+      67
+    ],
+    "perception": [
+      68
+    ],
+    "efficiently": [
+      71
+    ],
+    "their": [
+      72
+    ],
+    "hotel": [
+      73,
+      85
+    ],
+    "uses": [
+      74
+    ],
+    "resources,": [
+      75
+    ],
+    "not": [
+      76,
+      238
+    ],
+    "metered": [
+      77
+    ],
+    "consumption.": [
+      78
+    ],
+    "A": [
+      79
+    ],
+    "cross-sectional": [
+      80
+    ],
+    "online": [
+      81
+    ],
+    "survey": [
+      82
+    ],
+    "314": [
+      84
+    ],
+    "employees": [
+      86
+    ],
+    "managers": [
+      88
+    ],
+    "from": [
+      89
+    ],
+    "142": [
+      90
+    ],
+    "hotels": [
+      91
+    ],
+    "nine": [
+      93
+    ],
+    "regions": [
+      95
+    ],
+    "was": [
+      96,
+      234,
+      256
+    ],
+    "analyzed.": [
+      97
+    ],
+    "Scale": [
+      98
+    ],
+    "properties": [
+      99
+    ],
+    "were": [
+      100,
+      139,
+      200,
+      219,
+      226,
+      267
+    ],
+    "assessed": [
+      101
+    ],
+    "Cronbach’s": [
+      103
+    ],
+    "alpha,": [
+      104
+    ],
+    "corrected": [
+      105
+    ],
+    "item–total": [
+      106
+    ],
+    "correlations,": [
+      107
+    ],
+    "exploratory": [
+      108
+    ],
+    "confirmatory": [
+      110
+    ],
+    "factor": [
+      111
+    ],
+    "analysis,": [
+      112
+    ],
+    "composite": [
+      113
+    ],
+    "reliability,": [
+      114
+    ],
+    "average": [
+      115
+    ],
+    "variance": [
+      116,
+      191
+    ],
+    "extracted": [
+      117
+    ],
+    "HTMT": [
+      119
+    ],
+    "ratios;": [
+      120
+    ],
+    "six-factor": [
+      122
+    ],
+    "model": [
+      123
+    ],
+    "fitted": [
+      124
+    ],
+    "well": [
+      125
+    ],
+    "(CFI": [
+      126
+    ],
+    "=": [
+      127,
+      130,
+      133,
+      136,
+      211,
+      262
+    ],
+    "0.973,": [
+      128
+    ],
+    "TLI": [
+      129
+    ],
+    "0.971,": [
+      131
+    ],
+    "RMSEA": [
+      132
+    ],
+    "0.023,": [
+      134
+    ],
+    "SRMR": [
+      135
+    ],
+    "0.046).": [
+      137
+    ],
+    "Associations": [
+      138
+    ],
+    "estimated": [
+      140
+    ],
+    "by": [
+      141,
+      157
+    ],
+    "ordinary": [
+      142
+    ],
+    "least": [
+      143
+    ],
+    "squares": [
+      144
+    ],
+    "regression": [
+      145
+    ],
+    "hotel-clustered": [
+      147
+    ],
+    "standard": [
+      148
+    ],
+    "errors,": [
+      149
+    ],
+    "95%": [
+      150
+    ],
+    "confidence": [
+      151,
+      214
+    ],
+    "intervals": [
+      152,
+      215
+    ],
+    "standardized": [
+      154,
+      208
+    ],
+    "coefficients,": [
+      155
+    ],
+    "complemented": [
+      156
+    ],
+    "a": [
+      158,
+      162,
+      171
+    ],
+    "random-intercept": [
+      159
+    ],
+    "mixed": [
+      160
+    ],
+    "model,": [
+      161
+    ],
+    "sensitivity": [
+      163
+    ],
+    "analysis": [
+      164
+    ],
+    "excluding": [
+      165
+    ],
+    "items": [
+      166,
+      266
+    ],
+    "that": [
+      167
+    ],
+    "assert": [
+      168
+    ],
+    "benefits,": [
+      170
+    ],
+    "test": [
+      172
+    ],
+    "predictor": [
+      174
+    ],
+    "interactions": [
+      175,
+      225
+    ],
+    "controls": [
+      177
+    ],
+    "for": [
+      178,
+      187
+    ],
+    "respondents’": [
+      179
+    ],
+    "job": [
+      180
+    ],
+    "position.": [
+      181
+    ],
+    "predictors": [
+      184
+    ],
+    "accounted": [
+      186
+    ],
+    "62.9%": [
+      188
+    ],
+    "efficiency.": [
+      195
+    ],
+    "All": [
+      196
+    ],
+    "partial": [
+      198
+    ],
+    "associations": [
+      199,
+      280
+    ],
+    "positive;": [
+      201
+    ],
+    "had": [
+      205
+    ],
+    "largest": [
+      207
+    ],
+    "coefficient": [
+      209
+    ],
+    "(β": [
+      210
+    ],
+    "0.226),": [
+      212
+    ],
+    "but": [
+      213,
+      237
+    ],
+    "overlapped,": [
+      216
+    ],
+    "unique": [
+      217
+    ],
+    "contributions": [
+      218
+    ],
+    "small,": [
+      220
+    ],
+    "ten": [
+      223
+    ],
+    "pairwise": [
+      224
+    ],
+    "non-significant": [
+      228
+    ],
+    "(one": [
+      229
+    ],
+    "term,": [
+      230
+    ],
+    "×": [
+      232
+    ],
+    "technology,": [
+      233
+    ],
+    "nominally": [
+      235
+    ],
+    "significant": [
+      236
+    ],
+    "robust": [
+      239
+    ],
+    "to": [
+      240,
+      258
+    ],
+    "multiple": [
+      241
+    ],
+    "testing),": [
+      242
+    ],
+    "so": [
+      243,
+      269
+    ],
+    "practices": [
+      245
+    ],
+    "co-occur": [
+      246
+    ],
+    "without": [
+      247
+    ],
+    "demonstrated": [
+      248
+    ],
+    "complementarity.": [
+      249
+    ],
+    "association": [
+      251
+    ],
+    "implementation": [
+      255
+    ],
+    "attenuated": [
+      257
+    ],
+    "marginal": [
+      259
+    ],
+    "significance": [
+      260
+    ],
+    "(p": [
+      261
+    ],
+    "0.059)": [
+      263
+    ],
+    "when": [
+      264
+    ],
+    "benefit-phrased": [
+      265
+    ],
+    "excluded,": [
+      268
+    ],
+    "H1": [
+      270
+    ],
+    "only": [
+      272
+    ],
+    "partially": [
+      273
+    ],
+    "supported.": [
+      274
+    ],
+    "cross-sectional,": [
+      276
+    ],
+    "single-source": [
+      277
+    ],
+    "design": [
+      278
+    ],
+    "supports": [
+      279
+    ],
+    "rather": [
+      281,
+      294
+    ],
+    "than": [
+      282,
+      295
+    ],
+    "causal": [
+      283
+    ],
+    "effects,": [
+      284
+    ],
+    "implications": [
+      287
+    ],
+    "are": [
+      288
+    ],
+    "presented": [
+      289
+    ],
+    "as": [
+      290,
+      296
+    ],
+    "possible": [
+      291
+    ],
+    "directions": [
+      293
+    ],
+    "conclusions": [
+      297
+    ],
+    "about": [
+      298
+    ],
+    "investment": [
+      299
+    ],
+    "returns.": [
+      300
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-12T1749Z",
+    "discovered_on": "2026-12-12",
+    "source": "openalex",
+    "facet": "F5",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22digital+literacy%22+OR+%22digital+skills%22+OR+%22digital+competence%22+OR+%22employee+training%22+OR+%22technology+acceptance%22+OR+%22technology+adoption%22+OR+%22knowledge+management%22+OR+intranet+OR+%22digitale+Kompetenz%22+OR+%22digitale+Kompetenzen%22+OR+Wissensmanagement%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-12-05%2Cto_publication_date%3A2026-12-12%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "not_met",
+      "facet": "not_met",
+      "impact": "not_met",
+      "digital_lever": "not_met"
+    },
+    "exclusion_signals": [
+      "wrong_population"
+    ],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

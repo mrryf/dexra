@@ -1,0 +1,767 @@
+{
+  "id": "C-W7250351302",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7250351302",
+  "title": "Effect of Virtual Factory Acceptance Testing on Quality Assurance of Technical Electrification Equipment and Adoption Constraints: A Case Study of Kenya Power and Lighting Company PLC",
+  "authors": [
+    "Osman Wechuli Chesula"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-11",
+  "type": "article",
+  "language": "en",
+  "doi": "10.53819/81018102t3206",
+  "url": "https://doi.org/10.53819/81018102t3206",
+  "found_on": "Journal of Procurement & Supply Chain",
+  "abstract_inverted_index": {
+    "Manufacturing": [
+      0
+    ],
+    "quality": [
+      1,
+      80,
+      102,
+      277
+    ],
+    "assurance": [
+      2,
+      103,
+      278
+    ],
+    "has": [
+      3,
+      73
+    ],
+    "undergone": [
+      4
+    ],
+    "significant": [
+      5
+    ],
+    "transformation": [
+      6
+    ],
+    "through": [
+      7,
+      33
+    ],
+    "the": [
+      8,
+      65,
+      79,
+      97,
+      118,
+      124,
+      267
+    ],
+    "integration": [
+      9,
+      268
+    ],
+    "of": [
+      10,
+      30,
+      83,
+      99,
+      127,
+      131,
+      269
+    ],
+    "information": [
+      11
+    ],
+    "and": [
+      12,
+      28,
+      58,
+      62,
+      68,
+      81,
+      89,
+      107,
+      123,
+      129,
+      149,
+      158,
+      168,
+      175,
+      193,
+      208,
+      225,
+      241,
+      262,
+      280,
+      301
+    ],
+    "communication": [
+      13,
+      35
+    ],
+    "technologies.": [
+      14
+    ],
+    "One": [
+      15
+    ],
+    "such": [
+      16
+    ],
+    "innovation": [
+      17
+    ],
+    "is": [
+      18,
+      273
+    ],
+    "Virtual": [
+      19,
+      308
+    ],
+    "Factory": [
+      20,
+      41,
+      294,
+      309
+    ],
+    "Acceptance": [
+      21,
+      42,
+      120,
+      128,
+      295,
+      310
+    ],
+    "Testing": [
+      22,
+      43
+    ],
+    "(VFAT),": [
+      23
+    ],
+    "which": [
+      24,
+      45
+    ],
+    "enables": [
+      25
+    ],
+    "remote": [
+      26
+    ],
+    "inspection": [
+      27,
+      60,
+      191,
+      194,
+      201,
+      209,
+      239,
+      242,
+      254,
+      271
+    ],
+    "testing": [
+      29
+    ],
+    "manufactured": [
+      31
+    ],
+    "equipment": [
+      32,
+      85,
+      146
+    ],
+    "digital": [
+      34,
+      253
+    ],
+    "platforms.": [
+      36
+    ],
+    "Compared": [
+      37
+    ],
+    "with": [
+      38,
+      238
+    ],
+    "traditional": [
+      39
+    ],
+    "Physical": [
+      40
+    ],
+    "(PFAT),": [
+      44
+    ],
+    "requires": [
+      46
+    ],
+    "physical": [
+      47
+    ],
+    "travel": [
+      48
+    ],
+    "to": [
+      49,
+      77,
+      188
+    ],
+    "manufacturers'": [
+      50
+    ],
+    "facilities,": [
+      51
+    ],
+    "VFAT": [
+      52,
+      72,
+      100,
+      187,
+      219
+    ],
+    "offers": [
+      53
+    ],
+    "opportunities": [
+      54
+    ],
+    "for": [
+      55,
+      275
+    ],
+    "reduced": [
+      56
+    ],
+    "costs": [
+      57
+    ],
+    "improved": [
+      59
+    ],
+    "efficiency": [
+      61,
+      192,
+      202,
+      240
+    ],
+    "effectiveness.": [
+      63,
+      195
+    ],
+    "At": [
+      64
+    ],
+    "Kenya": [
+      66,
+      299
+    ],
+    "Power": [
+      67,
+      300
+    ],
+    "Lighting": [
+      69,
+      302
+    ],
+    "Company": [
+      70
+    ],
+    "(KPLC),": [
+      71
+    ],
+    "increasingly": [
+      74
+    ],
+    "been": [
+      75
+    ],
+    "adopted": [
+      76
+    ],
+    "assess": [
+      78
+    ],
+    "compliance": [
+      82
+    ],
+    "electrical": [
+      84
+    ],
+    "procured": [
+      86
+    ],
+    "from": [
+      87,
+      152
+    ],
+    "local": [
+      88
+    ],
+    "international": [
+      90
+    ],
+    "suppliers": [
+      91
+    ],
+    "before": [
+      92
+    ],
+    "shipment.": [
+      93
+    ],
+    "This": [
+      94
+    ],
+    "study": [
+      95,
+      114
+    ],
+    "examined": [
+      96
+    ],
+    "impact": [
+      98
+    ],
+    "on": [
+      101,
+      232
+    ],
+    "performance": [
+      104
+    ],
+    "at": [
+      105
+    ],
+    "KPLC": [
+      106,
+      154
+    ],
+    "investigated": [
+      108
+    ],
+    "factors": [
+      109
+    ],
+    "influencing": [
+      110
+    ],
+    "its": [
+      111
+    ],
+    "adoption.": [
+      112
+    ],
+    "The": [
+      113,
+      181,
+      196
+    ],
+    "was": [
+      115,
+      139
+    ],
+    "guided": [
+      116
+    ],
+    "by": [
+      117,
+      287
+    ],
+    "Technology": [
+      119,
+      132
+    ],
+    "Model": [
+      121
+    ],
+    "(TAM)": [
+      122
+    ],
+    "Unified": [
+      125
+    ],
+    "Theory": [
+      126
+    ],
+    "Use": [
+      130
+    ],
+    "(UTAUT).": [
+      133
+    ],
+    "A": [
+      134
+    ],
+    "quantitative": [
+      135
+    ],
+    "cross-sectional": [
+      136
+    ],
+    "survey": [
+      137
+    ],
+    "design": [
+      138
+    ],
+    "employed,": [
+      140
+    ],
+    "targeting": [
+      141
+    ],
+    "48": [
+      142
+    ],
+    "respondents": [
+      143,
+      185
+    ],
+    "engaged": [
+      144
+    ],
+    "in": [
+      145,
+      252
+    ],
+    "inspection,": [
+      147
+    ],
+    "testing,": [
+      148
+    ],
+    "acceptance": [
+      150,
+      289
+    ],
+    "processes": [
+      151,
+      272,
+      279
+    ],
+    "two": [
+      153
+    ],
+    "regions": [
+      155
+    ],
+    "(Nairobi": [
+      156
+    ],
+    "Region": [
+      157
+    ],
+    "Central": [
+      159
+    ],
+    "Office": [
+      160
+    ],
+    "Region).": [
+      161
+    ],
+    "Data": [
+      162
+    ],
+    "were": [
+      163,
+      244
+    ],
+    "collected": [
+      164
+    ],
+    "using": [
+      165,
+      170
+    ],
+    "semi-structured": [
+      166
+    ],
+    "questionnaires": [
+      167
+    ],
+    "analysed": [
+      169
+    ],
+    "descriptive": [
+      171
+    ],
+    "statistics,": [
+      172
+    ],
+    "correlation": [
+      173
+    ],
+    "analysis,": [
+      174
+    ],
+    "ordinary": [
+      176
+    ],
+    "least": [
+      177
+    ],
+    "squares": [
+      178
+    ],
+    "regression": [
+      179,
+      197
+    ],
+    "models.": [
+      180
+    ],
+    "findings": [
+      182
+    ],
+    "indicated": [
+      183
+    ],
+    "that": [
+      184,
+      200,
+      265
+    ],
+    "perceived": [
+      186
+    ],
+    "moderately": [
+      189
+    ],
+    "enhance": [
+      190
+    ],
+    "results": [
+      198
+    ],
+    "revealed": [
+      199
+    ],
+    "(β=": [
+      203
+    ],
+    "1.020,": [
+      204
+    ],
+    "p": [
+      205,
+      214
+    ],
+    "<": [
+      206,
+      215
+    ],
+    "0.001)": [
+      207,
+      216
+    ],
+    "effectiveness": [
+      210,
+      243
+    ],
+    "(β": [
+      211
+    ],
+    "=": [
+      212
+    ],
+    "1.214,": [
+      213
+    ],
+    "significantly": [
+      217
+    ],
+    "enhanced": [
+      218
+    ],
+    "adoption": [
+      220,
+      233
+    ],
+    "intention.": [
+      221
+    ],
+    "Although": [
+      222
+    ],
+    "organisational": [
+      223,
+      260
+    ],
+    "readiness": [
+      224,
+      227
+    ],
+    "human": [
+      226
+    ],
+    "exhibited": [
+      228
+    ],
+    "positive": [
+      229
+    ],
+    "direct": [
+      230
+    ],
+    "effects": [
+      231,
+      237
+    ],
+    "intention,": [
+      234
+    ],
+    "their": [
+      235
+    ],
+    "moderation": [
+      236
+    ],
+    "not": [
+      245
+    ],
+    "statistically": [
+      246
+    ],
+    "significant.": [
+      247
+    ],
+    "Thus,": [
+      248
+    ],
+    "a": [
+      249
+    ],
+    "continued": [
+      250
+    ],
+    "investment": [
+      251
+    ],
+    "capabilities,": [
+      255
+    ],
+    "employee": [
+      256
+    ],
+    "capacity": [
+      257
+    ],
+    "development,": [
+      258
+    ],
+    "supportive": [
+      259
+    ],
+    "structures,": [
+      261
+    ],
+    "policy": [
+      263
+    ],
+    "frameworks": [
+      264
+    ],
+    "facilitate": [
+      266
+    ],
+    "virtual": [
+      270
+    ],
+    "essential": [
+      274
+    ],
+    "improving": [
+      276
+    ],
+    "outcomes,": [
+      281
+    ],
+    "although": [
+      282
+    ],
+    "it": [
+      283
+    ],
+    "should": [
+      284
+    ],
+    "be": [
+      285
+    ],
+    "complemented": [
+      286
+    ],
+    "store": [
+      288
+    ],
+    "tests": [
+      290
+    ],
+    "upon": [
+      291
+    ],
+    "delivery.": [
+      292
+    ],
+    "Keywords:": [
+      293
+    ],
+    "Testing;": [
+      296
+    ],
+    "Human": [
+      297
+    ],
+    "Readiness;": [
+      298,
+      305
+    ],
+    "Company;": [
+      303
+    ],
+    "Organisational": [
+      304
+    ],
+    "Quality": [
+      306
+    ],
+    "Assurance;": [
+      307
+    ],
+    "Testing.": [
+      311
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-12T1749Z",
+    "discovered_on": "2026-12-12",
+    "source": "openalex",
+    "facet": "F5",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22digital+literacy%22+OR+%22digital+skills%22+OR+%22digital+competence%22+OR+%22employee+training%22+OR+%22technology+acceptance%22+OR+%22technology+adoption%22+OR+%22knowledge+management%22+OR+intranet+OR+%22digitale+Kompetenz%22+OR+%22digitale+Kompetenzen%22+OR+Wissensmanagement%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-12-05%2Cto_publication_date%3A2026-12-12%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "not_met",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "unclear"
+    },
+    "exclusion_signals": [
+      "wrong_population"
+    ],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

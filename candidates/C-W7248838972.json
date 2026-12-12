@@ -1,0 +1,673 @@
+{
+  "id": "C-W7248838972",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7248838972",
+  "title": "Innovative Approaches and Sustainable Solutions for the Psycho-Social Challenges Faced by Single Mothers and Their Children",
+  "authors": [
+    "Fatima Jacintha Rani",
+    "Marirajan Thiruppathi",
+    "Subramanian Chandrodyam"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-08",
+  "type": "article",
+  "language": "en",
+  "doi": "10.64388/ire1726437",
+  "url": "https://doi.org/10.64388/ire1726437",
+  "found_on": "Iconic Research and Engineering Journals",
+  "abstract_inverted_index": {
+    "Single": [
+      0
+    ],
+    "mothers": [
+      1,
+      107
+    ],
+    "and": [
+      2,
+      22,
+      46,
+      63,
+      73,
+      108,
+      117,
+      155,
+      159,
+      178,
+      196,
+      209,
+      217,
+      228,
+      230,
+      242
+    ],
+    "their": [
+      3,
+      109
+    ],
+    "children": [
+      4
+    ],
+    "may": [
+      5,
+      69
+    ],
+    "experience": [
+      6
+    ],
+    "interconnected": [
+      7
+    ],
+    "psycho-social": [
+      8
+    ],
+    "challenges": [
+      9
+    ],
+    "arising": [
+      10
+    ],
+    "from": [
+      11
+    ],
+    "economic": [
+      12
+    ],
+    "insecurity,": [
+      13
+    ],
+    "work": [
+      14
+    ],
+    "care": [
+      15
+    ],
+    "responsibilities,": [
+      16
+    ],
+    "social": [
+      17,
+      207,
+      226
+    ],
+    "stigma,": [
+      18
+    ],
+    "limited": [
+      19
+    ],
+    "support": [
+      20,
+      167,
+      195
+    ],
+    "networks": [
+      21
+    ],
+    "unequal": [
+      23
+    ],
+    "access": [
+      24,
+      59
+    ],
+    "to": [
+      25,
+      60,
+      123
+    ],
+    "services.": [
+      26,
+      198
+    ],
+    "These": [
+      27
+    ],
+    "pressures": [
+      28
+    ],
+    "are": [
+      29
+    ],
+    "shaped": [
+      30
+    ],
+    "not": [
+      31,
+      190
+    ],
+    "simply": [
+      32
+    ],
+    "by": [
+      33,
+      38,
+      157
+    ],
+    "family": [
+      34
+    ],
+    "structure": [
+      35
+    ],
+    "but": [
+      36
+    ],
+    "also": [
+      37,
+      80
+    ],
+    "the": [
+      39,
+      71,
+      124
+    ],
+    "availability": [
+      40
+    ],
+    "of": [
+      41,
+      75,
+      135,
+      219
+    ],
+    "material": [
+      42
+    ],
+    "resources,": [
+      43
+    ],
+    "supportive": [
+      44
+    ],
+    "relationships": [
+      45
+    ],
+    "inclusive": [
+      47
+    ],
+    "institutions.": [
+      48
+    ],
+    "Digital": [
+      49
+    ],
+    "technologies": [
+      50
+    ],
+    "including": [
+      51
+    ],
+    "digital-literacy": [
+      52
+    ],
+    "initiatives,": [
+      53
+    ],
+    "online": [
+      54
+    ],
+    "peer-support": [
+      55
+    ],
+    "communities,": [
+      56
+    ],
+    "tele-counselling,": [
+      57
+    ],
+    "mobile": [
+      58
+    ],
+    "welfare": [
+      61
+    ],
+    "information": [
+      62
+    ],
+    "carefully": [
+      64
+    ],
+    "governed": [
+      65
+    ],
+    "artificial-intelligence": [
+      66
+    ],
+    "(AI)": [
+      67
+    ],
+    "tools": [
+      68,
+      187
+    ],
+    "strengthen": [
+      70
+    ],
+    "reach": [
+      72
+    ],
+    "continuity": [
+      74
+    ],
+    "support.": [
+      76
+    ],
+    "However,": [
+      77
+    ],
+    "technology": [
+      78,
+      210
+    ],
+    "can": [
+      79,
+      101
+    ],
+    "reproduce": [
+      81
+    ],
+    "exclusion": [
+      82
+    ],
+    "when": [
+      83
+    ],
+    "users": [
+      84
+    ],
+    "lack": [
+      85
+    ],
+    "devices,": [
+      86
+    ],
+    "connectivity,": [
+      87
+    ],
+    "digital": [
+      88,
+      186
+    ],
+    "skills,": [
+      89
+    ],
+    "privacy": [
+      90
+    ],
+    "or": [
+      91,
+      143
+    ],
+    "accessible": [
+      92
+    ],
+    "language.": [
+      93
+    ],
+    "This": [
+      94
+    ],
+    "conceptual": [
+      95
+    ],
+    "paper": [
+      96,
+      129,
+      183
+    ],
+    "examines": [
+      97
+    ],
+    "how": [
+      98
+    ],
+    "technology-enabled": [
+      99
+    ],
+    "approaches": [
+      100
+    ],
+    "complement": [
+      102
+    ],
+    "social-work": [
+      103,
+      126
+    ],
+    "interventions": [
+      104
+    ],
+    "for": [
+      105,
+      214,
+      239
+    ],
+    "single": [
+      106,
+      203
+    ],
+    "children.": [
+      110
+    ],
+    "It": [
+      111,
+      162,
+      199
+    ],
+    "draws": [
+      112
+    ],
+    "on": [
+      113,
+      170
+    ],
+    "selected": [
+      114
+    ],
+    "published": [
+      115
+    ],
+    "literature": [
+      116
+    ],
+    "international": [
+      118
+    ],
+    "guidance,": [
+      119
+    ],
+    "with": [
+      120,
+      202
+    ],
+    "particular": [
+      121
+    ],
+    "attention": [
+      122
+    ],
+    "Indian": [
+      125
+    ],
+    "context.": [
+      127
+    ],
+    "The": [
+      128,
+      147,
+      182,
+      233
+    ],
+    "uses": [
+      130
+    ],
+    "a": [
+      131,
+      144,
+      236
+    ],
+    "narrative,": [
+      132
+    ],
+    "concept-oriented": [
+      133
+    ],
+    "review": [
+      134
+    ],
+    "secondary": [
+      136
+    ],
+    "sources": [
+      137
+    ],
+    "rather": [
+      138
+    ],
+    "than": [
+      139
+    ],
+    "primary": [
+      140
+    ],
+    "empirical": [
+      141,
+      244
+    ],
+    "data": [
+      142,
+      176
+    ],
+    "systematic": [
+      145
+    ],
+    "review.": [
+      146
+    ],
+    "discussion": [
+      148
+    ],
+    "is": [
+      149
+    ],
+    "organised": [
+      150
+    ],
+    "around": [
+      151
+    ],
+    "five": [
+      152
+    ],
+    "intervention": [
+      153
+    ],
+    "areas": [
+      154
+    ],
+    "informed": [
+      156
+    ],
+    "ecological": [
+      158
+    ],
+    "family-systems": [
+      160
+    ],
+    "perspectives.": [
+      161
+    ],
+    "proposes": [
+      163
+    ],
+    "an": [
+      164
+    ],
+    "integrated,": [
+      165
+    ],
+    "human-centred": [
+      166
+    ],
+    "framework": [
+      168,
+      234
+    ],
+    "built": [
+      169
+    ],
+    "accessibility,": [
+      171
+    ],
+    "affordability,": [
+      172
+    ],
+    "cultural": [
+      173
+    ],
+    "responsiveness,": [
+      174
+    ],
+    "safeguarding,": [
+      175
+    ],
+    "protection": [
+      177
+    ],
+    "meaningful": [
+      179
+    ],
+    "human": [
+      180
+    ],
+    "oversight.": [
+      181
+    ],
+    "argues": [
+      184
+    ],
+    "that": [
+      185
+    ],
+    "should": [
+      188
+    ],
+    "extend": [
+      189
+    ],
+    "replace": [
+      191
+    ],
+    "professional": [
+      192
+    ],
+    "relationships,": [
+      193
+    ],
+    "community": [
+      194
+    ],
+    "public": [
+      197
+    ],
+    "recommends": [
+      200
+    ],
+    "co-design": [
+      201
+    ],
+    "mothers,": [
+      204
+    ],
+    "partnerships": [
+      205
+    ],
+    "among": [
+      206
+    ],
+    "workers": [
+      208
+    ],
+    "providers,": [
+      211
+    ],
+    "referral": [
+      212
+    ],
+    "pathways": [
+      213
+    ],
+    "mental-health": [
+      215
+    ],
+    "concerns,": [
+      216
+    ],
+    "evaluation": [
+      218
+    ],
+    "outcomes": [
+      220
+    ],
+    "such": [
+      221
+    ],
+    "as": [
+      222
+    ],
+    "service": [
+      223
+    ],
+    "access,": [
+      224
+    ],
+    "perceived": [
+      225
+    ],
+    "support,": [
+      227
+    ],
+    "well-being": [
+      229
+    ],
+    "child": [
+      231
+    ],
+    "participation.": [
+      232
+    ],
+    "offers": [
+      235
+    ],
+    "practice-oriented": [
+      237
+    ],
+    "basis": [
+      238
+    ],
+    "pilot": [
+      240
+    ],
+    "programs": [
+      241
+    ],
+    "future": [
+      243
+    ],
+    "research.": [
+      245
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-12T1749Z",
+    "discovered_on": "2026-12-12",
+    "source": "openalex",
+    "facet": "F5",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22digital+literacy%22+OR+%22digital+skills%22+OR+%22digital+competence%22+OR+%22employee+training%22+OR+%22technology+acceptance%22+OR+%22technology+adoption%22+OR+%22knowledge+management%22+OR+intranet+OR+%22digitale+Kompetenz%22+OR+%22digitale+Kompetenzen%22+OR+Wissensmanagement%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-12-05%2Cto_publication_date%3A2026-12-12%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "not_met",
+      "facet": "unclear",
+      "impact": "unclear",
+      "digital_lever": "not_met"
+    },
+    "exclusion_signals": [
+      "wrong_population",
+      "digital_as_treatment",
+      "private_life"
+    ],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

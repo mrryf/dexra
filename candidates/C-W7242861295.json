@@ -1,0 +1,687 @@
+{
+  "id": "C-W7242861295",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7242861295",
+  "title": "Management support, service delivery, supervisory support, employee training, resource provision, performance feedback, Uganda Prisons Service.",
+  "authors": [
+    "Manishimwe Happiness",
+    "Kamugisha Nelson"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-05",
+  "type": "article",
+  "language": "en",
+  "doi": "10.68598/mjamr.2081",
+  "url": "https://doi.org/10.68598/mjamr.2081",
+  "found_on": "Metropolitan Journal of Academic Multidisciplinary Research",
+  "abstract_inverted_index": {
+    "The": [
+      0,
+      25,
+      64,
+      112,
+      182,
+      248
+    ],
+    "study": [
+      1,
+      26,
+      249
+    ],
+    "examined": [
+      2
+    ],
+    "the": [
+      3,
+      14,
+      30,
+      48,
+      122,
+      174,
+      242,
+      263
+    ],
+    "relationship": [
+      4,
+      147
+    ],
+    "between": [
+      5,
+      148
+    ],
+    "employee": [
+      6,
+      149,
+      167,
+      200,
+      252
+    ],
+    "skills": [
+      7,
+      124,
+      150,
+      168,
+      201,
+      225,
+      253
+    ],
+    "and": [
+      8,
+      10,
+      39,
+      43,
+      91,
+      103,
+      144,
+      151,
+      153,
+      169,
+      187,
+      202,
+      222,
+      241,
+      254,
+      278
+    ],
+    "competencies": [
+      9,
+      152,
+      170,
+      203,
+      255,
+      285
+    ],
+    "service": [
+      11,
+      154,
+      177,
+      209,
+      260
+    ],
+    "delivery": [
+      12,
+      49,
+      155,
+      178,
+      261
+    ],
+    "in": [
+      13,
+      176,
+      199,
+      208,
+      235,
+      262,
+      289
+    ],
+    "Uganda": [
+      15,
+      69,
+      264
+    ],
+    "Prisons": [
+      16,
+      70,
+      265
+    ],
+    "Service,": [
+      17
+    ],
+    "with": [
+      18,
+      129,
+      206
+    ],
+    "specific": [
+      19
+    ],
+    "focus": [
+      20
+    ],
+    "on": [
+      21
+    ],
+    "Luzira": [
+      22
+    ],
+    "Upper": [
+      23
+    ],
+    "Prison.": [
+      24
+    ],
+    "was": [
+      27,
+      58,
+      80,
+      185
+    ],
+    "guided": [
+      28
+    ],
+    "by": [
+      29
+    ],
+    "need": [
+      31
+    ],
+    "to": [
+      32,
+      47,
+      125,
+      135,
+      259,
+      281
+    ],
+    "establish": [
+      33
+    ],
+    "how": [
+      34
+    ],
+    "employees’": [
+      35
+    ],
+    "technical": [
+      36
+    ],
+    "skills,": [
+      37
+    ],
+    "communication": [
+      38
+    ],
+    "interpersonal": [
+      40
+    ],
+    "competencies,": [
+      41,
+      238
+    ],
+    "problem-solving": [
+      42
+    ],
+    "decision-making": [
+      44
+    ],
+    "abilities": [
+      45
+    ],
+    "contributed": [
+      46
+    ],
+    "of": [
+      50,
+      77,
+      173,
+      245
+    ],
+    "correctional": [
+      51
+    ],
+    "services.": [
+      52
+    ],
+    "A": [
+      53
+    ],
+    "cross-sectional": [
+      54
+    ],
+    "correlational": [
+      55
+    ],
+    "research": [
+      56
+    ],
+    "design": [
+      57
+    ],
+    "adopted": [
+      59
+    ],
+    "using": [
+      60,
+      82,
+      88,
+      98
+    ],
+    "a": [
+      61,
+      75,
+      141
+    ],
+    "mixed-methods": [
+      62
+    ],
+    "approach.": [
+      63
+    ],
+    "target": [
+      65
+    ],
+    "population": [
+      66
+    ],
+    "comprised": [
+      67
+    ],
+    "148": [
+      68
+    ],
+    "Service": [
+      71
+    ],
+    "officers,": [
+      72
+    ],
+    "from": [
+      73,
+      133
+    ],
+    "whom": [
+      74
+    ],
+    "sample": [
+      76
+    ],
+    "108": [
+      78
+    ],
+    "respondents": [
+      79,
+      116
+    ],
+    "selected": [
+      81
+    ],
+    "Yamane’s": [
+      83
+    ],
+    "formula.": [
+      84
+    ],
+    "Data": [
+      85
+    ],
+    "were": [
+      86,
+      96,
+      109,
+      204,
+      226,
+      256,
+      286
+    ],
+    "collected": [
+      87
+    ],
+    "structured": [
+      89
+    ],
+    "questionnaires": [
+      90
+    ],
+    "semi-structured": [
+      92
+    ],
+    "interviews.": [
+      93
+    ],
+    "Quantitative": [
+      94
+    ],
+    "data": [
+      95,
+      108
+    ],
+    "analysed": [
+      97,
+      110
+    ],
+    "descriptive": [
+      99
+    ],
+    "statistics,": [
+      100
+    ],
+    "Pearson": [
+      101,
+      137
+    ],
+    "correlation": [
+      102,
+      138
+    ],
+    "regression": [
+      104,
+      183
+    ],
+    "analysis,": [
+      105
+    ],
+    "while": [
+      106
+    ],
+    "qualitative": [
+      107
+    ],
+    "thematically.": [
+      111
+    ],
+    "findings": [
+      113,
+      212
+    ],
+    "revealed": [
+      114,
+      214
+    ],
+    "that": [
+      115,
+      119,
+      166,
+      197,
+      215,
+      251,
+      283
+    ],
+    "generally": [
+      117
+    ],
+    "agreed": [
+      118
+    ],
+    "they": [
+      120
+    ],
+    "possessed": [
+      121
+    ],
+    "necessary": [
+      123
+    ],
+    "perform": [
+      126
+    ],
+    "their": [
+      127
+    ],
+    "duties,": [
+      128
+    ],
+    "mean": [
+      130
+    ],
+    "scores": [
+      131
+    ],
+    "ranging": [
+      132
+    ],
+    "3.38": [
+      134
+    ],
+    "3.51.": [
+      136
+    ],
+    "analysis": [
+      139,
+      163
+    ],
+    "established": [
+      140
+    ],
+    "strong,": [
+      142
+    ],
+    "positive": [
+      143,
+      186
+    ],
+    "statistically": [
+      145,
+      188
+    ],
+    "significant": [
+      146,
+      189
+    ],
+    "(r": [
+      156
+    ],
+    "=": [
+      157,
+      160,
+      180,
+      191,
+      194
+    ],
+    "0.827,": [
+      158,
+      192
+    ],
+    "p": [
+      159,
+      193
+    ],
+    "0.000).": [
+      161
+    ],
+    "Regression": [
+      162
+    ],
+    "further": [
+      164,
+      213
+    ],
+    "indicated": [
+      165
+    ],
+    "explained": [
+      171
+    ],
+    "68.3%": [
+      172
+    ],
+    "variations": [
+      175
+    ],
+    "(R²": [
+      179
+    ],
+    "0.683).": [
+      181
+    ],
+    "coefficient": [
+      184
+    ],
+    "(β": [
+      190
+    ],
+    "0.000),": [
+      195
+    ],
+    "demonstrating": [
+      196
+    ],
+    "improvements": [
+      198,
+      207
+    ],
+    "associated": [
+      205
+    ],
+    "delivery.": [
+      210
+    ],
+    "Qualitative": [
+      211
+    ],
+    "technical,": [
+      216
+    ],
+    "communication,": [
+      217
+    ],
+    "counselling,": [
+      218
+    ],
+    "conflict-resolution,": [
+      219
+    ],
+    "security": [
+      220
+    ],
+    "management": [
+      221
+    ],
+    "emergency": [
+      223
+    ],
+    "response": [
+      224
+    ],
+    "essential": [
+      227
+    ],
+    "for": [
+      228
+    ],
+    "effective": [
+      229
+    ],
+    "prison": [
+      230,
+      291
+    ],
+    "operations.": [
+      231,
+      292
+    ],
+    "However,": [
+      232
+    ],
+    "gaps": [
+      233
+    ],
+    "remained": [
+      234
+    ],
+    "specialised": [
+      236
+    ],
+    "rehabilitation": [
+      237
+    ],
+    "professional": [
+      239
+    ],
+    "development": [
+      240
+    ],
+    "practical": [
+      243
+    ],
+    "application": [
+      244
+    ],
+    "acquired": [
+      246,
+      284
+    ],
+    "skills.": [
+      247
+    ],
+    "concluded": [
+      250
+    ],
+    "significantly": [
+      257
+    ],
+    "related": [
+      258
+    ],
+    "Service.": [
+      266
+    ],
+    "It": [
+      267
+    ],
+    "recommended": [
+      268
+    ],
+    "conducting": [
+      269
+    ],
+    "regular": [
+      270
+    ],
+    "training": [
+      271,
+      276
+    ],
+    "needs": [
+      272
+    ],
+    "assessments,": [
+      273
+    ],
+    "strengthening": [
+      274
+    ],
+    "role-specific": [
+      275
+    ],
+    "programmes": [
+      277
+    ],
+    "establishing": [
+      279
+    ],
+    "mechanisms": [
+      280
+    ],
+    "ensure": [
+      282
+    ],
+    "effectively": [
+      287
+    ],
+    "applied": [
+      288
+    ],
+    "daily": [
+      290
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-12T1749Z",
+    "discovered_on": "2026-12-12",
+    "source": "openalex",
+    "facet": "F5",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22digital+literacy%22+OR+%22digital+skills%22+OR+%22digital+competence%22+OR+%22employee+training%22+OR+%22technology+acceptance%22+OR+%22technology+adoption%22+OR+%22knowledge+management%22+OR+intranet+OR+%22digitale+Kompetenz%22+OR+%22digitale+Kompetenzen%22+OR+Wissensmanagement%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-12-05%2Cto_publication_date%3A2026-12-12%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "not_met",
+      "facet": "not_met",
+      "impact": "met",
+      "digital_lever": "not_met"
+    },
+    "exclusion_signals": [
+      "wrong_population"
+    ],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

@@ -1,0 +1,697 @@
+{
+  "id": "C-W7249883467",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7249883467",
+  "title": "DIGITALIZATION AND LABOUR MARKET PARAMETERS IN ATYRAU REGION",
+  "authors": [
+    "A. B. Jetpissova",
+    "K. N. Nursultanova",
+    "R. S. Utaliyeva",
+    "B.B. Korgan"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-06",
+  "type": "article",
+  "language": "en",
+  "doi": "10.47649/vau.26.v82.i3.29",
+  "url": "https://doi.org/10.47649/vau.26.v82.i3.29",
+  "found_on": "«Вестник Атырауского университета имени Халела Досмухамедова»",
+  "abstract_inverted_index": {
+    "This": [
+      0
+    ],
+    "article": [
+      1
+    ],
+    "analyses": [
+      2
+    ],
+    "changes": [
+      3,
+      217,
+      253
+    ],
+    "in": [
+      4,
+      12,
+      15,
+      114,
+      133,
+      138,
+      142,
+      157,
+      200,
+      218,
+      243,
+      255,
+      267
+    ],
+    "the": [
+      5,
+      29,
+      39,
+      50,
+      60,
+      77,
+      111,
+      127,
+      130,
+      143,
+      152,
+      158,
+      178,
+      219,
+      233,
+      257,
+      268,
+      272
+    ],
+    "digital": [
+      6,
+      58,
+      220
+    ],
+    "environment": [
+      7,
+      221
+    ],
+    "and": [
+      8,
+      25,
+      72,
+      76,
+      96,
+      108,
+      207,
+      222,
+      228,
+      254,
+      278
+    ],
+    "labor": [
+      9
+    ],
+    "market": [
+      10
+    ],
+    "parameters": [
+      11
+    ],
+    "Atyrau": [
+      13,
+      212
+    ],
+    "Region": [
+      14
+    ],
+    "2020-": [
+      16
+    ],
+    "2024.": [
+      17,
+      139
+    ],
+    "The": [
+      18,
+      45,
+      55,
+      87,
+      105,
+      214,
+      239,
+      263
+    ],
+    "aim": [
+      19
+    ],
+    "is": [
+      20,
+      187,
+      197,
+      208
+    ],
+    "to": [
+      21,
+      126,
+      210,
+      270,
+      274
+    ],
+    "describe": [
+      22
+    ],
+    "regional": [
+      23,
+      247
+    ],
+    "dynamics": [
+      24
+    ],
+    "compare": [
+      26
+    ],
+    "them": [
+      27
+    ],
+    "with": [
+      28,
+      64,
+      102,
+      189,
+      203
+    ],
+    "national": [
+      30,
+      112
+    ],
+    "level": [
+      31,
+      113
+    ],
+    "when": [
+      32
+    ],
+    "official": [
+      33
+    ],
+    "statistics": [
+      34
+    ],
+    "do": [
+      35
+    ],
+    "not": [
+      36,
+      136,
+      198,
+      225
+    ],
+    "directly": [
+      37
+    ],
+    "record": [
+      38
+    ],
+    "adoption": [
+      40
+    ],
+    "of": [
+      41,
+      52,
+      62,
+      79,
+      85,
+      216,
+      235,
+      259,
+      282
+    ],
+    "artificial": [
+      42
+    ],
+    "intelligence": [
+      43
+    ],
+    "(AI).": [
+      44
+    ],
+    "study": [
+      46,
+      56,
+      88
+    ],
+    "uses": [
+      47,
+      57
+    ],
+    "data": [
+      48,
+      230
+    ],
+    "from": [
+      49
+    ],
+    "Bureau": [
+      51
+    ],
+    "National": [
+      53
+    ],
+    "Statistics.": [
+      54
+    ],
+    "literacy,": [
+      59
+    ],
+    "number": [
+      61
+    ],
+    "organizations": [
+      63
+    ],
+    "automated": [
+      65
+    ],
+    "internal": [
+      66
+    ],
+    "business": [
+      67,
+      121
+    ],
+    "processes,": [
+      68
+    ],
+    "expenditure": [
+      69,
+      116,
+      134,
+      184
+    ],
+    "on": [
+      70
+    ],
+    "information": [
+      71
+    ],
+    "communication": [
+      73,
+      80
+    ],
+    "technologies": [
+      74
+    ],
+    "(ICT),": [
+      75
+    ],
+    "volume": [
+      78
+    ],
+    "services": [
+      81
+    ],
+    "as": [
+      82,
+      160
+    ],
+    "proxy": [
+      83
+    ],
+    "indicators": [
+      84
+    ],
+    "digitalization.": [
+      86
+    ],
+    "applies": [
+      89
+    ],
+    "base": [
+      90
+    ],
+    "indices,": [
+      91
+    ],
+    "location": [
+      92
+    ],
+    "quotients,": [
+      93
+    ],
+    "rank": [
+      94
+    ],
+    "correlation,": [
+      95
+    ],
+    "panel": [
+      97,
+      248
+    ],
+    "regression": [
+      98
+    ],
+    "across": [
+      99
+    ],
+    "Kazakhstan's": [
+      100
+    ],
+    "regions": [
+      101
+    ],
+    "comparable": [
+      103,
+      246
+    ],
+    "boundaries.": [
+      104
+    ],
+    "region": [
+      106,
+      144,
+      204
+    ],
+    "consistently": [
+      107
+    ],
+    "substantially": [
+      109
+    ],
+    "exceeds": [
+      110
+    ],
+    "ICT": [
+      115,
+      183
+    ],
+    "per": [
+      117,
+      185
+    ],
+    "employee,": [
+      118
+    ],
+    "whereas": [
+      119
+    ],
+    "its": [
+      120
+    ],
+    "process": [
+      122
+    ],
+    "automation": [
+      123
+    ],
+    "prevalence": [
+      124
+    ],
+    "corresponds": [
+      125
+    ],
+    "median": [
+      128
+    ],
+    "region;": [
+      129
+    ],
+    "2023": [
+      131
+    ],
+    "surge": [
+      132
+    ],
+    "did": [
+      135
+    ],
+    "continue": [
+      137
+    ],
+    "Total": [
+      140
+    ],
+    "employment": [
+      141,
+      223,
+      261
+    ],
+    "grew": [
+      145
+    ],
+    "at": [
+      146
+    ],
+    "a": [
+      147,
+      161,
+      201,
+      245
+    ],
+    "stable": [
+      148
+    ],
+    "unemployment": [
+      149
+    ],
+    "rate;": [
+      150
+    ],
+    "however,": [
+      151
+    ],
+    "payroll": [
+      153,
+      191
+    ],
+    "headcount": [
+      154,
+      192
+    ],
+    "declined,": [
+      155
+    ],
+    "unlike": [
+      156
+    ],
+    "country": [
+      159
+    ],
+    "whole,": [
+      162
+    ],
+    "while": [
+      163
+    ],
+    "self-employment": [
+      164
+    ],
+    "increased": [
+      165
+    ],
+    "markedly.": [
+      166
+    ],
+    "Real": [
+      167
+    ],
+    "wage": [
+      168
+    ],
+    "growth": [
+      169
+    ],
+    "proved": [
+      170
+    ],
+    "unstable.": [
+      171
+    ],
+    "A": [
+      172
+    ],
+    "cross-regional": [
+      173
+    ],
+    "test": [
+      174
+    ],
+    "showed": [
+      175
+    ],
+    "that,": [
+      176
+    ],
+    "outside": [
+      177
+    ],
+    "two": [
+      179,
+      260
+    ],
+    "largest": [
+      180
+    ],
+    "cities,": [
+      181
+    ],
+    "higher": [
+      182
+    ],
+    "employee": [
+      186
+    ],
+    "associated": [
+      188
+    ],
+    "weaker": [
+      190
+    ],
+    "dynamics.": [
+      193
+    ],
+    "However,": [
+      194
+    ],
+    "this": [
+      195
+    ],
+    "association": [
+      196
+    ],
+    "confirmed": [
+      199
+    ],
+    "model": [
+      202
+    ],
+    "fixed": [
+      205
+    ],
+    "effects": [
+      206
+    ],
+    "sensitive": [
+      209
+    ],
+    "excluding": [
+      211
+    ],
+    "Region.": [
+      213
+    ],
+    "simultaneity": [
+      215
+    ],
+    "does": [
+      224
+    ],
+    "imply": [
+      226
+    ],
+    "causality,": [
+      227
+    ],
+    "aggregate": [
+      229
+    ],
+    "cannot": [
+      231
+    ],
+    "establish": [
+      232
+    ],
+    "effect": [
+      234
+    ],
+    "digitalization": [
+      236
+    ],
+    "or": [
+      237
+    ],
+    "AI.": [
+      238
+    ],
+    "scientific": [
+      240
+    ],
+    "novelty": [
+      241
+    ],
+    "lies": [
+      242,
+      266
+    ],
+    "constructing": [
+      244
+    ],
+    "that": [
+      249
+    ],
+    "accounts": [
+      250
+    ],
+    "for": [
+      251
+    ],
+    "administrative-territorial": [
+      252
+    ],
+    "identifying": [
+      256
+    ],
+    "divergence": [
+      258
+    ],
+    "measures.": [
+      262
+    ],
+    "practical": [
+      264
+    ],
+    "significance": [
+      265
+    ],
+    "potential": [
+      269
+    ],
+    "use": [
+      271
+    ],
+    "results": [
+      273
+    ],
+    "plan": [
+      275
+    ],
+    "retraining": [
+      276
+    ],
+    "programs": [
+      277
+    ],
+    "develop": [
+      279
+    ],
+    "statistical": [
+      280
+    ],
+    "observations": [
+      281
+    ],
+    "AI": [
+      283
+    ],
+    "use.": [
+      284
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-12T1749Z",
+    "discovered_on": "2026-12-12",
+    "source": "openalex",
+    "facet": "F5",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22digital+literacy%22+OR+%22digital+skills%22+OR+%22digital+competence%22+OR+%22employee+training%22+OR+%22technology+acceptance%22+OR+%22technology+adoption%22+OR+%22knowledge+management%22+OR+intranet+OR+%22digitale+Kompetenz%22+OR+%22digitale+Kompetenzen%22+OR+Wissensmanagement%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-12-05%2Cto_publication_date%3A2026-12-12%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "not_met",
+      "facet": "unclear",
+      "impact": "not_met",
+      "digital_lever": "not_met"
+    },
+    "exclusion_signals": [],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

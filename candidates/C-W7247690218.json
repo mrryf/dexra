@@ -1,0 +1,646 @@
+{
+  "id": "C-W7247690218",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7247690218",
+  "title": "From Workforce to WorkTech: Reimagining Human Resource Management in the Digital Transformation Era",
+  "authors": [
+    "Neha Bajaj",
+    "Ridhi Khattar"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-08",
+  "type": "book-chapter",
+  "language": "en",
+  "doi": "10.2991/978-94-6239-869-6_31",
+  "url": "https://doi.org/10.2991/978-94-6239-869-6_31",
+  "found_on": "Advances in economics, business and management research/Advances in Economics, Business and Management Research",
+  "abstract_inverted_index": {
+    "Digital": [
+      0
+    ],
+    "transformation": [
+      1
+    ],
+    "has": [
+      2
+    ],
+    "accelerated": [
+      3
+    ],
+    "at": [
+      4
+    ],
+    "a": [
+      5,
+      76,
+      95,
+      154,
+      206,
+      211,
+      234
+    ],
+    "rapid": [
+      6
+    ],
+    "pace,": [
+      7
+    ],
+    "transforming": [
+      8
+    ],
+    "the": [
+      9,
+      17,
+      32,
+      35,
+      41,
+      195,
+      228,
+      238
+    ],
+    "very": [
+      10
+    ],
+    "nature": [
+      11,
+      18
+    ],
+    "of": [
+      12,
+      19,
+      34,
+      51,
+      106,
+      176,
+      237
+    ],
+    "organisations,": [
+      13
+    ],
+    "work": [
+      14
+    ],
+    "modes": [
+      15
+    ],
+    "and": [
+      16,
+      38,
+      103,
+      124,
+      128,
+      145,
+      169,
+      180,
+      200,
+      221,
+      243
+    ],
+    "HRM": [
+      20,
+      86,
+      209,
+      232
+    ],
+    "(Human": [
+      21
+    ],
+    "Resource": [
+      22
+    ],
+    "Management).": [
+      23
+    ],
+    "The": [
+      24,
+      225
+    ],
+    "conventional": [
+      25
+    ],
+    "HRM,": [
+      26
+    ],
+    "which": [
+      27,
+      67
+    ],
+    "is": [
+      28,
+      44,
+      90,
+      113,
+      174
+    ],
+    "mostly": [
+      29
+    ],
+    "based": [
+      30
+    ],
+    "on": [
+      31,
+      39,
+      158,
+      231
+    ],
+    "efficiency": [
+      33
+    ],
+    "human": [
+      36,
+      42
+    ],
+    "workforce": [
+      37,
+      81,
+      130
+    ],
+    "managing": [
+      40
+    ],
+    "resource,": [
+      43
+    ],
+    "now": [
+      45
+    ],
+    "transitioning": [
+      46
+    ],
+    "to": [
+      47,
+      83,
+      109,
+      202,
+      218,
+      240
+    ],
+    "an": [
+      48,
+      100
+    ],
+    "integrated": [
+      49
+    ],
+    "ecosystem": [
+      50
+    ],
+    "advanced": [
+      52
+    ],
+    "technologies": [
+      53
+    ],
+    "including": [
+      54,
+      188
+    ],
+    "artificial": [
+      55
+    ],
+    "intelligence": [
+      56
+    ],
+    "(AI),": [
+      57
+    ],
+    "automation,": [
+      58
+    ],
+    "cloud": [
+      59
+    ],
+    "computing,": [
+      60
+    ],
+    "people": [
+      61,
+      163
+    ],
+    "analytics,": [
+      62,
+      164
+    ],
+    "digital": [
+      63,
+      88,
+      161,
+      189
+    ],
+    "collaboration": [
+      64
+    ],
+    "platforms": [
+      65
+    ],
+    "etc.": [
+      66
+    ],
+    "can": [
+      68
+    ],
+    "be": [
+      69
+    ],
+    "termed": [
+      70
+    ],
+    "as": [
+      71
+    ],
+    "WorkTech.": [
+      72
+    ],
+    "In": [
+      73
+    ],
+    "this": [
+      74
+    ],
+    "paper,": [
+      75
+    ],
+    "paradigm": [
+      77
+    ],
+    "shift": [
+      78,
+      207
+    ],
+    "from": [
+      79
+    ],
+    "traditional": [
+      80
+    ],
+    "management": [
+      82,
+      247
+    ],
+    "WorkTech": [
+      84,
+      112,
+      173,
+      241
+    ],
+    "enabled": [
+      85
+    ],
+    "in": [
+      87,
+      148,
+      208
+    ],
+    "era": [
+      89
+    ],
+    "discussed.": [
+      91
+    ],
+    "This": [
+      92,
+      204
+    ],
+    "study": [
+      93,
+      226
+    ],
+    "employs": [
+      94
+    ],
+    "qualitative": [
+      96
+    ],
+    "conceptual": [
+      97
+    ],
+    "approach": [
+      98
+    ],
+    "using": [
+      99
+    ],
+    "integrative": [
+      101
+    ],
+    "review": [
+      102
+    ],
+    "thematic": [
+      104
+    ],
+    "synthesis": [
+      105
+    ],
+    "secondary": [
+      107
+    ],
+    "literature": [
+      108,
+      230
+    ],
+    "explore": [
+      110
+    ],
+    "how": [
+      111
+    ],
+    "changing": [
+      114
+    ],
+    "five": [
+      115,
+      159
+    ],
+    "key": [
+      116
+    ],
+    "HR": [
+      117
+    ],
+    "processes:": [
+      118
+    ],
+    "talent": [
+      119,
+      223
+    ],
+    "acquisition,": [
+      120
+    ],
+    "performance": [
+      121
+    ],
+    "management,": [
+      122
+    ],
+    "learning": [
+      123
+    ],
+    "development,": [
+      125
+    ],
+    "employee": [
+      126,
+      170
+    ],
+    "engagement,": [
+      127
+    ],
+    "strategic": [
+      129,
+      155,
+      213
+    ],
+    "planning.": [
+      131
+    ],
+    "It": [
+      132,
+      152
+    ],
+    "claims": [
+      133
+    ],
+    "that": [
+      134
+    ],
+    "technology": [
+      135
+    ],
+    "integration": [
+      136
+    ],
+    "boosts": [
+      137
+    ],
+    "operational": [
+      138
+    ],
+    "efficiency,": [
+      139
+    ],
+    "organisational": [
+      140
+    ],
+    "agility,": [
+      141
+    ],
+    "data-driven": [
+      142
+    ],
+    "decision": [
+      143
+    ],
+    "making": [
+      144
+    ],
+    "trust-based": [
+      146
+    ],
+    "leadership": [
+      147
+    ],
+    "digitally": [
+      149
+    ],
+    "evolving": [
+      150
+    ],
+    "environments.": [
+      151
+    ],
+    "outlines": [
+      153
+    ],
+    "WorkTech-HRM": [
+      156
+    ],
+    "model": [
+      157
+    ],
+    "pillars:": [
+      160
+    ],
+    "infrastructure,": [
+      162
+    ],
+    "continuous": [
+      165
+    ],
+    "reskilling,": [
+      166
+    ],
+    "ethical": [
+      167
+    ],
+    "governance,": [
+      168
+    ],
+    "experience": [
+      171
+    ],
+    "design.": [
+      172
+    ],
+    "full": [
+      175
+    ],
+    "possibilities": [
+      177
+    ],
+    "for": [
+      178,
+      197,
+      246
+    ],
+    "innovation": [
+      179
+    ],
+    "competitiveness,": [
+      181
+    ],
+    "but": [
+      182
+    ],
+    "it": [
+      183
+    ],
+    "also": [
+      184
+    ],
+    "carries": [
+      185
+    ],
+    "some": [
+      186
+    ],
+    "risks,": [
+      187
+    ],
+    "skills": [
+      190
+    ],
+    "gaps,": [
+      191
+    ],
+    "data": [
+      192
+    ],
+    "privacy": [
+      193
+    ],
+    "issues,": [
+      194
+    ],
+    "potential": [
+      196
+    ],
+    "algorithmic": [
+      198
+    ],
+    "bias,": [
+      199
+    ],
+    "resistance": [
+      201
+    ],
+    "change.": [
+      203
+    ],
+    "marks": [
+      205
+    ],
+    "towards": [
+      210
+    ],
+    "technology-driven": [
+      212
+    ],
+    "business": [
+      214
+    ],
+    "partner,": [
+      215
+    ],
+    "enabling": [
+      216
+    ],
+    "organisations": [
+      217
+    ],
+    "create": [
+      219
+    ],
+    "resilient": [
+      220
+    ],
+    "future-ready": [
+      222
+    ],
+    "ecosystems.": [
+      224
+    ],
+    "enriches": [
+      227
+    ],
+    "growing": [
+      229
+    ],
+    "with": [
+      233
+    ],
+    "systematic": [
+      235
+    ],
+    "framework": [
+      236
+    ],
+    "Workforce": [
+      239
+    ],
+    "transition": [
+      242
+    ],
+    "actionable": [
+      244
+    ],
+    "suggestions": [
+      245
+    ],
+    "transition.": [
+      248
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-12T1749Z",
+    "discovered_on": "2026-12-12",
+    "source": "openalex",
+    "facet": "F5",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22digital+literacy%22+OR+%22digital+skills%22+OR+%22digital+competence%22+OR+%22employee+training%22+OR+%22technology+acceptance%22+OR+%22technology+adoption%22+OR+%22knowledge+management%22+OR+intranet+OR+%22digitale+Kompetenz%22+OR+%22digitale+Kompetenzen%22+OR+Wissensmanagement%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-12-05%2Cto_publication_date%3A2026-12-12%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "unclear",
+      "facet": "met",
+      "impact": "unclear",
+      "digital_lever": "unclear"
+    },
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Recommend rejection",
+    "reason": "This is a conceptual review of how an ecosystem of HR technology (AI, automation, people analytics, collaboration platforms) changes five HR processes and what a WorkTech-based HRM model should look like. The criterion that tips it is digital_lever. The subject is HR systems, HR processes and people analytics, which the scope excludes, and the remedy test puts the remedy in HR measures such as reskilling, governance and management transition, not in the tools the employees are given. The study also doesn't examine a psychological, performance or usage effect on employees at work. Engagement and digital skills gaps appear only as HR topics, which matches the unclear work_context and impact verdicts from screening. No caution applies: the work is a literature synthesis with no sample."
+  },
+  "decision": {
+    "status": "Rejected",
+    "decided_by": "mrryf",
+    "decided_on": "2026-12-12",
+    "note": "Not approved in the checklist of pull request #33."
+  }
+}

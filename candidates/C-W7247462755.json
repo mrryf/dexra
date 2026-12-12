@@ -1,0 +1,923 @@
+{
+  "id": "C-W7247462755",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7247462755",
+  "title": "Effect of Training on Employee Performance in Thrift and Credit Cooperatives in Kaduna State",
+  "authors": [
+    "Babangida Isyaku",
+    "Theresa U. Anigbogu"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-05",
+  "type": "article",
+  "language": "en",
+  "doi": null,
+  "url": "https://semantjournals.org/index.php/AJCM/article/view/4564",
+  "found_on": "American Journal of Corporate Management",
+  "abstract_inverted_index": {
+    "Thrift": [
+      0
+    ],
+    "and": [
+      1,
+      18,
+      45,
+      60,
+      86,
+      109,
+      140,
+      156,
+      166,
+      202,
+      220,
+      345,
+      369,
+      393,
+      402,
+      406
+    ],
+    "credit": [
+      2,
+      21,
+      87,
+      141
+    ],
+    "cooperatives": [
+      3,
+      88,
+      142,
+      382
+    ],
+    "depend": [
+      4
+    ],
+    "on": [
+      5,
+      75,
+      112
+    ],
+    "capable": [
+      6
+    ],
+    "employees": [
+      7,
+      40,
+      137
+    ],
+    "to": [
+      8,
+      33,
+      50,
+      81,
+      131,
+      162
+    ],
+    "deliver": [
+      9
+    ],
+    "reliable": [
+      10
+    ],
+    "financial": [
+      11
+    ],
+    "services,": [
+      12
+    ],
+    "maintain": [
+      13
+    ],
+    "accurate": [
+      14
+    ],
+    "records,": [
+      15
+    ],
+    "mobilise": [
+      16
+    ],
+    "savings,": [
+      17
+    ],
+    "meet": [
+      19
+    ],
+    "members’": [
+      20
+    ],
+    "needs.": [
+      22
+    ],
+    "Yet": [
+      23
+    ],
+    "training": [
+      24,
+      78,
+      99,
+      102,
+      104,
+      110,
+      192,
+      195,
+      197,
+      203,
+      216,
+      301,
+      371,
+      385,
+      389,
+      404
+    ],
+    "in": [
+      25,
+      84,
+      89,
+      143,
+      250,
+      260,
+      351
+    ],
+    "these": [
+      26
+    ],
+    "institutions": [
+      27
+    ],
+    "may": [
+      28,
+      53
+    ],
+    "be": [
+      29,
+      54
+    ],
+    "irregular,": [
+      30
+    ],
+    "poorly": [
+      31
+    ],
+    "matched": [
+      32
+    ],
+    "job": [
+      34
+    ],
+    "requirements,": [
+      35
+    ],
+    "or": [
+      36
+    ],
+    "insufficiently": [
+      37
+    ],
+    "evaluated.": [
+      38
+    ],
+    "When": [
+      39
+    ],
+    "do": [
+      41
+    ],
+    "not": [
+      42
+    ],
+    "receive": [
+      43
+    ],
+    "appropriate": [
+      44
+    ],
+    "effective": [
+      46
+    ],
+    "training,": [
+      47,
+      68,
+      108,
+      201
+    ],
+    "their": [
+      48
+    ],
+    "ability": [
+      49
+    ],
+    "perform": [
+      51
+    ],
+    "productively": [
+      52
+    ],
+    "limited,": [
+      55
+    ],
+    "potentially": [
+      56
+    ],
+    "affecting": [
+      57
+    ],
+    "service": [
+      58
+    ],
+    "delivery": [
+      59
+    ],
+    "cooperative": [
+      61
+    ],
+    "effectiveness.": [
+      62
+    ],
+    "Despite": [
+      63
+    ],
+    "the": [
+      64,
+      96,
+      188,
+      206,
+      251,
+      319,
+      349
+    ],
+    "importance": [
+      65
+    ],
+    "of": [
+      66,
+      98,
+      107,
+      138,
+      200,
+      233,
+      271,
+      287,
+      300,
+      305,
+      348
+    ],
+    "employee": [
+      67,
+      82,
+      113,
+      117,
+      225,
+      352,
+      376
+    ],
+    "there": [
+      69
+    ],
+    "is": [
+      70,
+      372
+    ],
+    "a": [
+      71,
+      122,
+      147,
+      231,
+      247,
+      257,
+      269,
+      285,
+      303
+    ],
+    "need": [
+      72
+    ],
+    "for": [
+      73,
+      125
+    ],
+    "evidence": [
+      74
+    ],
+    "how": [
+      76
+    ],
+    "specific": [
+      77
+    ],
+    "features": [
+      79
+    ],
+    "relate": [
+      80
+    ],
+    "productivity": [
+      83,
+      184,
+      353
+    ],
+    "thrift": [
+      85,
+      139
+    ],
+    "Kaduna": [
+      90,
+      144
+    ],
+    "State.": [
+      91
+    ],
+    "This": [
+      92
+    ],
+    "study": [
+      93,
+      120,
+      379
+    ],
+    "therefore": [
+      94
+    ],
+    "examined": [
+      95
+    ],
+    "effect": [
+      97
+    ],
+    "needs": [
+      100,
+      193,
+      228,
+      386
+    ],
+    "assessment,": [
+      101,
+      194
+    ],
+    "frequency,": [
+      103,
+      196
+    ],
+    "methods,": [
+      105,
+      198,
+      395
+    ],
+    "relevance": [
+      106,
+      199,
+      299
+    ],
+    "quality": [
+      111,
+      204,
+      317,
+      405
+    ],
+    "performance,": [
+      114
+    ],
+    "proxied": [
+      115
+    ],
+    "by": [
+      116,
+      178
+    ],
+    "productivity.": [
+      118,
+      226,
+      377
+    ],
+    "The": [
+      119,
+      168,
+      209,
+      334,
+      361,
+      378
+    ],
+    "adopted": [
+      121
+    ],
+    "quantitative": [
+      123
+    ],
+    "design": [
+      124
+    ],
+    "illustrative": [
+      126
+    ],
+    "purposes.": [
+      127
+    ],
+    "Data": [
+      128
+    ],
+    "were": [
+      129,
+      160,
+      170,
+      205
+    ],
+    "assumed": [
+      130
+    ],
+    "have": [
+      132
+    ],
+    "been": [
+      133
+    ],
+    "collected": [
+      134
+    ],
+    "from": [
+      135
+    ],
+    "389": [
+      136
+    ],
+    "State": [
+      145
+    ],
+    "using": [
+      146,
+      172
+    ],
+    "structured": [
+      148
+    ],
+    "questionnaire.": [
+      149
+    ],
+    "Descriptive": [
+      150
+    ],
+    "statistics": [
+      151
+    ],
+    "-": [
+      152,
+      159
+    ],
+    "simple": [
+      153
+    ],
+    "percentages,": [
+      154
+    ],
+    "mean,": [
+      155
+    ],
+    "standard": [
+      157
+    ],
+    "deviation": [
+      158
+    ],
+    "used": [
+      161
+    ],
+    "summarise": [
+      163
+    ],
+    "respondents’": [
+      164
+    ],
+    "characteristics": [
+      165
+    ],
+    "perceptions.": [
+      167
+    ],
+    "hypotheses": [
+      169
+    ],
+    "assessed": [
+      171
+    ],
+    "an": [
+      173
+    ],
+    "econometric": [
+      174
+    ],
+    "regression": [
+      175,
+      210
+    ],
+    "model": [
+      176,
+      335
+    ],
+    "estimated": [
+      177,
+      321
+    ],
+    "Ordinary": [
+      179
+    ],
+    "Least": [
+      180
+    ],
+    "Squares": [
+      181
+    ],
+    "(OLS).": [
+      182
+    ],
+    "Employee": [
+      183
+    ],
+    "was": [
+      185,
+      254,
+      336
+    ],
+    "specified": [
+      186
+    ],
+    "as": [
+      187
+    ],
+    "dependent": [
+      189
+    ],
+    "variable,": [
+      190
+    ],
+    "while": [
+      191,
+      298
+    ],
+    "explanatory": [
+      207
+    ],
+    "variables.": [
+      208
+    ],
+    "results": [
+      211,
+      362
+    ],
+    "indicate": [
+      212
+    ],
+    "that": [
+      213,
+      246,
+      364,
+      381
+    ],
+    "all": [
+      214
+    ],
+    "five": [
+      215
+    ],
+    "variables": [
+      217
+    ],
+    "had": [
+      218,
+      230,
+      284,
+      318
+    ],
+    "positive": [
+      219
+    ],
+    "statistically": [
+      221
+    ],
+    "significant": [
+      222,
+      338
+    ],
+    "associations": [
+      223
+    ],
+    "with": [
+      224,
+      256,
+      374,
+      399
+    ],
+    "Training": [
+      227,
+      266,
+      282,
+      316
+    ],
+    "assessment": [
+      229,
+      252
+    ],
+    "coefficient": [
+      232,
+      270,
+      286,
+      304
+    ],
+    "0.184": [
+      234
+    ],
+    "(standard": [
+      235
+    ],
+    "error": [
+      236
+    ],
+    "=": [
+      237,
+      240,
+      274,
+      277,
+      280,
+      290,
+      293,
+      296,
+      308,
+      311,
+      326,
+      329,
+      340,
+      355,
+      359
+    ],
+    "0.052;": [
+      238
+    ],
+    "t": [
+      239,
+      276,
+      292,
+      310,
+      328
+    ],
+    "3.538;": [
+      241
+    ],
+    "p": [
+      242,
+      279,
+      295,
+      313,
+      331,
+      342
+    ],
+    "<": [
+      243,
+      314,
+      332,
+      343
+    ],
+    "0.001),": [
+      244
+    ],
+    "suggesting": [
+      245
+    ],
+    "one-unit": [
+      248
+    ],
+    "increase": [
+      249,
+      259
+    ],
+    "measure": [
+      253
+    ],
+    "associated": [
+      255,
+      373
+    ],
+    "0.184-unit": [
+      258
+    ],
+    "productivity,": [
+      261
+    ],
+    "holding": [
+      262
+    ],
+    "other": [
+      263
+    ],
+    "factors": [
+      264
+    ],
+    "constant.": [
+      265
+    ],
+    "frequency": [
+      267
+    ],
+    "recorded": [
+      268
+    ],
+    "0.126": [
+      272
+    ],
+    "(SE": [
+      273,
+      289,
+      307,
+      325
+    ],
+    "0.048;": [
+      275
+    ],
+    "2.625;": [
+      278
+    ],
+    "0.009).": [
+      281
+    ],
+    "methods": [
+      283
+    ],
+    "0.153": [
+      288
+    ],
+    "0.057;": [
+      291
+    ],
+    "2.684;": [
+      294
+    ],
+    "0.008),": [
+      297
+    ],
+    "produced": [
+      302
+    ],
+    "0.219": [
+      306
+    ],
+    "0.061;": [
+      309
+    ],
+    "3.590;": [
+      312
+    ],
+    "0.001).": [
+      315,
+      333
+    ],
+    "largest": [
+      320
+    ],
+    "coefficient,": [
+      322
+    ],
+    "at": [
+      323
+    ],
+    "0.271": [
+      324
+    ],
+    "0.064;": [
+      327
+    ],
+    "4.234;": [
+      330
+    ],
+    "jointly": [
+      337
+    ],
+    "(F": [
+      339
+    ],
+    "46.72;": [
+      341
+    ],
+    "0.001)": [
+      344
+    ],
+    "explained": [
+      346
+    ],
+    "37.8%": [
+      347
+    ],
+    "variation": [
+      350
+    ],
+    "(R²": [
+      354
+    ],
+    "0.378;": [
+      356
+    ],
+    "adjusted": [
+      357
+    ],
+    "R²": [
+      358
+    ],
+    "0.370).": [
+      360
+    ],
+    "suggest": [
+      363
+    ],
+    "better-planned,": [
+      365
+    ],
+    "more": [
+      366
+    ],
+    "frequent,": [
+      367
+    ],
+    "job-relevant,": [
+      368
+    ],
+    "higher-quality": [
+      370
+    ],
+    "improved": [
+      375
+    ],
+    "recommends": [
+      380
+    ],
+    "conduct": [
+      383
+    ],
+    "regular": [
+      384
+    ],
+    "assessments,": [
+      387
+    ],
+    "schedule": [
+      388
+    ],
+    "consistently,": [
+      390
+    ],
+    "use": [
+      391
+    ],
+    "practical": [
+      392
+    ],
+    "participatory": [
+      394
+    ],
+    "align": [
+      396
+    ],
+    "course": [
+      397
+    ],
+    "content": [
+      398
+    ],
+    "employees’": [
+      400
+    ],
+    "duties,": [
+      401
+    ],
+    "evaluate": [
+      403
+    ],
+    "workplace": [
+      407
+    ],
+    "application.": [
+      408
+    ]
+  },
+  "no_doi": true,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-12T1749Z",
+    "discovered_on": "2026-12-12",
+    "source": "openalex",
+    "facet": "F5",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22digital+literacy%22+OR+%22digital+skills%22+OR+%22digital+competence%22+OR+%22employee+training%22+OR+%22technology+acceptance%22+OR+%22technology+adoption%22+OR+%22knowledge+management%22+OR+intranet+OR+%22digitale+Kompetenz%22+OR+%22digitale+Kompetenzen%22+OR+Wissensmanagement%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-12-05%2Cto_publication_date%3A2026-12-12%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "met",
+      "facet": "not_met",
+      "impact": "met",
+      "digital_lever": "not_met"
+    },
+    "exclusion_signals": [],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

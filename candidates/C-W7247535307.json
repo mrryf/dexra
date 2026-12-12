@@ -1,0 +1,517 @@
+{
+  "id": "C-W7247535307",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7247535307",
+  "title": "EFFECT OF ARTIFICIAL INTELLIGENCE-ENABLED DECISION-MAKING ON ORGANIZATIONAL PERFORMANCE OF PHARMACEUTICAL COMPANIES IN ANAMBRA STATE",
+  "authors": [
+    "Uchenna Emmanuel MALOBI",
+    "Ikenna Chukwukamnene Unachukwu"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-07",
+  "type": "article",
+  "language": "en",
+  "doi": "10.46654/3br7jd59",
+  "url": "https://doi.org/10.46654/3br7jd59",
+  "found_on": "Global Journal of Artificial Intelligence and Technology Development",
+  "abstract_inverted_index": {
+    "This": [
+      0
+    ],
+    "study": [
+      1,
+      21,
+      51,
+      58,
+      105,
+      192
+    ],
+    "examined": [
+      2
+    ],
+    "the": [
+      3,
+      10,
+      20,
+      23,
+      41,
+      78,
+      103,
+      126,
+      131,
+      148,
+      205
+    ],
+    "effect": [
+      4,
+      24,
+      146,
+      164,
+      175,
+      187
+    ],
+    "of": [
+      5,
+      13,
+      25,
+      44,
+      68,
+      77,
+      87,
+      134,
+      151,
+      207
+    ],
+    "artificial": [
+      6,
+      195
+    ],
+    "intelligence-enabled": [
+      7,
+      196
+    ],
+    "decision-making": [
+      8,
+      197
+    ],
+    "on": [
+      9,
+      40,
+      66,
+      109,
+      147,
+      165,
+      176,
+      188
+    ],
+    "organizational": [
+      11,
+      42,
+      149,
+      166,
+      177,
+      189,
+      201
+    ],
+    "performance": [
+      12,
+      43,
+      150,
+      206
+    ],
+    "pharmaceutical": [
+      14,
+      45,
+      71,
+      80,
+      152,
+      208
+    ],
+    "companies": [
+      15,
+      46,
+      153
+    ],
+    "in": [
+      16,
+      47,
+      61,
+      154,
+      217
+    ],
+    "Anambra": [
+      17,
+      48,
+      62,
+      155
+    ],
+    "State.": [
+      18,
+      49,
+      156
+    ],
+    "Specifically,": [
+      19
+    ],
+    "determined": [
+      22
+    ],
+    "AI-enabled": [
+      26,
+      29,
+      32,
+      36,
+      140,
+      157,
+      169,
+      180,
+      218
+    ],
+    "data": [
+      27,
+      94,
+      123,
+      141
+    ],
+    "analytics,": [
+      28,
+      219
+    ],
+    "risk": [
+      30,
+      158,
+      220
+    ],
+    "assessment,": [
+      31,
+      221
+    ],
+    "demand": [
+      33,
+      170,
+      222
+    ],
+    "forecasting,": [
+      34,
+      223
+    ],
+    "and": [
+      35,
+      64,
+      107,
+      116,
+      224,
+      233
+    ],
+    "decision": [
+      37,
+      181,
+      225
+    ],
+    "support": [
+      38,
+      182,
+      226
+    ],
+    "systems": [
+      39,
+      183
+    ],
+    "The": [
+      50,
+      57,
+      73,
+      136,
+      191
+    ],
+    "adopted": [
+      52
+    ],
+    "a": [
+      53,
+      84,
+      98,
+      110,
+      144,
+      162,
+      173,
+      185
+    ],
+    "survey": [
+      54
+    ],
+    "research": [
+      55
+    ],
+    "design.": [
+      56
+    ],
+    "was": [
+      59,
+      90
+    ],
+    "conducted": [
+      60
+    ],
+    "State": [
+      63
+    ],
+    "focused": [
+      65
+    ],
+    "employees": [
+      67,
+      76,
+      89
+    ],
+    "three": [
+      69
+    ],
+    "selected": [
+      70,
+      79
+    ],
+    "companies.": [
+      72,
+      209
+    ],
+    "population": [
+      74
+    ],
+    "comprised": [
+      75
+    ],
+    "companies,": [
+      81
+    ],
+    "from": [
+      82
+    ],
+    "which": [
+      83
+    ],
+    "sample": [
+      85
+    ],
+    "size": [
+      86
+    ],
+    "250": [
+      88
+    ],
+    "purposively": [
+      91
+    ],
+    "selected.": [
+      92
+    ],
+    "Primary": [
+      93
+    ],
+    "were": [
+      95,
+      120,
+      128
+    ],
+    "collected": [
+      96
+    ],
+    "using": [
+      97
+    ],
+    "structured": [
+      99
+    ],
+    "questionnaire": [
+      100
+    ],
+    "designed": [
+      101
+    ],
+    "around": [
+      102
+    ],
+    "four": [
+      104
+    ],
+    "objectives": [
+      106
+    ],
+    "measured": [
+      108
+    ],
+    "four-point": [
+      111
+    ],
+    "Likert": [
+      112
+    ],
+    "scale.": [
+      113
+    ],
+    "Descriptive": [
+      114
+    ],
+    "statistics": [
+      115
+    ],
+    "multiple": [
+      117
+    ],
+    "regression": [
+      118
+    ],
+    "analysis": [
+      119
+    ],
+    "employed": [
+      121
+    ],
+    "for": [
+      122,
+      203
+    ],
+    "analysis,": [
+      124
+    ],
+    "while": [
+      125,
+      179
+    ],
+    "hypotheses": [
+      127
+    ],
+    "tested": [
+      129
+    ],
+    "at": [
+      130
+    ],
+    "0.05": [
+      132
+    ],
+    "level": [
+      133
+    ],
+    "significance.": [
+      135
+    ],
+    "findings": [
+      137
+    ],
+    "revealed": [
+      138
+    ],
+    "that": [
+      139,
+      194
+    ],
+    "analytics": [
+      142
+    ],
+    "had": [
+      143,
+      161,
+      172,
+      184
+    ],
+    "significant": [
+      145,
+      163,
+      174,
+      186
+    ],
+    "assessment": [
+      159
+    ],
+    "also": [
+      160
+    ],
+    "performance.": [
+      167,
+      190
+    ],
+    "Similarly,": [
+      168
+    ],
+    "forecasting": [
+      171
+    ],
+    "performance,": [
+      178
+    ],
+    "concluded": [
+      193
+    ],
+    "is": [
+      198
+    ],
+    "an": [
+      199
+    ],
+    "important": [
+      200
+    ],
+    "capability": [
+      202
+    ],
+    "improving": [
+      204
+    ],
+    "It": [
+      210
+    ],
+    "recommended,": [
+      211
+    ],
+    "among": [
+      212
+    ],
+    "other": [
+      213
+    ],
+    "things,": [
+      214
+    ],
+    "increased": [
+      215
+    ],
+    "investment": [
+      216
+    ],
+    "systems,": [
+      227
+    ],
+    "together": [
+      228
+    ],
+    "with": [
+      229
+    ],
+    "appropriate": [
+      230
+    ],
+    "employee": [
+      231
+    ],
+    "training": [
+      232
+    ],
+    "human": [
+      234
+    ],
+    "oversight.": [
+      235
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-12T1749Z",
+    "discovered_on": "2026-12-12",
+    "source": "openalex",
+    "facet": "F5",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22digital+literacy%22+OR+%22digital+skills%22+OR+%22digital+competence%22+OR+%22employee+training%22+OR+%22technology+acceptance%22+OR+%22technology+adoption%22+OR+%22knowledge+management%22+OR+intranet+OR+%22digitale+Kompetenz%22+OR+%22digitale+Kompetenzen%22+OR+Wissensmanagement%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-12-05%2Cto_publication_date%3A2026-12-12%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "met",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "unclear"
+    },
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Consider inclusion",
+    "reason": "The study surveys 250 employees of three pharmaceutical companies. It asks whether AI-enabled analytics, risk assessment, demand forecasting and decision support systems relate to the firm's organizational performance. Work context, facet F2 (AI tools) and a performance-type impact are met. The criterion that tips the value is digital_lever, which screening left unclear. The tools are provided to staff and the remedy it suggests is more tool investment plus employee training, so the remedy test places it inside the digital workplace. Two points stay open. The outcome is firm-level performance, with no psychological or individual-level effect on employees. The work looks like managerial decision-making, and the abstract does not say whether it is general office or knowledge work. Cautions: (1) Cultural cohort: the sample comes from Anambra State, Nigeria, outside Europe and North America. (2) Single industry: all companies are pharmaceutical, and the subject (AI decision tools) is fairly general, so this is not a ground for rejection. The narrow-evidence caution does not apply, because the study covers three companies and 250 respondents, not one site with a very small sample."
+  },
+  "decision": {
+    "status": "Rejected",
+    "decided_by": "mrryf",
+    "decided_on": "2026-12-12",
+    "note": "Not approved in the checklist of pull request #33."
+  }
+}

@@ -1,0 +1,716 @@
+{
+  "id": "C-W7247016055",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7247016055",
+  "title": "People, technology and the future of work on dairy farms: a perspective on emerging themes and a research agenda",
+  "authors": [
+    "Callum Eastwood",
+    "Brian T. Dela Rue"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-07",
+  "type": "article",
+  "language": "en",
+  "doi": "10.1071/an26192",
+  "url": "https://doi.org/10.1071/an26192",
+  "found_on": "Animal Production Science",
+  "abstract_inverted_index": {
+    "Context": [
+      0
+    ],
+    "Dairy": [
+      1
+    ],
+    "farm": [
+      2,
+      110
+    ],
+    "workplaces": [
+      3,
+      92
+    ],
+    "are": [
+      4,
+      48,
+      195
+    ],
+    "being": [
+      5
+    ],
+    "reshaped": [
+      6
+    ],
+    "by": [
+      7
+    ],
+    "digitalisation,": [
+      8,
+      122
+    ],
+    "artificial": [
+      9,
+      125,
+      200
+    ],
+    "intelligence,": [
+      10
+    ],
+    "labour": [
+      11
+    ],
+    "shortages,": [
+      12
+    ],
+    "demographic": [
+      13
+    ],
+    "change": [
+      14,
+      256
+    ],
+    "and": [
+      15,
+      21,
+      32,
+      45,
+      53,
+      61,
+      86,
+      118,
+      124,
+      131,
+      142,
+      154,
+      168,
+      177,
+      182,
+      185,
+      188,
+      212,
+      240,
+      244,
+      250,
+      261,
+      269
+    ],
+    "evolving": [
+      16
+    ],
+    "worker": [
+      17,
+      183
+    ],
+    "expectations.": [
+      18
+    ],
+    "However,": [
+      19
+    ],
+    "people": [
+      20
+    ],
+    "work": [
+      22,
+      111,
+      130,
+      167,
+      178,
+      233
+    ],
+    "remain": [
+      23
+    ],
+    "less": [
+      24
+    ],
+    "prominent": [
+      25
+    ],
+    "in": [
+      26,
+      50,
+      96
+    ],
+    "animal": [
+      27
+    ],
+    "production": [
+      28
+    ],
+    "research": [
+      29,
+      56,
+      193,
+      249
+    ],
+    "than": [
+      30
+    ],
+    "biophysical": [
+      31
+    ],
+    "technological": [
+      33,
+      180
+    ],
+    "dimensions": [
+      34
+    ],
+    "of": [
+      35,
+      109,
+      162
+    ],
+    "farming": [
+      36,
+      52,
+      203
+    ],
+    "systems.": [
+      37,
+      246
+    ],
+    "Aims": [
+      38
+    ],
+    "This": [
+      39
+    ],
+    "Perspective": [
+      40
+    ],
+    "examines": [
+      41
+    ],
+    "how": [
+      42
+    ],
+    "work,": [
+      43
+    ],
+    "workplaces,": [
+      44
+    ],
+    "workforce": [
+      46,
+      157,
+      208,
+      226
+    ],
+    "expectations": [
+      47
+    ],
+    "changing": [
+      49,
+      113
+    ],
+    "dairy": [
+      51,
+      91
+    ],
+    "develops": [
+      54
+    ],
+    "a": [
+      55,
+      152
+    ],
+    "agenda": [
+      57
+    ],
+    "for": [
+      58,
+      89,
+      151,
+      216
+    ],
+    "attractive,": [
+      59
+    ],
+    "productive": [
+      60
+    ],
+    "socially": [
+      62
+    ],
+    "sustainable": [
+      63
+    ],
+    "workplaces.": [
+      64
+    ],
+    "Method": [
+      65
+    ],
+    "An": [
+      66
+    ],
+    "author-informed": [
+      67
+    ],
+    "narrative": [
+      68
+    ],
+    "review": [
+      69
+    ],
+    "used": [
+      70
+    ],
+    "purposive,": [
+      71
+    ],
+    "iterative": [
+      72
+    ],
+    "searches": [
+      73
+    ],
+    "to": [
+      74,
+      144
+    ],
+    "integrate": [
+      75
+    ],
+    "the": [
+      76,
+      107,
+      160,
+      213
+    ],
+    "following": [
+      77
+    ],
+    "three": [
+      78
+    ],
+    "perspectives:": [
+      79
+    ],
+    "global": [
+      80
+    ],
+    "future-of-work": [
+      81
+    ],
+    "literature,": [
+      82
+    ],
+    "agricultural": [
+      83,
+      242
+    ],
+    "workplace": [
+      84,
+      217,
+      255,
+      270
+    ],
+    "research,": [
+      85
+    ],
+    "practitioner-derived": [
+      87
+    ],
+    "principles": [
+      88
+    ],
+    "future": [
+      90
+    ],
+    "developed": [
+      93
+    ],
+    "through": [
+      94
+    ],
+    "co-design": [
+      95
+    ],
+    "New": [
+      97
+    ],
+    "Zealand.": [
+      98
+    ],
+    "Key": [
+      99
+    ],
+    "results": [
+      100
+    ],
+    "Three": [
+      101
+    ],
+    "interacting": [
+      102
+    ],
+    "trajectories": [
+      103,
+      172
+    ],
+    "were": [
+      104
+    ],
+    "identified.": [
+      105
+    ],
+    "First,": [
+      106
+    ],
+    "professionalisation": [
+      108
+    ],
+    "is": [
+      112,
+      158
+    ],
+    "skill": [
+      114
+    ],
+    "requirements,": [
+      115
+    ],
+    "management": [
+      116
+    ],
+    "practices,": [
+      117,
+      239
+    ],
+    "employer–employee": [
+      119
+    ],
+    "relationships.": [
+      120
+    ],
+    "Second,": [
+      121
+    ],
+    "automation": [
+      123
+    ],
+    "intelligence": [
+      126,
+      201
+    ],
+    "can": [
+      127
+    ],
+    "reduce": [
+      128
+    ],
+    "physical": [
+      129
+    ],
+    "augment": [
+      132
+    ],
+    "decision-making,": [
+      133
+    ],
+    "but": [
+      134
+    ],
+    "may": [
+      135
+    ],
+    "also": [
+      136
+    ],
+    "increase": [
+      137
+    ],
+    "cognitive": [
+      138
+    ],
+    "demands,": [
+      139
+    ],
+    "redistribute": [
+      140
+    ],
+    "responsibility": [
+      141
+    ],
+    "contribute": [
+      143
+    ],
+    "deskilling": [
+      145
+    ],
+    "or": [
+      146
+    ],
+    "knowledge": [
+      147,
+      243
+    ],
+    "subsumption.": [
+      148
+    ],
+    "Third,": [
+      149
+    ],
+    "competition": [
+      150
+    ],
+    "scarce": [
+      153
+    ],
+    "increasingly": [
+      155
+    ],
+    "diverse": [
+      156
+    ],
+    "increasing": [
+      159
+    ],
+    "importance": [
+      161
+    ],
+    "flexibility,": [
+      163
+    ],
+    "inclusion,": [
+      164,
+      209
+    ],
+    "wellbeing,": [
+      165,
+      266
+    ],
+    "meaningful": [
+      166
+    ],
+    "career": [
+      169
+    ],
+    "development.": [
+      170
+    ],
+    "These": [
+      171
+    ],
+    "show": [
+      173
+    ],
+    "tensions": [
+      174
+    ],
+    "between": [
+      175
+    ],
+    "productivity": [
+      176,
+      263
+    ],
+    "quality,": [
+      179
+    ],
+    "augmentation": [
+      181
+    ],
+    "autonomy,": [
+      184,
+      268
+    ],
+    "farm-level": [
+      186
+    ],
+    "action": [
+      187,
+      252
+    ],
+    "wider": [
+      189
+    ],
+    "structural": [
+      190
+    ],
+    "conditions.": [
+      191
+    ],
+    "Seven": [
+      192
+    ],
+    "themes": [
+      194
+    ],
+    "proposed,": [
+      196
+    ],
+    "covering": [
+      197
+    ],
+    "technology": [
+      198
+    ],
+    "adoption,": [
+      199
+    ],
+    "governance,": [
+      202
+    ],
+    "knowledge,": [
+      204
+    ],
+    "social": [
+      205
+    ],
+    "sustainability": [
+      206
+    ],
+    "measurement,": [
+      207
+    ],
+    "capability": [
+      210
+    ],
+    "development": [
+      211
+    ],
+    "enabling": [
+      214
+    ],
+    "conditions": [
+      215
+    ],
+    "change.": [
+      218
+    ],
+    "Conclusions": [
+      219
+    ],
+    "Technology": [
+      220
+    ],
+    "alone": [
+      221
+    ],
+    "will": [
+      222
+    ],
+    "not": [
+      223
+    ],
+    "resolve": [
+      224
+    ],
+    "dairy-sector": [
+      225
+    ],
+    "challenges.": [
+      227
+    ],
+    "Its": [
+      228
+    ],
+    "contribution": [
+      229
+    ],
+    "depends": [
+      230
+    ],
+    "on": [
+      231
+    ],
+    "people-centred": [
+      232
+    ],
+    "design,": [
+      234
+    ],
+    "capable": [
+      235
+    ],
+    "leadership,": [
+      236
+    ],
+    "inclusive": [
+      237
+    ],
+    "employment": [
+      238
+    ],
+    "supportive": [
+      241
+    ],
+    "institutional": [
+      245
+    ],
+    "Implications": [
+      247
+    ],
+    "Future": [
+      248
+    ],
+    "industry": [
+      251
+    ],
+    "should": [
+      253
+    ],
+    "evaluate": [
+      254
+    ],
+    "longitudinally,": [
+      257
+    ],
+    "include": [
+      258
+    ],
+    "workers": [
+      259
+    ],
+    "directly,": [
+      260
+    ],
+    "assess": [
+      262
+    ],
+    "alongside": [
+      264
+    ],
+    "safety,": [
+      265
+    ],
+    "skills,": [
+      267
+    ],
+    "attractiveness.": [
+      271
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-12T1749Z",
+    "discovered_on": "2026-12-12",
+    "source": "openalex",
+    "facet": "F5",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22digital+literacy%22+OR+%22digital+skills%22+OR+%22digital+competence%22+OR+%22employee+training%22+OR+%22technology+acceptance%22+OR+%22technology+adoption%22+OR+%22knowledge+management%22+OR+intranet+OR+%22digitale+Kompetenz%22+OR+%22digitale+Kompetenzen%22+OR+Wissensmanagement%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-12-05%2Cto_publication_date%3A2026-12-12%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "not_met",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "unclear"
+    },
+    "exclusion_signals": [
+      "wrong_population"
+    ],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

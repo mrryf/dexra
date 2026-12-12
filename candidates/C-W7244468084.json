@@ -1,0 +1,589 @@
+{
+  "id": "C-W7244468084",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7244468084",
+  "title": "Role of HRMS and Big Data Analytics in Talent Acquisition and Employee Lifecycle Management: A Conceptual Research Framework",
+  "authors": [
+    "Deepali Soni"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-05",
+  "type": "preprint",
+  "language": "en",
+  "doi": "10.33774/coe-2026-rthsx",
+  "url": "https://doi.org/10.33774/coe-2026-rthsx",
+  "found_on": null,
+  "abstract_inverted_index": {
+    "The": [
+      0,
+      52,
+      112,
+      203
+    ],
+    "rapid": [
+      1
+    ],
+    "growth": [
+      2
+    ],
+    "of": [
+      3,
+      27,
+      83,
+      141,
+      175,
+      186,
+      210
+    ],
+    "digital": [
+      4,
+      163
+    ],
+    "technology": [
+      5,
+      85
+    ],
+    "has": [
+      6
+    ],
+    "transformed": [
+      7
+    ],
+    "traditional": [
+      8
+    ],
+    "Human": [
+      9,
+      28
+    ],
+    "Resource": [
+      10,
+      29
+    ],
+    "Management": [
+      11,
+      30
+    ],
+    "(HRM)": [
+      12
+    ],
+    "into": [
+      13
+    ],
+    "a": [
+      14,
+      115,
+      145
+    ],
+    "data-driven": [
+      15,
+      120,
+      146
+    ],
+    "and": [
+      16,
+      39,
+      48,
+      58,
+      76,
+      96,
+      100,
+      107,
+      109,
+      122,
+      144,
+      177,
+      196,
+      212,
+      224,
+      231
+    ],
+    "technology-enabled": [
+      17
+    ],
+    "function.": [
+      18
+    ],
+    "This": [
+      19
+    ],
+    "conceptual": [
+      20,
+      116
+    ],
+    "research": [
+      21
+    ],
+    "paper": [
+      22,
+      113
+    ],
+    "examines": [
+      23
+    ],
+    "the": [
+      24,
+      62,
+      81,
+      139,
+      156,
+      184,
+      207
+    ],
+    "integrated": [
+      25
+    ],
+    "role": [
+      26
+    ],
+    "Systems": [
+      31
+    ],
+    "(HRMS),": [
+      32
+    ],
+    "Big": [
+      33,
+      213
+    ],
+    "Data": [
+      34,
+      214
+    ],
+    "Analytics,": [
+      35
+    ],
+    "Artificial": [
+      36,
+      188
+    ],
+    "Intelligence": [
+      37,
+      189
+    ],
+    "(AI),": [
+      38
+    ],
+    "Predictive": [
+      40
+    ],
+    "HR": [
+      41,
+      84,
+      152,
+      164,
+      201
+    ],
+    "Analytics": [
+      42,
+      215
+    ],
+    "(PHRA)": [
+      43
+    ],
+    "in": [
+      44,
+      148,
+      199
+    ],
+    "improving": [
+      45
+    ],
+    "talent": [
+      46,
+      93,
+      123
+    ],
+    "acquisition": [
+      47,
+      124
+    ],
+    "employee": [
+      49,
+      88,
+      104,
+      110,
+      128,
+      220
+    ],
+    "lifecycle": [
+      50,
+      89
+    ],
+    "management.": [
+      51,
+      235
+    ],
+    "study": [
+      53,
+      157,
+      204
+    ],
+    "synthesizes": [
+      54
+    ],
+    "existing": [
+      55
+    ],
+    "academic": [
+      56
+    ],
+    "literature": [
+      57
+    ],
+    "theoretical": [
+      59
+    ],
+    "frameworks,": [
+      60
+    ],
+    "including": [
+      61,
+      166
+    ],
+    "Technology-Organization-Environment": [
+      63
+    ],
+    "(TOE)": [
+      64
+    ],
+    "framework,": [
+      65
+    ],
+    "Resource-Based": [
+      66
+    ],
+    "View": [
+      67
+    ],
+    "(RBV),": [
+      68
+    ],
+    "Technology": [
+      69
+    ],
+    "Acceptance": [
+      70
+    ],
+    "Model": [
+      71
+    ],
+    "(TAM),": [
+      72
+    ],
+    "Social": [
+      73
+    ],
+    "Network": [
+      74
+    ],
+    "Theory,": [
+      75
+    ],
+    "Self-Determination": [
+      77
+    ],
+    "Theory.": [
+      78
+    ],
+    "It": [
+      79,
+      136,
+      182
+    ],
+    "explores": [
+      80
+    ],
+    "application": [
+      82
+    ],
+    "across": [
+      86
+    ],
+    "nine": [
+      87
+    ],
+    "stages:": [
+      90
+    ],
+    "workforce": [
+      91,
+      222
+    ],
+    "planning,": [
+      92,
+      223
+    ],
+    "attraction,": [
+      94
+    ],
+    "recruitment": [
+      95,
+      121,
+      218
+    ],
+    "selection,": [
+      97
+    ],
+    "onboarding,": [
+      98
+    ],
+    "training": [
+      99
+    ],
+    "development,": [
+      101
+    ],
+    "performance": [
+      102,
+      226
+    ],
+    "management,": [
+      103
+    ],
+    "engagement,": [
+      105,
+      129
+    ],
+    "compensation": [
+      106
+    ],
+    "rewards,": [
+      108
+    ],
+    "retention.": [
+      111
+    ],
+    "proposes": [
+      114
+    ],
+    "framework": [
+      117
+    ],
+    "explaining": [
+      118
+    ],
+    "how": [
+      119
+    ],
+    "effectiveness,": [
+      125
+    ],
+    "followed": [
+      126
+    ],
+    "by": [
+      127
+    ],
+    "can": [
+      130,
+      216
+    ],
+    "contribute": [
+      131
+    ],
+    "to": [
+      132,
+      179
+    ],
+    "overall": [
+      133
+    ],
+    "organizational": [
+      134,
+      142,
+      225
+    ],
+    "performance.": [
+      135
+    ],
+    "also": [
+      137
+    ],
+    "highlights": [
+      138
+    ],
+    "importance": [
+      140,
+      185
+    ],
+    "readiness": [
+      143
+    ],
+    "culture": [
+      147
+    ],
+    "developing": [
+      149
+    ],
+    "effective": [
+      150,
+      208
+    ],
+    "predictive": [
+      151
+    ],
+    "analytics": [
+      153
+    ],
+    "capabilities.": [
+      154
+    ],
+    "Furthermore,": [
+      155
+    ],
+    "identifies": [
+      158
+    ],
+    "major": [
+      159
+    ],
+    "challenges": [
+      160
+    ],
+    "associated": [
+      161
+    ],
+    "with": [
+      162
+    ],
+    "transformation,": [
+      165
+    ],
+    "algorithmic": [
+      167
+    ],
+    "bias,": [
+      168
+    ],
+    "data": [
+      169,
+      172
+    ],
+    "privacy,": [
+      170
+    ],
+    "poor": [
+      171
+    ],
+    "quality,": [
+      173
+    ],
+    "lack": [
+      174
+    ],
+    "transparency,": [
+      176,
+      230
+    ],
+    "resistance": [
+      178
+    ],
+    "technological": [
+      180
+    ],
+    "change.": [
+      181
+    ],
+    "emphasizes": [
+      183
+    ],
+    "Explainable": [
+      187
+    ],
+    "(XAI),": [
+      190
+    ],
+    "ethical": [
+      191
+    ],
+    "governance,": [
+      192
+    ],
+    "regular": [
+      193
+    ],
+    "bias": [
+      194
+    ],
+    "auditing,": [
+      195
+    ],
+    "human": [
+      197,
+      233
+    ],
+    "involvement": [
+      198
+    ],
+    "automated": [
+      200
+    ],
+    "decisions.": [
+      202
+    ],
+    "concludes": [
+      205
+    ],
+    "that": [
+      206
+    ],
+    "integration": [
+      209
+    ],
+    "HRMS": [
+      211
+    ],
+    "improve": [
+      217
+    ],
+    "efficiency,": [
+      219
+    ],
+    "experience,": [
+      221
+    ],
+    "while": [
+      227
+    ],
+    "ensuring": [
+      228
+    ],
+    "fairness,": [
+      229
+    ],
+    "sustainable": [
+      232
+    ],
+    "resource": [
+      234
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-12T1749Z",
+    "discovered_on": "2026-12-12",
+    "source": "openalex",
+    "facet": "F5",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22digital+literacy%22+OR+%22digital+skills%22+OR+%22digital+competence%22+OR+%22employee+training%22+OR+%22technology+acceptance%22+OR+%22technology+adoption%22+OR+%22knowledge+management%22+OR+intranet+OR+%22digitale+Kompetenz%22+OR+%22digitale+Kompetenzen%22+OR+Wissensmanagement%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-12-05%2Cto_publication_date%3A2026-12-12%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "unclear",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "not_met"
+    },
+    "exclusion_signals": [],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

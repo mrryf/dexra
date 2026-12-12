@@ -1,0 +1,573 @@
+{
+  "id": "C-W7246064788",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7246064788",
+  "title": "APLIKASI PADANG MOBILE SEBAGAI UPAYA MENINGKATKAN AKSESIBILITAS PELAYANAN PUBLIK BAGI MASYARAKAT",
+  "authors": [
+    "Gettri Fathu Rahmi",
+    "Dhia Najla Kamal",
+    "Lathifah Yasmin Hanif",
+    "Dela",
+    "Syamsir"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-05",
+  "type": "article",
+  "language": "en",
+  "doi": "10.23969/jp.v11i4.75820",
+  "url": "https://doi.org/10.23969/jp.v11i4.75820",
+  "found_on": "Pendas Jurnal Ilmiah Pendidikan Dasar",
+  "abstract_inverted_index": {
+    "Digitalization": [
+      0
+    ],
+    "of": [
+      1,
+      26,
+      33,
+      39,
+      50,
+      72,
+      93,
+      115,
+      136,
+      151,
+      212
+    ],
+    "public": [
+      2,
+      51,
+      210
+    ],
+    "services": [
+      3,
+      21,
+      52,
+      116
+    ],
+    "requires": [
+      4
+    ],
+    "local": [
+      5
+    ],
+    "governments": [
+      6
+    ],
+    "to": [
+      7,
+      47
+    ],
+    "do": [
+      8
+    ],
+    "more": [
+      9
+    ],
+    "than": [
+      10
+    ],
+    "provide": [
+      11
+    ],
+    "an": [
+      12
+    ],
+    "application;": [
+      13
+    ],
+    "they": [
+      14
+    ],
+    "must": [
+      15
+    ],
+    "apply": [
+      16
+    ],
+    "governance": [
+      17,
+      35,
+      106,
+      193
+    ],
+    "arrangements": [
+      18
+    ],
+    "that": [
+      19,
+      104,
+      186
+    ],
+    "make": [
+      20
+    ],
+    "reachable": [
+      22
+    ],
+    "by": [
+      23,
+      180
+    ],
+    "every": [
+      24
+    ],
+    "group": [
+      25
+    ],
+    "residents.": [
+      27
+    ],
+    "This": [
+      28
+    ],
+    "study": [
+      29,
+      184
+    ],
+    "analyzes": [
+      30
+    ],
+    "the": [
+      31,
+      37,
+      40,
+      48,
+      68,
+      98,
+      110,
+      113,
+      196
+    ],
+    "implementation": [
+      32,
+      142
+    ],
+    "digital": [
+      34,
+      105,
+      203
+    ],
+    "in": [
+      36,
+      53,
+      109,
+      117,
+      134,
+      145
+    ],
+    "management": [
+      38
+    ],
+    "Padang": [
+      41,
+      54,
+      69
+    ],
+    "Mobile": [
+      42
+    ],
+    "application": [
+      43,
+      99,
+      197
+    ],
+    "and": [
+      44,
+      74,
+      91,
+      97,
+      127,
+      139,
+      154,
+      200,
+      209
+    ],
+    "its": [
+      45
+    ],
+    "contribution": [
+      46
+    ],
+    "accessibility": [
+      49,
+      159,
+      187,
+      206
+    ],
+    "City.": [
+      55
+    ],
+    "A": [
+      56
+    ],
+    "descriptive": [
+      57
+    ],
+    "qualitative": [
+      58
+    ],
+    "approach": [
+      59
+    ],
+    "was": [
+      60
+    ],
+    "used.": [
+      61
+    ],
+    "Data": [
+      62
+    ],
+    "were": [
+      63
+    ],
+    "collected": [
+      64
+    ],
+    "through": [
+      65
+    ],
+    "observation": [
+      66
+    ],
+    "at": [
+      67
+    ],
+    "City": [
+      70
+    ],
+    "Office": [
+      71
+    ],
+    "Communication": [
+      73
+    ],
+    "Informatics": [
+      75
+    ],
+    "(Diskominfo)": [
+      76
+    ],
+    "on": [
+      77,
+      87
+    ],
+    "18": [
+      78
+    ],
+    "September": [
+      79
+    ],
+    "2025,": [
+      80
+    ],
+    "semi-structured": [
+      81
+    ],
+    "interviews": [
+      82
+    ],
+    "with": [
+      83,
+      124,
+      172
+    ],
+    "two": [
+      84
+    ],
+    "Diskominfo": [
+      85
+    ],
+    "employees": [
+      86
+    ],
+    "16": [
+      88
+    ],
+    "November": [
+      89
+    ],
+    "2026,": [
+      90
+    ],
+    "documentation": [
+      92
+    ],
+    "regulations,": [
+      94
+    ],
+    "news": [
+      95
+    ],
+    "reports,": [
+      96
+    ],
+    "interface.": [
+      100
+    ],
+    "The": [
+      101,
+      183
+    ],
+    "findings": [
+      102
+    ],
+    "show": [
+      103
+    ],
+    "is": [
+      107
+    ],
+    "visible": [
+      108
+    ],
+    "regulatory": [
+      111
+    ],
+    "basis,": [
+      112
+    ],
+    "integration": [
+      114
+    ],
+    "one": [
+      118
+    ],
+    "platform,": [
+      119
+    ],
+    "a": [
+      120,
+      125,
+      161,
+      192
+    ],
+    "complaint": [
+      121
+    ],
+    "channel,": [
+      122
+    ],
+    "collaboration": [
+      123
+    ],
+    "university,": [
+      126
+    ],
+    "periodic": [
+      128
+    ],
+    "evaluation,": [
+      129
+    ],
+    "which": [
+      130
+    ],
+    "together": [
+      131
+    ],
+    "widen": [
+      132
+    ],
+    "access": [
+      133
+    ],
+    "terms": [
+      135
+    ],
+    "time,": [
+      137
+    ],
+    "space,": [
+      138
+    ],
+    "cost.": [
+      140
+    ],
+    "However,": [
+      141
+    ],
+    "remains": [
+      143
+    ],
+    "gradual": [
+      144
+    ],
+    "cross-agency": [
+      146
+    ],
+    "integration,": [
+      147
+    ],
+    "staff": [
+      148
+    ],
+    "capacity,": [
+      149
+    ],
+    "transparency": [
+      150
+    ],
+    "evaluation": [
+      152
+    ],
+    "results,": [
+      153
+    ],
+    "inclusiveness.": [
+      155
+    ],
+    "Local": [
+      156
+    ],
+    "regulation": [
+      157
+    ],
+    "names": [
+      158
+    ],
+    "as": [
+      160,
+      191
+    ],
+    "goal": [
+      162
+    ],
+    "but": [
+      163
+    ],
+    "has": [
+      164
+    ],
+    "not": [
+      165
+    ],
+    "translated": [
+      166
+    ],
+    "it": [
+      167
+    ],
+    "into": [
+      168
+    ],
+    "standards": [
+      169
+    ],
+    "for": [
+      170
+    ],
+    "persons": [
+      171
+    ],
+    "disabilities,": [
+      173
+    ],
+    "so": [
+      174
+    ],
+    "some": [
+      175
+    ],
+    "features": [
+      176
+    ],
+    "are": [
+      177
+    ],
+    "still": [
+      178
+    ],
+    "unreadable": [
+      179
+    ],
+    "screen": [
+      181
+    ],
+    "readers.": [
+      182
+    ],
+    "concludes": [
+      185
+    ],
+    "should": [
+      188
+    ],
+    "be": [
+      189
+    ],
+    "treated": [
+      190
+    ],
+    "principle": [
+      194
+    ],
+    "throughout": [
+      195
+    ],
+    "life": [
+      198
+    ],
+    "cycle,": [
+      199
+    ],
+    "recommends": [
+      201
+    ],
+    "village-based": [
+      202
+    ],
+    "literacy": [
+      204
+    ],
+    "programs,": [
+      205
+    ],
+    "testing": [
+      207
+    ],
+    "standards,": [
+      208
+    ],
+    "reporting": [
+      211
+    ],
+    "service": [
+      213
+    ],
+    "performance": [
+      214
+    ],
+    "indicators.": [
+      215
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-12T1749Z",
+    "discovered_on": "2026-12-12",
+    "source": "openalex",
+    "facet": "F5",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22digital+literacy%22+OR+%22digital+skills%22+OR+%22digital+competence%22+OR+%22employee+training%22+OR+%22technology+acceptance%22+OR+%22technology+adoption%22+OR+%22knowledge+management%22+OR+intranet+OR+%22digitale+Kompetenz%22+OR+%22digitale+Kompetenzen%22+OR+Wissensmanagement%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-12-05%2Cto_publication_date%3A2026-12-12%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "not_met",
+      "facet": "not_met",
+      "impact": "not_met",
+      "digital_lever": "not_met"
+    },
+    "exclusion_signals": [],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

@@ -13,6 +13,10 @@ publication. And at least 1000 words stand under headings; otherwise the
 conversion left too little. If a file is missing, cannot be fetched or fails
 a check, the abstract is the text, and the reason is returned.
 
+A request that OpenAlex refuses with HTTP 429 is tried again after the time
+the refusal names: at most three times per request and at most five minutes
+per wait. There is no fixed pause between two downloads.
+
 The full text is for the run only. It is written to .work/, which Git
 ignores, and is never stored in a record.
 
@@ -44,7 +48,9 @@ from openalex_search import CannotStart, read_key, request_headers  # noqa: E402
 API = "https://api.openalex.org/works"
 TEI = "{http://www.tei-c.org/ns/1.0}"
 FULL_TEXT, ABSTRACT = "full_text", "abstract"
-PAUSE_SECONDS = 6          # between two downloads; faster ones were refused with HTTP 429
+RETRIES = 3                # after a refusal with HTTP 429, per request
+MAX_WAIT_SECONDS = 300     # per wait, whatever the refusal names
+DEFAULT_WAIT_SECONDS = 60  # if the refusal names no time
 MIN_BODY_WORDS = 1000      # under headings
 MIN_SENTENCE_WORDS = 8     # an abstract sentence shorter than this is not compared
 MIN_SHARE = 0.5            # of the abstract sentences that must occur in the file
@@ -69,8 +75,26 @@ def http_get():
 
 def why(err: Exception) -> str:
     if isinstance(err, urllib.error.HTTPError):
-        return f"HTTP {err.code}"
+        return f"HTTP {err.code}" + (f", also after {RETRIES} more tries" if err.code == 429 else "")
     return type(err).__name__
+
+
+def patient(get, wait):
+    """Wraps get: a request refused with HTTP 429 is tried again after the time the refusal names.
+
+    OpenAlex refuses requests for a while when an account spends faster than
+    it may, and says in the header Retry-After how long to wait.
+    """
+    def get_again(url: str) -> bytes:
+        for tries_left in range(RETRIES, -1, -1):
+            try:
+                return get(url)
+            except urllib.error.HTTPError as err:
+                if err.code != 429 or not tries_left:
+                    raise
+                named = str((err.headers or {}).get("Retry-After") or "")
+                wait(min(int(named), MAX_WAIT_SECONDS) if named.isdigit() else DEFAULT_WAIT_SECONDS)
+    return get_again
 
 
 def available(openalex_ids: list[str], get) -> dict[str, str | None]:
@@ -163,23 +187,22 @@ def texts(candidates: list[dict], get, wait=time.sleep) -> dict[str, dict]:
     """For each candidate: the text for the run, its basis and, for an abstract, the reason.
 
     Never raises for a file that is missing, unreachable or unusable: the
-    abstract is then the text.
+    abstract is then the text. wait is called with the seconds to pause after
+    a refused request.
     """
+    get = patient(get, wait)
     try:
         addresses = available([record["openalex_id"] for record in candidates], get) if candidates else {}
         failed = None
     except (*FETCH_ERRORS, ValueError) as err:
         addresses, failed = {}, f"OpenAlex could not be asked for full texts ({why(err)})"
-    result, fetched = {}, 0
+    result = {}
     for record in candidates:
         abstract = rebuild_abstract(record["abstract_inverted_index"])
         address = addresses.get(record["openalex_id"])
         reason = failed or (None if address else "OpenAlex holds no full text of this work")
         text = None
         if address:
-            if fetched:
-                wait(PAUSE_SECONDS)
-            fetched += 1
             try:
                 sections, whole = read_file(get(address))
                 reason = file_problem(sections, whole, abstract)

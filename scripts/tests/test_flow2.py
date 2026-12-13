@@ -9,6 +9,7 @@ import io
 import json
 import sys
 import unittest
+import urllib.error
 
 from fixtures import REPO, GitCase, validate  # first: makes the scripts importable
 
@@ -47,7 +48,8 @@ def tei(*sections, filler: int = 1000) -> bytes:
 
 
 def openalex(files: dict):
-    """Stands in for OpenAlex. files maps a work id to its TEI XML file, or to the error the download raises."""
+    """Stands in for OpenAlex. files maps a work id to its TEI XML file, to the error the download
+    raises, or to a list of such answers, one per try."""
     def get(url: str) -> bytes:
         if url.startswith(fulltext.API):
             works = url.split("openalex_id:")[1].split("&")[0].split("|")
@@ -58,6 +60,8 @@ def openalex(files: dict):
                                  if work in files else None},
             } for work in works]}).encode()
         answer = files[url.rsplit("/", 1)[1].split(".")[0]]
+        if isinstance(answer, list):
+            answer = answer.pop(0)
         if isinstance(answer, Exception):
             raise answer
         return answer
@@ -72,6 +76,7 @@ class Flow2(GitCase):
         (self.root / "runs" / f"{RUN}.json").unlink()
         self.commit("no manifest of this run yet")
         self.get = openalex({})  # OpenAlex holds no full text, unless a test says otherwise
+        self.waits = []
 
     def main_holds(self, decision: dict) -> None:
         self.write("candidates", self.candidate(decision=decision, abstract_inverted_index=ABSTRACT))
@@ -82,7 +87,7 @@ class Flow2(GitCase):
         out, err = io.StringIO(), io.StringIO()
         with contextlib.redirect_stdout(out), contextlib.redirect_stderr(err):
             code = integrate.main([*args, "--base", "main"], root=self.root, now=NOW,
-                                  get=self.get, wait=lambda seconds: None)
+                                  get=self.get, wait=self.waits.append)
         return code, out.getvalue(), err.getvalue()
 
     def work_file(self, name: str, content) -> None:
@@ -251,6 +256,25 @@ class Flow2(GitCase):
                 self.assertIn(fragment, err)
                 text = (self.root / ".work" / RUN / "C-W100.txt").read_text(encoding="utf-8")
                 self.assertIn("Abstract:\nFrequent virtual meetings", text)
+
+    def test_refused_download_is_tried_again(self):
+        def refusal(wait: str):
+            return urllib.error.HTTPError("https://content.openalex.org/", 429, "Too Many Requests",
+                                          {"Retry-After": wait}, None)
+        good = tei(("3", "Results", RESULT))
+        for name, answers, basis, waits in (
+            ("refused once", [refusal("15"), good], "full_text", [15]),
+            ("a long wait is cut to five minutes", [refusal("900"), good], "full_text", [300]),
+            ("refused every time", [refusal("15") for _ in range(4)], "abstract", [15, 15, 15]),
+        ):
+            with self.subTest(name):
+                self.setUp()
+                self.main_holds(APPROVED)
+                self.get = openalex({"W100": answers})
+                entry = json.loads(self.run_script("start")[1])["texts"][0]
+                self.assertEqual((entry["basis"], self.waits), (basis, waits))
+                if basis == "abstract":
+                    self.assertIn("HTTP 429, also after 3 more tries", entry["reason"])
 
 
 if __name__ == "__main__":

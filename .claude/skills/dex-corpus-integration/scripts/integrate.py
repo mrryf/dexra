@@ -13,7 +13,9 @@ start           Lists the candidates that are Approved on the base branch
                 the findings are taken from: the full text where OpenAlex
                 holds one that passes the checks in fulltext.py, otherwise
                 the abstract. Full texts are fetched for these candidates
-                only, six seconds apart. The summary names the basis of each
+                only. A download that OpenAlex refuses for the moment is
+                tried again after the time the refusal names, so the command
+                can take minutes. The summary names the basis of each
                 candidate and, for an abstract, the reason.
                 A publication is integrated once: a candidate with the same
                 title and authors as a source, or as another approved
@@ -84,7 +86,7 @@ def start(root: Path, base: str, only: str | None, now: datetime.datetime,
     """Returns (summary, candidates left out with the reason).
 
     get fetches one address from OpenAlex; if it is None, the key is read and
-    the real request is used. wait pauses between two downloads.
+    the real request is used. wait pauses after a refused request.
     """
     require_base(root, base)
     run_id = now.strftime("flow2-%Y-%m-%dT%H%MZ")

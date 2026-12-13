@@ -44,7 +44,7 @@ In the commands below, `<run>` is the run id that step 2 prints.
    python3 "${CLAUDE_SKILL_DIR}/scripts/integrate.py" start
    ```
 
-   To take one candidate only, add `--candidate <id>`. The script lists the candidates that are `Approved` on `origin/main` and not yet in the corpus. For each it fetches the full text from OpenAlex where one exists and passes the script's checks, otherwise it takes the abstract, and writes the text into `.work/<run>/`. It waits six seconds between two downloads, so a run with many candidates takes minutes.
+   To take one candidate only, add `--candidate <id>`. The script lists the candidates that are `Approved` on `origin/main` and not yet in the corpus. For each it fetches the full text from OpenAlex where one exists and passes the script's checks, otherwise it takes the abstract, and writes the text into `.work/<run>/`. If OpenAlex refuses a download for the moment, the script waits the time the refusal names, up to five minutes, and tries again. Run the command with a timeout of ten minutes.
 
    Note `run_id`, `summary_file`, `candidates` and `texts` from its output. `texts` names the basis of each candidate, `full_text` or `abstract`, and for an abstract the reason. A candidate the script leaves out is named with the reason; report it and do not work around it. If `candidates` is empty, report that and stop.
 

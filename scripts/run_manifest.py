@@ -12,7 +12,9 @@ Usage, last step of a flow:
 --summary takes the run id and the start time from the file the first script
 of the flow saved (.work/<run id>/search.json in Flow 1, start.json in
 Flow 2), and for Flow 1 also the limits, the query and the numbers of hits
-and duplicates, so that nobody has to retype them.
+and duplicates, so that nobody has to retype them. For Flow 2 it also takes
+the text each candidate's findings were taken from, full text or abstract,
+with the reason for an abstract.
 
 ID has the form flow1-YYYY-MM-DDTHHMMZ or flow2-...; times are UTC,
 YYYY-MM-DDTHH:MM:SSZ. --ended-at defaults to now.
@@ -136,6 +138,7 @@ def build(args, root: Path) -> tuple[dict | None, list[str]]:
         if value is not None and not is_date(value):
             refused.append(f"{name} must be a date, YYYY-MM-DD")
     searches = getattr(args, "searches", None)
+    texts = getattr(args, "texts", None)
     queries = [args.query] + [search.get("query") for search in searches or []]
     if any(query is not None and "api_key" in query.lower() for query in queries):
         refused.append("the query contains an API key; record it without the key")
@@ -158,6 +161,7 @@ def build(args, root: Path) -> tuple[dict | None, list[str]]:
         },
         "query": args.query,
         **({"searches": searches} if searches else {}),
+        **({"texts": texts} if texts else {}),
         "counts": {"hits": args.hits, "duplicates": args.duplicates, **found["counts"]},
         "record_ids": found["ids"],
         "start_commit": start_commit(root, args.base),
@@ -190,6 +194,7 @@ def main(argv: list[str] | None = None) -> int:
             args.run_id, args.started_at = summary["run_id"], summary["started_at"]
             args.facet, args.query = summary.get("facet"), summary.get("query")
             args.searches = summary.get("searches")
+            args.texts = summary.get("texts")
             args.published_from, args.published_to = summary.get("published_from"), summary.get("published_to")
             args.hits, args.duplicates = summary.get("hits", 0), summary.get("duplicates", 0)
         if not args.run_id or not args.started_at:

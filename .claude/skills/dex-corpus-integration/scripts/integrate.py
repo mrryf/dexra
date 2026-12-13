@@ -9,15 +9,24 @@ Usage:
 start           Lists the candidates that are Approved on the base branch
                 (default: origin/main) and are not in the corpus yet, gives
                 the run its id and writes for each candidate the file
-                .work/<run id>/<candidate id>.txt with title and abstract.
+                .work/<run id>/<candidate id>.txt with the title and the text
+                the findings are taken from: the full text where OpenAlex
+                holds one that passes the checks in fulltext.py, otherwise
+                the abstract. Full texts are fetched for these candidates
+                only. A download that OpenAlex refuses for the moment is
+                tried again after the time the refusal names, so the command
+                can take minutes. The summary names the basis of each
+                candidate and, for an abstract, the reason.
                 A publication is integrated once: a candidate with the same
                 title and authors as a source, or as another approved
                 candidate that was discovered earlier, is left out and named.
                 Prints a JSON summary and saves it as .work/<run id>/start.json.
 check-findings  Checks the findings the extractor returned, saved as
                 .work/<run id>/<candidate id>.findings.json: the fields, the
-                allowed classification values, and that each quote occurs
-                word for word in the abstract. Changes nothing.
+                allowed classification values, and the quote. A quote from a
+                full text must occur word for word in one paragraph under
+                the section the finding names; a quote from an abstract must
+                occur word for word in the abstract. Changes nothing.
 write           The only way into corpus/. For each candidate of the run it
                 first runs the Approved check against the base branch, then
                 checks the findings and their Cross-Check results
@@ -25,12 +34,14 @@ write           The only way into corpus/. For each candidate of the run it
                 then writes the source and its findings. A candidate with any
                 problem is refused as a whole; nothing of it is written.
 
-The folder .work/ is ignored by Git. The abstract text in it exists for the
-run only and is never stored in a record.
+The folder .work/ is ignored by Git. The text in it, abstract or full text,
+exists for the run only and is never stored in a record.
 
 Output: results on standard output, messages on standard error.
 Exit codes: 0 done; 1 at least one candidate or file was refused; 2 could not
-run (no Git repository, base branch not found, run not started).
+run (no Git repository, base branch not found, run not started, no OpenAlex
+key). A full text that is missing or unusable is not a refusal: the abstract
+is taken and the reason is named.
 """
 from __future__ import annotations
 
@@ -39,21 +50,24 @@ import datetime
 import json
 import re
 import sys
+import time
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[4]
 sys.path.insert(0, str(ROOT / "scripts"))
+sys.path.insert(0, str(Path(__file__).resolve().parent))
 
+import fulltext  # noqa: E402
 from approved_check import DEFAULT_BASE, CannotRun, approval_problem, decision_on_base, require_base  # noqa: E402
 from dexra_records import (check_schema, load_json, load_schema, rebuild_abstract,  # noqa: E402
                            record_files, work_key)
-from quote_check import quote_problem  # noqa: E402
+from quote_check import MIN_WORDS, quote_problem  # noqa: E402
 
 RUN_ID = re.compile(r"flow2-[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{4}Z")
-# What the extractor supplies for each finding. Ids, the Cross-Check result
-# and the run are added here.
+# What the extractor supplies for each finding. Ids, the basis, the
+# Cross-Check result and the run are added here.
 CONTENT = ["research_question", "claim", "method", "sample", "region", "context", "facet",
-           "impact_type", "lever_type", "direction", "limitations", "agent_note", "quote"]
+           "impact_type", "lever_type", "direction", "limitations", "agent_note", "quote", "section"]
 COPIED = ["openalex_id", "title", "authors", "publication_year", "publication_date", "type",
           "language", "doi", "no_doi", "url", "found_on", "research_tier", "abstract_inverted_index"]
 
@@ -67,8 +81,13 @@ def work_folder(root: Path, run_id: str) -> Path:
     return root / ".work" / run_id
 
 
-def start(root: Path, base: str, only: str | None, now: datetime.datetime) -> tuple[dict, list[str]]:
-    """Returns (summary, candidates left out with the reason)."""
+def start(root: Path, base: str, only: str | None, now: datetime.datetime,
+          get, wait=time.sleep) -> tuple[dict, list[str]]:
+    """Returns (summary, candidates left out with the reason).
+
+    get fetches one address from OpenAlex; if it is None, the key is read and
+    the real request is used. wait pauses after a refused request.
+    """
     require_base(root, base)
     run_id = now.strftime("flow2-%Y-%m-%dT%H%MZ")
     folder = work_folder(root, run_id)
@@ -111,16 +130,22 @@ def start(root: Path, base: str, only: str | None, now: datetime.datetime) -> tu
         else:
             taken[work] = record["id"]
 
-    ready = []
+    taken_records = []
     for record in eligible:
         candidate_id = record["id"]
         if candidate_id in twins:
             left_out.append(f"{candidate_id}: is the same publication as {twins[candidate_id]} "
                             "(same title and authors); a publication is integrated once")
             continue
+        taken_records.append(record)
+    # The full text is fetched only here: for candidates that are approved on
+    # the base branch and will be integrated.
+    found = fulltext.texts(taken_records, get or fulltext.http_get(), wait) if taken_records else {}
+    ready = []
+    for record in taken_records:
+        candidate_id = record["id"]
         folder.mkdir(parents=True, exist_ok=True)
-        text = f"Title: {record['title']}\n\nAbstract:\n{rebuild_abstract(record['abstract_inverted_index'])}\n"
-        (folder / f"{candidate_id}.txt").write_text(text, encoding="utf-8")
+        (folder / f"{candidate_id}.txt").write_text(found[candidate_id]["text"], encoding="utf-8")
         ready.append(candidate_id)
     if only and not ready and not left_out:
         left_out.append(f"{only}: no such candidate record")
@@ -129,6 +154,8 @@ def start(root: Path, base: str, only: str | None, now: datetime.datetime) -> tu
         "started_at": now.strftime("%Y-%m-%dT%H:%M:%SZ"),
         "base": base,
         "candidates": ready,
+        "texts": [{"candidate_id": candidate_id, "basis": found[candidate_id]["basis"],
+                   "reason": found[candidate_id]["reason"]} for candidate_id in ready],
     }
     if ready:
         save(folder / "start.json", summary)
@@ -162,7 +189,15 @@ def content_schema() -> dict:
     }
 
 
-def load_findings(root: Path, run_id: str, candidate: dict) -> tuple[list[dict], list[str]]:
+def basis_of(run: dict, candidate_id: str) -> str:
+    """The text the run gave the extractor for this candidate. The abstract unless the run says otherwise."""
+    for entry in run.get("texts") or []:
+        if entry.get("candidate_id") == candidate_id:
+            return entry.get("basis") or fulltext.ABSTRACT
+    return fulltext.ABSTRACT
+
+
+def load_findings(root: Path, run_id: str, candidate: dict, basis: str) -> tuple[list[dict], list[str]]:
     """The findings the extractor returned for one candidate, and what is wrong with them."""
     path = work_folder(root, run_id) / f"{candidate['id']}.findings.json"
     if not path.is_file():
@@ -175,8 +210,20 @@ def load_findings(root: Path, run_id: str, candidate: dict) -> tuple[list[dict],
     if problems:
         return [], problems
     abstract = rebuild_abstract(candidate["abstract_inverted_index"])
+    text = None
+    if basis == fulltext.FULL_TEXT:
+        # The full text is not stored anywhere else: the file of the run is the only copy.
+        text_path = work_folder(root, run_id) / f"{candidate['id']}.txt"
+        if not text_path.is_file():
+            return [], [f"{text_path.name}: the text of the run is missing, so the quotes cannot be checked"]
+        text = text_path.read_text(encoding="utf-8")
     for number, finding in enumerate(given["findings"], 1):
-        problem = quote_problem(finding["quote"], abstract)
+        if text is not None:
+            problem = fulltext.quote_place_problem(finding["quote"], finding["section"], text, MIN_WORDS)
+        elif finding["section"] is not None:
+            problem = "section must be null for a finding from the abstract"
+        else:
+            problem = quote_problem(finding["quote"], abstract)
         if problem:
             problems.append(f"{path.name}: finding {number}: {problem}")
     return given["findings"], problems
@@ -206,9 +253,10 @@ def load_cross_checks(root: Path, run_id: str, candidate_id: str, count: int) ->
 
 def check_findings(root: Path, run_id: str) -> tuple[list[str], list[str]]:
     accepted, refused = [], []
-    for candidate_id in started(root, run_id)["candidates"]:
+    run = started(root, run_id)
+    for candidate_id in run["candidates"]:
         candidate = load_json(root / "candidates" / f"{candidate_id}.json")
-        findings, problems = load_findings(root, run_id, candidate)
+        findings, problems = load_findings(root, run_id, candidate, basis_of(run, candidate_id))
         refused += problems
         if not problems:
             accepted.append(f"{candidate_id}\t{len(findings)} finding(s)")
@@ -228,7 +276,8 @@ def write(root: Path, run_id: str, base: str) -> tuple[list[str], list[str]]:
             continue
         candidate = load_json(root / "candidates" / f"{candidate_id}.json")
         decision = decision_on_base(root, base, candidate_id)
-        findings, problems = load_findings(root, run_id, candidate)
+        basis = basis_of(run, candidate_id)
+        findings, problems = load_findings(root, run_id, candidate, basis)
         cross_checks, more = load_cross_checks(root, run_id, candidate_id, len(findings))
         problems += more
 
@@ -255,6 +304,7 @@ def write(root: Path, run_id: str, base: str) -> tuple[list[str], list[str]]:
                     "schema_version": "1",
                     "source_id": source["id"],
                     **{key: finding[key] for key in CONTENT},
+                    "basis": basis,
                     "cross_check": cross_check,
                     "extraction": {"run_id": run_id, "extracted_on": day},
                 }
@@ -269,7 +319,8 @@ def write(root: Path, run_id: str, base: str) -> tuple[list[str], list[str]]:
     return written, refused
 
 
-def main(argv: list[str] | None = None, root: Path = ROOT, now: datetime.datetime | None = None) -> int:
+def main(argv: list[str] | None = None, root: Path = ROOT, now: datetime.datetime | None = None,
+         get=None, wait=time.sleep) -> int:
     parser = argparse.ArgumentParser(description="Integrate approved candidates into the corpus.")
     parser.add_argument("command", choices=["start", "check-findings", "write"])
     parser.add_argument("--run-id")
@@ -279,8 +330,12 @@ def main(argv: list[str] | None = None, root: Path = ROOT, now: datetime.datetim
     try:
         if args.command == "start":
             summary, refused = start(root, args.base, args.candidate,
-                                     now or datetime.datetime.now(datetime.timezone.utc))
+                                     now or datetime.datetime.now(datetime.timezone.utc),
+                                     get, wait)
             print(json.dumps(summary, ensure_ascii=False, indent=2))
+            for entry in summary["texts"]:
+                if entry["basis"] == fulltext.ABSTRACT:
+                    print(f"abstract: {entry['candidate_id']}: {entry['reason']}", file=sys.stderr)
             if not summary["candidates"]:
                 print("integrate: no candidate is ready for integration.", file=sys.stderr)
         else:
@@ -291,7 +346,7 @@ def main(argv: list[str] | None = None, root: Path = ROOT, now: datetime.datetim
             else:
                 done, refused = write(root, args.run_id, args.base)
             print("\n".join(done))
-    except CannotRun as err:
+    except (CannotRun, fulltext.CannotStart) as err:
         print(f"integrate: {err}", file=sys.stderr)
         return 2
     except PermissionError as err:

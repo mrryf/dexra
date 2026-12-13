@@ -1,6 +1,6 @@
 {
   "title": "Finding record",
-  "description": "One finding of an approved source, taken from its abstract. Lives in corpus/findings/<id>.json. A field the abstract says nothing about is null.",
+  "description": "One finding of an approved source, taken from its full text or, where none could be used, from its abstract. Lives in corpus/findings/<id>.json. A field the text says nothing about is null.",
   "type": "object",
   "additionalProperties": false,
   "required": [
@@ -27,12 +27,20 @@
     "limitations": {"type": ["string", "null"]},
     "agent_note": {"description": "Classification remarks written by the agent. Never a statement of the source.", "type": ["string", "null"]},
     "quote": {
-      "description": "Word-for-word quote from the abstract of the source that supports the claim.",
+      "description": "Word-for-word quote that supports the claim, from the text named in basis. A quote from a full text keeps the errors of the conversion.",
       "type": "string",
       "minLength": 1
     },
+    "section": {
+      "description": "For a finding from the full text: the heading of the section the quote stands in, as it stands in the file. null for a finding from the abstract. Absent in findings written before the field existed.",
+      "type": ["string", "null"]
+    },
+    "basis": {
+      "description": "The text the finding was taken from. The full text itself is never stored. Absent in findings written before the field existed; they come from the abstract.",
+      "enum": ["full_text", "abstract"]
+    },
     "cross_check": {
-      "description": "Result of the second model pass: does the claim reflect the abstract correctly?",
+      "description": "Result of the second model pass: does the claim reflect the text named in basis correctly?",
       "type": "object",
       "additionalProperties": false,
       "required": ["result", "note"],

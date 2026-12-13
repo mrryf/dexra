@@ -15,6 +15,7 @@ from fixtures import REPO, GitCase, validate  # first: makes the scripts importa
 sys.path.insert(0, str(REPO / ".claude" / "skills" / "dex-corpus-integration" / "scripts"))
 
 import approved_check  # noqa: E402
+import fulltext  # noqa: E402
 import integrate  # noqa: E402
 import quote_check  # noqa: E402
 import run_manifest  # noqa: E402
@@ -31,8 +32,36 @@ FINDING = {
     "method": None, "sample": None, "region": None, "context": None,
     "facet": "F4", "impact_type": "Belastung", "lever_type": "Informationsfluss",
     "direction": "more meetings, more exhaustion", "limitations": None, "agent_note": None,
-    "quote": "virtual meetings were linked to higher exhaustion",
+    "quote": "virtual meetings were linked to higher exhaustion", "section": None,
 }
+RESULT = ("Frequent virtual meetings were linked to higher exhaustion among employees. "
+          "The link held after the controls were added.")
+
+
+def tei(*sections, filler: int = 1000) -> bytes:
+    """A TEI XML file as OpenAlex delivers it: (number, heading, paragraph) per section, plus filler text."""
+    body = "".join(f'<div><head n="{number}">{heading}</head><p>{text}</p><p>{"word " * filler}</p></div>'
+                   for number, heading, text in sections)
+    return (f'<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader/><text><body>{body}</body>'
+            "<back><div><p>References are not part of the text.</p></div></back></text></TEI>").encode()
+
+
+def openalex(files: dict):
+    """Stands in for OpenAlex. files maps a work id to its TEI XML file, or to the error the download raises."""
+    def get(url: str) -> bytes:
+        if url.startswith(fulltext.API):
+            works = url.split("openalex_id:")[1].split("&")[0].split("|")
+            return json.dumps({"results": [{
+                "id": f"https://openalex.org/{work}",
+                "has_content": {"grobid_xml": work in files},
+                "content_urls": {"grobid_xml": f"https://content.openalex.org/works/{work}.grobid-xml"
+                                 if work in files else None},
+            } for work in works]}).encode()
+        answer = files[url.rsplit("/", 1)[1].split(".")[0]]
+        if isinstance(answer, Exception):
+            raise answer
+        return answer
+    return get
 AGREES = {"result": "agrees", "note": None}
 DISPUTED = {"result": "disputed", "note": "The abstract does not name a region."}
 
@@ -42,6 +71,7 @@ class Flow2(GitCase):
         super().setUp()
         (self.root / "runs" / f"{RUN}.json").unlink()
         self.commit("no manifest of this run yet")
+        self.get = openalex({})  # OpenAlex holds no full text, unless a test says otherwise
 
     def main_holds(self, decision: dict) -> None:
         self.write("candidates", self.candidate(decision=decision, abstract_inverted_index=ABSTRACT))
@@ -51,7 +81,8 @@ class Flow2(GitCase):
     def run_script(self, *args: str):
         out, err = io.StringIO(), io.StringIO()
         with contextlib.redirect_stdout(out), contextlib.redirect_stderr(err):
-            code = integrate.main([*args, "--base", "main"], root=self.root, now=NOW)
+            code = integrate.main([*args, "--base", "main"], root=self.root, now=NOW,
+                                  get=self.get, wait=lambda seconds: None)
         return code, out.getvalue(), err.getvalue()
 
     def work_file(self, name: str, content) -> None:
@@ -140,6 +171,7 @@ class Flow2(GitCase):
             ("quote not in the abstract", [dict(FINDING, quote="virtual meetings were linked to lower exhaustion")],
              AGREES, "quote does not occur word for word"),
             ("classification value outside the list", [dict(FINDING, impact_type="Strain")], AGREES, "'Strain' is not allowed"),
+            ("section named for a finding from the abstract", [dict(FINDING, section="Results")], AGREES, "section must be null"),
             ("no finding", [], AGREES, "needs at least 1"),
             ("Cross-Check missing", [FINDING], None, "every finding needs its Cross-Check"),
             ("disputed without reason", [FINDING], {"result": "disputed", "note": None}, "a disputed finding needs the reason"),
@@ -154,6 +186,71 @@ class Flow2(GitCase):
                 self.assertEqual(code, 1)
                 self.assertIn(fragment, err)
                 self.assertEqual(self.corpus_files(), [])
+
+    def test_findings_from_the_full_text(self):
+        self.main_holds(APPROVED)
+        self.get = openalex({"W100": tei(("3", "Results", RESULT),
+                                         ("4", "Discussion", "This paragraph speaks about something else entirely."))})
+        code, out, _ = self.run_script("start")
+        summary = json.loads(out)
+        self.assertEqual((code, summary["texts"]),
+                         (0, [{"candidate_id": "C-W100", "basis": "full_text", "reason": None}]))
+        text = (self.root / ".work" / RUN / "C-W100.txt").read_text(encoding="utf-8")
+        self.assertIn("Full text:\n\n## 3 Results\n\nFrequent virtual meetings", text)
+        self.assertNotIn("References", text)
+
+        from_text = dict(FINDING, quote="The link held after the controls were added.", section="3 Results")
+        self.work_file("C-W100.crosscheck-01.json", AGREES)
+        for name, changes, fragment in (
+            ("section is not a heading of the text", {"section": "Results"}, "section is not a heading"),
+            ("no section", {"section": None}, "section is not a heading"),
+            ("quote stands under another section", {"quote": "This paragraph speaks about something else entirely."},
+             "in one paragraph under the section named"),
+        ):
+            with self.subTest(name):
+                self.work_file("C-W100.findings.json", {"findings": [dict(from_text, **changes)]})
+                code, _, err = self.run_script("write", "--run-id", RUN)
+                self.assertEqual(code, 1)
+                self.assertIn(fragment, err)
+                self.assertEqual(self.corpus_files(), [])
+
+        self.work_file("C-W100.findings.json", {"findings": [from_text]})
+        self.assertEqual(self.run_script("check-findings", "--run-id", RUN)[0], 0)
+        self.assertEqual(self.run_script("write", "--run-id", RUN)[0], 0)
+        finding = json.loads((self.root / "corpus/findings/F-W100-01.json").read_text(encoding="utf-8"))
+        self.assertEqual((finding["basis"], finding["section"]), ("full_text", "3 Results"))
+
+        # The manifest names the basis. The quote is not in the abstract, and the checks still hold.
+        with contextlib.redirect_stdout(io.StringIO()), contextlib.redirect_stderr(io.StringIO()):
+            self.assertEqual(run_manifest.main(["--summary", str(self.root / summary["summary_file"]),
+                                                "--ended-at", "2026-12-13T09:30:00Z",
+                                                "--base", "main", "--root", str(self.root)]), 0)
+        manifest = json.loads((self.root / "runs" / f"{RUN}.json").read_text(encoding="utf-8"))
+        self.assertEqual(manifest["texts"], summary["texts"])
+        self.assertEqual(validate.validate(self.root), [])
+        self.assertEqual(quote_check.check(self.root), [])
+
+    def test_abstract_is_taken_when_no_full_text_can_be_used(self):
+        for name, files, fragment in (
+            ("OpenAlex holds no file", {}, "holds no full text"),
+            ("the file cannot be fetched", {"W100": OSError("connection cut")}, "could not be fetched"),
+            ("the file is another publication", {"W100": tei(("1", "Introduction", "Granules float for many hours."))},
+             "not the text of this publication: 0 of 1"),
+            ("the file has too little text", {"W100": tei(("3", "Results", RESULT), filler=10)},
+             "too little text under headings"),
+            ("the file is not XML", {"W100": b"<html>not found"}, "not readable XML"),
+        ):
+            with self.subTest(name):
+                self.setUp()
+                self.main_holds(APPROVED)
+                self.get = openalex(files)
+                code, out, err = self.run_script("start")
+                entry = json.loads(out)["texts"][0]
+                self.assertEqual((code, entry["basis"]), (0, "abstract"))
+                self.assertIn(fragment, entry["reason"])
+                self.assertIn(fragment, err)
+                text = (self.root / ".work" / RUN / "C-W100.txt").read_text(encoding="utf-8")
+                self.assertIn("Abstract:\nFrequent virtual meetings", text)
 
 
 if __name__ == "__main__":

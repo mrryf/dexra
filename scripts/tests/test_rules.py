@@ -97,24 +97,29 @@ class Abstracts(RepoCase):
 
 
 class Quotes(RepoCase):
-    def check(self, quote: str):
+    def check(self, quote: str, **fields):
         self.write("candidates", self.candidate())
         self.write("corpus/sources", dict(copy.deepcopy(SOURCE), abstract_inverted_index=ABSTRACT))
-        self.write("corpus/findings", dict(FINDING, quote=quote))
+        self.write("corpus/findings", dict(FINDING, quote=quote, **fields))
         return quiet(quote_check.main, ["--root", str(self.root)])
 
     def test_quote_found_whatever_the_spacing(self):
         self.assertEqual(self.check("virtual  meetings were\nlinked to higher exhaustion"), (0, ""))
 
     def test_refused_quotes(self):
-        for name, quote, fragment in (
-            ("changed word", "virtual meetings were linked to lower exhaustion", "does not occur word for word"),
-            ("changed case", "Virtual meetings were linked to higher exhaustion", "does not occur word for word"),
-            ("left-out word", "meetings were linked to exhaustion among employees.", "does not occur word for word"),
-            ("too short", "higher exhaustion", "shorter than 5 words"),
+        in_abstract = "virtual meetings were linked to higher exhaustion"
+        for name, quote, fields, fragment in (
+            ("changed word", "virtual meetings were linked to lower exhaustion", {}, "does not occur word for word"),
+            ("changed case", "Virtual meetings were linked to higher exhaustion", {}, "does not occur word for word"),
+            ("left-out word", "meetings were linked to exhaustion among employees.", {}, "does not occur word for word"),
+            ("too short", "higher exhaustion", {}, "shorter than 5 words"),
+            ("from the abstract, with a section", in_abstract, {"basis": "abstract", "section": "Results"}, "has no section"),
+            ("from the full text, without its section", "a passage that only the full text holds",
+             {"basis": "full_text", "section": None}, "names the section"),
+            ("from the full text, too short", "higher exhaustion", {"basis": "full_text", "section": "Results"}, "shorter than 5 words"),
         ):
             with self.subTest(name):
-                code, out = self.check(quote)
+                code, out = self.check(quote, **fields)
                 self.assertEqual(code, 1)
                 self.assertIn(fragment, out)
 

@@ -45,6 +45,20 @@
         }
       }
     },
+    "texts": {
+      "description": "A Flow 2 run: for each candidate the text its findings were taken from and, for an abstract, why no full text was used. Absent in runs before the field existed.",
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["candidate_id", "basis", "reason"],
+        "properties": {
+          "candidate_id": {"type": "string", "pattern": "C-W[0-9]+"},
+          "basis": {"enum": ["full_text", "abstract"]},
+          "reason": {"type": ["string", "null"]}
+        }
+      }
+    },
     "counts": {
       "type": "object",
       "additionalProperties": false,

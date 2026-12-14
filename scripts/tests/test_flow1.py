@@ -128,12 +128,12 @@ class Flow1(GitCase):
 
         self.urls.clear()
         summary = self.search(facet="all")
-        self.assertEqual(len(self.urls), 5)  # one query per facet
+        self.assertEqual(len(self.urls), 3)  # one query per facet
         self.assertEqual((summary["facet"], summary["query"], summary["facets"]),
-                         (None, None, ["F1", "F2", "F3", "F4", "F5"]))
-        self.assertEqual((summary["hits"], summary["duplicates"], summary["written"]), (15, 13, ["C-W1", "C-W3"]))
+                         (None, None, ["F1", "F3", "F4"]))
+        self.assertEqual((summary["hits"], summary["duplicates"], summary["written"]), (9, 7, ["C-W1", "C-W3"]))
         self.assertEqual([(s["facet"], s["hits"], s["duplicates"], s["new"]) for s in summary["searches"]],
-                         [("F1", 3, 1, 2)] + [(facet, 3, 3, 0) for facet in ("F2", "F3", "F4", "F5")])
+                         [("F1", 3, 1, 2)] + [(facet, 3, 3, 0) for facet in ("F3", "F4")])
         # The record carries the first facet that found it, and that facet's query.
         self.assertEqual((self.record(1)["discovery"]["facet"], self.record(1)["discovery"]["query"]),
                          ("F1", self.urls[0]))
@@ -143,11 +143,11 @@ class Flow1(GitCase):
                                               "--base", "main", "--root", str(self.root)])
         self.assertEqual(code, 0)
         manifest = json.loads((self.root / "runs" / f"{RUN}.json").read_text(encoding="utf-8"))
-        self.assertEqual((manifest["query"], manifest["limits"]["facet"], len(manifest["searches"])), (None, None, 5))
+        self.assertEqual((manifest["query"], manifest["limits"]["facet"], len(manifest["searches"])), (None, None, 3))
         self.assertEqual(validate.validate(self.root), [])
         self.assertEqual(quiet(candidates.main, ["numbers", "--run-id", RUN, "--root", str(self.root)])[1].splitlines()[:4], [
-            "- Facets: F1, F2, F3, F4, F5", "- Published: 2026-11-13 to 2026-12-11",
-            "- F1: 3 hits, 1 duplicates, 2 new", "- F2: 3 hits, 3 duplicates, 0 new"])
+            "- Facets: F1, F3, F4", "- Published: 2026-11-13 to 2026-12-11",
+            "- F1: 3 hits, 1 duplicates, 2 new", "- F3: 3 hits, 3 duplicates, 0 new"])
 
     def test_key_comes_from_the_environment_or_the_proxy_adds_it(self):
         cases = [

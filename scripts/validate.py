@@ -173,7 +173,7 @@ def finding_rules(record: dict, source_ids: set[str]) -> list[str]:
 def scope_rules(scope: dict) -> list[str]:
     problems = []
     for key, id_field, expected in (
-        ("facets", "id", ["F1", "F2", "F3", "F4", "F5"]),
+        ("facets", "id", ["F1", "F3", "F4"]),
         ("impact_types", "value", ["Belastung", "Positiv", "Organisational", "Nutzung"]),
         ("exclusion_signals", "id", ["wrong_population", "digital_as_treatment", "private_life", "physical_effects"]),
     ):

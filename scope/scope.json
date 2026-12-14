@@ -1,6 +1,6 @@
 {
-  "scope_version": "0.4",
-  "scope_date": "2026-12-12",
+  "scope_version": "0.5",
+  "scope_date": "2026-12-14",
   "core": {
     "statement": "The digital workplace and its psychological effects on employees.",
     "not_core": "Technostress in private life (social media, being reachable outside work) is not part of the core, even though the literature on it is large."
@@ -52,12 +52,6 @@
       "search_terms": ["digital workplace", "digital work", "digitalization of work", "workplace digitalization", "workplace digitization", "digital employee experience", "digitaler Arbeitsplatz", "digitale Arbeit", "Digitalisierung der Arbeit"]
     },
     {
-      "id": "F2",
-      "name": "KI in der Wissensarbeit",
-      "covers": "AI tools that change the work.",
-      "search_terms": ["generative AI", "generative artificial intelligence", "AI assistant", "AI adoption", "human-AI collaboration", "algorithmic management", "generative KI", "künstliche Intelligenz"]
-    },
-    {
       "id": "F3",
       "name": "Geräte, Systeme und Zuverlässigkeit",
       "covers": "Hardware, software, usability, outages, support.",
@@ -68,12 +62,6 @@
       "name": "Kommunikation, Zusammenarbeit und Informationslast",
       "covers": "Meetings, e-mail, information flood, interruptions, being reachable in the work context.",
       "search_terms": ["information overload", "techno-overload", "techno-invasion", "virtual meetings", "videoconferencing", "digital interruptions", "constant connectivity", "digital fatigue", "collaboration tools", "Informationsüberflutung", "virtuelle Meetings"]
-    },
-    {
-      "id": "F5",
-      "name": "Befähigung, Kompetenzen und Wissen",
-      "covers": "Digital skills, training, knowledge management, adoption.",
-      "search_terms": ["digital literacy", "digital skills", "digital competence", "employee training", "technology acceptance", "technology adoption", "knowledge management", "intranet", "digitale Kompetenz", "digitale Kompetenzen", "Wissensmanagement"]
     }
   ],
   "technostress_creators": {

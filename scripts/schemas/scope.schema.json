@@ -48,13 +48,13 @@
     "mixed_cases": {"type": "string", "minLength": 1},
     "facets": {
       "type": "array",
-      "minItems": 5,
+      "minItems": 3,
       "items": {
         "type": "object",
         "additionalProperties": false,
         "required": ["id", "name", "covers", "search_terms"],
         "properties": {
-          "id": {"enum": ["F1", "F2", "F3", "F4", "F5"]},
+          "id": {"enum": ["F1", "F3", "F4"]},
           "name": {"type": "string", "minLength": 1},
           "covers": {"type": "string", "minLength": 1},
           "search_terms": {"type": "array", "minItems": 1, "items": {"type": "string", "minLength": 1}}

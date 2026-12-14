@@ -1,0 +1,626 @@
+{
+  "id": "C-W7242096751",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7242096751",
+  "title": "Evaluating Data Governance Risks Amidst AI Adoption in Nigeria",
+  "authors": [
+    "Adedeji Peter Adeniran",
+    "Abdulkhalid Salihu",
+    "Princess Ewa",
+    "Ebube Agbo"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-02",
+  "type": "book-chapter",
+  "language": "en",
+  "doi": "10.1201/9781003796831-12",
+  "url": "https://doi.org/10.1201/9781003796831-12",
+  "found_on": "CRC Press eBooks",
+  "abstract_inverted_index": {
+    "Artificial": [
+      0
+    ],
+    "Intelligence": [
+      1
+    ],
+    "(AI)": [
+      2
+    ],
+    "has": [
+      3
+    ],
+    "emerged": [
+      4,
+      168
+    ],
+    "as": [
+      5,
+      141,
+      169,
+      196
+    ],
+    "a": [
+      6,
+      90
+    ],
+    "transformative": [
+      7
+    ],
+    "technology": [
+      8
+    ],
+    "with": [
+      9,
+      24,
+      54,
+      204
+    ],
+    "the": [
+      10,
+      85,
+      114,
+      144,
+      170,
+      179,
+      197,
+      211,
+      224
+    ],
+    "potential": [
+      11,
+      22
+    ],
+    "to": [
+      12,
+      76,
+      154,
+      215
+    ],
+    "enhance": [
+      13
+    ],
+    "productivity": [
+      14
+    ],
+    "and": [
+      15,
+      27,
+      47,
+      72,
+      80,
+      102,
+      109,
+      125,
+      137,
+      149,
+      188,
+      192,
+      231,
+      239
+    ],
+    "drive": [
+      16
+    ],
+    "economic": [
+      17
+    ],
+    "growth": [
+      18
+    ],
+    "globally.": [
+      19
+    ],
+    "Yet": [
+      20
+    ],
+    "this": [
+      21
+    ],
+    "comes": [
+      23
+    ],
+    "considerable": [
+      25
+    ],
+    "risks,": [
+      26,
+      66,
+      122
+    ],
+    "these": [
+      28,
+      64,
+      217
+    ],
+    "risks": [
+      29,
+      52
+    ],
+    "intensify": [
+      30
+    ],
+    "dramatically": [
+      31
+    ],
+    "when": [
+      32
+    ],
+    "AI": [
+      33,
+      55,
+      82,
+      120,
+      147,
+      165,
+      202,
+      228
+    ],
+    "adoption": [
+      34,
+      83
+    ],
+    "is": [
+      35
+    ],
+    "poorly": [
+      36
+    ],
+    "managed": [
+      37
+    ],
+    "or": [
+      38
+    ],
+    "inadequately": [
+      39
+    ],
+    "regulated.": [
+      40
+    ],
+    "Widespread": [
+      41
+    ],
+    "data": [
+      42,
+      70,
+      126,
+      138,
+      155,
+      159,
+      183
+    ],
+    "vulnerabilities,": [
+      43
+    ],
+    "including": [
+      44
+    ],
+    "frequent": [
+      45
+    ],
+    "breaches": [
+      46
+    ],
+    "compromised": [
+      48
+    ],
+    "accounts,": [
+      49
+    ],
+    "reveal": [
+      50,
+      130
+    ],
+    "critical": [
+      51
+    ],
+    "associated": [
+      53
+    ],
+    "adoption.": [
+      56
+    ],
+    "This": [
+      57,
+      87
+    ],
+    "chapter": [
+      58,
+      88
+    ],
+    "examines": [
+      59
+    ],
+    "how": [
+      60
+    ],
+    "Nigerian": [
+      61,
+      97
+    ],
+    "firms": [
+      62,
+      98,
+      132
+    ],
+    "perceive": [
+      63,
+      134
+    ],
+    "emerging": [
+      65
+    ],
+    "identifies": [
+      67
+    ],
+    "gaps": [
+      68
+    ],
+    "in": [
+      69,
+      105
+    ],
+    "governance,": [
+      71
+    ],
+    "proposes": [
+      73
+    ],
+    "key": [
+      74
+    ],
+    "recommendations": [
+      75,
+      222
+    ],
+    "ensure": [
+      77
+    ],
+    "ethical,": [
+      78
+    ],
+    "safe,": [
+      79
+    ],
+    "responsible": [
+      81
+    ],
+    "across": [
+      84,
+      99,
+      186,
+      219
+    ],
+    "country.": [
+      86
+    ],
+    "employs": [
+      89
+    ],
+    "multi-stage,": [
+      91
+    ],
+    "purposive": [
+      92
+    ],
+    "survey": [
+      93
+    ],
+    "of": [
+      94,
+      146
+    ],
+    "528": [
+      95
+    ],
+    "digitally-enabled": [
+      96
+    ],
+    "agriculture,": [
+      100
+    ],
+    "industry,": [
+      101
+    ],
+    "services": [
+      103
+    ],
+    "sectors": [
+      104,
+      187
+    ],
+    "Lagos,": [
+      106
+    ],
+    "Port": [
+      107
+    ],
+    "Harcourt,": [
+      108
+    ],
+    "Abuja.": [
+      110
+    ],
+    "Using": [
+      111
+    ],
+    "structured": [
+      112
+    ],
+    "questionnaires,": [
+      113
+    ],
+    "research": [
+      115
+    ],
+    "captured": [
+      116
+    ],
+    "firm-level": [
+      117
+    ],
+    "perspectives": [
+      118
+    ],
+    "on": [
+      119,
+      164
+    ],
+    "adoption:": [
+      121
+    ],
+    "mitigation": [
+      123
+    ],
+    "strategies,": [
+      124
+    ],
+    "governance": [
+      127,
+      139,
+      160,
+      184
+    ],
+    "practices.": [
+      128
+    ],
+    "Findings": [
+      129
+    ],
+    "that": [
+      131
+    ],
+    "generally": [
+      133
+    ],
+    "AI-related": [
+      135
+    ],
+    "ethical": [
+      136,
+      199
+    ],
+    "concerns": [
+      140,
+      200
+    ],
+    "moderate;": [
+      142
+    ],
+    "however,": [
+      143
+    ],
+    "costs": [
+      145
+    ],
+    "implementation": [
+      148
+    ],
+    "maintenance": [
+      150
+    ],
+    "remain": [
+      151
+    ],
+    "major": [
+      152
+    ],
+    "barriers": [
+      153
+    ],
+    "governance.": [
+      156
+    ],
+    "To": [
+      157
+    ],
+    "address": [
+      158,
+      216
+    ],
+    "concerns,": [
+      161
+    ],
+    "employee": [
+      162
+    ],
+    "training": [
+      163,
+      207
+    ],
+    "best": [
+      166
+    ],
+    "practices": [
+      167
+    ],
+    "most": [
+      171,
+      180,
+      212
+    ],
+    "common": [
+      172
+    ],
+    "management": [
+      173
+    ],
+    "measure,": [
+      174
+    ],
+    "while": [
+      175
+    ],
+    "access": [
+      176
+    ],
+    "control": [
+      177
+    ],
+    "was": [
+      178
+    ],
+    "widely": [
+      181
+    ],
+    "adopted": [
+      182
+    ],
+    "practice": [
+      185
+    ],
+    "firm": [
+      189
+    ],
+    "sizes.": [
+      190
+    ],
+    "Safety": [
+      191
+    ],
+    "security": [
+      193
+    ],
+    "were": [
+      194
+    ],
+    "identified": [
+      195
+    ],
+    "primary": [
+      198
+    ],
+    "about": [
+      201
+    ],
+    "adoption,": [
+      203
+    ],
+    "regular": [
+      205
+    ],
+    "ethics": [
+      206
+    ],
+    "for": [
+      208,
+      226
+    ],
+    "employees": [
+      209
+    ],
+    "being": [
+      210
+    ],
+    "reported": [
+      213
+    ],
+    "measure": [
+      214
+    ],
+    "issues": [
+      218
+    ],
+    "sectors.": [
+      220
+    ],
+    "Policy": [
+      221
+    ],
+    "emphasise": [
+      223
+    ],
+    "need": [
+      225
+    ],
+    "balanced": [
+      227
+    ],
+    "regulations,": [
+      229
+    ],
+    "regional": [
+      230
+    ],
+    "global": [
+      232
+    ],
+    "coordination,": [
+      233
+    ],
+    "public-private": [
+      234
+    ],
+    "collaboration,": [
+      235
+    ],
+    "civil": [
+      236
+    ],
+    "society": [
+      237
+    ],
+    "engagement,": [
+      238
+    ],
+    "multistakeholder": [
+      240
+    ],
+    "oversight": [
+      241
+    ],
+    "frameworks.": [
+      242
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-14T0502Z",
+    "discovered_on": "2026-12-14",
+    "source": "openalex",
+    "facet": "F2",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22generative+AI%22+OR+%22generative+artificial+intelligence%22+OR+%22AI+assistant%22+OR+%22AI+adoption%22+OR+%22human-AI+collaboration%22+OR+%22algorithmic+management%22+OR+%22generative+KI%22+OR+%22k%C3%BCnstliche+Intelligenz%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-30%2Cto_publication_date%3A2026-12-14%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "not_met",
+      "facet": "met",
+      "impact": "not_met",
+      "digital_lever": "not_met"
+    },
+    "facets": [
+      "F2"
+    ],
+    "exclusion_signals": [],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

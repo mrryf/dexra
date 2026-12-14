@@ -1,0 +1,577 @@
+{
+  "id": "C-W7242443385",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7242443385",
+  "title": "Digital Transformation and Productivity Growth in Azerbaijan’s Small and Medium-Sized Enterprises",
+  "authors": [
+    "Ayshan R. Valibayli"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-11-30",
+  "type": "article",
+  "language": "en",
+  "doi": "10.65806/3106-5740.2026.1.7",
+  "url": "https://doi.org/10.65806/3106-5740.2026.1.7",
+  "found_on": "International Journal of Information Technologies and Innovative Economy",
+  "abstract_inverted_index": {
+    "Digital": [
+      0
+    ],
+    "transformation": [
+      1,
+      64,
+      154,
+      200
+    ],
+    "has": [
+      2
+    ],
+    "become": [
+      3
+    ],
+    "an": [
+      4,
+      159,
+      175
+    ],
+    "important": [
+      5
+    ],
+    "factor": [
+      6
+    ],
+    "influencing": [
+      7
+    ],
+    "business": [
+      8
+    ],
+    "competitiveness,": [
+      9
+    ],
+    "operational": [
+      10
+    ],
+    "efficiency,": [
+      11
+    ],
+    "and": [
+      12,
+      18,
+      36,
+      54,
+      65,
+      78,
+      94,
+      106,
+      119,
+      135,
+      161,
+      186,
+      203,
+      212
+    ],
+    "sustainable": [
+      13
+    ],
+    "economic": [
+      14,
+      41,
+      162
+    ],
+    "development.": [
+      15,
+      215
+    ],
+    "For": [
+      16
+    ],
+    "small": [
+      17
+    ],
+    "medium-sized": [
+      19
+    ],
+    "enterprises": [
+      20
+    ],
+    "(SMEs),": [
+      21
+    ],
+    "digital": [
+      22,
+      63,
+      87,
+      113,
+      132,
+      153,
+      179,
+      199,
+      214
+    ],
+    "technologies": [
+      23
+    ],
+    "provide": [
+      24
+    ],
+    "opportunities": [
+      25
+    ],
+    "to": [
+      26,
+      75,
+      188
+    ],
+    "improve": [
+      27
+    ],
+    "resource": [
+      28
+    ],
+    "allocation,": [
+      29
+    ],
+    "reduce": [
+      30
+    ],
+    "transaction": [
+      31
+    ],
+    "costs,": [
+      32
+    ],
+    "expand": [
+      33
+    ],
+    "market": [
+      34
+    ],
+    "access,": [
+      35
+    ],
+    "strengthen": [
+      37
+    ],
+    "decision-making.": [
+      38
+    ],
+    "However,": [
+      39
+    ],
+    "the": [
+      40,
+      60,
+      72,
+      84,
+      166
+    ],
+    "benefits": [
+      42
+    ],
+    "of": [
+      43,
+      86,
+      169
+    ],
+    "digitalization": [
+      44
+    ],
+    "depend": [
+      45
+    ],
+    "on": [
+      46,
+      98,
+      125
+    ],
+    "firms’": [
+      47
+    ],
+    "technological": [
+      48,
+      170
+    ],
+    "capabilities,": [
+      49
+    ],
+    "employee": [
+      50
+    ],
+    "skills,": [
+      51
+    ],
+    "financial": [
+      52
+    ],
+    "resources,": [
+      53
+    ],
+    "institutional": [
+      55
+    ],
+    "environment.": [
+      56
+    ],
+    "This": [
+      57
+    ],
+    "study": [
+      58,
+      110,
+      173
+    ],
+    "examines": [
+      59
+    ],
+    "relationship": [
+      61
+    ],
+    "between": [
+      62,
+      131
+    ],
+    "productivity": [
+      66,
+      147
+    ],
+    "growth": [
+      67
+    ],
+    "in": [
+      68,
+      201
+    ],
+    "Azerbaijan’s": [
+      69,
+      112
+    ],
+    "SMEs,": [
+      70
+    ],
+    "identifies": [
+      71
+    ],
+    "main": [
+      73
+    ],
+    "barriers": [
+      74
+    ],
+    "technology": [
+      76,
+      137
+    ],
+    "adoption,": [
+      77
+    ],
+    "develops": [
+      79
+    ],
+    "policy": [
+      80,
+      205
+    ],
+    "recommendations": [
+      81
+    ],
+    "for": [
+      82,
+      196
+    ],
+    "improving": [
+      83
+    ],
+    "effectiveness": [
+      85
+    ],
+    "transformation.": [
+      88
+    ],
+    "The": [
+      89,
+      109,
+      128,
+      149,
+      172
+    ],
+    "research": [
+      90
+    ],
+    "employs": [
+      91
+    ],
+    "a": [
+      92,
+      193
+    ],
+    "qualitative-descriptive": [
+      93
+    ],
+    "comparative": [
+      95
+    ],
+    "approach": [
+      96
+    ],
+    "based": [
+      97
+    ],
+    "secondary": [
+      99
+    ],
+    "data,": [
+      100
+    ],
+    "official": [
+      101
+    ],
+    "statistical": [
+      102
+    ],
+    "publications,": [
+      103
+    ],
+    "international": [
+      104,
+      123
+    ],
+    "reports,": [
+      105
+    ],
+    "academic": [
+      107
+    ],
+    "literature.": [
+      108
+    ],
+    "uses": [
+      111
+    ],
+    "development": [
+      114
+    ],
+    "indicators": [
+      115
+    ],
+    "as": [
+      116,
+      158
+    ],
+    "contextual": [
+      117
+    ],
+    "evidence": [
+      118
+    ],
+    "compares": [
+      120
+    ],
+    "them": [
+      121
+    ],
+    "with": [
+      122
+    ],
+    "findings": [
+      124,
+      150
+    ],
+    "enterprise": [
+      126
+    ],
+    "digitalization.": [
+      127
+    ],
+    "analysis": [
+      129
+    ],
+    "distinguishes": [
+      130
+    ],
+    "infrastructure": [
+      133
+    ],
+    "availability": [
+      134
+    ],
+    "effective": [
+      136
+    ],
+    "utilization,": [
+      138
+    ],
+    "emphasizing": [
+      139
+    ],
+    "that": [
+      140,
+      152,
+      207
+    ],
+    "internet": [
+      141
+    ],
+    "access": [
+      142,
+      187
+    ],
+    "alone": [
+      143
+    ],
+    "does": [
+      144
+    ],
+    "not": [
+      145
+    ],
+    "guarantee": [
+      146
+    ],
+    "improvements.": [
+      148
+    ],
+    "suggest": [
+      151
+    ],
+    "should": [
+      155
+    ],
+    "be": [
+      156
+    ],
+    "understood": [
+      157
+    ],
+    "organizational": [
+      160
+    ],
+    "process": [
+      163
+    ],
+    "rather": [
+      164
+    ],
+    "than": [
+      165
+    ],
+    "simple": [
+      167
+    ],
+    "introduction": [
+      168
+    ],
+    "tools.": [
+      171
+    ],
+    "proposes": [
+      174
+    ],
+    "integrated": [
+      176
+    ],
+    "framework": [
+      177,
+      195
+    ],
+    "combining": [
+      178
+    ],
+    "infrastructure,": [
+      180
+    ],
+    "workforce": [
+      181
+    ],
+    "competencies,": [
+      182
+    ],
+    "managerial": [
+      183
+    ],
+    "innovation,": [
+      184
+    ],
+    "cybersecurity,": [
+      185
+    ],
+    "finance.": [
+      189
+    ],
+    "Its": [
+      190
+    ],
+    "contribution": [
+      191
+    ],
+    "is": [
+      192
+    ],
+    "context-oriented": [
+      194
+    ],
+    "assessing": [
+      197
+    ],
+    "SME": [
+      198
+    ],
+    "Azerbaijan": [
+      202
+    ],
+    "identifying": [
+      204
+    ],
+    "priorities": [
+      206
+    ],
+    "can": [
+      208
+    ],
+    "support": [
+      209
+    ],
+    "more": [
+      210
+    ],
+    "inclusive": [
+      211
+    ],
+    "productivity-oriented": [
+      213
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-14T0502Z",
+    "discovered_on": "2026-12-14",
+    "source": "openalex",
+    "facet": "F5",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22digital+literacy%22+OR+%22digital+skills%22+OR+%22digital+competence%22+OR+%22employee+training%22+OR+%22technology+acceptance%22+OR+%22technology+adoption%22+OR+%22knowledge+management%22+OR+intranet+OR+%22digitale+Kompetenz%22+OR+%22digitale+Kompetenzen%22+OR+Wissensmanagement%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-30%2Cto_publication_date%3A2026-12-14%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "unclear",
+      "facet": "unclear",
+      "impact": "met",
+      "digital_lever": "unclear"
+    },
+    "facets": [
+      "F1"
+    ],
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Recommend rejection",
+    "reason": "The study looks at firm-level and national-level links between digital transformation and productivity in Azerbaijani SMEs. It uses secondary statistics, international reports and literature, and it ends with policy recommendations and an economic framework. The work_context criterion is not met in substance, because employees at work are not the unit of study. Employee skills appear only as one input among infrastructure, finance, cybersecurity and managerial innovation. The digital_lever criterion is also not met. The causes are national digital infrastructure, access to finance and institutional policy, not the tools and enablement that a digital workplace provides to employees. By the remedy test, a remedy would lie in economic policy, finance and organisational management. That is outside the provided digital workplace, so I recommend rejection even though screening passed it on the impact criterion (productivity). No psychological effect on employees is examined. Cautions: Cultural cohort applies, because the sample is from Azerbaijan, outside Europe and North America. This is not a ground for rejection."
+  },
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

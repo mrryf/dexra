@@ -1,0 +1,1569 @@
+{
+  "id": "C-W7249417377",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7249417377",
+  "title": "Impact of Warming Up Climatic Conditions on the Health of Agricultural Workers in Southern Russia : A Narrative Review",
+  "authors": [
+    "A. A. Makaricheva",
+    "N. A. Minenko"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-04",
+  "type": "review",
+  "language": "en",
+  "doi": "10.23947/2541-9129-2026-10-4-393-410",
+  "url": "https://doi.org/10.23947/2541-9129-2026-10-4-393-410",
+  "found_on": "Safety of technogenic and natural systems",
+  "abstract_inverted_index": {
+    "Introduction.": [
+      0
+    ],
+    "Climate": [
+      1
+    ],
+    "change": [
+      2
+    ],
+    "is": [
+      3,
+      82,
+      515,
+      521,
+      551,
+      737
+    ],
+    "accompanied": [
+      4
+    ],
+    "by": [
+      5,
+      45,
+      51
+    ],
+    "a": [
+      6,
+      58,
+      202,
+      207,
+      372,
+      511,
+      516,
+      593,
+      691,
+      717
+    ],
+    "steady": [
+      7
+    ],
+    "increase": [
+      8
+    ],
+    "in": [
+      9,
+      15,
+      31,
+      40,
+      69,
+      104,
+      111,
+      116,
+      125,
+      144,
+      225,
+      253,
+      274,
+      315,
+      330,
+      340,
+      352,
+      413,
+      446,
+      457,
+      481,
+      543,
+      585,
+      628,
+      673,
+      702
+    ],
+    "global": [
+      10,
+      23
+    ],
+    "temperatures,": [
+      11,
+      243
+    ],
+    "with": [
+      12,
+      84,
+      267
+    ],
+    "warming": [
+      13,
+      28,
+      168,
+      247,
+      368,
+      478,
+      687
+    ],
+    "rates": [
+      14
+    ],
+    "Russia": [
+      16,
+      105,
+      461
+    ],
+    "being": [
+      17
+    ],
+    "2.5": [
+      18
+    ],
+    "times": [
+      19
+    ],
+    "higher": [
+      20
+    ],
+    "than": [
+      21
+    ],
+    "the": [
+      22,
+      32,
+      43,
+      141,
+      165,
+      172,
+      182,
+      239,
+      268,
+      279,
+      286,
+      300,
+      305,
+      309,
+      316,
+      344,
+      348,
+      381,
+      408,
+      421,
+      425,
+      428,
+      441,
+      452,
+      458,
+      463,
+      471,
+      475,
+      482,
+      490,
+      501,
+      567,
+      575,
+      581,
+      586,
+      588,
+      596,
+      610,
+      622,
+      642,
+      652,
+      658,
+      671,
+      674,
+      683,
+      720,
+      747
+    ],
+    "average.": [
+      24
+    ],
+    "The": [
+      25,
+      72,
+      155,
+      197,
+      263,
+      288,
+      449,
+      485,
+      549,
+      558,
+      605,
+      686
+    ],
+    "most": [
+      26,
+      120,
+      494
+    ],
+    "pronounced": [
+      27
+    ],
+    "was": [
+      29,
+      160,
+      199,
+      271
+    ],
+    "registered": [
+      30
+    ],
+    "Southern": [
+      33,
+      703
+    ],
+    "Federal": [
+      34
+    ],
+    "District,": [
+      35
+    ],
+    "where": [
+      36
+    ],
+    "average": [
+      37
+    ],
+    "annual": [
+      38
+    ],
+    "temperatures": [
+      39,
+      50
+    ],
+    "2024": [
+      41
+    ],
+    "exceeded": [
+      42
+    ],
+    "norm": [
+      44
+    ],
+    "1.86": [
+      46
+    ],
+    "°C,": [
+      47
+    ],
+    "and": [
+      48,
+      92,
+      188,
+      195,
+      212,
+      228,
+      236,
+      246,
+      255,
+      260,
+      282,
+      296,
+      347,
+      387,
+      396,
+      532,
+      572,
+      580,
+      602,
+      638,
+      670,
+      693,
+      712,
+      726,
+      746
+    ],
+    "summer": [
+      49
+    ],
+    "2.07°C.": [
+      52
+    ],
+    "Warming": [
+      53
+    ],
+    "climatic": [
+      54,
+      169,
+      369,
+      479,
+      688
+    ],
+    "conditions": [
+      55,
+      170,
+      187,
+      314,
+      370,
+      416,
+      436,
+      480,
+      689
+    ],
+    "are": [
+      56,
+      99,
+      371,
+      540,
+      565,
+      613
+    ],
+    "becoming": [
+      57
+    ],
+    "significant": [
+      59,
+      373,
+      692
+    ],
+    "occupational": [
+      60,
+      153,
+      192,
+      398,
+      547,
+      696
+    ],
+    "risk": [
+      61,
+      374,
+      697
+    ],
+    "factor": [
+      62,
+      375,
+      518,
+      698
+    ],
+    "for": [
+      63,
+      224,
+      322,
+      343,
+      376,
+      431,
+      440,
+      545,
+      554,
+      699
+    ],
+    "agricultural": [
+      64,
+      114,
+      130,
+      175,
+      250,
+      377,
+      495,
+      700
+    ],
+    "workers,": [
+      65,
+      176,
+      378
+    ],
+    "especially": [
+      66
+    ],
+    "those": [
+      67
+    ],
+    "working": [
+      68,
+      329,
+      435
+    ],
+    "open": [
+      70,
+      117,
+      447,
+      629
+    ],
+    "areas.": [
+      71
+    ],
+    "results": [
+      73
+    ],
+    "of": [
+      74,
+      129,
+      157,
+      167,
+      174,
+      185,
+      210,
+      241,
+      265,
+      278,
+      285,
+      304,
+      312,
+      350,
+      383,
+      410,
+      424,
+      434,
+      443,
+      451,
+      455,
+      460,
+      465,
+      474,
+      477,
+      492,
+      503,
+      569,
+      577,
+      583,
+      590,
+      598,
+      607,
+      609,
+      625,
+      645,
+      654,
+      707,
+      723,
+      743,
+      749
+    ],
+    "foreign": [
+      75
+    ],
+    "studies": [
+      76,
+      103
+    ],
+    "strongly": [
+      77
+    ],
+    "suggest": [
+      78
+    ],
+    "that": [
+      79,
+      205,
+      367,
+      404,
+      651,
+      660
+    ],
+    "heat": [
+      80,
+      142,
+      244,
+      563,
+      626,
+      668,
+      724
+    ],
+    "stress": [
+      81,
+      564
+    ],
+    "associated": [
+      83
+    ],
+    "hyperthermia,": [
+      85,
+      384
+    ],
+    "dehydration,": [
+      86,
+      385
+    ],
+    "kidney": [
+      87,
+      389
+    ],
+    "disease,": [
+      88
+    ],
+    "decreased": [
+      89,
+      393
+    ],
+    "labor": [
+      90
+    ],
+    "productivity,": [
+      91
+    ],
+    "an": [
+      93,
+      734
+    ],
+    "increased": [
+      94,
+      397
+    ],
+    "injury": [
+      95
+    ],
+    "rates.": [
+      96
+    ],
+    "However,": [
+      97,
+      534
+    ],
+    "there": [
+      98,
+      514,
+      539
+    ],
+    "currently": [
+      100
+    ],
+    "very": [
+      101
+    ],
+    "few": [
+      102
+    ],
+    "specifically": [
+      106
+    ],
+    "focused": [
+      107
+    ],
+    "on": [
+      108,
+      164,
+      171,
+      238,
+      249,
+      407
+    ],
+    "this": [
+      109,
+      158,
+      360,
+      535,
+      655,
+      732
+    ],
+    "issue": [
+      110
+    ],
+    "relation": [
+      112
+    ],
+    "to": [
+      113,
+      150,
+      161,
+      177,
+      181,
+      190,
+      358,
+      380,
+      561,
+      592,
+      621,
+      641,
+      680
+    ],
+    "work": [
+      115,
+      198,
+      571,
+      591
+    ],
+    "spaces.": [
+      118
+    ],
+    "Instead,": [
+      119
+    ],
+    "research": [
+      121,
+      159
+    ],
+    "has": [
+      122,
+      324,
+      364,
+      401,
+      489
+    ],
+    "been": [
+      123,
+      325,
+      365,
+      402
+    ],
+    "conducted": [
+      124,
+      200
+    ],
+    "greenhouses": [
+      126
+    ],
+    "or": [
+      127,
+      524
+    ],
+    "cabins": [
+      128
+    ],
+    "machinery.": [
+      131
+    ],
+    "In": [
+      132
+    ],
+    "addition,": [
+      133
+    ],
+    "current": [
+      134,
+      179,
+      301,
+      429,
+      486,
+      713
+    ],
+    "regulatory": [
+      135,
+      302,
+      643,
+      714,
+      744
+    ],
+    "approaches": [
+      136,
+      180,
+      560,
+      620
+    ],
+    "do": [
+      137,
+      418
+    ],
+    "not": [
+      138,
+      419,
+      438,
+      522,
+      537,
+      664
+    ],
+    "fully": [
+      139,
+      665
+    ],
+    "consider": [
+      140,
+      178
+    ],
+    "strain": [
+      143
+    ],
+    "outdoor": [
+      145
+    ],
+    "workplaces,": [
+      146
+    ],
+    "making": [
+      147,
+      639
+    ],
+    "it": [
+      148,
+      520,
+      678
+    ],
+    "difficult": [
+      149,
+      679
+    ],
+    "accurately": [
+      151
+    ],
+    "assess": [
+      152
+    ],
+    "risk.": [
+      154
+    ],
+    "aim": [
+      156
+    ],
+    "organize": [
+      162
+    ],
+    "data": [
+      163,
+      321,
+      662
+    ],
+    "effects": [
+      166,
+      240
+    ],
+    "health": [
+      173
+    ],
+    "hygienic": [
+      183,
+      310,
+      623
+    ],
+    "assessment": [
+      184,
+      311,
+      433,
+      624
+    ],
+    "these": [
+      186
+    ],
+    "measures": [
+      189
+    ],
+    "prevent": [
+      191
+    ],
+    "risks.": [
+      193,
+      548
+    ],
+    "Materials": [
+      194
+    ],
+    "Methods.": [
+      196
+    ],
+    "as": [
+      201,
+      215,
+      217,
+      335,
+      337,
+      635
+    ],
+    "narrative": [
+      203
+    ],
+    "review": [
+      204
+    ],
+    "included": [
+      206
+    ],
+    "critical": [
+      208
+    ],
+    "analysis": [
+      209,
+      295,
+      450
+    ],
+    "normative": [
+      211
+    ],
+    "methodological": [
+      213,
+      619
+    ],
+    "approaches,": [
+      214
+    ],
+    "well": [
+      216,
+      336
+    ],
+    "secondary": [
+      218
+    ],
+    "statistical": [
+      219,
+      341,
+      661
+    ],
+    "data.": [
+      220,
+      361
+    ],
+    "Publications": [
+      221
+    ],
+    "were": [
+      222,
+      291,
+      318,
+      356
+    ],
+    "searched": [
+      223
+    ],
+    "PubMed,": [
+      226
+    ],
+    "Scopus,": [
+      227
+    ],
+    "eLIBRARY.RU.": [
+      229
+    ],
+    "We": [
+      230
+    ],
+    "selected": [
+      231,
+      289
+    ],
+    "original": [
+      232
+    ],
+    "studies,": [
+      233,
+      617
+    ],
+    "systematic": [
+      234
+    ],
+    "reviews,": [
+      235
+    ],
+    "meta-analyses": [
+      237
+    ],
+    "high": [
+      242
+    ],
+    "stress,": [
+      245,
+      669
+    ],
+    "microclimate": [
+      248,
+      415,
+      444
+    ],
+    "workers": [
+      251,
+      411,
+      701
+    ],
+    "published": [
+      252
+    ],
+    "Russian": [
+      254,
+      306
+    ],
+    "English": [
+      256
+    ],
+    "between": [
+      257,
+      719
+    ],
+    "January": [
+      258
+    ],
+    "2015": [
+      259
+    ],
+    "June": [
+      261
+    ],
+    "2026.": [
+      262
+    ],
+    "compliance": [
+      264
+    ],
+    "publications": [
+      266
+    ],
+    "inclusion": [
+      269
+    ],
+    "criteria": [
+      270
+    ],
+    "assessed": [
+      272,
+      695
+    ],
+    "sequentially": [
+      273
+    ],
+    "three": [
+      275
+    ],
+    "stages:": [
+      276
+    ],
+    "consideration": [
+      277
+    ],
+    "title,": [
+      280
+    ],
+    "abstract,": [
+      281
+    ],
+    "full": [
+      283
+    ],
+    "text": [
+      284
+    ],
+    "article.": [
+      287
+    ],
+    "materials": [
+      290
+    ],
+    "analyzed": [
+      292,
+      326
+    ],
+    "using": [
+      293,
+      631
+    ],
+    "thematic": [
+      294
+    ],
+    "content": [
+      297
+    ],
+    "analysis.": [
+      298
+    ],
+    "Additionally,": [
+      299
+    ],
+    "documents": [
+      303
+    ],
+    "Federation": [
+      307
+    ],
+    "regulating": [
+      308
+    ],
+    "microclimatic": [
+      313,
+      507
+    ],
+    "workplace": [
+      317
+    ],
+    "reviewed.": [
+      319
+    ],
+    "Rosstat": [
+      320
+    ],
+    "2015–2025": [
+      323
+    ],
+    "regarding": [
+      327
+    ],
+    "employees": [
+      328,
+      528
+    ],
+    "harmful": [
+      331,
+      414,
+      517
+    ],
+    "and/or": [
+      332
+    ],
+    "hazardous": [
+      333
+    ],
+    "conditions,": [
+      334
+    ],
+    "information": [
+      338
+    ],
+    "provided": [
+      339
+    ],
+    "yearbooks": [
+      342
+    ],
+    "Krasnodar": [
+      345
+    ],
+    "Territory": [
+      346
+    ],
+    "Republic": [
+      349
+    ],
+    "Crimea": [
+      351
+    ],
+    "2024.": [
+      353
+    ],
+    "Descriptive": [
+      354
+    ],
+    "statistics": [
+      355,
+      406
+    ],
+    "used": [
+      357
+    ],
+    "process": [
+      359
+    ],
+    "Results.": [
+      362
+    ],
+    "It": [
+      363,
+      400,
+      647
+    ],
+    "shown": [
+      366
+    ],
+    "contributing": [
+      379
+    ],
+    "development": [
+      382
+    ],
+    "acute": [
+      386
+    ],
+    "chronic": [
+      388
+    ],
+    "damage,": [
+      390
+    ],
+    "cardiovascular": [
+      391
+    ],
+    "disorders,": [
+      392
+    ],
+    "cognitive": [
+      394
+    ],
+    "functions,": [
+      395
+    ],
+    "injuries.": [
+      399
+    ],
+    "established": [
+      403
+    ],
+    "official": [
+      405,
+      710,
+      728
+    ],
+    "proportion": [
+      409
+    ],
+    "employed": [
+      412
+    ],
+    "(4%)": [
+      417
+    ],
+    "reflect": [
+      420,
+      666
+    ],
+    "actual": [
+      422,
+      667,
+      721
+    ],
+    "scale": [
+      423
+    ],
+    "problem,": [
+      426
+    ],
+    "since": [
+      427
+    ],
+    "methodology": [
+      430
+    ],
+    "special": [
+      432
+    ],
+    "does": [
+      437,
+      536
+    ],
+    "provide": [
+      439
+    ],
+    "identification": [
+      442
+    ],
+    "parameters": [
+      445
+    ],
+    "workplaces.": [
+      448
+    ],
+    "sectoral": [
+      453
+    ],
+    "structure": [
+      454
+    ],
+    "agriculture": [
+      456
+    ],
+    "South": [
+      459
+    ],
+    "confirms": [
+      462
+    ],
+    "predominance": [
+      464
+    ],
+    "open-ground": [
+      466
+    ],
+    "crop": [
+      467
+    ],
+    "production,": [
+      468
+    ],
+    "which": [
+      469,
+      526
+    ],
+    "determines": [
+      470
+    ],
+    "massive": [
+      472
+    ],
+    "nature": [
+      473
+    ],
+    "impact": [
+      476
+    ],
+    "summer.": [
+      483
+    ],
+    "Discussion.": [
+      484
+    ],
+    "SAWC": [
+      487
+    ],
+    "procedure": [
+      488
+    ],
+    "effect": [
+      491
+    ],
+    "leaving": [
+      493
+    ],
+    "workers'": [
+      496
+    ],
+    "workplaces": [
+      497
+    ],
+    "located": [
+      498
+    ],
+    "outdoors": [
+      499
+    ],
+    "outside": [
+      500
+    ],
+    "system": [
+      502,
+      612
+    ],
+    "instrumental": [
+      504
+    ],
+    "control": [
+      505
+    ],
+    "over": [
+      506
+    ],
+    "parameters.": [
+      508
+    ],
+    "This": [
+      509
+    ],
+    "creates": [
+      510
+    ],
+    "contradiction:": [
+      512
+    ],
+    "if": [
+      513
+    ],
+    "present,": [
+      519
+    ],
+    "identified": [
+      523
+    ],
+    "assessed,": [
+      525
+    ],
+    "prevents": [
+      527
+    ],
+    "from": [
+      529
+    ],
+    "receiving": [
+      530
+    ],
+    "benefits": [
+      531
+    ],
+    "compensation.": [
+      533
+    ],
+    "mean": [
+      538
+    ],
+    "no": [
+      541
+    ],
+    "mechanisms": [
+      542
+    ],
+    "place": [
+      544
+    ],
+    "managing": [
+      546
+    ],
+    "employer": [
+      550
+    ],
+    "still": [
+      552
+    ],
+    "responsible": [
+      553
+    ],
+    "implementing": [
+      555
+    ],
+    "preventive": [
+      556,
+      751
+    ],
+    "measures.": [
+      557,
+      752
+    ],
+    "main": [
+      559
+    ],
+    "reducing": [
+      562
+    ],
+    "considered:": [
+      566
+    ],
+    "organization": [
+      568
+    ],
+    "rational": [
+      570
+    ],
+    "rest": [
+      573
+    ],
+    "regime,": [
+      574
+    ],
+    "provision": [
+      576
+    ],
+    "drinking": [
+      578
+    ],
+    "water": [
+      579
+    ],
+    "possibility": [
+      582,
+      659
+    ],
+    "staying": [
+      584
+    ],
+    "shade,": [
+      587
+    ],
+    "postponement": [
+      589
+    ],
+    "cooler": [
+      594
+    ],
+    "time,": [
+      595
+    ],
+    "use": [
+      597
+    ],
+    "personal": [
+      599
+    ],
+    "protective": [
+      600
+    ],
+    "equipment,": [
+      601
+    ],
+    "employee": [
+      603
+    ],
+    "training.": [
+      604
+    ],
+    "directions": [
+      606
+    ],
+    "improvement": [
+      608,
+      742
+    ],
+    "existing": [
+      611
+    ],
+    "proposed:": [
+      614
+    ],
+    "conducting": [
+      615
+    ],
+    "epidemiological": [
+      616
+    ],
+    "developing": [
+      618
+    ],
+    "load": [
+      627
+    ],
+    "areas": [
+      630
+    ],
+    "integral": [
+      632
+    ],
+    "indicators": [
+      633
+    ],
+    "(such": [
+      634
+    ],
+    "WBGT": [
+      636
+    ],
+    "index),": [
+      637
+    ],
+    "changes": [
+      640
+    ],
+    "framework": [
+      644
+    ],
+    "SAWC.": [
+      646
+    ],
+    "should": [
+      648
+    ],
+    "be": [
+      649
+    ],
+    "noted": [
+      650
+    ],
+    "limitations": [
+      653
+    ],
+    "study": [
+      656
+    ],
+    "include": [
+      657
+    ],
+    "may": [
+      663
+    ],
+    "variability": [
+      672
+    ],
+    "reviewed": [
+      675
+    ],
+    "literature": [
+      676
+    ],
+    "makes": [
+      677
+    ],
+    "directly": [
+      681
+    ],
+    "compare": [
+      682
+    ],
+    "results.": [
+      684
+    ],
+    "Conclusion.": [
+      685
+    ],
+    "represent": [
+      690
+    ],
+    "insufficiently": [
+      694
+    ],
+    "Russia.": [
+      704
+    ],
+    "A": [
+      705
+    ],
+    "comparison": [
+      706
+    ],
+    "scientific": [
+      708,
+      740
+    ],
+    "data,": [
+      709
+    ],
+    "statistics,": [
+      711
+    ],
+    "requirements": [
+      715
+    ],
+    "revealed": [
+      716
+    ],
+    "discrepancy": [
+      718
+    ],
+    "prevalence": [
+      722
+    ],
+    "exposure": [
+      725
+    ],
+    "its": [
+      727
+    ],
+    "accounting.": [
+      729
+    ],
+    "To": [
+      730
+    ],
+    "address": [
+      731
+    ],
+    "issue,": [
+      733
+    ],
+    "integrated": [
+      735
+    ],
+    "approach": [
+      736
+    ],
+    "necessary,": [
+      738
+    ],
+    "including": [
+      739
+    ],
+    "research,": [
+      741
+    ],
+    "frameworks,": [
+      745
+    ],
+    "implementation": [
+      748
+    ],
+    "practical": [
+      750
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-14T0502Z",
+    "discovered_on": "2026-12-14",
+    "source": "openalex",
+    "facet": "F5",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22digital+literacy%22+OR+%22digital+skills%22+OR+%22digital+competence%22+OR+%22employee+training%22+OR+%22technology+acceptance%22+OR+%22technology+adoption%22+OR+%22knowledge+management%22+OR+intranet+OR+%22digitale+Kompetenz%22+OR+%22digitale+Kompetenzen%22+OR+Wissensmanagement%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-30%2Cto_publication_date%3A2026-12-14%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "not_met",
+      "facet": "not_met",
+      "impact": "unclear",
+      "digital_lever": "not_met"
+    },
+    "facets": [],
+    "exclusion_signals": [
+      "wrong_population",
+      "physical_effects"
+    ],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

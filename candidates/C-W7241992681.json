@@ -1,0 +1,652 @@
+{
+  "id": "C-W7241992681",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7241992681",
+  "title": "Organizational Causes and Countermeasures of Knowledge Workers' Occupational Anxiety after the Popularization of Generative AI Tools",
+  "authors": [
+    "Hou Yongmei"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-01",
+  "type": "article",
+  "language": "en",
+  "doi": "10.5281/zenodo.24711477",
+  "url": "https://doi.org/10.5281/zenodo.24711477",
+  "found_on": "Zenodo (CERN European Organization for Nuclear Research)",
+  "abstract_inverted_index": {
+    "With": [
+      0
+    ],
+    "the": [
+      1,
+      12,
+      30,
+      40,
+      49,
+      60,
+      72,
+      84,
+      93,
+      100,
+      123,
+      128,
+      136,
+      167,
+      199,
+      224,
+      245,
+      255,
+      264
+    ],
+    "rapid": [
+      2
+    ],
+    "popularization": [
+      3
+    ],
+    "of": [
+      4,
+      16,
+      43,
+      56,
+      64,
+      76,
+      87,
+      113,
+      127,
+      131,
+      201,
+      227,
+      235,
+      263
+    ],
+    "generative": [
+      5,
+      155
+    ],
+    "artificial": [
+      6
+    ],
+    "intelligence": [
+      7
+    ],
+    "technology": [
+      8,
+      105,
+      161,
+      228,
+      236
+    ],
+    "in": [
+      9,
+      104,
+      135,
+      198
+    ],
+    "office": [
+      10
+    ],
+    "settings,": [
+      11
+    ],
+    "occupational": [
+      13,
+      27,
+      90,
+      133,
+      179,
+      251
+    ],
+    "psychological": [
+      14,
+      168,
+      217,
+      233
+    ],
+    "state": [
+      15
+    ],
+    "knowledge": [
+      17,
+      57,
+      88,
+      171
+    ],
+    "workers": [
+      18,
+      172
+    ],
+    "is": [
+      19,
+      47,
+      164,
+      242
+    ],
+    "undergoing": [
+      20
+    ],
+    "systematic": [
+      21
+    ],
+    "changes,": [
+      22
+    ],
+    "which": [
+      23,
+      241
+    ],
+    "can": [
+      24
+    ],
+    "easily": [
+      25
+    ],
+    "trigger": [
+      26
+    ],
+    "anxiety.": [
+      28
+    ],
+    "Unlike": [
+      29
+    ],
+    "local": [
+      31
+    ],
+    "skill": [
+      32,
+      79
+    ],
+    "impact": [
+      33
+    ],
+    "brought": [
+      34
+    ],
+    "about": [
+      35
+    ],
+    "by": [
+      36
+    ],
+    "traditional": [
+      37
+    ],
+    "technological": [
+      38,
+      208
+    ],
+    "iterations,": [
+      39
+    ],
+    "comprehensive": [
+      41
+    ],
+    "penetration": [
+      42
+    ],
+    "AI": [
+      44,
+      137,
+      156
+    ],
+    "generation": [
+      45,
+      85
+    ],
+    "tools": [
+      46
+    ],
+    "reconstructing": [
+      48
+    ],
+    "definition,": [
+      50
+    ],
+    "boundaries,": [
+      51
+    ],
+    "and": [
+      52,
+      81,
+      117,
+      190,
+      219,
+      237
+    ],
+    "value": [
+      53,
+      119
+    ],
+    "allocation": [
+      54
+    ],
+    "rules": [
+      55,
+      121
+    ],
+    "work": [
+      58
+    ],
+    "from": [
+      59,
+      71
+    ],
+    "underlying": [
+      61
+    ],
+    "logical": [
+      62
+    ],
+    "level": [
+      63
+    ],
+    "organizational": [
+      65,
+      94,
+      114,
+      203
+    ],
+    "operation.": [
+      66
+    ],
+    "This": [
+      67,
+      139,
+      158,
+      193
+    ],
+    "study": [
+      68,
+      140,
+      194
+    ],
+    "breaks": [
+      69
+    ],
+    "away": [
+      70
+    ],
+    "single": [
+      73
+    ],
+    "explanatory": [
+      74
+    ],
+    "framework": [
+      75
+    ],
+    "\"employee": [
+      77
+    ],
+    "personal": [
+      78
+    ],
+    "panic\"": [
+      80
+    ],
+    "systematically": [
+      82,
+      165
+    ],
+    "dissects": [
+      83
+    ],
+    "mechanism": [
+      86
+    ],
+    "workers'": [
+      89
+    ],
+    "anxiety": [
+      91,
+      134
+    ],
+    "at": [
+      92
+    ],
+    "level.": [
+      95
+    ],
+    "It": [
+      96
+    ],
+    "points": [
+      97
+    ],
+    "out": [
+      98
+    ],
+    "that": [
+      99,
+      142,
+      170,
+      197
+    ],
+    "current": [
+      101
+    ],
+    "widespread": [
+      102
+    ],
+    "deviations": [
+      103
+    ],
+    "application": [
+      106
+    ],
+    "strategies,": [
+      107
+    ],
+    "lagging": [
+      108
+    ],
+    "management": [
+      109,
+      204
+    ],
+    "system": [
+      110
+    ],
+    "adaptation,": [
+      111
+    ],
+    "lack": [
+      112
+    ],
+    "support": [
+      115
+    ],
+    "systems,": [
+      116
+    ],
+    "imbalanced": [
+      118
+    ],
+    "distribution": [
+      120
+    ],
+    "are": [
+      122
+    ],
+    "core": [
+      124,
+      211,
+      256
+    ],
+    "structural": [
+      125
+    ],
+    "causes": [
+      126
+    ],
+    "continuous": [
+      129
+    ],
+    "spread": [
+      130
+    ],
+    "employee": [
+      132
+    ],
+    "era.": [
+      138
+    ],
+    "found": [
+      141
+    ],
+    "organizations": [
+      143
+    ],
+    "generally": [
+      144
+    ],
+    "tend": [
+      145
+    ],
+    "to": [
+      146,
+      177,
+      248
+    ],
+    "prioritize": [
+      147
+    ],
+    "efficiency": [
+      148
+    ],
+    "improvement": [
+      149
+    ],
+    "over": [
+      150
+    ],
+    "humanistic": [
+      151
+    ],
+    "adaptation": [
+      152
+    ],
+    "when": [
+      153
+    ],
+    "introducing": [
+      154
+    ],
+    "tools.": [
+      157
+    ],
+    "tool": [
+      159
+    ],
+    "driven": [
+      160
+    ],
+    "implementation": [
+      162
+    ],
+    "process": [
+      163
+    ],
+    "eroding": [
+      166
+    ],
+    "foundation": [
+      169,
+      257
+    ],
+    "have": [
+      173
+    ],
+    "long": [
+      174
+    ],
+    "relied": [
+      175
+    ],
+    "on": [
+      176
+    ],
+    "establish": [
+      178,
+      230
+    ],
+    "security": [
+      180,
+      218
+    ],
+    "through": [
+      181
+    ],
+    "four": [
+      182
+    ],
+    "paths:": [
+      183
+    ],
+    "task": [
+      184
+    ],
+    "reconstruction,": [
+      185,
+      187,
+      189
+    ],
+    "performance": [
+      186
+    ],
+    "role": [
+      188
+    ],
+    "relationship": [
+      191
+    ],
+    "reconstruction.": [
+      192
+    ],
+    "further": [
+      195
+    ],
+    "proposes": [
+      196
+    ],
+    "era": [
+      200
+    ],
+    "AI,": [
+      202
+    ],
+    "should": [
+      205,
+      214
+    ],
+    "not": [
+      206,
+      243
+    ],
+    "make": [
+      207
+    ],
+    "substitution": [
+      209
+    ],
+    "a": [
+      210,
+      231
+    ],
+    "goal,": [
+      212
+    ],
+    "but": [
+      213,
+      253
+    ],
+    "incorporate": [
+      215
+    ],
+    "employees'": [
+      216,
+      238,
+      250
+    ],
+    "career": [
+      220
+    ],
+    "development": [
+      221
+    ],
+    "rights": [
+      222
+    ],
+    "into": [
+      223
+    ],
+    "top-level": [
+      225
+    ],
+    "design": [
+      226
+    ],
+    "application,": [
+      229
+    ],
+    "new": [
+      232
+    ],
+    "contract": [
+      234
+    ],
+    "collaborative": [
+      239
+    ],
+    "symbiosis,": [
+      240
+    ],
+    "only": [
+      244
+    ],
+    "fundamental": [
+      246
+    ],
+    "path": [
+      247
+    ],
+    "alleviate": [
+      249
+    ],
+    "anxiety,": [
+      252
+    ],
+    "also": [
+      254
+    ],
+    "for": [
+      258
+    ],
+    "achieving": [
+      259
+    ],
+    "long-term": [
+      260
+    ],
+    "sustainable": [
+      261
+    ],
+    "innovation": [
+      262
+    ],
+    "organization.": [
+      265
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-14T0502Z",
+    "discovered_on": "2026-12-14",
+    "source": "openalex",
+    "facet": "F2",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22generative+AI%22+OR+%22generative+artificial+intelligence%22+OR+%22AI+assistant%22+OR+%22AI+adoption%22+OR+%22human-AI+collaboration%22+OR+%22algorithmic+management%22+OR+%22generative+KI%22+OR+%22k%C3%BCnstliche+Intelligenz%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-30%2Cto_publication_date%3A2026-12-14%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "met",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "not_met"
+    },
+    "facets": [
+      "F2"
+    ],
+    "exclusion_signals": [],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

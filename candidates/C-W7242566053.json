@@ -1,0 +1,720 @@
+{
+  "id": "C-W7242566053",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7242566053",
+  "title": "Layoff Fear and Work Commitment among Gen Z Employees in the IT Sector",
+  "authors": [
+    "Falguni Parmar",
+    "Kalagi Shah"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-01",
+  "type": "article",
+  "language": "en",
+  "doi": "10.55041/ijsrem69844",
+  "url": "https://doi.org/10.55041/ijsrem69844",
+  "found_on": "INTERANTIONAL JOURNAL OF SCIENTIFIC RESEARCH IN ENGINEERING AND MANAGEMENT",
+  "abstract_inverted_index": {
+    "Purpose.": [
+      0
+    ],
+    "Repeated": [
+      1
+    ],
+    "layoff": [
+      2,
+      22,
+      157
+    ],
+    "waves": [
+      3
+    ],
+    "and": [
+      4,
+      24,
+      43,
+      46,
+      98,
+      116,
+      129,
+      141,
+      152,
+      200,
+      209,
+      240,
+      247
+    ],
+    "rapid": [
+      5
+    ],
+    "AI": [
+      6
+    ],
+    "adoption": [
+      7
+    ],
+    "have": [
+      8
+    ],
+    "made": [
+      9
+    ],
+    "job": [
+      10,
+      44,
+      193,
+      244
+    ],
+    "loss": [
+      11
+    ],
+    "a": [
+      12,
+      262,
+      269
+    ],
+    "live": [
+      13
+    ],
+    "concern": [
+      14
+    ],
+    "for": [
+      15
+    ],
+    "young": [
+      16
+    ],
+    "technology": [
+      17
+    ],
+    "workers.": [
+      18
+    ],
+    "This": [
+      19
+    ],
+    "study": [
+      20,
+      236
+    ],
+    "measures": [
+      21
+    ],
+    "fear": [
+      23,
+      85,
+      132,
+      206,
+      253
+    ],
+    "work": [
+      25,
+      102,
+      196,
+      213
+    ],
+    "(affective)": [
+      26
+    ],
+    "commitment": [
+      27,
+      103,
+      167,
+      214
+    ],
+    "among": [
+      28
+    ],
+    "Generation": [
+      29
+    ],
+    "Z": [
+      30,
+      64
+    ],
+    "employees": [
+      31,
+      69
+    ],
+    "in": [
+      32,
+      180,
+      250,
+      261
+    ],
+    "the": [
+      33,
+      94,
+      107,
+      144,
+      163,
+      181,
+      274,
+      280
+    ],
+    "Indian": [
+      34
+    ],
+    "IT": [
+      35
+    ],
+    "sector,": [
+      36
+    ],
+    "tests": [
+      37
+    ],
+    "whether": [
+      38
+    ],
+    "both": [
+      39
+    ],
+    "vary": [
+      40
+    ],
+    "across": [
+      41
+    ],
+    "demographic": [
+      42,
+      263
+    ],
+    "factors,": [
+      45
+    ],
+    "examines": [
+      47
+    ],
+    "how": [
+      48
+    ],
+    "they": [
+      49
+    ],
+    "are": [
+      50,
+      277
+    ],
+    "related.": [
+      51
+    ],
+    "Design/methodology.": [
+      52
+    ],
+    "A": [
+      53
+    ],
+    "cross-sectional": [
+      54
+    ],
+    "survey": [
+      55
+    ],
+    "was": [
+      56,
+      86,
+      104,
+      133,
+      168,
+      207,
+      232
+    ],
+    "administered": [
+      57
+    ],
+    "through": [
+      58
+    ],
+    "Google": [
+      59
+    ],
+    "Forms": [
+      60
+    ],
+    "to": [
+      61,
+      243,
+      268
+    ],
+    "full-time": [
+      62
+    ],
+    "Gen": [
+      63,
+      238
+    ],
+    "(born": [
+      65
+    ],
+    "1997": [
+      66
+    ],
+    "or": [
+      67,
+      195
+    ],
+    "later)": [
+      68
+    ],
+    "of": [
+      70,
+      178,
+      228,
+      254
+    ],
+    "IT/ITeS": [
+      71
+    ],
+    "firms": [
+      72
+    ],
+    "with": [
+      73,
+      88,
+      106,
+      176,
+      212,
+      273
+    ],
+    "at": [
+      74
+    ],
+    "least": [
+      75
+    ],
+    "six": [
+      76
+    ],
+    "months’": [
+      77
+    ],
+    "tenure.": [
+      78
+    ],
+    "Fifty": [
+      79
+    ],
+    "valid": [
+      80
+    ],
+    "responses": [
+      81
+    ],
+    "were": [
+      82,
+      119,
+      124,
+      162,
+      202
+    ],
+    "analysed.": [
+      83
+    ],
+    "Layoff": [
+      84,
+      131,
+      205
+    ],
+    "measured": [
+      87,
+      105
+    ],
+    "eight": [
+      89
+    ],
+    "items": [
+      90
+    ],
+    "(four": [
+      91
+    ],
+    "adapted": [
+      92
+    ],
+    "from": [
+      93
+    ],
+    "Job": [
+      95
+    ],
+    "Insecurity": [
+      96
+    ],
+    "Scale": [
+      97
+    ],
+    "four": [
+      99
+    ],
+    "context-specific": [
+      100
+    ],
+    "items);": [
+      101
+    ],
+    "six-item": [
+      108
+    ],
+    "Affective": [
+      109
+    ],
+    "Commitment": [
+      110
+    ],
+    "Scale.": [
+      111
+    ],
+    "Independent-samples": [
+      112
+    ],
+    "t-tests,": [
+      113
+    ],
+    "one-way": [
+      114
+    ],
+    "ANOVA": [
+      115
+    ],
+    "Pearson": [
+      117
+    ],
+    "correlation": [
+      118
+    ],
+    "used.": [
+      120
+    ],
+    "Findings.": [
+      121
+    ],
+    "Both": [
+      122
+    ],
+    "scales": [
+      123
+    ],
+    "reliable": [
+      125
+    ],
+    "(α": [
+      126
+    ],
+    "=": [
+      127,
+      136,
+      139,
+      150,
+      160,
+      171,
+      174,
+      216,
+      219
+    ],
+    ".92": [
+      128
+    ],
+    ".91).": [
+      130
+    ],
+    "moderate-to-high": [
+      134
+    ],
+    "(M": [
+      135,
+      149,
+      159,
+      170
+    ],
+    "3.27,": [
+      137
+    ],
+    "SD": [
+      138,
+      173
+    ],
+    "0.83)": [
+      140
+    ],
+    "significantly": [
+      142,
+      187,
+      210
+    ],
+    "above": [
+      143
+    ],
+    "scale": [
+      145
+    ],
+    "midpoint;": [
+      146
+    ],
+    "AI-related": [
+      147
+    ],
+    "worry": [
+      148,
+      153
+    ],
+    "3.76)": [
+      151
+    ],
+    "triggered": [
+      154
+    ],
+    "by": [
+      155,
+      188
+    ],
+    "industry": [
+      156
+    ],
+    "news": [
+      158
+    ],
+    "3.74)": [
+      161
+    ],
+    "strongest": [
+      164
+    ],
+    "items.": [
+      165
+    ],
+    "Work": [
+      166
+    ],
+    "moderate": [
+      169,
+      182
+    ],
+    "2.89,": [
+      172
+    ],
+    "0.83),": [
+      175
+    ],
+    "70%": [
+      177
+    ],
+    "respondents": [
+      179
+    ],
+    "band.": [
+      183
+    ],
+    "Neither": [
+      184
+    ],
+    "construct": [
+      185
+    ],
+    "differed": [
+      186
+    ],
+    "gender,": [
+      189
+    ],
+    "experience,": [
+      190
+    ],
+    "company": [
+      191
+    ],
+    "size,": [
+      192
+    ],
+    "role": [
+      194
+    ],
+    "mode,": [
+      197
+    ],
+    "so": [
+      198
+    ],
+    "H01": [
+      199
+    ],
+    "H02": [
+      201
+    ],
+    "not": [
+      203
+    ],
+    "rejected.": [
+      204,
+      233
+    ],
+    "negatively": [
+      208
+    ],
+    "correlated": [
+      211
+    ],
+    "(r": [
+      215
+    ],
+    "−.385,": [
+      217
+    ],
+    "p": [
+      218
+    ],
+    ".006,": [
+      220
+    ],
+    "95%": [
+      221
+    ],
+    "CI": [
+      222
+    ],
+    "[−.599,": [
+      223
+    ],
+    "−.120]),": [
+      224
+    ],
+    "explaining": [
+      225
+    ],
+    "about": [
+      226
+    ],
+    "15%": [
+      227
+    ],
+    "its": [
+      229
+    ],
+    "variance;": [
+      230
+    ],
+    "H03": [
+      231
+    ],
+    "Originality/value.": [
+      234
+    ],
+    "The": [
+      235
+    ],
+    "adds": [
+      237
+    ],
+    "Z-": [
+      239
+    ],
+    "India-specific": [
+      241
+    ],
+    "evidence": [
+      242
+    ],
+    "insecurity": [
+      245
+    ],
+    "research": [
+      246
+    ],
+    "shows": [
+      248
+    ],
+    "that,": [
+      249
+    ],
+    "this": [
+      251
+    ],
+    "cohort,": [
+      252
+    ],
+    "layoffs": [
+      255
+    ],
+    "is": [
+      256,
+      266
+    ],
+    "widespread": [
+      257
+    ],
+    "rather": [
+      258
+    ],
+    "than": [
+      259
+    ],
+    "concentrated": [
+      260
+    ],
+    "segment.": [
+      264
+    ],
+    "It": [
+      265
+    ],
+    "linked": [
+      267
+    ],
+    "weaker": [
+      270
+    ],
+    "emotional": [
+      271
+    ],
+    "bond": [
+      272
+    ],
+    "employer.": [
+      275
+    ],
+    "Findings": [
+      276
+    ],
+    "exploratory": [
+      278
+    ],
+    "given": [
+      279
+    ],
+    "modest": [
+      281
+    ],
+    "sample.": [
+      282
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-14T0502Z",
+    "discovered_on": "2026-12-14",
+    "source": "openalex",
+    "facet": "F2",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22generative+AI%22+OR+%22generative+artificial+intelligence%22+OR+%22AI+assistant%22+OR+%22AI+adoption%22+OR+%22human-AI+collaboration%22+OR+%22algorithmic+management%22+OR+%22generative+KI%22+OR+%22k%C3%BCnstliche+Intelligenz%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-30%2Cto_publication_date%3A2026-12-14%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "met",
+      "facet": "unclear",
+      "impact": "met",
+      "digital_lever": "not_met"
+    },
+    "facets": [],
+    "exclusion_signals": [],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

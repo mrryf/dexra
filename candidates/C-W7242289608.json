@@ -1,0 +1,521 @@
+{
+  "id": "C-W7242289608",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7242289608",
+  "title": "Linking perceived artificial intelligence adoption to organizational pride through green human resource management and environmental performance in commercial banks",
+  "authors": [
+    "Quang Huy Lai",
+    "Bui Thi Thu Ha",
+    "Xuan Thi Minh Vu"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-02",
+  "type": "article",
+  "language": "en",
+  "doi": "10.1007/s43621-026-05489-4",
+  "url": "https://doi.org/10.1007/s43621-026-05489-4",
+  "found_on": "Discover Sustainability",
+  "abstract_inverted_index": {
+    "This": [
+      0,
+      179
+    ],
+    "study": [
+      1,
+      180
+    ],
+    "examines": [
+      2
+    ],
+    "the": [
+      3,
+      29,
+      37,
+      45,
+      91,
+      125,
+      134,
+      146,
+      151,
+      166,
+      183
+    ],
+    "relationships": [
+      4
+    ],
+    "between": [
+      5,
+      136,
+      154
+    ],
+    "employees’": [
+      6,
+      187
+    ],
+    "perceptions": [
+      7,
+      188
+    ],
+    "of": [
+      8,
+      32,
+      40,
+      165,
+      189
+    ],
+    "organizational": [
+      9,
+      23,
+      42,
+      79,
+      190,
+      194
+    ],
+    "artificial": [
+      10
+    ],
+    "intelligence": [
+      11
+    ],
+    "(AI)": [
+      12
+    ],
+    "adoption,": [
+      13
+    ],
+    "green": [
+      14
+    ],
+    "human": [
+      15
+    ],
+    "resource": [
+      16
+    ],
+    "management": [
+      17
+    ],
+    "(GHRM),": [
+      18
+    ],
+    "environmental": [
+      19
+    ],
+    "performance": [
+      20
+    ],
+    "(EP),": [
+      21
+    ],
+    "and": [
+      22,
+      34,
+      36,
+      59,
+      88,
+      104,
+      119,
+      131,
+      139,
+      156,
+      163,
+      171,
+      174,
+      198
+    ],
+    "pride": [
+      24,
+      195
+    ],
+    "(OP).": [
+      25
+    ],
+    "It": [
+      26
+    ],
+    "also": [
+      27
+    ],
+    "investigates": [
+      28
+    ],
+    "mediating": [
+      30
+    ],
+    "roles": [
+      31
+    ],
+    "GHRM": [
+      33,
+      97,
+      118,
+      130,
+      155,
+      197
+    ],
+    "EP": [
+      35,
+      103,
+      107,
+      120,
+      132
+    ],
+    "moderating": [
+      38
+    ],
+    "role": [
+      39
+    ],
+    "perceived": [
+      41,
+      78
+    ],
+    "support": [
+      43
+    ],
+    "toward": [
+      44
+    ],
+    "environment": [
+      46
+    ],
+    "(POSE)": [
+      47
+    ],
+    "in": [
+      48,
+      133,
+      168
+    ],
+    "Vietnamese": [
+      49
+    ],
+    "commercial": [
+      50
+    ],
+    "banks.": [
+      51
+    ],
+    "Survey": [
+      52
+    ],
+    "data": [
+      53
+    ],
+    "from": [
+      54
+    ],
+    "350": [
+      55
+    ],
+    "respondents,": [
+      56
+    ],
+    "including": [
+      57,
+      124
+    ],
+    "employees": [
+      58
+    ],
+    "managers,": [
+      60
+    ],
+    "were": [
+      61
+    ],
+    "analyzed": [
+      62
+    ],
+    "using": [
+      63
+    ],
+    "partial": [
+      64
+    ],
+    "least": [
+      65
+    ],
+    "squares": [
+      66
+    ],
+    "structural": [
+      67
+    ],
+    "equation": [
+      68
+    ],
+    "modeling": [
+      69
+    ],
+    "(PLS-SEM)": [
+      70
+    ],
+    "with": [
+      71,
+      85,
+      90,
+      101,
+      112,
+      193,
+      209
+    ],
+    "SmartPLS": [
+      72
+    ],
+    "4.": [
+      73
+    ],
+    "The": [
+      74,
+      114,
+      158
+    ],
+    "findings": [
+      75
+    ],
+    "indicate": [
+      76
+    ],
+    "that": [
+      77
+    ],
+    "AI": [
+      80,
+      137,
+      191
+    ],
+    "adoption": [
+      81,
+      138,
+      192
+    ],
+    "is": [
+      82,
+      98,
+      181
+    ],
+    "positively": [
+      83,
+      99
+    ],
+    "associated": [
+      84,
+      100
+    ],
+    "GHRM,": [
+      86,
+      169
+    ],
+    "EP,": [
+      87,
+      170,
+      199
+    ],
+    "OP,": [
+      89,
+      105,
+      172
+    ],
+    "strongest": [
+      92
+    ],
+    "relationship": [
+      93,
+      111,
+      135,
+      148,
+      153
+    ],
+    "observed": [
+      94
+    ],
+    "for": [
+      95,
+      202
+    ],
+    "GHRM.": [
+      96
+    ],
+    "both": [
+      102
+    ],
+    "while": [
+      106
+    ],
+    "shows": [
+      108
+    ],
+    "a": [
+      109
+    ],
+    "positive": [
+      110,
+      152
+    ],
+    "OP.": [
+      113,
+      140,
+      157
+    ],
+    "indirect": [
+      115,
+      127
+    ],
+    "effects": [
+      116
+    ],
+    "through": [
+      117,
+      129
+    ],
+    "are": [
+      121
+    ],
+    "statistically": [
+      122
+    ],
+    "significant,": [
+      123
+    ],
+    "sequential": [
+      126
+    ],
+    "effect": [
+      128
+    ],
+    "POSE": [
+      141
+    ],
+    "does": [
+      142
+    ],
+    "not": [
+      143
+    ],
+    "significantly": [
+      144
+    ],
+    "moderate": [
+      145
+    ],
+    "GHRM–EP": [
+      147
+    ],
+    "but": [
+      149
+    ],
+    "strengthens": [
+      150
+    ],
+    "model": [
+      159
+    ],
+    "explains": [
+      160
+    ],
+    "51.7%,": [
+      161
+    ],
+    "44.4%,": [
+      162
+    ],
+    "74.9%": [
+      164
+    ],
+    "variance": [
+      167
+    ],
+    "respectively,": [
+      173
+    ],
+    "demonstrates": [
+      175
+    ],
+    "out-of-sample": [
+      176
+    ],
+    "predictive": [
+      177
+    ],
+    "capability.": [
+      178
+    ],
+    "among": [
+      182
+    ],
+    "first": [
+      184
+    ],
+    "to": [
+      185,
+      205
+    ],
+    "link": [
+      186
+    ],
+    "via": [
+      196
+    ],
+    "offering": [
+      200
+    ],
+    "guidance": [
+      201
+    ],
+    "banks": [
+      203
+    ],
+    "seeking": [
+      204
+    ],
+    "align": [
+      206
+    ],
+    "digital": [
+      207
+    ],
+    "transformation": [
+      208
+    ],
+    "sustainability": [
+      210
+    ],
+    "goals.": [
+      211
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-14T0502Z",
+    "discovered_on": "2026-12-14",
+    "source": "openalex",
+    "facet": "F2",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22generative+AI%22+OR+%22generative+artificial+intelligence%22+OR+%22AI+assistant%22+OR+%22AI+adoption%22+OR+%22human-AI+collaboration%22+OR+%22algorithmic+management%22+OR+%22generative+KI%22+OR+%22k%C3%BCnstliche+Intelligenz%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-30%2Cto_publication_date%3A2026-12-14%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "met",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "unclear"
+    },
+    "facets": [
+      "F2"
+    ],
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Recommend rejection",
+    "reason": "The study uses a survey of 350 bank employees and managers. It tests whether employees' perception that their organisation has adopted AI is linked to organisational pride, through green HR management and environmental performance. Work context, facet (F2) and impact are met, but the digital_lever criterion tips the recommendation, and screening left it unclear. AI adoption enters only as a general perception of organisational adoption. It is not a property of the tools as provided, such as their usability, reliability, complexity or enablement. The outcomes and mediators are sustainability results, HR practice and pride. Under the remedy test, a remedy for low pride or weak environmental performance would lie in HR measures and organisational support, which are outside the provided digital workplace. Cautions: cultural cohort, since the sample is from Vietnam, outside Europe and North America. Single industry, since the sample is from commercial banking with a general subject. Neither caution is a ground for rejection, and the narrow-evidence caution does not apply."
+  },
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

@@ -1,0 +1,613 @@
+{
+  "id": "C-W7241666411",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7241666411",
+  "title": "The Impact of Artificial Intelligence on Sustainable Economic Growth",
+  "authors": [
+    "Madina B. BAHROMOVA"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-11-30",
+  "type": "article",
+  "language": "en",
+  "doi": "10.66639/z2355575",
+  "url": "https://doi.org/10.66639/z2355575",
+  "found_on": "Journal of Global Scientific Innovations",
+  "abstract_inverted_index": {
+    "This": [
+      0
+    ],
+    "article": [
+      1,
+      202
+    ],
+    "examines": [
+      2
+    ],
+    "artificial": [
+      3
+    ],
+    "intelligence": [
+      4
+    ],
+    "(AI)": [
+      5
+    ],
+    "as": [
+      6
+    ],
+    "a": [
+      7,
+      122
+    ],
+    "general-purpose": [
+      8
+    ],
+    "technology": [
+      9
+    ],
+    "that": [
+      10,
+      39,
+      129,
+      153,
+      180,
+      204
+    ],
+    "can": [
+      11
+    ],
+    "raise": [
+      12
+    ],
+    "productivity": [
+      13
+    ],
+    "and": [
+      14,
+      25,
+      33,
+      52,
+      66,
+      77,
+      94,
+      101,
+      136,
+      172,
+      206,
+      213,
+      220,
+      225
+    ],
+    "reshape": [
+      15
+    ],
+    "the": [
+      16,
+      108,
+      111,
+      116,
+      148,
+      175
+    ],
+    "conditions": [
+      17
+    ],
+    "for": [
+      18,
+      59,
+      91,
+      98,
+      142
+    ],
+    "sustainable": [
+      19,
+      207
+    ],
+    "economic": [
+      20
+    ],
+    "growth.": [
+      21
+    ],
+    "It": [
+      22
+    ],
+    "synthesizes": [
+      23
+    ],
+    "cross-country": [
+      24
+    ],
+    "sectoral": [
+      26,
+      44
+    ],
+    "research,": [
+      27
+    ],
+    "controlled": [
+      28
+    ],
+    "workplace": [
+      29
+    ],
+    "evidence,": [
+      30
+    ],
+    "employment-exposure": [
+      31
+    ],
+    "estimates,": [
+      32
+    ],
+    "energy-system": [
+      34
+    ],
+    "projections.": [
+      35
+    ],
+    "The": [
+      36,
+      201
+    ],
+    "evidence": [
+      37
+    ],
+    "indicates": [
+      38
+    ],
+    "AI-related": [
+      40
+    ],
+    "gains": [
+      41,
+      120
+    ],
+    "depend": [
+      42
+    ],
+    "on": [
+      43
+    ],
+    "exposure,": [
+      45
+    ],
+    "digital": [
+      46
+    ],
+    "infrastructure,": [
+      47
+    ],
+    "workforce": [
+      48
+    ],
+    "skills,": [
+      49,
+      214
+    ],
+    "institutional": [
+      50
+    ],
+    "capacity,": [
+      51
+    ],
+    "access": [
+      53,
+      212
+    ],
+    "to": [
+      54,
+      107,
+      191
+    ],
+    "computing": [
+      55
+    ],
+    "resources.": [
+      56
+    ],
+    "A": [
+      57,
+      125
+    ],
+    "Bank": [
+      58
+    ],
+    "International": [
+      60,
+      149,
+      176
+    ],
+    "Settlements": [
+      61
+    ],
+    "study": [
+      62
+    ],
+    "covering": [
+      63
+    ],
+    "56": [
+      64
+    ],
+    "economies": [
+      65,
+      79,
+      93,
+      103
+    ],
+    "16": [
+      67
+    ],
+    "industries": [
+      68
+    ],
+    "finds": [
+      69
+    ],
+    "larger": [
+      70
+    ],
+    "short-run": [
+      71
+    ],
+    "value-added": [
+      72
+    ],
+    "effects": [
+      73
+    ],
+    "in": [
+      74,
+      78,
+      115,
+      155,
+      160,
+      189,
+      195,
+      197,
+      211
+    ],
+    "knowledge-intensive": [
+      75
+    ],
+    "sectors": [
+      76
+    ],
+    "with": [
+      80,
+      110,
+      163,
+      170
+    ],
+    "stronger": [
+      81
+    ],
+    "preparedness.": [
+      82
+    ],
+    "Its": [
+      83
+    ],
+    "reported": [
+      84
+    ],
+    "estimates": [
+      85,
+      152,
+      179
+    ],
+    "of": [
+      86,
+      223
+    ],
+    "approximately": [
+      87
+    ],
+    "0.6": [
+      88
+    ],
+    "percentage": [
+      89,
+      96
+    ],
+    "points": [
+      90,
+      97
+    ],
+    "advanced": [
+      92
+    ],
+    "0.4": [
+      95
+    ],
+    "emerging": [
+      99
+    ],
+    "market": [
+      100
+    ],
+    "developing": [
+      102
+    ],
+    "are": [
+      104
+    ],
+    "differences": [
+      105
+    ],
+    "relative": [
+      106
+    ],
+    "country": [
+      109
+    ],
+    "lowest": [
+      112
+    ],
+    "estimated": [
+      113
+    ],
+    "impact": [
+      114
+    ],
+    "sample,": [
+      117
+    ],
+    "not": [
+      118
+    ],
+    "uniform": [
+      119
+    ],
+    "over": [
+      121
+    ],
+    "common": [
+      123
+    ],
+    "baseline.": [
+      124
+    ],
+    "task-based": [
+      126
+    ],
+    "experiment": [
+      127
+    ],
+    "found": [
+      128
+    ],
+    "ChatGPT": [
+      130
+    ],
+    "reduced": [
+      131
+    ],
+    "completion": [
+      132
+    ],
+    "time": [
+      133
+    ],
+    "by": [
+      134,
+      140
+    ],
+    "40%": [
+      135
+    ],
+    "increased": [
+      137
+    ],
+    "output": [
+      138
+    ],
+    "quality": [
+      139
+    ],
+    "18%": [
+      141
+    ],
+    "midlevel": [
+      143
+    ],
+    "professional": [
+      144
+    ],
+    "writing": [
+      145
+    ],
+    "tasks,": [
+      146
+    ],
+    "while": [
+      147
+    ],
+    "Labour": [
+      150
+    ],
+    "Organization": [
+      151
+    ],
+    "one": [
+      154
+    ],
+    "four": [
+      156
+    ],
+    "workers": [
+      157
+    ],
+    "globally": [
+      158
+    ],
+    "is": [
+      159
+    ],
+    "an": [
+      161
+    ],
+    "occupation": [
+      162
+    ],
+    "some": [
+      164
+    ],
+    "generative-AI": [
+      165
+    ],
+    "exposure.": [
+      166
+    ],
+    "These": [
+      167
+    ],
+    "benefits": [
+      168
+    ],
+    "coexist": [
+      169
+    ],
+    "distributional": [
+      171
+    ],
+    "environmental": [
+      173
+    ],
+    "risks:": [
+      174
+    ],
+    "Energy": [
+      177
+    ],
+    "Agency": [
+      178
+    ],
+    "data-centre": [
+      181
+    ],
+    "electricity": [
+      182
+    ],
+    "use": [
+      183
+    ],
+    "could": [
+      184
+    ],
+    "rise": [
+      185
+    ],
+    "from": [
+      186
+    ],
+    "415": [
+      187
+    ],
+    "TWh": [
+      188,
+      194
+    ],
+    "2024": [
+      190
+    ],
+    "about": [
+      192
+    ],
+    "945": [
+      193
+    ],
+    "2030": [
+      196
+    ],
+    "its": [
+      198
+    ],
+    "base": [
+      199
+    ],
+    "case.": [
+      200
+    ],
+    "concludes": [
+      203
+    ],
+    "inclusive": [
+      205
+    ],
+    "outcomes": [
+      208
+    ],
+    "require": [
+      209
+    ],
+    "investment": [
+      210
+    ],
+    "worker": [
+      215
+    ],
+    "transition": [
+      216
+    ],
+    "support,": [
+      217
+    ],
+    "accountable": [
+      218
+    ],
+    "governance,": [
+      219
+    ],
+    "transparent": [
+      221
+    ],
+    "monitoring": [
+      222
+    ],
+    "energy": [
+      224
+    ],
+    "resource": [
+      226
+    ],
+    "use.": [
+      227
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-14T0502Z",
+    "discovered_on": "2026-12-14",
+    "source": "openalex",
+    "facet": "F2",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22generative+AI%22+OR+%22generative+artificial+intelligence%22+OR+%22AI+assistant%22+OR+%22AI+adoption%22+OR+%22human-AI+collaboration%22+OR+%22algorithmic+management%22+OR+%22generative+KI%22+OR+%22k%C3%BCnstliche+Intelligenz%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-30%2Cto_publication_date%3A2026-12-14%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "unclear",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "unclear"
+    },
+    "facets": [
+      "F2"
+    ],
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Recommend rejection",
+    "reason": "The article reviews how AI affects national and sectoral economic growth, drawing on cross-country productivity estimates, one writing-task experiment, global worker-exposure figures and data-centre energy projections. It does not study employees in their own work (work_context, left unclear by screening, tips toward not met). Its outcomes are macroeconomic value added and electricity use, not the psychological, performance or usage effects of a digital workplace on employees, so the facet and impact matches from screening are only nominal. The remedy test also places the remedy outside the provided digital workplace. The proposed remedies are national investment in access and skills, worker transition support, public governance and energy monitoring, and none of these concerns tools or infrastructure given to employees. The digital_lever criterion is therefore not met either. No caution applies, because the article reports no single-industry or non-Western sample and no single-site study."
+  },
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

@@ -1,0 +1,519 @@
+{
+  "id": "C-W7250397839",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7250397839",
+  "title": "IMPACT OF AIBASED PERFORMANCE MANAGEMENT ON EMPLOYEE PRODUCTIVITY AND JOB SATISFACTION: AN EMPIRICAL INVESTIGATION OF AIDRIVEN EMPLOYEE EVALUATION SYSTEMS IN INDIAN ORGANIZATIONS",
+  "authors": [
+    "Kumar Gourav Mishra",
+    "Neerja Kumari",
+    "Mayuri Ranjan",
+    "Ishpreet Kaur",
+    "Simranjot Kaur"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-01",
+  "type": "article",
+  "language": "en",
+  "doi": "10.56975/jaafr.v4i12.517866",
+  "url": "https://doi.org/10.56975/jaafr.v4i12.517866",
+  "found_on": "JOURNAL OF ADVANCE AND FUTURE RESEARCH",
+  "abstract_inverted_index": {
+    "Artificial": [
+      0
+    ],
+    "Intelligence": [
+      1
+    ],
+    "(AI)": [
+      2
+    ],
+    "is": [
+      3,
+      123
+    ],
+    "increasingly": [
+      4
+    ],
+    "transforming": [
+      5
+    ],
+    "human": [
+      6,
+      186
+    ],
+    "resource": [
+      7,
+      187
+    ],
+    "management": [
+      8,
+      20,
+      68,
+      165
+    ],
+    "practices,": [
+      9
+    ],
+    "particularly": [
+      10
+    ],
+    "employee": [
+      11,
+      29,
+      50,
+      70,
+      105,
+      110,
+      172
+    ],
+    "performance": [
+      12,
+      19,
+      30,
+      67,
+      103,
+      164
+    ],
+    "monitoring,": [
+      13
+    ],
+    "evaluation,": [
+      14,
+      104
+    ],
+    "feedback,": [
+      15
+    ],
+    "and": [
+      16,
+      27,
+      36,
+      55,
+      72,
+      87,
+      112,
+      148,
+      174,
+      191,
+      197
+    ],
+    "decision-making.": [
+      17
+    ],
+    "AI-based": [
+      18,
+      66,
+      163
+    ],
+    "systems": [
+      21
+    ],
+    "enable": [
+      22
+    ],
+    "organizations": [
+      23
+    ],
+    "to": [
+      24,
+      32,
+      61,
+      97,
+      143,
+      154,
+      156,
+      181,
+      194
+    ],
+    "collect,": [
+      25
+    ],
+    "analyse,": [
+      26
+    ],
+    "interpret": [
+      28
+    ],
+    "data": [
+      31,
+      128
+    ],
+    "improve": [
+      33,
+      167
+    ],
+    "workforce": [
+      34
+    ],
+    "efficiency": [
+      35
+    ],
+    "organizational": [
+      37,
+      108,
+      134,
+      168,
+      189
+    ],
+    "outcomes.": [
+      38
+    ],
+    "However,": [
+      39
+    ],
+    "the": [
+      40,
+      63,
+      80,
+      91,
+      99,
+      145,
+      157
+    ],
+    "increasing": [
+      41
+    ],
+    "adoption": [
+      42
+    ],
+    "of": [
+      43,
+      65
+    ],
+    "these": [
+      44
+    ],
+    "technologies": [
+      45
+    ],
+    "also": [
+      46
+    ],
+    "raises": [
+      47
+    ],
+    "concerns": [
+      48
+    ],
+    "regarding": [
+      49
+    ],
+    "satisfaction,": [
+      51
+    ],
+    "perceived": [
+      52,
+      107,
+      175
+    ],
+    "fairness,": [
+      53,
+      109
+    ],
+    "transparency,": [
+      54
+    ],
+    "workplace": [
+      56
+    ],
+    "autonomy.": [
+      57
+    ],
+    "This": [
+      58
+    ],
+    "study": [
+      59,
+      92,
+      152
+    ],
+    "proposes": [
+      60
+    ],
+    "examine": [
+      62,
+      144
+    ],
+    "impact": [
+      64
+    ],
+    "on": [
+      69
+    ],
+    "productivity": [
+      71,
+      169
+    ],
+    "job": [
+      73,
+      113
+    ],
+    "satisfaction": [
+      74,
+      173
+    ],
+    "in": [
+      75,
+      132
+    ],
+    "Indian": [
+      76
+    ],
+    "organizations.": [
+      77
+    ],
+    "Drawing": [
+      78
+    ],
+    "upon": [
+      79
+    ],
+    "Technology": [
+      81
+    ],
+    "Acceptance": [
+      82
+    ],
+    "Model,": [
+      83
+    ],
+    "Job": [
+      84
+    ],
+    "Demands–Resources": [
+      85
+    ],
+    "Theory,": [
+      86,
+      90
+    ],
+    "Organizational": [
+      88
+    ],
+    "Justice": [
+      89
+    ],
+    "develops": [
+      93
+    ],
+    "a": [
+      94,
+      120
+    ],
+    "conceptual": [
+      95
+    ],
+    "framework": [
+      96
+    ],
+    "investigate": [
+      98
+    ],
+    "relationships": [
+      100,
+      147
+    ],
+    "between": [
+      101
+    ],
+    "AI-enabled": [
+      102,
+      133
+    ],
+    "engagement,": [
+      106
+    ],
+    "productivity,": [
+      111
+    ],
+    "satisfaction.": [
+      114
+    ],
+    "A": [
+      115
+    ],
+    "quantitative": [
+      116
+    ],
+    "research": [
+      117
+    ],
+    "design": [
+      118
+    ],
+    "using": [
+      119
+    ],
+    "structured": [
+      121
+    ],
+    "questionnaire": [
+      122
+    ],
+    "proposed": [
+      124,
+      146
+    ],
+    "for": [
+      125,
+      185
+    ],
+    "collecting": [
+      126
+    ],
+    "primary": [
+      127
+    ],
+    "from": [
+      129
+    ],
+    "employees": [
+      130
+    ],
+    "working": [
+      131
+    ],
+    "environments.": [
+      135
+    ],
+    "Structural": [
+      136
+    ],
+    "Equation": [
+      137
+    ],
+    "Modelling": [
+      138
+    ],
+    "(SEM)": [
+      139
+    ],
+    "may": [
+      140
+    ],
+    "be": [
+      141
+    ],
+    "employed": [
+      142
+    ],
+    "mediating": [
+      149
+    ],
+    "effects.": [
+      150
+    ],
+    "The": [
+      151,
+      177
+    ],
+    "aims": [
+      153
+    ],
+    "contribute": [
+      155
+    ],
+    "existing": [
+      158
+    ],
+    "literature": [
+      159
+    ],
+    "by": [
+      160
+    ],
+    "explaining": [
+      161
+    ],
+    "how": [
+      162
+    ],
+    "can": [
+      166
+    ],
+    "while": [
+      170
+    ],
+    "maintaining": [
+      171
+    ],
+    "fairness.": [
+      176
+    ],
+    "findings": [
+      178
+    ],
+    "are": [
+      179
+    ],
+    "expected": [
+      180
+    ],
+    "provide": [
+      182
+    ],
+    "practical": [
+      183
+    ],
+    "insights": [
+      184
+    ],
+    "managers,": [
+      188
+    ],
+    "leaders,": [
+      190
+    ],
+    "policymakers": [
+      192
+    ],
+    "seeking": [
+      193
+    ],
+    "implement": [
+      195
+    ],
+    "responsible": [
+      196
+    ],
+    "employee-centred": [
+      198
+    ],
+    "AI": [
+      199
+    ],
+    "technologies.": [
+      200
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-14T0502Z",
+    "discovered_on": "2026-12-14",
+    "source": "openalex",
+    "facet": "F5",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22digital+literacy%22+OR+%22digital+skills%22+OR+%22digital+competence%22+OR+%22employee+training%22+OR+%22technology+acceptance%22+OR+%22technology+adoption%22+OR+%22knowledge+management%22+OR+intranet+OR+%22digitale+Kompetenz%22+OR+%22digitale+Kompetenzen%22+OR+Wissensmanagement%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-30%2Cto_publication_date%3A2026-12-14%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "met",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "not_met"
+    },
+    "facets": [
+      "F2"
+    ],
+    "exclusion_signals": [],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

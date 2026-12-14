@@ -1,0 +1,524 @@
+{
+  "id": "C-W7247794758",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7247794758",
+  "title": "Kepemimpinan Strategis dan Pengelolaan Risiko Kehilangan Pengetahuan Organisasi Akibat Turnover Tenaga Kesehatan di Rumah Sakit: Tinjauan Literatur",
+  "authors": [
+    "Annisa Putri Febriyanti",
+    "Arif Kumala",
+    "Aprillia Puspasari",
+    "Mira Veranita",
+    "Purwadhi Purwadhi"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-11-30",
+  "type": "article",
+  "language": "en",
+  "doi": "10.55606/cemerlang.v6i4.10761",
+  "url": "https://doi.org/10.55606/cemerlang.v6i4.10761",
+  "found_on": "CEMERLANG Jurnal Manajemen dan Ekonomi Bisnis",
+  "abstract_inverted_index": {
+    "Turnover": [
+      0
+    ],
+    "of": [
+      1,
+      38,
+      94,
+      127,
+      136,
+      156,
+      162,
+      184
+    ],
+    "healthcare": [
+      2,
+      44
+    ],
+    "workers": [
+      3
+    ],
+    "in": [
+      4,
+      47,
+      91,
+      109
+    ],
+    "hospitals": [
+      5,
+      169,
+      195
+    ],
+    "does": [
+      6
+    ],
+    "not": [
+      7
+    ],
+    "only": [
+      8
+    ],
+    "create": [
+      9
+    ],
+    "vacancies;": [
+      10
+    ],
+    "it": [
+      11
+    ],
+    "also": [
+      12
+    ],
+    "drains": [
+      13
+    ],
+    "tacit": [
+      14,
+      98
+    ],
+    "knowledge,": [
+      15,
+      99
+    ],
+    "clinical": [
+      16
+    ],
+    "experience,": [
+      17
+    ],
+    "and": [
+      18,
+      69,
+      74,
+      97,
+      112,
+      129,
+      139,
+      143,
+      181
+    ],
+    "working": [
+      19
+    ],
+    "relationships": [
+      20
+    ],
+    "that": [
+      21,
+      78,
+      85
+    ],
+    "make": [
+      22
+    ],
+    "up": [
+      23
+    ],
+    "organizational": [
+      24,
+      39,
+      96
+    ],
+    "memory.": [
+      25
+    ],
+    "This": [
+      26
+    ],
+    "study": [
+      27
+    ],
+    "aims": [
+      28
+    ],
+    "to": [
+      29
+    ],
+    "review": [
+      30,
+      53
+    ],
+    "how": [
+      31
+    ],
+    "strategic": [
+      32,
+      163,
+      171,
+      179
+    ],
+    "leadership": [
+      33,
+      101
+    ],
+    "can": [
+      34
+    ],
+    "manage": [
+      35
+    ],
+    "the": [
+      36,
+      92,
+      133,
+      160
+    ],
+    "risk": [
+      37,
+      157,
+      180
+    ],
+    "knowledge": [
+      40,
+      110,
+      130,
+      137,
+      144,
+      175,
+      189
+    ],
+    "loss": [
+      41,
+      176
+    ],
+    "caused": [
+      42
+    ],
+    "by": [
+      43,
+      58
+    ],
+    "worker": [
+      45
+    ],
+    "turnover": [
+      46,
+      87
+    ],
+    "hospitals.": [
+      48
+    ],
+    "A": [
+      49,
+      150
+    ],
+    "structured": [
+      50,
+      122
+    ],
+    "narrative": [
+      51
+    ],
+    "literature": [
+      52,
+      83
+    ],
+    "was": [
+      54
+    ],
+    "carried": [
+      55
+    ],
+    "out,": [
+      56
+    ],
+    "guided": [
+      57
+    ],
+    "PRISMA": [
+      59
+    ],
+    "2020": [
+      60
+    ],
+    "reporting": [
+      61
+    ],
+    "principles,": [
+      62
+    ],
+    "covering": [
+      63
+    ],
+    "37": [
+      64
+    ],
+    "sources": [
+      65
+    ],
+    "(26": [
+      66
+    ],
+    "empirical": [
+      67
+    ],
+    "studies": [
+      68
+    ],
+    "reviews,": [
+      70
+    ],
+    "10": [
+      71
+    ],
+    "theoretical": [
+      72
+    ],
+    "works,": [
+      73
+    ],
+    "one": [
+      75
+    ],
+    "policy": [
+      76
+    ],
+    "document)": [
+      77
+    ],
+    "were": [
+      79
+    ],
+    "thematically": [
+      80
+    ],
+    "synthesized.": [
+      81
+    ],
+    "The": [
+      82
+    ],
+    "shows": [
+      84
+    ],
+    "(1)": [
+      86
+    ],
+    "carries": [
+      88
+    ],
+    "intangible": [
+      89
+    ],
+    "costs": [
+      90
+    ],
+    "form": [
+      93
+    ],
+    "lost": [
+      95
+    ],
+    "(2)": [
+      100
+    ],
+    "is": [
+      102,
+      113,
+      165
+    ],
+    "repeatedly": [
+      103
+    ],
+    "identified": [
+      104
+    ],
+    "as": [
+      105,
+      121,
+      177
+    ],
+    "a": [
+      106,
+      178
+    ],
+    "critical": [
+      107
+    ],
+    "factor": [
+      108
+    ],
+    "management": [
+      111,
+      145,
+      158
+    ],
+    "associated": [
+      114
+    ],
+    "with": [
+      115,
+      159,
+      187
+    ],
+    "hospital": [
+      116
+    ],
+    "performance,": [
+      117
+    ],
+    "(3)": [
+      118
+    ],
+    "practices": [
+      119
+    ],
+    "such": [
+      120
+    ],
+    "mentoring,": [
+      123
+    ],
+    "job": [
+      124
+    ],
+    "overlap,": [
+      125
+    ],
+    "communities": [
+      126
+    ],
+    "practice,": [
+      128
+    ],
+    "capture": [
+      131
+    ],
+    "are": [
+      132,
+      146
+    ],
+    "main": [
+      134
+    ],
+    "means": [
+      135
+    ],
+    "transfer,": [
+      138
+    ],
+    "(4)": [
+      140
+    ],
+    "retention": [
+      141,
+      183
+    ],
+    "strategies": [
+      142
+    ],
+    "rarely": [
+      147
+    ],
+    "designed": [
+      148
+    ],
+    "together.": [
+      149
+    ],
+    "conceptual": [
+      151
+    ],
+    "framework": [
+      152
+    ],
+    "linking": [
+      153
+    ],
+    "five": [
+      154
+    ],
+    "stages": [
+      155
+    ],
+    "roles": [
+      161
+    ],
+    "leaders": [
+      164,
+      172
+    ],
+    "proposed.": [
+      166
+    ],
+    "In": [
+      167
+    ],
+    "conclusion,": [
+      168
+    ],
+    "need": [
+      170
+    ],
+    "who": [
+      173
+    ],
+    "treat": [
+      174
+    ],
+    "combine": [
+      182
+    ],
+    "key": [
+      185
+    ],
+    "staff": [
+      186
+    ],
+    "systematic": [
+      188
+    ],
+    "transfer.": [
+      190
+    ],
+    "Empirical": [
+      191
+    ],
+    "evidence": [
+      192
+    ],
+    "from": [
+      193
+    ],
+    "Indonesian": [
+      194
+    ],
+    "remains": [
+      196
+    ],
+    "limited.": [
+      197
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-14T0502Z",
+    "discovered_on": "2026-12-14",
+    "source": "openalex",
+    "facet": "F5",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22digital+literacy%22+OR+%22digital+skills%22+OR+%22digital+competence%22+OR+%22employee+training%22+OR+%22technology+acceptance%22+OR+%22technology+adoption%22+OR+%22knowledge+management%22+OR+intranet+OR+%22digitale+Kompetenz%22+OR+%22digitale+Kompetenzen%22+OR+Wissensmanagement%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-30%2Cto_publication_date%3A2026-12-14%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "not_met",
+      "facet": "not_met",
+      "impact": "unclear",
+      "digital_lever": "not_met"
+    },
+    "facets": [],
+    "exclusion_signals": [
+      "wrong_population"
+    ],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

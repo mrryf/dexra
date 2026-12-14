@@ -1,0 +1,523 @@
+{
+  "id": "C-W7241956739",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7241956739",
+  "title": "Effect of Service Quality on Customer Loyalty",
+  "authors": [
+    "Omar Al Balushi",
+    "Sultan Al Hajri",
+    "Abbas Al Farsi",
+    "Almuntasir Al Maskari"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-01",
+  "type": "preprint",
+  "language": "en",
+  "doi": "10.21203/rs.3.rs-11930969/v1",
+  "url": "https://doi.org/10.21203/rs.3.rs-11930969/v1",
+  "found_on": "Research Square",
+  "abstract_inverted_index": {
+    "Service": [
+      0
+    ],
+    "quality": [
+      1,
+      25,
+      94,
+      116,
+      128
+    ],
+    "plays": [
+      2
+    ],
+    "a": [
+      3,
+      56,
+      60,
+      107
+    ],
+    "significant": [
+      4,
+      109
+    ],
+    "role": [
+      5
+    ],
+    "in": [
+      6,
+      135,
+      180
+    ],
+    "strengthening": [
+      7
+    ],
+    "customer": [
+      8,
+      11,
+      27,
+      96,
+      118,
+      136,
+      146,
+      171,
+      191,
+      195
+    ],
+    "loyalty,": [
+      9,
+      97
+    ],
+    "improving": [
+      10,
+      162
+    ],
+    "retention,": [
+      12
+    ],
+    "and": [
+      13,
+      26,
+      37,
+      42,
+      64,
+      82,
+      95,
+      103,
+      117,
+      148,
+      167,
+      173,
+      189,
+      197
+    ],
+    "achieving": [
+      14
+    ],
+    "sustainable": [
+      15
+    ],
+    "competitive": [
+      16
+    ],
+    "advantage.": [
+      17
+    ],
+    "This": [
+      18
+    ],
+    "study": [
+      19,
+      159
+    ],
+    "examines": [
+      20
+    ],
+    "the": [
+      21,
+      133,
+      152
+    ],
+    "relationship": [
+      22,
+      111
+    ],
+    "between": [
+      23,
+      114
+    ],
+    "service": [
+      24,
+      31,
+      93,
+      115,
+      127,
+      163,
+      187
+    ],
+    "loyalty": [
+      28,
+      119,
+      137
+    ],
+    "across": [
+      29
+    ],
+    "different": [
+      30
+    ],
+    "sectors,": [
+      32
+    ],
+    "including": [
+      33
+    ],
+    "retail,": [
+      34
+    ],
+    "banking,": [
+      35
+    ],
+    "telecommunications,": [
+      36
+    ],
+    "hospitality.": [
+      38
+    ],
+    "A": [
+      39
+    ],
+    "quantitative,": [
+      40
+    ],
+    "descriptive,": [
+      41
+    ],
+    "correlational": [
+      43
+    ],
+    "research": [
+      44
+    ],
+    "design": [
+      45
+    ],
+    "was": [
+      46,
+      112
+    ],
+    "adopted.": [
+      47
+    ],
+    "Primary": [
+      48
+    ],
+    "data": [
+      49,
+      69
+    ],
+    "were": [
+      50,
+      70
+    ],
+    "collected": [
+      51,
+      68
+    ],
+    "from": [
+      52
+    ],
+    "100": [
+      53
+    ],
+    "respondents": [
+      54
+    ],
+    "through": [
+      55,
+      75
+    ],
+    "structured": [
+      57
+    ],
+    "questionnaire": [
+      58
+    ],
+    "using": [
+      59,
+      72
+    ],
+    "five-point": [
+      61
+    ],
+    "Likert": [
+      62
+    ],
+    "scale": [
+      63
+    ],
+    "convenience": [
+      65
+    ],
+    "sampling.": [
+      66
+    ],
+    "The": [
+      67,
+      86,
+      158
+    ],
+    "analysed": [
+      71
+    ],
+    "Microsoft": [
+      73
+    ],
+    "Excel": [
+      74
+    ],
+    "descriptive": [
+      76
+    ],
+    "statistics,": [
+      77
+    ],
+    "Cronbach’s": [
+      78
+    ],
+    "alpha,": [
+      79
+    ],
+    "Pearson": [
+      80
+    ],
+    "correlation,": [
+      81
+    ],
+    "simple": [
+      83
+    ],
+    "linear": [
+      84
+    ],
+    "regression.": [
+      85
+    ],
+    "findings": [
+      87
+    ],
+    "revealed": [
+      88
+    ],
+    "high": [
+      89
+    ],
+    "levels": [
+      90
+    ],
+    "of": [
+      91,
+      101,
+      132,
+      142
+    ],
+    "perceived": [
+      92
+    ],
+    "with": [
+      98,
+      126,
+      156
+    ],
+    "mean": [
+      99
+    ],
+    "scores": [
+      100
+    ],
+    "3.57": [
+      102
+    ],
+    "3.64,": [
+      104
+    ],
+    "respectively.": [
+      105
+    ],
+    "Furthermore,": [
+      106
+    ],
+    "statistically": [
+      108
+    ],
+    "positive": [
+      110
+    ],
+    "identified": [
+      113
+    ],
+    "(r": [
+      120
+    ],
+    "=": [
+      121,
+      139
+    ],
+    "0.671,": [
+      122
+    ],
+    "p": [
+      123
+    ],
+    "<": [
+      124
+    ],
+    "0.001),": [
+      125
+    ],
+    "explaining": [
+      129
+    ],
+    "approximately": [
+      130
+    ],
+    "45%": [
+      131
+    ],
+    "variation": [
+      134
+    ],
+    "(R²": [
+      138
+    ],
+    "0.450).": [
+      140
+    ],
+    "Ease": [
+      141
+    ],
+    "use,": [
+      143
+    ],
+    "understanding": [
+      144
+    ],
+    "individual": [
+      145
+    ],
+    "needs,": [
+      147
+    ],
+    "employee": [
+      149,
+      181
+    ],
+    "courtesy": [
+      150
+    ],
+    "demonstrated": [
+      151
+    ],
+    "strongest": [
+      153
+    ],
+    "item-level": [
+      154
+    ],
+    "associations": [
+      155
+    ],
+    "loyalty.": [
+      157,
+      176
+    ],
+    "concludes": [
+      160
+    ],
+    "that": [
+      161
+    ],
+    "reliability,": [
+      164
+    ],
+    "responsiveness,": [
+      165
+    ],
+    "consistency,": [
+      166
+    ],
+    "accessibility": [
+      168
+    ],
+    "can": [
+      169
+    ],
+    "strengthen": [
+      170
+    ],
+    "relationships": [
+      172
+    ],
+    "encourage": [
+      174
+    ],
+    "long-term": [
+      175
+    ],
+    "It": [
+      177
+    ],
+    "recommends": [
+      178
+    ],
+    "investing": [
+      179
+    ],
+    "training,": [
+      182
+    ],
+    "effective": [
+      183
+    ],
+    "complaint": [
+      184
+    ],
+    "handling,": [
+      185
+    ],
+    "user-friendly": [
+      186
+    ],
+    "platforms,": [
+      188
+    ],
+    "continuous": [
+      190
+    ],
+    "feedback": [
+      192
+    ],
+    "to": [
+      193
+    ],
+    "enhance": [
+      194
+    ],
+    "retention": [
+      196
+    ],
+    "organisational": [
+      198
+    ],
+    "competitiveness.": [
+      199
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-14T0502Z",
+    "discovered_on": "2026-12-14",
+    "source": "openalex",
+    "facet": "F5",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22digital+literacy%22+OR+%22digital+skills%22+OR+%22digital+competence%22+OR+%22employee+training%22+OR+%22technology+acceptance%22+OR+%22technology+adoption%22+OR+%22knowledge+management%22+OR+intranet+OR+%22digitale+Kompetenz%22+OR+%22digitale+Kompetenzen%22+OR+Wissensmanagement%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-30%2Cto_publication_date%3A2026-12-14%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "not_met",
+      "facet": "not_met",
+      "impact": "not_met",
+      "digital_lever": "not_met"
+    },
+    "facets": [],
+    "exclusion_signals": [],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

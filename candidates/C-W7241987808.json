@@ -1,0 +1,535 @@
+{
+  "id": "C-W7241987808",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7241987808",
+  "title": "Workers’ Mental Well-Being in the Digital Era: A Review of Psychosocial Interventions and Industrial Social Work",
+  "authors": [
+    "Jimmi Tamasa Agusta"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-01",
+  "type": "article",
+  "language": "en",
+  "doi": "10.69548/wsn.v1i2.15.2026",
+  "url": "https://doi.org/10.69548/wsn.v1i2.15.2026",
+  "found_on": "Widya Social Nexus",
+  "abstract_inverted_index": {
+    "Digital": [
+      0
+    ],
+    "transformation": [
+      1,
+      195
+    ],
+    "and": [
+      2,
+      20,
+      40,
+      43,
+      69,
+      83,
+      89,
+      106,
+      116,
+      128,
+      158,
+      161,
+      165
+    ],
+    "hybrid": [
+      3
+    ],
+    "work": [
+      4,
+      50,
+      139
+    ],
+    "systems": [
+      5
+    ],
+    "enhance": [
+      6
+    ],
+    "organizational": [
+      7,
+      159
+    ],
+    "efficiency": [
+      8
+    ],
+    "while": [
+      9
+    ],
+    "simultaneously": [
+      10
+    ],
+    "generating": [
+      11
+    ],
+    "psychosocial": [
+      12,
+      34,
+      108
+    ],
+    "risks,": [
+      13
+    ],
+    "including": [
+      14
+    ],
+    "technostress,": [
+      15
+    ],
+    "blurred": [
+      16
+    ],
+    "work–personal": [
+      17
+    ],
+    "life": [
+      18
+    ],
+    "boundaries,": [
+      19
+    ],
+    "declining": [
+      21
+    ],
+    "social": [
+      22,
+      49,
+      93,
+      138,
+      166
+    ],
+    "support,": [
+      23
+    ],
+    "which": [
+      24
+    ],
+    "threaten": [
+      25
+    ],
+    "workers’": [
+      26
+    ],
+    "mental": [
+      27,
+      186
+    ],
+    "well-being.": [
+      28
+    ],
+    "This": [
+      29
+    ],
+    "study": [
+      30,
+      180
+    ],
+    "aims": [
+      31
+    ],
+    "to": [
+      32
+    ],
+    "identify": [
+      33
+    ],
+    "risk": [
+      35,
+      120
+    ],
+    "factors,": [
+      36
+    ],
+    "analyze": [
+      37
+    ],
+    "intervention": [
+      38,
+      109
+    ],
+    "models": [
+      39
+    ],
+    "their": [
+      41
+    ],
+    "limitations,": [
+      42
+    ],
+    "formulate": [
+      44
+    ],
+    "the": [
+      45,
+      60,
+      90,
+      96,
+      102,
+      117,
+      146,
+      170,
+      176,
+      182
+    ],
+    "contributions": [
+      46
+    ],
+    "of": [
+      47,
+      92,
+      104,
+      119,
+      184,
+      192
+    ],
+    "industrial": [
+      48,
+      137
+    ],
+    "through": [
+      51
+    ],
+    "a": [
+      52
+    ],
+    "qualitative": [
+      53
+    ],
+    "systematic": [
+      54
+    ],
+    "literature": [
+      55,
+      65
+    ],
+    "review": [
+      56
+    ],
+    "(QSLR)": [
+      57
+    ],
+    "guided": [
+      58
+    ],
+    "by": [
+      59
+    ],
+    "PRISMA": [
+      61
+    ],
+    "2020": [
+      62
+    ],
+    "framework,": [
+      63
+    ],
+    "covering": [
+      64
+    ],
+    "published": [
+      66
+    ],
+    "between": [
+      67
+    ],
+    "2016": [
+      68
+    ],
+    "2026.": [
+      70
+    ],
+    "The": [
+      71
+    ],
+    "thematic": [
+      72
+    ],
+    "synthesis": [
+      73
+    ],
+    "categorizes": [
+      74
+    ],
+    "these": [
+      75,
+      99
+    ],
+    "risks": [
+      76
+    ],
+    "into": [
+      77
+    ],
+    "three": [
+      78
+    ],
+    "primary": [
+      79,
+      112
+    ],
+    "domains:": [
+      80
+    ],
+    "technological": [
+      81
+    ],
+    "demands": [
+      82
+    ],
+    "cognitive": [
+      84
+    ],
+    "workload,": [
+      85
+    ],
+    "work–family": [
+      86
+    ],
+    "role": [
+      87
+    ],
+    "conflict,": [
+      88
+    ],
+    "weakening": [
+      91
+    ],
+    "relationships": [
+      94
+    ],
+    "in": [
+      95
+    ],
+    "workplace.": [
+      97
+    ],
+    "Addressing": [
+      98
+    ],
+    "challenges": [
+      100
+    ],
+    "requires": [
+      101
+    ],
+    "implementation": [
+      103
+    ],
+    "multilayered": [
+      105
+    ],
+    "complementary": [
+      107
+    ],
+    "strategies,": [
+      110
+    ],
+    "encompassing": [
+      111
+    ],
+    "interventions": [
+      113,
+      123,
+      130,
+      151,
+      155,
+      163
+    ],
+    "(organizational": [
+      114
+    ],
+    "improvements": [
+      115
+    ],
+    "reduction": [
+      118
+    ],
+    "factors),": [
+      121
+    ],
+    "secondary": [
+      122
+    ],
+    "(strengthening": [
+      124
+    ],
+    "individual": [
+      125
+    ],
+    "coping": [
+      126
+    ],
+    "capacities),": [
+      127
+    ],
+    "tertiary": [
+      129
+    ],
+    "(professional": [
+      131
+    ],
+    "recovery": [
+      132
+    ],
+    "services).": [
+      133
+    ],
+    "In": [
+      134
+    ],
+    "this": [
+      135,
+      179
+    ],
+    "context,": [
+      136
+    ],
+    "provides": [
+      140
+    ],
+    "an": [
+      141,
+      189
+    ],
+    "ecological": [
+      142,
+      177
+    ],
+    "framework": [
+      143
+    ],
+    "based": [
+      144
+    ],
+    "on": [
+      145
+    ],
+    "person-in-environment": [
+      147
+    ],
+    "perspective,": [
+      148,
+      178
+    ],
+    "integrating": [
+      149,
+      169
+    ],
+    "micro-level": [
+      150
+    ],
+    "(individual": [
+      152
+    ],
+    "support),": [
+      153
+    ],
+    "mezzo-level": [
+      154
+    ],
+    "(team": [
+      156
+    ],
+    "dynamics": [
+      157
+    ],
+    "culture),": [
+      160
+    ],
+    "macro-level": [
+      162
+    ],
+    "(policies": [
+      164
+    ],
+    "protection).": [
+      167
+    ],
+    "By": [
+      168
+    ],
+    "Job": [
+      171
+    ],
+    "Demands–Resources": [
+      172
+    ],
+    "(JD-R)": [
+      173
+    ],
+    "Model": [
+      174
+    ],
+    "with": [
+      175
+    ],
+    "underscores": [
+      181
+    ],
+    "importance": [
+      183
+    ],
+    "positioning": [
+      185
+    ],
+    "well-being": [
+      187
+    ],
+    "as": [
+      188
+    ],
+    "integral": [
+      190
+    ],
+    "component": [
+      191
+    ],
+    "human-centered": [
+      193
+    ],
+    "digital": [
+      194
+    ],
+    "governance.": [
+      196
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-14T0502Z",
+    "discovered_on": "2026-12-14",
+    "source": "openalex",
+    "facet": "F3",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22techno-unreliability%22+OR+%22techno-complexity%22+OR+%22technology+hassles%22+OR+%22technical+difficulties%22+OR+%22technical+problems%22+OR+%22enterprise+software%22+OR+%22IT+support%22+OR+technostress+OR+%22technische+St%C3%B6rungen%22+OR+%22IT-Support%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-30%2Cto_publication_date%3A2026-12-14%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "met",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "unclear"
+    },
+    "facets": [
+      "F1",
+      "F3"
+    ],
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Recommend rejection",
+    "reason": "The study is a qualitative systematic review of psychosocial risks to workers' mental well-being under digital transformation and hybrid work. It also covers three tiers of intervention (organizational, individual coping, professional recovery) and the role of industrial social work. The criterion that tips it is digital_lever, which screening left unclear. The risks are partly technological (technostress, technological demands, cognitive workload). They also include work-family conflict, blurred boundaries and weaker social ties, which stem from the work arrangement. The remedies the review examines are organizational improvements, individual coping, recovery services, team culture and social policy, and none is a change to the tools or infrastructure provided. Under the remedy test a remedy would lie in how people and the organization are managed, not in the digital workplace, so the candidate falls outside the scope. The framing around hybrid work as a form of work also touches an exclusion. Work context, facet and impact are met. No caution applies: the abstract names no sample, industry or site."
+  },
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

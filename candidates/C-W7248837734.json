@@ -1,0 +1,586 @@
+{
+  "id": "C-W7248837734",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7248837734",
+  "title": "Systems Thinking Framework for AI-Enabled Organizational Transformation: Integrating Business Processes, Organizational Capabilities, and Human Adaptation in Indonesian SMEs",
+  "authors": [
+    "Dias Fithry Mahmudah",
+    "Cahyaningtyas Sekar Wahyuni"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-11-30",
+  "type": "article",
+  "language": "en",
+  "doi": "10.28926/jdr.v10i2.571",
+  "url": "https://doi.org/10.28926/jdr.v10i2.571",
+  "found_on": "Journal of Development Research",
+  "abstract_inverted_index": {
+    "Artificial": [
+      0
+    ],
+    "intelligence": [
+      1
+    ],
+    "(AI)": [
+      2
+    ],
+    "adoption": [
+      3
+    ],
+    "in": [
+      4
+    ],
+    "small": [
+      5
+    ],
+    "and": [
+      6,
+      16,
+      36,
+      40,
+      55,
+      66,
+      69,
+      111,
+      118,
+      135,
+      148,
+      173,
+      183
+    ],
+    "medium-sized": [
+      7
+    ],
+    "enterprises": [
+      8
+    ],
+    "(SMEs)": [
+      9
+    ],
+    "is": [
+      10,
+      153
+    ],
+    "increasingly": [
+      11
+    ],
+    "associated": [
+      12
+    ],
+    "with": [
+      13
+    ],
+    "operational": [
+      14
+    ],
+    "improvement": [
+      15
+    ],
+    "organizational": [
+      17,
+      31,
+      108,
+      116,
+      161,
+      206
+    ],
+    "transformation.": [
+      18
+    ],
+    "Yet": [
+      19
+    ],
+    "adoption-oriented": [
+      20
+    ],
+    "perspectives": [
+      21
+    ],
+    "offer": [
+      22
+    ],
+    "limited": [
+      23
+    ],
+    "explanation": [
+      24
+    ],
+    "of": [
+      25,
+      167,
+      196
+    ],
+    "how": [
+      26
+    ],
+    "AI-related": [
+      27
+    ],
+    "changes": [
+      28
+    ],
+    "propagate": [
+      29
+    ],
+    "across": [
+      30
+    ],
+    "components,": [
+      32
+    ],
+    "interact": [
+      33
+    ],
+    "over": [
+      34
+    ],
+    "time,": [
+      35
+    ],
+    "produce": [
+      37
+    ],
+    "both": [
+      38
+    ],
+    "intended": [
+      39
+    ],
+    "unintended": [
+      41
+    ],
+    "consequences.": [
+      42
+    ],
+    "This": [
+      43
+    ],
+    "conceptual": [
+      44
+    ],
+    "study": [
+      45,
+      86
+    ],
+    "extends": [
+      46
+    ],
+    "the": [
+      47,
+      84,
+      190
+    ],
+    "corporate": [
+      48
+    ],
+    "system": [
+      49
+    ],
+    "model": [
+      50
+    ],
+    "previously": [
+      51
+    ],
+    "developed": [
+      52
+    ],
+    "by": [
+      53
+    ],
+    "Mahmudah": [
+      54
+    ],
+    "Tanaka": [
+      56
+    ],
+    "(2021),": [
+      57
+    ],
+    "which": [
+      58
+    ],
+    "represents": [
+      59
+    ],
+    "organizations": [
+      60
+    ],
+    "through": [
+      61,
+      129
+    ],
+    "interconnected": [
+      62
+    ],
+    "business": [
+      63
+    ],
+    "process,": [
+      64
+    ],
+    "organization,": [
+      65
+    ],
+    "employee": [
+      67
+    ],
+    "subsystems": [
+      68
+    ],
+    "distinguishes": [
+      70
+    ],
+    "an": [
+      71,
+      76,
+      97
+    ],
+    "inner": [
+      72
+    ],
+    "enabling": [
+      73,
+      123
+    ],
+    "subsystem": [
+      74
+    ],
+    "from": [
+      75,
+      142
+    ],
+    "external": [
+      77
+    ],
+    "driving": [
+      78
+    ],
+    "force.": [
+      79
+    ],
+    "Building": [
+      80
+    ],
+    "on": [
+      81
+    ],
+    "this": [
+      82
+    ],
+    "foundation,": [
+      83
+    ],
+    "present": [
+      85
+    ],
+    "conceptualizes": [
+      87
+    ],
+    "AI": [
+      88,
+      112,
+      120
+    ],
+    "as": [
+      89,
+      96,
+      122,
+      193
+    ],
+    "a": [
+      90,
+      156,
+      164,
+      194
+    ],
+    "transformation": [
+      91
+    ],
+    "driver": [
+      92
+    ],
+    "that": [
+      93
+    ],
+    "acts": [
+      94
+    ],
+    "across—not": [
+      95
+    ],
+    "additional": [
+      98
+    ],
+    "component": [
+      99
+    ],
+    "of—the": [
+      100
+    ],
+    "three": [
+      101
+    ],
+    "subsystems.": [
+      102
+    ],
+    "The": [
+      103,
+      151,
+      176
+    ],
+    "framework": [
+      104,
+      177
+    ],
+    "integrates": [
+      105
+    ],
+    "dynamic": [
+      106
+    ],
+    "capabilities,": [
+      107,
+      113
+    ],
+    "learning,": [
+      109,
+      134
+    ],
+    "digital": [
+      110
+    ],
+    "human": [
+      114
+    ],
+    "adaptation,": [
+      115
+    ],
+    "readiness,": [
+      117
+    ],
+    "responsible": [
+      119
+    ],
+    "governance": [
+      121,
+      149
+    ],
+    "mechanisms.": [
+      124
+    ],
+    "It": [
+      125
+    ],
+    "identifies": [
+      126
+    ],
+    "reinforcing": [
+      127
+    ],
+    "dynamics": [
+      128,
+      140
+    ],
+    "process": [
+      130
+    ],
+    "performance,": [
+      131
+    ],
+    "perceived": [
+      132
+    ],
+    "value,": [
+      133
+    ],
+    "capability": [
+      136
+    ],
+    "investment,": [
+      137
+    ],
+    "alongside": [
+      138
+    ],
+    "balancing": [
+      139
+    ],
+    "arising": [
+      141
+    ],
+    "uncertainty,": [
+      143
+    ],
+    "resistance,": [
+      144
+    ],
+    "trust": [
+      145
+    ],
+    "concerns,": [
+      146
+    ],
+    "risk,": [
+      147
+    ],
+    "responses.": [
+      150
+    ],
+    "contribution": [
+      152
+    ],
+    "to": [
+      154,
+      160
+    ],
+    "extend": [
+      155
+    ],
+    "general": [
+      157
+    ],
+    "systems": [
+      158
+    ],
+    "approach": [
+      159
+    ],
+    "change": [
+      162
+    ],
+    "into": [
+      163
+    ],
+    "feedback-driven": [
+      165
+    ],
+    "account": [
+      166
+    ],
+    "AI-enabled": [
+      168
+    ],
+    "transformation,": [
+      169
+    ],
+    "emphasizing": [
+      170
+    ],
+    "cross-subsystem": [
+      171
+    ],
+    "alignment": [
+      172
+    ],
+    "context-dependent": [
+      174
+    ],
+    "outcomes.": [
+      175
+    ],
+    "offers": [
+      178
+    ],
+    "propositions": [
+      179
+    ],
+    "for": [
+      180,
+      186
+    ],
+    "empirical": [
+      181
+    ],
+    "testing": [
+      182
+    ],
+    "managerial": [
+      184
+    ],
+    "guidance": [
+      185
+    ],
+    "SMEs,": [
+      187
+    ],
+    "while": [
+      188
+    ],
+    "treating": [
+      189
+    ],
+    "Indonesian": [
+      191
+    ],
+    "context": [
+      192
+    ],
+    "set": [
+      195
+    ],
+    "boundary": [
+      197
+    ],
+    "conditions": [
+      198
+    ],
+    "requiring": [
+      199
+    ],
+    "further": [
+      200
+    ],
+    "evidence": [
+      201
+    ],
+    "rather": [
+      202
+    ],
+    "than": [
+      203
+    ],
+    "assuming": [
+      204
+    ],
+    "uniform": [
+      205
+    ],
+    "characteristics.": [
+      207
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-14T0502Z",
+    "discovered_on": "2026-12-14",
+    "source": "openalex",
+    "facet": "F2",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22generative+AI%22+OR+%22generative+artificial+intelligence%22+OR+%22AI+assistant%22+OR+%22AI+adoption%22+OR+%22human-AI+collaboration%22+OR+%22algorithmic+management%22+OR+%22generative+KI%22+OR+%22k%C3%BCnstliche+Intelligenz%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-30%2Cto_publication_date%3A2026-12-14%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "unclear",
+      "facet": "met",
+      "impact": "unclear",
+      "digital_lever": "unclear"
+    },
+    "facets": [
+      "F2"
+    ],
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Recommend rejection",
+    "reason": "This conceptual paper builds a systems model of AI-enabled transformation in small and medium-sized enterprises. It links business processes, organizational capabilities and employee adaptation through reinforcing and balancing feedback loops. Screening left work context, impact and digital lever as unclear, and the digital lever criterion tips the recommendation. The paper does not study a property of the digital workplace, such as tool reliability, usability, information load or enablement, as a cause of employee outcomes. It treats AI as an organization-wide change driver, and the mechanisms it names are organizational: dynamic capabilities, learning, readiness and responsible AI governance. By the remedy test, a remedy would lie in how the organization is managed and governed, which is outside the scope. The employee level appears only as general adaptation, resistance and trust, with no psychological outcome measured for employees at work. Caution, cultural cohort: the framing is Indonesian SMEs, which is outside Europe and North America. This is noted only and is not a ground for the rejection."
+  },
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

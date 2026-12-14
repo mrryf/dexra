@@ -1,0 +1,616 @@
+{
+  "id": "C-W7243728415",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7243728415",
+  "title": "Perceptions and Acceptance of Artificial Intelligence Among Healthcare Professionals: A Phenomenological Study Using the Technology Acceptance Model as a Conceptual Lens",
+  "authors": [
+    "Galih Wicakso",
+    "Ichsan Alhadi Yusufa",
+    "Irfani Hendri",
+    "Nurul Komari"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-03",
+  "type": "article",
+  "language": "en",
+  "doi": "10.47772/ijriss.2026.102700019",
+  "url": "https://doi.org/10.47772/ijriss.2026.102700019",
+  "found_on": "International Journal of Research and Innovation in Social Science",
+  "abstract_inverted_index": {
+    "Background": [
+      0
+    ],
+    "and": [
+      1,
+      27,
+      36,
+      91,
+      160,
+      182,
+      202,
+      219,
+      230,
+      246
+    ],
+    "Objectives:": [
+      2
+    ],
+    "Utilization": [
+      3
+    ],
+    "intelligence": [
+      4,
+      6
+    ],
+    "artificial": [
+      5
+    ],
+    "(AI)": [
+      7
+    ],
+    "in": [
+      8,
+      45,
+      48,
+      93,
+      125,
+      130,
+      143,
+      172
+    ],
+    "service": [
+      9,
+      46
+    ],
+    "health": [
+      10,
+      19,
+      40,
+      47,
+      68,
+      124,
+      193,
+      229
+    ],
+    "develop": [
+      11
+    ],
+    "fast": [
+      12
+    ],
+    "but": [
+      13
+    ],
+    "its": [
+      14
+    ],
+    "acceptance": [
+      15
+    ],
+    "by": [
+      16,
+      21,
+      190
+    ],
+    "the": [
+      17,
+      106,
+      207,
+      212
+    ],
+    "workforce": [
+      18
+    ],
+    "influenced": [
+      20
+    ],
+    "experience": [
+      22,
+      37,
+      122
+    ],
+    "use": [
+      23,
+      42,
+      56,
+      97,
+      173
+    ],
+    "belief": [
+      24
+    ],
+    "perception": [
+      25,
+      35
+    ],
+    "risk": [
+      26,
+      218
+    ],
+    "responsibility": [
+      28,
+      220
+    ],
+    "answer": [
+      29,
+      162,
+      221
+    ],
+    "professional": [
+      30,
+      140,
+      163,
+      204,
+      222,
+      248
+    ],
+    "Research": [
+      31
+    ],
+    "This": [
+      32,
+      224
+    ],
+    "aim": [
+      33
+    ],
+    "explore": [
+      34
+    ],
+    "life": [
+      38
+    ],
+    "power": [
+      39,
+      123,
+      228
+    ],
+    "to": [
+      41,
+      198,
+      217
+    ],
+    "of": [
+      43,
+      65,
+      133,
+      174,
+      188
+    ],
+    "AI": [
+      44,
+      127,
+      136,
+      175,
+      189,
+      231,
+      239
+    ],
+    "Singkawang": [
+      49
+    ],
+    "City": [
+      50
+    ],
+    "West": [
+      51
+    ],
+    "Kalimantan.": [
+      52
+    ],
+    "Methodology": [
+      53
+    ],
+    ":": [
+      54,
+      118,
+      186
+    ],
+    "Study": [
+      55,
+      139
+    ],
+    "approach": [
+      57
+    ],
+    "qualitative": [
+      58
+    ],
+    "with": [
+      59,
+      102,
+      179
+    ],
+    "design": [
+      60
+    ],
+    "phenomenology": [
+      61
+    ],
+    "descriptive": [
+      62
+    ],
+    "A": [
+      63
+    ],
+    "total": [
+      64
+    ],
+    "20": [
+      66
+    ],
+    "workers": [
+      67
+    ],
+    "from": [
+      69,
+      211
+    ],
+    "eight": [
+      70
+    ],
+    "group": [
+      71
+    ],
+    "profession": [
+      72
+    ],
+    "recruited": [
+      73
+    ],
+    "using": [
+      74,
+      126
+    ],
+    "purposive": [
+      75
+    ],
+    "sampling.": [
+      76
+    ],
+    "Data": [
+      77,
+      84
+    ],
+    "collected": [
+      78,
+      85
+    ],
+    "through": [
+      79,
+      86,
+      148
+    ],
+    "interview": [
+      80,
+      87
+    ],
+    "in-depth": [
+      81,
+      88
+    ],
+    "semi-": [
+      82,
+      89
+    ],
+    "structured": [
+      83,
+      90
+    ],
+    "analyzed": [
+      92
+    ],
+    "a": [
+      94,
+      131
+    ],
+    "way": [
+      95
+    ],
+    "inductive": [
+      96
+    ],
+    "Colaizzi": [
+      98
+    ],
+    "seven": [
+      99
+    ],
+    "method": [
+      100
+    ],
+    "step": [
+      101
+    ],
+    "applying": [
+      103
+    ],
+    "bracketing,": [
+      104
+    ],
+    "while": [
+      105
+    ],
+    "Technology": [
+      107
+    ],
+    "Acceptance": [
+      108,
+      205
+    ],
+    "Model": [
+      109
+    ],
+    "(TAM)": [
+      110
+    ],
+    "is": [
+      111,
+      128
+    ],
+    "used": [
+      112
+    ],
+    "as": [
+      113,
+      137,
+      153,
+      155,
+      195,
+      235,
+      240
+    ],
+    "lens": [
+      114
+    ],
+    "conceptual": [
+      115
+    ],
+    "beginning": [
+      116
+    ],
+    "Findings": [
+      117,
+      223
+    ],
+    "Analysis": [
+      119
+    ],
+    "show": [
+      120
+    ],
+    "that": [
+      121,
+      226,
+      237
+    ],
+    "reflected": [
+      129
+    ],
+    "number": [
+      132
+    ],
+    "theme": [
+      134
+    ],
+    "namely": [
+      135
+    ],
+    "room": [
+      138
+    ],
+    "partner": [
+      141
+    ],
+    "reflective": [
+      142
+    ],
+    "practice": [
+      144
+    ],
+    "means": [
+      145
+    ],
+    "build": [
+      146
+    ],
+    "trust": [
+      147
+    ],
+    "verification": [
+      149
+    ],
+    "translator": [
+      150
+    ],
+    "knowledge": [
+      151
+    ],
+    "medical": [
+      152
+    ],
+    "well": [
+      154
+    ],
+    "need": [
+      156
+    ],
+    "balance": [
+      157
+    ],
+    "benefits": [
+      158
+    ],
+    "risks": [
+      159
+    ],
+    "responsibilities": [
+      161
+    ],
+    "Experience": [
+      164
+    ],
+    "participants": [
+      165
+    ],
+    "also": [
+      166
+    ],
+    "showed": [
+      167
+    ],
+    "existence": [
+      168
+    ],
+    "selective": [
+      169
+    ],
+    "admission": [
+      170
+    ],
+    "especially": [
+      171
+    ],
+    "for": [
+      176
+    ],
+    "related": [
+      177
+    ],
+    "activities": [
+      178,
+      203
+    ],
+    "decision": [
+      180,
+      247
+    ],
+    "clinical": [
+      181
+    ],
+    "safety": [
+      183
+    ],
+    "patient": [
+      184
+    ],
+    "Contribution": [
+      185
+    ],
+    "Use": [
+      187
+    ],
+    "human": [
+      191
+    ],
+    "resources": [
+      192
+    ],
+    "understood": [
+      194,
+      234
+    ],
+    "form": [
+      196
+    ],
+    "support": [
+      197
+    ],
+    "learning": [
+      199
+    ],
+    "reflection": [
+      200
+    ],
+    "communication": [
+      201
+    ],
+    "technology": [
+      206,
+      241
+    ],
+    "No": [
+      208
+    ],
+    "let": [
+      209
+    ],
+    "go": [
+      210
+    ],
+    "evaluation": [
+      213
+    ],
+    "process": [
+      214
+    ],
+    "information": [
+      215
+    ],
+    "awareness": [
+      216
+    ],
+    "indicates": [
+      225
+    ],
+    "connection": [
+      227
+    ],
+    "more": [
+      232
+    ],
+    "appropriate": [
+      233
+    ],
+    "partnership": [
+      236
+    ],
+    "positions": [
+      238
+    ],
+    "supporters": [
+      242
+    ],
+    "not": [
+      243
+    ],
+    "replacement": [
+      244
+    ],
+    "assessment": [
+      245
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-14T0502Z",
+    "discovered_on": "2026-12-14",
+    "source": "openalex",
+    "facet": "F5",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22digital+literacy%22+OR+%22digital+skills%22+OR+%22digital+competence%22+OR+%22employee+training%22+OR+%22technology+acceptance%22+OR+%22technology+adoption%22+OR+%22knowledge+management%22+OR+intranet+OR+%22digitale+Kompetenz%22+OR+%22digitale+Kompetenzen%22+OR+Wissensmanagement%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-30%2Cto_publication_date%3A2026-12-14%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "not_met",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "unclear"
+    },
+    "facets": [
+      "F2"
+    ],
+    "exclusion_signals": [
+      "wrong_population"
+    ],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

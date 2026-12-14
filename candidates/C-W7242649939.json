@@ -1,0 +1,672 @@
+{
+  "id": "C-W7242649939",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7242649939",
+  "title": "The Role of Business Analytics in Human Resource Management: A Conceptual and Theoretical Framework",
+  "authors": [
+    "Riya Pal"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-04",
+  "type": "preprint",
+  "language": "en",
+  "doi": "10.33774/coe-2026-hd4zc",
+  "url": "https://doi.org/10.33774/coe-2026-hd4zc",
+  "found_on": null,
+  "abstract_inverted_index": {
+    "This": [
+      0
+    ],
+    "conceptual": [
+      1,
+      190
+    ],
+    "paper": [
+      2,
+      73,
+      130,
+      224
+    ],
+    "examines": [
+      3,
+      102
+    ],
+    "the": [
+      4,
+      52,
+      169,
+      185
+    ],
+    "role": [
+      5
+    ],
+    "of": [
+      6,
+      55,
+      59,
+      171,
+      182
+    ],
+    "business": [
+      7
+    ],
+    "analytics": [
+      8,
+      76,
+      193,
+      208,
+      231
+    ],
+    "in": [
+      9,
+      88
+    ],
+    "modern": [
+      10
+    ],
+    "Human": [
+      11
+    ],
+    "Resource": [
+      12
+    ],
+    "Management": [
+      13
+    ],
+    "(HRM)": [
+      14
+    ],
+    "and": [
+      15,
+      49,
+      57,
+      62,
+      66,
+      69,
+      83,
+      99,
+      107,
+      110,
+      135,
+      145,
+      154,
+      168,
+      179,
+      201,
+      220,
+      229,
+      242,
+      244
+    ],
+    "considers": [
+      16,
+      85,
+      131
+    ],
+    "how": [
+      17,
+      132
+    ],
+    "data-driven": [
+      18
+    ],
+    "methods": [
+      19
+    ],
+    "can": [
+      20,
+      138,
+      209,
+      232
+    ],
+    "move": [
+      21
+    ],
+    "HR": [
+      22,
+      75,
+      197,
+      211
+    ],
+    "functions": [
+      23
+    ],
+    "from": [
+      24
+    ],
+    "administrative": [
+      25
+    ],
+    "record-keeping": [
+      26
+    ],
+    "toward": [
+      27
+    ],
+    "evidence-based": [
+      28
+    ],
+    "strategic": [
+      29,
+      202
+    ],
+    "leadership.": [
+      30
+    ],
+    "Drawing": [
+      31
+    ],
+    "on": [
+      32
+    ],
+    "published": [
+      33
+    ],
+    "academic": [
+      34
+    ],
+    "literature,": [
+      35,
+      184
+    ],
+    "it": [
+      36
+    ],
+    "integrates": [
+      37
+    ],
+    "four": [
+      38,
+      78
+    ],
+    "theoretical": [
+      39
+    ],
+    "perspectives:": [
+      40
+    ],
+    "Gartner’s": [
+      41
+    ],
+    "Analytics": [
+      42
+    ],
+    "Maturity": [
+      43
+    ],
+    "Model;": [
+      44
+    ],
+    "Barney’s": [
+      45
+    ],
+    "Resource-Based": [
+      46
+    ],
+    "View": [
+      47
+    ],
+    "(RBV)": [
+      48
+    ],
+    "VRIO": [
+      50
+    ],
+    "framework;": [
+      51
+    ],
+    "Unified": [
+      53
+    ],
+    "Theory": [
+      54
+    ],
+    "Acceptance": [
+      56
+    ],
+    "Use": [
+      58
+    ],
+    "Technology": [
+      60
+    ],
+    "(UTAUT)": [
+      61
+    ],
+    "Bandura’s": [
+      63
+    ],
+    "Self-Efficacy": [
+      64
+    ],
+    "Theory;": [
+      65
+    ],
+    "Algorithmic": [
+      67
+    ],
+    "Governance": [
+      68
+    ],
+    "Organizational": [
+      70
+    ],
+    "Justice.": [
+      71
+    ],
+    "The": [
+      72,
+      129,
+      223
+    ],
+    "traces": [
+      74
+    ],
+    "across": [
+      77
+    ],
+    "maturity": [
+      79
+    ],
+    "levels—descriptive,": [
+      80
+    ],
+    "diagnostic,": [
+      81
+    ],
+    "predictive,": [
+      82
+    ],
+    "prescriptive—and": [
+      84
+    ],
+    "its": [
+      86
+    ],
+    "applications": [
+      87
+    ],
+    "talent": [
+      89
+    ],
+    "acquisition,": [
+      90
+    ],
+    "workforce": [
+      91,
+      236
+    ],
+    "planning,": [
+      92
+    ],
+    "performance": [
+      93,
+      108
+    ],
+    "appraisal,": [
+      94
+    ],
+    "employee": [
+      95
+    ],
+    "learning,": [
+      96
+    ],
+    "engagement,": [
+      97
+    ],
+    "compensation,": [
+      98
+    ],
+    "retention.": [
+      100
+    ],
+    "It": [
+      101,
+      150,
+      204
+    ],
+    "adoption": [
+      103,
+      195
+    ],
+    "factors,": [
+      104
+    ],
+    "including": [
+      105,
+      157
+    ],
+    "self-efficacy": [
+      106
+    ],
+    "expectations,": [
+      109
+    ],
+    "notes": [
+      111
+    ],
+    "that": [
+      112,
+      206,
+      226
+    ],
+    "threat-based": [
+      113
+    ],
+    "motivators": [
+      114
+    ],
+    "do": [
+      115
+    ],
+    "not": [
+      116
+    ],
+    "significantly": [
+      117
+    ],
+    "encourage": [
+      118
+    ],
+    "technology": [
+      119
+    ],
+    "acceptance.": [
+      120
+    ],
+    "A": [
+      121
+    ],
+    "central": [
+      122
+    ],
+    "concern": [
+      123
+    ],
+    "is": [
+      124
+    ],
+    "Explainable": [
+      125
+    ],
+    "Artificial": [
+      126
+    ],
+    "Intelligence": [
+      127
+    ],
+    "(XAI).": [
+      128
+    ],
+    "transparency,": [
+      133
+    ],
+    "interpretability,": [
+      134
+    ],
+    "human": [
+      136
+    ],
+    "oversight": [
+      137
+    ],
+    "support": [
+      139
+    ],
+    "stakeholder": [
+      140
+    ],
+    "trust,": [
+      141,
+      243
+    ],
+    "preserve": [
+      142
+    ],
+    "managerial": [
+      143
+    ],
+    "discretion,": [
+      144
+    ],
+    "help": [
+      146,
+      233
+    ],
+    "mitigate": [
+      147
+    ],
+    "algorithmic": [
+      148
+    ],
+    "bias.": [
+      149
+    ],
+    "also": [
+      151
+    ],
+    "identifies": [
+      152,
+      245
+    ],
+    "organizational": [
+      153,
+      218
+    ],
+    "technical": [
+      155
+    ],
+    "barriers,": [
+      156
+    ],
+    "fragmented": [
+      158
+    ],
+    "data": [
+      159,
+      237
+    ],
+    "systems,": [
+      160
+    ],
+    "data-quality": [
+      161
+    ],
+    "limitations,": [
+      162
+    ],
+    "quantitative": [
+      163
+    ],
+    "skill": [
+      164
+    ],
+    "gaps,": [
+      165
+    ],
+    "privacy": [
+      166
+    ],
+    "concerns,": [
+      167
+    ],
+    "risks": [
+      170
+    ],
+    "opaque": [
+      172
+    ],
+    "automated": [
+      173
+    ],
+    "decisions.": [
+      174
+    ],
+    "Using": [
+      175
+    ],
+    "qualitative": [
+      176
+    ],
+    "thematic": [
+      177
+    ],
+    "analysis": [
+      178
+    ],
+    "comparative": [
+      180
+    ],
+    "interpretation": [
+      181
+    ],
+    "secondary": [
+      183
+    ],
+    "study": [
+      186
+    ],
+    "develops": [
+      187
+    ],
+    "an": [
+      188
+    ],
+    "integrated": [
+      189
+    ],
+    "framework": [
+      191
+    ],
+    "linking": [
+      192
+    ],
+    "capabilities,": [
+      194
+    ],
+    "drivers,": [
+      196
+    ],
+    "applications,": [
+      198
+    ],
+    "ethical": [
+      199
+    ],
+    "governance,": [
+      200
+    ],
+    "performance.": [
+      203
+    ],
+    "proposes": [
+      205
+    ],
+    "advanced": [
+      207
+    ],
+    "strengthen": [
+      210
+    ],
+    "decision-making": [
+      212
+    ],
+    "when": [
+      213
+    ],
+    "supported": [
+      214
+    ],
+    "by": [
+      215
+    ],
+    "staff": [
+      216
+    ],
+    "competencies,": [
+      217
+    ],
+    "resources,": [
+      219
+    ],
+    "responsible": [
+      221
+    ],
+    "governance.": [
+      222
+    ],
+    "concludes": [
+      225
+    ],
+    "ethical,": [
+      227
+    ],
+    "explainable,": [
+      228
+    ],
+    "human-supervised": [
+      230
+    ],
+    "organizations": [
+      234
+    ],
+    "use": [
+      235
+    ],
+    "strategically": [
+      238
+    ],
+    "while": [
+      239
+    ],
+    "safeguarding": [
+      240
+    ],
+    "fairness": [
+      241
+    ],
+    "future": [
+      246
+    ],
+    "research": [
+      247
+    ],
+    "priorities": [
+      248
+    ],
+    "clearly.": [
+      249
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-14T0502Z",
+    "discovered_on": "2026-12-14",
+    "source": "openalex",
+    "facet": "F5",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22digital+literacy%22+OR+%22digital+skills%22+OR+%22digital+competence%22+OR+%22employee+training%22+OR+%22technology+acceptance%22+OR+%22technology+adoption%22+OR+%22knowledge+management%22+OR+intranet+OR+%22digitale+Kompetenz%22+OR+%22digitale+Kompetenzen%22+OR+Wissensmanagement%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-30%2Cto_publication_date%3A2026-12-14%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "unclear",
+      "facet": "met",
+      "impact": "unclear",
+      "digital_lever": "not_met"
+    },
+    "facets": [
+      "F2"
+    ],
+    "exclusion_signals": [],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

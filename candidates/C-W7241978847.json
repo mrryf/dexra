@@ -1,0 +1,529 @@
+{
+  "id": "C-W7241978847",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7241978847",
+  "title": "The Role Of HR Training And Development In Employee Performance Within Msmes In The Digital Economy Era",
+  "authors": [
+    "Rena Augia Putrie",
+    "Okta Karneli",
+    "Fauziah F. Farawowan",
+    "Deltari Novitasari",
+    "Diah Hari Suryaningrum"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-11-30",
+  "type": "article",
+  "language": "en",
+  "doi": "10.63922/ijebir.v5i06.7234",
+  "url": "https://doi.org/10.63922/ijebir.v5i06.7234",
+  "found_on": "International Journal of Economics Business and Innovation Research",
+  "abstract_inverted_index": {
+    "This": [
+      0
+    ],
+    "study": [
+      1
+    ],
+    "aims": [
+      2
+    ],
+    "to": [
+      3,
+      40,
+      110,
+      181,
+      190
+    ],
+    "examine": [
+      4
+    ],
+    "the": [
+      5,
+      15,
+      27,
+      62,
+      102,
+      127,
+      170
+    ],
+    "role": [
+      6,
+      167
+    ],
+    "of": [
+      7,
+      17,
+      104,
+      129,
+      172
+    ],
+    "human": [
+      8
+    ],
+    "resource": [
+      9
+    ],
+    "(HR)": [
+      10
+    ],
+    "training": [
+      11,
+      130,
+      161
+    ],
+    "and": [
+      12,
+      22,
+      47,
+      56,
+      58,
+      64,
+      71,
+      79,
+      98,
+      114,
+      121,
+      144,
+      151,
+      162,
+      188
+    ],
+    "development": [
+      13,
+      163
+    ],
+    "in": [
+      14,
+      26,
+      153,
+      168
+    ],
+    "performance": [
+      16,
+      171
+    ],
+    "employees": [
+      18
+    ],
+    "within": [
+      19
+    ],
+    "micro,": [
+      20
+    ],
+    "small,": [
+      21
+    ],
+    "medium-sized": [
+      23
+    ],
+    "enterprises": [
+      24
+    ],
+    "(MSMEs)": [
+      25
+    ],
+    "digital": [
+      28,
+      105,
+      154
+    ],
+    "economy": [
+      29
+    ],
+    "era.": [
+      30
+    ],
+    "A": [
+      31
+    ],
+    "qualitative": [
+      32
+    ],
+    "descriptive": [
+      33
+    ],
+    "approach": [
+      34
+    ],
+    "was": [
+      35
+    ],
+    "employed,": [
+      36
+    ],
+    "using": [
+      37,
+      61
+    ],
+    "purposive": [
+      38
+    ],
+    "sampling": [
+      39
+    ],
+    "select": [
+      41
+    ],
+    "informants,": [
+      42
+    ],
+    "including": [
+      43
+    ],
+    "business": [
+      44,
+      186
+    ],
+    "owners,": [
+      45,
+      187
+    ],
+    "managers,": [
+      46
+    ],
+    "employees.": [
+      48,
+      125
+    ],
+    "Data": [
+      49
+    ],
+    "were": [
+      50
+    ],
+    "collected": [
+      51
+    ],
+    "through": [
+      52,
+      77,
+      88
+    ],
+    "in-depth": [
+      53
+    ],
+    "interviews,": [
+      54
+    ],
+    "observations,": [
+      55
+    ],
+    "documentation,": [
+      57
+    ],
+    "subsequently": [
+      59
+    ],
+    "analyzed": [
+      60
+    ],
+    "Miles": [
+      63
+    ],
+    "Huberman": [
+      65
+    ],
+    "model—comprising": [
+      66
+    ],
+    "data": [
+      67,
+      69,
+      74
+    ],
+    "reduction,": [
+      68
+    ],
+    "display,": [
+      70
+    ],
+    "conclusion": [
+      72
+    ],
+    "drawing—with": [
+      73
+    ],
+    "validity": [
+      75
+    ],
+    "verified": [
+      76
+    ],
+    "source": [
+      78
+    ],
+    "technique": [
+      80
+    ],
+    "triangulation.": [
+      81
+    ],
+    "The": [
+      82
+    ],
+    "findings": [
+      83
+    ],
+    "indicate": [
+      84
+    ],
+    "that": [
+      85,
+      176
+    ],
+    "training—whether": [
+      86
+    ],
+    "conducted": [
+      87
+    ],
+    "direct": [
+      89
+    ],
+    "on-the-job": [
+      90
+    ],
+    "mentoring": [
+      91
+    ],
+    "or": [
+      92,
+      137
+    ],
+    "external": [
+      93
+    ],
+    "programs—enhances": [
+      94
+    ],
+    "employees'": [
+      95
+    ],
+    "knowledge,": [
+      96
+    ],
+    "skills,": [
+      97
+    ],
+    "self-confidence,": [
+      99
+    ],
+    "particularly": [
+      100
+    ],
+    "regarding": [
+      101,
+      148
+    ],
+    "use": [
+      103
+    ],
+    "technology.": [
+      106
+    ],
+    "These": [
+      107
+    ],
+    "improvements": [
+      108
+    ],
+    "contribute": [
+      109
+    ],
+    "better": [
+      111
+    ],
+    "work": [
+      112
+    ],
+    "quality": [
+      113
+    ],
+    "quantity,": [
+      115
+    ],
+    "faster": [
+      116
+    ],
+    "service": [
+      117
+    ],
+    "delivery,": [
+      118
+    ],
+    "greater": [
+      119
+    ],
+    "initiative,": [
+      120
+    ],
+    "enhanced": [
+      122
+    ],
+    "collaboration": [
+      123
+    ],
+    "among": [
+      124,
+      157
+    ],
+    "However,": [
+      126
+    ],
+    "implementation": [
+      128
+    ],
+    "remains": [
+      131
+    ],
+    "rudimentary,": [
+      132
+    ],
+    "lacking": [
+      133
+    ],
+    "formal": [
+      134
+    ],
+    "needs": [
+      135
+    ],
+    "analysis": [
+      136
+    ],
+    "systematic": [
+      138
+    ],
+    "evaluation.": [
+      139,
+      192
+    ],
+    "Challenges": [
+      140
+    ],
+    "include": [
+      141
+    ],
+    "limited": [
+      142
+    ],
+    "time": [
+      143
+    ],
+    "financial": [
+      145
+    ],
+    "resources,": [
+      146
+    ],
+    "concerns": [
+      147
+    ],
+    "employee": [
+      149
+    ],
+    "turnover,": [
+      150
+    ],
+    "disparities": [
+      152
+    ],
+    "literacy": [
+      155
+    ],
+    "levels": [
+      156
+    ],
+    "staff.": [
+      158
+    ],
+    "Overall,": [
+      159
+    ],
+    "HR": [
+      160
+    ],
+    "plays": [
+      164
+    ],
+    "a": [
+      165
+    ],
+    "crucial": [
+      166
+    ],
+    "boosting": [
+      169
+    ],
+    "MSME": [
+      173
+    ],
+    "employees,": [
+      174
+    ],
+    "provided": [
+      175
+    ],
+    "such": [
+      177
+    ],
+    "initiatives": [
+      178
+    ],
+    "are": [
+      179
+    ],
+    "tailored": [
+      180
+    ],
+    "specific": [
+      182
+    ],
+    "needs,": [
+      183
+    ],
+    "supported": [
+      184
+    ],
+    "by": [
+      185
+    ],
+    "subject": [
+      189
+    ],
+    "continuous": [
+      191
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-14T0502Z",
+    "discovered_on": "2026-12-14",
+    "source": "openalex",
+    "facet": "F5",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22digital+literacy%22+OR+%22digital+skills%22+OR+%22digital+competence%22+OR+%22employee+training%22+OR+%22technology+acceptance%22+OR+%22technology+adoption%22+OR+%22knowledge+management%22+OR+intranet+OR+%22digitale+Kompetenz%22+OR+%22digitale+Kompetenzen%22+OR+Wissensmanagement%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-30%2Cto_publication_date%3A2026-12-14%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "met",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "not_met"
+    },
+    "facets": [
+      "F5"
+    ],
+    "exclusion_signals": [],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

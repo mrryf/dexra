@@ -1,0 +1,549 @@
+{
+  "id": "C-W7242023557",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7242023557",
+  "title": "\"Don’t Make Me Talk to a Robot”: Youth Perspectives on AI in Care Contexts",
+  "authors": [
+    "Joel Robert McGregor",
+    "Linus Tan",
+    "Caleb D. Lloyd",
+    "Abigail T. Sheed",
+    "Sam Champion",
+    "Prathiksha Ashok Raj Kumar"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-01",
+  "type": "article",
+  "language": "en",
+  "doi": "10.25916/sut.35165725",
+  "url": "https://doi.org/10.25916/sut.35165725",
+  "found_on": "Swinburne figshare (Swinburne University of Technology)",
+  "abstract_inverted_index": {
+    "There": [
+      0
+    ],
+    "is": [
+      1,
+      62
+    ],
+    "growing": [
+      2
+    ],
+    "interest": [
+      3
+    ],
+    "in": [
+      4,
+      12,
+      200
+    ],
+    "the": [
+      5,
+      38,
+      69,
+      78,
+      138,
+      149,
+      186,
+      191,
+      201
+    ],
+    "use": [
+      6,
+      23,
+      199
+    ],
+    "of": [
+      7,
+      48
+    ],
+    "generative": [
+      8
+    ],
+    "artificial": [
+      9
+    ],
+    "intelligence": [
+      10
+    ],
+    "(GenAI)": [
+      11
+    ],
+    "youth": [
+      13,
+      52,
+      146,
+      202
+    ],
+    "service": [
+      14
+    ],
+    "sectors.": [
+      15,
+      203
+    ],
+    "While": [
+      16
+    ],
+    "these": [
+      17
+    ],
+    "technologies": [
+      18
+    ],
+    "offer": [
+      19
+    ],
+    "potential": [
+      20
+    ],
+    "efficiencies,": [
+      21
+    ],
+    "their": [
+      22
+    ],
+    "raises": [
+      24
+    ],
+    "important": [
+      25
+    ],
+    "ethical,": [
+      26
+    ],
+    "relational,": [
+      27
+    ],
+    "and": [
+      28,
+      54,
+      71,
+      77,
+      98,
+      134,
+      142,
+      148,
+      178,
+      195
+    ],
+    "governance": [
+      29
+    ],
+    "questions": [
+      30
+    ],
+    "when": [
+      31
+    ],
+    "working": [
+      32
+    ],
+    "with": [
+      33,
+      37,
+      51,
+      74,
+      91,
+      116,
+      145,
+      165
+    ],
+    "young": [
+      34,
+      55,
+      117
+    ],
+    "people.": [
+      35,
+      56
+    ],
+    "Partnering": [
+      36
+    ],
+    "Youth": [
+      39
+    ],
+    "Affairs": [
+      40
+    ],
+    "Council": [
+      41
+    ],
+    "Victoria": [
+      42
+    ],
+    "(YACVic),": [
+      43
+    ],
+    "we": [
+      44
+    ],
+    "undertook": [
+      45
+    ],
+    "a": [
+      46,
+      110,
+      154
+    ],
+    "series": [
+      47
+    ],
+    "co-design": [
+      49
+    ],
+    "workshops": [
+      50,
+      58
+    ],
+    "workers": [
+      53,
+      147
+    ],
+    "Our": [
+      57
+    ],
+    "explored": [
+      59
+    ],
+    "how": [
+      60
+    ],
+    "GenAI": [
+      61,
+      126,
+      198
+    ],
+    "currently": [
+      63
+    ],
+    "being": [
+      64
+    ],
+    "used": [
+      65
+    ],
+    "across": [
+      66
+    ],
+    "youth-serving": [
+      67
+    ],
+    "contexts,": [
+      68
+    ],
+    "opportunities": [
+      70
+    ],
+    "risks": [
+      72
+    ],
+    "associated": [
+      73
+    ],
+    "its": [
+      75,
+      104
+    ],
+    "adoption,": [
+      76
+    ],
+    "conditions": [
+      79
+    ],
+    "necessary": [
+      80
+    ],
+    "for": [
+      81,
+      140,
+      193,
+      197
+    ],
+    "responsible": [
+      82,
+      166
+    ],
+    "implementation.": [
+      83
+    ],
+    "Practitioners": [
+      84
+    ],
+    "described": [
+      85,
+      103
+    ],
+    "areas": [
+      86
+    ],
+    "where": [
+      87,
+      125
+    ],
+    "AI": [
+      88,
+      167
+    ],
+    "can": [
+      89
+    ],
+    "assist": [
+      90
+    ],
+    "workload,": [
+      92
+    ],
+    "including": [
+      93
+    ],
+    "drafting": [
+      94
+    ],
+    "reports,": [
+      95
+    ],
+    "summarising": [
+      96
+    ],
+    "documents,": [
+      97
+    ],
+    "planning": [
+      99
+    ],
+    "programmes.": [
+      100
+    ],
+    "They": [
+      101,
+      136
+    ],
+    "often": [
+      102
+    ],
+    "usefulness": [
+      105
+    ],
+    "“when": [
+      106
+    ],
+    "time-poor”": [
+      107
+    ],
+    "or": [
+      108
+    ],
+    "as": [
+      109
+    ],
+    "way": [
+      111
+    ],
+    "to": [
+      112,
+      151,
+      153
+    ],
+    "“spend": [
+      113
+    ],
+    "more": [
+      114,
+      122
+    ],
+    "time": [
+      115
+    ],
+    "people”.": [
+      118
+    ],
+    "Young": [
+      119
+    ],
+    "people": [
+      120
+    ],
+    "focused": [
+      121
+    ],
+    "clearly": [
+      123
+    ],
+    "on": [
+      124,
+      130,
+      180,
+      185
+    ],
+    "should": [
+      127
+    ],
+    "not": [
+      128
+    ],
+    "intrude": [
+      129
+    ],
+    "trust,": [
+      131
+    ],
+    "care,": [
+      132
+    ],
+    "privacy,": [
+      133
+    ],
+    "decision-making.": [
+      135
+    ],
+    "centred": [
+      137
+    ],
+    "need": [
+      139
+    ],
+    "“open": [
+      141
+    ],
+    "honest": [
+      143
+    ],
+    "conversations”": [
+      144
+    ],
+    "refusal": [
+      150
+    ],
+    "“talk": [
+      152
+    ],
+    "robot”.": [
+      155
+    ],
+    "Importantly,": [
+      156
+    ],
+    "this": [
+      157
+    ],
+    "paper": [
+      158,
+      189
+    ],
+    "demonstrates": [
+      159
+    ],
+    "that": [
+      160
+    ],
+    "both": [
+      161
+    ],
+    "groups": [
+      162
+    ],
+    "are": [
+      163
+    ],
+    "concerned": [
+      164
+    ],
+    "use,": [
+      168
+    ],
+    "which": [
+      169
+    ],
+    "they": [
+      170
+    ],
+    "approach": [
+      171
+    ],
+    "it": [
+      172
+    ],
+    "from": [
+      173
+    ],
+    "different": [
+      174
+    ],
+    "lived": [
+      175
+    ],
+    "pressures:": [
+      176
+    ],
+    "workload": [
+      177
+    ],
+    "workflow": [
+      179
+    ],
+    "one": [
+      181
+    ],
+    "side,": [
+      182
+    ],
+    "relational": [
+      183
+    ],
+    "trust": [
+      184
+    ],
+    "other.": [
+      187
+    ],
+    "This": [
+      188
+    ],
+    "examines": [
+      190
+    ],
+    "tensions": [
+      192
+    ],
+    "policy": [
+      194
+    ],
+    "practice": [
+      196
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-14T0502Z",
+    "discovered_on": "2026-12-14",
+    "source": "openalex",
+    "facet": "F2",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22generative+AI%22+OR+%22generative+artificial+intelligence%22+OR+%22AI+assistant%22+OR+%22AI+adoption%22+OR+%22human-AI+collaboration%22+OR+%22algorithmic+management%22+OR+%22generative+KI%22+OR+%22k%C3%BCnstliche+Intelligenz%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-30%2Cto_publication_date%3A2026-12-14%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "not_met",
+      "facet": "met",
+      "impact": "unclear",
+      "digital_lever": "unclear"
+    },
+    "facets": [
+      "F2"
+    ],
+    "exclusion_signals": [
+      "wrong_population"
+    ],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

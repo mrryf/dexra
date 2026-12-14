@@ -1,0 +1,640 @@
+{
+  "id": "C-W7242336644",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7242336644",
+  "title": "SUSTAINABLE SUPPLY CHAIN MANAGEMENT PRACTICES AND OPERATIONAL PERFORMANCE AMONG MSMEs",
+  "authors": [
+    "Begam Benazir K",
+    "Dinesh Babu",
+    "Joel Weslin",
+    "Praveen"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-01",
+  "type": "article",
+  "language": "en",
+  "doi": "10.64643/jatir.141542",
+  "url": "https://doi.org/10.64643/jatir.141542",
+  "found_on": null,
+  "abstract_inverted_index": {
+    "Digital": [
+      0
+    ],
+    "technology": [
+      1,
+      103,
+      170
+    ],
+    "has": [
+      2
+    ],
+    "emerged": [
+      3
+    ],
+    "as": [
+      4,
+      51
+    ],
+    "an": [
+      5
+    ],
+    "important": [
+      6,
+      206
+    ],
+    "factor": [
+      7
+    ],
+    "in": [
+      8,
+      36,
+      236
+    ],
+    "transforming": [
+      9
+    ],
+    "modern": [
+      10
+    ],
+    "supply": [
+      11,
+      106,
+      174,
+      224
+    ],
+    "chain": [
+      12,
+      107,
+      175,
+      225
+    ],
+    "management": [
+      13,
+      59,
+      87
+    ],
+    "by": [
+      14
+    ],
+    "improving": [
+      15
+    ],
+    "operational": [
+      16,
+      113,
+      194
+    ],
+    "efficiency,": [
+      17,
+      114
+    ],
+    "information": [
+      18,
+      119,
+      149,
+      190
+    ],
+    "sharing,": [
+      19
+    ],
+    "transparency": [
+      20
+    ],
+    "and": [
+      21,
+      28,
+      41,
+      61,
+      84,
+      121,
+      131,
+      158,
+      172,
+      192,
+      202,
+      219,
+      240
+    ],
+    "coordination": [
+      22
+    ],
+    "among": [
+      23,
+      109
+    ],
+    "business": [
+      24
+    ],
+    "partners.": [
+      25
+    ],
+    "Micro,": [
+      26
+    ],
+    "Small": [
+      27
+    ],
+    "Medium": [
+      29
+    ],
+    "Enterprises": [
+      30
+    ],
+    "(MSMEs)": [
+      31
+    ],
+    "play": [
+      32
+    ],
+    "a": [
+      33,
+      127,
+      139
+    ],
+    "significant": [
+      34
+    ],
+    "role": [
+      35
+    ],
+    "economic": [
+      37
+    ],
+    "development,": [
+      38
+    ],
+    "employment": [
+      39
+    ],
+    "generation": [
+      40
+    ],
+    "industrial": [
+      42
+    ],
+    "growth.": [
+      43
+    ],
+    "However,": [
+      44
+    ],
+    "these": [
+      45,
+      93
+    ],
+    "enterprises": [
+      46
+    ],
+    "frequently": [
+      47
+    ],
+    "encounter": [
+      48
+    ],
+    "challenges": [
+      49
+    ],
+    "such": [
+      50
+    ],
+    "limited": [
+      52
+    ],
+    "financial": [
+      53,
+      197
+    ],
+    "resources,": [
+      54
+    ],
+    "inadequate": [
+      55
+    ],
+    "technological": [
+      56,
+      217
+    ],
+    "infrastructure,": [
+      57
+    ],
+    "inventory": [
+      58,
+      86,
+      115,
+      187
+    ],
+    "difficulties": [
+      60
+    ],
+    "inefficient": [
+      62
+    ],
+    "transportation": [
+      63
+    ],
+    "systems.": [
+      64
+    ],
+    "The": [
+      65,
+      95,
+      124,
+      208
+    ],
+    "adoption": [
+      66,
+      104,
+      171
+    ],
+    "of": [
+      67,
+      81,
+      101,
+      135
+    ],
+    "digital": [
+      68,
+      85,
+      102,
+      181,
+      215,
+      231
+    ],
+    "technologies,": [
+      69
+    ],
+    "including": [
+      70
+    ],
+    "Enterprise": [
+      71
+    ],
+    "Resource": [
+      72
+    ],
+    "Planning": [
+      73
+    ],
+    "(ERP),": [
+      74
+    ],
+    "cloud": [
+      75
+    ],
+    "computing,": [
+      76
+    ],
+    "Artificial": [
+      77
+    ],
+    "Intelligence": [
+      78
+    ],
+    "(AI),": [
+      79
+    ],
+    "Internet": [
+      80
+    ],
+    "Things": [
+      82
+    ],
+    "(IoT)": [
+      83
+    ],
+    "systems,": [
+      88
+    ],
+    "provides": [
+      89
+    ],
+    "opportunities": [
+      90
+    ],
+    "to": [
+      91,
+      165,
+      185,
+      222
+    ],
+    "overcome": [
+      92
+    ],
+    "challenges.": [
+      94
+    ],
+    "present": [
+      96
+    ],
+    "study": [
+      97,
+      125,
+      209
+    ],
+    "examines": [
+      98
+    ],
+    "the": [
+      99,
+      133,
+      167,
+      211
+    ],
+    "impact": [
+      100
+    ],
+    "on": [
+      105,
+      112
+    ],
+    "performance": [
+      108
+    ],
+    "MSMEs,": [
+      110
+    ],
+    "focusing": [
+      111
+    ],
+    "control,": [
+      116
+    ],
+    "delivery": [
+      117
+    ],
+    "performance,": [
+      118
+    ],
+    "accessibility": [
+      120
+    ],
+    "customer": [
+      122
+    ],
+    "satisfaction.": [
+      123
+    ],
+    "adopts": [
+      126
+    ],
+    "descriptive": [
+      128
+    ],
+    "research": [
+      129,
+      156
+    ],
+    "design": [
+      130
+    ],
+    "proposes": [
+      132
+    ],
+    "collection": [
+      134
+    ],
+    "primary": [
+      136
+    ],
+    "data": [
+      137,
+      178
+    ],
+    "through": [
+      138
+    ],
+    "structured": [
+      140
+    ],
+    "questionnaire": [
+      141
+    ],
+    "from": [
+      142,
+      152
+    ],
+    "100": [
+      143
+    ],
+    "respondents": [
+      144
+    ],
+    "associated": [
+      145
+    ],
+    "with": [
+      146
+    ],
+    "MSMEs.": [
+      147
+    ],
+    "Secondary": [
+      148
+    ],
+    "is": [
+      150,
+      163
+    ],
+    "drawn": [
+      151
+    ],
+    "academic": [
+      153
+    ],
+    "journals,": [
+      154
+    ],
+    "published": [
+      155
+    ],
+    "articles": [
+      157
+    ],
+    "relevant": [
+      159
+    ],
+    "literature.": [
+      160
+    ],
+    "Percentage": [
+      161
+    ],
+    "analysis": [
+      162
+    ],
+    "used": [
+      164
+    ],
+    "demonstrate": [
+      166
+    ],
+    "relationship": [
+      168
+    ],
+    "between": [
+      169
+    ],
+    "perceived": [
+      173
+    ],
+    "improvements.": [
+      176
+    ],
+    "Illustrative": [
+      177
+    ],
+    "indicate": [
+      179
+    ],
+    "that": [
+      180,
+      229
+    ],
+    "technologies": [
+      182
+    ],
+    "can": [
+      183,
+      233
+    ],
+    "contribute": [
+      184
+    ],
+    "better": [
+      186
+    ],
+    "management,": [
+      188
+    ],
+    "faster": [
+      189
+    ],
+    "exchange": [
+      191
+    ],
+    "improved": [
+      193
+    ],
+    "coordination.": [
+      195
+    ],
+    "Nevertheless,": [
+      196
+    ],
+    "limitations,": [
+      198
+    ],
+    "employee": [
+      199,
+      220
+    ],
+    "training": [
+      200
+    ],
+    "requirements": [
+      201
+    ],
+    "cybersecurity": [
+      203
+    ],
+    "concerns": [
+      204
+    ],
+    "remain": [
+      205
+    ],
+    "barriers.": [
+      207
+    ],
+    "highlights": [
+      210
+    ],
+    "need": [
+      212
+    ],
+    "for": [
+      213
+    ],
+    "affordable": [
+      214
+    ],
+    "solutions,": [
+      216
+    ],
+    "awareness": [
+      218
+    ],
+    "development": [
+      221
+    ],
+    "strengthen": [
+      223
+    ],
+    "performance.": [
+      226
+    ],
+    "It": [
+      227
+    ],
+    "concludes": [
+      228
+    ],
+    "effective": [
+      230
+    ],
+    "integration": [
+      232
+    ],
+    "support": [
+      234
+    ],
+    "MSMEs": [
+      235
+    ],
+    "achieving": [
+      237
+    ],
+    "sustainable": [
+      238
+    ],
+    "growth": [
+      239
+    ],
+    "competitiveness.": [
+      241
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-14T0502Z",
+    "discovered_on": "2026-12-14",
+    "source": "openalex",
+    "facet": "F5",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22digital+literacy%22+OR+%22digital+skills%22+OR+%22digital+competence%22+OR+%22employee+training%22+OR+%22technology+acceptance%22+OR+%22technology+adoption%22+OR+%22knowledge+management%22+OR+intranet+OR+%22digitale+Kompetenz%22+OR+%22digitale+Kompetenzen%22+OR+Wissensmanagement%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-30%2Cto_publication_date%3A2026-12-14%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "unclear",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "unclear"
+    },
+    "facets": [
+      "F1"
+    ],
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Recommend rejection",
+    "reason": "The study asks how firms' adoption of ERP, cloud, AI and IoT affects supply chain results such as inventory control, delivery and customer satisfaction, using a questionnaire of 100 MSME respondents. It measures business and process outcomes, not employees' experience, psychology, performance or technology use in their own work, so work_context, which screening left unclear, is not met on a closer reading. The digital_lever criterion, also unclear in screening, is not met either. The technology is a firm-level logistics system, not a digital workplace provided to employees, and employee training appears only as a barrier mentioned in passing. The study does not fit the scope's core, the digital workplace and its psychological effects on employees. The abstract does not state the sample's region or a single industry beyond MSMEs in supply chains, so I name no cultural-cohort or single-industry caution."
+  },
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

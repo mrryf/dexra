@@ -1,0 +1,735 @@
+{
+  "id": "C-W7164039901",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7164039901",
+  "title": "Terveysalan henkilöstön työuran loppuvaiheen digitaalisen osaamisen merkitys työvoimapoliittisena kysymyksenä: kartoittava kirjallisuuskatsaus",
+  "authors": [
+    "Ville Kivivirta",
+    "Leena Viinamäki",
+    "Moona Huhtakangas"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-01",
+  "type": "article",
+  "language": "en",
+  "doi": "10.23990/sa.176503",
+  "url": "https://doi.org/10.23990/sa.176503",
+  "found_on": "Sosiaalilääketieteellinen Aikakauslehti",
+  "abstract_inverted_index": {
+    "Extending": [
+      0
+    ],
+    "working": [
+      1,
+      29
+    ],
+    "careers": [
+      2
+    ],
+    "and": [
+      3,
+      31,
+      64,
+      68,
+      103,
+      123,
+      152,
+      185,
+      208,
+      235,
+      237,
+      242,
+      309,
+      319
+    ],
+    "supporting": [
+      4
+    ],
+    "labour": [
+      5,
+      13,
+      33,
+      44,
+      54,
+      165,
+      186,
+      244,
+      278
+    ],
+    "market": [
+      6,
+      14,
+      187,
+      245,
+      279
+    ],
+    "participation": [
+      7
+    ],
+    "have": [
+      8
+    ],
+    "been": [
+      9
+    ],
+    "key": [
+      10,
+      40,
+      179,
+      217
+    ],
+    "objectives": [
+      11
+    ],
+    "of": [
+      12,
+      19,
+      57,
+      60,
+      72,
+      87,
+      100,
+      134,
+      156,
+      197,
+      205,
+      258,
+      266,
+      281,
+      306,
+      321
+    ],
+    "policy": [
+      15,
+      55,
+      166,
+      323
+    ],
+    "in": [
+      16,
+      42,
+      95,
+      106,
+      120,
+      125,
+      202,
+      219,
+      247,
+      284,
+      324
+    ],
+    "the": [
+      17,
+      23,
+      32,
+      43,
+      53,
+      85,
+      88,
+      144,
+      168,
+      195,
+      203,
+      227,
+      243,
+      248,
+      255,
+      277,
+      285,
+      289,
+      291,
+      300,
+      304,
+      307
+    ],
+    "face": [
+      18
+    ],
+    "sociodemographic": [
+      20
+    ],
+    "changes.": [
+      21
+    ],
+    "At": [
+      22
+    ],
+    "same": [
+      24
+    ],
+    "time,": [
+      25
+    ],
+    "digitalisation": [
+      26
+    ],
+    "is": [
+      27,
+      177,
+      272
+    ],
+    "changing": [
+      28
+    ],
+    "life": [
+      30
+    ],
+    "market.": [
+      34,
+      45
+    ],
+    "Digital": [
+      35
+    ],
+    "competence": [
+      36,
+      59,
+      71,
+      176,
+      231,
+      257,
+      283,
+      298
+    ],
+    "has": [
+      37
+    ],
+    "become": [
+      38
+    ],
+    "a": [
+      39,
+      81,
+      109,
+      132,
+      153,
+      178,
+      315
+    ],
+    "factor": [
+      41,
+      180
+    ],
+    "We": [
+      46,
+      146
+    ],
+    "explore": [
+      47
+    ],
+    "what": [
+      48,
+      65
+    ],
+    "we": [
+      49
+    ],
+    "actually": [
+      50
+    ],
+    "know": [
+      51
+    ],
+    "about": [
+      52
+    ],
+    "implications": [
+      56
+    ],
+    "digital": [
+      58,
+      70,
+      175,
+      206,
+      221,
+      230,
+      256,
+      282,
+      297
+    ],
+    "end-of-career": [
+      61,
+      73
+    ],
+    "health": [
+      62,
+      74,
+      169,
+      191,
+      249,
+      260,
+      286,
+      292,
+      310
+    ],
+    "professionals": [
+      63
+    ],
+    "factors": [
+      66,
+      218
+    ],
+    "hinder": [
+      67
+    ],
+    "promote": [
+      69
+    ],
+    "professionals.": [
+      75,
+      192,
+      261
+    ],
+    "The": [
+      76,
+      115,
+      128,
+      262
+    ],
+    "study": [
+      77
+    ],
+    "was": [
+      78,
+      93,
+      118,
+      140,
+      269
+    ],
+    "conducted": [
+      79,
+      119
+    ],
+    "as": [
+      80,
+      216,
+      303
+    ],
+    "scoping": [
+      82
+    ],
+    "review,": [
+      83
+    ],
+    "following": [
+      84
+    ],
+    "guidelines": [
+      86
+    ],
+    "Joanna": [
+      89
+    ],
+    "Briggs": [
+      90
+    ],
+    "In-stitute.": [
+      91
+    ],
+    "Literature": [
+      92
+    ],
+    "searched": [
+      94
+    ],
+    "Scopus,": [
+      96
+    ],
+    "ABI/Inform,": [
+      97
+    ],
+    "EBSCO,": [
+      98
+    ],
+    "Web": [
+      99
+    ],
+    "Science,": [
+      101
+    ],
+    "CINAHL": [
+      102
+    ],
+    "PubMed": [
+      104
+    ],
+    "databases,": [
+      105
+    ],
+    "addition": [
+      107
+    ],
+    "to": [
+      108,
+      142,
+      229
+    ],
+    "manual": [
+      110
+    ],
+    "search": [
+      111,
+      117,
+      130
+    ],
+    "from": [
+      112
+    ],
+    "Finnish": [
+      113
+    ],
+    "literature.": [
+      114
+    ],
+    "database": [
+      116,
+      129
+    ],
+    "October": [
+      121
+    ],
+    "2024": [
+      122
+    ],
+    "updated": [
+      124
+    ],
+    "January": [
+      126
+    ],
+    "2026.": [
+      127
+    ],
+    "yielded": [
+      131
+    ],
+    "total": [
+      133
+    ],
+    "3,863": [
+      135
+    ],
+    "references.": [
+      136
+    ],
+    "Inductive": [
+      137
+    ],
+    "content": [
+      138
+    ],
+    "analysis": [
+      139,
+      318
+    ],
+    "used": [
+      141
+    ],
+    "analyse": [
+      143
+    ],
+    "results.": [
+      145
+    ],
+    "found": [
+      147
+    ],
+    "nine": [
+      148
+    ],
+    "relevant": [
+      149,
+      157
+    ],
+    "research": [
+      150,
+      158,
+      224,
+      275
+    ],
+    "articles": [
+      151
+    ],
+    "large": [
+      154
+    ],
+    "amount": [
+      155
+    ],
+    "that": [
+      159,
+      174,
+      211,
+      226,
+      238,
+      270
+    ],
+    "either": [
+      160
+    ],
+    "did": [
+      161
+    ],
+    "not": [
+      162,
+      252
+    ],
+    "deal": [
+      163
+    ],
+    "with": [
+      164
+    ],
+    "or": [
+      167
+    ],
+    "sector.": [
+      170,
+      287
+    ],
+    "Our": [
+      171
+    ],
+    "results": [
+      172
+    ],
+    "show": [
+      173
+    ],
+    "for": [
+      181
+    ],
+    "career": [
+      182
+    ],
+    "continuity,": [
+      183
+    ],
+    "well-being": [
+      184
+    ],
+    "retention": [
+      188
+    ],
+    "among": [
+      189
+    ],
+    "older": [
+      190,
+      198,
+      259
+    ],
+    "In": [
+      193,
+      288
+    ],
+    "particular,": [
+      194
+    ],
+    "use": [
+      196
+    ],
+    "workers'": [
+      199
+    ],
+    "professional": [
+      200
+    ],
+    "experience": [
+      201
+    ],
+    "provision": [
+      204
+    ],
+    "services": [
+      207,
+      312
+    ],
+    "adult": [
+      209
+    ],
+    "education": [
+      210
+    ],
+    "supports": [
+      212
+    ],
+    "informal": [
+      213
+    ],
+    "work": [
+      214
+    ],
+    "emerged": [
+      215
+    ],
+    "promoting": [
+      220
+    ],
+    "competence.": [
+      222
+    ],
+    "Previous": [
+      223
+    ],
+    "suggests": [
+      225
+    ],
+    "barriers": [
+      228
+    ],
+    "are": [
+      232
+    ],
+    "both": [
+      233
+    ],
+    "psychological": [
+      234
+    ],
+    "experiential,": [
+      236
+    ],
+    "age": [
+      239
+    ],
+    "management": [
+      240
+    ],
+    "practices": [
+      241
+    ],
+    "system": [
+      246
+    ],
+    "sector": [
+      250,
+      293
+    ],
+    "does": [
+      251
+    ],
+    "actively": [
+      253
+    ],
+    "support": [
+      254
+    ],
+    "most": [
+      263
+    ],
+    "significant": [
+      264
+    ],
+    "finding": [
+      265
+    ],
+    "this": [
+      267
+    ],
+    "review": [
+      268
+    ],
+    "there": [
+      271
+    ],
+    "surprisingly": [
+      273
+    ],
+    "little": [
+      274
+    ],
+    "on": [
+      276
+    ],
+    "dimension": [
+      280
+    ],
+    "future,": [
+      290
+    ],
+    "should": [
+      294
+    ],
+    "look": [
+      295
+    ],
+    "at": [
+      296
+    ],
+    "beyond": [
+      299
+    ],
+    "individual": [
+      301
+    ],
+    "perspective,": [
+      302
+    ],
+    "development": [
+      305
+    ],
+    "social": [
+      308
+    ],
+    "care": [
+      311
+    ],
+    "will": [
+      313
+    ],
+    "require": [
+      314
+    ],
+    "more": [
+      316
+    ],
+    "detailed": [
+      317
+    ],
+    "consideration": [
+      320
+    ],
+    "workforce": [
+      322
+    ],
+    "organisational": [
+      325
+    ],
+    "development.": [
+      326
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-14T0502Z",
+    "discovered_on": "2026-12-14",
+    "source": "openalex",
+    "facet": "F5",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22digital+literacy%22+OR+%22digital+skills%22+OR+%22digital+competence%22+OR+%22employee+training%22+OR+%22technology+acceptance%22+OR+%22technology+adoption%22+OR+%22knowledge+management%22+OR+intranet+OR+%22digitale+Kompetenz%22+OR+%22digitale+Kompetenzen%22+OR+Wissensmanagement%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-30%2Cto_publication_date%3A2026-12-14%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "not_met",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "unclear"
+    },
+    "facets": [
+      "F5"
+    ],
+    "exclusion_signals": [
+      "wrong_population"
+    ],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

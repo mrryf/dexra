@@ -1,0 +1,1043 @@
+{
+  "id": "C-W7242483331",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7242483331",
+  "title": "IMPACT OF E-COMMERCE ADOPTION ON THE BUSINESS PERFORMANCE OF MICRO, SMALL AND MEDIUM ENTERPRISES (MSMEs) IN INDIA",
+  "authors": [
+    "Rashmi Sachan"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-01",
+  "type": "article",
+  "language": "en",
+  "doi": "10.55248/gengpi.07.1126.39078",
+  "url": "https://doi.org/10.55248/gengpi.07.1126.39078",
+  "found_on": "International Journal of Research Publication and Reviews",
+  "abstract_inverted_index": {
+    "The": [
+      0,
+      117,
+      135,
+      163,
+      191,
+      213,
+      301,
+      335,
+      388,
+      428
+    ],
+    "rapid": [
+      1
+    ],
+    "development": [
+      2,
+      85
+    ],
+    "of": [
+      3,
+      10,
+      45,
+      74,
+      95,
+      124,
+      131,
+      177,
+      210,
+      215,
+      249,
+      261,
+      298,
+      311,
+      434
+    ],
+    "digital": [
+      4,
+      32,
+      48,
+      55,
+      96,
+      110,
+      188,
+      240,
+      250,
+      271,
+      299,
+      325,
+      413,
+      435
+    ],
+    "technologies": [
+      5
+    ],
+    "has": [
+      6,
+      17,
+      57
+    ],
+    "transformed": [
+      7
+    ],
+    "the": [
+      8,
+      42,
+      75,
+      92,
+      122,
+      128,
+      139,
+      186,
+      196,
+      201,
+      206,
+      247,
+      259,
+      278,
+      296,
+      308,
+      432
+    ],
+    "functioning": [
+      9
+    ],
+    "contemporary": [
+      11,
+      183
+    ],
+    "business": [
+      12,
+      22,
+      129,
+      146,
+      284,
+      316
+    ],
+    "organisations.": [
+      13
+    ],
+    "Electronic": [
+      14
+    ],
+    "commerce": [
+      15,
+      189,
+      251,
+      436
+    ],
+    "(e-commerce)": [
+      16
+    ],
+    "emerged": [
+      18
+    ],
+    "as": [
+      19
+    ],
+    "an": [
+      20,
+      71,
+      175,
+      385,
+      402
+    ],
+    "important": [
+      21,
+      72,
+      145
+    ],
+    "mechanism": [
+      23
+    ],
+    "that": [
+      24,
+      219,
+      391
+    ],
+    "enables": [
+      25
+    ],
+    "enterprises": [
+      26,
+      69
+    ],
+    "to": [
+      27,
+      80,
+      101,
+      227,
+      289,
+      324,
+      365,
+      431
+    ],
+    "conduct": [
+      28
+    ],
+    "commercial": [
+      29
+    ],
+    "activities": [
+      30
+    ],
+    "through": [
+      31
+    ],
+    "platforms,": [
+      33
+    ],
+    "websites,": [
+      34
+    ],
+    "mobile": [
+      35
+    ],
+    "applications": [
+      36
+    ],
+    "and": [
+      37,
+      53,
+      64,
+      86,
+      114,
+      144,
+      160,
+      170,
+      182,
+      195,
+      208,
+      242,
+      273,
+      283,
+      295,
+      314,
+      331,
+      342,
+      356,
+      361,
+      373,
+      380,
+      424,
+      440,
+      447
+    ],
+    "online": [
+      38
+    ],
+    "marketplaces.": [
+      39
+    ],
+    "In": [
+      40
+    ],
+    "India,": [
+      41
+    ],
+    "growing": [
+      43
+    ],
+    "availability": [
+      44,
+      260
+    ],
+    "internet": [
+      46
+    ],
+    "connectivity,": [
+      47
+    ],
+    "payment": [
+      49
+    ],
+    "systems,": [
+      50
+    ],
+    "smartphone": [
+      51
+    ],
+    "usage": [
+      52
+    ],
+    "government-supported": [
+      54
+    ],
+    "initiatives": [
+      56
+    ],
+    "created": [
+      58
+    ],
+    "significant": [
+      59
+    ],
+    "opportunities": [
+      60,
+      226
+    ],
+    "for": [
+      61,
+      204,
+      345,
+      397,
+      443
+    ],
+    "Micro,": [
+      62
+    ],
+    "Small": [
+      63
+    ],
+    "Medium": [
+      65
+    ],
+    "Enterprises": [
+      66
+    ],
+    "(MSMEs).": [
+      67
+    ],
+    "These": [
+      68
+    ],
+    "constitute": [
+      70
+    ],
+    "component": [
+      73
+    ],
+    "Indian": [
+      76,
+      187,
+      319
+    ],
+    "economy": [
+      77
+    ],
+    "by": [
+      78,
+      174
+    ],
+    "contributing": [
+      79
+    ],
+    "employment": [
+      81
+    ],
+    "generation,": [
+      82
+    ],
+    "entrepreneurship,": [
+      83
+    ],
+    "industrial": [
+      84
+    ],
+    "regional": [
+      87
+    ],
+    "economic": [
+      88
+    ],
+    "growth.": [
+      89
+    ],
+    "However,": [
+      90
+    ],
+    "despite": [
+      91
+    ],
+    "increasing": [
+      93
+    ],
+    "relevance": [
+      94
+    ],
+    "commerce,": [
+      97
+    ],
+    "many": [
+      98
+    ],
+    "MSMEs": [
+      99,
+      132,
+      224,
+      398
+    ],
+    "continue": [
+      100
+    ],
+    "face": [
+      102
+    ],
+    "challenges": [
+      103
+    ],
+    "associated": [
+      104
+    ],
+    "with": [
+      105,
+      225
+    ],
+    "technological": [
+      106,
+      262
+    ],
+    "adoption,": [
+      107
+    ],
+    "financial": [
+      108,
+      268,
+      420
+    ],
+    "constraints,": [
+      109
+    ],
+    "literacy,": [
+      111
+    ],
+    "logistics,": [
+      112
+    ],
+    "cybersecurity": [
+      113,
+      418
+    ],
+    "competitive": [
+      115,
+      161,
+      333
+    ],
+    "pressure.": [
+      116
+    ],
+    "present": [
+      118
+    ],
+    "research": [
+      119,
+      164,
+      305,
+      340
+    ],
+    "paper": [
+      120,
+      302,
+      389
+    ],
+    "examines": [
+      121
+    ],
+    "impact": [
+      123
+    ],
+    "e-commerce": [
+      125,
+      142,
+      211,
+      220,
+      281,
+      312,
+      392
+    ],
+    "adoption": [
+      126,
+      143,
+      180,
+      221,
+      282,
+      313,
+      407
+    ],
+    "on": [
+      127,
+      138,
+      167
+    ],
+    "performance": [
+      130,
+      147,
+      285,
+      317,
+      426
+    ],
+    "in": [
+      133,
+      185,
+      322,
+      437
+    ],
+    "India.": [
+      134
+    ],
+    "study": [
+      136,
+      336,
+      429
+    ],
+    "focuses": [
+      137
+    ],
+    "relationship": [
+      140,
+      279
+    ],
+    "between": [
+      141,
+      280
+    ],
+    "indicators,": [
+      148
+    ],
+    "including": [
+      149
+    ],
+    "sales": [
+      150,
+      404
+    ],
+    "growth,": [
+      151
+    ],
+    "market": [
+      152
+    ],
+    "expansion,": [
+      153
+    ],
+    "customer": [
+      154,
+      158,
+      237
+    ],
+    "reach,": [
+      155
+    ],
+    "operational": [
+      156,
+      329
+    ],
+    "efficiency,": [
+      157
+    ],
+    "satisfaction": [
+      159
+    ],
+    "advantage.": [
+      162,
+      334
+    ],
+    "is": [
+      165
+    ],
+    "based": [
+      166
+    ],
+    "a": [
+      168,
+      304,
+      338,
+      343,
+      394,
+      409
+    ],
+    "conceptual": [
+      169
+    ],
+    "literature-based": [
+      171
+    ],
+    "approach,": [
+      172
+    ],
+    "supported": [
+      173
+    ],
+    "examination": [
+      176
+    ],
+    "established": [
+      178
+    ],
+    "technology": [
+      179
+    ],
+    "theories": [
+      181
+    ],
+    "developments": [
+      184
+    ],
+    "ecosystem.": [
+      190
+    ],
+    "Technology-Organisation-Environment": [
+      192
+    ],
+    "(TOE)": [
+      193
+    ],
+    "framework": [
+      194,
+      341
+    ],
+    "Resource-Based": [
+      197
+    ],
+    "View": [
+      198
+    ],
+    "(RBV)": [
+      199
+    ],
+    "provide": [
+      200,
+      223
+    ],
+    "theoretical": [
+      202
+    ],
+    "foundation": [
+      203
+    ],
+    "understanding": [
+      205,
+      433
+    ],
+    "determinants": [
+      207
+    ],
+    "consequences": [
+      209
+    ],
+    "adoption.": [
+      212
+    ],
+    "review": [
+      214
+    ],
+    "existing": [
+      216
+    ],
+    "literature": [
+      217
+    ],
+    "indicates": [
+      218
+    ],
+    "can": [
+      222
+    ],
+    "access": [
+      228
+    ],
+    "geographically": [
+      229
+    ],
+    "dispersed": [
+      230
+    ],
+    "markets,": [
+      231
+    ],
+    "reduce": [
+      232
+    ],
+    "certain": [
+      233
+    ],
+    "transaction": [
+      234
+    ],
+    "costs,": [
+      235
+    ],
+    "improve": [
+      236
+    ],
+    "communication,": [
+      238
+    ],
+    "facilitate": [
+      239
+    ],
+    "payments": [
+      241
+    ],
+    "strengthen": [
+      243
+    ],
+    "marketing": [
+      244
+    ],
+    "capabilities.": [
+      245
+    ],
+    "Nevertheless,": [
+      246
+    ],
+    "benefits": [
+      248
+    ],
+    "are": [
+      252,
+      363,
+      378,
+      381
+    ],
+    "not": [
+      253,
+      382
+    ],
+    "automatic.": [
+      254
+    ],
+    "Their": [
+      255
+    ],
+    "realisation": [
+      256
+    ],
+    "depends": [
+      257
+    ],
+    "upon": [
+      258
+    ],
+    "infrastructure,": [
+      263
+    ],
+    "managerial": [
+      264
+    ],
+    "commitment,": [
+      265
+    ],
+    "employee": [
+      266
+    ],
+    "competencies,": [
+      267
+    ],
+    "resources,": [
+      269
+    ],
+    "appropriate": [
+      270
+    ],
+    "strategies": [
+      272
+    ],
+    "reliable": [
+      274
+    ],
+    "institutional": [
+      275
+    ],
+    "support.": [
+      276
+    ],
+    "Furthermore,": [
+      277
+    ],
+    "may": [
+      286,
+      370
+    ],
+    "vary": [
+      287
+    ],
+    "according": [
+      288
+    ],
+    "enterprise": [
+      290
+    ],
+    "size,": [
+      291
+    ],
+    "sector,": [
+      292
+    ],
+    "geographical": [
+      293
+    ],
+    "location": [
+      294
+    ],
+    "level": [
+      297
+    ],
+    "maturity.": [
+      300
+    ],
+    "identifies": [
+      303
+    ],
+    "gap": [
+      306
+    ],
+    "concerning": [
+      307
+    ],
+    "integrated": [
+      309
+    ],
+    "assessment": [
+      310
+    ],
+    "multidimensional": [
+      315
+    ],
+    "among": [
+      318
+    ],
+    "MSMEs,": [
+      320
+    ],
+    "particularly": [
+      321
+    ],
+    "relation": [
+      323
+    ],
+    "capability,": [
+      326
+    ],
+    "platform": [
+      327
+    ],
+    "dependence,": [
+      328
+    ],
+    "efficiency": [
+      330
+    ],
+    "sustainable": [
+      332
+    ],
+    "proposes": [
+      337
+    ],
+    "structured": [
+      339
+    ],
+    "methodology": [
+      344
+    ],
+    "future": [
+      346
+    ],
+    "empirical": [
+      347,
+      368
+    ],
+    "investigation": [
+      348
+    ],
+    "using": [
+      349
+    ],
+    "primary": [
+      350
+    ],
+    "data": [
+      351
+    ],
+    "collected": [
+      352
+    ],
+    "from": [
+      353,
+      384
+    ],
+    "MSME": [
+      354,
+      444
+    ],
+    "owners": [
+      355
+    ],
+    "managers.": [
+      357
+    ],
+    "Illustrative": [
+      358
+    ],
+    "statistical": [
+      359
+    ],
+    "tables": [
+      360
+    ],
+    "charts": [
+      362
+    ],
+    "included": [
+      364
+    ],
+    "demonstrate": [
+      366
+    ],
+    "how": [
+      367
+    ],
+    "findings": [
+      369
+    ],
+    "be": [
+      371
+    ],
+    "presented": [
+      372
+    ],
+    "interpreted;": [
+      374
+    ],
+    "these": [
+      375
+    ],
+    "numerical": [
+      376
+    ],
+    "illustrations": [
+      377
+    ],
+    "hypothetical": [
+      379
+    ],
+    "derived": [
+      383
+    ],
+    "actual": [
+      386
+    ],
+    "survey.": [
+      387
+    ],
+    "concludes": [
+      390
+    ],
+    "represents": [
+      393
+    ],
+    "strategic": [
+      395,
+      416
+    ],
+    "opportunity": [
+      396
+    ],
+    "rather": [
+      399
+    ],
+    "than": [
+      400
+    ],
+    "merely": [
+      401
+    ],
+    "alternative": [
+      403
+    ],
+    "channel.": [
+      405
+    ],
+    "Effective": [
+      406
+    ],
+    "requires": [
+      408
+    ],
+    "comprehensive": [
+      410
+    ],
+    "approach": [
+      411
+    ],
+    "involving": [
+      412
+    ],
+    "skill": [
+      414
+    ],
+    "development,": [
+      415
+    ],
+    "planning,": [
+      417
+    ],
+    "awareness,": [
+      419
+    ],
+    "support,": [
+      421
+    ],
+    "logistics": [
+      422
+    ],
+    "improvement": [
+      423
+    ],
+    "continuous": [
+      425
+    ],
+    "evaluation.": [
+      427
+    ],
+    "contributes": [
+      430
+    ],
+    "emerging": [
+      438
+    ],
+    "economies": [
+      439
+    ],
+    "provides": [
+      441
+    ],
+    "recommendations": [
+      442
+    ],
+    "owners,": [
+      445
+    ],
+    "policymakers": [
+      446
+    ],
+    "researchers.": [
+      448
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-14T0502Z",
+    "discovered_on": "2026-12-14",
+    "source": "openalex",
+    "facet": "F5",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22digital+literacy%22+OR+%22digital+skills%22+OR+%22digital+competence%22+OR+%22employee+training%22+OR+%22technology+acceptance%22+OR+%22technology+adoption%22+OR+%22knowledge+management%22+OR+intranet+OR+%22digitale+Kompetenz%22+OR+%22digitale+Kompetenzen%22+OR+Wissensmanagement%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-30%2Cto_publication_date%3A2026-12-14%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "not_met",
+      "facet": "unclear",
+      "impact": "met",
+      "digital_lever": "not_met"
+    },
+    "facets": [],
+    "exclusion_signals": [],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

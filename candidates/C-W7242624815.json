@@ -1,0 +1,718 @@
+{
+  "id": "C-W7242624815",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7242624815",
+  "title": "Strategic Performance Monitoring and Process Innovation among Firms in Ghana: Does Formal Employee Training Strengthen the Relationship?",
+  "authors": [
+    "Patience Boatemaa Antwi Yamoah",
+    "Racheal Amoah",
+    "Peter Agyekum-Boateng",
+    "Jeanette Owusu"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-04",
+  "type": "article",
+  "language": "en",
+  "doi": "10.52589/bjmms-wfenlc",
+  "url": "https://doi.org/10.52589/bjmms-wfenlc",
+  "found_on": "British Journal of Management and Marketing Studies",
+  "abstract_inverted_index": {
+    "Process": [
+      0
+    ],
+    "innovation": [
+      1,
+      34,
+      175
+    ],
+    "can": [
+      2
+    ],
+    "improve": [
+      3
+    ],
+    "efficiency,": [
+      4
+    ],
+    "quality": [
+      5
+    ],
+    "and": [
+      6,
+      14,
+      40,
+      81,
+      96,
+      117,
+      135,
+      158,
+      214,
+      242,
+      254,
+      284
+    ],
+    "enterprise": [
+      7
+    ],
+    "resilience,": [
+      8
+    ],
+    "but": [
+      9,
+      261
+    ],
+    "firms": [
+      10,
+      37,
+      147,
+      238,
+      245,
+      273
+    ],
+    "need": [
+      11
+    ],
+    "reliable": [
+      12
+    ],
+    "information": [
+      13,
+      277
+    ],
+    "capable": [
+      15
+    ],
+    "employees": [
+      16,
+      71
+    ],
+    "to": [
+      17,
+      64,
+      278
+    ],
+    "redesign": [
+      18
+    ],
+    "how": [
+      19
+    ],
+    "work": [
+      20
+    ],
+    "is": [
+      21
+    ],
+    "performed.": [
+      22
+    ],
+    "This": [
+      23
+    ],
+    "study": [
+      24
+    ],
+    "examined": [
+      25
+    ],
+    "whether": [
+      26,
+      41
+    ],
+    "strategic": [
+      27
+    ],
+    "performance": [
+      28,
+      94,
+      156,
+      168,
+      276
+    ],
+    "monitoring": [
+      29,
+      169,
+      213,
+      253
+    ],
+    "was": [
+      30,
+      62,
+      170,
+      216
+    ],
+    "associated": [
+      31,
+      172
+    ],
+    "with": [
+      32,
+      67,
+      173,
+      239,
+      246
+    ],
+    "process": [
+      33,
+      92,
+      149,
+      174
+    ],
+    "among": [
+      35
+    ],
+    "formal": [
+      36,
+      42,
+      97,
+      161
+    ],
+    "in": [
+      38,
+      258
+    ],
+    "Ghana": [
+      39,
+      52
+    ],
+    "employee": [
+      43,
+      98,
+      280
+    ],
+    "training": [
+      44,
+      99,
+      190,
+      215,
+      255
+    ],
+    "strengthened": [
+      45
+    ],
+    "that": [
+      46,
+      144,
+      252
+    ],
+    "relationship.": [
+      47
+    ],
+    "The": [
+      48,
+      58,
+      210,
+      249
+    ],
+    "analysis": [
+      49,
+      138
+    ],
+    "used": [
+      50
+    ],
+    "the": [
+      51,
+      73,
+      84,
+      164,
+      262
+    ],
+    "World": [
+      53
+    ],
+    "Bank": [
+      54
+    ],
+    "Enterprise": [
+      55
+    ],
+    "Survey": [
+      56
+    ],
+    "2023.": [
+      57
+    ],
+    "management": [
+      59
+    ],
+    "practices": [
+      60
+    ],
+    "module": [
+      61
+    ],
+    "administered": [
+      63
+    ],
+    "307": [
+      65
+    ],
+    "establishments": [
+      66
+    ],
+    "at": [
+      68,
+      72
+    ],
+    "least": [
+      69
+    ],
+    "20": [
+      70
+    ],
+    "time": [
+      74
+    ],
+    "of": [
+      75,
+      146
+    ],
+    "screening.": [
+      76
+    ],
+    "After": [
+      77
+    ],
+    "removing": [
+      78
+    ],
+    "nonresponse": [
+      79
+    ],
+    "codes": [
+      80
+    ],
+    "incomplete": [
+      82
+    ],
+    "observations,": [
+      83
+    ],
+    "analytical": [
+      85
+    ],
+    "sample": [
+      86
+    ],
+    "included": [
+      87
+    ],
+    "291": [
+      88
+    ],
+    "establishments.": [
+      89
+    ],
+    "We": [
+      90
+    ],
+    "measured": [
+      91
+    ],
+    "innovation,": [
+      93,
+      150
+    ],
+    "monitoring,": [
+      95
+    ],
+    "directly": [
+      100
+    ],
+    "from": [
+      101
+    ],
+    "survey": [
+      102,
+      125,
+      263
+    ],
+    "questions,": [
+      103
+    ],
+    "using": [
+      104
+    ],
+    "weighted": [
+      105
+    ],
+    "logistic": [
+      106
+    ],
+    "regression": [
+      107
+    ],
+    "controlled": [
+      108
+    ],
+    "for": [
+      109,
+      237,
+      244
+    ],
+    "logged": [
+      110
+    ],
+    "firm": [
+      111
+    ],
+    "age,": [
+      112
+    ],
+    "employment": [
+      113
+    ],
+    "size,": [
+      114
+    ],
+    "realized": [
+      115
+    ],
+    "industry,": [
+      116
+    ],
+    "region.": [
+      118
+    ],
+    "Hierarchical": [
+      119
+    ],
+    "models,": [
+      120
+    ],
+    "average": [
+      121
+    ],
+    "predicted": [
+      122,
+      233
+    ],
+    "probabilities,": [
+      123
+    ],
+    "alternative": [
+      124
+    ],
+    "weights,": [
+      126
+    ],
+    "a": [
+      127,
+      130,
+      193,
+      267
+    ],
+    "six-sector": [
+      128
+    ],
+    "specification,": [
+      129
+    ],
+    "monitoring-intensity": [
+      131
+    ],
+    "model,": [
+      132,
+      167
+    ],
+    "multicollinearity": [
+      133
+    ],
+    "checks": [
+      134
+    ],
+    "stratified": [
+      136
+    ],
+    "bootstrap": [
+      137
+    ],
+    "were": [
+      139,
+      235
+    ],
+    "used.": [
+      140
+    ],
+    "Weighted": [
+      141
+    ],
+    "estimates": [
+      142
+    ],
+    "indicated": [
+      143
+    ],
+    "16.2%": [
+      145
+    ],
+    "reported": [
+      148
+    ],
+    "76.3%": [
+      151
+    ],
+    "monitored": [
+      152
+    ],
+    "production": [
+      153
+    ],
+    "or": [
+      154
+    ],
+    "service": [
+      155
+    ],
+    "indicators,": [
+      157
+    ],
+    "68.9%": [
+      159
+    ],
+    "provided": [
+      160
+    ],
+    "training.": [
+      162
+    ],
+    "In": [
+      163
+    ],
+    "additive": [
+      165
+    ],
+    "adjusted": [
+      166,
+      197,
+      219
+    ],
+    "positively": [
+      171
+    ],
+    "(adjusted": [
+      176
+    ],
+    "odds": [
+      177,
+      198,
+      220
+    ],
+    "ratio": [
+      178,
+      199,
+      221
+    ],
+    "=": [
+      179,
+      187,
+      200,
+      208,
+      222,
+      230
+    ],
+    "4.13;": [
+      180
+    ],
+    "95%": [
+      181,
+      202,
+      224
+    ],
+    "confidence": [
+      182,
+      203,
+      225
+    ],
+    "interval": [
+      183,
+      204,
+      226
+    ],
+    "[1.31,": [
+      184
+    ],
+    "13.06];": [
+      185
+    ],
+    "p": [
+      186,
+      207,
+      229
+    ],
+    ".016).": [
+      188
+    ],
+    "Formal": [
+      189
+    ],
+    "also": [
+      191
+    ],
+    "had": [
+      192
+    ],
+    "positive": [
+      194
+    ],
+    "independent": [
+      195
+    ],
+    "association,": [
+      196
+    ],
+    "5.21,": [
+      201
+    ],
+    "[1.75,": [
+      205
+    ],
+    "15.45],": [
+      206
+    ],
+    ".003.": [
+      209
+    ],
+    "interaction": [
+      211
+    ],
+    "between": [
+      212
+    ],
+    "not": [
+      217,
+      265
+    ],
+    "significant,": [
+      218
+    ],
+    "1.14,": [
+      223
+    ],
+    "[0.09,": [
+      227
+    ],
+    "15.18],": [
+      228
+    ],
+    ".920.": [
+      231
+    ],
+    "Average": [
+      232
+    ],
+    "probabilities": [
+      234
+    ],
+    "2.2%": [
+      236
+    ],
+    "neither": [
+      240
+    ],
+    "practice": [
+      241
+    ],
+    "26.5%": [
+      243
+    ],
+    "both": [
+      247
+    ],
+    "practices.": [
+      248
+    ],
+    "results": [
+      250
+    ],
+    "suggest": [
+      251
+    ],
+    "are": [
+      256
+    ],
+    "complementary": [
+      257
+    ],
+    "practical": [
+      259
+    ],
+    "terms,": [
+      260
+    ],
+    "did": [
+      264
+    ],
+    "establish": [
+      266
+    ],
+    "statistically": [
+      268
+    ],
+    "distinct": [
+      269
+    ],
+    "multiplicative": [
+      270
+    ],
+    "interaction.": [
+      271
+    ],
+    "Ghanaian": [
+      272
+    ],
+    "should": [
+      274
+    ],
+    "connect": [
+      275
+    ],
+    "structured": [
+      279
+    ],
+    "learning,": [
+      281
+    ],
+    "problem": [
+      282
+    ],
+    "solving,": [
+      283
+    ],
+    "implementation": [
+      285
+    ],
+    "support.": [
+      286
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-14T0502Z",
+    "discovered_on": "2026-12-14",
+    "source": "openalex",
+    "facet": "F5",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22digital+literacy%22+OR+%22digital+skills%22+OR+%22digital+competence%22+OR+%22employee+training%22+OR+%22technology+acceptance%22+OR+%22technology+adoption%22+OR+%22knowledge+management%22+OR+intranet+OR+%22digitale+Kompetenz%22+OR+%22digitale+Kompetenzen%22+OR+Wissensmanagement%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-30%2Cto_publication_date%3A2026-12-14%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "not_met",
+      "facet": "not_met",
+      "impact": "not_met",
+      "digital_lever": "not_met"
+    },
+    "facets": [],
+    "exclusion_signals": [],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

@@ -1,0 +1,544 @@
+{
+  "id": "C-W7242331615",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7242331615",
+  "title": "Implementación del sistema de entrenamiento ILUO para auxiliares de ingeniería",
+  "authors": [
+    "Leslie Guadalupe Luna Rodríguez",
+    "María Elena Martínez-Castellanos",
+    "Nora E. Cancela García",
+    "Edgar Iván Ramírez Alvarado",
+    "Nidia Yasmina Rico Ramos",
+    "Pavel Francisco Anaya Estrada"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-02",
+  "type": "article",
+  "language": "en",
+  "doi": "10.63371/ic.v5.n4.a1955",
+  "url": "https://doi.org/10.63371/ic.v5.n4.a1955",
+  "found_on": "Ibero Ciencias - Revista Científica y Académica",
+  "abstract_inverted_index": {
+    "In": [
+      0,
+      26
+    ],
+    "the": [
+      1,
+      4,
+      36,
+      51,
+      65,
+      68,
+      94,
+      137,
+      161,
+      166,
+      179
+    ],
+    "manufacturing": [
+      2
+    ],
+    "industry,": [
+      3
+    ],
+    "complexity": [
+      5
+    ],
+    "of": [
+      6,
+      53,
+      67,
+      93,
+      139,
+      168
+    ],
+    "production": [
+      7,
+      48
+    ],
+    "processes": [
+      8
+    ],
+    "requires": [
+      9
+    ],
+    "skilled": [
+      10
+    ],
+    "personnel": [
+      11,
+      123,
+      209
+    ],
+    "with": [
+      12,
+      50,
+      64
+    ],
+    "clearly": [
+      13
+    ],
+    "defined": [
+      14,
+      107
+    ],
+    "technical": [
+      15,
+      56
+    ],
+    "competencies": [
+      16,
+      57
+    ],
+    "to": [
+      17,
+      28,
+      34,
+      156,
+      186,
+      208
+    ],
+    "maintain": [
+      18
+    ],
+    "product": [
+      19
+    ],
+    "quality,": [
+      20
+    ],
+    "operational": [
+      21
+    ],
+    "continuity,": [
+      22
+    ],
+    "and": [
+      23,
+      58,
+      88,
+      104,
+      112,
+      122,
+      136,
+      148,
+      164,
+      172,
+      192,
+      205
+    ],
+    "standardized": [
+      24
+    ],
+    "activities.": [
+      25
+    ],
+    "response": [
+      27
+    ],
+    "this": [
+      29,
+      31
+    ],
+    "need,": [
+      30
+    ],
+    "research": [
+      32,
+      74
+    ],
+    "aimed": [
+      33
+    ],
+    "implement": [
+      35
+    ],
+    "ILUO": [
+      37,
+      97,
+      180
+    ],
+    "training": [
+      38,
+      61,
+      114,
+      171
+    ],
+    "system": [
+      39,
+      181
+    ],
+    "for": [
+      40
+    ],
+    "engineering": [
+      41
+    ],
+    "assistants": [
+      42
+    ],
+    "in": [
+      43
+    ],
+    "a": [
+      44,
+      60,
+      76,
+      109,
+      113,
+      184
+    ],
+    "photochromic": [
+      45
+    ],
+    "lens": [
+      46
+    ],
+    "coating": [
+      47,
+      149
+    ],
+    "line,": [
+      49
+    ],
+    "purpose": [
+      52
+    ],
+    "strengthening": [
+      54
+    ],
+    "their": [
+      55
+    ],
+    "establishing": [
+      59
+    ],
+    "structure": [
+      62
+    ],
+    "aligned": [
+      63
+    ],
+    "requirements": [
+      66
+    ],
+    "Integrated": [
+      69
+    ],
+    "Management": [
+      70
+    ],
+    "System": [
+      71
+    ],
+    "(IMS).": [
+      72
+    ],
+    "The": [
+      73,
+      129,
+      151
+    ],
+    "followed": [
+      75
+    ],
+    "descriptive": [
+      77
+    ],
+    "approach": [
+      78
+    ],
+    "based": [
+      79
+    ],
+    "on": [
+      80
+    ],
+    "direct": [
+      81
+    ],
+    "observation,": [
+      82
+    ],
+    "systematic": [
+      83
+    ],
+    "data": [
+      84
+    ],
+    "collection,": [
+      85
+    ],
+    "document": [
+      86
+    ],
+    "review,": [
+      87
+    ],
+    "knowledge": [
+      89,
+      119,
+      135,
+      188
+    ],
+    "assessment.": [
+      90
+    ],
+    "As": [
+      91
+    ],
+    "part": [
+      92
+    ],
+    "implementation,": [
+      95
+    ],
+    "individual": [
+      96
+    ],
+    "skills": [
+      98
+    ],
+    "matrices": [
+      99
+    ],
+    "were": [
+      100,
+      106,
+      126
+    ],
+    "developed,": [
+      101
+    ],
+    "job": [
+      102,
+      110
+    ],
+    "activities": [
+      103,
+      121
+    ],
+    "responsibilities": [
+      105
+    ],
+    "through": [
+      108
+    ],
+    "description,": [
+      111
+    ],
+    "manual": [
+      115
+    ],
+    "was": [
+      116
+    ],
+    "created.": [
+      117
+    ],
+    "Additionally,": [
+      118
+    ],
+    "transfer": [
+      120
+    ],
+    "competency": [
+      124
+    ],
+    "monitoring": [
+      125,
+      138,
+      162,
+      204
+    ],
+    "carried": [
+      127
+    ],
+    "out.": [
+      128
+    ],
+    "project": [
+      130
+    ],
+    "evaluation": [
+      131,
+      173
+    ],
+    "considered": [
+      132
+    ],
+    "employees'": [
+      133
+    ],
+    "theoretical": [
+      134
+    ],
+    "key": [
+      140
+    ],
+    "performance": [
+      141,
+      159
+    ],
+    "indicators": [
+      142
+    ],
+    "(KPIs),": [
+      143
+    ],
+    "including": [
+      144
+    ],
+    "global": [
+      145
+    ],
+    "yield,": [
+      146
+    ],
+    "productivity,": [
+      147
+    ],
+    "consumption.": [
+      150
+    ],
+    "results": [
+      152
+    ],
+    "made": [
+      153
+    ],
+    "it": [
+      154
+    ],
+    "possible": [
+      155
+    ],
+    "analyze": [
+      157
+    ],
+    "process": [
+      158
+    ],
+    "throughout": [
+      160
+    ],
+    "period": [
+      163
+    ],
+    "highlight": [
+      165
+    ],
+    "importance": [
+      167
+    ],
+    "maintaining": [
+      169
+    ],
+    "continuous": [
+      170,
+      194
+    ],
+    "mechanisms.": [
+      174
+    ],
+    "It": [
+      175
+    ],
+    "is": [
+      176,
+      200
+    ],
+    "concluded": [
+      177
+    ],
+    "that": [
+      178,
+      197
+    ],
+    "serves": [
+      182
+    ],
+    "as": [
+      183
+    ],
+    "tool": [
+      185
+    ],
+    "strengthen": [
+      187
+    ],
+    "management,": [
+      189
+    ],
+    "standardize": [
+      190
+    ],
+    "activities,": [
+      191
+    ],
+    "promote": [
+      193
+    ],
+    "improvement,": [
+      195
+    ],
+    "provided": [
+      196
+    ],
+    "its": [
+      198
+    ],
+    "implementation": [
+      199
+    ],
+    "supported": [
+      201
+    ],
+    "by": [
+      202
+    ],
+    "periodic": [
+      203
+    ],
+    "regular": [
+      206
+    ],
+    "updates": [
+      207
+    ],
+    "competencies.": [
+      210
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-14T0502Z",
+    "discovered_on": "2026-12-14",
+    "source": "openalex",
+    "facet": "F5",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22digital+literacy%22+OR+%22digital+skills%22+OR+%22digital+competence%22+OR+%22employee+training%22+OR+%22technology+acceptance%22+OR+%22technology+adoption%22+OR+%22knowledge+management%22+OR+intranet+OR+%22digitale+Kompetenz%22+OR+%22digitale+Kompetenzen%22+OR+Wissensmanagement%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-30%2Cto_publication_date%3A2026-12-14%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "not_met",
+      "facet": "not_met",
+      "impact": "met",
+      "digital_lever": "not_met"
+    },
+    "facets": [],
+    "exclusion_signals": [
+      "wrong_population"
+    ],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

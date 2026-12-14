@@ -1,0 +1,693 @@
+{
+  "id": "C-W7242164518",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7242164518",
+  "title": "Assessing the Impact of Total Quality Management (TQM) on Employee Productivity: A Case of Kampala Capital City Authority (KCCA), Uganda",
+  "authors": [
+    "Ariyo Gracious Kazaara"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-02",
+  "type": "article",
+  "language": "en",
+  "doi": "10.68598/mjamr.2009",
+  "url": "https://doi.org/10.68598/mjamr.2009",
+  "found_on": "Metropolitan Journal of Academic Multidisciplinary Research",
+  "abstract_inverted_index": {
+    "This": [
+      0
+    ],
+    "study": [
+      1,
+      245
+    ],
+    "assessed": [
+      2
+    ],
+    "the": [
+      3,
+      14,
+      20,
+      167,
+      185,
+      198,
+      201
+    ],
+    "impact": [
+      4
+    ],
+    "of": [
+      5,
+      39,
+      166,
+      250
+    ],
+    "Total": [
+      6
+    ],
+    "Quality": [
+      7
+    ],
+    "Management": [
+      8
+    ],
+    "(TQM)": [
+      9
+    ],
+    "on": [
+      10
+    ],
+    "employee": [
+      11,
+      130,
+      153,
+      210
+    ],
+    "productivity": [
+      12,
+      67,
+      154,
+      170
+    ],
+    "at": [
+      13
+    ],
+    "Kampala": [
+      15
+    ],
+    "Capital": [
+      16
+    ],
+    "City": [
+      17
+    ],
+    "Authority": [
+      18
+    ],
+    "(KCCA),": [
+      19
+    ],
+    "statutory": [
+      21
+    ],
+    "body": [
+      22
+    ],
+    "responsible": [
+      23
+    ],
+    "for": [
+      24
+    ],
+    "administering": [
+      25
+    ],
+    "Uganda's": [
+      26
+    ],
+    "capital": [
+      27
+    ],
+    "city.": [
+      28
+    ],
+    "Since": [
+      29
+    ],
+    "its": [
+      30
+    ],
+    "establishment": [
+      31
+    ],
+    "in": [
+      32,
+      47,
+      169
+    ],
+    "2011,": [
+      33
+    ],
+    "KCCA": [
+      34,
+      84
+    ],
+    "had": [
+      35
+    ],
+    "introduced": [
+      36
+    ],
+    "a": [
+      37,
+      71
+    ],
+    "series": [
+      38
+    ],
+    "quality": [
+      40,
+      228
+    ],
+    "initiatives,": [
+      41
+    ],
+    "including": [
+      42
+    ],
+    "service": [
+      43
+    ],
+    "charters,": [
+      44
+    ],
+    "process": [
+      45
+    ],
+    "re-engineering": [
+      46
+    ],
+    "revenue": [
+      48
+    ],
+    "collection": [
+      49
+    ],
+    "and": [
+      50,
+      55,
+      90,
+      95,
+      98,
+      100,
+      113,
+      129,
+      132,
+      152,
+      212,
+      236,
+      255
+    ],
+    "licensing,": [
+      51
+    ],
+    "staff": [
+      52,
+      226,
+      253
+    ],
+    "performance": [
+      53,
+      61
+    ],
+    "contracts,": [
+      54
+    ],
+    "customer": [
+      56
+    ],
+    "feedback": [
+      57
+    ],
+    "desks,": [
+      58
+    ],
+    "yet": [
+      59
+    ],
+    "internal": [
+      60
+    ],
+    "reviews": [
+      62
+    ],
+    "continued": [
+      63
+    ],
+    "to": [
+      64,
+      124
+    ],
+    "document": [
+      65
+    ],
+    "uneven": [
+      66
+    ],
+    "across": [
+      68
+    ],
+    "directorates.": [
+      69
+    ],
+    "Using": [
+      70
+    ],
+    "cross-sectional": [
+      72
+    ],
+    "mixed-methods": [
+      73
+    ],
+    "design,": [
+      74
+    ],
+    "data": [
+      75
+    ],
+    "were": [
+      76
+    ],
+    "collected": [
+      77
+    ],
+    "from": [
+      78,
+      82
+    ],
+    "192": [
+      79
+    ],
+    "respondents": [
+      80
+    ],
+    "drawn": [
+      81
+    ],
+    "five": [
+      83
+    ],
+    "directorates": [
+      85
+    ],
+    "(Revenue": [
+      86
+    ],
+    "Collection,": [
+      87
+    ],
+    "Public": [
+      88
+    ],
+    "Health": [
+      89
+    ],
+    "Environment,": [
+      91
+    ],
+    "Physical": [
+      92
+    ],
+    "Planning,": [
+      93
+    ],
+    "Engineering": [
+      94
+    ],
+    "Technical": [
+      96
+    ],
+    "Services,": [
+      97
+    ],
+    "Gender": [
+      99
+    ],
+    "Community": [
+      101
+    ],
+    "Services)": [
+      102
+    ],
+    "through": [
+      103,
+      119
+    ],
+    "structured": [
+      104,
+      252
+    ],
+    "questionnaires,": [
+      105
+    ],
+    "supplemented": [
+      106
+    ],
+    "by": [
+      107
+    ],
+    "14": [
+      108
+    ],
+    "in-depth": [
+      109
+    ],
+    "interviews": [
+      110
+    ],
+    "with": [
+      111,
+      180,
+      200,
+      209
+    ],
+    "supervisors": [
+      112
+    ],
+    "frontline": [
+      114
+    ],
+    "officers.": [
+      115
+    ],
+    "TQM": [
+      116,
+      138,
+      150
+    ],
+    "was": [
+      117
+    ],
+    "operationalised": [
+      118
+    ],
+    "three": [
+      120
+    ],
+    "dimensions:": [
+      121
+    ],
+    "leadership": [
+      122,
+      181,
+      195
+    ],
+    "commitment": [
+      123,
+      182,
+      196
+    ],
+    "quality,": [
+      125,
+      251
+    ],
+    "continuous": [
+      126
+    ],
+    "improvement": [
+      127
+    ],
+    "practices,": [
+      128
+    ],
+    "training": [
+      131,
+      211
+    ],
+    "involvement.": [
+      133
+    ],
+    "Descriptive": [
+      134
+    ],
+    "statistics": [
+      135
+    ],
+    "showed": [
+      136
+    ],
+    "moderate": [
+      137
+    ],
+    "implementation": [
+      139
+    ],
+    "(means": [
+      140
+    ],
+    "3.21–3.69).": [
+      141
+    ],
+    "Pearson": [
+      142
+    ],
+    "correlation": [
+      143
+    ],
+    "confirmed": [
+      144,
+      194
+    ],
+    "significant": [
+      145
+    ],
+    "positive": [
+      146
+    ],
+    "relationships": [
+      147
+    ],
+    "between": [
+      148
+    ],
+    "all": [
+      149
+    ],
+    "dimensions": [
+      151
+    ],
+    "(r": [
+      155
+    ],
+    "=": [
+      156,
+      172,
+      175,
+      189,
+      207,
+      220
+    ],
+    "0.563–0.731,": [
+      157
+    ],
+    "p": [
+      158,
+      177
+    ],
+    "<": [
+      159,
+      178
+    ],
+    ".001).": [
+      160
+    ],
+    "The": [
+      161,
+      244
+    ],
+    "regression": [
+      162
+    ],
+    "model": [
+      163
+    ],
+    "explained": [
+      164
+    ],
+    "62.9%": [
+      165
+    ],
+    "variance": [
+      168
+    ],
+    "(R²": [
+      171
+    ],
+    "0.629,": [
+      173
+    ],
+    "F": [
+      174
+    ],
+    "36.41,": [
+      176
+    ],
+    ".001),": [
+      179
+    ],
+    "emerging": [
+      183
+    ],
+    "as": [
+      184,
+      197,
+      230,
+      237
+    ],
+    "strongest": [
+      186
+    ],
+    "predictor": [
+      187
+    ],
+    "(β": [
+      188
+    ],
+    "0.423).": [
+      190
+    ],
+    "Structural": [
+      191
+    ],
+    "Equation": [
+      192
+    ],
+    "Modelling": [
+      193
+    ],
+    "construct": [
+      199
+    ],
+    "largest": [
+      202
+    ],
+    "total": [
+      203
+    ],
+    "effect": [
+      204
+    ],
+    "(total": [
+      205
+    ],
+    "β": [
+      206,
+      219
+    ],
+    "0.518),": [
+      208
+    ],
+    "involvement": [
+      213
+    ],
+    "partially": [
+      214
+    ],
+    "mediating": [
+      215
+    ],
+    "this": [
+      216
+    ],
+    "relationship": [
+      217
+    ],
+    "(indirect": [
+      218
+    ],
+    "0.151).": [
+      221
+    ],
+    "Qualitative": [
+      222
+    ],
+    "findings": [
+      223
+    ],
+    "revealed": [
+      224
+    ],
+    "that": [
+      225
+    ],
+    "experienced": [
+      227
+    ],
+    "initiatives": [
+      229
+    ],
+    "meaningful": [
+      231
+    ],
+    "when": [
+      232,
+      240
+    ],
+    "leaders": [
+      233
+    ],
+    "modelled": [
+      234
+    ],
+    "them": [
+      235
+    ],
+    "burdensome": [
+      238
+    ],
+    "paperwork": [
+      239
+    ],
+    "they": [
+      241
+    ],
+    "did": [
+      242
+    ],
+    "not.": [
+      243
+    ],
+    "recommends": [
+      246
+    ],
+    "visible": [
+      247
+    ],
+    "executive": [
+      248
+    ],
+    "sponsorship": [
+      249
+    ],
+    "training,": [
+      254
+    ],
+    "decentralised": [
+      256
+    ],
+    "problem-solving": [
+      257
+    ],
+    "teams.": [
+      258
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-14T0502Z",
+    "discovered_on": "2026-12-14",
+    "source": "openalex",
+    "facet": "F5",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22digital+literacy%22+OR+%22digital+skills%22+OR+%22digital+competence%22+OR+%22employee+training%22+OR+%22technology+acceptance%22+OR+%22technology+adoption%22+OR+%22knowledge+management%22+OR+intranet+OR+%22digitale+Kompetenz%22+OR+%22digitale+Kompetenzen%22+OR+Wissensmanagement%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-30%2Cto_publication_date%3A2026-12-14%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "unclear",
+      "facet": "not_met",
+      "impact": "met",
+      "digital_lever": "not_met"
+    },
+    "facets": [],
+    "exclusion_signals": [],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

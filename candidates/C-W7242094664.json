@@ -1,0 +1,575 @@
+{
+  "id": "C-W7242094664",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7242094664",
+  "title": "Penerapan Program Komunikasi Internal dalam Meningkatkan Kinerja Karyawan pada PT Lintas Raya Terpadu (LRT) Jakarta",
+  "authors": [
+    "Nailul Magfiroh",
+    "Dini Maryani Sunarya"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-02",
+  "type": "article",
+  "language": "en",
+  "doi": "10.59581/harmoni-widyakarya.v4i4.7164",
+  "url": "https://doi.org/10.59581/harmoni-widyakarya.v4i4.7164",
+  "found_on": "Harmoni Jurnal Ilmu Komunikasi dan Sosial",
+  "abstract_inverted_index": {
+    "Internal": [
+      0
+    ],
+    "communication": [
+      1,
+      32,
+      54,
+      91,
+      113,
+      189,
+      222,
+      237
+    ],
+    "is": [
+      2,
+      33,
+      211
+    ],
+    "an": [
+      3,
+      215
+    ],
+    "important": [
+      4
+    ],
+    "part": [
+      5
+    ],
+    "of": [
+      6,
+      13,
+      42,
+      52,
+      89,
+      104,
+      146,
+      183,
+      217,
+      220
+    ],
+    "a": [
+      7,
+      70,
+      74,
+      144,
+      166,
+      194,
+      231
+    ],
+    "company": [
+      8,
+      43
+    ],
+    "to": [
+      9,
+      35,
+      48,
+      170,
+      196,
+      213
+    ],
+    "support": [
+      10
+    ],
+    "the": [
+      11,
+      27,
+      40,
+      50,
+      87,
+      105,
+      153,
+      174,
+      218
+    ],
+    "delivery": [
+      12
+    ],
+    "information,": [
+      14
+    ],
+    "coordination,": [
+      15
+    ],
+    "and": [
+      16,
+      21,
+      39,
+      93,
+      100,
+      124,
+      135,
+      159,
+      177,
+      205,
+      228
+    ],
+    "working": [
+      17,
+      207
+    ],
+    "relationships": [
+      18
+    ],
+    "between": [
+      19
+    ],
+    "management": [
+      20,
+      169
+    ],
+    "employees.": [
+      22,
+      180
+    ],
+    "In": [
+      23
+    ],
+    "companies": [
+      24,
+      234
+    ],
+    "operating": [
+      25
+    ],
+    "in": [
+      26,
+      56,
+      86,
+      96,
+      224,
+      235
+    ],
+    "public": [
+      28
+    ],
+    "transportation": [
+      29
+    ],
+    "sector,": [
+      30
+    ],
+    "internal": [
+      31,
+      53,
+      90,
+      112,
+      188,
+      221,
+      240
+    ],
+    "needed": [
+      34
+    ],
+    "ensure": [
+      36
+    ],
+    "smooth": [
+      37
+    ],
+    "operations": [
+      38
+    ],
+    "achievement": [
+      41
+    ],
+    "goals.": [
+      44
+    ],
+    "This": [
+      45,
+      67,
+      209
+    ],
+    "study": [
+      46,
+      106,
+      210
+    ],
+    "aims": [
+      47
+    ],
+    "understand": [
+      49
+    ],
+    "implementation": [
+      51,
+      88,
+      182
+    ],
+    "programs": [
+      55,
+      92,
+      114,
+      130,
+      141,
+      185,
+      223
+    ],
+    "improving": [
+      57
+    ],
+    "employee": [
+      58,
+      116,
+      150,
+      226
+    ],
+    "performance": [
+      59,
+      227
+    ],
+    "at": [
+      60
+    ],
+    "PT": [
+      61
+    ],
+    "Lintas": [
+      62
+    ],
+    "Raya": [
+      63
+    ],
+    "Terpadu": [
+      64
+    ],
+    "(LRT)": [
+      65
+    ],
+    "Jakarta.": [
+      66
+    ],
+    "research": [
+      68
+    ],
+    "uses": [
+      69
+    ],
+    "descriptive": [
+      71
+    ],
+    "method": [
+      72
+    ],
+    "with": [
+      73,
+      83,
+      179,
+      238
+    ],
+    "qualitative": [
+      75
+    ],
+    "approach.": [
+      76
+    ],
+    "Data": [
+      77
+    ],
+    "collection": [
+      78
+    ],
+    "was": [
+      79
+    ],
+    "done": [
+      80
+    ],
+    "through": [
+      81,
+      115
+    ],
+    "interviews": [
+      82
+    ],
+    "parties": [
+      84
+    ],
+    "involved": [
+      85
+    ],
+    "employees": [
+      94,
+      132
+    ],
+    "participating": [
+      95
+    ],
+    "those": [
+      97
+    ],
+    "programs,": [
+      98,
+      121
+    ],
+    "observation,": [
+      99
+    ],
+    "documentation.": [
+      101
+    ],
+    "The": [
+      102,
+      181
+    ],
+    "results": [
+      103
+    ],
+    "show": [
+      107
+    ],
+    "that": [
+      108,
+      148,
+      187
+    ],
+    "LRT": [
+      109
+    ],
+    "Jakarta": [
+      110
+    ],
+    "implements": [
+      111
+    ],
+    "training,": [
+      117
+    ],
+    "reward": [
+      118
+    ],
+    "or": [
+      119
+    ],
+    "appreciation": [
+      120,
+      147
+    ],
+    "Learning": [
+      122,
+      154
+    ],
+    "Festivals,": [
+      123
+    ],
+    "Performance": [
+      125
+    ],
+    "Review": [
+      126
+    ],
+    "Meetings": [
+      127
+    ],
+    "(PERMEN).": [
+      128
+    ],
+    "Training": [
+      129
+    ],
+    "help": [
+      131
+    ],
+    "develop": [
+      133
+    ],
+    "skills": [
+      134
+    ],
+    "broaden": [
+      136
+    ],
+    "their": [
+      137,
+      239
+    ],
+    "work": [
+      138
+    ],
+    "knowledge.": [
+      139
+    ],
+    "Reward": [
+      140
+    ],
+    "act": [
+      142
+    ],
+    "as": [
+      143,
+      165,
+      193,
+      230
+    ],
+    "form": [
+      145
+    ],
+    "boosts": [
+      149
+    ],
+    "motivation,": [
+      151,
+      204
+    ],
+    "while": [
+      152
+    ],
+    "Festival": [
+      155
+    ],
+    "supports": [
+      156,
+      201
+    ],
+    "learning,": [
+      157
+    ],
+    "togetherness,": [
+      158
+    ],
+    "cross-department": [
+      160
+    ],
+    "collaboration.": [
+      161
+    ],
+    "Meanwhile,": [
+      162
+    ],
+    "PERMEN": [
+      163
+    ],
+    "serves": [
+      164
+    ],
+    "means": [
+      167
+    ],
+    "for": [
+      168,
+      233
+    ],
+    "share": [
+      171
+    ],
+    "information": [
+      172,
+      198
+    ],
+    "about": [
+      173
+    ],
+    "company's": [
+      175
+    ],
+    "developments": [
+      176
+    ],
+    "achievements": [
+      178
+    ],
+    "these": [
+      184
+    ],
+    "shows": [
+      186
+    ],
+    "not": [
+      190
+    ],
+    "only": [
+      191
+    ],
+    "functions": [
+      192
+    ],
+    "way": [
+      195
+    ],
+    "convey": [
+      197
+    ],
+    "but": [
+      199
+    ],
+    "also": [
+      200
+    ],
+    "competency": [
+      202
+    ],
+    "development,": [
+      203
+    ],
+    "positive": [
+      206
+    ],
+    "relationships.": [
+      208
+    ],
+    "expected": [
+      212
+    ],
+    "provide": [
+      214
+    ],
+    "overview": [
+      216
+    ],
+    "role": [
+      219
+    ],
+    "supporting": [
+      225
+    ],
+    "serve": [
+      229
+    ],
+    "reference": [
+      232
+    ],
+    "developing": [
+      236
+    ],
+    "audience": [
+      241
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-14T0502Z",
+    "discovered_on": "2026-12-14",
+    "source": "openalex",
+    "facet": "F5",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22digital+literacy%22+OR+%22digital+skills%22+OR+%22digital+competence%22+OR+%22employee+training%22+OR+%22technology+acceptance%22+OR+%22technology+adoption%22+OR+%22knowledge+management%22+OR+intranet+OR+%22digitale+Kompetenz%22+OR+%22digitale+Kompetenzen%22+OR+Wissensmanagement%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-30%2Cto_publication_date%3A2026-12-14%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "unclear",
+      "facet": "not_met",
+      "impact": "met",
+      "digital_lever": "not_met"
+    },
+    "facets": [],
+    "exclusion_signals": [],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

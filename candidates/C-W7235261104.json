@@ -1,0 +1,1651 @@
+{
+  "id": "C-W7235261104",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7235261104",
+  "title": "Sharing AI’s Gains",
+  "authors": [
+    "James R. Larus"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-01",
+  "type": "article",
+  "language": "en",
+  "doi": "10.1145/3861129",
+  "url": "https://doi.org/10.1145/3861129",
+  "found_on": "Communications of the ACM",
+  "abstract_inverted_index": {
+    "As": [
+      0,
+      119
+    ],
+    "Editor-in-Chief": [
+      1
+    ],
+    "of": [
+      2,
+      6,
+      46,
+      62,
+      164,
+      212,
+      231,
+      287,
+      295,
+      353,
+      368,
+      573,
+      576,
+      716
+    ],
+    "Communications,": [
+      3
+    ],
+    "I": [
+      4,
+      9,
+      87,
+      108,
+      324,
+      734
+    ],
+    "dream": [
+      5
+    ],
+    "the": [
+      7,
+      129,
+      148,
+      155,
+      158,
+      210,
+      213,
+      224,
+      232,
+      259,
+      273,
+      282,
+      293,
+      354,
+      363,
+      369,
+      378,
+      382,
+      410,
+      422,
+      437,
+      452,
+      487,
+      535,
+      574,
+      700,
+      709,
+      727,
+      754,
+      757
+    ],
+    "day": [
+      8
+    ],
+    "can": [
+      10,
+      636
+    ],
+    "replace": [
+      11,
+      113
+    ],
+    "my": [
+      12,
+      80,
+      98,
+      114
+    ],
+    "editorial": [
+      13,
+      21,
+      100,
+      115
+    ],
+    "board": [
+      14,
+      116
+    ],
+    "and": [
+      15,
+      23,
+      42,
+      53,
+      65,
+      75,
+      103,
+      122,
+      131,
+      136,
+      172,
+      189,
+      205,
+      226,
+      237,
+      243,
+      254,
+      292,
+      298,
+      311,
+      384,
+      424,
+      427,
+      511,
+      532,
+      585,
+      597,
+      621,
+      643,
+      677,
+      748
+    ],
+    "reviewers": [
+      16
+    ],
+    "with": [
+      17,
+      117,
+      192,
+      281,
+      345,
+      357,
+      750
+    ],
+    "AI.": [
+      18,
+      118,
+      193,
+      629
+    ],
+    "No": [
+      19
+    ],
+    "more": [
+      20,
+      27,
+      36,
+      44,
+      203,
+      533,
+      746
+    ],
+    "turnover": [
+      22
+    ],
+    "constant": [
+      24
+    ],
+    "recruiting,": [
+      25
+    ],
+    "no": [
+      26,
+      35,
+      43
+    ],
+    "waiting": [
+      28
+    ],
+    "weeks": [
+      29
+    ],
+    "or": [
+      30,
+      39,
+      473,
+      500,
+      608
+    ],
+    "months": [
+      31
+    ],
+    "for": [
+      32,
+      142,
+      396,
+      543,
+      564,
+      599,
+      652,
+      708
+    ],
+    "a": [
+      33,
+      51,
+      54,
+      63,
+      66,
+      326,
+      339,
+      432,
+      468,
+      471,
+      478,
+      506,
+      544,
+      551,
+      674,
+      681,
+      694,
+      697
+    ],
+    "review,": [
+      34
+    ],
+    "one-line": [
+      37
+    ],
+    "reviews": [
+      38
+    ],
+    "ambiguous": [
+      40
+    ],
+    "recommendations,": [
+      41
+    ],
+    "management": [
+      45
+    ],
+    "100+": [
+      47
+    ],
+    "volunteers.": [
+      48
+    ],
+    "Just": [
+      49
+    ],
+    "click": [
+      50
+    ],
+    "button,": [
+      52
+    ],
+    "few": [
+      55
+    ],
+    "minutes": [
+      56
+    ],
+    "later,": [
+      57
+    ],
+    "three": [
+      58
+    ],
+    "assured,": [
+      59
+    ],
+    "well-written": [
+      60
+    ],
+    "evaluations": [
+      61
+    ],
+    "submission": [
+      64
+    ],
+    "recommendation": [
+      67
+    ],
+    "appear.": [
+      68
+    ],
+    "I’m": [
+      69
+    ],
+    "confident": [
+      70
+    ],
+    "that": [
+      71,
+      301,
+      312,
+      338,
+      341,
+      358,
+      603,
+      617,
+      633,
+      646
+    ],
+    "most": [
+      72,
+      163,
+      736
+    ],
+    "journal": [
+      73
+    ],
+    "editors": [
+      74
+    ],
+    "program": [
+      76
+    ],
+    "committee": [
+      77
+    ],
+    "chairs": [
+      78
+    ],
+    "share": [
+      79,
+      177,
+      351,
+      539,
+      724
+    ],
+    "fantasy.": [
+      81
+    ],
+    "My": [
+      82,
+      335
+    ],
+    "fantasy": [
+      83
+    ],
+    "is": [
+      84,
+      152,
+      337,
+      529,
+      693,
+      703
+    ],
+    "harmless": [
+      85
+    ],
+    "because": [
+      86
+    ],
+    "do": [
+      88,
+      109,
+      160
+    ],
+    "not": [
+      89,
+      110,
+      161,
+      175,
+      278,
+      459,
+      560,
+      663,
+      696
+    ],
+    "intend": [
+      90
+    ],
+    "to": [
+      91,
+      112,
+      134,
+      223,
+      307,
+      316,
+      329,
+      350,
+      408,
+      420,
+      430,
+      441,
+      484,
+      494,
+      523,
+      547,
+      624,
+      679,
+      706,
+      741,
+      756
+    ],
+    "act": [
+      92
+    ],
+    "on": [
+      93,
+      268,
+      665,
+      753
+    ],
+    "it.": [
+      94
+    ],
+    "If": [
+      95,
+      502,
+      527
+    ],
+    "you": [
+      96,
+      105,
+      276
+    ],
+    "read": [
+      97
+    ],
+    "earlier": [
+      99
+    ],
+    "about": [
+      101,
+      265
+    ],
+    "Communications": [
+      102
+    ],
+    "AI,a": [
+      104
+    ],
+    "might": [
+      106,
+      277,
+      464
+    ],
+    "suspect": [
+      107,
+      735
+    ],
+    "plan": [
+      111
+    ],
+    "facile,": [
+      120
+    ],
+    "quick,": [
+      121
+    ],
+    "capable": [
+      123
+    ],
+    "as": [
+      124
+    ],
+    "AI": [
+      125,
+      250,
+      346,
+      400,
+      483,
+      503,
+      528,
+      558,
+      620,
+      690,
+      717,
+      743
+    ],
+    "appears,": [
+      126
+    ],
+    "it": [
+      127,
+      182,
+      520,
+      671,
+      711
+    ],
+    "lacks": [
+      128
+    ],
+    "perspective": [
+      130
+    ],
+    "judgment": [
+      132
+    ],
+    "essential": [
+      133
+    ],
+    "review": [
+      135
+    ],
+    "edit": [
+      137
+    ],
+    "material": [
+      138
+    ],
+    "written": [
+      139
+    ],
+    "by": [
+      140,
+      185,
+      241,
+      628
+    ],
+    "people": [
+      141,
+      156,
+      600,
+      625,
+      737
+    ],
+    "human": [
+      143,
+      166
+    ],
+    "readers.": [
+      144
+    ],
+    "In": [
+      145,
+      360
+    ],
+    "industry,": [
+      146
+    ],
+    "however,": [
+      147
+    ],
+    "same": [
+      149,
+      274,
+      488
+    ],
+    "economic": [
+      150,
+      361,
+      634
+    ],
+    "temptation": [
+      151
+    ],
+    "increasingly": [
+      153
+    ],
+    "real—and": [
+      154
+    ],
+    "making": [
+      157
+    ],
+    "decision": [
+      159,
+      373
+    ],
+    "bear": [
+      162,
+      366
+    ],
+    "its": [
+      165,
+      227,
+      372,
+      540
+    ],
+    "cost.": [
+      167
+    ],
+    "We’ve": [
+      168
+    ],
+    "all": [
+      169
+    ],
+    "seen": [
+      170
+    ],
+    "CEOs": [
+      171,
+      253
+    ],
+    "CFOs": [
+      173
+    ],
+    "who": [
+      174
+    ],
+    "only": [
+      176,
+      504
+    ],
+    "this": [
+      178,
+      333,
+      516,
+      593
+    ],
+    "vision": [
+      179
+    ],
+    "but": [
+      180,
+      256,
+      721
+    ],
+    "put": [
+      181
+    ],
+    "into": [
+      183
+    ],
+    "effect": [
+      184,
+      267
+    ],
+    "laying": [
+      186
+    ],
+    "off": [
+      187
+    ],
+    "employees": [
+      188
+    ],
+    "replacing": [
+      190,
+      252
+    ],
+    "them": [
+      191,
+      549
+    ],
+    "Their": [
+      194
+    ],
+    "company’s": [
+      195,
+      555
+    ],
+    "stock": [
+      196,
+      200
+    ],
+    "price": [
+      197
+    ],
+    "soars,": [
+      198
+    ],
+    "their": [
+      199,
+      269,
+      394
+    ],
+    "options": [
+      201
+    ],
+    "become": [
+      202,
+      571
+    ],
+    "valuable,": [
+      204
+    ],
+    "why": [
+      206
+    ],
+    "not?": [
+      207
+    ],
+    "They’re": [
+      208
+    ],
+    "riding": [
+      209
+    ],
+    "wave": [
+      211
+    ],
+    "future": [
+      214
+    ],
+    "while": [
+      215,
+      229,
+      481,
+      640
+    ],
+    "cutting": [
+      216
+    ],
+    "operating": [
+      217
+    ],
+    "costs.": [
+      218
+    ],
+    "The": [
+      219,
+      285,
+      462,
+      554,
+      567,
+      610
+    ],
+    "financial": [
+      220,
+      428,
+      541,
+      675,
+      701
+    ],
+    "gains": [
+      221,
+      728
+    ],
+    "accrue": [
+      222
+    ],
+    "company": [
+      225,
+      340,
+      364,
+      453,
+      469
+    ],
+    "shareholders,": [
+      228
+    ],
+    "much": [
+      230
+    ],
+    "cost—lost": [
+      233
+    ],
+    "income,": [
+      234
+    ],
+    "disrupted": [
+      235
+    ],
+    "careers,": [
+      236
+    ],
+    "damaged": [
+      238
+    ],
+    "communities—is": [
+      239
+    ],
+    "borne": [
+      240
+    ],
+    "workers": [
+      242,
+      642,
+      648,
+      722
+    ],
+    "society.": [
+      244,
+      385
+    ],
+    "Perhaps": [
+      245
+    ],
+    "concerns": [
+      246
+    ],
+    "will": [
+      247,
+      518,
+      649
+    ],
+    "change": [
+      248
+    ],
+    "when": [
+      249,
+      467,
+      699
+    ],
+    "starts": [
+      251
+    ],
+    "CFOs,": [
+      255
+    ],
+    "right": [
+      257
+    ],
+    "now": [
+      258
+    ],
+    "C-suite": [
+      260
+    ],
+    "doesn’t": [
+      261
+    ],
+    "seem": [
+      262
+    ],
+    "too": [
+      263,
+      656,
+      704
+    ],
+    "worried": [
+      264
+    ],
+    "AI’s": [
+      266
+    ],
+    "(former)": [
+      270
+    ],
+    "employees.": [
+      271
+    ],
+    "At": [
+      272
+    ],
+    "time,": [
+      275
+    ],
+    "feel": [
+      279
+    ],
+    "comfortable": [
+      280
+    ],
+    "CEOs’": [
+      283
+    ],
+    "motivations.": [
+      284
+    ],
+    "rise": [
+      286
+    ],
+    "private": [
+      288
+    ],
+    "equity": [
+      289
+    ],
+    "in": [
+      290,
+      449,
+      477,
+      509,
+      557,
+      601,
+      726
+    ],
+    "America": [
+      291
+    ],
+    "“enshittification”b": [
+      294
+    ],
+    "many": [
+      296,
+      302
+    ],
+    "products": [
+      297
+    ],
+    "services": [
+      299
+    ],
+    "demonstrates": [
+      300
+    ],
+    "industrial": [
+      303
+    ],
+    "leaders": [
+      304
+    ],
+    "prioritize": [
+      305
+    ],
+    "returns": [
+      306
+    ],
+    "investors": [
+      308
+    ],
+    "over": [
+      309,
+      321,
+      513
+    ],
+    "quality,": [
+      310
+    ],
+    "finding": [
+      313
+    ],
+    "new": [
+      314,
+      433,
+      552,
+      682
+    ],
+    "ways": [
+      315
+    ],
+    "cut": [
+      317
+    ],
+    "costs": [
+      318,
+      587
+    ],
+    "takes": [
+      319
+    ],
+    "priority": [
+      320
+    ],
+    "long-term": [
+      322
+    ],
+    "reputations.": [
+      323
+    ],
+    "have": [
+      325,
+      493,
+      655
+    ],
+    "modest": [
+      327
+    ],
+    "proposal": [
+      328,
+      336,
+      517,
+      661
+    ],
+    "push": [
+      330
+    ],
+    "back": [
+      331
+    ],
+    "against": [
+      332
+    ],
+    "pressure.": [
+      334
+    ],
+    "replaces": [
+      342,
+      401
+    ],
+    "an": [
+      343,
+      514,
+      666
+    ],
+    "employee": [
+      344,
+      392
+    ],
+    "should": [
+      347,
+      365,
+      389
+    ],
+    "be": [
+      348,
+      442,
+      447,
+      460,
+      465,
+      561,
+      650,
+      739
+    ],
+    "required": [
+      349
+    ],
+    "some": [
+      352,
+      689
+    ],
+    "resulting": [
+      355
+    ],
+    "savings": [
+      356
+    ],
+    "employee.": [
+      359
+    ],
+    "terms,": [
+      362
+    ],
+    "part": [
+      367,
+      572
+    ],
+    "transition": [
+      370,
+      423,
+      568
+    ],
+    "cost": [
+      371,
+      510,
+      575
+    ],
+    "creates": [
+      374
+    ],
+    "rather": [
+      375
+    ],
+    "than": [
+      376
+    ],
+    "shifting": [
+      377
+    ],
+    "entire": [
+      379
+    ],
+    "burden": [
+      380
+    ],
+    "onto": [
+      381
+    ],
+    "worker": [
+      383,
+      537
+    ],
+    "By": [
+      386
+    ],
+    "law,": [
+      387
+    ],
+    "employers": [
+      388
+    ],
+    "guarantee": [
+      390
+    ],
+    "every": [
+      391
+    ],
+    "half": [
+      393
+    ],
+    "salary": [
+      395
+    ],
+    "five": [
+      397
+    ],
+    "years": [
+      398
+    ],
+    "if": [
+      399,
+      451
+    ],
+    "them.": [
+      402
+    ],
+    "It": [
+      403
+    ],
+    "would": [
+      404,
+      439,
+      446,
+      458,
+      491,
+      538,
+      559,
+      570,
+      594,
+      612,
+      672,
+      686,
+      718,
+      723,
+      738
+    ],
+    "probably": [
+      405
+    ],
+    "make": [
+      406,
+      519,
+      731
+    ],
+    "sense": [
+      407
+    ],
+    "front-load": [
+      409
+    ],
+    "payout": [
+      411
+    ],
+    "(e.g.,": [
+      412
+    ],
+    "90%,": [
+      413
+    ],
+    "70%,": [
+      414
+    ],
+    "50%,": [
+      415
+    ],
+    "30%,": [
+      416
+    ],
+    "10%": [
+      417
+    ],
+    "per": [
+      418
+    ],
+    "year)": [
+      419
+    ],
+    "cushion": [
+      421,
+      676
+    ],
+    "provide": [
+      425
+    ],
+    "incentives": [
+      426
+    ],
+    "support": [
+      429,
+      596
+    ],
+    "find": [
+      431,
+      680
+    ],
+    "career.": [
+      434,
+      553,
+      683
+    ],
+    "Of": [
+      435
+    ],
+    "course,": [
+      436
+    ],
+    "obligation": [
+      438,
+      463
+    ],
+    "need": [
+      440
+    ],
+    "secured,": [
+      443
+    ],
+    "so": [
+      444
+    ],
+    "ex-employees": [
+      445
+    ],
+    "first": [
+      448
+    ],
+    "line": [
+      450
+    ],
+    "declares": [
+      454
+    ],
+    "bankruptcy.": [
+      455
+    ],
+    "Defining": [
+      456
+    ],
+    "replacement": [
+      457
+    ],
+    "simple.": [
+      461
+    ],
+    "triggered": [
+      466
+    ],
+    "eliminates": [
+      470
+    ],
+    "position": [
+      472
+    ],
+    "materially": [
+      474
+    ],
+    "reduces": [
+      475
+    ],
+    "employment": [
+      476
+    ],
+    "job": [
+      479
+    ],
+    "category": [
+      480
+    ],
+    "deploying": [
+      482
+    ],
+    "perform": [
+      485
+    ],
+    "substantially": [
+      486
+    ],
+    "work.": [
+      489
+    ],
+    "Rules": [
+      490
+    ],
+    "also": [
+      492
+    ],
+    "prevent": [
+      495
+    ],
+    "evasion": [
+      496
+    ],
+    "through": [
+      497
+    ],
+    "outsourcing,": [
+      498
+    ],
+    "contracting,": [
+      499
+    ],
+    "attrition.": [
+      501
+    ],
+    "offers": [
+      505
+    ],
+    "small": [
+      507,
+      705
+    ],
+    "improvement": [
+      508
+    ],
+    "productivity": [
+      512
+    ],
+    "employee,": [
+      515
+    ],
+    "financially": [
+      521
+    ],
+    "unattractive": [
+      522
+    ],
+    "disrupt": [
+      524
+    ],
+    "someone’s": [
+      525
+    ],
+    "life.": [
+      526
+    ],
+    "far": [
+      530
+    ],
+    "cheaper": [
+      531
+    ],
+    "productive,": [
+      534
+    ],
+    "fired": [
+      536
+    ],
+    "benefits": [
+      542
+    ],
+    "fixed": [
+      545
+    ],
+    "period": [
+      546
+    ],
+    "help": [
+      548
+    ],
+    "start": [
+      550
+    ],
+    "“investment”": [
+      556
+    ],
+    "fully": [
+      562
+    ],
+    "realized": [
+      563
+    ],
+    "several": [
+      565
+    ],
+    "years.": [
+      566
+    ],
+    "payment": [
+      569
+    ],
+    "adopting": [
+      577
+    ],
+    "AI,": [
+      578
+    ],
+    "just": [
+      579
+    ],
+    "like": [
+      580
+    ],
+    "equipment": [
+      581
+    ],
+    "purchase,": [
+      582
+    ],
+    "integration,": [
+      583
+    ],
+    "training,": [
+      584
+    ],
+    "maintenance": [
+      586
+    ],
+    "are": [
+      588
+    ],
+    "today.": [
+      589
+    ],
+    "From": [
+      590
+    ],
+    "society’s": [
+      591
+    ],
+    "perspective,": [
+      592
+    ],
+    "fund": [
+      595
+    ],
+    "retraining": [
+      598,
+      668
+    ],
+    "roles": [
+      602
+    ],
+    "machines": [
+      604
+    ],
+    "could": [
+      605
+    ],
+    "handle": [
+      606
+    ],
+    "better": [
+      607,
+      653
+    ],
+    "cheaper.": [
+      609
+    ],
+    "funding": [
+      611
+    ],
+    "come": [
+      613
+    ],
+    "directly": [
+      614,
+      623
+    ],
+    "from": [
+      615,
+      619
+    ],
+    "industries": [
+      616
+    ],
+    "benefit": [
+      618,
+      637
+    ],
+    "go": [
+      622
+    ],
+    "adversely": [
+      626
+    ],
+    "affected": [
+      627
+    ],
+    "Globalization": [
+      630
+    ],
+    "has": [
+      631
+    ],
+    "shown": [
+      632
+    ],
+    "transformation": [
+      635
+    ],
+    "society": [
+      638
+    ],
+    "overall": [
+      639
+    ],
+    "devastating": [
+      641
+    ],
+    "communities.": [
+      644
+    ],
+    "Promises": [
+      645
+    ],
+    "those": [
+      647
+    ],
+    "retrained": [
+      651
+    ],
+    "jobs": [
+      654
+    ],
+    "often": [
+      657
+    ],
+    "proved": [
+      658
+    ],
+    "inadequate.": [
+      659
+    ],
+    "This": [
+      660,
+      684
+    ],
+    "does": [
+      662
+    ],
+    "rely": [
+      664
+    ],
+    "organized": [
+      667
+    ],
+    "program;": [
+      669
+    ],
+    "instead,": [
+      670
+    ],
+    "offer": [
+      673
+    ],
+    "incentive": [
+      678
+    ],
+    "policy": [
+      685
+    ],
+    "undoubtedly": [
+      687
+    ],
+    "slow": [
+      688
+    ],
+    "adoption.": [
+      691
+    ],
+    "That": [
+      692
+    ],
+    "feature,": [
+      695
+    ],
+    "flaw,": [
+      698
+    ],
+    "advantage": [
+      702
+    ],
+    "compensate": [
+      707
+    ],
+    "disruption": [
+      710
+    ],
+    "causes.": [
+      712
+    ],
+    "Truly": [
+      713
+    ],
+    "transformative": [
+      714
+    ],
+    "uses": [
+      715
+    ],
+    "still": [
+      719
+    ],
+    "proceed,": [
+      720
+    ],
+    "temporarily": [
+      725
+    ],
+    "they": [
+      729
+    ],
+    "helped": [
+      730
+    ],
+    "possible.": [
+      732
+    ],
+    "Still,": [
+      733
+    ],
+    "happy": [
+      740
+    ],
+    "see": [
+      742
+    ],
+    "adoption": [
+      744
+    ],
+    "proceed": [
+      745
+    ],
+    "slowly": [
+      747
+    ],
+    "thoughtfully,": [
+      749
+    ],
+    "fewer": [
+      751
+    ],
+    "casualties": [
+      752
+    ],
+    "road": [
+      755
+    ],
+    "future.": [
+      758
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-14T0502Z",
+    "discovered_on": "2026-12-14",
+    "source": "openalex",
+    "facet": "F2",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22generative+AI%22+OR+%22generative+artificial+intelligence%22+OR+%22AI+assistant%22+OR+%22AI+adoption%22+OR+%22human-AI+collaboration%22+OR+%22algorithmic+management%22+OR+%22generative+KI%22+OR+%22k%C3%BCnstliche+Intelligenz%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-30%2Cto_publication_date%3A2026-12-14%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "unclear",
+      "facet": "met",
+      "impact": "not_met",
+      "digital_lever": "not_met"
+    },
+    "facets": [
+      "F2"
+    ],
+    "exclusion_signals": [],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

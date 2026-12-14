@@ -1,0 +1,579 @@
+{
+  "id": "C-W7242252286",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7242252286",
+  "title": "Artificial Intelligence, Screening, and the Promotion Pipeline",
+  "authors": [
+    "Benson Tsz Kin Leung"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-01",
+  "type": "preprint",
+  "language": "en",
+  "doi": "10.48550/arxiv.2612.01082",
+  "url": "https://doi.org/10.48550/arxiv.2612.01082",
+  "found_on": "arXiv",
+  "abstract_inverted_index": {
+    "Junior": [
+      0
+    ],
+    "positions": [
+      1
+    ],
+    "do": [
+      2,
+      102
+    ],
+    "two": [
+      3
+    ],
+    "things": [
+      4
+    ],
+    "for": [
+      5,
+      28,
+      130,
+      141,
+      227
+    ],
+    "an": [
+      6,
+      52
+    ],
+    "organization:": [
+      7,
+      124
+    ],
+    "they": [
+      8,
+      12
+    ],
+    "produce": [
+      9
+    ],
+    "output,": [
+      10
+    ],
+    "and": [
+      11,
+      200,
+      236
+    ],
+    "reveal": [
+      13
+    ],
+    "who": [
+      14
+    ],
+    "should": [
+      15,
+      54
+    ],
+    "be": [
+      16,
+      181
+    ],
+    "promoted.": [
+      17
+    ],
+    "Generative": [
+      18
+    ],
+    "AI": [
+      19,
+      74,
+      100,
+      128,
+      160,
+      190,
+      212,
+      240
+    ],
+    "raises": [
+      20,
+      75
+    ],
+    "the": [
+      21,
+      76,
+      79,
+      83,
+      87,
+      96,
+      105,
+      113,
+      116,
+      119,
+      123,
+      166,
+      187,
+      197,
+      232,
+      237
+    ],
+    "productivity": [
+      22,
+      84
+    ],
+    "of": [
+      23,
+      45,
+      78,
+      89,
+      104,
+      110,
+      118,
+      149,
+      168,
+      189,
+      234,
+      239
+    ],
+    "junior": [
+      24,
+      58,
+      228
+    ],
+    "workers,": [
+      25,
+      31
+    ],
+    "more": [
+      26,
+      61,
+      132,
+      143,
+      153,
+      162,
+      205,
+      210
+    ],
+    "so": [
+      27,
+      32,
+      94
+    ],
+    "less": [
+      29,
+      37,
+      92
+    ],
+    "able": [
+      30
+    ],
+    "that": [
+      33,
+      95
+    ],
+    "their": [
+      34,
+      39,
+      220
+    ],
+    "performance": [
+      35,
+      230
+    ],
+    "says": [
+      36
+    ],
+    "about": [
+      38
+    ],
+    "talent.": [
+      40
+    ],
+    "We": [
+      41,
+      68
+    ],
+    "develop": [
+      42
+    ],
+    "a": [
+      43,
+      46,
+      131,
+      142,
+      152,
+      201
+    ],
+    "model": [
+      44
+    ],
+    "two-tier": [
+      47
+    ],
+    "firm": [
+      48,
+      80,
+      97,
+      202
+    ],
+    "to": [
+      49,
+      65,
+      101,
+      164,
+      217
+    ],
+    "study": [
+      50
+    ],
+    "how": [
+      51
+    ],
+    "organization": [
+      53
+    ],
+    "respond": [
+      55
+    ],
+    "when": [
+      56,
+      186,
+      193
+    ],
+    "its": [
+      57
+    ],
+    "workers": [
+      59
+    ],
+    "become": [
+      60,
+      204
+    ],
+    "productive": [
+      62
+    ],
+    "but": [
+      63,
+      107,
+      151
+    ],
+    "harder": [
+      64
+    ],
+    "tell": [
+      66
+    ],
+    "apart.": [
+      67
+    ],
+    "obtain": [
+      69
+    ],
+    "four": [
+      70
+    ],
+    "main": [
+      71
+    ],
+    "findings.": [
+      72
+    ],
+    "First,": [
+      73
+    ],
+    "value": [
+      77
+    ],
+    "only": [
+      81
+    ],
+    "if": [
+      82
+    ],
+    "gain": [
+      85
+    ],
+    "exceeds": [
+      86
+    ],
+    "cost": [
+      88
+    ],
+    "selecting": [
+      90
+    ],
+    "managers": [
+      91,
+      169
+    ],
+    "well,": [
+      93
+    ],
+    "may": [
+      98
+    ],
+    "want": [
+      99
+    ],
+    "part": [
+      103
+    ],
+    "job": [
+      106
+    ],
+    "not": [
+      108
+    ],
+    "all": [
+      109
+    ],
+    "it.": [
+      111
+    ],
+    "Second,": [
+      112
+    ],
+    "effect": [
+      114
+    ],
+    "on": [
+      115,
+      122
+    ],
+    "shape": [
+      117
+    ],
+    "hierarchy": [
+      120
+    ],
+    "depends": [
+      121
+    ],
+    "in": [
+      125,
+      136,
+      170,
+      196,
+      219
+    ],
+    "process-driven": [
+      126
+    ],
+    "organizations": [
+      127,
+      138,
+      171
+    ],
+    "calls": [
+      129,
+      140
+    ],
+    "bottom-heavy": [
+      133,
+      144
+    ],
+    "structure,": [
+      134
+    ],
+    "whereas": [
+      135
+    ],
+    "talent-driven": [
+      137
+    ],
+    "it": [
+      139,
+      194,
+      208
+    ],
+    "structure": [
+      145
+    ],
+    "at": [
+      146,
+      156
+    ],
+    "low": [
+      147
+    ],
+    "levels": [
+      148
+    ],
+    "use": [
+      150,
+      188
+    ],
+    "top-heavy": [
+      154,
+      206
+    ],
+    "one": [
+      155
+    ],
+    "high": [
+      157
+    ],
+    "levels.": [
+      158
+    ],
+    "Third,": [
+      159
+    ],
+    "is": [
+      161
+    ],
+    "likely": [
+      163
+    ],
+    "lower": [
+      165
+    ],
+    "quality": [
+      167
+    ],
+    "where": [
+      172
+    ],
+    "managerial": [
+      173
+    ],
+    "talent": [
+      174
+    ],
+    "matters": [
+      175
+    ],
+    "most.": [
+      176
+    ],
+    "Fourth,": [
+      177
+    ],
+    "short-run": [
+      178
+    ],
+    "effects": [
+      179
+    ],
+    "can": [
+      180,
+      203
+    ],
+    "misleading:": [
+      182
+    ],
+    "profit": [
+      183
+    ],
+    "always": [
+      184
+    ],
+    "rises": [
+      185
+    ],
+    "increases,": [
+      191
+    ],
+    "even": [
+      192
+    ],
+    "falls": [
+      195
+    ],
+    "long": [
+      198
+    ],
+    "run,": [
+      199
+    ],
+    "before": [
+      207
+    ],
+    "becomes": [
+      209
+    ],
+    "bottom-heavy.": [
+      211
+    ],
+    "also": [
+      213
+    ],
+    "weakens": [
+      214
+    ],
+    "workers'": [
+      215
+    ],
+    "incentives": [
+      216
+    ],
+    "invest": [
+      218
+    ],
+    "own": [
+      221
+    ],
+    "skills.": [
+      222
+    ],
+    "These": [
+      223
+    ],
+    "results": [
+      224
+    ],
+    "have": [
+      225
+    ],
+    "implications": [
+      226
+    ],
+    "hiring,": [
+      229
+    ],
+    "assessment,": [
+      231
+    ],
+    "design": [
+      233
+    ],
+    "hierarchies,": [
+      235
+    ],
+    "evaluation": [
+      238
+    ],
+    "adoption.": [
+      241
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-14T0502Z",
+    "discovered_on": "2026-12-14",
+    "source": "openalex",
+    "facet": "F2",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22generative+AI%22+OR+%22generative+artificial+intelligence%22+OR+%22AI+assistant%22+OR+%22AI+adoption%22+OR+%22human-AI+collaboration%22+OR+%22algorithmic+management%22+OR+%22generative+KI%22+OR+%22k%C3%BCnstliche+Intelligenz%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-30%2Cto_publication_date%3A2026-12-14%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "met",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "unclear"
+    },
+    "facets": [
+      "F2"
+    ],
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Recommend rejection",
+    "reason": "This is a theoretical economic model of a two-tier firm. It asks how generative AI changes the productivity of junior workers and how well their output shows who should be promoted. It then asks how that should change the shape of the hierarchy, the quality of managers and workers' incentives to build skills. Screening left the digital_lever criterion `unclear`, and on a closer reading it tips against inclusion. The problem is a weaker promotion signal and a mismatched hierarchy. The remedy test places the remedy in junior hiring, performance assessment, hierarchy design and how firms decide on AI adoption. Those are HR measures, work design and organisational choices, not a change to the provided digital workplace such as tool reliability, usability, information load or enablement. AI is treated as an abstract productivity shock, not as a property of a tool given to employees. The study also looks at firm-level profit and structure, not at employees' psychological or usage-related experience of the tools. No caution applies. The abstract names no sample, industry or region, because the study is a theoretical model."
+  },
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

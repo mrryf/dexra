@@ -1,0 +1,553 @@
+{
+  "id": "C-W7241580049",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7241580049",
+  "title": "Digital Capabilities and Technology Adoption for Community and Regional Development Performance",
+  "authors": [
+    "Rosyid Nurrohman",
+    "Khairil Anwar",
+    "Tuti Wediawati",
+    "Lailatul Hijrah"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-11-30",
+  "type": "article",
+  "language": "en",
+  "doi": "10.32630/sukowati.v10i2.2305",
+  "url": "https://doi.org/10.32630/sukowati.v10i2.2305",
+  "found_on": "Jurnal Litbang Sukowati Media Penelitian dan Pengembangan",
+  "abstract_inverted_index": {
+    "This": [
+      0,
+      1,
+      54
+    ],
+    "study": [
+      2,
+      55,
+      77
+    ],
+    "examines": [
+      3
+    ],
+    "the": [
+      4,
+      32,
+      57,
+      70,
+      113,
+      128,
+      133,
+      149,
+      196
+    ],
+    "role": [
+      5
+    ],
+    "of": [
+      6,
+      72,
+      112,
+      118,
+      198
+    ],
+    "digital": [
+      7,
+      29,
+      63,
+      80,
+      158,
+      199,
+      223
+    ],
+    "leadership,": [
+      8,
+      81
+    ],
+    "HR": [
+      9,
+      66,
+      82,
+      161,
+      202,
+      227
+    ],
+    "analytics": [
+      10,
+      67,
+      83,
+      162,
+      203,
+      228
+    ],
+    "capability,": [
+      11,
+      84
+    ],
+    "and": [
+      12,
+      48,
+      65,
+      85,
+      94,
+      151,
+      160,
+      172,
+      201,
+      225
+    ],
+    "technology": [
+      13,
+      20,
+      86,
+      97,
+      173,
+      190,
+      193,
+      219
+    ],
+    "readiness": [
+      14,
+      87,
+      176,
+      213
+    ],
+    "in": [
+      15,
+      22,
+      31,
+      43
+    ],
+    "enhancing": [
+      16
+    ],
+    "employee": [
+      17,
+      90,
+      170,
+      183,
+      206
+    ],
+    "performance": [
+      18,
+      171,
+      184
+    ],
+    "through": [
+      19,
+      96
+    ],
+    "adoption": [
+      21,
+      194,
+      220
+    ],
+    "a": [
+      23,
+      106,
+      178
+    ],
+    "regional": [
+      24,
+      73
+    ],
+    "development": [
+      25,
+      74
+    ],
+    "planning": [
+      26
+    ],
+    "agency.": [
+      27
+    ],
+    "Rapid": [
+      28
+    ],
+    "transformation": [
+      30
+    ],
+    "public": [
+      33
+    ],
+    "sector": [
+      34
+    ],
+    "has": [
+      35
+    ],
+    "created": [
+      36
+    ],
+    "significant": [
+      37,
+      165,
+      179
+    ],
+    "challenges": [
+      38
+    ],
+    "for": [
+      39
+    ],
+    "local": [
+      40
+    ],
+    "governments,": [
+      41
+    ],
+    "particularly": [
+      42
+    ],
+    "aligning": [
+      44
+    ],
+    "human": [
+      45
+    ],
+    "resource": [
+      46
+    ],
+    "capabilities": [
+      47
+    ],
+    "leadership": [
+      49,
+      64,
+      159,
+      200,
+      224
+    ],
+    "practices": [
+      50
+    ],
+    "with": [
+      51
+    ],
+    "technological": [
+      52
+    ],
+    "change.": [
+      53
+    ],
+    "addresses": [
+      56
+    ],
+    "limited": [
+      58
+    ],
+    "empirical": [
+      59
+    ],
+    "evidence": [
+      60
+    ],
+    "that": [
+      61,
+      79,
+      157,
+      211
+    ],
+    "integrates": [
+      62
+    ],
+    "capability": [
+      68,
+      163,
+      204
+    ],
+    "within": [
+      69
+    ],
+    "context": [
+      71
+    ],
+    "institutions.": [
+      75
+    ],
+    "The": [
+      76,
+      122,
+      154
+    ],
+    "hypothesizes": [
+      78
+    ],
+    "positively": [
+      88
+    ],
+    "influence": [
+      89,
+      189
+    ],
+    "performance,": [
+      91
+    ],
+    "both": [
+      92,
+      169
+    ],
+    "directly": [
+      93
+    ],
+    "indirectly": [
+      95
+    ],
+    "adoption.": [
+      98,
+      174,
+      191
+    ],
+    "A": [
+      99
+    ],
+    "quantitative": [
+      100
+    ],
+    "research": [
+      101
+    ],
+    "design": [
+      102
+    ],
+    "was": [
+      103,
+      125
+    ],
+    "employed": [
+      104
+    ],
+    "using": [
+      105,
+      127,
+      140
+    ],
+    "survey": [
+      107
+    ],
+    "method": [
+      108
+    ],
+    "involving": [
+      109
+    ],
+    "100": [
+      110
+    ],
+    "employees": [
+      111
+    ],
+    "Regional": [
+      114
+    ],
+    "Development": [
+      115
+    ],
+    "Planning": [
+      116
+    ],
+    "Agency": [
+      117
+    ],
+    "West": [
+      119
+    ],
+    "Kutai": [
+      120
+    ],
+    "Regency.": [
+      121
+    ],
+    "sample": [
+      123
+    ],
+    "size": [
+      124
+    ],
+    "determined": [
+      126
+    ],
+    "Lemeshow": [
+      129
+    ],
+    "formula": [
+      130
+    ],
+    "due": [
+      131
+    ],
+    "to": [
+      132,
+      147,
+      217
+    ],
+    "unknown": [
+      134
+    ],
+    "population": [
+      135
+    ],
+    "size.": [
+      136
+    ],
+    "Data": [
+      137
+    ],
+    "were": [
+      138
+    ],
+    "analyzed": [
+      139
+    ],
+    "Structural": [
+      141
+    ],
+    "Equation": [
+      142
+    ],
+    "Modeling–Partial": [
+      143
+    ],
+    "Least": [
+      144
+    ],
+    "Squares": [
+      145
+    ],
+    "(SEM-PLS)": [
+      146
+    ],
+    "evaluate": [
+      148
+    ],
+    "measurement": [
+      150
+    ],
+    "structural": [
+      152
+    ],
+    "models.": [
+      153
+    ],
+    "results": [
+      155
+    ],
+    "reveal": [
+      156
+    ],
+    "have": [
+      164
+    ],
+    "positive": [
+      166
+    ],
+    "effects": [
+      167,
+      197
+    ],
+    "on": [
+      168,
+      182,
+      205
+    ],
+    "Technology": [
+      175
+    ],
+    "shows": [
+      177
+    ],
+    "direct": [
+      180
+    ],
+    "effect": [
+      181
+    ],
+    "but": [
+      185
+    ],
+    "does": [
+      186
+    ],
+    "not": [
+      187
+    ],
+    "significantly": [
+      188
+    ],
+    "Furthermore,": [
+      192
+    ],
+    "mediates": [
+      195
+    ],
+    "performance.": [
+      207
+    ],
+    "These": [
+      208
+    ],
+    "findings": [
+      209
+    ],
+    "indicate": [
+      210
+    ],
+    "individual": [
+      212
+    ],
+    "alone": [
+      214
+    ],
+    "is": [
+      215
+    ],
+    "insufficient": [
+      216
+    ],
+    "encourage": [
+      218
+    ],
+    "without": [
+      221
+    ],
+    "strong": [
+      222
+    ],
+    "robust": [
+      226
+    ],
+    "systems.": [
+      229
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-14T0502Z",
+    "discovered_on": "2026-12-14",
+    "source": "openalex",
+    "facet": "F5",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22digital+literacy%22+OR+%22digital+skills%22+OR+%22digital+competence%22+OR+%22employee+training%22+OR+%22technology+acceptance%22+OR+%22technology+adoption%22+OR+%22knowledge+management%22+OR+intranet+OR+%22digitale+Kompetenz%22+OR+%22digitale+Kompetenzen%22+OR+Wissensmanagement%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-30%2Cto_publication_date%3A2026-12-14%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "met",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "not_met"
+    },
+    "facets": [
+      "F5"
+    ],
+    "exclusion_signals": [],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

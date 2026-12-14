@@ -1,0 +1,1403 @@
+{
+  "id": "C-W7241975329",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7241975329",
+  "title": "Conversation with AI: How Artificial Intelligence Is Transforming Human Communication",
+  "authors": [
+    "Tomorrow Today Show"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-01",
+  "type": "article",
+  "language": "en",
+  "doi": "10.5281/zenodo.24709395",
+  "url": "https://doi.org/10.5281/zenodo.24709395",
+  "found_on": "Zenodo (CERN European Organization for Nuclear Research)",
+  "abstract_inverted_index": {
+    "Artificial": [
+      0,
+      198,
+      378
+    ],
+    "intelligence": [
+      1,
+      187,
+      566
+    ],
+    "is": [
+      2,
+      37,
+      56,
+      96,
+      208,
+      288,
+      335,
+      354,
+      554,
+      623
+    ],
+    "changing": [
+      3
+    ],
+    "the": [
+      4,
+      98,
+      202,
+      329,
+      375,
+      381,
+      410,
+      470,
+      497,
+      532,
+      543,
+      615,
+      627
+    ],
+    "way": [
+      5
+    ],
+    "people": [
+      6
+    ],
+    "communicate,": [
+      7
+    ],
+    "share": [
+      8
+    ],
+    "information,": [
+      9,
+      44,
+      324,
+      462,
+      576
+    ],
+    "and": [
+      10,
+      41,
+      47,
+      64,
+      81,
+      136,
+      155,
+      170,
+      179,
+      188,
+      214,
+      252,
+      270,
+      281,
+      301,
+      306,
+      356,
+      370,
+      405,
+      434,
+      448,
+      463,
+      474,
+      486,
+      510,
+      527,
+      539,
+      579,
+      602,
+      632
+    ],
+    "interact": [
+      11
+    ],
+    "with": [
+      12,
+      54,
+      78,
+      89,
+      105,
+      130,
+      294,
+      414,
+      420,
+      490,
+      556,
+      559,
+      564
+    ],
+    "technology.": [
+      13
+    ],
+    "From": [
+      14
+    ],
+    "intelligent": [
+      15,
+      124,
+      302
+    ],
+    "chatbots": [
+      16
+    ],
+    "to": [
+      17,
+      60,
+      91,
+      120,
+      161,
+      176,
+      237,
+      457,
+      478,
+      562,
+      572,
+      625
+    ],
+    "virtual": [
+      18
+    ],
+    "assistants,": [
+      19
+    ],
+    "AI-powered": [
+      20,
+      141
+    ],
+    "conversations": [
+      21,
+      538
+    ],
+    "are": [
+      22,
+      144,
+      191,
+      530
+    ],
+    "becoming": [
+      23,
+      192
+    ],
+    "an": [
+      24,
+      493
+    ],
+    "important": [
+      25,
+      228,
+      317,
+      494
+    ],
+    "part": [
+      26
+    ],
+    "of": [
+      27,
+      100,
+      196,
+      201,
+      205,
+      309,
+      331,
+      377,
+      383,
+      412,
+      418,
+      499,
+      534
+    ],
+    "everyday": [
+      28,
+      449
+    ],
+    "life.": [
+      29
+    ],
+    "What": [
+      30,
+      408,
+      553
+    ],
+    "once": [
+      31
+    ],
+    "seemed": [
+      32
+    ],
+    "like": [
+      33
+    ],
+    "a": [
+      34,
+      332
+    ],
+    "futuristic": [
+      35
+    ],
+    "concept": [
+      36
+    ],
+    "now": [
+      38
+    ],
+    "helping": [
+      39,
+      290
+    ],
+    "individuals": [
+      40
+    ],
+    "businesses": [
+      42,
+      165,
+      592
+    ],
+    "find": [
+      43
+    ],
+    "solve": [
+      45
+    ],
+    "problems,": [
+      46
+    ],
+    "complete": [
+      48
+    ],
+    "tasks": [
+      49
+    ],
+    "more": [
+      50,
+      85,
+      425,
+      442,
+      604
+    ],
+    "efficiently.": [
+      51
+    ],
+    "A": [
+      52
+    ],
+    "Conversation": [
+      53,
+      88,
+      104,
+      413,
+      419,
+      489,
+      555,
+      558
+    ],
+    "AI": [
+      55,
+      69,
+      90,
+      106,
+      116,
+      131,
+      160,
+      175,
+      207,
+      233,
+      244,
+      265,
+      287,
+      310,
+      315,
+      363,
+      389,
+      392,
+      421,
+      438,
+      475,
+      491,
+      560,
+      586,
+      590,
+      610,
+      617
+    ],
+    "no": [
+      57
+    ],
+    "longer": [
+      58
+    ],
+    "limited": [
+      59
+    ],
+    "asking": [
+      61
+    ],
+    "simple": [
+      62
+    ],
+    "questions": [
+      63,
+      238
+    ],
+    "receiving": [
+      65
+    ],
+    "automated": [
+      66,
+      297
+    ],
+    "answers.": [
+      67
+    ],
+    "Modern": [
+      68
+    ],
+    "systems": [
+      70,
+      341,
+      439,
+      567
+    ],
+    "can": [
+      71,
+      128,
+      158,
+      166,
+      172,
+      211,
+      235,
+      245,
+      258,
+      266,
+      278
+    ],
+    "understand": [
+      72,
+      92,
+      162,
+      350,
+      460
+    ],
+    "context,": [
+      73
+    ],
+    "generate": [
+      74,
+      577
+    ],
+    "relevant": [
+      75,
+      283
+    ],
+    "responses,": [
+      76,
+      601
+    ],
+    "assist": [
+      77
+    ],
+    "creative": [
+      79
+    ],
+    "thinking,": [
+      80
+    ],
+    "make": [
+      82,
+      464,
+      635
+    ],
+    "digital": [
+      83,
+      125,
+      436
+    ],
+    "interactions": [
+      84
+    ],
+    "convenient.": [
+      86
+    ],
+    "Explore": [
+      87
+    ],
+    "how": [
+      93,
+      185,
+      351,
+      522
+    ],
+    "this": [
+      94
+    ],
+    "technology": [
+      95,
+      456,
+      468
+    ],
+    "shaping": [
+      97,
+      531
+    ],
+    "future": [
+      99,
+      417,
+      533
+    ],
+    "communication.": [
+      101,
+      487,
+      501
+    ],
+    "How": [
+      102,
+      583
+    ],
+    "Is": [
+      103,
+      409
+    ],
+    "Changing": [
+      107
+    ],
+    "Communication?": [
+      108
+    ],
+    "Traditional": [
+      109
+    ],
+    "communication": [
+      110,
+      190,
+      261,
+      293,
+      396,
+      613
+    ],
+    "depends": [
+      111
+    ],
+    "on": [
+      112,
+      249,
+      374,
+      542
+    ],
+    "human": [
+      113,
+      189,
+      368,
+      395,
+      402,
+      500,
+      612,
+      636
+    ],
+    "interaction,": [
+      114
+    ],
+    "while": [
+      115
+    ],
+    "introduces": [
+      117,
+      316
+    ],
+    "new": [
+      118,
+      481
+    ],
+    "ways": [
+      119
+    ],
+    "exchange": [
+      121,
+      575
+    ],
+    "information": [
+      122,
+      213,
+      284,
+      353
+    ],
+    "through": [
+      123,
+      132,
+      224,
+      296,
+      568
+    ],
+    "systems.": [
+      126,
+      304
+    ],
+    "Users": [
+      127,
+      277,
+      348
+    ],
+    "communicate": [
+      129
+    ],
+    "text": [
+      133,
+      569
+    ],
+    "or": [
+      134,
+      222,
+      327,
+      345,
+      570
+    ],
+    "voice": [
+      135,
+      427,
+      571
+    ],
+    "receive": [
+      137,
+      282,
+      580
+    ],
+    "responses": [
+      138,
+      247,
+      320
+    ],
+    "within": [
+      139
+    ],
+    "seconds.": [
+      140
+    ],
+    "conversational": [
+      142,
+      174,
+      206,
+      253,
+      314,
+      340,
+      455,
+      585
+    ],
+    "tools": [
+      143
+    ],
+    "being": [
+      145
+    ],
+    "used": [
+      146
+    ],
+    "across": [
+      147
+    ],
+    "industries,": [
+      148
+    ],
+    "including": [
+      149
+    ],
+    "education,": [
+      150
+    ],
+    "healthcare,": [
+      151
+    ],
+    "customer": [
+      152,
+      168,
+      220,
+      594,
+      606
+    ],
+    "service,": [
+      153
+    ],
+    "entertainment,": [
+      154
+    ],
+    "business.": [
+      156
+    ],
+    "Students": [
+      157
+    ],
+    "use": [
+      159,
+      173,
+      454
+    ],
+    "complex": [
+      163,
+      461
+    ],
+    "subjects,": [
+      164
+    ],
+    "improve": [
+      167,
+      292,
+      593
+    ],
+    "support,": [
+      169,
+      298,
+      595
+    ],
+    "professionals": [
+      171
+    ],
+    "research": [
+      177
+    ],
+    "ideas": [
+      178
+    ],
+    "increase": [
+      180
+    ],
+    "productivity.": [
+      181
+    ],
+    "These": [
+      182
+    ],
+    "developments": [
+      183
+    ],
+    "demonstrate": [
+      184
+    ],
+    "artificial": [
+      186,
+      523,
+      565
+    ],
+    "increasingly": [
+      193,
+      453
+    ],
+    "connected.": [
+      194
+    ],
+    "Benefits": [
+      195
+    ],
+    "Conversational": [
+      197,
+      286,
+      589
+    ],
+    "Intelligence": [
+      199,
+      379
+    ],
+    "One": [
+      200
+    ],
+    "biggest": [
+      203
+    ],
+    "advantages": [
+      204
+    ],
+    "accessibility.": [
+      209
+    ],
+    "People": [
+      210,
+      451
+    ],
+    "access": [
+      212
+    ],
+    "assistance": [
+      215
+    ],
+    "without": [
+      216
+    ],
+    "waiting": [
+      217
+    ],
+    "for": [
+      218,
+      483,
+      506
+    ],
+    "traditional": [
+      219
+    ],
+    "support": [
+      221,
+      271,
+      394
+    ],
+    "searching": [
+      223
+    ],
+    "multiple": [
+      225
+    ],
+    "websites.": [
+      226
+    ],
+    "Some": [
+      227
+    ],
+    "benefits": [
+      229,
+      390
+    ],
+    "include:": [
+      230
+    ],
+    "24/7": [
+      231
+    ],
+    "Availability:": [
+      232
+    ],
+    "assistants": [
+      234
+    ],
+    "respond": [
+      236
+    ],
+    "at": [
+      239
+    ],
+    "any": [
+      240
+    ],
+    "time.": [
+      241
+    ],
+    "Personalized": [
+      242
+    ],
+    "Experiences:": [
+      243
+    ],
+    "adapt": [
+      246
+    ],
+    "based": [
+      248
+    ],
+    "user": [
+      250
+    ],
+    "instructions": [
+      251
+    ],
+    "context.": [
+      254
+    ],
+    "Improved": [
+      255
+    ],
+    "Productivity:": [
+      256
+    ],
+    "Businesses": [
+      257
+    ],
+    "automate": [
+      259,
+      596
+    ],
+    "repetitive": [
+      260,
+      597
+    ],
+    "tasks.": [
+      262
+    ],
+    "Learning": [
+      263
+    ],
+    "Opportunities:": [
+      264
+    ],
+    "explain": [
+      267
+    ],
+    "difficult": [
+      268
+    ],
+    "concepts": [
+      269
+    ],
+    "personalized": [
+      272,
+      435,
+      605
+    ],
+    "learning.": [
+      273
+    ],
+    "Faster": [
+      274
+    ],
+    "Information": [
+      275
+    ],
+    "Access:": [
+      276
+    ],
+    "explore": [
+      279,
+      521
+    ],
+    "topics": [
+      280
+    ],
+    "quickly.": [
+      285
+    ],
+    "also": [
+      289
+    ],
+    "organizations": [
+      291
+    ],
+    "customers": [
+      295
+    ],
+    "multilingual": [
+      299,
+      432
+    ],
+    "assistance,": [
+      300
+    ],
+    "response": [
+      303
+    ],
+    "Challenges": [
+      305
+    ],
+    "Responsible": [
+      307,
+      362
+    ],
+    "Use": [
+      308
+    ],
+    "Despite": [
+      311
+    ],
+    "its": [
+      312
+    ],
+    "advantages,": [
+      313
+    ],
+    "challenges.": [
+      318
+    ],
+    "AI-generated": [
+      319
+    ],
+    "may": [
+      321,
+      342,
+      440,
+      618
+    ],
+    "contain": [
+      322
+    ],
+    "inaccurate": [
+      323
+    ],
+    "reflect": [
+      325
+    ],
+    "biases,": [
+      326
+    ],
+    "misunderstand": [
+      328
+    ],
+    "context": [
+      330
+    ],
+    "conversation.": [
+      333
+    ],
+    "Privacy": [
+      334
+    ],
+    "another": [
+      336
+    ],
+    "major": [
+      337
+    ],
+    "concern": [
+      338
+    ],
+    "because": [
+      339
+    ],
+    "process": [
+      343
+    ],
+    "personal": [
+      344
+    ],
+    "sensitive": [
+      346
+    ],
+    "information.": [
+      347
+    ],
+    "should": [
+      349,
+      393
+    ],
+    "their": [
+      352
+    ],
+    "handled": [
+      355
+    ],
+    "avoid": [
+      357
+    ],
+    "sharing": [
+      358
+    ],
+    "confidential": [
+      359
+    ],
+    "details": [
+      360
+    ],
+    "unnecessarily.": [
+      361
+    ],
+    "development": [
+      364
+    ],
+    "requires": [
+      365
+    ],
+    "transparency,": [
+      366
+    ],
+    "fairness,": [
+      367
+    ],
+    "oversight,": [
+      369
+    ],
+    "accountability.": [
+      371
+    ],
+    "UNESCO's": [
+      372
+    ],
+    "Recommendation": [
+      373
+    ],
+    "Ethics": [
+      376
+    ],
+    "highlights": [
+      380
+    ],
+    "importance": [
+      382
+    ],
+    "ethical": [
+      384
+    ],
+    "principles": [
+      385
+    ],
+    "in": [
+      386,
+      496,
+      614
+    ],
+    "ensuring": [
+      387
+    ],
+    "that": [
+      388,
+      634
+    ],
+    "society.": [
+      391
+    ],
+    "rather": [
+      397
+    ],
+    "than": [
+      398
+    ],
+    "completely": [
+      399
+    ],
+    "replace": [
+      400,
+      611,
+      626
+    ],
+    "genuine": [
+      401
+    ],
+    "relationships,": [
+      403
+    ],
+    "empathy,": [
+      404,
+      630
+    ],
+    "independent": [
+      406
+    ],
+    "thinking.": [
+      407
+    ],
+    "Future": [
+      411
+    ],
+    "AI?": [
+      415,
+      557
+    ],
+    "The": [
+      416
+    ],
+    "will": [
+      422,
+      452,
+      476
+    ],
+    "likely": [
+      423
+    ],
+    "involve": [
+      424
+    ],
+    "natural": [
+      426
+    ],
+    "interactions,": [
+      428
+    ],
+    "improved": [
+      429
+    ],
+    "contextual": [
+      430
+    ],
+    "understanding,": [
+      431
+    ],
+    "communication,": [
+      433,
+      620
+    ],
+    "assistants.": [
+      437
+    ],
+    "become": [
+      441
+    ],
+    "integrated": [
+      443
+    ],
+    "into": [
+      444
+    ],
+    "workplaces,": [
+      445
+    ],
+    "educational": [
+      446
+    ],
+    "platforms,": [
+      447
+    ],
+    "applications.": [
+      450
+    ],
+    "brainstorm": [
+      458
+    ],
+    "ideas,": [
+      459,
+      578
+    ],
+    "better-informed": [
+      465
+    ],
+    "decisions.": [
+      466
+    ],
+    "As": [
+      467
+    ],
+    "advances,": [
+      469
+    ],
+    "relationship": [
+      471
+    ],
+    "between": [
+      472
+    ],
+    "humans": [
+      473
+    ],
+    "continue": [
+      477
+    ],
+    "evolve,": [
+      479
+    ],
+    "creating": [
+      480
+    ],
+    "opportunities": [
+      482,
+      505
+    ],
+    "collaboration,": [
+      484
+    ],
+    "innovation,": [
+      485
+    ],
+    "Conclusion": [
+      488
+    ],
+    "represents": [
+      492
+    ],
+    "step": [
+      495
+    ],
+    "evolution": [
+      498
+    ],
+    "While": [
+      502
+    ],
+    "it": [
+      503,
+      622
+    ],
+    "offers": [
+      504
+    ],
+    "better": [
+      507
+    ],
+    "accessibility,": [
+      508
+    ],
+    "productivity,": [
+      509
+    ],
+    "learning,": [
+      511
+    ],
+    "responsible": [
+      512,
+      528
+    ],
+    "implementation": [
+      513
+    ],
+    "remains": [
+      514
+    ],
+    "essential.": [
+      515
+    ],
+    "At": [
+      516
+    ],
+    "Tomorrow,": [
+      517
+    ],
+    "Today": [
+      518
+    ],
+    "Show,": [
+      519
+    ],
+    "we": [
+      520
+    ],
+    "intelligence,": [
+      524
+    ],
+    "emerging": [
+      525
+    ],
+    "technologies,": [
+      526
+    ],
+    "innovation": [
+      529
+    ],
+    "humanity.": [
+      535
+    ],
+    "Discover": [
+      536
+    ],
+    "forward-thinking": [
+      537
+    ],
+    "fresh": [
+      540
+    ],
+    "perspectives": [
+      541
+    ],
+    "technologies": [
+      544
+    ],
+    "transforming": [
+      545
+    ],
+    "tomorrow,": [
+      546
+    ],
+    "today.": [
+      547
+    ],
+    "Frequently": [
+      548
+    ],
+    "Asked": [
+      549
+    ],
+    "Questions": [
+      550
+    ],
+    "(FAQs)": [
+      551
+    ],
+    "1.": [
+      552
+    ],
+    "refers": [
+      561
+    ],
+    "interacting": [
+      563
+    ],
+    "ask": [
+      573
+    ],
+    "questions,": [
+      574
+    ],
+    "assistance.": [
+      581
+    ],
+    "2.": [
+      582
+    ],
+    "does": [
+      584
+    ],
+    "benefit": [
+      587
+    ],
+    "businesses?": [
+      588
+    ],
+    "helps": [
+      591
+    ],
+    "tasks,": [
+      598
+    ],
+    "provide": [
+      599
+    ],
+    "faster": [
+      600
+    ],
+    "deliver": [
+      603
+    ],
+    "experiences.": [
+      607
+    ],
+    "3.": [
+      608
+    ],
+    "Will": [
+      609
+    ],
+    "future?": [
+      616
+    ],
+    "transform": [
+      619
+    ],
+    "but": [
+      621
+    ],
+    "unlikely": [
+      624
+    ],
+    "emotional": [
+      628
+    ],
+    "connection,": [
+      629
+    ],
+    "creativity,": [
+      631
+    ],
+    "understanding": [
+      633
+    ],
+    "relationships": [
+      637
+    ],
+    "meaningful.": [
+      638
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-14T0502Z",
+    "discovered_on": "2026-12-14",
+    "source": "openalex",
+    "facet": "F2",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22generative+AI%22+OR+%22generative+artificial+intelligence%22+OR+%22AI+assistant%22+OR+%22AI+adoption%22+OR+%22human-AI+collaboration%22+OR+%22algorithmic+management%22+OR+%22generative+KI%22+OR+%22k%C3%BCnstliche+Intelligenz%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-30%2Cto_publication_date%3A2026-12-14%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "not_met",
+      "facet": "met",
+      "impact": "unclear",
+      "digital_lever": "not_met"
+    },
+    "facets": [
+      "F2"
+    ],
+    "exclusion_signals": [],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

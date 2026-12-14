@@ -1,0 +1,626 @@
+{
+  "id": "C-W7241961954",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7241961954",
+  "title": "Human Dignity as a Theoretical-Methodological Category in Management: an Integral Approach and Diagnostic Instrumentation",
+  "authors": [
+    "Н.С. Лукашевич"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-11-30",
+  "type": "article",
+  "language": "en",
+  "doi": "10.34680/beneficium.2026.4(61).74-82",
+  "url": "https://doi.org/10.34680/beneficium.2026.4(61).74-82",
+  "found_on": "Beneficium",
+  "abstract_inverted_index": {
+    "This": [
+      0,
+      118
+    ],
+    "article": [
+      1
+    ],
+    "presents": [
+      2
+    ],
+    "an": [
+      3
+    ],
+    "integral": [
+      4,
+      69,
+      131
+    ],
+    "approach": [
+      5,
+      70,
+      210
+    ],
+    "to": [
+      6,
+      154
+    ],
+    "the": [
+      7,
+      13,
+      16,
+      25,
+      30,
+      51,
+      65,
+      83,
+      87,
+      91,
+      108,
+      112,
+      120,
+      144,
+      167,
+      176,
+      181,
+      187,
+      202,
+      234,
+      238,
+      244,
+      255,
+      266
+    ],
+    "diagnostics": [
+      8
+    ],
+    "of": [
+      9,
+      15,
+      19,
+      24,
+      33,
+      64,
+      82,
+      93,
+      115,
+      122,
+      125,
+      133,
+      146,
+      148,
+      157,
+      166,
+      178,
+      183,
+      206,
+      237,
+      246,
+      258,
+      261,
+      268
+    ],
+    "human": [
+      10
+    ],
+    "dignity": [
+      11,
+      60,
+      75,
+      149,
+      217,
+      262
+    ],
+    "in": [
+      12,
+      50,
+      73,
+      170,
+      265
+    ],
+    "context": [
+      14,
+      267
+    ],
+    "humanistic": [
+      17,
+      66,
+      184,
+      227
+    ],
+    "transformation": [
+      18,
+      270
+    ],
+    "modern": [
+      20
+    ],
+    "management.": [
+      21,
+      273
+    ],
+    "The": [
+      22,
+      130,
+      163,
+      208
+    ],
+    "relevance": [
+      23
+    ],
+    "study": [
+      26,
+      168
+    ],
+    "is": [
+      27,
+      71,
+      76,
+      135,
+      231
+    ],
+    "driven": [
+      28
+    ],
+    "by": [
+      29,
+      45,
+      90,
+      111
+    ],
+    "systemic": [
+      31,
+      80,
+      216
+    ],
+    "crisis": [
+      32
+    ],
+    "traditional": [
+      34,
+      155
+    ],
+    "management": [
+      35
+    ],
+    "models": [
+      36
+    ],
+    "that": [
+      37,
+      151
+    ],
+    "treat": [
+      38
+    ],
+    "humans": [
+      39
+    ],
+    "as": [
+      40,
+      42,
+      44,
+      61,
+      78,
+      251,
+      253
+    ],
+    "resources,": [
+      41
+    ],
+    "well": [
+      43,
+      252
+    ],
+    "a": [
+      46,
+      79,
+      138,
+      199
+    ],
+    "profound": [
+      47
+    ],
+    "value": [
+      48
+    ],
+    "shift": [
+      49
+    ],
+    "labor": [
+      52
+    ],
+    "market": [
+      53
+    ],
+    "toward": [
+      54
+    ],
+    "prioritizing": [
+      55
+    ],
+    "well-being,": [
+      56
+    ],
+    "meaningful": [
+      57
+    ],
+    "work,": [
+      58
+    ],
+    "and": [
+      59,
+      96,
+      100,
+      103,
+      141,
+      160,
+      194,
+      204,
+      222,
+      248,
+      271
+    ],
+    "central": [
+      62
+    ],
+    "concepts": [
+      63
+    ],
+    "paradigm.": [
+      67
+    ],
+    "An": [
+      68
+    ],
+    "proposed": [
+      72
+    ],
+    "which": [
+      74
+    ],
+    "conceptualized": [
+      77
+    ],
+    "property": [
+      81
+    ],
+    "organization,": [
+      84
+    ],
+    "determined,": [
+      85
+    ],
+    "on": [
+      86,
+      107,
+      137
+    ],
+    "one": [
+      88
+    ],
+    "hand,": [
+      89,
+      110
+    ],
+    "congruence": [
+      92,
+      197
+    ],
+    "declared": [
+      94
+    ],
+    "values": [
+      95
+    ],
+    "policies,": [
+      97
+    ],
+    "managerial": [
+      98,
+      220
+    ],
+    "practices": [
+      99
+    ],
+    "leader": [
+      101
+    ],
+    "behavior,": [
+      102
+    ],
+    "subjective": [
+      104
+    ],
+    "perception,": [
+      105
+    ],
+    "and,": [
+      106
+    ],
+    "other": [
+      109
+    ],
+    "balanced": [
+      113
+    ],
+    "realization": [
+      114
+    ],
+    "fundamental": [
+      116
+    ],
+    "strivings.": [
+      117
+    ],
+    "enables": [
+      119
+    ],
+    "identification": [
+      121
+    ],
+    "hidden": [
+      123
+    ],
+    "forms": [
+      124,
+      147,
+      260
+    ],
+    "dehumanization": [
+      126
+    ],
+    "within": [
+      127
+    ],
+    "organizational": [
+      128,
+      172,
+      196
+    ],
+    "systems.": [
+      129
+    ],
+    "index": [
+      132
+    ],
+    "human-centricity": [
+      134
+    ],
+    "based": [
+      136
+    ],
+    "questionnaire": [
+      139
+    ],
+    "survey": [
+      140
+    ],
+    "allows": [
+      142
+    ],
+    "for": [
+      143,
+      201,
+      214,
+      226,
+      243
+    ],
+    "detection": [
+      145
+    ],
+    "violation": [
+      150,
+      263
+    ],
+    "remain": [
+      152
+    ],
+    "inaccessible": [
+      153
+    ],
+    "methods": [
+      156
+    ],
+    "employee": [
+      158
+    ],
+    "satisfaction": [
+      159
+    ],
+    "engagement": [
+      161
+    ],
+    "assessment.": [
+      162
+    ],
+    "theoretical": [
+      164,
+      256
+    ],
+    "significance": [
+      165
+    ],
+    "lies": [
+      169
+    ],
+    "enriching": [
+      171
+    ],
+    "behavior": [
+      173
+    ],
+    "theory": [
+      174,
+      182
+    ],
+    "with": [
+      175,
+      190
+    ],
+    "category": [
+      177
+    ],
+    "dignity,": [
+      179
+    ],
+    "advancing": [
+      180
+    ],
+    "management,": [
+      185
+    ],
+    "complementing": [
+      186
+    ],
+    "Nadler–Tushman": [
+      188
+    ],
+    "model": [
+      189
+    ],
+    "new": [
+      191,
+      259
+    ],
+    "value-normative": [
+      192
+    ],
+    "content,": [
+      193
+    ],
+    "transforming": [
+      195
+    ],
+    "into": [
+      198
+    ],
+    "condition": [
+      200
+    ],
+    "protection": [
+      203
+    ],
+    "promotion": [
+      205
+    ],
+    "dignity.": [
+      207
+    ],
+    "developed": [
+      209
+    ],
+    "can": [
+      211
+    ],
+    "be": [
+      212
+    ],
+    "used": [
+      213
+    ],
+    "diagnosing": [
+      215
+    ],
+    "violations,": [
+      218
+    ],
+    "substantiating": [
+      219
+    ],
+    "decisions,": [
+      221
+    ],
+    "developing": [
+      223
+    ],
+    "long-term": [
+      224
+    ],
+    "strategies": [
+      225
+    ],
+    "transformation.": [
+      228
+    ],
+    "Further": [
+      229
+    ],
+    "research": [
+      230
+    ],
+    "aimed": [
+      232
+    ],
+    "at": [
+      233,
+      254
+    ],
+    "empirical": [
+      235
+    ],
+    "validation": [
+      236
+    ],
+    "diagnostic": [
+      239
+    ],
+    "tool,": [
+      240
+    ],
+    "its": [
+      241
+    ],
+    "adaptation": [
+      242
+    ],
+    "assessment": [
+      245
+    ],
+    "departments": [
+      247
+    ],
+    "project": [
+      249
+    ],
+    "teams,": [
+      250
+    ],
+    "analysis": [
+      257
+    ],
+    "emerging": [
+      264
+    ],
+    "digital": [
+      269
+    ],
+    "algorithmic": [
+      272
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-14T0502Z",
+    "discovered_on": "2026-12-14",
+    "source": "openalex",
+    "facet": "F2",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22generative+AI%22+OR+%22generative+artificial+intelligence%22+OR+%22AI+assistant%22+OR+%22AI+adoption%22+OR+%22human-AI+collaboration%22+OR+%22algorithmic+management%22+OR+%22generative+KI%22+OR+%22k%C3%BCnstliche+Intelligenz%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-30%2Cto_publication_date%3A2026-12-14%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "unclear",
+      "facet": "not_met",
+      "impact": "unclear",
+      "digital_lever": "not_met"
+    },
+    "facets": [],
+    "exclusion_signals": [],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

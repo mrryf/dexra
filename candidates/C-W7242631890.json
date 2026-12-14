@@ -1,0 +1,585 @@
+{
+  "id": "C-W7242631890",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7242631890",
+  "title": "Algorithmic management, AI-driven work design, and digital workers’ well-being: the mediating role of job demands and resources",
+  "authors": [
+    "Y Nhi Do Thi",
+    "Thị Huế Khương",
+    "Huynh Cong Phuong"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-03",
+  "type": "article",
+  "language": "en",
+  "doi": "10.47577/business.v13i.13924",
+  "url": "https://doi.org/10.47577/business.v13i.13924",
+  "found_on": "Technium Business and Management",
+  "abstract_inverted_index": {
+    "Purpose:": [
+      0
+    ],
+    "This": [
+      1,
+      185
+    ],
+    "study": [
+      2,
+      186
+    ],
+    "examines": [
+      3
+    ],
+    "how": [
+      4,
+      225
+    ],
+    "algorithmic": [
+      5
+    ],
+    "management": [
+      6
+    ],
+    "(AM)": [
+      7
+    ],
+    "and": [
+      8,
+      26,
+      52,
+      63,
+      94,
+      107,
+      155,
+      166,
+      170,
+      178,
+      196,
+      230
+    ],
+    "AI-driven": [
+      9
+    ],
+    "work": [
+      10,
+      98,
+      192
+    ],
+    "design": [
+      11,
+      60
+    ],
+    "(AIWD)": [
+      12
+    ],
+    "influence": [
+      13
+    ],
+    "digital": [
+      14,
+      86,
+      92,
+      214
+    ],
+    "workers’": [
+      15
+    ],
+    "well-being": [
+      16,
+      167,
+      179,
+      211
+    ],
+    "through": [
+      17,
+      153,
+      159
+    ],
+    "the": [
+      18,
+      64,
+      173,
+      210
+    ],
+    "parallel": [
+      19,
+      204
+    ],
+    "mediating": [
+      20
+    ],
+    "roles": [
+      21
+    ],
+    "of": [
+      22,
+      42,
+      50,
+      213
+    ],
+    "job": [
+      23,
+      27
+    ],
+    "demands": [
+      24
+    ],
+    "(JD)": [
+      25
+    ],
+    "resources": [
+      28
+    ],
+    "(JR).": [
+      29
+    ],
+    "Drawing": [
+      30
+    ],
+    "on": [
+      31,
+      219,
+      224
+    ],
+    "Job": [
+      32
+    ],
+    "Demands–Resources": [
+      33
+    ],
+    "(JD-R)": [
+      34
+    ],
+    "theory,": [
+      35
+    ],
+    "it": [
+      36
+    ],
+    "distinguishes": [
+      37
+    ],
+    "AM": [
+      38,
+      101,
+      140,
+      165,
+      195
+    ],
+    "as": [
+      39,
+      47,
+      198
+    ],
+    "a": [
+      40,
+      48,
+      128,
+      150,
+      156,
+      203
+    ],
+    "mechanism": [
+      41
+    ],
+    "managerial": [
+      43
+    ],
+    "control": [
+      44
+    ],
+    "from": [
+      45,
+      88
+    ],
+    "AIWD": [
+      46,
+      113,
+      145,
+      177,
+      197
+    ],
+    "process": [
+      49
+    ],
+    "task": [
+      51
+    ],
+    "work-structure": [
+      53
+    ],
+    "transformation.": [
+      54
+    ],
+    "Design/methodology/approach:": [
+      55
+    ],
+    "A": [
+      56
+    ],
+    "quantitative,": [
+      57
+    ],
+    "cross-sectional": [
+      58
+    ],
+    "survey": [
+      59
+    ],
+    "was": [
+      61,
+      102,
+      114,
+      120,
+      168,
+      180
+    ],
+    "employed,": [
+      62
+    ],
+    "proposed": [
+      65
+    ],
+    "relationships": [
+      66
+    ],
+    "were": [
+      67
+    ],
+    "examined": [
+      68
+    ],
+    "using": [
+      69
+    ],
+    "partial": [
+      70
+    ],
+    "least": [
+      71
+    ],
+    "squares": [
+      72
+    ],
+    "structural": [
+      73
+    ],
+    "equation": [
+      74
+    ],
+    "modeling": [
+      75
+    ],
+    "(PLS-SEM)": [
+      76
+    ],
+    "with": [
+      77,
+      105,
+      110,
+      117
+    ],
+    "5,000": [
+      78
+    ],
+    "bootstrap": [
+      79
+    ],
+    "resamples.": [
+      80
+    ],
+    "The": [
+      81,
+      131,
+      161
+    ],
+    "analytical": [
+      82
+    ],
+    "sample": [
+      83
+    ],
+    "comprised": [
+      84
+    ],
+    "638": [
+      85
+    ],
+    "workers": [
+      87
+    ],
+    "platform-based,": [
+      89
+    ],
+    "office-based,": [
+      90
+    ],
+    "knowledge-intensive,": [
+      91
+    ],
+    "technology,": [
+      93
+    ],
+    "remote": [
+      95
+    ],
+    "or": [
+      96
+    ],
+    "hybrid": [
+      97
+    ],
+    "settings.": [
+      99
+    ],
+    "Findings:": [
+      100
+    ],
+    "positively": [
+      103,
+      115
+    ],
+    "associated": [
+      104,
+      109,
+      116
+    ],
+    "JD": [
+      106,
+      119,
+      154,
+      229
+    ],
+    "negatively": [
+      108,
+      121
+    ],
+    "JR,": [
+      111
+    ],
+    "whereas": [
+      112,
+      172
+    ],
+    "both.": [
+      118
+    ],
+    "related": [
+      122
+    ],
+    "to": [
+      123,
+      141,
+      190
+    ],
+    "well-being,": [
+      124
+    ],
+    "while": [
+      125
+    ],
+    "JR": [
+      126
+    ],
+    "showed": [
+      127
+    ],
+    "positive": [
+      129,
+      157
+    ],
+    "relationship.": [
+      130
+    ],
+    "mediation": [
+      132,
+      205
+    ],
+    "analysis": [
+      133
+    ],
+    "revealed": [
+      134
+    ],
+    "two": [
+      135
+    ],
+    "negative": [
+      136,
+      151,
+      169
+    ],
+    "indirect": [
+      137,
+      148
+    ],
+    "pathways": [
+      138
+    ],
+    "linking": [
+      139
+    ],
+    "well-being.": [
+      142
+    ],
+    "In": [
+      143
+    ],
+    "contrast,": [
+      144
+    ],
+    "exhibited": [
+      146
+    ],
+    "opposing": [
+      147
+    ],
+    "pathways:": [
+      149
+    ],
+    "effect": [
+      152,
+      158
+    ],
+    "JR.": [
+      160
+    ],
+    "direct": [
+      162,
+      174
+    ],
+    "relationship": [
+      163,
+      175
+    ],
+    "between": [
+      164,
+      176
+    ],
+    "significant,": [
+      171
+    ],
+    "not": [
+      181,
+      217
+    ],
+    "statistically": [
+      182
+    ],
+    "significant.": [
+      183
+    ],
+    "Originality/value:": [
+      184
+    ],
+    "extends": [
+      187
+    ],
+    "JD-R": [
+      188
+    ],
+    "theory": [
+      189
+    ],
+    "technology-mediated": [
+      191
+    ],
+    "by": [
+      193
+    ],
+    "integrating": [
+      194
+    ],
+    "distinct": [
+      199
+    ],
+    "technological": [
+      200,
+      226
+    ],
+    "antecedents": [
+      201
+    ],
+    "within": [
+      202
+    ],
+    "framework.": [
+      206
+    ],
+    "It": [
+      207
+    ],
+    "demonstrates": [
+      208
+    ],
+    "why": [
+      209
+    ],
+    "consequences": [
+      212
+    ],
+    "transformation": [
+      215
+    ],
+    "depend": [
+      216
+    ],
+    "only": [
+      218
+    ],
+    "technology": [
+      220
+    ],
+    "adoption": [
+      221
+    ],
+    "but": [
+      222
+    ],
+    "also": [
+      223
+    ],
+    "systems": [
+      227
+    ],
+    "reshape": [
+      228
+    ],
+    "resources.": [
+      231
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-14T0502Z",
+    "discovered_on": "2026-12-14",
+    "source": "openalex",
+    "facet": "F2",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22generative+AI%22+OR+%22generative+artificial+intelligence%22+OR+%22AI+assistant%22+OR+%22AI+adoption%22+OR+%22human-AI+collaboration%22+OR+%22algorithmic+management%22+OR+%22generative+KI%22+OR+%22k%C3%BCnstliche+Intelligenz%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-30%2Cto_publication_date%3A2026-12-14%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "met",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "unclear"
+    },
+    "facets": [
+      "F2"
+    ],
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Recommend rejection",
+    "reason": "The study surveys 638 digital workers from platform, office, knowledge-intensive and remote or hybrid settings. It tests whether algorithmic management and AI-driven work design affect well-being by raising job demands or lowering job resources. Work context, facet (F2) and impact (well-being) are met. The digital_lever criterion, which screening left unclear, tips the recommendation. The causes are described as a mechanism of managerial control and a transformation of tasks and work structure, which are management and work design rather than properties of the tools provided. Under the remedy test, a remedy would lie in how work is managed and designed: limiting algorithmic control, or redesigning tasks and resources. That places the study outside the provided digital workplace, even though the cause is technological. Algorithmic management also comes close to the excluded digital monitoring. Two cautions: the abstract names no country, so a cultural-cohort caution cannot be checked. The sample mixes platform workers with office and knowledge workers, so the population is only partly white-collar, but it is not a single industry."
+  },
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

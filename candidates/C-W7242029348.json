@@ -1,0 +1,650 @@
+{
+  "id": "C-W7242029348",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7242029348",
+  "title": "Psychological responses to artificial intelligence in work and AI mediated consumption and the underexplored bridging role of green human resource management",
+  "authors": [
+    "Muhammad Ali",
+    "Līga Peiseniece",
+    "Elīna Miķelsone",
+    "Mustapova Xilolaxon Islamovna",
+    "Suyunova Barno Safarali qizi",
+    "Mehri Vokhidova"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-01",
+  "type": "preprint",
+  "language": "en",
+  "doi": "10.21203/rs.3.rs-11707356/v1",
+  "url": "https://doi.org/10.21203/rs.3.rs-11707356/v1",
+  "found_on": "Research Square",
+  "abstract_inverted_index": {
+    "People": [
+      0
+    ],
+    "meet": [
+      1
+    ],
+    "artificial": [
+      2
+    ],
+    "intelligence": [
+      3
+    ],
+    "(AI)": [
+      4
+    ],
+    "both": [
+      5
+    ],
+    "as": [
+      6,
+      18,
+      158,
+      160,
+      175
+    ],
+    "employees,": [
+      7
+    ],
+    "whose": [
+      8
+    ],
+    "work": [
+      9,
+      121,
+      161,
+      167,
+      225
+    ],
+    "is": [
+      10
+    ],
+    "allocated,": [
+      11
+    ],
+    "evaluated": [
+      12
+    ],
+    "and": [
+      13,
+      17,
+      26,
+      46,
+      56,
+      68,
+      94,
+      101,
+      118,
+      129,
+      135,
+      199,
+      232
+    ],
+    "supported": [
+      14
+    ],
+    "by": [
+      15,
+      23
+    ],
+    "algorithms,": [
+      16
+    ],
+    "consumers,": [
+      19
+    ],
+    "who": [
+      20
+    ],
+    "are": [
+      21,
+      184
+    ],
+    "served": [
+      22
+    ],
+    "chatbots,": [
+      24
+    ],
+    "recommenders": [
+      25
+    ],
+    "service": [
+      27
+    ],
+    "robots,": [
+      28
+    ],
+    "yet": [
+      29
+    ],
+    "the": [
+      30,
+      52
+    ],
+    "psychology": [
+      31
+    ],
+    "of": [
+      32,
+      150,
+      190
+    ],
+    "these": [
+      33,
+      66
+    ],
+    "encounters": [
+      34
+    ],
+    "has": [
+      35,
+      62
+    ],
+    "been": [
+      36
+    ],
+    "studied": [
+      37,
+      185
+    ],
+    "in": [
+      38,
+      92,
+      215
+    ],
+    "separate": [
+      39
+    ],
+    "literatures.": [
+      40
+    ],
+    "This": [
+      41
+    ],
+    "review": [
+      42
+    ],
+    "examines": [
+      43
+    ],
+    "whether": [
+      44,
+      202
+    ],
+    "employees": [
+      45
+    ],
+    "consumers": [
+      47,
+      188
+    ],
+    "respond": [
+      48
+    ],
+    "to": [
+      49,
+      182,
+      226
+    ],
+    "AI": [
+      50,
+      126,
+      183,
+      204
+    ],
+    "through": [
+      51
+    ],
+    "same": [
+      53
+    ],
+    "cognitive,": [
+      54
+    ],
+    "emotional": [
+      55
+    ],
+    "behavioural": [
+      57
+    ],
+    "mechanisms,": [
+      58
+    ],
+    "how": [
+      59
+    ],
+    "far": [
+      60
+    ],
+    "research": [
+      61,
+      103,
+      111,
+      122,
+      234
+    ],
+    "examined": [
+      63
+    ],
+    "transfer": [
+      64
+    ],
+    "between": [
+      65
+    ],
+    "settings,": [
+      67
+    ],
+    "what": [
+      69
+    ],
+    "role": [
+      70
+    ],
+    "green": [
+      71,
+      222
+    ],
+    "human": [
+      72
+    ],
+    "resource": [
+      73
+    ],
+    "management": [
+      74
+    ],
+    "(GHRM)": [
+      75
+    ],
+    "plays.": [
+      76
+    ],
+    "A": [
+      77
+    ],
+    "Scopus": [
+      78
+    ],
+    "search": [
+      79
+    ],
+    "(2015–2026)": [
+      80
+    ],
+    "yielded": [
+      81
+    ],
+    "4,127": [
+      82
+    ],
+    "records;": [
+      83
+    ],
+    "after": [
+      84
+    ],
+    "PRISMA": [
+      85
+    ],
+    "2020": [
+      86
+    ],
+    "screening,": [
+      87
+    ],
+    "3,758": [
+      88
+    ],
+    "studies": [
+      89,
+      154,
+      162,
+      168,
+      195
+    ],
+    "were": [
+      90
+    ],
+    "mapped": [
+      91
+    ],
+    "VOSviewer": [
+      93
+    ],
+    "coded": [
+      95
+    ],
+    "for": [
+      96
+    ],
+    "17": [
+      97
+    ],
+    "constructs,": [
+      98
+    ],
+    "22": [
+      99
+    ],
+    "theories": [
+      100
+    ],
+    "seven": [
+      102,
+      230
+    ],
+    "designs.": [
+      104
+    ],
+    "Keyword": [
+      105
+    ],
+    "mapping": [
+      106
+    ],
+    "reveals": [
+      107
+    ],
+    "two": [
+      108
+    ],
+    "hemispheres:": [
+      109
+    ],
+    "consumer": [
+      110,
+      207
+    ],
+    "centres": [
+      112,
+      123
+    ],
+    "on": [
+      113,
+      124
+    ],
+    "anthropomorphism,": [
+      114
+    ],
+    "social": [
+      115
+    ],
+    "presence,": [
+      116
+    ],
+    "emotion": [
+      117
+    ],
+    "loyalty,": [
+      119
+    ],
+    "whereas": [
+      120,
+      166
+    ],
+    "fairness,": [
+      125
+    ],
+    "anxiety,": [
+      127
+    ],
+    "technostress": [
+      128
+    ],
+    "engagement;": [
+      130
+    ],
+    "trust,": [
+      131
+    ],
+    "transparency,": [
+      132
+    ],
+    "technology": [
+      133
+    ],
+    "acceptance": [
+      134
+    ],
+    "algorithm": [
+      136
+    ],
+    "aversion": [
+      137
+    ],
+    "form": [
+      138
+    ],
+    "a": [
+      139,
+      211,
+      233
+    ],
+    "narrow": [
+      140
+    ],
+    "bridge.": [
+      141
+    ],
+    "Co-citation": [
+      142
+    ],
+    "analysis": [
+      143
+    ],
+    "identifies": [
+      144
+    ],
+    "five": [
+      145
+    ],
+    "intellectual": [
+      146
+    ],
+    "bases,": [
+      147
+    ],
+    "only": [
+      148,
+      193
+    ],
+    "one": [
+      149
+    ],
+    "them": [
+      151
+    ],
+    "shared.": [
+      152
+    ],
+    "Consumer": [
+      153
+    ],
+    "use": [
+      155,
+      169
+    ],
+    "experiments": [
+      156
+    ],
+    "twice": [
+      157
+    ],
+    "often": [
+      159,
+      176
+    ],
+    "(24.2%": [
+      163
+    ],
+    "vs.": [
+      164,
+      178
+    ],
+    "12.0%),": [
+      165
+    ],
+    "longitudinal": [
+      170
+    ],
+    "designs": [
+      171
+    ],
+    "almost": [
+      172
+    ],
+    "four": [
+      173
+    ],
+    "times": [
+      174
+    ],
+    "(12.4%": [
+      177
+    ],
+    "3.3%).": [
+      179
+    ],
+    "Green": [
+      180
+    ],
+    "responses": [
+      181
+    ],
+    "mainly": [
+      186
+    ],
+    "among": [
+      187
+    ],
+    "(78": [
+      189
+    ],
+    "88": [
+      191
+    ],
+    "studies),": [
+      192
+    ],
+    "11": [
+      194
+    ],
+    "(0.3%)": [
+      196
+    ],
+    "address": [
+      197
+    ],
+    "GHRM,": [
+      198
+    ],
+    "none": [
+      200
+    ],
+    "tests": [
+      201
+    ],
+    "workplace": [
+      203
+    ],
+    "experiences": [
+      205
+    ],
+    "shape": [
+      206
+    ],
+    "responses.": [
+      208
+    ],
+    "We": [
+      209
+    ],
+    "propose": [
+      210
+    ],
+    "cross-context": [
+      212
+    ],
+    "appraisal": [
+      213
+    ],
+    "framework": [
+      214
+    ],
+    "which": [
+      216
+    ],
+    "AI-enabled": [
+      217
+    ],
+    "GHRM": [
+      218
+    ],
+    "can": [
+      219
+    ],
+    "link": [
+      220
+    ],
+    "employees'": [
+      221
+    ],
+    "appraisals": [
+      223
+    ],
+    "at": [
+      224
+    ],
+    "sustainable": [
+      227
+    ],
+    "consumption,": [
+      228
+    ],
+    "with": [
+      229
+    ],
+    "propositions": [
+      231
+    ],
+    "agenda.": [
+      235
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-14T0502Z",
+    "discovered_on": "2026-12-14",
+    "source": "openalex",
+    "facet": "F3",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22techno-unreliability%22+OR+%22techno-complexity%22+OR+%22technology+hassles%22+OR+%22technical+difficulties%22+OR+%22technical+problems%22+OR+%22enterprise+software%22+OR+%22IT+support%22+OR+technostress+OR+%22technische+St%C3%B6rungen%22+OR+%22IT-Support%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-30%2Cto_publication_date%3A2026-12-14%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "met",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "unclear"
+    },
+    "facets": [
+      "F2"
+    ],
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Recommend rejection",
+    "reason": "This is a bibliometric review of 3,758 studies. It compares how employees and consumers respond psychologically to AI, and it asks what green human resource management (GHRM) contributes as a link between the two. Work context, facet F2 and impact are met in the work half of the literature. The digital_lever criterion, which screening left unclear, tips the recommendation. About half of the mapped literature concerns consumers, who are outside the scope. The review's own contribution is a framework in which AI-enabled GHRM connects employees' green appraisals at work to sustainable consumption. The remedy test therefore places the lever in an HR programme and policy, not in the digital workplace as provided to employees, and the scope excludes HR programmes and policies. The work-side findings on technostress and AI anxiety are only background mapping. No caution applies: the review has no sample from one industry, no cultural cohort and no single small site."
+  },
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

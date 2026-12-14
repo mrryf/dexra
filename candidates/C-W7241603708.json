@@ -1,0 +1,857 @@
+{
+  "id": "C-W7241603708",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7241603708",
+  "title": "WebComfy Mobile: Zero-Leak Ephemeral-Worker Orchestration and Self-Healing Numerical Guards for In-Browser Mobile Diffusion DAGs",
+  "authors": [
+    "hobby-programmer-5000"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-11-30",
+  "type": "preprint",
+  "language": "en",
+  "doi": "10.5281/zenodo.24690055",
+  "url": "https://doi.org/10.5281/zenodo.24690055",
+  "found_on": "Zenodo (CERN European Organization for Nuclear Research)",
+  "abstract_inverted_index": {
+    "Multi-stage": [
+      0
+    ],
+    "generative": [
+      1,
+      137
+    ],
+    "AI": [
+      2
+    ],
+    "pipelines,": [
+      3
+    ],
+    "such": [
+      4
+    ],
+    "as": [
+      5
+    ],
+    "ComfyUI-style": [
+      6
+    ],
+    "workflows": [
+      7
+    ],
+    "chaining": [
+      8
+    ],
+    "a": [
+      9,
+      135,
+      222,
+      269
+    ],
+    "Small": [
+      10
+    ],
+    "Language": [
+      11
+    ],
+    "Model": [
+      12
+    ],
+    "(SLM),": [
+      13
+    ],
+    "CLIP": [
+      14
+    ],
+    "text": [
+      15
+    ],
+    "encoder,": [
+      16
+    ],
+    "latent": [
+      17
+    ],
+    "diffusion": [
+      18
+    ],
+    "UNet,": [
+      19
+    ],
+    "and": [
+      20,
+      62,
+      108,
+      129,
+      176,
+      191,
+      238,
+      268,
+      300
+    ],
+    "VAE": [
+      21,
+      256
+    ],
+    "decoder,": [
+      22
+    ],
+    "frequently": [
+      23
+    ],
+    "fail": [
+      24
+    ],
+    "inside": [
+      25,
+      288
+    ],
+    "mobile": [
+      26,
+      72,
+      98,
+      110,
+      217
+    ],
+    "web": [
+      27
+    ],
+    "browsers": [
+      28
+    ],
+    "without": [
+      29
+    ],
+    "native": [
+      30
+    ],
+    "app": [
+      31
+    ],
+    "installation.": [
+      32
+    ],
+    "Unlike": [
+      33
+    ],
+    "single-model": [
+      34
+    ],
+    "in-browser": [
+      35
+    ],
+    "LLM": [
+      36
+    ],
+    "engines,": [
+      37
+    ],
+    "heterogeneous": [
+      38
+    ],
+    "Directed": [
+      39
+    ],
+    "Acyclic": [
+      40
+    ],
+    "Graph": [
+      41
+    ],
+    "(DAG)": [
+      42
+    ],
+    "pipelines": [
+      43
+    ],
+    "suffer": [
+      44
+    ],
+    "from": [
+      45,
+      151
+    ],
+    "four": [
+      46
+    ],
+    "compounding": [
+      47
+    ],
+    "systems": [
+      48
+    ],
+    "failures": [
+      49
+    ],
+    "on": [
+      50,
+      97,
+      115,
+      184,
+      210
+    ],
+    "consumer": [
+      51
+    ],
+    "smartphones:": [
+      52
+    ],
+    "(1)": [
+      53
+    ],
+    "linear": [
+      54
+    ],
+    "GPU": [
+      55,
+      172,
+      218,
+      298
+    ],
+    "buffer": [
+      56
+    ],
+    "retention": [
+      57
+    ],
+    "across": [
+      58,
+      234
+    ],
+    "onnxruntime-web": [
+      59
+    ],
+    "session.release()": [
+      60
+    ],
+    "calls": [
+      61
+    ],
+    "non-shrinkable": [
+      63
+    ],
+    "WebAssembly.": [
+      64
+    ],
+    "Memory": [
+      65
+    ],
+    "heaps;": [
+      66
+    ],
+    "(2)": [
+      67
+    ],
+    "the": [
+      68
+    ],
+    "Vocab-Binding": [
+      69
+    ],
+    "Wall,": [
+      70
+    ],
+    "where": [
+      71
+    ],
+    "WebGPU's": [
+      73
+    ],
+    "128": [
+      74
+    ],
+    "MiB": [
+      75,
+      183,
+      212,
+      296,
+      302
+    ],
+    "maxStorageBufferBindingSize": [
+      76
+    ],
+    "rejects": [
+      77
+    ],
+    "smaller-parameter": [
+      78
+    ],
+    "SLMs": [
+      79
+    ],
+    "with": [
+      80,
+      87,
+      200,
+      248,
+      253
+    ],
+    "large": [
+      81
+    ],
+    "vocabularies": [
+      82
+    ],
+    "while": [
+      83
+    ],
+    "accepting": [
+      84
+    ],
+    "larger": [
+      85
+    ],
+    "models": [
+      86
+    ],
+    "compact": [
+      88
+    ],
+    "vocabularies;": [
+      89
+    ],
+    "(3)": [
+      90
+    ],
+    "silent": [
+      91,
+      216
+    ],
+    "driver-level": [
+      92
+    ],
+    "4-bit": [
+      93
+    ],
+    "MatMulNBits": [
+      94
+    ],
+    "numerical": [
+      95
+    ],
+    "corruption": [
+      96
+    ],
+    "Vulkan": [
+      99
+    ],
+    "GPUs": [
+      100
+    ],
+    "that": [
+      101,
+      133,
+      169
+    ],
+    "is": [
+      102
+    ],
+    "masked": [
+      103
+    ],
+    "by": [
+      104,
+      174
+    ],
+    "final": [
+      105
+    ],
+    "LayerNorm": [
+      106
+    ],
+    "statistics;": [
+      107
+    ],
+    "(4)": [
+      109
+    ],
+    "WebKit": [
+      111
+    ],
+    "Jetsam": [
+      112
+    ],
+    "process": [
+      113
+    ],
+    "termination": [
+      114
+    ],
+    "older": [
+      116
+    ],
+    "iOS": [
+      117
+    ],
+    "hardware.": [
+      118
+    ],
+    "We": [
+      119
+    ],
+    "present": [
+      120
+    ],
+    "WebComfy": [
+      121,
+      158,
+      282
+    ],
+    "Mobile,": [
+      122
+    ],
+    "an": [
+      123,
+      162
+    ],
+    "open-source,": [
+      124
+    ],
+    "zero-install": [
+      125
+    ],
+    "browser": [
+      126
+    ],
+    "DAG": [
+      127
+    ],
+    "runtime": [
+      128
+    ],
+    "empirical": [
+      130
+    ],
+    "research": [
+      131
+    ],
+    "lab": [
+      132
+    ],
+    "orchestrates": [
+      134
+    ],
+    "4-network": [
+      136
+    ],
+    "pipeline": [
+      138
+    ],
+    "(SLM": [
+      139
+    ],
+    "->": [
+      140,
+      142,
+      146
+    ],
+    "OpenCLIP-ViT-H": [
+      141
+    ],
+    "1-step": [
+      143
+    ],
+    "SDXS-512-0.9": [
+      144
+    ],
+    "UNet": [
+      145
+    ],
+    "9-tile": [
+      147,
+      254
+    ],
+    "raised-cosine": [
+      148,
+      255
+    ],
+    "TAESD)": [
+      149
+    ],
+    "directly": [
+      150
+    ],
+    "Origin": [
+      152
+    ],
+    "Private": [
+      153
+    ],
+    "File": [
+      154
+    ],
+    "System": [
+      155
+    ],
+    "(OPFS)": [
+      156
+    ],
+    "shards.": [
+      157
+    ],
+    "introduces": [
+      159
+    ],
+    "Policy": [
+      160
+    ],
+    "C,": [
+      161
+    ],
+    "ephemeral": [
+      163,
+      250
+    ],
+    "Dedicated": [
+      164
+    ],
+    "Web": [
+      165
+    ],
+    "Worker": [
+      166
+    ],
+    "isolation": [
+      167
+    ],
+    "strategy": [
+      168
+    ],
+    "reduces": [
+      170
+    ],
+    "peak": [
+      171,
+      297
+    ],
+    "memory": [
+      173,
+      299
+    ],
+    "60.1%-77.8%": [
+      175
+    ],
+    "eliminates": [
+      177
+    ],
+    "inter-stage": [
+      178
+    ],
+    "residual": [
+      179
+    ],
+    "VRAM": [
+      180
+    ],
+    "to": [
+      181
+    ],
+    "0.00": [
+      182,
+      301
+    ],
+    "both": [
+      185
+    ],
+    "desktop": [
+      186
+    ],
+    "(NVIDIA": [
+      187
+    ],
+    "RTX": [
+      188
+    ],
+    "2070": [
+      189
+    ],
+    "Max-Q)": [
+      190
+    ],
+    "real": [
+      192
+    ],
+    "Android": [
+      193,
+      289
+    ],
+    "(Qualcomm": [
+      194
+    ],
+    "Adreno-7xx": [
+      195
+    ],
+    "Chrome": [
+      196,
+      290
+    ],
+    "156": [
+      197
+    ],
+    "Vulkan)": [
+      198
+    ],
+    "hardware": [
+      199
+    ],
+    "only": [
+      201
+    ],
+    "+3.2%": [
+      202
+    ],
+    "end-to-end": [
+      203
+    ],
+    "latency": [
+      204
+    ],
+    "overhead": [
+      205
+    ],
+    "over": [
+      206
+    ],
+    "naive": [
+      207
+    ],
+    "shared-device": [
+      208
+    ],
+    "execution": [
+      209
+    ],
+    "4x32": [
+      211
+    ],
+    "stages.": [
+      213
+    ],
+    "To": [
+      214
+    ],
+    "detect": [
+      215
+    ],
+    "corruption,": [
+      219
+    ],
+    "we": [
+      220
+    ],
+    "introduce": [
+      221
+    ],
+    "prompt-invariant": [
+      223
+    ],
+    "Causal-BOS": [
+      224
+    ],
+    "Cosine": [
+      225
+    ],
+    "Guard": [
+      226
+    ],
+    "(O(1)": [
+      227
+    ],
+    "16-dimensional": [
+      228
+    ],
+    "fingerprint": [
+      229
+    ],
+    "achieving": [
+      230
+    ],
+    "0.0%": [
+      231
+    ],
+    "false": [
+      232
+    ],
+    "positives": [
+      233
+    ],
+    "30": [
+      235
+    ],
+    "diverse": [
+      236
+    ],
+    "prompts": [
+      237
+    ],
+    "100.0%": [
+      239
+    ],
+    "true": [
+      240
+    ],
+    "positive": [
+      241
+    ],
+    "detection": [
+      242
+    ],
+    "against": [
+      243
+    ],
+    "1,000": [
+      244
+    ],
+    "LayerNorm-masked": [
+      245
+    ],
+    "faults)": [
+      246
+    ],
+    "coupled": [
+      247
+    ],
+    "per-stage": [
+      249
+    ],
+    "fallback.": [
+      251
+    ],
+    "Together": [
+      252
+    ],
+    "decoding": [
+      257
+    ],
+    "(-72.4%": [
+      258
+    ],
+    "decode": [
+      259
+    ],
+    "VRAM,": [
+      260
+    ],
+    "1.45x": [
+      261
+    ],
+    "speedup,": [
+      262
+    ],
+    "36.06": [
+      263
+    ],
+    "dB": [
+      264
+    ],
+    "PSNR,": [
+      265
+    ],
+    "0.9883": [
+      266
+    ],
+    "SSIM)": [
+      267
+    ],
+    "mobile-safe": [
+      270
+    ],
+    "(<=6": [
+      271
+    ],
+    "storage": [
+      272
+    ],
+    "buffers)": [
+      273
+    ],
+    "fused": [
+      274
+    ],
+    "W4A16+LoRA": [
+      275
+    ],
+    "WGSL": [
+      276
+    ],
+    "kernel": [
+      277
+    ],
+    "(1.68x": [
+      278
+    ],
+    "desktop,": [
+      279
+    ],
+    "1.24x": [
+      280
+    ],
+    "Adreno-7xx),": [
+      281
+    ],
+    "generates": [
+      283
+    ],
+    "photorealistic": [
+      284
+    ],
+    "512x512": [
+      285
+    ],
+    "images": [
+      286
+    ],
+    "on-device": [
+      287
+    ],
+    "in": [
+      291
+    ],
+    "28.7": [
+      292
+    ],
+    "s": [
+      293
+    ],
+    "at": [
+      294
+    ],
+    "167.37": [
+      295
+    ],
+    "post-run": [
+      303
+    ],
+    "residual.": [
+      304
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-14T0502Z",
+    "discovered_on": "2026-12-14",
+    "source": "openalex",
+    "facet": "F2",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22generative+AI%22+OR+%22generative+artificial+intelligence%22+OR+%22AI+assistant%22+OR+%22AI+adoption%22+OR+%22human-AI+collaboration%22+OR+%22algorithmic+management%22+OR+%22generative+KI%22+OR+%22k%C3%BCnstliche+Intelligenz%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-30%2Cto_publication_date%3A2026-12-14%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "not_met",
+      "facet": "not_met",
+      "impact": "not_met",
+      "digital_lever": "not_met"
+    },
+    "facets": [],
+    "exclusion_signals": [],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

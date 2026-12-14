@@ -1,0 +1,563 @@
+{
+  "id": "C-W7242098490",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7242098490",
+  "title": "Community health worker-mediated digital health interventions for high-risk pregnancy in LMICs: A scoping review of implementation outcomes, sustainability, and equity",
+  "authors": [
+    "Rahul Singh Chowhan",
+    "Sunita Choudhary",
+    "Ramesh Kumar Huda"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-02",
+  "type": "article",
+  "language": "en",
+  "doi": "10.1016/j.cegh.2026.102568",
+  "url": "https://doi.org/10.1016/j.cegh.2026.102568",
+  "found_on": "Clinical Epidemiology and Global Health",
+  "abstract_inverted_index": {
+    "Background": [
+      0
+    ],
+    "Maternal": [
+      1
+    ],
+    "mortality": [
+      2
+    ],
+    "remains": [
+      3,
+      43
+    ],
+    "disproportionately": [
+      4
+    ],
+    "high": [
+      5,
+      139
+    ],
+    "in": [
+      6,
+      60
+    ],
+    "low-": [
+      7
+    ],
+    "and": [
+      8,
+      19,
+      34,
+      41,
+      53,
+      65,
+      68,
+      75,
+      87,
+      105,
+      135,
+      152,
+      168,
+      179,
+      184,
+      196
+    ],
+    "middle-income": [
+      9
+    ],
+    "countries": [
+      10
+    ],
+    "(LMICs),": [
+      11
+    ],
+    "where": [
+      12
+    ],
+    "high-risk": [
+      13
+    ],
+    "pregnancies": [
+      14
+    ],
+    "(HRPs)": [
+      15
+    ],
+    "require": [
+      16
+    ],
+    "community-level": [
+      17
+    ],
+    "detection": [
+      18
+    ],
+    "referral.": [
+      20
+    ],
+    "Digital": [
+      21
+    ],
+    "interventions": [
+      22,
+      59
+    ],
+    "can": [
+      23
+    ],
+    "strengthen": [
+      24
+    ],
+    "community": [
+      25
+    ],
+    "health": [
+      26
+    ],
+    "workers'": [
+      27
+    ],
+    "(CHWs)": [
+      28
+    ],
+    "capacity": [
+      29
+    ],
+    "for": [
+      30,
+      80,
+      95,
+      142
+    ],
+    "HRP": [
+      31,
+      58,
+      96
+    ],
+    "screening,": [
+      32
+    ],
+    "decision-support,": [
+      33
+    ],
+    "follow-up,": [
+      35
+    ],
+    "but": [
+      36
+    ],
+    "its": [
+      37
+    ],
+    "evidence": [
+      38
+    ],
+    "on": [
+      39
+    ],
+    "implementation": [
+      40,
+      48,
+      103,
+      149,
+      190
+    ],
+    "equity": [
+      42,
+      54,
+      108
+    ],
+    "fragmented.": [
+      44
+    ],
+    "Objective": [
+      45
+    ],
+    "To": [
+      46
+    ],
+    "map": [
+      47
+    ],
+    "outcomes,": [
+      49
+    ],
+    "barriers,": [
+      50,
+      181
+    ],
+    "enablers,": [
+      51
+    ],
+    "sustainability,": [
+      52
+    ],
+    "of": [
+      55
+    ],
+    "CHW-mediated": [
+      56
+    ],
+    "digital": [
+      57,
+      93,
+      170,
+      198
+    ],
+    "LMICs.": [
+      61
+    ],
+    "Methods": [
+      62,
+      116
+    ],
+    "Following": [
+      63
+    ],
+    "Arksey": [
+      64
+    ],
+    "O'Malley's": [
+      66
+    ],
+    "framework": [
+      67
+    ],
+    "PRISMA-ScR": [
+      69
+    ],
+    "guidelines,": [
+      70
+    ],
+    "PubMed,": [
+      71
+    ],
+    "Dimensions": [
+      72
+    ],
+    "AI,": [
+      73
+    ],
+    "DOAJ,": [
+      74
+    ],
+    "Google": [
+      76
+    ],
+    "Scholar": [
+      77
+    ],
+    "were": [
+      78,
+      99,
+      172
+    ],
+    "searched": [
+      79
+    ],
+    "empirical": [
+      81
+    ],
+    "studies": [
+      82,
+      124
+    ],
+    "published": [
+      83
+    ],
+    "between": [
+      84
+    ],
+    "January": [
+      85
+    ],
+    "2016": [
+      86
+    ],
+    "September": [
+      88
+    ],
+    "2026": [
+      89
+    ],
+    "involving": [
+      90
+    ],
+    "CHWs": [
+      91
+    ],
+    "using": [
+      92,
+      101,
+      113
+    ],
+    "tools": [
+      94
+    ],
+    "management.": [
+      97
+    ],
+    "Data": [
+      98
+    ],
+    "synthesized": [
+      100
+    ],
+    "Proctor's": [
+      102
+    ],
+    "outcomes": [
+      104
+    ],
+    "the": [
+      106,
+      114
+    ],
+    "PROGRESS-Plus": [
+      107
+    ],
+    "framework.": [
+      109
+    ],
+    "Quality": [
+      110
+    ],
+    "was": [
+      111,
+      156
+    ],
+    "appraised": [
+      112
+    ],
+    "Mixed": [
+      115
+    ],
+    "Appraisal": [
+      117
+    ],
+    "Tool": [
+      118
+    ],
+    "(MMAT,": [
+      119
+    ],
+    "version": [
+      120
+    ],
+    "2018).": [
+      121
+    ],
+    "Results": [
+      122
+    ],
+    "Twelve": [
+      123
+    ],
+    "across": [
+      125
+    ],
+    "six": [
+      126
+    ],
+    "LMICs": [
+      127
+    ],
+    "met": [
+      128
+    ],
+    "inclusion": [
+      129
+    ],
+    "criteria.": [
+      130
+    ],
+    "All": [
+      131
+    ],
+    "reported": [
+      132
+    ],
+    "favorable": [
+      133
+    ],
+    "acceptability": [
+      134
+    ],
+    "feasibility;": [
+      136
+    ],
+    "11": [
+      137
+    ],
+    "demonstrated": [
+      138
+    ],
+    "appropriateness.": [
+      140
+    ],
+    "Evidence": [
+      141
+    ],
+    "adoption": [
+      143
+    ],
+    "(n=10),": [
+      144
+    ],
+    "fidelity": [
+      145
+    ],
+    "(n=9),": [
+      146
+    ],
+    "penetration": [
+      147
+    ],
+    "(n=6),": [
+      148
+    ],
+    "cost": [
+      150
+    ],
+    "(n=3),": [
+      151
+    ],
+    "institutional": [
+      153
+    ],
+    "sustainability": [
+      154
+    ],
+    "(n=3)": [
+      155
+    ],
+    "more": [
+      157
+    ],
+    "variable.": [
+      158
+    ],
+    "Connectivity": [
+      159
+    ],
+    "interruptions,": [
+      160
+    ],
+    "limited": [
+      161
+    ],
+    "device": [
+      162
+    ],
+    "access,": [
+      163
+    ],
+    "technical": [
+      164,
+      194
+    ],
+    "support,": [
+      165,
+      195
+    ],
+    "competing": [
+      166
+    ],
+    "workloads,": [
+      167
+    ],
+    "low": [
+      169
+    ],
+    "literacy": [
+      171,
+      178
+    ],
+    "key": [
+      173
+    ],
+    "barriers.": [
+      174
+    ],
+    "Equity-oriented": [
+      175
+    ],
+    "design": [
+      176
+    ],
+    "mitigated": [
+      177
+    ],
+    "geographic": [
+      180
+    ],
+    "although": [
+      182
+    ],
+    "structural": [
+      183
+    ],
+    "gender-related": [
+      185
+    ],
+    "gaps": [
+      186
+    ],
+    "persisted.": [
+      187
+    ],
+    "Conclusion": [
+      188
+    ],
+    "Sustainable": [
+      189
+    ],
+    "requires": [
+      191
+    ],
+    "health-system": [
+      192
+    ],
+    "integration,": [
+      193
+    ],
+    "equitable": [
+      197
+    ],
+    "access.": [
+      199
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-14T0502Z",
+    "discovered_on": "2026-12-14",
+    "source": "openalex",
+    "facet": "F5",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22digital+literacy%22+OR+%22digital+skills%22+OR+%22digital+competence%22+OR+%22employee+training%22+OR+%22technology+acceptance%22+OR+%22technology+adoption%22+OR+%22knowledge+management%22+OR+intranet+OR+%22digitale+Kompetenz%22+OR+%22digitale+Kompetenzen%22+OR+Wissensmanagement%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-30%2Cto_publication_date%3A2026-12-14%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "not_met",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "unclear"
+    },
+    "facets": [
+      "F3",
+      "F5"
+    ],
+    "exclusion_signals": [
+      "wrong_population"
+    ],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

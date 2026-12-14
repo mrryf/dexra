@@ -1,0 +1,3329 @@
+{
+  "id": "C-W7242270049",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7242270049",
+  "title": "Algorithmic management in food delivery work: a modifiable digital determinant of health",
+  "authors": [
+    "R Dharani",
+    "S. Jeyalakshmi",
+    "S. K. Samyuktha",
+    "J. Catherine Princy"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-02",
+  "type": "article",
+  "language": "en",
+  "doi": "10.3389/fpubh.2026.2007706",
+  "url": "https://doi.org/10.3389/fpubh.2026.2007706",
+  "found_on": "Frontiers in Public Health",
+  "abstract_inverted_index": {
+    "Platform-based": [
+      0
+    ],
+    "food": [
+      1
+    ],
+    "delivery": [
+      2,
+      21,
+      306,
+      406,
+      507,
+      539,
+      629,
+      784,
+      803,
+      920,
+      935,
+      969,
+      1232
+    ],
+    "is": [
+      3,
+      10,
+      203,
+      350,
+      383,
+      703,
+      992,
+      1126,
+      1270,
+      1407
+    ],
+    "not": [
+      4,
+      164,
+      384,
+      597,
+      697,
+      846,
+      1349,
+      1373,
+      1394,
+      1592,
+      1603
+    ],
+    "simply": [
+      5
+    ],
+    "a": [
+      6,
+      50,
+      54,
+      386,
+      401,
+      604,
+      649,
+      798,
+      995,
+      1018,
+      1037,
+      1152,
+      1266,
+      1301,
+      1378,
+      1522,
+      1544
+    ],
+    "digital": [
+      7,
+      55,
+      183,
+      206,
+      684,
+      953,
+      1397,
+      1510,
+      1547
+    ],
+    "convenience.": [
+      8
+    ],
+    "It": [
+      9,
+      171
+    ],
+    "digitally": [
+      11,
+      1560
+    ],
+    "organised": [
+      12,
+      1561
+    ],
+    "work": [
+      13,
+      137,
+      338,
+      492,
+      564,
+      662,
+      672,
+      729,
+      746,
+      776,
+      1001,
+      1139,
+      1223,
+      1505,
+      1516
+    ],
+    "in": [
+      14,
+      336,
+      505,
+      760,
+      786,
+      867,
+      901,
+      1059,
+      1064,
+      1102,
+      1109,
+      1115,
+      1137,
+      1253,
+      1497,
+      1559
+    ],
+    "which": [
+      15,
+      43
+    ],
+    "software": [
+      16,
+      353
+    ],
+    "can": [
+      17,
+      37,
+      179,
+      301,
+      321,
+      647,
+      734,
+      982,
+      1005,
+      1386,
+      1422
+    ],
+    "allocate": [
+      18
+    ],
+    "orders,": [
+      19
+    ],
+    "set": [
+      20,
+      1252
+    ],
+    "expectations,": [
+      22,
+      407
+    ],
+    "monitor": [
+      23,
+      1245
+    ],
+    "performance,": [
+      24
+    ],
+    "calculate": [
+      25
+    ],
+    "rewards": [
+      26,
+      296
+    ],
+    "and": [
+      27,
+      29,
+      80,
+      86,
+      124,
+      144,
+      151,
+      198,
+      213,
+      229,
+      239,
+      244,
+      260,
+      283,
+      294,
+      312,
+      317,
+      333,
+      357,
+      373,
+      429,
+      436,
+      458,
+      476,
+      486,
+      502,
+      529,
+      534,
+      553,
+      569,
+      586,
+      616,
+      628,
+      636,
+      643,
+      654,
+      675,
+      679,
+      688,
+      709,
+      721,
+      739,
+      766,
+      773,
+      790,
+      797,
+      813,
+      834,
+      860,
+      872,
+      881,
+      897,
+      948,
+      976,
+      979,
+      1014,
+      1045,
+      1066,
+      1069,
+      1077,
+      1105,
+      1112,
+      1134,
+      1143,
+      1177,
+      1199,
+      1212,
+      1218,
+      1225,
+      1240,
+      1243,
+      1246,
+      1263,
+      1300,
+      1311,
+      1317,
+      1341,
+      1364,
+      1389,
+      1402,
+      1419,
+      1424,
+      1437,
+      1445,
+      1491,
+      1502,
+      1507,
+      1512,
+      1518,
+      1536,
+      1573,
+      1581,
+      1601,
+      1617
+    ],
+    "penalties,": [
+      28
+    ],
+    "influence": [
+      30,
+      264,
+      1006,
+      1515
+    ],
+    "continued": [
+      31
+    ],
+    "access": [
+      32,
+      421,
+      1291
+    ],
+    "to": [
+      33,
+      66,
+      204,
+      209,
+      214,
+      351,
+      370,
+      412,
+      422,
+      660,
+      893,
+      1055,
+      1127,
+      1131,
+      1163,
+      1448,
+      1466
+    ],
+    "work.": [
+      34,
+      423,
+      1493,
+      1562
+    ],
+    "The": [
+      35,
+      201,
+      223,
+      250,
+      343,
+      380,
+      1189,
+      1404,
+      1430,
+      1595
+    ],
+    "application": [
+      36,
+      394
+    ],
+    "therefore": [
+      38,
+      580
+    ],
+    "become": [
+      39
+    ],
+    "the": [
+      40,
+      273,
+      276,
+      347,
+      393,
+      658,
+      691,
+      839,
+      877,
+      891,
+      959,
+      1078,
+      1094,
+      1195,
+      1345,
+      1357
+    ],
+    "interface": [
+      41
+    ],
+    "through": [
+      42
+    ],
+    "working": [
+      44,
+      814
+    ],
+    "conditions": [
+      45,
+      978
+    ],
+    "are": [
+      46,
+      693,
+      911,
+      971,
+      1393,
+      1417,
+      1591,
+      1597
+    ],
+    "experienced.": [
+      47
+    ],
+    "This": [
+      48,
+      161
+    ],
+    "raises": [
+      49
+    ],
+    "public-health": [
+      51,
+      228,
+      1337,
+      1405
+    ],
+    "question:": [
+      52
+    ],
+    "when": [
+      53,
+      1383
+    ],
+    "system": [
+      56,
+      371,
+      403,
+      1166,
+      1579
+    ],
+    "organises": [
+      57
+    ],
+    "work,": [
+      58
+    ],
+    "how": [
+      59,
+      140,
+      237,
+      426,
+      731,
+      895,
+      1414
+    ],
+    "does": [
+      60,
+      163,
+      845,
+      1348
+    ],
+    "its": [
+      61,
+      1384
+    ],
+    "design": [
+      62,
+      372,
+      1385,
+      1409
+    ],
+    "shape": [
+      63,
+      242,
+      432,
+      1387,
+      1504
+    ],
+    "workers'": [
+      64,
+      148,
+      434
+    ],
+    "exposure": [
+      65,
+      519,
+      536,
+      686,
+      792,
+      915,
+      928,
+      1132
+    ],
+    "health": [
+      67,
+      187,
+      233,
+      243,
+      265,
+      605,
+      610,
+      689,
+      1135,
+      1305,
+      1534,
+      1550,
+      1593
+    ],
+    "risks?": [
+      68
+    ],
+    "Research": [
+      69,
+      134,
+      560,
+      820
+    ],
+    "has": [
+      70,
+      120,
+      520,
+      825,
+      916,
+      929,
+      1051,
+      1070
+    ],
+    "documented": [
+      71,
+      763
+    ],
+    "psychological": [
+      72
+    ],
+    "distress,": [
+      73
+    ],
+    "economic": [
+      74,
+      482,
+      608
+    ],
+    "insecurity,": [
+      75
+    ],
+    "reduced": [
+      76
+    ],
+    "autonomy,": [
+      77,
+      331,
+      1011
+    ],
+    "fatigue,": [
+      78
+    ],
+    "injury": [
+      79,
+      493
+    ],
+    "musculoskeletal": [
+      81,
+      503
+    ],
+    "problems": [
+      82
+    ],
+    "among": [
+      83,
+      126,
+      523,
+      537,
+      556,
+      782,
+      919,
+      932
+    ],
+    "platform": [
+      84,
+      136,
+      563,
+      806,
+      1129,
+      1477
+    ],
+    "workers": [
+      85,
+      638,
+      804,
+      824,
+      910,
+      981,
+      1205,
+      1421
+    ],
+    "food-delivery": [
+      87,
+      128,
+      433,
+      708,
+      758
+    ],
+    "riders": [
+      88,
+      106,
+      129,
+      524,
+      759,
+      921
+    ],
+    "(Vignola": [
+      89,
+      1024
+    ],
+    "et": [
+      90,
+      93,
+      96,
+      99,
+      115,
+      131,
+      158,
+      247,
+      267,
+      340,
+      442,
+      495,
+      509,
+      512,
+      515,
+      526,
+      542,
+      546,
+      573,
+      778,
+      794,
+      817,
+      923,
+      938,
+      962,
+      1025,
+      1028
+    ],
+    "al.,": [
+      91,
+      94,
+      97,
+      100,
+      116,
+      132,
+      159,
+      248,
+      268,
+      341,
+      443,
+      496,
+      510,
+      513,
+      516,
+      527,
+      543,
+      574,
+      779,
+      795,
+      818,
+      924,
+      939,
+      963,
+      1026,
+      1029
+    ],
+    "2023;Jing": [
+      92
+    ],
+    "2023;Useche": [
+      95
+    ],
+    "2025;Alrashidi": [
+      98,
+      511
+    ],
+    "2026).": [
+      101,
+      517,
+      819,
+      854,
+      964
+    ],
+    "Studies": [
+      102,
+      424,
+      1440
+    ],
+    "specifically": [
+      103
+    ],
+    "examining": [
+      104
+    ],
+    "fooddelivery": [
+      105
+    ],
+    "have": [
+      107,
+      488
+    ],
+    "also": [
+      108,
+      590,
+      826
+    ],
+    "linked": [
+      109
+    ],
+    "algorithmic": [
+      110,
+      141,
+      177,
+      808,
+      1000,
+      1541
+    ],
+    "management": [
+      111,
+      178,
+      300,
+      402,
+      1004,
+      1371,
+      1542
+    ],
+    "with": [
+      112,
+      448,
+      491,
+      639,
+      768,
+      1160,
+      1204,
+      1476
+    ],
+    "burnout": [
+      113,
+      125
+    ],
+    "(Dong": [
+      114
+    ],
+    "2025).": [
+      117,
+      133,
+      342,
+      751,
+      887,
+      1030,
+      1122
+    ],
+    "Indian": [
+      118,
+      530,
+      727,
+      822,
+      933,
+      1354
+    ],
+    "research": [
+      119,
+      235,
+      531,
+      725,
+      781
+    ],
+    "reported": [
+      121
+    ],
+    "anxiety,": [
+      122,
+      764
+    ],
+    "depression": [
+      123,
+      765
+    ],
+    "app-based": [
+      127,
+      757
+    ],
+    "(Samal": [
+      130,
+      777
+    ],
+    "on": [
+      135,
+      255,
+      561,
+      726,
+      821,
+      958,
+      1303
+    ],
+    "further": [
+      138
+    ],
+    "describes": [
+      139,
+      730
+    ],
+    "allocation,": [
+      142,
+      427,
+      1506
+    ],
+    "monitoring": [
+      143,
+      332,
+      428,
+      1511
+    ],
+    "performance": [
+      145,
+      430,
+      809,
+      946,
+      1308
+    ],
+    "systems": [
+      146,
+      241,
+      431,
+      1172,
+      1398
+    ],
+    "structure": [
+      147
+    ],
+    "everyday": [
+      149
+    ],
+    "decisions": [
+      150,
+      359,
+      435,
+      1058,
+      1426
+    ],
+    "perceptions": [
+      152
+    ],
+    "of": [
+      153,
+      176,
+      185,
+      346,
+      364,
+      699,
+      755,
+      775,
+      800,
+      829,
+      841,
+      858,
+      879,
+      1022,
+      1081,
+      1549
+    ],
+    "control": [
+      154,
+      285,
+      438
+    ],
+    "(Heiland,": [
+      155,
+      439
+    ],
+    "2025;Huang,": [
+      156,
+      440
+    ],
+    "2023;Won": [
+      157,
+      441
+    ],
+    "2023).": [
+      160,
+      444,
+      544,
+      940,
+      1088
+    ],
+    "Opinion": [
+      162
+    ],
+    "argue": [
+      165
+    ],
+    "that": [
+      166,
+      173,
+      263,
+      404,
+      599,
+      838,
+      909,
+      1351
+    ],
+    "algorithms": [
+      167
+    ],
+    "inevitably": [
+      168
+    ],
+    "cause": [
+      169
+    ],
+    "illness.": [
+      170
+    ],
+    "proposes": [
+      172
+    ],
+    "particular": [
+      174,
+      943
+    ],
+    "forms": [
+      175
+    ],
+    "act": [
+      180
+    ],
+    "as": [
+      181,
+      360,
+      907,
+      994,
+      1377,
+      1543
+    ],
+    "modifiable": [
+      182,
+      1529,
+      1546
+    ],
+    "determinants": [
+      184,
+      252
+    ],
+    "occupational": [
+      186,
+      211,
+      366,
+      501,
+      1388
+    ],
+    "by": [
+      188,
+      1151,
+      1220,
+      1336
+    ],
+    "shaping": [
+      189
+    ],
+    "time": [
+      190,
+      465,
+      1009
+    ],
+    "pressure,": [
+      191,
+      1010
+    ],
+    "workload,": [
+      192,
+      330
+    ],
+    "income": [
+      193,
+      641,
+      1012
+    ],
+    "security,": [
+      194
+    ],
+    "surveillance,": [
+      195
+    ],
+    "rest": [
+      196
+    ],
+    "opportunities": [
+      197
+    ],
+    "worker": [
+      199,
+      334,
+      387,
+      851,
+      1183,
+      1339,
+      1463,
+      1615
+    ],
+    "autonomy.": [
+      200
+    ],
+    "contribution": [
+      202
+    ],
+    "connect": [
+      205
+    ],
+    "work-design": [
+      207
+    ],
+    "choices": [
+      208,
+      1410
+    ],
+    "identifiable": [
+      210
+    ],
+    "exposures": [
+      212,
+      1217
+    ],
+    "propose": [
+      215
+    ],
+    "an": [
+      216,
+      389,
+      600,
+      704
+    ],
+    "operational,": [
+      217
+    ],
+    "worker-participatory": [
+      218
+    ],
+    "Algorithmic": [
+      219,
+      299,
+      1003,
+      1370
+    ],
+    "Health-Impact": [
+      220
+    ],
+    "Assessment": [
+      221,
+      1034
+    ],
+    "(AHIA).": [
+      222
+    ],
+    "digital-determinants": [
+      224
+    ],
+    "perspective": [
+      225
+    ],
+    "complements": [
+      226
+    ],
+    "established": [
+      227,
+      365,
+      1007
+    ],
+    "occupational-health": [
+      230,
+      1257
+    ],
+    "frameworks.": [
+      231
+    ],
+    "Digital": [
+      232,
+      1553
+    ],
+    "governance": [
+      234,
+      374
+    ],
+    "shows": [
+      236
+    ],
+    "technologies": [
+      238
+    ],
+    "data": [
+      240,
+      355,
+      1295,
+      1306,
+      1479,
+      1611
+    ],
+    "equity": [
+      245
+    ],
+    "(Kickbusch": [
+      246,
+      266
+    ],
+    "2021).": [
+      249
+    ],
+    "commercial": [
+      251
+    ],
+    "framework": [
+      253,
+      998
+    ],
+    "focuses": [
+      254
+    ],
+    "corporate": [
+      256
+    ],
+    "practices,": [
+      257
+    ],
+    "market": [
+      258
+    ],
+    "power": [
+      259
+    ],
+    "business": [
+      261
+    ],
+    "models": [
+      262,
+      271
+    ],
+    "2016).": [
+      269
+    ],
+    "Psychosocial": [
+      270
+    ],
+    "explain": [
+      272
+    ],
+    "work-related": [
+      274
+    ],
+    "pathways:": [
+      275
+    ],
+    "Job": [
+      277
+    ],
+    "Demand-Control": [
+      278
+    ],
+    "model": [
+      279
+    ],
+    "links": [
+      280,
+      410
+    ],
+    "high": [
+      281,
+      292
+    ],
+    "demands": [
+      282
+    ],
+    "limited": [
+      284
+    ],
+    "(Karasek,": [
+      286
+    ],
+    "1979),": [
+      287
+    ],
+    "while": [
+      288,
+      498,
+      875,
+      926
+    ],
+    "Effort-Reward": [
+      289
+    ],
+    "Imbalance": [
+      290
+    ],
+    "addresses": [
+      291
+    ],
+    "effort": [
+      293
+    ],
+    "inadequate": [
+      295
+    ],
+    "(Siegrist,": [
+      297
+    ],
+    "1996).": [
+      298
+    ],
+    "intensify": [
+      302
+    ],
+    "these": [
+      303
+    ],
+    "recognised": [
+      304
+    ],
+    "hazards:": [
+      305
+    ],
+    "targets": [
+      307,
+      462,
+      970,
+      1514
+    ],
+    "raise": [
+      308
+    ],
+    "demands,": [
+      309
+    ],
+    "opaque": [
+      310
+    ],
+    "allocation": [
+      311,
+      1453
+    ],
+    "ratings": [
+      313,
+      477,
+      1503
+    ],
+    "may": [
+      314,
+      463,
+      469,
+      480,
+      589,
+      619,
+      656,
+      951,
+      1399
+    ],
+    "reduce": [
+      315
+    ],
+    "control,": [
+      316
+    ],
+    "incentives": [
+      318,
+      468,
+      653
+    ],
+    "or": [
+      319,
+      414,
+      418,
+      473,
+      478,
+      609,
+      633,
+      663,
+      984,
+      989,
+      1154,
+      1173,
+      1185,
+      1277,
+      1325,
+      1380,
+      1454,
+      1462
+    ],
+    "penalties": [
+      320,
+      479,
+      655
+    ],
+    "alter": [
+      322
+    ],
+    "effort-reward": [
+      323
+    ],
+    "relations.": [
+      324
+    ],
+    "A": [
+      325,
+      752
+    ],
+    "systematic": [
+      326,
+      1526
+    ],
+    "review": [
+      327,
+      1239,
+      1283,
+      1318,
+      1572
+    ],
+    "similarly": [
+      328
+    ],
+    "connects": [
+      329
+    ],
+    "outcomes": [
+      335,
+      555,
+      1136,
+      1219,
+      1470
+    ],
+    "gig": [
+      337,
+      728,
+      823
+    ],
+    "(Kadolkar": [
+      339
+    ],
+    "added": [
+      344,
+      1124
+    ],
+    "value": [
+      345,
+      1125
+    ],
+    "digitaldeterminants": [
+      348
+    ],
+    "framing": [
+      349
+    ],
+    "identify": [
+      352,
+      500,
+      1528
+    ],
+    "rules,": [
+      354,
+      1174,
+      1450
+    ],
+    "practices": [
+      356
+    ],
+    "automated": [
+      358,
+      1500
+    ],
+    "adjustable": [
+      361
+    ],
+    "upstream": [
+      362
+    ],
+    "sources": [
+      363
+    ],
+    "exposures,": [
+      367,
+      1530
+    ],
+    "directing": [
+      368
+    ],
+    "attention": [
+      369
+    ],
+    "rather": [
+      375,
+      742
+    ],
+    "than": [
+      376,
+      743,
+      1016
+    ],
+    "individual": [
+      377
+    ],
+    "rider": [
+      378
+    ],
+    "behaviour.": [
+      379
+    ],
+    "relevant": [
+      381,
+      1165
+    ],
+    "distinction": [
+      382
+    ],
+    "whether": [
+      385,
+      968,
+      980,
+      1408,
+      1420
+    ],
+    "uses": [
+      388
+    ],
+    "application,": [
+      390
+    ],
+    "but": [
+      391
+    ],
+    "what": [
+      392
+    ],
+    "does.": [
+      395
+    ],
+    "An": [
+      396,
+      1147
+    ],
+    "ordertransmission": [
+      397
+    ],
+    "app": [
+      398
+    ],
+    "differs": [
+      399
+    ],
+    "from": [
+      400
+    ],
+    "sets": [
+      405
+    ],
+    "monitors": [
+      408
+    ],
+    "movement,": [
+      409
+    ],
+    "earnings": [
+      411
+    ],
+    "acceptance": [
+      413
+    ],
+    "completion,": [
+      415
+    ],
+    "rates": [
+      416
+    ],
+    "workers,": [
+      417,
+      630,
+      635,
+      1532
+    ],
+    "restricts": [
+      419
+    ],
+    "future": [
+      420
+    ],
+    "describe": [
+      425
+    ],
+    "perceived": [
+      437
+    ],
+    "These": [
+      445,
+      594,
+      888
+    ],
+    "rules": [
+      446,
+      1130,
+      1366
+    ],
+    "interact": [
+      447
+    ],
+    "traffic,": [
+      449,
+      612,
+      715
+    ],
+    "weather,": [
+      450,
+      613
+    ],
+    "air": [
+      451,
+      719
+    ],
+    "quality,": [
+      452
+    ],
+    "road": [
+      453,
+      717,
+      960
+    ],
+    "conditions,": [
+      454
+    ],
+    "restaurant": [
+      455
+    ],
+    "waiting": [
+      456
+    ],
+    "times": [
+      457
+    ],
+    "customer": [
+      459
+    ],
+    "interactions.": [
+      460
+    ],
+    "Delivery": [
+      461
+    ],
+    "increase": [
+      464
+    ],
+    "pressure;": [
+      466
+    ],
+    "piecerate": [
+      467
+    ],
+    "encourage": [
+      470
+    ],
+    "longer": [
+      471
+    ],
+    "hours": [
+      472,
+      678,
+      815
+    ],
+    "fewer": [
+      474
+    ],
+    "breaks;": [
+      475
+    ],
+    "create": [
+      481,
+      1017,
+      1411
+    ],
+    "pressure.": [
+      483
+    ],
+    "Income": [
+      484
+    ],
+    "dependence": [
+      485
+    ],
+    "workload": [
+      487,
+      1452
+    ],
+    "been": [
+      489,
+      521,
+      917,
+      930
+    ],
+    "associated": [
+      490
+    ],
+    "(Jing": [
+      494
+    ],
+    "2023),": [
+      497
+    ],
+    "reviews": [
+      499
+    ],
+    "risks": [
+      504,
+      1203,
+      1416,
+      1557
+    ],
+    "last-mile": [
+      506
+    ],
+    "(Useche": [
+      508
+    ],
+    "2026;Xu": [
+      514
+    ],
+    "Heat": [
+      518,
+      914
+    ],
+    "measured": [
+      522,
+      788,
+      931
+    ],
+    "(Jiang": [
+      525,
+      922
+    ],
+    "2024),": [
+      528,
+      925
+    ],
+    "documents": [
+      532
+    ],
+    "particulate-matter": [
+      533,
+      789
+    ],
+    "volatile-organic-compound": [
+      535,
+      791
+    ],
+    "two-wheeler": [
+      538,
+      783,
+      934
+    ],
+    "personnel": [
+      540,
+      785,
+      936
+    ],
+    "(Sekar": [
+      541,
+      793,
+      937
+    ],
+    "Samal": [
+      545
+    ],
+    "al.": [
+      547
+    ],
+    "(2025)": [
+      548
+    ],
+    "report": [
+      549
+    ],
+    "associations": [
+      550,
+      769
+    ],
+    "involving": [
+      551,
+      770
+    ],
+    "dehydration": [
+      552,
+      772
+    ],
+    "mental-health": [
+      554
+    ],
+    "Tamil": [
+      557,
+      761
+    ],
+    "Nadu": [
+      558,
+      762
+    ],
+    "riders.": [
+      559
+    ],
+    "women's": [
+      562
+    ],
+    "highlights": [
+      565
+    ],
+    "gender": [
+      566
+    ],
+    "norms,": [
+      567
+    ],
+    "informality": [
+      568
+    ],
+    "social-reproductive": [
+      570
+    ],
+    "responsibilities": [
+      571,
+      615
+    ],
+    "(Islam": [
+      572
+    ],
+    "2025);": [
+      575,
+      780
+    ],
+    "gender-specific": [
+      576
+    ],
+    "safety": [
+      577,
+      1187
+    ],
+    "concerns": [
+      578,
+      833
+    ],
+    "should": [
+      579,
+      670,
+      966,
+      1157,
+      1169,
+      1250,
+      1280,
+      1313,
+      1372,
+      1441,
+      1471,
+      1485,
+      1608
+    ],
+    "be": [
+      581,
+      648,
+      1178,
+      1251,
+      1331,
+      1368,
+      1374,
+      1472
+    ],
+    "assessed.": [
+      582
+    ],
+    "Vehicle": [
+      583
+    ],
+    "purchase,": [
+      584
+    ],
+    "maintenance": [
+      585
+    ],
+    "fuel": [
+      587
+    ],
+    "costs": [
+      588
+    ],
+    "affect": [
+      591
+    ],
+    "net": [
+      592
+    ],
+    "earnings.": [
+      593
+    ],
+    "pathways": [
+      595,
+      692,
+      1596
+    ],
+    "do": [
+      596,
+      1602
+    ],
+    "prove": [
+      598
+    ],
+    "algorithm": [
+      601
+    ],
+    "independently": [
+      602
+    ],
+    "causes": [
+      603
+    ],
+    "outcome.": [
+      606
+    ],
+    "Pre-existing": [
+      607
+    ],
+    "vulnerabilities,": [
+      611
+    ],
+    "household": [
+      614
+    ],
+    "other": [
+      617,
+      861
+    ],
+    "employment": [
+      618,
+      733
+    ],
+    "confound": [
+      620
+    ],
+    "observed": [
+      621
+    ],
+    "associations.": [
+      622
+    ],
+    "Potential": [
+      623
+    ],
+    "comparators": [
+      624,
+      1490
+    ],
+    "include": [
+      625
+    ],
+    "nonplatform": [
+      626
+    ],
+    "couriers": [
+      627
+    ],
+    "local": [
+      631,
+      974,
+      1259
+    ],
+    "transport": [
+      632
+    ],
+    "service": [
+      634
+    ],
+    "informal": [
+      637,
+      880
+    ],
+    "similar": [
+      640
+    ],
+    "insecurity": [
+      642,
+      738,
+      812
+    ],
+    "outdoor": [
+      644
+    ],
+    "exposure.": [
+      645
+    ],
+    "Flexibility": [
+      646
+    ],
+    "genuine": [
+      650
+    ],
+    "benefit,": [
+      651
+    ],
+    "although": [
+      652
+    ],
+    "constrain": [
+      657
+    ],
+    "ability": [
+      659
+    ],
+    "refuse": [
+      661
+    ],
+    "take": [
+      664
+    ],
+    "breaks.": [
+      665
+    ],
+    "Multi-apping": [
+      666
+    ],
+    "complicates": [
+      667
+    ],
+    "attribution;": [
+      668
+    ],
+    "assessment": [
+      669,
+      997,
+      1600
+    ],
+    "record": [
+      671
+    ],
+    "across": [
+      673
+    ],
+    "platforms": [
+      674,
+      1161
+    ],
+    "examine": [
+      676,
+      1442
+    ],
+    "cumulative": [
+      677,
+      1144
+    ],
+    "workload.": [
+      680
+    ],
+    "Table": [
+      681
+    ],
+    "1": [
+      682
+    ],
+    "separates": [
+      683
+    ],
+    "features,": [
+      685
+    ],
+    "indicators": [
+      687,
+      1316,
+      1590
+    ],
+    "outcomes;": [
+      690
+    ],
+    "hypotheses": [
+      694
+    ],
+    "for": [
+      695,
+      999,
+      1040,
+      1307,
+      1487,
+      1525,
+      1599
+    ],
+    "assessment,": [
+      696
+    ],
+    "claims": [
+      698
+    ],
+    "independent": [
+      700,
+      1148,
+      1298,
+      1342,
+      1605,
+      1613
+    ],
+    "causation.": [
+      701,
+      1606
+    ],
+    "India": [
+      702,
+      859
+    ],
+    "important": [
+      705
+    ],
+    "setting": [
+      706
+    ],
+    "because": [
+      707,
+      945
+    ],
+    "quick-commerce": [
+      710,
+      802
+    ],
+    "services": [
+      711
+    ],
+    "operate": [
+      712,
+      900
+    ],
+    "amid": [
+      713
+    ],
+    "dense": [
+      714
+    ],
+    "variable": [
+      716
+    ],
+    "infrastructure,": [
+      718
+    ],
+    "pollution": [
+      720
+    ],
+    "extreme": [
+      722
+    ],
+    "heat.": [
+      723
+    ],
+    "Peer-reviewed": [
+      724,
+      1047
+    ],
+    "platform-mediated": [
+      732
+    ],
+    "reproduce": [
+      735
+    ],
+    "existing": [
+      736
+    ],
+    "informality,": [
+      737
+    ],
+    "social": [
+      740
+    ],
+    "inequalities": [
+      741
+    ],
+    "automatically": [
+      744
+    ],
+    "formalise": [
+      745
+    ],
+    "(Nair,": [
+      747
+    ],
+    "2022;Katrak": [
+      748
+    ],
+    "&": [
+      749,
+      885,
+      1085,
+      1120
+    ],
+    "Yusifli,": [
+      750,
+      886,
+      1121
+    ],
+    "cross-sectional": [
+      753
+    ],
+    "study": [
+      754,
+      799
+    ],
+    "425": [
+      756
+    ],
+    "burnout,": [
+      767
+    ],
+    "income,": [
+      771
+    ],
+    "place": [
+      774
+    ],
+    "Ghaziabad": [
+      787
+    ],
+    "2023);": [
+      796
+    ],
+    "1,247": [
+      801
+    ],
+    "examined": [
+      805,
+      827,
+      1052
+    ],
+    "reliance,": [
+      807
+    ],
+    "metrics,": [
+      810
+    ],
+    "financial": [
+      811,
+      988
+    ],
+    "(Goswami": [
+      816,
+      961
+    ],
+    "awareness": [
+      828
+    ],
+    "labour": [
+      830,
+      1082,
+      1323
+    ],
+    "legislation,": [
+      831
+    ],
+    "minimum-wage": [
+      832
+    ],
+    "social-security": [
+      835
+    ],
+    "gaps,": [
+      836
+    ],
+    "showing": [
+      837
+    ],
+    "existence": [
+      840
+    ],
+    "formal": [
+      842
+    ],
+    "policy": [
+      843,
+      905
+    ],
+    "provisions": [
+      844
+    ],
+    "necessarily": [
+      847
+    ],
+    "translate": [
+      848,
+      952
+    ],
+    "into": [
+      849,
+      956
+    ],
+    "adequate": [
+      850
+    ],
+    "protection": [
+      852,
+      1080
+    ],
+    "(Jena,": [
+      853
+    ],
+    "Comparative": [
+      855
+    ],
+    "socio-legal": [
+      856
+    ],
+    "analysis": [
+      857,
+      1092,
+      1299
+    ],
+    "South": [
+      862,
+      1116
+    ],
+    "Asian": [
+      863,
+      1117
+    ],
+    "jurisdictions": [
+      864
+    ],
+    "identifies": [
+      865
+    ],
+    "gaps": [
+      866,
+      1108
+    ],
+    "employment-status": [
+      868
+    ],
+    "protections,": [
+      869
+    ],
+    "algorithmicmanagement": [
+      870
+    ],
+    "oversight": [
+      871,
+      1111
+    ],
+    "collective": [
+      873,
+      1113
+    ],
+    "rights,": [
+      874
+    ],
+    "noting": [
+      876
+    ],
+    "persistence": [
+      878
+    ],
+    "precarious": [
+      882
+    ],
+    "arrangements": [
+      883,
+      899,
+      950
+    ],
+    "(Katrak": [
+      884,
+      1119
+    ],
+    "findings": [
+      889
+    ],
+    "support": [
+      890,
+      1537
+    ],
+    "need": [
+      892
+    ],
+    "assess": [
+      894,
+      1216
+    ],
+    "legal": [
+      896,
+      1049
+    ],
+    "welfare": [
+      898,
+      1328
+    ],
+    "practice,": [
+      902
+    ],
+    "without": [
+      903,
+      987
+    ],
+    "treating": [
+      904
+    ],
+    "recognition": [
+      906
+    ],
+    "evidence": [
+      908,
+      1431
+    ],
+    "adequately": [
+      912
+    ],
+    "protected.": [
+      913
+    ],
+    "quantified": [
+      918
+    ],
+    "air-pollution": [
+      927
+    ],
+    "Quick-commerce": [
+      941
+    ],
+    "warrants": [
+      942
+    ],
+    "scrutiny": [
+      944
+    ],
+    "metrics": [
+      947
+    ],
+    "working-hour": [
+      949
+    ],
+    "speed": [
+      954
+    ],
+    "expectations": [
+      955
+    ],
+    "pressure": [
+      957
+    ],
+    "Assessments": [
+      965,
+      1168
+    ],
+    "test": [
+      967
+    ],
+    "realistic": [
+      972,
+      1231
+    ],
+    "under": [
+      973,
+      1480
+    ],
+    "traffic": [
+      975
+    ],
+    "weather": [
+      977
+    ],
+    "pause": [
+      983
+    ],
+    "decline": [
+      985
+    ],
+    "tasks": [
+      986
+    ],
+    "account-related": [
+      990
+    ],
+    "penalties.AHIA": [
+      991
+    ],
+    "proposed": [
+      993,
+      1598
+    ],
+    "health-focused": [
+      996
+    ],
+    "design.": [
+      1002
+    ],
+    "exposures-workload,": [
+      1008
+    ],
+    "security": [
+      1013
+    ],
+    "restrather": [
+      1015
+    ],
+    "wholly": [
+      1019
+    ],
+    "separate": [
+      1020
+    ],
+    "category": [
+      1021
+    ],
+    "risk": [
+      1023
+    ],
+    "2023;Kadolkar": [
+      1027
+    ],
+    "Conventional": [
+      1031
+    ],
+    "Health": [
+      1032,
+      1555
+    ],
+    "Impact": [
+      1033
+    ],
+    "(HIA)": [
+      1035
+    ],
+    "provides": [
+      1036
+    ],
+    "general": [
+      1038
+    ],
+    "process": [
+      1039
+    ],
+    "screening,": [
+      1041
+    ],
+    "scoping,": [
+      1042
+    ],
+    "appraisal,": [
+      1043
+    ],
+    "recommendations": [
+      1044
+    ],
+    "monitoring.": [
+      1046
+    ],
+    "comparative": [
+      1048,
+      1091
+    ],
+    "scholarship": [
+      1050,
+      1347
+    ],
+    "risk-based": [
+      1053
+    ],
+    "approaches": [
+      1054,
+      1101
+    ],
+    "governing": [
+      1056
+    ],
+    "AIdriven": [
+      1057
+    ],
+    "employment,": [
+      1060
+    ],
+    "including": [
+      1061,
+      1141,
+      1230
+    ],
+    "regulatory": [
+      1062,
+      1100,
+      1362
+    ],
+    "developments": [
+      1063
+    ],
+    "Europe": [
+      1065
+    ],
+    "North": [
+      1067
+    ],
+    "America,": [
+      1068
+    ],
+    "identified": [
+      1071
+    ],
+    "tensions": [
+      1072
+    ],
+    "between": [
+      1073
+    ],
+    "fragmented": [
+      1074
+    ],
+    "risk-assessment": [
+      1075
+    ],
+    "frameworks": [
+      1076
+    ],
+    "effective": [
+      1079
+    ],
+    "rights": [
+      1083,
+      1114
+    ],
+    "(Aloisi": [
+      1084
+    ],
+    "De": [
+      1086
+    ],
+    "Stefano,": [
+      1087
+    ],
+    "More": [
+      1089
+    ],
+    "recent": [
+      1090
+    ],
+    "considers": [
+      1093
+    ],
+    "EU": [
+      1095
+    ],
+    "Platform": [
+      1096
+    ],
+    "Work": [
+      1097
+    ],
+    "Directive": [
+      1098
+    ],
+    "alongside": [
+      1099
+    ],
+    "India,": [
+      1103,
+      1321
+    ],
+    "Pakistan": [
+      1104
+    ],
+    "Bangladesh,": [
+      1106
+    ],
+    "identifying": [
+      1107
+    ],
+    "algorithmic-management": [
+      1110
+    ],
+    "settings": [
+      1118
+    ],
+    "AHIA's": [
+      1123
+    ],
+    "link": [
+      1128
+    ],
+    "measures": [
+      1133
+    ],
+    "actual": [
+      1138
+    ],
+    "settings,": [
+      1140
+    ],
+    "environmental": [
+      1142,
+      1213
+    ],
+    "multi-platform": [
+      1145,
+      1492
+    ],
+    "exposures.": [
+      1146
+    ],
+    "team": [
+      1149
+    ],
+    "commissioned": [
+      1150
+    ],
+    "regulator": [
+      1153
+    ],
+    "public": [
+      1155
+    ],
+    "authority": [
+      1156,
+      1363
+    ],
+    "conduct": [
+      1158
+    ],
+    "it,": [
+      1159
+    ],
+    "required": [
+      1162
+    ],
+    "provide": [
+      1164
+    ],
+    "information.": [
+      1167
+    ],
+    "precede": [
+      1170
+    ],
+    "new": [
+      1171
+    ],
+    "recur": [
+      1175
+    ],
+    "periodically,": [
+      1176
+    ],
+    "revisited": [
+      1179
+    ],
+    "after": [
+      1180,
+      1446,
+      1577
+    ],
+    "material": [
+      1181,
+      1578
+    ],
+    "changes,": [
+      1182
+    ],
+    "complaints": [
+      1184
+    ],
+    "serious": [
+      1186
+    ],
+    "signals.": [
+      1188
+    ],
+    "five": [
+      1190
+    ],
+    "steps": [
+      1191
+    ],
+    "are:": [
+      1192
+    ],
+    "(1)": [
+      1193
+    ],
+    "screen": [
+      1194
+    ],
+    "system,": [
+      1196
+    ],
+    "affected": [
+      1197
+    ],
+    "groups": [
+      1198,
+      1464
+    ],
+    "hazards;": [
+      1200
+    ],
+    "(2)": [
+      1201
+    ],
+    "appraise": [
+      1202
+    ],
+    "using": [
+      1206,
+      1255,
+      1304
+    ],
+    "confidential": [
+      1207
+    ],
+    "surveys,": [
+      1208
+    ],
+    "interviews,": [
+      1209
+    ],
+    "operational": [
+      1210,
+      1478
+    ],
+    "records": [
+      1211
+    ],
+    "data;": [
+      1214
+    ],
+    "(3)": [
+      1215
+    ],
+    "gender,": [
+      1221
+    ],
+    "location,": [
+      1222
+    ],
+    "pattern": [
+      1224
+    ],
+    "multi-apping;": [
+      1226
+    ],
+    "(4)": [
+      1227
+    ],
+    "recommend": [
+      1228
+    ],
+    "mitigation,": [
+      1229,
+      1567
+    ],
+    "windows,": [
+      1233
+    ],
+    "protected": [
+      1234
+    ],
+    "rest,": [
+      1235
+    ],
+    "transparent": [
+      1236
+    ],
+    "incentives,": [
+      1237,
+      1451
+    ],
+    "human": [
+      1238,
+      1571
+    ],
+    "non-retaliatory": [
+      1241
+    ],
+    "appeals;": [
+      1242
+    ],
+    "(5)": [
+      1244
+    ],
+    "reassess.": [
+      1247
+    ],
+    "Risk": [
+      1248
+    ],
+    "thresholds": [
+      1249
+    ],
+    "advance": [
+      1254
+    ],
+    "applicable": [
+      1256
+    ],
+    "standards,": [
+      1258
+    ],
+    "baselines,": [
+      1260
+    ],
+    "worker-reported": [
+      1261
+    ],
+    "signals": [
+      1262
+    ],
+    "distributional": [
+      1264
+    ],
+    "differences;": [
+      1265
+    ],
+    "single": [
+      1267
+    ],
+    "universal": [
+      1268
+    ],
+    "score": [
+      1269
+    ],
+    "inappropriate.": [
+      1271
+    ],
+    "Serious": [
+      1272
+    ],
+    "incidents,": [
+      1273
+    ],
+    "sustained": [
+      1274
+    ],
+    "adverse": [
+      1275
+    ],
+    "trends": [
+      1276
+    ],
+    "disproportionate": [
+      1278
+    ],
+    "burdens": [
+      1279
+    ],
+    "trigger": [
+      1281
+    ],
+    "expedited": [
+      1282
+    ],
+    "and,": [
+      1284
+    ],
+    "where": [
+      1285,
+      1474,
+      1499,
+      1509
+    ],
+    "legally": [
+      1286
+    ],
+    "authorised,": [
+      1287
+    ],
+    "corrective": [
+      1288
+    ],
+    "action.": [
+      1289
+    ],
+    "Data": [
+      1290
+    ],
+    "requires": [
+      1292
+    ],
+    "purpose": [
+      1293
+    ],
+    "limitation,": [
+      1294
+    ],
+    "minimisation,": [
+      1296
+    ],
+    "secure": [
+      1297
+    ],
+    "ban": [
+      1302
+    ],
+    "management.": [
+      1309
+    ],
+    "Workers": [
+      1310
+    ],
+    "representatives": [
+      1312
+    ],
+    "help": [
+      1314,
+      1552
+    ],
+    "define": [
+      1315
+    ],
+    "findings.": [
+      1319,
+      1587
+    ],
+    "In": [
+      1320
+    ],
+    "state": [
+      1322
+    ],
+    "departments": [
+      1324
+    ],
+    "state-level": [
+      1326
+    ],
+    "platform-worker": [
+      1327
+    ],
+    "institutions": [
+      1329
+    ],
+    "could": [
+      1330,
+      1459
+    ],
+    "plausible": [
+      1332
+    ],
+    "institutional": [
+      1333
+    ],
+    "anchors,": [
+      1334
+    ],
+    "supported": [
+      1335
+    ],
+    "experts,": [
+      1338
+    ],
+    "organisations": [
+      1340
+    ],
+    "researchers.": [
+      1343
+    ],
+    "However,": [
+      1344
+    ],
+    "cited": [
+      1346
+    ],
+    "establish": [
+      1350,
+      1604
+    ],
+    "any": [
+      1352
+    ],
+    "current": [
+      1353
+    ],
+    "statute": [
+      1355
+    ],
+    "mandates": [
+      1356
+    ],
+    "complete": [
+      1358
+    ],
+    "AHIA": [
+      1359,
+      1520,
+      1607
+    ],
+    "protocol;": [
+      1360
+    ],
+    "explicit": [
+      1361
+    ],
+    "implementation": [
+      1365
+    ],
+    "would": [
+      1367,
+      1551
+    ],
+    "needed.": [
+      1369
+    ],
+    "treated": [
+      1375
+    ],
+    "exclusively": [
+      1376
+    ],
+    "labour-management": [
+      1379
+    ],
+    "efficiency": [
+      1381
+    ],
+    "issue": [
+      1382
+    ],
+    "psychosocial": [
+      1390
+    ],
+    "risks.": [
+      1391
+    ],
+    "Algorithms": [
+      1392
+    ],
+    "inherently": [
+      1395
+    ],
+    "harmful;": [
+      1396
+    ],
+    "improve": [
+      1400
+    ],
+    "coordination": [
+      1401
+    ],
+    "safety.": [
+      1403
+    ],
+    "question": [
+      1406
+    ],
+    "avoidable": [
+      1412
+    ],
+    "risks,": [
+      1413
+    ],
+    "those": [
+      1415
+    ],
+    "distributed,": [
+      1418
+    ],
+    "understand": [
+      1423
+    ],
+    "challenge": [
+      1425
+    ],
+    "affecting": [
+      1427
+    ],
+    "their": [
+      1428
+    ],
+    "conditions.": [
+      1429
+    ],
+    "remains": [
+      1432
+    ],
+    "heterogeneous,": [
+      1433
+    ],
+    "requiring": [
+      1434
+    ],
+    "stronger": [
+      1435
+    ],
+    "longitudinal": [
+      1436
+    ],
+    "intervention": [
+      1438
+    ],
+    "research.": [
+      1439
+    ],
+    "changes": [
+      1443,
+      1580
+    ],
+    "before": [
+      1444
+    ],
+    "modifications": [
+      1447
+    ],
+    "delivery-time": [
+      1449
+    ],
+    "break": [
+      1455
+    ],
+    "policies.": [
+      1456
+    ],
+    "Natural": [
+      1457
+    ],
+    "experiments": [
+      1458
+    ],
+    "compare": [
+      1460
+    ],
+    "locations": [
+      1461
+    ],
+    "exposed": [
+      1465
+    ],
+    "different": [
+      1467
+    ],
+    "rules.": [
+      1468
+    ],
+    "Worker-reported": [
+      1469
+    ],
+    "combined,": [
+      1473
+    ],
+    "feasible,": [
+      1475
+    ],
+    "robust": [
+      1481
+    ],
+    "privacy": [
+      1482
+    ],
+    "safeguards.": [
+      1483,
+      1619
+    ],
+    "Analyses": [
+      1484
+    ],
+    "account": [
+      1486
+    ],
+    "selection,": [
+      1488
+    ],
+    "informal-work": [
+      1489
+    ],
+    "Similar": [
+      1494
+    ],
+    "questions": [
+      1495
+    ],
+    "arise": [
+      1496
+    ],
+    "ride-hailing,": [
+      1498
+    ],
+    "dispatch": [
+      1501
+    ],
+    "warehousing,": [
+      1508
+    ],
+    "productivity": [
+      1513
+    ],
+    "pace": [
+      1517
+    ],
+    "rest.": [
+      1519
+    ],
+    "offers": [
+      1521
+    ],
+    "practical": [
+      1523
+    ],
+    "proposal": [
+      1524
+    ],
+    "assessment:": [
+      1527
+    ],
+    "involve": [
+      1531
+    ],
+    "evaluate": [
+      1533
+    ],
+    "consequences": [
+      1535
+    ],
+    "preventive": [
+      1538
+    ],
+    "changes.": [
+      1539
+    ],
+    "Treating": [
+      1540
+    ],
+    "potentially": [
+      1545
+    ],
+    "determinant": [
+      1548
+    ],
+    "Public": [
+      1554
+    ],
+    "address": [
+      1556
+    ],
+    "embedded": [
+      1558
+    ],
+    "4.": [
+      1563
+    ],
+    "Recommend": [
+      1564
+    ],
+    "action": [
+      1565
+    ],
+    "Specify": [
+      1566
+    ],
+    "responsible": [
+      1568
+    ],
+    "actors,": [
+      1569
+    ],
+    "timelines,": [
+      1570
+    ],
+    "appeal": [
+      1574
+    ],
+    "routes.": [
+      1575
+    ],
+    "Repeat": [
+      1576
+    ],
+    "at": [
+      1582
+    ],
+    "defined": [
+      1583
+    ],
+    "intervals;": [
+      1584
+    ],
+    "publish": [
+      1585
+    ],
+    "non-identifying": [
+      1586
+    ],
+    "Note:": [
+      1588
+    ],
+    "Exposure": [
+      1589
+    ],
+    "outcomes.": [
+      1594
+    ],
+    "use": [
+      1609
+    ],
+    "purpose-limited": [
+      1610
+    ],
+    "access,": [
+      1612
+    ],
+    "analysis,": [
+      1614
+    ],
+    "participation": [
+      1616
+    ],
+    "non-retaliation": [
+      1618
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-14T0502Z",
+    "discovered_on": "2026-12-14",
+    "source": "openalex",
+    "facet": "F1",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22digital+workplace%22+OR+%22digital+work%22+OR+%22digitalization+of+work%22+OR+%22workplace+digitalization%22+OR+%22workplace+digitization%22+OR+%22digital+employee+experience%22+OR+%22digitaler+Arbeitsplatz%22+OR+%22digitale+Arbeit%22+OR+%22Digitalisierung+der+Arbeit%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-30%2Cto_publication_date%3A2026-12-14%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "not_met",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "not_met"
+    },
+    "facets": [
+      "F1",
+      "F2"
+    ],
+    "exclusion_signals": [
+      "wrong_population",
+      "physical_effects"
+    ],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

@@ -1,0 +1,428 @@
+{
+  "id": "C-W7242690900",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7242690900",
+  "title": "การคุ้มครองลูกจ้างจากการนำเทคโนโลยีปัญญาประดิษฐ์ (AI) มาใช้ทดแทนแรงงานมนุษย์",
+  "authors": [
+    "Praphasri Buasawan",
+    "Pramote Jarunil",
+    "Mallika Pinijchan",
+    "Praewpan Laipanya"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-03",
+  "type": "article",
+  "language": "en",
+  "doi": null,
+  "url": "https://so08.tci-thaijo.org/index.php/dpssj/article/view/7442",
+  "found_on": "Doctor of Philosophy in Social Sciences Journal",
+  "abstract_inverted_index": {
+    "This": [
+      0,
+      137
+    ],
+    "article": [
+      1
+    ],
+    "examines": [
+      2
+    ],
+    "the": [
+      3,
+      11,
+      22,
+      49,
+      52,
+      73,
+      118,
+      150
+    ],
+    "concepts,": [
+      4
+    ],
+    "legal": [
+      5,
+      97,
+      115
+    ],
+    "principles,": [
+      6
+    ],
+    "and": [
+      7,
+      31,
+      36,
+      54,
+      61,
+      70,
+      90,
+      99,
+      125,
+      132,
+      143,
+      149
+    ],
+    "policies": [
+      8
+    ],
+    "relating": [
+      9
+    ],
+    "to": [
+      10,
+      17,
+      87,
+      135
+    ],
+    "use": [
+      12
+    ],
+    "of": [
+      13,
+      51,
+      72,
+      112,
+      120,
+      152
+    ],
+    "artificial": [
+      14
+    ],
+    "intelligence": [
+      15
+    ],
+    "(AI)": [
+      16
+    ],
+    "replace": [
+      18
+    ],
+    "human": [
+      19
+    ],
+    "labor,": [
+      20
+    ],
+    "analyzes": [
+      21
+    ],
+    "problems": [
+      23
+    ],
+    "faced": [
+      24
+    ],
+    "by": [
+      25,
+      47
+    ],
+    "employees": [
+      26,
+      84
+    ],
+    "dismissed": [
+      27,
+      85
+    ],
+    "for": [
+      28,
+      34
+    ],
+    "this": [
+      29
+    ],
+    "reason": [
+      30
+    ],
+    "proposes": [
+      32
+    ],
+    "measures": [
+      33
+    ],
+    "protecting": [
+      35
+    ],
+    "remedying": [
+      37
+    ],
+    "affected": [
+      38
+    ],
+    "employees.": [
+      39
+    ],
+    "The": [
+      40,
+      64,
+      103
+    ],
+    "researchers": [
+      41,
+      104
+    ],
+    "used": [
+      42
+    ],
+    "a": [
+      43,
+      107,
+      121,
+      141
+    ],
+    "documentary": [
+      44
+    ],
+    "research": [
+      45
+    ],
+    "method": [
+      46
+    ],
+    "comparing": [
+      48
+    ],
+    "principles": [
+      50
+    ],
+    "ILO": [
+      53
+    ],
+    "OECD": [
+      55
+    ],
+    "together": [
+      56
+    ],
+    "with": [
+      57
+    ],
+    "foreign": [
+      58
+    ],
+    "labor": [
+      59
+    ],
+    "laws": [
+      60
+    ],
+    "Thai": [
+      62
+    ],
+    "law.": [
+      63
+    ],
+    "study": [
+      65
+    ],
+    "finds": [
+      66
+    ],
+    "that": [
+      67
+    ],
+    "Sections": [
+      68
+    ],
+    "121": [
+      69
+    ],
+    "122": [
+      71
+    ],
+    "Labour": [
+      74
+    ],
+    "Protection": [
+      75
+    ],
+    "Act": [
+      76
+    ],
+    "B.E.2541": [
+      77
+    ],
+    "(as": [
+      78
+    ],
+    "amended)": [
+      79
+    ],
+    "do": [
+      80
+    ],
+    "not": [
+      81
+    ],
+    "specifically": [
+      82
+    ],
+    "protect": [
+      83
+    ],
+    "due": [
+      86
+    ],
+    "AI": [
+      88
+    ],
+    "adoption,": [
+      89
+    ],
+    "identifies": [
+      91
+    ],
+    "three": [
+      92
+    ],
+    "key": [
+      93
+    ],
+    "problems:": [
+      94
+    ],
+    "policy": [
+      95,
+      113
+    ],
+    "gaps,": [
+      96
+    ],
+    "gaps": [
+      98
+    ],
+    "inadequate": [
+      100
+    ],
+    "remedial": [
+      101,
+      126
+    ],
+    "measures.": [
+      102
+    ],
+    "therefore": [
+      105
+    ],
+    "propose": [
+      106
+    ],
+    "three-pillar": [
+      108
+    ],
+    "reform": [
+      109,
+      116,
+      127
+    ],
+    "framework": [
+      110,
+      138
+    ],
+    "consisting": [
+      111
+    ],
+    "reform,": [
+      114
+    ],
+    "through": [
+      117
+    ],
+    "addition": [
+      119
+    ],
+    "new": [
+      122
+    ],
+    "Section": [
+      123
+    ],
+    "121/1": [
+      124
+    ],
+    "based": [
+      128
+    ],
+    "on": [
+      129
+    ],
+    "workforce": [
+      130
+    ],
+    "reskilling": [
+      131
+    ],
+    "upskilling": [
+      133
+    ],
+    "prior": [
+      134
+    ],
+    "dismissal.": [
+      136
+    ],
+    "could": [
+      139
+    ],
+    "create": [
+      140
+    ],
+    "fair": [
+      142
+    ],
+    "sustainable": [
+      144
+    ],
+    "balance": [
+      145
+    ],
+    "between": [
+      146
+    ],
+    "technological": [
+      147
+    ],
+    "advancement": [
+      148
+    ],
+    "protection": [
+      151
+    ],
+    "workers'": [
+      153
+    ],
+    "rights.": [
+      154
+    ]
+  },
+  "no_doi": true,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-14T0502Z",
+    "discovered_on": "2026-12-14",
+    "source": "openalex",
+    "facet": "F2",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22generative+AI%22+OR+%22generative+artificial+intelligence%22+OR+%22AI+assistant%22+OR+%22AI+adoption%22+OR+%22human-AI+collaboration%22+OR+%22algorithmic+management%22+OR+%22generative+KI%22+OR+%22k%C3%BCnstliche+Intelligenz%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-30%2Cto_publication_date%3A2026-12-14%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "unclear",
+      "facet": "met",
+      "impact": "not_met",
+      "digital_lever": "not_met"
+    },
+    "facets": [
+      "F2"
+    ],
+    "exclusion_signals": [],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

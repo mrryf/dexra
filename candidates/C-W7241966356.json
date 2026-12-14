@@ -1,0 +1,777 @@
+{
+  "id": "C-W7241966356",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7241966356",
+  "title": "Artificial Intelligence and Borrower’s Creditworthiness Assessment: Individual Acceptance Model",
+  "authors": [
+    "Kaoutar Tafali",
+    "Marouane Bejjaj",
+    "Taoufik Benkaraache"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-01",
+  "type": "article",
+  "language": "en",
+  "doi": "10.57675/imist.prsm/ijist-v10i3.366",
+  "url": "https://doi.org/10.57675/imist.prsm/ijist-v10i3.366",
+  "found_on": "International Journal of Information Science and Technology",
+  "abstract_inverted_index": {
+    "The": [
+      0,
+      21,
+      69,
+      154
+    ],
+    "banking": [
+      1
+    ],
+    "industry": [
+      2
+    ],
+    "has": [
+      3,
+      246
+    ],
+    "long": [
+      4
+    ],
+    "adopted": [
+      5
+    ],
+    "technological": [
+      6
+    ],
+    "innovations": [
+      7
+    ],
+    "to": [
+      8,
+      40,
+      51,
+      91,
+      114,
+      131,
+      200,
+      236,
+      281,
+      286
+    ],
+    "streamline": [
+      9
+    ],
+    "operations,": [
+      10
+    ],
+    "enhance": [
+      11
+    ],
+    "customer": [
+      12
+    ],
+    "experiences,": [
+      13
+    ],
+    "and": [
+      14,
+      84,
+      116,
+      143,
+      149,
+      183,
+      193,
+      208,
+      215,
+      257,
+      288
+    ],
+    "optimize": [
+      15
+    ],
+    "risk": [
+      16
+    ],
+    "management": [
+      17
+    ],
+    "including": [
+      18
+    ],
+    "credit": [
+      19,
+      90,
+      111,
+      169,
+      242,
+      310
+    ],
+    "risk.": [
+      20
+    ],
+    "creditworthiness": [
+      22
+    ],
+    "assessment": [
+      23
+    ],
+    "of": [
+      24,
+      32,
+      43,
+      71,
+      95,
+      147,
+      151,
+      166,
+      190,
+      252,
+      274
+    ],
+    "borrowers": [
+      25,
+      264
+    ],
+    "is": [
+      26,
+      106,
+      128,
+      279
+    ],
+    "being": [
+      27
+    ],
+    "reshaped": [
+      28
+    ],
+    "by": [
+      29,
+      56,
+      305
+    ],
+    "the": [
+      30,
+      41,
+      125,
+      138,
+      144,
+      163,
+      187,
+      191,
+      206,
+      219,
+      233,
+      241,
+      250,
+      272,
+      290
+    ],
+    "power": [
+      31
+    ],
+    "Artificial": [
+      33
+    ],
+    "Intelligence": [
+      34
+    ],
+    "(AI).": [
+      35
+    ],
+    "Credit": [
+      36
+    ],
+    "scoring,": [
+      37
+    ],
+    "which": [
+      38,
+      260
+    ],
+    "refers": [
+      39
+    ],
+    "process": [
+      42
+    ],
+    "evaluating": [
+      44
+    ],
+    "a": [
+      45,
+      53,
+      57,
+      92,
+      133,
+      223,
+      283,
+      306
+    ],
+    "borrower’s": [
+      46
+    ],
+    "creditworthiness—that": [
+      47
+    ],
+    "is,": [
+      48
+    ],
+    "their": [
+      49
+    ],
+    "ability": [
+      50
+    ],
+    "repay": [
+      52
+    ],
+    "loan": [
+      54,
+      258
+    ],
+    "granted": [
+      55
+    ],
+    "lender—is": [
+      58
+    ],
+    "increasingly": [
+      59
+    ],
+    "relying": [
+      60
+    ],
+    "on": [
+      61,
+      104,
+      137
+    ],
+    "alternative": [
+      62,
+      73
+    ],
+    "data": [
+      63,
+      67,
+      74
+    ],
+    "rather": [
+      64
+    ],
+    "than": [
+      65
+    ],
+    "traditional": [
+      66
+    ],
+    "sources.": [
+      68
+    ],
+    "analysis": [
+      70
+    ],
+    "these": [
+      72
+    ],
+    "(e.g.,": [
+      75
+    ],
+    "public": [
+      76
+    ],
+    "records,": [
+      77
+    ],
+    "utility": [
+      78
+    ],
+    "bill": [
+      79
+    ],
+    "payments,": [
+      80
+    ],
+    "social": [
+      81
+    ],
+    "media": [
+      82
+    ],
+    "activity": [
+      83
+    ],
+    "Online": [
+      85
+    ],
+    "purchase": [
+      86
+    ],
+    "behavior)": [
+      87
+    ],
+    "helps": [
+      88
+    ],
+    "extend": [
+      89
+    ],
+    "larger": [
+      93
+    ],
+    "number": [
+      94
+    ],
+    "applicants,": [
+      96,
+      259
+    ],
+    "thereby": [
+      97
+    ],
+    "promoting": [
+      98
+    ],
+    "financial": [
+      99
+    ],
+    "inclusion.": [
+      100
+    ],
+    "Even": [
+      101
+    ],
+    "though": [
+      102
+    ],
+    "research": [
+      103
+    ],
+    "AI": [
+      105,
+      118,
+      167,
+      275
+    ],
+    "expanding,": [
+      107
+    ],
+    "studies": [
+      108
+    ],
+    "examining": [
+      109
+    ],
+    "bank": [
+      110
+    ],
+    "professionals’": [
+      112
+    ],
+    "intention": [
+      113,
+      235
+    ],
+    "accept": [
+      115
+    ],
+    "use": [
+      117,
+      237,
+      282
+    ],
+    "remain": [
+      119
+    ],
+    "limited.": [
+      120
+    ],
+    "To": [
+      121
+    ],
+    "fill": [
+      122
+    ],
+    "this": [
+      123,
+      238
+    ],
+    "gap,": [
+      124
+    ],
+    "actual": [
+      126
+    ],
+    "study": [
+      127,
+      296
+    ],
+    "an": [
+      129
+    ],
+    "attempt": [
+      130
+    ],
+    "develop": [
+      132
+    ],
+    "theoretical": [
+      134,
+      292
+    ],
+    "model": [
+      135,
+      156,
+      221
+    ],
+    "based": [
+      136
+    ],
+    "Technology": [
+      139,
+      152
+    ],
+    "Acceptance": [
+      140,
+      148
+    ],
+    "Model": [
+      141
+    ],
+    "(TAM)": [
+      142
+    ],
+    "Unified": [
+      145
+    ],
+    "Theory": [
+      146
+    ],
+    "Use": [
+      150,
+      201
+    ],
+    "(UTAUT).": [
+      153
+    ],
+    "developed": [
+      155
+    ],
+    "integrates": [
+      157
+    ],
+    "multiple": [
+      158
+    ],
+    "factors": [
+      159,
+      173,
+      196,
+      210
+    ],
+    "that": [
+      160,
+      202,
+      229,
+      249
+    ],
+    "could": [
+      161
+    ],
+    "influence": [
+      162,
+      231
+    ],
+    "individual": [
+      164,
+      195
+    ],
+    "acceptance": [
+      165
+    ],
+    "in": [
+      168,
+      240
+    ],
+    "scoring": [
+      170,
+      243
+    ],
+    "activities.": [
+      171
+    ],
+    "These": [
+      172
+    ],
+    "incorporate": [
+      174
+    ],
+    "Perceived": [
+      175,
+      179
+    ],
+    "Ease": [
+      176
+    ],
+    "Of": [
+      177
+    ],
+    "Use,": [
+      178
+    ],
+    "Usefulness,": [
+      180
+    ],
+    "Facilitating": [
+      181
+    ],
+    "Conditions": [
+      182
+    ],
+    "Behavioral": [
+      184
+    ],
+    "Intention": [
+      185
+    ],
+    "as": [
+      186,
+      198,
+      212
+    ],
+    "main": [
+      188
+    ],
+    "constructs": [
+      189
+    ],
+    "TAM": [
+      192
+    ],
+    "UTAUT,": [
+      194
+    ],
+    "such": [
+      197,
+      211
+    ],
+    "Resistance": [
+      199
+    ],
+    "would": [
+      203
+    ],
+    "negatively": [
+      204
+    ],
+    "impact": [
+      205
+    ],
+    "acceptance,": [
+      207
+    ],
+    "ethical": [
+      209
+    ],
+    "Transparency,": [
+      213
+    ],
+    "Fairness,": [
+      214
+    ],
+    "Accountability.": [
+      216
+    ],
+    "In": [
+      217
+    ],
+    "addition,": [
+      218
+    ],
+    "proposed": [
+      220,
+      291
+    ],
+    "include": [
+      222
+    ],
+    "new": [
+      224
+    ],
+    "factor": [
+      225
+    ],
+    "“Perceived": [
+      226
+    ],
+    "Information": [
+      227
+    ],
+    "Asymmetry’’,": [
+      228
+    ],
+    "may": [
+      230
+    ],
+    "positively": [
+      232
+    ],
+    "employees’": [
+      234
+    ],
+    "technology": [
+      239
+    ],
+    "field.": [
+      244
+    ],
+    "It": [
+      245
+    ],
+    "been": [
+      247
+    ],
+    "proven": [
+      248
+    ],
+    "problem": [
+      251
+    ],
+    "information": [
+      253
+    ],
+    "asymmetry": [
+      254
+    ],
+    "between": [
+      255
+    ],
+    "banks": [
+      256
+    ],
+    "can": [
+      261,
+      268
+    ],
+    "hinder": [
+      262
+    ],
+    "some": [
+      263
+    ],
+    "from": [
+      265
+    ],
+    "obtaining": [
+      266
+    ],
+    "credits,": [
+      267
+    ],
+    "be": [
+      269,
+      298
+    ],
+    "addressed": [
+      270
+    ],
+    "through": [
+      271,
+      302
+    ],
+    "adoption": [
+      273
+    ],
+    "technology.": [
+      276
+    ],
+    "Future": [
+      277
+    ],
+    "work": [
+      278
+    ],
+    "expected": [
+      280
+    ],
+    "mixed-method": [
+      284
+    ],
+    "design": [
+      285
+    ],
+    "assess": [
+      287
+    ],
+    "validate": [
+      289
+    ],
+    "model.": [
+      293
+    ],
+    "A": [
+      294
+    ],
+    "qualitative": [
+      295
+    ],
+    "will": [
+      297
+    ],
+    "conducted": [
+      299
+    ],
+    "among": [
+      300,
+      309
+    ],
+    "experts": [
+      301
+    ],
+    "interviews,": [
+      303
+    ],
+    "complemented": [
+      304
+    ],
+    "quantitative": [
+      307
+    ],
+    "survey": [
+      308
+    ],
+    "professionals.": [
+      311
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-14T0502Z",
+    "discovered_on": "2026-12-14",
+    "source": "openalex",
+    "facet": "F5",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22digital+literacy%22+OR+%22digital+skills%22+OR+%22digital+competence%22+OR+%22employee+training%22+OR+%22technology+acceptance%22+OR+%22technology+adoption%22+OR+%22knowledge+management%22+OR+intranet+OR+%22digitale+Kompetenz%22+OR+%22digitale+Kompetenzen%22+OR+Wissensmanagement%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-30%2Cto_publication_date%3A2026-12-14%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "met",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "met"
+    },
+    "facets": [
+      "F2"
+    ],
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Recommend rejection",
+    "reason": "The paper proposes a theoretical model, built on TAM and UTAUT, of how bank credit professionals come to accept AI in credit scoring. The model covers ease of use, usefulness, resistance, ethical concerns and perceived information asymmetry. Work context, facet F2/F5 and the usage impact are met, as screening found. The study is nevertheless tied to one profession and one industry-specific tool and task: AI-based creditworthiness assessment in banking. The exclusion for subjects bound to one industry or profession therefore applies. This is not the case of a general subject with a sample that merely comes from one industry, so the single-industry caution does not apply. The abstract also describes only a conceptual proposal. Empirical validation is left to future work, so there is no sample, and the abstract does not say where the study will take place."
+  },
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

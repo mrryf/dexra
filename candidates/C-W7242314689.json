@@ -1,0 +1,568 @@
+{
+  "id": "C-W7242314689",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7242314689",
+  "title": "Digital Transformation in Government Institutions: A Community-Based Analytical Study of Youth and Employee Programs in Dhi Qar, Iraq",
+  "authors": [
+    "raad Luabi",
+    "Azhaar Abdul-Hassan Shalal",
+    "Mustafa Jabar Hayawi"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-02",
+  "type": "article",
+  "language": "en",
+  "doi": "10.32792/jeps.v16i4.1020",
+  "url": "https://doi.org/10.32792/jeps.v16i4.1020",
+  "found_on": "Journal of Education for Pure Science",
+  "abstract_inverted_index": {
+    "This": [
+      0
+    ],
+    "community-based": [
+      1
+    ],
+    "analytical": [
+      2
+    ],
+    "study": [
+      3,
+      27,
+      62,
+      183
+    ],
+    "examines": [
+      4
+    ],
+    "the": [
+      5,
+      53,
+      149,
+      164
+    ],
+    "potential": [
+      6
+    ],
+    "role": [
+      7
+    ],
+    "of": [
+      8,
+      67
+    ],
+    "digital": [
+      9,
+      40,
+      58,
+      104,
+      112,
+      134,
+      197
+    ],
+    "transformation": [
+      10,
+      198
+    ],
+    "in": [
+      11,
+      17,
+      22,
+      30,
+      205
+    ],
+    "improving": [
+      12
+    ],
+    "youth": [
+      13,
+      44,
+      201
+    ],
+    "and": [
+      14,
+      19,
+      52,
+      85,
+      94,
+      97,
+      119,
+      144,
+      172,
+      195,
+      202
+    ],
+    "employee": [
+      15,
+      42,
+      203
+    ],
+    "programs": [
+      16
+    ],
+    "government": [
+      18
+    ],
+    "youth-sport": [
+      20
+    ],
+    "institutions": [
+      21
+    ],
+    "Dhi": [
+      23,
+      206
+    ],
+    "Qar,": [
+      24
+    ],
+    "Iraq.": [
+      25
+    ],
+    "The": [
+      26,
+      60,
+      106,
+      182
+    ],
+    "is": [
+      28
+    ],
+    "grounded": [
+      29
+    ],
+    "a": [
+      31,
+      64,
+      99,
+      156,
+      185,
+      191
+    ],
+    "descriptive-analytical": [
+      32
+    ],
+    "framework": [
+      33,
+      187
+    ],
+    "that": [
+      34,
+      188
+    ],
+    "considers": [
+      35
+    ],
+    "administrative": [
+      36
+    ],
+    "efficiency,": [
+      37
+    ],
+    "service": [
+      38,
+      137
+    ],
+    "quality,": [
+      39
+    ],
+    "skills,": [
+      41,
+      113
+    ],
+    "satisfaction,": [
+      43
+    ],
+    "engagement,": [
+      45
+    ],
+    "operational": [
+      46
+    ],
+    "effectiveness,": [
+      47
+    ],
+    "big-data": [
+      48,
+      83
+    ],
+    "use,": [
+      49
+    ],
+    "economic": [
+      50
+    ],
+    "value,": [
+      51
+    ],
+    "organizational": [
+      54
+    ],
+    "challenges": [
+      55
+    ],
+    "associated": [
+      56
+    ],
+    "with": [
+      57
+    ],
+    "adoption.": [
+      59
+    ],
+    "source": [
+      61,
+      151
+    ],
+    "proposes": [
+      63
+    ],
+    "mixed": [
+      65
+    ],
+    "set": [
+      66
+    ],
+    "community": [
+      68
+    ],
+    "research": [
+      69
+    ],
+    "methods,": [
+      70
+    ],
+    "including": [
+      71
+    ],
+    "questionnaires,": [
+      72
+    ],
+    "semi-structured": [
+      73
+    ],
+    "interviews,": [
+      74
+    ],
+    "direct": [
+      75
+    ],
+    "observation,": [
+      76
+    ],
+    "case": [
+      77
+    ],
+    "studies,": [
+      78
+    ],
+    "online": [
+      79
+    ],
+    "surveys,": [
+      80
+    ],
+    "policy": [
+      81
+    ],
+    "analysis,": [
+      82,
+      84
+    ],
+    "cost-benefit": [
+      86
+    ],
+    "assessment.": [
+      87
+    ],
+    "It": [
+      88
+    ],
+    "also": [
+      89
+    ],
+    "synthesizes": [
+      90
+    ],
+    "indicative": [
+      91
+    ],
+    "Iraqi": [
+      92
+    ],
+    "digital-readiness": [
+      93
+    ],
+    "technology-use": [
+      95
+    ],
+    "indicators": [
+      96,
+      169
+    ],
+    "develops": [
+      98
+    ],
+    "phased": [
+      100
+    ],
+    "roadmap": [
+      101
+    ],
+    "for": [
+      102,
+      200
+    ],
+    "institutional": [
+      103,
+      140
+    ],
+    "transformation.": [
+      105
+    ],
+    "analysis": [
+      107
+    ],
+    "identifies": [
+      108
+    ],
+    "infrastructure": [
+      109
+    ],
+    "limitations,": [
+      110
+    ],
+    "insufficient": [
+      111
+    ],
+    "training": [
+      114
+    ],
+    "needs,": [
+      115
+    ],
+    "cost,": [
+      116
+    ],
+    "cybersecurity,": [
+      117
+    ],
+    "privacy,": [
+      118
+    ],
+    "resistance": [
+      120
+    ],
+    "to": [
+      121
+    ],
+    "change": [
+      122
+    ],
+    "as": [
+      123,
+      170,
+      176
+    ],
+    "central": [
+      124
+    ],
+    "implementation": [
+      125
+    ],
+    "challenges.": [
+      126
+    ],
+    "Proposed": [
+      127
+    ],
+    "interventions": [
+      128
+    ],
+    "include": [
+      129
+    ],
+    "continuous": [
+      130
+    ],
+    "staff": [
+      131
+    ],
+    "training,": [
+      132
+    ],
+    "stronger": [
+      133
+    ],
+    "infrastructure,": [
+      135
+    ],
+    "interactive": [
+      136
+    ],
+    "platforms,": [
+      138
+    ],
+    "supportive": [
+      139
+    ],
+    "policies,": [
+      141
+    ],
+    "data-security": [
+      142
+    ],
+    "measures,": [
+      143
+    ],
+    "systematic": [
+      145
+    ],
+    "performance": [
+      146
+    ],
+    "monitoring.": [
+      147
+    ],
+    "Because": [
+      148
+    ],
+    "available": [
+      150
+    ],
+    "document": [
+      152
+    ],
+    "does": [
+      153
+    ],
+    "not": [
+      154
+    ],
+    "report": [
+      155
+    ],
+    "completed": [
+      157
+    ],
+    "respondent": [
+      158
+    ],
+    "sample": [
+      159
+    ],
+    "or": [
+      160
+    ],
+    "inferential": [
+      161
+    ],
+    "survey": [
+      162,
+      194
+    ],
+    "results,": [
+      163
+    ],
+    "article": [
+      165
+    ],
+    "presents": [
+      166
+    ],
+    "its": [
+      167,
+      173
+    ],
+    "empirical": [
+      168
+    ],
+    "contextual": [
+      171
+    ],
+    "program": [
+      174
+    ],
+    "outcomes": [
+      175
+    ],
+    "expected": [
+      177
+    ],
+    "rather": [
+      178
+    ],
+    "than": [
+      179
+    ],
+    "observed": [
+      180
+    ],
+    "effects.": [
+      181
+    ],
+    "provides": [
+      184
+    ],
+    "structured": [
+      186
+    ],
+    "can": [
+      189
+    ],
+    "support": [
+      190
+    ],
+    "subsequent": [
+      192
+    ],
+    "field": [
+      193
+    ],
+    "evidence-based": [
+      196
+    ],
+    "strategy": [
+      199
+    ],
+    "services": [
+      204
+    ],
+    "Qar.": [
+      207
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-14T0502Z",
+    "discovered_on": "2026-12-14",
+    "source": "openalex",
+    "facet": "F5",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22digital+literacy%22+OR+%22digital+skills%22+OR+%22digital+competence%22+OR+%22employee+training%22+OR+%22technology+acceptance%22+OR+%22technology+adoption%22+OR+%22knowledge+management%22+OR+intranet+OR+%22digitale+Kompetenz%22+OR+%22digitale+Kompetenzen%22+OR+Wissensmanagement%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-30%2Cto_publication_date%3A2026-12-14%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "unclear",
+      "facet": "met",
+      "impact": "unclear",
+      "digital_lever": "unclear"
+    },
+    "facets": [
+      "F1",
+      "F5"
+    ],
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Recommend rejection",
+    "reason": "The study is a descriptive framework and roadmap for digital transformation of youth and employee programs in government and youth-sport institutions in Dhi Qar. It reports no respondent sample and no survey results, and it presents its outcomes as expected, not observed. The impact criterion tips the recommendation. Screening left impact, work context and digital lever as unclear, and a closer reading does not settle them. Employees' psychological, performance or usage effects are not measured. The focus is service delivery, administrative efficiency and institutional strategy, with youth programs as a co-subject. Staff training and infrastructure appear only as proposed interventions in a strategy, not as a studied cause of an effect on employees at work. The remedy test points to institutional strategy and policy, not to the digital workplace as provided to employees. Cautions: the cohort is outside Europe and North America (Iraq), which is not a ground for rejection. The sample is also tied to one region and to government and youth-sport institutions, and it is effectively absent. That narrow evidence adds to the rejection."
+  },
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

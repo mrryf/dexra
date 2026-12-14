@@ -1,0 +1,482 @@
+{
+  "id": "C-W7242086995",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7242086995",
+  "title": "Environmental Safety and Operational Efficiency in Institutions and Organizations: A Case Study of the International Cable Company.",
+  "authors": [
+    "Alaa E. Ali",
+    "Shimaa M. Ali",
+    "Mohamed El-Hofy",
+    "Gehan S. Elasala",
+    "Ahmed N. Abd El-Rahman"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-01",
+  "type": "article",
+  "language": "en",
+  "doi": "10.21608/ijesr.2026.542967",
+  "url": "https://doi.org/10.21608/ijesr.2026.542967",
+  "found_on": "International journal of Environmental Studies and Researches",
+  "abstract_inverted_index": {
+    "This": [
+      0
+    ],
+    "study": [
+      1,
+      17,
+      36,
+      144
+    ],
+    "examines": [
+      2
+    ],
+    "the": [
+      3,
+      19,
+      52,
+      123
+    ],
+    "association": [
+      4,
+      129
+    ],
+    "between": [
+      5,
+      130
+    ],
+    "environmental": [
+      6,
+      96,
+      131,
+      151
+    ],
+    "safety": [
+      7,
+      97,
+      132,
+      152
+    ],
+    "practices": [
+      8,
+      98,
+      133
+    ],
+    "and": [
+      9,
+      25,
+      58,
+      70,
+      82,
+      104,
+      114,
+      134
+    ],
+    "operational": [
+      10,
+      135
+    ],
+    "efficiency,": [
+      11
+    ],
+    "focusing": [
+      12
+    ],
+    "on": [
+      13,
+      61
+    ],
+    "a": [
+      14,
+      33,
+      42,
+      62,
+      91,
+      118,
+      126,
+      139
+    ],
+    "single-company": [
+      15
+    ],
+    "case": [
+      16,
+      35,
+      121
+    ],
+    "of": [
+      18,
+      51,
+      84,
+      93,
+      150
+    ],
+    "International": [
+      20
+    ],
+    "Cable": [
+      21
+    ],
+    "Company,": [
+      22
+    ],
+    "an": [
+      23,
+      146,
+      155
+    ],
+    "electrical": [
+      24
+    ],
+    "chemical": [
+      26
+    ],
+    "industry": [
+      27
+    ],
+    "firm": [
+      28
+    ],
+    "operating": [
+      29
+    ],
+    "in": [
+      30,
+      110,
+      154
+    ],
+    "Egypt.": [
+      31
+    ],
+    "Using": [
+      32
+    ],
+    "descriptive-analytical": [
+      34
+    ],
+    "design,": [
+      37
+    ],
+    "data": [
+      38
+    ],
+    "were": [
+      39,
+      74
+    ],
+    "collected": [
+      40
+    ],
+    "through": [
+      41
+    ],
+    "structured": [
+      43
+    ],
+    "questionnaire": [
+      44
+    ],
+    "administered": [
+      45
+    ],
+    "to": [
+      46
+    ],
+    "25": [
+      47
+    ],
+    "employees": [
+      48
+    ],
+    "(approximately": [
+      49
+    ],
+    "60%": [
+      50
+    ],
+    "target": [
+      53
+    ],
+    "workforce),": [
+      54
+    ],
+    "covering": [
+      55
+    ],
+    "environmental,": [
+      56
+    ],
+    "operational,": [
+      57
+    ],
+    "organizational": [
+      59
+    ],
+    "dimensions": [
+      60
+    ],
+    "three-point": [
+      63
+    ],
+    "Likert": [
+      64
+    ],
+    "scale,": [
+      65
+    ],
+    "supplemented": [
+      66
+    ],
+    "by": [
+      67
+    ],
+    "semi-structured": [
+      68
+    ],
+    "interviews": [
+      69
+    ],
+    "documentary": [
+      71
+    ],
+    "sources.": [
+      72
+    ],
+    "Responses": [
+      73
+    ],
+    "analyzed": [
+      75
+    ],
+    "using": [
+      76
+    ],
+    "descriptive": [
+      77
+    ],
+    "statistics": [
+      78
+    ],
+    "(frequency": [
+      79
+    ],
+    "distributions,": [
+      80
+    ],
+    "percentages,": [
+      81
+    ],
+    "measures": [
+      83
+    ],
+    "central": [
+      85
+    ],
+    "tendency).": [
+      86
+    ],
+    "The": [
+      87,
+      143
+    ],
+    "findings": [
+      88
+    ],
+    "indicate": [
+      89
+    ],
+    "that": [
+      90,
+      161
+    ],
+    "majority": [
+      92
+    ],
+    "respondents": [
+      94
+    ],
+    "associate": [
+      95
+    ],
+    "with": [
+      99
+    ],
+    "improved": [
+      100
+    ],
+    "productivity,": [
+      101
+    ],
+    "cost": [
+      102
+    ],
+    "reduction,": [
+      103
+    ],
+    "product": [
+      105
+    ],
+    "quality,": [
+      106
+    ],
+    "alongside": [
+      107
+    ],
+    "persistent": [
+      108
+    ],
+    "gaps": [
+      109
+    ],
+    "training,": [
+      111
+    ],
+    "technology": [
+      112
+    ],
+    "adoption,": [
+      113
+    ],
+    "resource": [
+      115
+    ],
+    "allocation.": [
+      116
+    ],
+    "As": [
+      117
+    ],
+    "single-company,": [
+      119
+    ],
+    "cross-sectional": [
+      120
+    ],
+    "study,": [
+      122
+    ],
+    "results": [
+      124
+    ],
+    "describe": [
+      125
+    ],
+    "positive": [
+      127
+    ],
+    "perceived": [
+      128
+    ],
+    "efficiency": [
+      136
+    ],
+    "rather": [
+      137
+    ],
+    "than": [
+      138
+    ],
+    "confirmed": [
+      140
+    ],
+    "causal": [
+      141
+    ],
+    "relationship.": [
+      142
+    ],
+    "contributes": [
+      145
+    ],
+    "in-depth,": [
+      147
+    ],
+    "practice-level": [
+      148
+    ],
+    "account": [
+      149
+    ],
+    "implementation": [
+      153
+    ],
+    "Egyptian": [
+      156
+    ],
+    "industrial": [
+      157
+    ],
+    "setting,": [
+      158
+    ],
+    "offering": [
+      159
+    ],
+    "insights": [
+      160
+    ],
+    "may": [
+      162
+    ],
+    "inform": [
+      163
+    ],
+    "similar": [
+      164
+    ],
+    "organizations": [
+      165
+    ],
+    "while": [
+      166
+    ],
+    "cautioning": [
+      167
+    ],
+    "against": [
+      168
+    ],
+    "broader": [
+      169
+    ],
+    "generalization": [
+      170
+    ],
+    "beyond": [
+      171
+    ],
+    "this": [
+      172
+    ],
+    "context.": [
+      173
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-14T0502Z",
+    "discovered_on": "2026-12-14",
+    "source": "openalex",
+    "facet": "F5",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22digital+literacy%22+OR+%22digital+skills%22+OR+%22digital+competence%22+OR+%22employee+training%22+OR+%22technology+acceptance%22+OR+%22technology+adoption%22+OR+%22knowledge+management%22+OR+intranet+OR+%22digitale+Kompetenz%22+OR+%22digitale+Kompetenzen%22+OR+Wissensmanagement%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-30%2Cto_publication_date%3A2026-12-14%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "unclear",
+      "facet": "not_met",
+      "impact": "met",
+      "digital_lever": "not_met"
+    },
+    "facets": [],
+    "exclusion_signals": [],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

@@ -1,0 +1,952 @@
+{
+  "id": "C-W7242354863",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7242354863",
+  "title": "DIGITAL BANKING TRANSFORMATION, HUMAN CAPITAL COMPETENCY AND RURAL FINANCIAL RESILIENCE: AN INTEGRATED STUDY OF TECHNOLOGY ADOPTION AND INCLUSIVE DEVELOPMENT IN TAMIL NADU",
+  "authors": [
+    "N R Vembu"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-01",
+  "type": "article",
+  "language": "en",
+  "doi": null,
+  "url": "https://ceapress.org/index.php/cpgdpe/article/view/542",
+  "found_on": "`Cadernos de Pós-Graduação em Direito Político e Econômico",
+  "abstract_inverted_index": {
+    "The": [
+      0,
+      99,
+      157,
+      275,
+      376
+    ],
+    "digital": [
+      1,
+      43,
+      105,
+      169,
+      319,
+      361
+    ],
+    "banking": [
+      2,
+      106
+    ],
+    "has": [
+      3,
+      273
+    ],
+    "revolutionized": [
+      4
+    ],
+    "the": [
+      5,
+      30,
+      48,
+      85,
+      102,
+      218,
+      222,
+      241,
+      254,
+      259,
+      270,
+      298,
+      307,
+      350
+    ],
+    "delivery": [
+      6
+    ],
+    "of": [
+      7,
+      33,
+      40,
+      104,
+      134,
+      141,
+      184,
+      224,
+      240,
+      256,
+      359,
+      365
+    ],
+    "financial": [
+      8,
+      113,
+      190,
+      373
+    ],
+    "services": [
+      9
+    ],
+    "on": [
+      10,
+      294,
+      355,
+      381
+    ],
+    "mobile": [
+      11
+    ],
+    "application,": [
+      12
+    ],
+    "Unified": [
+      13
+    ],
+    "Payments": [
+      14,
+      139
+    ],
+    "Interface": [
+      15
+    ],
+    "(UPI),": [
+      16
+    ],
+    "Aadhaar": [
+      17
+    ],
+    "based": [
+      18
+    ],
+    "payment": [
+      19,
+      27
+    ],
+    "systems,": [
+      20
+    ],
+    "internet": [
+      21
+    ],
+    "banking,": [
+      22,
+      362
+    ],
+    "business": [
+      23
+    ],
+    "correspondents": [
+      24
+    ],
+    "and": [
+      25,
+      42,
+      61,
+      96,
+      111,
+      148,
+      171,
+      175,
+      180,
+      186,
+      211,
+      263,
+      279,
+      321,
+      323,
+      326,
+      329,
+      337,
+      345,
+      371,
+      384,
+      391
+    ],
+    "inter-operable": [
+      26
+    ],
+    "infrastructure.": [
+      28
+    ],
+    "But": [
+      29
+    ],
+    "developmental": [
+      31
+    ],
+    "usefulness": [
+      32
+    ],
+    "this": [
+      34
+    ],
+    "change": [
+      35
+    ],
+    "goes": [
+      36
+    ],
+    "beyond": [
+      37
+    ],
+    "just": [
+      38
+    ],
+    "availability": [
+      39
+    ],
+    "accounts": [
+      41,
+      305
+    ],
+    "channels.": [
+      44
+    ],
+    "Rural": [
+      45
+    ],
+    "households": [
+      46,
+      185
+    ],
+    "need": [
+      47,
+      80
+    ],
+    "skills": [
+      49
+    ],
+    "to": [
+      50,
+      68,
+      72,
+      166,
+      188,
+      193,
+      206,
+      217,
+      269,
+      286
+    ],
+    "manage": [
+      51
+    ],
+    "services,": [
+      52
+    ],
+    "understand": [
+      53
+    ],
+    "transaction": [
+      54,
+      244
+    ],
+    "costs,": [
+      55
+    ],
+    "identify": [
+      56
+    ],
+    "fraud,": [
+      57
+    ],
+    "keep": [
+      58
+    ],
+    "credentials": [
+      59
+    ],
+    "safe,": [
+      60
+    ],
+    "resolve": [
+      62
+    ],
+    "failed": [
+      63
+    ],
+    "transactions,": [
+      64
+    ],
+    "as": [
+      65,
+      67,
+      315,
+      333
+    ],
+    "well": [
+      66
+    ],
+    "utilise": [
+      69
+    ],
+    "formal": [
+      70
+    ],
+    "finance": [
+      71
+    ],
+    "help": [
+      73
+    ],
+    "navigate": [
+      74
+    ],
+    "income": [
+      75
+    ],
+    "volatility.": [
+      76
+    ],
+    "Financial": [
+      77,
+      197
+    ],
+    "institutions": [
+      78
+    ],
+    "also": [
+      79
+    ],
+    "staff": [
+      81
+    ],
+    "or": [
+      82,
+      291
+    ],
+    "intermediaries": [
+      83
+    ],
+    "at": [
+      84,
+      349
+    ],
+    "field": [
+      86
+    ],
+    "level": [
+      87,
+      352
+    ],
+    "who": [
+      88
+    ],
+    "are": [
+      89,
+      164,
+      283
+    ],
+    "skilled": [
+      90
+    ],
+    "in": [
+      91,
+      115,
+      203,
+      208,
+      213,
+      232,
+      258
+    ],
+    "digital,": [
+      92
+    ],
+    "analytical,": [
+      93
+    ],
+    "communication,": [
+      94
+    ],
+    "cybersecurity,": [
+      95
+    ],
+    "customer-support": [
+      97
+    ],
+    "skills.": [
+      98
+    ],
+    "paper": [
+      100,
+      299
+    ],
+    "explores": [
+      101
+    ],
+    "intertwinement": [
+      103
+    ],
+    "transformation,": [
+      107
+    ],
+    "human": [
+      108,
+      311
+    ],
+    "capital": [
+      109,
+      312
+    ],
+    "competency": [
+      110,
+      313
+    ],
+    "rural": [
+      112,
+      289
+    ],
+    "resilience": [
+      114,
+      292
+    ],
+    "Tamil": [
+      116,
+      151,
+      225,
+      246,
+      382
+    ],
+    "Nadu.": [
+      117
+    ],
+    "It": [
+      118
+    ],
+    "is": [
+      119,
+      236,
+      261
+    ],
+    "an": [
+      120,
+      301,
+      346
+    ],
+    "integrative": [
+      121
+    ],
+    "secondary": [
+      122
+    ],
+    "data": [
+      123,
+      147
+    ],
+    "design,": [
+      124
+    ],
+    "which": [
+      125,
+      163,
+      235,
+      310
+    ],
+    "includes": [
+      126
+    ],
+    "recent": [
+      127
+    ],
+    "peer-reviewed": [
+      128
+    ],
+    "research,": [
+      129
+    ],
+    "government": [
+      130
+    ],
+    "publications,": [
+      131
+    ],
+    "Reserve": [
+      132
+    ],
+    "Bank": [
+      133,
+      146
+    ],
+    "India": [
+      135,
+      142
+    ],
+    "(RBI)": [
+      136
+    ],
+    "indicators,": [
+      137,
+      195
+    ],
+    "National": [
+      138
+    ],
+    "Corporation": [
+      140
+    ],
+    "(NPCI)": [
+      143
+    ],
+    "statistics,": [
+      144,
+      221
+    ],
+    "World": [
+      145
+    ],
+    "reports": [
+      149
+    ],
+    "from": [
+      150,
+      154,
+      201
+    ],
+    "Nadu": [
+      152,
+      226,
+      383
+    ],
+    "published": [
+      153,
+      194
+    ],
+    "2023": [
+      155,
+      205
+    ],
+    "onward.": [
+      156
+    ],
+    "analysis": [
+      158
+    ],
+    "breaks": [
+      159
+    ],
+    "down": [
+      160
+    ],
+    "four": [
+      161,
+      356
+    ],
+    "dimensions,": [
+      162
+    ],
+    "linked": [
+      165
+    ],
+    "each": [
+      167
+    ],
+    "other:": [
+      168
+    ],
+    "infrastructure": [
+      170,
+      280
+    ],
+    "service": [
+      172,
+      271
+    ],
+    "availability;": [
+      173
+    ],
+    "user": [
+      174
+    ],
+    "employee": [
+      176
+    ],
+    "competencies;": [
+      177
+    ],
+    "consumer": [
+      178,
+      330
+    ],
+    "protection": [
+      179,
+      331
+    ],
+    "institutional": [
+      181,
+      327
+    ],
+    "trust;": [
+      182
+    ],
+    "capacity": [
+      183
+    ],
+    "microenterprises": [
+      187
+    ],
+    "buffer": [
+      189
+    ],
+    "shocks.": [
+      191
+    ],
+    "According": [
+      192,
+      216
+    ],
+    "RBI": [
+      196
+    ],
+    "Inclusion": [
+      198
+    ],
+    "Index": [
+      199
+    ],
+    "rose": [
+      200
+    ],
+    "60.1": [
+      202
+    ],
+    "March": [
+      204,
+      209,
+      214
+    ],
+    "64.2": [
+      207
+    ],
+    "2024": [
+      210
+    ],
+    "67.0": [
+      212
+    ],
+    "2025.": [
+      215
+    ],
+    "NPCI": [
+      219
+    ],
+    "state": [
+      220,
+      223,
+      260
+    ],
+    "had": [
+      227
+    ],
+    "799.24": [
+      228
+    ],
+    "million": [
+      229
+    ],
+    "UPI": [
+      230
+    ],
+    "transactions": [
+      231
+    ],
+    "August": [
+      233
+    ],
+    "2025,": [
+      234
+    ],
+    "3.99": [
+      237
+    ],
+    "per": [
+      238
+    ],
+    "cent": [
+      239
+    ],
+    "country's": [
+      242
+    ],
+    "total": [
+      243
+    ],
+    "value.": [
+      245
+    ],
+    "Nadu's": [
+      247
+    ],
+    "Economic": [
+      248
+    ],
+    "Survey": [
+      249
+    ],
+    "2024–25": [
+      250
+    ],
+    "points": [
+      251
+    ],
+    "out": [
+      252
+    ],
+    "that": [
+      253,
+      304,
+      353
+    ],
+    "number": [
+      255
+    ],
+    "ATMs": [
+      257
+    ],
+    "24,390": [
+      262
+    ],
+    "its": [
+      264
+    ],
+    "scheduled": [
+      265
+    ],
+    "commercial": [
+      266
+    ],
+    "bank": [
+      267
+    ],
+    "credit": [
+      268
+    ],
+    "sector": [
+      272
+    ],
+    "expanded.": [
+      274
+    ],
+    "indicators": [
+      276
+    ],
+    "reflect": [
+      277
+    ],
+    "scale": [
+      278
+    ],
+    "growth,": [
+      281
+    ],
+    "but": [
+      282
+    ],
+    "not": [
+      284
+    ],
+    "sufficient": [
+      285
+    ],
+    "claim": [
+      287
+    ],
+    "equitable": [
+      288
+    ],
+    "use": [
+      290
+    ],
+    "outcomes": [
+      293
+    ],
+    "their": [
+      295
+    ],
+    "own.": [
+      296
+    ],
+    "Thus,": [
+      297
+    ],
+    "proposes": [
+      300
+    ],
+    "integrated": [
+      302
+    ],
+    "framework": [
+      303,
+      344
+    ],
+    "for": [
+      306,
+      388
+    ],
+    "mechanisms": [
+      308
+    ],
+    "by": [
+      309
+    ],
+    "acts": [
+      314
+    ],
+    "a": [
+      316,
+      342,
+      379,
+      385
+    ],
+    "mediator": [
+      317
+    ],
+    "between": [
+      318,
+      335
+    ],
+    "access": [
+      320
+    ],
+    "safe": [
+      322
+    ],
+    "sustainable": [
+      324
+    ],
+    "adoption,": [
+      325
+    ],
+    "support": [
+      328
+    ],
+    "act": [
+      332
+    ],
+    "moderators": [
+      334
+    ],
+    "adoption": [
+      336
+    ],
+    "resilience.": [
+      338
+    ],
+    "This": [
+      339
+    ],
+    "study": [
+      340
+    ],
+    "presents": [
+      341
+    ],
+    "measurement": [
+      343
+    ],
+    "implementation": [
+      347
+    ],
+    "agenda": [
+      348
+    ],
+    "district": [
+      351
+    ],
+    "focus": [
+      354
+    ],
+    "core": [
+      357
+    ],
+    "areas": [
+      358
+    ],
+    "assisted": [
+      360
+    ],
+    "competency-led": [
+      363
+    ],
+    "training": [
+      364
+    ],
+    "workforces,": [
+      366
+    ],
+    "grievance": [
+      367
+    ],
+    "resolution,": [
+      368
+    ],
+    "accessible": [
+      369
+    ],
+    "interfaces,": [
+      370
+    ],
+    "gender-led": [
+      372
+    ],
+    "capability": [
+      374
+    ],
+    "programmes.": [
+      375
+    ],
+    "findings": [
+      377
+    ],
+    "provide": [
+      378
+    ],
+    "synopsis": [
+      380
+    ],
+    "research": [
+      386
+    ],
+    "program": [
+      387
+    ],
+    "future": [
+      389
+    ],
+    "primary": [
+      390
+    ],
+    "longitudinal": [
+      392
+    ],
+    "studies.": [
+      393
+    ]
+  },
+  "no_doi": true,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-14T0502Z",
+    "discovered_on": "2026-12-14",
+    "source": "openalex",
+    "facet": "F5",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22digital+literacy%22+OR+%22digital+skills%22+OR+%22digital+competence%22+OR+%22employee+training%22+OR+%22technology+acceptance%22+OR+%22technology+adoption%22+OR+%22knowledge+management%22+OR+intranet+OR+%22digitale+Kompetenz%22+OR+%22digitale+Kompetenzen%22+OR+Wissensmanagement%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-30%2Cto_publication_date%3A2026-12-14%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "not_met",
+      "facet": "met",
+      "impact": "unclear",
+      "digital_lever": "not_met"
+    },
+    "facets": [
+      "F5"
+    ],
+    "exclusion_signals": [
+      "private_life"
+    ],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

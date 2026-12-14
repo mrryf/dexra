@@ -1,0 +1,575 @@
+{
+  "id": "C-W7250724292",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7250724292",
+  "title": "Artificial Intelligence and the Future of Labor Economics in the Airline Industry: An Applied Study on EgyptAir",
+  "authors": [
+    "Nadia Salah El Din Abd Elhamid",
+    "Ahmed Mabrouk Moftah Attia"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-01",
+  "type": "article",
+  "language": "en",
+  "doi": "10.21608/mjthr.2026.554431.1304",
+  "url": "https://doi.org/10.21608/mjthr.2026.554431.1304",
+  "found_on": "Minia Journal of Tourism and Hospitality Research",
+  "abstract_inverted_index": {
+    "The": [
+      0,
+      93,
+      131,
+      183
+    ],
+    "rapid": [
+      1
+    ],
+    "development": [
+      2,
+      166,
+      224
+    ],
+    "of": [
+      3,
+      25,
+      35,
+      52,
+      58,
+      118,
+      145
+    ],
+    "Artificial": [
+      4
+    ],
+    "Intelligence": [
+      5
+    ],
+    "(AI)": [
+      6
+    ],
+    "has": [
+      7
+    ],
+    "significantly": [
+      8
+    ],
+    "transformed": [
+      9
+    ],
+    "the": [
+      10,
+      22,
+      33,
+      39,
+      50,
+      56,
+      62,
+      84,
+      115
+    ],
+    "airline": [
+      11,
+      63
+    ],
+    "industry,": [
+      12,
+      64
+    ],
+    "particularly": [
+      13,
+      153
+    ],
+    "in": [
+      14,
+      54,
+      61,
+      147,
+      189,
+      209
+    ],
+    "employment": [
+      15,
+      101,
+      148
+    ],
+    "structures,": [
+      16
+    ],
+    "labor": [
+      17,
+      36,
+      59,
+      103
+    ],
+    "productivity,": [
+      18
+    ],
+    "workforce": [
+      19,
+      109,
+      164,
+      223
+    ],
+    "competencies,": [
+      20
+    ],
+    "and": [
+      21,
+      38,
+      44,
+      105,
+      111,
+      114,
+      150,
+      159,
+      167,
+      177,
+      192,
+      195,
+      199,
+      225
+    ],
+    "economic": [
+      23,
+      116,
+      181
+    ],
+    "dimensions": [
+      24
+    ],
+    "employment.": [
+      26
+    ],
+    "These": [
+      27
+    ],
+    "changes": [
+      28,
+      146,
+      176
+    ],
+    "have": [
+      29
+    ],
+    "raised": [
+      30
+    ],
+    "questions": [
+      31
+    ],
+    "about": [
+      32
+    ],
+    "future": [
+      34,
+      57
+    ],
+    "economics": [
+      37,
+      60
+    ],
+    "relationship": [
+      40
+    ],
+    "between": [
+      41
+    ],
+    "technological": [
+      42,
+      203,
+      220
+    ],
+    "innovation": [
+      43
+    ],
+    "human": [
+      45,
+      197
+    ],
+    "labor.": [
+      46,
+      121
+    ],
+    "This": [
+      47
+    ],
+    "study": [
+      48,
+      184
+    ],
+    "investigates": [
+      49
+    ],
+    "role": [
+      51
+    ],
+    "AI": [
+      53,
+      119,
+      138,
+      210,
+      216
+    ],
+    "shaping": [
+      55
+    ],
+    "applying": [
+      65
+    ],
+    "to": [
+      66,
+      80,
+      174,
+      202
+    ],
+    "EgyptAir": [
+      67,
+      81
+    ],
+    "Airlines": [
+      68
+    ],
+    "Company.": [
+      69
+    ],
+    "A": [
+      70
+    ],
+    "quantitative": [
+      71
+    ],
+    "approach": [
+      72
+    ],
+    "was": [
+      73
+    ],
+    "adopted": [
+      74
+    ],
+    "using": [
+      75,
+      125
+    ],
+    "a": [
+      76
+    ],
+    "structured": [
+      77
+    ],
+    "questionnaire": [
+      78,
+      94
+    ],
+    "distributed": [
+      79
+    ],
+    "employees.": [
+      82
+    ],
+    "Of": [
+      83
+    ],
+    "650": [
+      85
+    ],
+    "questionnaires": [
+      86
+    ],
+    "distributed,": [
+      87
+    ],
+    "568": [
+      88
+    ],
+    "valid": [
+      89
+    ],
+    "responses": [
+      90
+    ],
+    "were": [
+      91,
+      123
+    ],
+    "obtained.": [
+      92
+    ],
+    "covered": [
+      95
+    ],
+    "four": [
+      96
+    ],
+    "dimensions:": [
+      97
+    ],
+    "AI’s": [
+      98
+    ],
+    "impact": [
+      99,
+      117
+    ],
+    "on": [
+      100,
+      120
+    ],
+    "structure,": [
+      102
+    ],
+    "productivity": [
+      104
+    ],
+    "operational": [
+      106,
+      151
+    ],
+    "performance,": [
+      107,
+      152
+    ],
+    "current": [
+      108
+    ],
+    "skills": [
+      110,
+      112,
+      165
+    ],
+    "gaps,": [
+      113
+    ],
+    "Data": [
+      122
+    ],
+    "analyzed": [
+      124
+    ],
+    "IBM": [
+      126
+    ],
+    "SPSS": [
+      127
+    ],
+    "Statistics": [
+      128
+    ],
+    "Version": [
+      129
+    ],
+    "24.": [
+      130
+    ],
+    "findings": [
+      132
+    ],
+    "revealed": [
+      133
+    ],
+    "two": [
+      134
+    ],
+    "main": [
+      135
+    ],
+    "results.": [
+      136
+    ],
+    "First,": [
+      137
+    ],
+    "is": [
+      139
+    ],
+    "perceived": [
+      140
+    ],
+    "as": [
+      141
+    ],
+    "an": [
+      142
+    ],
+    "important": [
+      143
+    ],
+    "driver": [
+      144
+    ],
+    "structures": [
+      149
+    ],
+    "through": [
+      154
+    ],
+    "job": [
+      155,
+      200
+    ],
+    "redesign,": [
+      156
+    ],
+    "improved": [
+      157
+    ],
+    "decision-making,": [
+      158
+    ],
+    "enhanced": [
+      160
+    ],
+    "organizational": [
+      161,
+      226
+    ],
+    "competitiveness.": [
+      162
+    ],
+    "Second,": [
+      163
+    ],
+    "continuous": [
+      168
+    ],
+    "training": [
+      169,
+      188
+    ],
+    "are": [
+      170
+    ],
+    "essential": [
+      171
+    ],
+    "for": [
+      172
+    ],
+    "adapting": [
+      173,
+      196
+    ],
+    "AI-related": [
+      175
+    ],
+    "realizing": [
+      178
+    ],
+    "its": [
+      179
+    ],
+    "potential": [
+      180
+    ],
+    "benefits.": [
+      182
+    ],
+    "recommends": [
+      185
+    ],
+    "strengthening": [
+      186
+    ],
+    "employee": [
+      187,
+      207
+    ],
+    "AI,": [
+      190
+    ],
+    "digital,": [
+      191
+    ],
+    "analytical": [
+      193
+    ],
+    "skills,": [
+      194
+    ],
+    "resource": [
+      198
+    ],
+    "responsibilities": [
+      201
+    ],
+    "developments": [
+      204
+    ],
+    "while": [
+      205
+    ],
+    "ensuring": [
+      206
+    ],
+    "participation": [
+      208
+    ],
+    "adoption.": [
+      211
+    ],
+    "It": [
+      212
+    ],
+    "concludes": [
+      213
+    ],
+    "that": [
+      214
+    ],
+    "successful": [
+      215
+    ],
+    "integration": [
+      217
+    ],
+    "requires": [
+      218
+    ],
+    "aligning": [
+      219
+    ],
+    "advancement": [
+      221
+    ],
+    "with": [
+      222
+    ],
+    "readiness.": [
+      227
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-14T0502Z",
+    "discovered_on": "2026-12-14",
+    "source": "openalex",
+    "facet": "F2",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22generative+AI%22+OR+%22generative+artificial+intelligence%22+OR+%22AI+assistant%22+OR+%22AI+adoption%22+OR+%22human-AI+collaboration%22+OR+%22algorithmic+management%22+OR+%22generative+KI%22+OR+%22k%C3%BCnstliche+Intelligenz%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-30%2Cto_publication_date%3A2026-12-14%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "unclear",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "unclear"
+    },
+    "facets": [
+      "F2",
+      "F5"
+    ],
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Recommend rejection",
+    "reason": "The study surveys 568 EgyptAir employees on how AI changes employment structure, labor productivity, skills gaps and the economics of labor. Two criteria are unclear and the exclusions weigh against it. Work context is unclear, because the sample is airline staff and the abstract does not say whether the work is office or knowledge work. The digital lever is also unclear. The subject is AI as a driver of labor economics in the airline industry, so it is tied to one industry rather than being a general subject with a sample from one industry. The abstract reports no psychological effect, only perceived performance and skills effects. By the remedy test, the remedies it names are AI and digital training, adapting HR and job responsibilities, job redesign and employee participation in adoption. Most of these lie in HR measures, work design and organisational readiness, not in the tools the workplace provides, so the problem lies outside the digital workplace. Cautions: cultural cohort (Egypt, outside Europe and North America) and single industry (airline). Narrow evidence does not apply, since one site with 568 valid responses is not a very small sample. Neither caution is a ground for rejection here. The rejection rests on the industry-bound subject and the remedy test."
+  },
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

@@ -1,0 +1,849 @@
+{
+  "id": "C-W7242161075",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7242161075",
+  "title": "PENGARUH TECHNOSTRESS DAN PERCEIVED ORGANIZATIONAL SUPPORT TERHADAP KINERJA KARYAWAN MELALUI KETERIKATAN KERJA",
+  "authors": [
+    "Agus Sapto Nugroho",
+    "Nunik Kusnilawati",
+    "Hardani Widhiastuti"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-02",
+  "type": "article",
+  "language": "en",
+  "doi": "10.51878/academia.v7i1.16986",
+  "url": "https://doi.org/10.51878/academia.v7i1.16986",
+  "found_on": "ACADEMIA Jurnal Inovasi Riset Akademik",
+  "abstract_inverted_index": {
+    "Digital": [
+      0
+    ],
+    "transformation": [
+      1
+    ],
+    "creates": [
+      2
+    ],
+    "both": [
+      3,
+      36
+    ],
+    "opportunities": [
+      4
+    ],
+    "and": [
+      5,
+      29,
+      38,
+      91,
+      110,
+      139,
+      153,
+      174
+    ],
+    "new": [
+      6
+    ],
+    "pressures": [
+      7
+    ],
+    "for": [
+      8,
+      170
+    ],
+    "employees": [
+      9,
+      48
+    ],
+    "through": [
+      10,
+      40,
+      57
+    ],
+    "the": [
+      11,
+      18,
+      25,
+      135,
+      147
+    ],
+    "increasing": [
+      12
+    ],
+    "intensity": [
+      13
+    ],
+    "of": [
+      14,
+      27,
+      49,
+      60
+    ],
+    "technology": [
+      15
+    ],
+    "use": [
+      16
+    ],
+    "in": [
+      17
+    ],
+    "workplace.": [
+      19
+    ],
+    "This": [
+      20
+    ],
+    "study": [
+      21
+    ],
+    "aims": [
+      22
+    ],
+    "to": [
+      23,
+      182,
+      185
+    ],
+    "analyze": [
+      24
+    ],
+    "effects": [
+      26
+    ],
+    "technostress": [
+      28,
+      80,
+      138,
+      214,
+      262,
+      315
+    ],
+    "perceived": [
+      30,
+      98,
+      150,
+      216,
+      278,
+      325
+    ],
+    "organizational": [
+      31,
+      99,
+      151,
+      162,
+      217,
+      279,
+      326
+    ],
+    "support": [
+      32,
+      100,
+      152,
+      163,
+      218,
+      280,
+      327
+    ],
+    "on": [
+      33,
+      86,
+      105
+    ],
+    "employee": [
+      34,
+      87,
+      106,
+      120,
+      140,
+      154,
+      176
+    ],
+    "performance,": [
+      35,
+      177
+    ],
+    "directly": [
+      37
+    ],
+    "indirectly": [
+      39
+    ],
+    "work": [
+      41,
+      92,
+      111,
+      116,
+      130,
+      172,
+      191
+    ],
+    "engagement": [
+      42,
+      93,
+      112,
+      117,
+      131,
+      173
+    ],
+    "as": [
+      43,
+      165
+    ],
+    "a": [
+      44,
+      58,
+      82,
+      102
+    ],
+    "mediating": [
+      45
+    ],
+    "variable": [
+      46
+    ],
+    "among": [
+      47
+    ],
+    "Tribun": [
+      50,
+      234
+    ],
+    "Jateng.": [
+      51,
+      235
+    ],
+    "A": [
+      52
+    ],
+    "quantitative": [
+      53
+    ],
+    "approach": [
+      54
+    ],
+    "was": [
+      55
+    ],
+    "employed": [
+      56
+    ],
+    "survey": [
+      59
+    ],
+    "81": [
+      61,
+      243
+    ],
+    "employees,": [
+      62
+    ],
+    "with": [
+      63
+    ],
+    "data": [
+      64
+    ],
+    "analyzed": [
+      65
+    ],
+    "using": [
+      66
+    ],
+    "Structural": [
+      67,
+      247
+    ],
+    "Equation": [
+      68,
+      248
+    ],
+    "Modeling–Partial": [
+      69,
+      249
+    ],
+    "Least": [
+      70,
+      250
+    ],
+    "Squares": [
+      71,
+      251
+    ],
+    "(SEM-PLS)": [
+      72,
+      252
+    ],
+    "via": [
+      73
+    ],
+    "SmartPLS": [
+      74,
+      256
+    ],
+    "4.": [
+      75,
+      257
+    ],
+    "The": [
+      76,
+      124
+    ],
+    "results": [
+      77
+    ],
+    "show": [
+      78
+    ],
+    "that": [
+      79,
+      129,
+      161
+    ],
+    "has": [
+      81,
+      101
+    ],
+    "significant": [
+      83
+    ],
+    "negative": [
+      84
+    ],
+    "effect": [
+      85,
+      104
+    ],
+    "performance": [
+      88,
+      107,
+      121,
+      141,
+      155
+    ],
+    "(β=-0.284;": [
+      89
+    ],
+    "p=0.001)": [
+      90
+    ],
+    "(β=-0.275;": [
+      94
+    ],
+    "p<0.001).": [
+      95
+    ],
+    "In": [
+      96
+    ],
+    "contrast,": [
+      97
+    ],
+    "positive": [
+      103
+    ],
+    "(β=0.444;": [
+      108
+    ],
+    "p<0.001)": [
+      109
+    ],
+    "(β=0.669;": [
+      113
+    ],
+    "p<0.001),": [
+      114
+    ],
+    "while": [
+      115,
+      178
+    ],
+    "positively": [
+      118
+    ],
+    "affects": [
+      119
+    ],
+    "(β=0.235;": [
+      122
+    ],
+    "p=0.031).": [
+      123
+    ],
+    "most": [
+      125
+    ],
+    "notable": [
+      126
+    ],
+    "finding": [
+      127
+    ],
+    "is": [
+      128
+    ],
+    "does": [
+      132
+    ],
+    "not": [
+      133
+    ],
+    "mediate": [
+      134
+    ],
+    "relationship": [
+      136,
+      148
+    ],
+    "between": [
+      137,
+      149
+    ],
+    "(β=-0.065;": [
+      142
+    ],
+    "p=0.077),": [
+      143
+    ],
+    "but": [
+      144
+    ],
+    "significantly": [
+      145
+    ],
+    "mediates": [
+      146
+    ],
+    "(β=0.157;": [
+      156
+    ],
+    "p=0.033).": [
+      157
+    ],
+    "These": [
+      158
+    ],
+    "findings": [
+      159
+    ],
+    "indicate": [
+      160
+    ],
+    "functions": [
+      164
+    ],
+    "an": [
+      166
+    ],
+    "effective": [
+      167
+    ],
+    "job": [
+      168,
+      339
+    ],
+    "resource": [
+      169,
+      340
+    ],
+    "strengthening": [
+      171
+    ],
+    "improving": [
+      175
+    ],
+    "technology-related": [
+      179
+    ],
+    "pressure": [
+      180
+    ],
+    "needs": [
+      181
+    ],
+    "be": [
+      183
+    ],
+    "managed": [
+      184
+    ],
+    "prevent": [
+      186
+    ],
+    "it": [
+      187
+    ],
+    "from": [
+      188
+    ],
+    "undermining": [
+      189
+    ],
+    "employees’": [
+      190
+    ],
+    "experience.": [
+      192
+    ],
+    "ABSTRAK": [
+      193
+    ],
+    "Transformasi": [
+      194
+    ],
+    "digital": [
+      195
+    ],
+    "menghadirkan": [
+      196
+    ],
+    "peluang": [
+      197
+    ],
+    "sekaligus": [
+      198
+    ],
+    "tekanan": [
+      199,
+      351
+    ],
+    "baru": [
+      200
+    ],
+    "bagi": [
+      201
+    ],
+    "karyawan": [
+      202,
+      233,
+      269,
+      286,
+      302
+    ],
+    "melalui": [
+      203,
+      226,
+      240
+    ],
+    "intensitas": [
+      204
+    ],
+    "penggunaan": [
+      205
+    ],
+    "teknologi": [
+      206,
+      352
+    ],
+    "dalam": [
+      207,
+      343
+    ],
+    "pekerjaan.": [
+      208
+    ],
+    "Penelitian": [
+      209,
+      236
+    ],
+    "ini": [
+      210,
+      333
+    ],
+    "bertujuan": [
+      211
+    ],
+    "menganalisis": [
+      212
+    ],
+    "pengaruh": [
+      213,
+      314,
+      324
+    ],
+    "dan": [
+      215,
+      265,
+      272,
+      289,
+      347
+    ],
+    "terhadap": [
+      219,
+      242,
+      267,
+      284,
+      300,
+      316,
+      328
+    ],
+    "kinerja": [
+      220,
+      268,
+      285,
+      301,
+      317,
+      329
+    ],
+    "karyawan,": [
+      221,
+      244
+    ],
+    "baik": [
+      222
+    ],
+    "secara": [
+      223,
+      322
+    ],
+    "langsung": [
+      224
+    ],
+    "maupun": [
+      225
+    ],
+    "keterikatan": [
+      227,
+      273,
+      290,
+      295,
+      310,
+      345
+    ],
+    "kerja": [
+      228,
+      274,
+      291,
+      296,
+      311,
+      346,
+      360
+    ],
+    "sebagai": [
+      229
+    ],
+    "variabel": [
+      230
+    ],
+    "mediasi": [
+      231
+    ],
+    "pada": [
+      232
+    ],
+    "menggunakan": [
+      237,
+      253
+    ],
+    "pendekatan": [
+      238
+    ],
+    "kuantitatif": [
+      239
+    ],
+    "survei": [
+      241
+    ],
+    "dengan": [
+      245
+    ],
+    "analisis": [
+      246
+    ],
+    "perangkat": [
+      254
+    ],
+    "lunak": [
+      255
+    ],
+    "Hasil": [
+      258
+    ],
+    "penelitian": [
+      259
+    ],
+    "menunjukkan": [
+      260
+    ],
+    "bahwa": [
+      261,
+      309,
+      335
+    ],
+    "berpengaruh": [
+      263,
+      281,
+      297
+    ],
+    "negatif": [
+      264
+    ],
+    "signifikan": [
+      266,
+      283,
+      299,
+      323
+    ],
+    "(β=-0,284;": [
+      270
+    ],
+    "p=0,001)": [
+      271
+    ],
+    "(β=-0,275;": [
+      275
+    ],
+    "p<0,001).": [
+      276
+    ],
+    "Sebaliknya,": [
+      277
+    ],
+    "positif": [
+      282,
+      298
+    ],
+    "(β=0,444;": [
+      287
+    ],
+    "p<0,001)": [
+      288
+    ],
+    "(β=0,669;": [
+      292
+    ],
+    "p<0,001),": [
+      293
+    ],
+    "sementara": [
+      294
+    ],
+    "(β=0,235;": [
+      303
+    ],
+    "p=0,031).": [
+      304
+    ],
+    "Temuan": [
+      305,
+      332
+    ],
+    "paling": [
+      306
+    ],
+    "menonjol": [
+      307
+    ],
+    "membuktikan": [
+      308
+    ],
+    "tidak": [
+      312,
+      356
+    ],
+    "memediasi": [
+      313,
+      321
+    ],
+    "(β=-0,065;": [
+      318
+    ],
+    "p=0,077),": [
+      319
+    ],
+    "tetapi": [
+      320
+    ],
+    "(β=0,157;": [
+      330
+    ],
+    "p=0,033).": [
+      331
+    ],
+    "menegaskan": [
+      334
+    ],
+    "dukungan": [
+      336
+    ],
+    "organisasi": [
+      337
+    ],
+    "merupakan": [
+      338
+    ],
+    "yang": [
+      341
+    ],
+    "efektif": [
+      342
+    ],
+    "membangun": [
+      344
+    ],
+    "meningkatkan": [
+      348
+    ],
+    "kinerja,": [
+      349
+    ],
+    "sedangkan": [
+      350
+    ],
+    "perlu": [
+      353
+    ],
+    "dikelola": [
+      354
+    ],
+    "agar": [
+      355
+    ],
+    "menggerus": [
+      357
+    ],
+    "kualitas": [
+      358
+    ],
+    "performa": [
+      359
+    ],
+    "karyawan.": [
+      361
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-14T0502Z",
+    "discovered_on": "2026-12-14",
+    "source": "openalex",
+    "facet": "F3",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22techno-unreliability%22+OR+%22techno-complexity%22+OR+%22technology+hassles%22+OR+%22technical+difficulties%22+OR+%22technical+problems%22+OR+%22enterprise+software%22+OR+%22IT+support%22+OR+technostress+OR+%22technische+St%C3%B6rungen%22+OR+%22IT-Support%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-30%2Cto_publication_date%3A2026-12-14%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "met",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "unclear"
+    },
+    "facets": [
+      "F3"
+    ],
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Consider inclusion",
+    "reason": "The study surveys 81 employees of one Indonesian regional news company. It tests whether technostress and perceived organizational support affect job performance, directly and through work engagement. Work context, facet (F3, technostress) and impact (performance and engagement) are met. The tipping point is the digital_lever criterion, which screening left unclear. The abstract names only generic technology-related pressure and never says which tool property causes it, such as reliability, complexity or overload. Organizational support is examined as a job resource, which does not change the verdict on the cause. The remedy test is therefore also open: the abstract points to organizational support, but technostress itself could be addressed through the tools. Cautions: (1) Cultural cohort, since the sample is from Indonesia, outside Europe and North America; this is not a ground for rejection. (2) Single industry, since the sample is from one newspaper and media company and the subject is general technostress; this is not a ground for rejection. (3) Narrow evidence, since it is one site with 81 respondents. I judge 81 not very small, so I do not apply the rejection rule, but the reviewer should confirm this."
+  },
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

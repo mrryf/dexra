@@ -1,0 +1,849 @@
+{
+  "id": "C-W7241657308",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7241657308",
+  "title": "Adoption of Industry 4.0 Technologies in UAE Enterprises: “Challenges and Change Management Strategies”",
+  "authors": [
+    "Hana Al Shehhi"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-11-30",
+  "type": "article",
+  "language": "en",
+  "doi": "10.47604/ijts.4052",
+  "url": "https://doi.org/10.47604/ijts.4052",
+  "found_on": "International Journal of Technology and Systems",
+  "abstract_inverted_index": {
+    "Purpose:": [
+      0
+    ],
+    "By": [
+      1
+    ],
+    "outlining": [
+      2
+    ],
+    "the": [
+      3,
+      14,
+      23,
+      31,
+      44,
+      53,
+      67,
+      77,
+      92,
+      123,
+      173,
+      233,
+      274,
+      337,
+      343
+    ],
+    "difficulties": [
+      4
+    ],
+    "and": [
+      5,
+      33,
+      39,
+      49,
+      105,
+      162,
+      183,
+      218,
+      257,
+      260,
+      270,
+      292,
+      308,
+      325,
+      331,
+      345
+    ],
+    "techniques": [
+      6
+    ],
+    "used": [
+      7,
+      74,
+      145
+    ],
+    "in": [
+      8,
+      22,
+      46,
+      59,
+      80,
+      146,
+      179,
+      245,
+      327
+    ],
+    "change": [
+      9,
+      47,
+      79,
+      281,
+      323
+    ],
+    "management,": [
+      10
+    ],
+    "this": [
+      11,
+      147
+    ],
+    "study": [
+      12,
+      239,
+      311
+    ],
+    "explores": [
+      13
+    ],
+    "present": [
+      15
+    ],
+    "trends": [
+      16
+    ],
+    "of": [
+      17,
+      36,
+      55,
+      94,
+      112,
+      122,
+      161,
+      175,
+      197,
+      255,
+      336,
+      348
+    ],
+    "integrating": [
+      18,
+      37
+    ],
+    "Industry": [
+      19,
+      56,
+      62,
+      69,
+      242
+    ],
+    "4.0": [
+      20,
+      57,
+      243
+    ],
+    "technologies": [
+      21,
+      58,
+      114,
+      178
+    ],
+    "United": [
+      24
+    ],
+    "Arab": [
+      25
+    ],
+    "Emirates.": [
+      26
+    ],
+    "In": [
+      27,
+      200
+    ],
+    "addition": [
+      28,
+      201
+    ],
+    "to": [
+      29,
+      75,
+      115,
+      131,
+      202,
+      229,
+      305,
+      320
+    ],
+    "describing": [
+      30
+    ],
+    "associated": [
+      32
+    ],
+    "probable": [
+      34
+    ],
+    "challenges": [
+      35
+    ],
+    "new": [
+      38,
+      113,
+      176
+    ],
+    "advanced": [
+      40,
+      85,
+      177
+    ],
+    "technologies,": [
+      41
+    ],
+    "it": [
+      42,
+      154
+    ],
+    "examines": [
+      43
+    ],
+    "gap": [
+      45
+    ],
+    "strategies": [
+      48
+    ],
+    "their": [
+      50
+    ],
+    "impact": [
+      51
+    ],
+    "on": [
+      52,
+      284
+    ],
+    "adoption": [
+      54,
+      244
+    ],
+    "UAE": [
+      60,
+      198,
+      246,
+      314
+    ],
+    "firms.": [
+      61,
+      350
+    ],
+    "4.0,": [
+      63
+    ],
+    "also": [
+      64,
+      208
+    ],
+    "known": [
+      65
+    ],
+    "as": [
+      66,
+      88,
+      215
+    ],
+    "\"Fourth": [
+      68
+    ],
+    "Revolution,\"": [
+      70
+    ],
+    "is": [
+      71,
+      127,
+      248
+    ],
+    "a": [
+      72,
+      187,
+      279,
+      285,
+      321
+    ],
+    "term": [
+      73
+    ],
+    "describe": [
+      76
+    ],
+    "revolutionary": [
+      78
+    ],
+    "manufacturing": [
+      81
+    ],
+    "that": [
+      82,
+      241,
+      261,
+      313,
+      332
+    ],
+    "occurs": [
+      83
+    ],
+    "when": [
+      84
+    ],
+    "automations": [
+      86
+    ],
+    "such": [
+      87,
+      214
+    ],
+    "artificial": [
+      89
+    ],
+    "intelligence": [
+      90
+    ],
+    "(AI),": [
+      91
+    ],
+    "Internet": [
+      93
+    ],
+    "Things": [
+      95
+    ],
+    "(IoT),": [
+      96
+    ],
+    "cyber-physical": [
+      97
+    ],
+    "systems": [
+      98,
+      119
+    ],
+    "(CPS),": [
+      99
+    ],
+    "big": [
+      100
+    ],
+    "data": [
+      101,
+      206,
+      226
+    ],
+    "analytics,": [
+      102
+    ],
+    "smart": [
+      103
+    ],
+    "automation,": [
+      104
+    ],
+    "cloud": [
+      106
+    ],
+    "computing": [
+      107
+    ],
+    "are": [
+      108,
+      227
+    ],
+    "integrated.": [
+      109
+    ],
+    "The": [
+      110,
+      139,
+      224,
+      238,
+      310
+    ],
+    "inability": [
+      111
+    ],
+    "work": [
+      116
+    ],
+    "with": [
+      117,
+      135,
+      194,
+      251
+    ],
+    "old": [
+      118
+    ],
+    "remains": [
+      120
+    ],
+    "one": [
+      121
+    ],
+    "main": [
+      124,
+      275
+    ],
+    "issues.": [
+      125
+    ],
+    "It": [
+      126
+    ],
+    "difficult": [
+      128
+    ],
+    "for": [
+      129
+    ],
+    "businesses": [
+      130
+    ],
+    "combine": [
+      132
+    ],
+    "modern": [
+      133
+    ],
+    "technology": [
+      134,
+      299,
+      318
+    ],
+    "outdated": [
+      136
+    ],
+    "infrastructure.": [
+      137
+    ],
+    "Methodology:": [
+      138
+    ],
+    "interpretivism": [
+      140
+    ],
+    "research": [
+      141
+    ],
+    "philosophy": [
+      142,
+      150
+    ],
+    "will": [
+      143,
+      191,
+      207,
+      296
+    ],
+    "be": [
+      144,
+      192,
+      209
+    ],
+    "investigation.": [
+      148
+    ],
+    "This": [
+      149
+    ],
+    "was": [
+      151
+    ],
+    "selected": [
+      152
+    ],
+    "because": [
+      153
+    ],
+    "takes": [
+      155
+    ],
+    "into": [
+      156
+    ],
+    "account": [
+      157
+    ],
+    "\"Individuals'": [
+      158
+    ],
+    "subjective": [
+      159
+    ],
+    "views": [
+      160
+    ],
+    "social": [
+      163
+    ],
+    "reality": [
+      164
+    ],
+    "within": [
+      165,
+      232
+    ],
+    "organizations.\"": [
+      166
+    ],
+    "Using": [
+      167
+    ],
+    "seven": [
+      168
+    ],
+    "open-ended": [
+      169
+    ],
+    "interview": [
+      170,
+      189
+    ],
+    "questions": [
+      171
+    ],
+    "about": [
+      172
+    ],
+    "use": [
+      174
+    ],
+    "operations,": [
+      180
+    ],
+    "related": [
+      181
+    ],
+    "problems,": [
+      182
+    ],
+    "\"change": [
+      184
+    ],
+    "management": [
+      185
+    ],
+    "strategies,\"": [
+      186
+    ],
+    "semi-structured": [
+      188
+    ],
+    "session": [
+      190
+    ],
+    "held": [
+      193
+    ],
+    "five": [
+      195
+    ],
+    "managers": [
+      196
+    ],
+    "enterprises.": [
+      199
+    ],
+    "primary": [
+      203
+    ],
+    "data,": [
+      204
+    ],
+    "qualitative": [
+      205
+    ],
+    "collected": [
+      210
+    ],
+    "from": [
+      211,
+      220
+    ],
+    "secondary": [
+      212,
+      225
+    ],
+    "sources,": [
+      213
+    ],
+    "journals,": [
+      216
+    ],
+    "articles,": [
+      217
+    ],
+    "e-books": [
+      219
+    ],
+    "various": [
+      221
+    ],
+    "academic": [
+      222
+    ],
+    "databases.": [
+      223
+    ],
+    "limited": [
+      228
+    ],
+    "papers": [
+      230
+    ],
+    "published": [
+      231
+    ],
+    "last": [
+      234
+    ],
+    "six": [
+      235
+    ],
+    "years.": [
+      236
+    ],
+    "Findings:": [
+      237
+    ],
+    "shows": [
+      240
+    ],
+    "enterprises": [
+      247,
+      315
+    ],
+    "progressing": [
+      249
+    ],
+    "unevenly,": [
+      250
+    ],
+    "large": [
+      252
+    ],
+    "manufacturers": [
+      253
+    ],
+    "ahead": [
+      254
+    ],
+    "small": [
+      256
+    ],
+    "medium-sized": [
+      258
+    ],
+    "enterprises,": [
+      259
+    ],
+    "legacy-system": [
+      262
+    ],
+    "incompatibility,": [
+      263
+    ],
+    "digital": [
+      264
+    ],
+    "skills": [
+      265
+    ],
+    "shortages,": [
+      266
+    ],
+    "high": [
+      267
+    ],
+    "investment": [
+      268,
+      319
+    ],
+    "costs": [
+      269
+    ],
+    "employee": [
+      271
+    ],
+    "resistance": [
+      272
+    ],
+    "remain": [
+      273
+    ],
+    "obstacles.": [
+      276
+    ],
+    "Enterprises": [
+      277
+    ],
+    "following": [
+      278
+    ],
+    "structured": [
+      280
+    ],
+    "process,": [
+      282
+    ],
+    "based": [
+      283
+    ],
+    "clear": [
+      286
+    ],
+    "vision,": [
+      287
+    ],
+    "open": [
+      288
+    ],
+    "communication,": [
+      289
+    ],
+    "workforce": [
+      290
+    ],
+    "upskilling": [
+      291
+    ],
+    "early": [
+      293
+    ],
+    "visible": [
+      294
+    ],
+    "wins,": [
+      295
+    ],
+    "report": [
+      297
+    ],
+    "stronger": [
+      298
+    ],
+    "acceptance": [
+      300
+    ],
+    "among": [
+      301
+    ],
+    "employees.": [
+      302
+    ],
+    "Unique": [
+      303
+    ],
+    "Contribution": [
+      304
+    ],
+    "Theory,": [
+      306
+    ],
+    "Practice": [
+      307
+    ],
+    "Policy:": [
+      309
+    ],
+    "recommended": [
+      312
+    ],
+    "link": [
+      316
+    ],
+    "each": [
+      317
+    ],
+    "formal": [
+      322
+    ],
+    "roadmap": [
+      324
+    ],
+    "invest": [
+      326
+    ],
+    "reskilling": [
+      328
+    ],
+    "before": [
+      329
+    ],
+    "deployment,": [
+      330
+    ],
+    "policymakers": [
+      333
+    ],
+    "direct": [
+      334
+    ],
+    "part": [
+      335
+    ],
+    "support": [
+      338
+    ],
+    "under": [
+      339
+    ],
+    "Operation": [
+      340
+    ],
+    "300bn": [
+      341
+    ],
+    "towards": [
+      342
+    ],
+    "readiness": [
+      344
+    ],
+    "training": [
+      346
+    ],
+    "needs": [
+      347
+    ],
+    "smaller": [
+      349
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-14T0502Z",
+    "discovered_on": "2026-12-14",
+    "source": "openalex",
+    "facet": "F5",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22digital+literacy%22+OR+%22digital+skills%22+OR+%22digital+competence%22+OR+%22employee+training%22+OR+%22technology+acceptance%22+OR+%22technology+adoption%22+OR+%22knowledge+management%22+OR+intranet+OR+%22digitale+Kompetenz%22+OR+%22digitale+Kompetenzen%22+OR+Wissensmanagement%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-30%2Cto_publication_date%3A2026-12-14%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "unclear",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "not_met"
+    },
+    "facets": [
+      "F1",
+      "F3",
+      "F5"
+    ],
+    "exclusion_signals": [],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

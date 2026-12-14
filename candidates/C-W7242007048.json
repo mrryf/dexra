@@ -1,0 +1,518 @@
+{
+  "id": "C-W7242007048",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7242007048",
+  "title": "From Technology Adoption Intention to Human-Centric Manufacturing Capability: The Mediating Role of Open Innovation Climate and Implications for Sustainability and Resilience",
+  "authors": [
+    "Rungroj Chiangthong",
+    "Yod Sukamongkol"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-01",
+  "type": "article",
+  "language": "en",
+  "doi": "10.3390/su182312289",
+  "url": "https://doi.org/10.3390/su182312289",
+  "found_on": "Sustainability",
+  "abstract_inverted_index": {
+    "Differences": [
+      0
+    ],
+    "in": [
+      1,
+      183
+    ],
+    "Industry": [
+      2,
+      19,
+      191
+    ],
+    "4.0": [
+      3
+    ],
+    "readiness": [
+      4
+    ],
+    "among": [
+      5,
+      144
+    ],
+    "Thai": [
+      6,
+      86
+    ],
+    "manufacturers": [
+      7,
+      171
+    ],
+    "pose": [
+      8
+    ],
+    "challenges": [
+      9
+    ],
+    "to": [
+      10,
+      30,
+      39,
+      80
+    ],
+    "integrating": [
+      11
+    ],
+    "the": [
+      12,
+      54,
+      60,
+      65,
+      150,
+      153,
+      167
+    ],
+    "human,": [
+      13
+    ],
+    "sustainability,": [
+      14
+    ],
+    "and": [
+      15,
+      34,
+      41,
+      53,
+      64,
+      104,
+      133,
+      148,
+      177
+    ],
+    "resilience": [
+      16,
+      42,
+      135
+    ],
+    "priorities": [
+      17
+    ],
+    "of": [
+      18,
+      155,
+      187
+    ],
+    "5.0": [
+      20
+    ],
+    "into": [
+      21
+    ],
+    "manufacturing": [
+      22,
+      32,
+      87,
+      96
+    ],
+    "operations.": [
+      23
+    ],
+    "However,": [
+      24,
+      170
+    ],
+    "how": [
+      25,
+      35
+    ],
+    "technology": [
+      26,
+      184
+    ],
+    "adoption": [
+      27,
+      69,
+      145
+    ],
+    "intention": [
+      28,
+      90
+    ],
+    "relates": [
+      29,
+      38
+    ],
+    "human-centric": [
+      31,
+      95,
+      107
+    ],
+    "capability,": [
+      33
+    ],
+    "this": [
+      36
+    ],
+    "capability": [
+      37,
+      97
+    ],
+    "sustainability": [
+      40
+    ],
+    "outcomes,": [
+      43
+    ],
+    "remains": [
+      44
+    ],
+    "unclear.": [
+      45
+    ],
+    "The": [
+      46
+    ],
+    "integrated": [
+      47
+    ],
+    "model": [
+      48
+    ],
+    "draws": [
+      49
+    ],
+    "on": [
+      50
+    ],
+    "open": [
+      51,
+      108,
+      178
+    ],
+    "innovation": [
+      52,
+      109,
+      179
+    ],
+    "natural": [
+      55
+    ],
+    "resource-based": [
+      56
+    ],
+    "view": [
+      57
+    ],
+    "(NRBV),": [
+      58
+    ],
+    "while": [
+      59
+    ],
+    "Technology": [
+      61
+    ],
+    "Acceptance": [
+      62
+    ],
+    "Model": [
+      63
+    ],
+    "Technology–Organization–Environment": [
+      66
+    ],
+    "framework": [
+      67
+    ],
+    "inform": [
+      68
+    ],
+    "intention.": [
+      70
+    ],
+    "We": [
+      71
+    ],
+    "employed": [
+      72
+    ],
+    "partial": [
+      73
+    ],
+    "least": [
+      74
+    ],
+    "squares": [
+      75
+    ],
+    "structural": [
+      76
+    ],
+    "equation": [
+      77
+    ],
+    "modeling": [
+      78
+    ],
+    "(PLS-SEM)": [
+      79
+    ],
+    "analyze": [
+      81
+    ],
+    "cross-sectional": [
+      82
+    ],
+    "responses": [
+      83
+    ],
+    "from": [
+      84,
+      166
+    ],
+    "380": [
+      85
+    ],
+    "establishments.": [
+      88
+    ],
+    "Adoption": [
+      89
+    ],
+    "was": [
+      91,
+      124
+    ],
+    "positively": [
+      92,
+      125
+    ],
+    "associated": [
+      93,
+      126
+    ],
+    "with": [
+      94,
+      127
+    ],
+    "(HCC),": [
+      98
+    ],
+    "both": [
+      99
+    ],
+    "directly": [
+      100
+    ],
+    "(β": [
+      101,
+      130,
+      136
+    ],
+    "=": [
+      102,
+      114,
+      131,
+      137
+    ],
+    "0.420)": [
+      103
+    ],
+    "indirectly": [
+      105
+    ],
+    "through": [
+      106
+    ],
+    "climate": [
+      110
+    ],
+    "(HCIC;": [
+      111
+    ],
+    "indirect": [
+      112
+    ],
+    "β": [
+      113
+    ],
+    "0.255,": [
+      115
+    ],
+    "95%": [
+      116
+    ],
+    "CI": [
+      117
+    ],
+    "[0.180,": [
+      118
+    ],
+    "0.332]),": [
+      119
+    ],
+    "indicating": [
+      120
+    ],
+    "complementary": [
+      121
+    ],
+    "mediation.": [
+      122
+    ],
+    "HCC": [
+      123
+    ],
+    "sustainable": [
+      128,
+      156
+    ],
+    "performance": [
+      129,
+      157
+    ],
+    "0.711)": [
+      132
+    ],
+    "organizational": [
+      134
+    ],
+    "0.668).": [
+      138
+    ],
+    "These": [
+      139
+    ],
+    "findings": [
+      140
+    ],
+    "indicate": [
+      141
+    ],
+    "model-consistent": [
+      142
+    ],
+    "associations": [
+      143
+    ],
+    "intention,": [
+      146
+    ],
+    "HCIC,": [
+      147
+    ],
+    "HCC;": [
+      149
+    ],
+    "NRBV": [
+      151
+    ],
+    "informs": [
+      152
+    ],
+    "interpretation": [
+      154
+    ],
+    "rather": [
+      158
+    ],
+    "than": [
+      159
+    ],
+    "resilience.": [
+      160
+    ],
+    "Causal": [
+      161
+    ],
+    "conclusions": [
+      162
+    ],
+    "cannot": [
+      163
+    ],
+    "be": [
+      164
+    ],
+    "drawn": [
+      165
+    ],
+    "survey": [
+      168
+    ],
+    "data.": [
+      169
+    ],
+    "could": [
+      172
+    ],
+    "consider": [
+      173
+    ],
+    "promoting": [
+      174
+    ],
+    "employee": [
+      175
+    ],
+    "participation": [
+      176
+    ],
+    "practices": [
+      180
+    ],
+    "alongside": [
+      181
+    ],
+    "investments": [
+      182
+    ],
+    "as": [
+      185
+    ],
+    "part": [
+      186
+    ],
+    "their": [
+      188
+    ],
+    "transition": [
+      189
+    ],
+    "toward": [
+      190
+    ],
+    "5.0.": [
+      192
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-14T0502Z",
+    "discovered_on": "2026-12-14",
+    "source": "openalex",
+    "facet": "F5",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22digital+literacy%22+OR+%22digital+skills%22+OR+%22digital+competence%22+OR+%22employee+training%22+OR+%22technology+acceptance%22+OR+%22technology+adoption%22+OR+%22knowledge+management%22+OR+intranet+OR+%22digitale+Kompetenz%22+OR+%22digitale+Kompetenzen%22+OR+Wissensmanagement%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-30%2Cto_publication_date%3A2026-12-14%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "not_met",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "not_met"
+    },
+    "facets": [
+      "F5"
+    ],
+    "exclusion_signals": [
+      "wrong_population"
+    ],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

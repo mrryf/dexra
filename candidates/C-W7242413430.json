@@ -1,0 +1,580 @@
+{
+  "id": "C-W7242413430",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7242413430",
+  "title": "Agricultural Extension from a Gender Perpective in the Coastal Area of Bone Bolango Regency: Digital Literacy, Institutional Accessibility, and Organic Farming Adoption",
+  "authors": [
+    "Karlena Arsyad",
+    "Nur Silfiah Amin",
+    "Yuli Afriati",
+    "Verawaty Nusi"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-03",
+  "type": "article",
+  "language": "en",
+  "doi": "10.30742/jisa26220265944",
+  "url": "https://doi.org/10.30742/jisa26220265944",
+  "found_on": "Jurnal Ilmiah Sosio Agribis",
+  "abstract_inverted_index": {
+    "Agricultural": [
+      0
+    ],
+    "extension": [
+      1,
+      66,
+      168,
+      190,
+      201
+    ],
+    "must": [
+      2
+    ],
+    "address": [
+      3
+    ],
+    "the": [
+      4,
+      76,
+      134,
+      148,
+      185
+    ],
+    "diverse": [
+      5
+    ],
+    "needs": [
+      6
+    ],
+    "of": [
+      7,
+      25,
+      50,
+      113,
+      151,
+      158
+    ],
+    "male": [
+      8
+    ],
+    "and": [
+      9,
+      28,
+      55,
+      58,
+      64,
+      75,
+      97,
+      102,
+      118,
+      178,
+      197,
+      204,
+      211
+    ],
+    "female": [
+      10,
+      152
+    ],
+    "farmers": [
+      11,
+      52,
+      63,
+      92
+    ],
+    "in": [
+      12,
+      20,
+      34
+    ],
+    "coastal": [
+      13,
+      35
+    ],
+    "communities.": [
+      14
+    ],
+    "This": [
+      15
+    ],
+    "study": [
+      16
+    ],
+    "examines": [
+      17
+    ],
+    "gender-related": [
+      18
+    ],
+    "differences": [
+      19,
+      132
+    ],
+    "digital": [
+      21,
+      116,
+      173,
+      196
+    ],
+    "literacy,": [
+      22
+    ],
+    "institutional": [
+      23
+    ],
+    "accessibility": [
+      24
+    ],
+    "agricultural": [
+      26,
+      208
+    ],
+    "extension,": [
+      27
+    ],
+    "responsiveness": [
+      29
+    ],
+    "to": [
+      30,
+      95
+    ],
+    "organic": [
+      31,
+      121
+    ],
+    "farming": [
+      32,
+      122
+    ],
+    "adoption": [
+      33,
+      123
+    ],
+    "Bone": [
+      36
+    ],
+    "Bolango": [
+      37
+    ],
+    "Regency,": [
+      38
+    ],
+    "Gorontalo.": [
+      39
+    ],
+    "An": [
+      40
+    ],
+    "explanatory": [
+      41
+    ],
+    "sequential": [
+      42
+    ],
+    "mixed-methods": [
+      43
+    ],
+    "design": [
+      44
+    ],
+    "was": [
+      45,
+      88,
+      107
+    ],
+    "employed,": [
+      46
+    ],
+    "involving": [
+      47
+    ],
+    "a": [
+      48
+    ],
+    "survey": [
+      49
+    ],
+    "366": [
+      51
+    ],
+    "(333": [
+      53
+    ],
+    "men": [
+      54,
+      101
+    ],
+    "33": [
+      56
+    ],
+    "women)": [
+      57
+    ],
+    "in-depth": [
+      59
+    ],
+    "interviews": [
+      60
+    ],
+    "with": [
+      61,
+      93,
+      140
+    ],
+    "six": [
+      62
+    ],
+    "three": [
+      65,
+      135
+    ],
+    "workers.": [
+      67
+    ],
+    "Quantitative": [
+      68
+    ],
+    "data": [
+      69,
+      82
+    ],
+    "were": [
+      70,
+      83
+    ],
+    "analyzed": [
+      71,
+      84
+    ],
+    "using": [
+      72
+    ],
+    "descriptive": [
+      73
+    ],
+    "statistics": [
+      74
+    ],
+    "Mann-Whitney": [
+      77
+    ],
+    "U": [
+      78
+    ],
+    "test,": [
+      79
+    ],
+    "while": [
+      80
+    ],
+    "qualitative": [
+      81
+    ],
+    "thematically.": [
+      85
+    ],
+    "Digital": [
+      86
+    ],
+    "literacy": [
+      87,
+      117
+    ],
+    "assessed": [
+      89
+    ],
+    "among": [
+      90
+    ],
+    "210": [
+      91
+    ],
+    "access": [
+      94
+    ],
+    "information": [
+      96
+    ],
+    "communication": [
+      98
+    ],
+    "technology": [
+      99
+    ],
+    "(191": [
+      100
+    ],
+    "19": [
+      103
+    ],
+    "women).": [
+      104
+    ],
+    "Instrument": [
+      105
+    ],
+    "reliability": [
+      106
+    ],
+    "supported": [
+      108
+    ],
+    "by": [
+      109
+    ],
+    "Cronbach’s": [
+      110
+    ],
+    "alpha": [
+      111
+    ],
+    "values": [
+      112
+    ],
+    "0.982": [
+      114
+    ],
+    "for": [
+      115,
+      120,
+      187,
+      207
+    ],
+    "0.862": [
+      119
+    ],
+    "responsiveness.": [
+      124
+    ],
+    "The": [
+      125
+    ],
+    "results": [
+      126
+    ],
+    "showed": [
+      127
+    ],
+    "no": [
+      128
+    ],
+    "statistically": [
+      129
+    ],
+    "significant": [
+      130
+    ],
+    "gender": [
+      131,
+      160
+    ],
+    "across": [
+      133
+    ],
+    "indicators": [
+      136
+    ],
+    "(p": [
+      137
+    ],
+    ">": [
+      138
+    ],
+    "0.05),": [
+      139
+    ],
+    "small": [
+      141
+    ],
+    "effect": [
+      142
+    ],
+    "sizes": [
+      143
+    ],
+    "(r": [
+      144
+    ],
+    "=": [
+      145
+    ],
+    "0.022–0.042);": [
+      146
+    ],
+    "however,": [
+      147
+    ],
+    "limited": [
+      149,
+      175
+    ],
+    "number": [
+      150
+    ],
+    "respondents": [
+      153
+    ],
+    "restricts": [
+      154
+    ],
+    "interpretation": [
+      155
+    ],
+    "as": [
+      156
+    ],
+    "evidence": [
+      157
+    ],
+    "substantive": [
+      159
+    ],
+    "equality.": [
+      161
+    ],
+    "Interviews": [
+      162
+    ],
+    "revealed": [
+      163
+    ],
+    "contextual": [
+      164
+    ],
+    "barriers,": [
+      165
+    ],
+    "including": [
+      166
+    ],
+    "irregular": [
+      167
+    ],
+    "activities,": [
+      169
+    ],
+    "household": [
+      170
+    ],
+    "responsibilities,": [
+      171
+    ],
+    "varying": [
+      172
+    ],
+    "skills,": [
+      174
+    ],
+    "internet": [
+      176
+    ],
+    "connectivity,": [
+      177
+    ],
+    "insufficient": [
+      179
+    ],
+    "technical": [
+      180
+    ],
+    "support.": [
+      181
+    ],
+    "These": [
+      182
+    ],
+    "findings": [
+      183
+    ],
+    "highlight": [
+      184
+    ],
+    "need": [
+      186
+    ],
+    "more": [
+      188
+    ],
+    "adaptive": [
+      189
+    ],
+    "services": [
+      191
+    ],
+    "through": [
+      192
+    ],
+    "flexible": [
+      193
+    ],
+    "scheduling,": [
+      194
+    ],
+    "inclusive": [
+      195
+    ],
+    "practical": [
+      198
+    ],
+    "training,": [
+      199
+    ],
+    "strengthened": [
+      200
+    ],
+    "worker": [
+      202
+    ],
+    "competencies,": [
+      203
+    ],
+    "improved": [
+      205
+    ],
+    "support": [
+      206
+    ],
+    "product": [
+      209
+    ],
+    "processing": [
+      210
+    ],
+    "marketing.": [
+      212
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-14T0502Z",
+    "discovered_on": "2026-12-14",
+    "source": "openalex",
+    "facet": "F5",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22digital+literacy%22+OR+%22digital+skills%22+OR+%22digital+competence%22+OR+%22employee+training%22+OR+%22technology+acceptance%22+OR+%22technology+adoption%22+OR+%22knowledge+management%22+OR+intranet+OR+%22digitale+Kompetenz%22+OR+%22digitale+Kompetenzen%22+OR+Wissensmanagement%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-30%2Cto_publication_date%3A2026-12-14%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "not_met",
+      "facet": "met",
+      "impact": "not_met",
+      "digital_lever": "not_met"
+    },
+    "facets": [
+      "F5"
+    ],
+    "exclusion_signals": [
+      "wrong_population"
+    ],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

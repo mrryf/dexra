@@ -1,0 +1,373 @@
+{
+  "id": "C-W7242436587",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7242436587",
+  "title": "Rethinking Sustainable Development Through Artificial Intelligence-Driven Marketing: An Empirical Analysis of Small and Medium Enterprises in Emerging Markets",
+  "authors": [
+    "Udoka Stephen Otika"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-03",
+  "type": "article",
+  "language": "en",
+  "doi": "10.56201/wjeds.v11.no10.2026pg48.67",
+  "url": "https://doi.org/10.56201/wjeds.v11.no10.2026pg48.67",
+  "found_on": "WORLD JOURNAL OF ENTREPRENEURIAL DEVELOPMENT STUDIES",
+  "abstract_inverted_index": {
+    "This": [
+      0
+    ],
+    "study": [
+      1
+    ],
+    "investigates": [
+      2
+    ],
+    "the": [
+      3,
+      43,
+      97
+    ],
+    "role": [
+      4
+    ],
+    "of": [
+      5,
+      96
+    ],
+    "artificial": [
+      6
+    ],
+    "intelligence-driven": [
+      7
+    ],
+    "marketing": [
+      8,
+      59,
+      72
+    ],
+    "in": [
+      9,
+      19,
+      99,
+      112
+    ],
+    "advancing": [
+      10
+    ],
+    "sustainable": [
+      11,
+      87,
+      100
+    ],
+    "development": [
+      12,
+      101
+    ],
+    "among": [
+      13,
+      102
+    ],
+    "small": [
+      14
+    ],
+    "and": [
+      15,
+      34,
+      58,
+      76,
+      119
+    ],
+    "medium-sized": [
+      16
+    ],
+    "enterprises": [
+      17
+    ],
+    "(SMEs)": [
+      18
+    ],
+    "Southeast": [
+      20
+    ],
+    "Nigeria.": [
+      21
+    ],
+    "The": [
+      22,
+      61,
+      89,
+      104
+    ],
+    "research": [
+      23
+    ],
+    "addresses": [
+      24
+    ],
+    "four": [
+      25
+    ],
+    "primary": [
+      26
+    ],
+    "domains:": [
+      27
+    ],
+    "customer": [
+      28,
+      66
+    ],
+    "analytics,": [
+      29
+    ],
+    "personalised": [
+      30,
+      71
+    ],
+    "marketing,": [
+      31
+    ],
+    "intelligent": [
+      32,
+      77
+    ],
+    "automation,": [
+      33
+    ],
+    "predictive": [
+      35
+    ],
+    "analytics.": [
+      36
+    ],
+    "Employing": [
+      37
+    ],
+    "a": [
+      38,
+      93
+    ],
+    "quantitative,": [
+      39
+    ],
+    "cross-sectional": [
+      40
+    ],
+    "survey": [
+      41
+    ],
+    "design,": [
+      42
+    ],
+    "sample": [
+      44
+    ],
+    "size": [
+      45
+    ],
+    "was": [
+      46
+    ],
+    "determined": [
+      47
+    ],
+    "using": [
+      48
+    ],
+    "Cochran's": [
+      49
+    ],
+    "formula,": [
+      50
+    ],
+    "yielding": [
+      51
+    ],
+    "371": [
+      52
+    ],
+    "valid": [
+      53
+    ],
+    "responses": [
+      54
+    ],
+    "from": [
+      55
+    ],
+    "SME": [
+      56
+    ],
+    "owners": [
+      57
+    ],
+    "managers.": [
+      60
+    ],
+    "analysis": [
+      62
+    ],
+    "demonstrates": [
+      63
+    ],
+    "that": [
+      64,
+      107
+    ],
+    "AI-enabled": [
+      65
+    ],
+    "analytics": [
+      67
+    ],
+    "(β": [
+      68,
+      73,
+      79
+    ],
+    "=": [
+      69,
+      74,
+      80
+    ],
+    "0.311),": [
+      70
+    ],
+    "0.287),": [
+      75
+    ],
+    "automation": [
+      78
+    ],
+    "0.245)": [
+      81
+    ],
+    "each": [
+      82
+    ],
+    "exert": [
+      83
+    ],
+    "positive": [
+      84
+    ],
+    "effects": [
+      85
+    ],
+    "on": [
+      86
+    ],
+    "development.": [
+      88
+    ],
+    "model": [
+      90
+    ],
+    "accounts": [
+      91
+    ],
+    "for": [
+      92,
+      127
+    ],
+    "substantial": [
+      94
+    ],
+    "proportion": [
+      95
+    ],
+    "variance": [
+      98
+    ],
+    "SMEs.": [
+      103,
+      128
+    ],
+    "findings": [
+      105
+    ],
+    "indicate": [
+      106
+    ],
+    "enhancing": [
+      108
+    ],
+    "digital": [
+      109,
+      123
+    ],
+    "capabilities,": [
+      110
+    ],
+    "investing": [
+      111
+    ],
+    "employee": [
+      113
+    ],
+    "training,": [
+      114
+    ],
+    "fostering": [
+      115
+    ],
+    "responsible": [
+      116
+    ],
+    "AI": [
+      117
+    ],
+    "adoption,": [
+      118
+    ],
+    "expanding": [
+      120
+    ],
+    "access": [
+      121
+    ],
+    "to": [
+      122
+    ],
+    "infrastructure": [
+      124
+    ],
+    "are": [
+      125
+    ],
+    "critical": [
+      126
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-14T0502Z",
+    "discovered_on": "2026-12-14",
+    "source": "openalex",
+    "facet": "F2",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22generative+AI%22+OR+%22generative+artificial+intelligence%22+OR+%22AI+assistant%22+OR+%22AI+adoption%22+OR+%22human-AI+collaboration%22+OR+%22algorithmic+management%22+OR+%22generative+KI%22+OR+%22k%C3%BCnstliche+Intelligenz%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-30%2Cto_publication_date%3A2026-12-14%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "unclear",
+      "facet": "met",
+      "impact": "not_met",
+      "digital_lever": "unclear"
+    },
+    "facets": [
+      "F2"
+    ],
+    "exclusion_signals": [],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

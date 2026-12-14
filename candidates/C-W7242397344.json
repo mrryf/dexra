@@ -1,0 +1,515 @@
+{
+  "id": "C-W7242397344",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7242397344",
+  "title": "Digital Competencies for an Adaptable Workforce: Empirical Evidence from Malaysia",
+  "authors": [
+    "Norashikin Hussein",
+    "Muhamad Khalil Omar",
+    "Ainie Hairianie Aluwi",
+    "Shahrolah Abdul Wahab"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-03",
+  "type": "article",
+  "language": "en",
+  "doi": "10.5281/zenodo.24769246",
+  "url": "https://doi.org/10.5281/zenodo.24769246",
+  "found_on": "Zenodo (CERN European Organization for Nuclear Research)",
+  "abstract_inverted_index": {
+    "As": [
+      0,
+      29
+    ],
+    "firms": [
+      1
+    ],
+    "continue": [
+      2
+    ],
+    "to": [
+      3,
+      14,
+      35,
+      77,
+      154,
+      168,
+      173
+    ],
+    "embrace": [
+      4
+    ],
+    "digital": [
+      5,
+      33,
+      50,
+      74,
+      84,
+      92,
+      164
+    ],
+    "transformation": [
+      6
+    ],
+    "at": [
+      7
+    ],
+    "an": [
+      8
+    ],
+    "incredibly": [
+      9
+    ],
+    "rapid": [
+      10
+    ],
+    "pace,": [
+      11
+    ],
+    "the": [
+      12,
+      16,
+      24,
+      30,
+      48,
+      54,
+      62,
+      67,
+      79,
+      133,
+      139,
+      174
+    ],
+    "need": [
+      13
+    ],
+    "nurture": [
+      15
+    ],
+    "adaptability": [
+      17,
+      55,
+      99,
+      142
+    ],
+    "of": [
+      18,
+      23,
+      32,
+      56,
+      100,
+      138,
+      143
+    ],
+    "employees": [
+      19,
+      37,
+      101,
+      115
+    ],
+    "has": [
+      20
+    ],
+    "become": [
+      21
+    ],
+    "one": [
+      22
+    ],
+    "most": [
+      25
+    ],
+    "important": [
+      26
+    ],
+    "strategic": [
+      27
+    ],
+    "priorities.": [
+      28
+    ],
+    "importance": [
+      31
+    ],
+    "skills": [
+      34
+    ],
+    "current-day": [
+      36
+    ],
+    "is": [
+      38
+    ],
+    "widely": [
+      39
+    ],
+    "recognized,": [
+      40
+    ],
+    "there": [
+      41
+    ],
+    "are": [
+      42
+    ],
+    "still": [
+      43
+    ],
+    "limited": [
+      44
+    ],
+    "empirical": [
+      45,
+      80
+    ],
+    "insights": [
+      46
+    ],
+    "on": [
+      47,
+      72,
+      105
+    ],
+    "exact": [
+      49
+    ],
+    "competencies": [
+      51,
+      85
+    ],
+    "that": [
+      52,
+      132
+    ],
+    "foster": [
+      53
+    ],
+    "employees.": [
+      57,
+      144
+    ],
+    "This": [
+      58
+    ],
+    "study,": [
+      59
+    ],
+    "informed": [
+      60
+    ],
+    "by": [
+      61
+    ],
+    "Technology": [
+      63
+    ],
+    "Acceptance": [
+      64
+    ],
+    "Model": [
+      65
+    ],
+    "(TAM),": [
+      66
+    ],
+    "PAR": [
+      68
+    ],
+    "framework,": [
+      69
+    ],
+    "and": [
+      70,
+      94,
+      98,
+      161
+    ],
+    "studies": [
+      71
+    ],
+    "21st-century": [
+      73
+    ],
+    "skills,": [
+      75
+    ],
+    "aims": [
+      76
+    ],
+    "explore": [
+      78
+    ],
+    "relationships": [
+      81
+    ],
+    "between": [
+      82
+    ],
+    "three": [
+      83
+    ],
+    "–": [
+      86,
+      97
+    ],
+    "attitude": [
+      87,
+      158
+    ],
+    "towards": [
+      88,
+      159,
+      188
+    ],
+    "digitalization,": [
+      89
+    ],
+    "dealing": [
+      90,
+      162
+    ],
+    "with": [
+      91,
+      163
+    ],
+    "devices,": [
+      93
+    ],
+    "information": [
+      95,
+      150
+    ],
+    "literacy": [
+      96,
+      151
+    ],
+    "in": [
+      102,
+      117,
+      120,
+      141
+    ],
+    "Malaysia.": [
+      103
+    ],
+    "Based": [
+      104
+    ],
+    "a": [
+      106
+    ],
+    "quantitative": [
+      107
+    ],
+    "cross-sectional": [
+      108
+    ],
+    "study": [
+      109
+    ],
+    "design,": [
+      110
+    ],
+    "data": [
+      111
+    ],
+    "from": [
+      112
+    ],
+    "129": [
+      113
+    ],
+    "Malaysian": [
+      114
+    ],
+    "working": [
+      116
+    ],
+    "different": [
+      118
+    ],
+    "industries": [
+      119
+    ],
+    "Klang": [
+      121
+    ],
+    "Valley": [
+      122
+    ],
+    "were": [
+      123,
+      166
+    ],
+    "gathered": [
+      124
+    ],
+    "through": [
+      125
+    ],
+    "purposive": [
+      126
+    ],
+    "sampling.": [
+      127
+    ],
+    "Multiple": [
+      128
+    ],
+    "regression": [
+      129
+    ],
+    "analysis": [
+      130
+    ],
+    "showed": [
+      131
+    ],
+    "overall": [
+      134
+    ],
+    "model": [
+      135
+    ],
+    "explained": [
+      136
+    ],
+    "45%": [
+      137
+    ],
+    "variance": [
+      140
+    ],
+    "Nevertheless,": [
+      145
+    ],
+    "when": [
+      146
+    ],
+    "considered": [
+      147
+    ],
+    "simultaneously,": [
+      148
+    ],
+    "only": [
+      149
+    ],
+    "was": [
+      152
+    ],
+    "found": [
+      153,
+      167
+    ],
+    "predict": [
+      155
+    ],
+    "adaptability,": [
+      156
+    ],
+    "while": [
+      157
+    ],
+    "digitalization": [
+      160
+    ],
+    "devices": [
+      165
+    ],
+    "be": [
+      169
+    ],
+    "not": [
+      170
+    ],
+    "significantly": [
+      171
+    ],
+    "related": [
+      172
+    ],
+    "dependent": [
+      175
+    ],
+    "variable.": [
+      176
+    ],
+    "Keywords:": [
+      177
+    ],
+    "Digital": [
+      178,
+      185
+    ],
+    "Competencies,": [
+      179
+    ],
+    "Employee": [
+      180
+    ],
+    "Adaptability,": [
+      181
+    ],
+    "Information": [
+      182
+    ],
+    "Literacy,": [
+      183
+    ],
+    "Handling": [
+      184
+    ],
+    "Devices,": [
+      186
+    ],
+    "Attitude": [
+      187
+    ],
+    "Digitalisation,": [
+      189
+    ],
+    "Workforce": [
+      190
+    ],
+    "Agility,": [
+      191
+    ],
+    "Malaysia": [
+      192
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-14T0502Z",
+    "discovered_on": "2026-12-14",
+    "source": "openalex",
+    "facet": "F5",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22digital+literacy%22+OR+%22digital+skills%22+OR+%22digital+competence%22+OR+%22employee+training%22+OR+%22technology+acceptance%22+OR+%22technology+adoption%22+OR+%22knowledge+management%22+OR+intranet+OR+%22digitale+Kompetenz%22+OR+%22digitale+Kompetenzen%22+OR+Wissensmanagement%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-30%2Cto_publication_date%3A2026-12-14%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "met",
+      "facet": "met",
+      "impact": "unclear",
+      "digital_lever": "unclear"
+    },
+    "facets": [
+      "F5"
+    ],
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Consider inclusion",
+    "reason": "The study surveys 129 employees across industries in Malaysia. It tests whether three individual digital competencies (attitude toward digitalization, handling digital devices and information literacy) predict how well employees adapt. Work context and facet F5 (digital skills) are met. Two criteria stay open, as in screening. First, adaptability is only loosely a psychological or performance-related effect. Second, the cause is the employees' own competence, not a property of the provided tools. A remedy would be training and enablement, which the scope counts as digital-workplace enablement, but it could also be read as personal development, which lies outside the scope. That open question is what keeps this at Consider and not Recommend inclusion. Caution, cultural cohort: the sample comes from Malaysia, outside Europe and North America. This is not a ground for rejection. The single-region sample of 129 spans several industries, so I do not apply the narrow-evidence caution."
+  },
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

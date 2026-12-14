@@ -1,0 +1,569 @@
+{
+  "id": "C-W7247551657",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7247551657",
+  "title": "The Impact of Digital Literacy, Work Agility, And Working Capital on Employee Performance with Work Commitment as a Mediator at PT. Berkah Teknik Investama, Tuban Regency",
+  "authors": [
+    "Enisa Tunggal Dewi",
+    "Tri Andjarwati",
+    "Tan Evan Tandiyono"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-11-30",
+  "type": "article",
+  "language": "en",
+  "doi": "10.59890/ijasr.v4i11.16",
+  "url": "https://doi.org/10.59890/ijasr.v4i11.16",
+  "found_on": "International Journal of Applied and Scientific Research",
+  "abstract_inverted_index": {
+    "Human": [
+      0
+    ],
+    "resources": [
+      1,
+      209
+    ],
+    "serve": [
+      2
+    ],
+    "as": [
+      3,
+      46
+    ],
+    "the": [
+      4,
+      27,
+      66,
+      168,
+      185,
+      196
+    ],
+    "driving": [
+      5
+    ],
+    "engine": [
+      6
+    ],
+    "for": [
+      7,
+      198
+    ],
+    "operational": [
+      8,
+      76
+    ],
+    "continuity": [
+      9
+    ],
+    "and": [
+      10,
+      15,
+      34,
+      42,
+      75,
+      88,
+      103,
+      113,
+      141,
+      145,
+      173,
+      190,
+      206,
+      217
+    ],
+    "strategic": [
+      11
+    ],
+    "success": [
+      12
+    ],
+    "in": [
+      13,
+      55,
+      64
+    ],
+    "infrastructure": [
+      14
+    ],
+    "engineering": [
+      16
+    ],
+    "contracting": [
+      17
+    ],
+    "organizations.": [
+      18
+    ],
+    "The": [
+      19,
+      106
+    ],
+    "objective": [
+      20
+    ],
+    "of": [
+      21,
+      29,
+      170
+    ],
+    "this": [
+      22
+    ],
+    "study": [
+      23
+    ],
+    "is": [
+      24
+    ],
+    "to": [
+      25,
+      98,
+      134,
+      201,
+      213
+    ],
+    "analyze": [
+      26
+    ],
+    "effect": [
+      28
+    ],
+    "digital": [
+      30,
+      125,
+      137,
+      188,
+      211
+    ],
+    "literacy,": [
+      31,
+      138
+    ],
+    "work": [
+      32,
+      44,
+      111,
+      122,
+      139,
+      142,
+      164,
+      171,
+      180
+    ],
+    "agility,": [
+      33,
+      140
+    ],
+    "working": [
+      35,
+      114,
+      151,
+      174
+    ],
+    "capital": [
+      36,
+      115,
+      152,
+      175
+    ],
+    "on": [
+      37,
+      121,
+      176
+    ],
+    "employee": [
+      38,
+      148,
+      177,
+      191
+    ],
+    "performance,": [
+      39,
+      149
+    ],
+    "both": [
+      40
+    ],
+    "directly": [
+      41,
+      146
+    ],
+    "through": [
+      43,
+      79,
+      85
+    ],
+    "commitment": [
+      45,
+      143,
+      165,
+      181
+    ],
+    "a": [
+      47,
+      117,
+      130
+    ],
+    "mediating": [
+      48
+    ],
+    "variable,": [
+      49
+    ],
+    "at": [
+      50
+    ],
+    "PT": [
+      51
+    ],
+    "Berkah": [
+      52
+    ],
+    "Teknik": [
+      53
+    ],
+    "Investama": [
+      54
+    ],
+    "Tuban": [
+      56
+    ],
+    "Regency.": [
+      57
+    ],
+    "Using": [
+      58
+    ],
+    "an": [
+      59
+    ],
+    "explanatory": [
+      60
+    ],
+    "quantitative": [
+      61
+    ],
+    "approach": [
+      62
+    ],
+    "grounded": [
+      63
+    ],
+    "postpositivism,": [
+      65
+    ],
+    "research": [
+      67
+    ],
+    "examined": [
+      68
+    ],
+    "37": [
+      69
+    ],
+    "permanent": [
+      70
+    ],
+    "employees": [
+      71
+    ],
+    "across": [
+      72
+    ],
+    "technical,": [
+      73
+    ],
+    "managerial,": [
+      74
+    ],
+    "functions": [
+      77
+    ],
+    "selected": [
+      78
+    ],
+    "total": [
+      80
+    ],
+    "sampling.": [
+      81
+    ],
+    "Data": [
+      82
+    ],
+    "were": [
+      83
+    ],
+    "gathered": [
+      84
+    ],
+    "structured": [
+      86
+    ],
+    "questionnaires": [
+      87
+    ],
+    "evaluated": [
+      89
+    ],
+    "using": [
+      90
+    ],
+    "Partial": [
+      91
+    ],
+    "Least": [
+      92
+    ],
+    "Squares": [
+      93
+    ],
+    "Structural": [
+      94
+    ],
+    "Equation": [
+      95
+    ],
+    "Modeling": [
+      96
+    ],
+    "(PLS-SEM)": [
+      97
+    ],
+    "test": [
+      99
+    ],
+    "ten": [
+      100
+    ],
+    "hypothesized": [
+      101
+    ],
+    "direct": [
+      102,
+      118,
+      132,
+      156
+    ],
+    "indirect": [
+      104
+    ],
+    "relationships.": [
+      105
+    ],
+    "empirical": [
+      107
+    ],
+    "findings": [
+      108
+    ],
+    "reveal": [
+      109
+    ],
+    "that": [
+      110,
+      163
+    ],
+    "agility": [
+      112,
+      172
+    ],
+    "exert": [
+      116
+    ],
+    "positive": [
+      119
+    ],
+    "influence": [
+      120
+    ],
+    "commitment,": [
+      123
+    ],
+    "whereas": [
+      124
+    ],
+    "literacy": [
+      126,
+      189
+    ],
+    "does": [
+      127,
+      182
+    ],
+    "not": [
+      128,
+      183
+    ],
+    "demonstrate": [
+      129
+    ],
+    "significant": [
+      131,
+      155
+    ],
+    "link": [
+      133
+    ],
+    "commitment.": [
+      135
+    ],
+    "Furthermore,": [
+      136
+    ],
+    "positively": [
+      144
+    ],
+    "affect": [
+      147
+    ],
+    "while": [
+      150
+    ],
+    "shows": [
+      153
+    ],
+    "no": [
+      154
+    ],
+    "association": [
+      157
+    ],
+    "with": [
+      158
+    ],
+    "performance.": [
+      159,
+      192
+    ],
+    "Mediation": [
+      160
+    ],
+    "analysis": [
+      161
+    ],
+    "establishes": [
+      162
+    ],
+    "significantly": [
+      166
+    ],
+    "bridges": [
+      167
+    ],
+    "effects": [
+      169
+    ],
+    "performance;": [
+      178
+    ],
+    "however,": [
+      179
+    ],
+    "mediate": [
+      184
+    ],
+    "relationship": [
+      186
+    ],
+    "between": [
+      187
+    ],
+    "These": [
+      193
+    ],
+    "outcomes": [
+      194
+    ],
+    "underscore": [
+      195
+    ],
+    "necessity": [
+      197
+    ],
+    "technical": [
+      199
+    ],
+    "organizations": [
+      200
+    ],
+    "synthesize": [
+      202
+    ],
+    "agile": [
+      203
+    ],
+    "workplace": [
+      204
+    ],
+    "behaviors": [
+      205
+    ],
+    "resilient": [
+      207
+    ],
+    "psychological": [
+      208
+    ],
+    "alongside": [
+      210
+    ],
+    "capabilities": [
+      212
+    ],
+    "cultivate": [
+      214
+    ],
+    "organizational": [
+      215
+    ],
+    "attachment": [
+      216
+    ],
+    "optimize": [
+      218
+    ],
+    "individual": [
+      219
+    ],
+    "project": [
+      220
+    ],
+    "delivery.": [
+      221
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-14T0502Z",
+    "discovered_on": "2026-12-14",
+    "source": "openalex",
+    "facet": "F5",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22digital+literacy%22+OR+%22digital+skills%22+OR+%22digital+competence%22+OR+%22employee+training%22+OR+%22technology+acceptance%22+OR+%22technology+adoption%22+OR+%22knowledge+management%22+OR+intranet+OR+%22digitale+Kompetenz%22+OR+%22digitale+Kompetenzen%22+OR+Wissensmanagement%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-30%2Cto_publication_date%3A2026-12-14%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "unclear",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "unclear"
+    },
+    "facets": [
+      "F5"
+    ],
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Recommend rejection",
+    "reason": "The study examines how digital literacy, work agility and working capital affect employee performance, with work commitment as a mediator. It uses a questionnaire and PLS-SEM. Digital literacy is an enablement lever (F5) with a performance effect, so the facet and impact criteria are met. Screening left work context and digital lever as unclear. The sample mixes technical, managerial and operational staff of an engineering contractor, so it is not clearly office or knowledge work. Digital literacy is only one of three predictors, and the other two (work agility and working capital) lie outside the provided digital workplace. The caution on narrow evidence tips the recommendation. The study covers a single site, one company in Tuban Regency, with only 37 employees, and the rules say to recommend rejection when both apply. Two further cautions apply and do not change the value. The sample comes from outside Europe and North America (Indonesia). It also comes from one industry, infrastructure and engineering contracting."
+  },
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

@@ -1,0 +1,476 @@
+{
+  "id": "C-W7250729960",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7250729960",
+  "title": "Co-Thinker, Co-Worker, Agent: Three Ways of Working with Generative AI in Organizations",
+  "authors": [
+    "Paolo Cervini"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-12",
+  "type": "article",
+  "language": "en",
+  "doi": "10.5281/zenodo.25120727",
+  "url": "https://doi.org/10.5281/zenodo.25120727",
+  "found_on": "Zenodo (CERN European Organization for Nuclear Research)",
+  "abstract_inverted_index": {
+    "Most": [
+      0
+    ],
+    "organizations": [
+      1
+    ],
+    "discuss": [
+      2
+    ],
+    "generative": [
+      3,
+      57
+    ],
+    "AI": [
+      4
+    ],
+    "through": [
+      5
+    ],
+    "two": [
+      6
+    ],
+    "lenses:": [
+      7
+    ],
+    "individual": [
+      8
+    ],
+    "productivity": [
+      9
+    ],
+    "(\"use": [
+      10
+    ],
+    "the": [
+      11,
+      19,
+      150
+    ],
+    "chatbot\")": [
+      12
+    ],
+    "and": [
+      13,
+      39,
+      67,
+      83,
+      85,
+      90,
+      101,
+      106,
+      144,
+      155
+    ],
+    "automation": [
+      14
+    ],
+    "(\"deploy": [
+      15
+    ],
+    "agents\").": [
+      16
+    ],
+    "Both": [
+      17
+    ],
+    "miss": [
+      18
+    ],
+    "decision": [
+      20,
+      71
+    ],
+    "that": [
+      21,
+      50
+    ],
+    "matters": [
+      22
+    ],
+    "in": [
+      23,
+      36,
+      63,
+      118,
+      152
+    ],
+    "practice:": [
+      24
+    ],
+    "which": [
+      25,
+      153
+    ],
+    "part": [
+      26
+    ],
+    "of": [
+      27,
+      30,
+      54,
+      92
+    ],
+    "a": [
+      28,
+      47,
+      161
+    ],
+    "piece": [
+      29
+    ],
+    "work": [
+      31,
+      77,
+      117
+    ],
+    "to": [
+      32,
+      34
+    ],
+    "hand": [
+      33
+    ],
+    "AI,": [
+      35
+    ],
+    "what": [
+      37
+    ],
+    "mode,": [
+      38
+    ],
+    "where": [
+      40
+    ],
+    "human": [
+      41
+    ],
+    "judgment": [
+      42,
+      62
+    ],
+    "stays.": [
+      43
+    ],
+    "This": [
+      44
+    ],
+    "paper": [
+      45,
+      159
+    ],
+    "proposes": [
+      46
+    ],
+    "practitioner": [
+      48,
+      162
+    ],
+    "framework": [
+      49,
+      109
+    ],
+    "distinguishes": [
+      51
+    ],
+    "three": [
+      52,
+      111
+    ],
+    "modes": [
+      53
+    ],
+    "working": [
+      55
+    ],
+    "with": [
+      56,
+      81
+    ],
+    "AI.": [
+      58
+    ],
+    "A": [
+      59,
+      73
+    ],
+    "Co-Thinker": [
+      60
+    ],
+    "amplifies": [
+      61
+    ],
+    "ambiguous,": [
+      64
+    ],
+    "non-routine": [
+      65
+    ],
+    "decisions": [
+      66
+    ],
+    "is": [
+      68,
+      86,
+      102,
+      126,
+      160
+    ],
+    "measured": [
+      69,
+      87,
+      103
+    ],
+    "by": [
+      70,
+      88,
+      104
+    ],
+    "quality.": [
+      72
+    ],
+    "Co-Worker": [
+      74
+    ],
+    "executes": [
+      75
+    ],
+    "operational": [
+      76
+    ],
+    "on": [
+      78
+    ],
+    "real": [
+      79
+    ],
+    "materials,": [
+      80
+    ],
+    "context": [
+      82
+    ],
+    "supervision,": [
+      84
+    ],
+    "volume": [
+      89
+    ],
+    "depth": [
+      91
+    ],
+    "work.": [
+      93
+    ],
+    "An": [
+      94
+    ],
+    "Agent": [
+      95
+    ],
+    "acts": [
+      96
+    ],
+    "autonomously": [
+      97
+    ],
+    "within": [
+      98
+    ],
+    "defined": [
+      99
+    ],
+    "limits": [
+      100
+    ],
+    "continuity": [
+      105
+    ],
+    "reliability.": [
+      107
+    ],
+    "The": [
+      108,
+      158
+    ],
+    "adds": [
+      110
+    ],
+    "operating": [
+      112
+    ],
+    "principles": [
+      113
+    ],
+    "derived": [
+      114
+    ],
+    "from": [
+      115
+    ],
+    "field": [
+      116
+    ],
+    "2025-2026": [
+      119
+    ],
+    "(every": [
+      120
+    ],
+    "number": [
+      121
+    ],
+    "has": [
+      122
+    ],
+    "an": [
+      123,
+      134,
+      145
+    ],
+    "address;": [
+      124
+    ],
+    "access": [
+      125
+    ],
+    "not": [
+      127,
+      170
+    ],
+    "context;": [
+      128
+    ],
+    "client": [
+      129
+    ],
+    "presence": [
+      130
+    ],
+    "carries": [
+      131
+    ],
+    "tacit": [
+      132
+    ],
+    "knowledge),": [
+      133
+    ],
+    "allocation": [
+      135
+    ],
+    "rule": [
+      136
+    ],
+    "for": [
+      137,
+      148
+    ],
+    "implementation": [
+      138
+    ],
+    "effort": [
+      139
+    ],
+    "(half": [
+      140
+    ],
+    "technology,": [
+      141
+    ],
+    "half": [
+      142
+    ],
+    "people),": [
+      143
+    ],
+    "eight-criterion": [
+      146
+    ],
+    "checklist": [
+      147
+    ],
+    "auditing": [
+      149
+    ],
+    "workspaces": [
+      151
+    ],
+    "Co-Thinkers": [
+      154
+    ],
+    "Co-Workers": [
+      156
+    ],
+    "live.": [
+      157
+    ],
+    "contribution:": [
+      163
+    ],
+    "it": [
+      164
+    ],
+    "reports": [
+      165
+    ],
+    "patterns": [
+      166
+    ],
+    "observed": [
+      167
+    ],
+    "across": [
+      168
+    ],
+    "engagements,": [
+      169
+    ],
+    "controlled": [
+      171
+    ],
+    "results.": [
+      172
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-14T0502Z",
+    "discovered_on": "2026-12-14",
+    "source": "openalex",
+    "facet": "F2",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22generative+AI%22+OR+%22generative+artificial+intelligence%22+OR+%22AI+assistant%22+OR+%22AI+adoption%22+OR+%22human-AI+collaboration%22+OR+%22algorithmic+management%22+OR+%22generative+KI%22+OR+%22k%C3%BCnstliche+Intelligenz%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-30%2Cto_publication_date%3A2026-12-14%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "unclear",
+      "facet": "met",
+      "impact": "unclear",
+      "digital_lever": "unclear"
+    },
+    "facets": [
+      "F2"
+    ],
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Recommend rejection",
+    "reason": "The paper offers a practitioner framework with three modes of working with generative AI: co-thinker, co-worker and agent. It adds operating principles, an allocation rule for implementation effort and a checklist for auditing AI workspaces. The facet criterion is met (F2, AI in knowledge work). The work context, impact and digital lever criteria stay unclear. The abstract names no psychological, performance or usage effect on employees that was studied, and it reports observed patterns, not results. The remedy test tips the recommendation. The problem is how to decide which work to hand to AI, in what mode and where human judgment stays. That is a question of work design and organisational implementation, with half of the effort assigned to people. It does not concern the reliability, usability or complexity of the tools the employees are given. A remedy would lie in how the organisation allocates and manages work, so the paper lies outside the scope. None of the cautions apply: the abstract names no sample, no industry and no non-Western cohort. The abstract does not describe a single-site study."
+  },
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

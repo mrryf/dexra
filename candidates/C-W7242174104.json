@@ -1,0 +1,854 @@
+{
+  "id": "C-W7242174104",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7242174104",
+  "title": "Digital and Participatory Approaches to Sustainable Livelihoods: A Case Study of Gataka Informal Settlement in Kenya",
+  "authors": [
+    "Musa Odundo",
+    "Archippus Malonza"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-02",
+  "type": "article",
+  "language": "en",
+  "doi": "10.5281/zenodo.24756625",
+  "url": "https://doi.org/10.5281/zenodo.24756625",
+  "found_on": "Zenodo (CERN European Organization for Nuclear Research)",
+  "abstract_inverted_index": {
+    "In": [
+      0
+    ],
+    "the": [
+      1,
+      9,
+      14,
+      54,
+      87,
+      100,
+      117,
+      139,
+      149,
+      158,
+      171,
+      263
+    ],
+    "context": [
+      2
+    ],
+    "of": [
+      3,
+      11,
+      16,
+      160,
+      174,
+      198
+    ],
+    "Africa’s": [
+      4
+    ],
+    "rapid": [
+      5
+    ],
+    "digital": [
+      6,
+      33,
+      95,
+      118,
+      226,
+      243,
+      270,
+      307
+    ],
+    "transformation": [
+      7
+    ],
+    "and": [
+      8,
+      28,
+      35,
+      48,
+      56,
+      67,
+      76,
+      94,
+      112,
+      120,
+      128,
+      135,
+      146,
+      183,
+      189,
+      192,
+      205,
+      212,
+      217,
+      245,
+      252,
+      274,
+      279,
+      296,
+      309,
+      326
+    ],
+    "pursuit": [
+      10
+    ],
+    "sustainable": [
+      12,
+      17,
+      39,
+      136,
+      286
+    ],
+    "development,": [
+      13
+    ],
+    "concept": [
+      15
+    ],
+    "livelihoods": [
+      18
+    ],
+    "is": [
+      19
+    ],
+    "increasingly": [
+      20
+    ],
+    "being": [
+      21
+    ],
+    "reframed": [
+      22
+    ],
+    "to": [
+      23,
+      242
+    ],
+    "incorporate": [
+      24
+    ],
+    "not": [
+      25
+    ],
+    "only": [
+      26
+    ],
+    "economic": [
+      27,
+      110,
+      272
+    ],
+    "environmental": [
+      29
+    ],
+    "dimensions,": [
+      30
+    ],
+    "but": [
+      31
+    ],
+    "also": [
+      32
+    ],
+    "inclusion": [
+      34,
+      276
+    ],
+    "participatory": [
+      36,
+      127,
+      213
+    ],
+    "innovation.": [
+      37
+    ],
+    "A": [
+      38
+    ],
+    "livelihood": [
+      40,
+      133,
+      258
+    ],
+    "ensures": [
+      41
+    ],
+    "that": [
+      42,
+      59,
+      224,
+      268,
+      285,
+      313
+    ],
+    "individuals": [
+      43
+    ],
+    "can": [
+      44,
+      72
+    ],
+    "meet": [
+      45
+    ],
+    "their": [
+      46,
+      50
+    ],
+    "needs": [
+      47
+    ],
+    "improve": [
+      49
+    ],
+    "well-being": [
+      51
+    ],
+    "without": [
+      52
+    ],
+    "undermining": [
+      53
+    ],
+    "social": [
+      55,
+      93,
+      275
+    ],
+    "ecological": [
+      57
+    ],
+    "systems": [
+      58
+    ],
+    "support": [
+      60,
+      314
+    ],
+    "them.": [
+      61
+    ],
+    "This": [
+      62,
+      164
+    ],
+    "paper": [
+      63,
+      283
+    ],
+    "explores": [
+      64
+    ],
+    "how": [
+      65
+    ],
+    "community-driven": [
+      66
+    ],
+    "digitally": [
+      68
+    ],
+    "enabled": [
+      69
+    ],
+    "development": [
+      70,
+      137,
+      255
+    ],
+    "initiatives": [
+      71
+    ],
+    "address": [
+      73
+    ],
+    "multidimensional": [
+      74
+    ],
+    "poverty": [
+      75,
+      98
+    ],
+    "promote": [
+      77,
+      269
+    ],
+    "resilience": [
+      78
+    ],
+    "within": [
+      79
+    ],
+    "informal": [
+      80,
+      102,
+      121,
+      162,
+      290
+    ],
+    "settlements.": [
+      81
+    ],
+    "The": [
+      82,
+      177,
+      260,
+      282
+    ],
+    "study": [
+      83,
+      154,
+      178,
+      261
+    ],
+    "was": [
+      84
+    ],
+    "guided": [
+      85
+    ],
+    "by": [
+      86
+    ],
+    "following": [
+      88
+    ],
+    "objectives:": [
+      89
+    ],
+    "(1)": [
+      90
+    ],
+    "To": [
+      91,
+      108,
+      125
+    ],
+    "explore": [
+      92
+    ],
+    "factors": [
+      96
+    ],
+    "influencing": [
+      97
+    ],
+    "in": [
+      99,
+      104,
+      138,
+      142,
+      181,
+      237,
+      288,
+      305,
+      329
+    ],
+    "Gataka": [
+      101,
+      161
+    ],
+    "settlement": [
+      103
+    ],
+    "Kajiado": [
+      105
+    ],
+    "County;": [
+      106
+    ],
+    "(2)": [
+      107
+    ],
+    "investigate": [
+      109
+    ],
+    "challenges": [
+      111
+    ],
+    "opportunities,": [
+      113
+    ],
+    "particularly": [
+      114
+    ],
+    "focusing": [
+      115
+    ],
+    "on": [
+      116,
+      157
+    ],
+    "economy": [
+      119
+    ],
+    "sector": [
+      122
+    ],
+    "innovation;": [
+      123
+    ],
+    "(3)": [
+      124
+    ],
+    "evaluate": [
+      126
+    ],
+    "technological": [
+      129
+    ],
+    "approaches": [
+      130
+    ],
+    "for": [
+      131,
+      167,
+      247,
+      265,
+      321
+    ],
+    "enhancing": [
+      132
+    ],
+    "security": [
+      134
+    ],
+    "community.": [
+      140
+    ],
+    "Grounded": [
+      141
+    ],
+    "Social": [
+      143
+    ],
+    "Contract": [
+      144
+    ],
+    "Theory": [
+      145
+    ],
+    "Empowerment": [
+      147
+    ],
+    "Theory,": [
+      148
+    ],
+    "research": [
+      150
+    ],
+    "utilized": [
+      151
+    ],
+    "a": [
+      152,
+      196,
+      234
+    ],
+    "case": [
+      153
+    ],
+    "design": [
+      155
+    ],
+    "focused": [
+      156
+    ],
+    "dwellers": [
+      159
+    ],
+    "settlement.": [
+      163
+    ],
+    "approach": [
+      165
+    ],
+    "allowed": [
+      166
+    ],
+    "deep": [
+      168
+    ],
+    "engagement": [
+      169
+    ],
+    "with": [
+      170,
+      195,
+      229
+    ],
+    "lived": [
+      172
+    ],
+    "experiences": [
+      173
+    ],
+    "local": [
+      175
+    ],
+    "communities.": [
+      176,
+      331
+    ],
+    "targeted": [
+      179
+    ],
+    "traders": [
+      180
+    ],
+    "small": [
+      182,
+      253
+    ],
+    "medium": [
+      184
+    ],
+    "enterprises": [
+      185
+    ],
+    "(SMEs),": [
+      186
+    ],
+    "service": [
+      187
+    ],
+    "providers,": [
+      188
+    ],
+    "both": [
+      190
+    ],
+    "casual": [
+      191
+    ],
+    "permanent": [
+      193
+    ],
+    "employees,": [
+      194
+    ],
+    "sample": [
+      197
+    ],
+    "85": [
+      199
+    ],
+    "participants": [
+      200
+    ],
+    "drawn": [
+      201
+    ],
+    "from": [
+      202
+    ],
+    "various": [
+      203
+    ],
+    "sectors": [
+      204
+    ],
+    "households.": [
+      206
+    ],
+    "Data": [
+      207
+    ],
+    "were": [
+      208
+    ],
+    "collected": [
+      209
+    ],
+    "using": [
+      210,
+      219
+    ],
+    "qualitative": [
+      211
+    ],
+    "methods,": [
+      214
+    ],
+    "analyzed": [
+      215
+    ],
+    "thematically,": [
+      216
+    ],
+    "visualized": [
+      218
+    ],
+    "descriptive": [
+      220
+    ],
+    "tables.": [
+      221
+    ],
+    "Findings": [
+      222
+    ],
+    "reveal": [
+      223
+    ],
+    "inclusive": [
+      225
+    ],
+    "technologies,": [
+      227
+    ],
+    "combined": [
+      228
+    ],
+    "community": [
+      230
+    ],
+    "empowerment": [
+      231
+    ],
+    "initiatives,": [
+      232
+    ],
+    "play": [
+      233
+    ],
+    "critical": [
+      235
+    ],
+    "role": [
+      236
+    ],
+    "addressing": [
+      238
+    ],
+    "structural": [
+      239
+    ],
+    "poverty.": [
+      240
+    ],
+    "Access": [
+      241
+    ],
+    "tools": [
+      244
+    ],
+    "platforms": [
+      246
+    ],
+    "financial": [
+      248
+    ],
+    "services,": [
+      249
+    ],
+    "education,": [
+      250
+    ],
+    "health,": [
+      251
+    ],
+    "enterprise": [
+      254
+    ],
+    "significantly": [
+      256
+    ],
+    "influenced": [
+      257
+    ],
+    "outcomes.": [
+      259
+    ],
+    "underscores": [
+      262
+    ],
+    "need": [
+      264
+    ],
+    "integrated": [
+      266
+    ],
+    "interventions": [
+      267
+    ],
+    "literacy,": [
+      271
+    ],
+    "opportunity,": [
+      273
+    ],
+    "through": [
+      277
+    ],
+    "community-led": [
+      278
+    ],
+    "context-sensitive": [
+      280
+    ],
+    "approaches.": [
+      281
+    ],
+    "concludes": [
+      284
+    ],
+    "innovations": [
+      287
+    ],
+    "African": [
+      289
+    ],
+    "settlements": [
+      291
+    ],
+    "must": [
+      292
+    ],
+    "be": [
+      293
+    ],
+    "participatory,": [
+      294
+    ],
+    "digital,": [
+      295
+    ],
+    "locally": [
+      297
+    ],
+    "grounded.": [
+      298
+    ],
+    "Recommendations": [
+      299
+    ],
+    "include": [
+      300
+    ],
+    "strengthening": [
+      301
+    ],
+    "multi-stakeholder": [
+      302
+    ],
+    "collaboration,": [
+      303
+    ],
+    "investing": [
+      304
+    ],
+    "grassroots": [
+      306
+    ],
+    "infrastructure,": [
+      308
+    ],
+    "enabling": [
+      310
+    ],
+    "policy": [
+      311
+    ],
+    "environments": [
+      312
+    ],
+    "bottom-up": [
+      315
+    ],
+    "development.": [
+      316
+    ],
+    "Such": [
+      317
+    ],
+    "efforts": [
+      318
+    ],
+    "are": [
+      319
+    ],
+    "essential": [
+      320
+    ],
+    "fostering": [
+      322
+    ],
+    "long-term": [
+      323
+    ],
+    "resilience,": [
+      324
+    ],
+    "self-reliance,": [
+      325
+    ],
+    "equitable": [
+      327
+    ],
+    "growth": [
+      328
+    ],
+    "marginalized": [
+      330
+    ],
+    "Key": [
+      332
+    ],
+    "Words:": [
+      333
+    ],
+    "Digital;": [
+      334
+    ],
+    "Participatory": [
+      335
+    ],
+    "Approaches;": [
+      336
+    ],
+    "Sustainable": [
+      337
+    ],
+    "Livelihoods;": [
+      338
+    ],
+    "Informal": [
+      339
+    ],
+    "Settlement": [
+      340
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-14T0502Z",
+    "discovered_on": "2026-12-14",
+    "source": "openalex",
+    "facet": "F5",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22digital+literacy%22+OR+%22digital+skills%22+OR+%22digital+competence%22+OR+%22employee+training%22+OR+%22technology+acceptance%22+OR+%22technology+adoption%22+OR+%22knowledge+management%22+OR+intranet+OR+%22digitale+Kompetenz%22+OR+%22digitale+Kompetenzen%22+OR+Wissensmanagement%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-30%2Cto_publication_date%3A2026-12-14%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "not_met",
+      "facet": "not_met",
+      "impact": "unclear",
+      "digital_lever": "not_met"
+    },
+    "facets": [],
+    "exclusion_signals": [
+      "wrong_population"
+    ],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

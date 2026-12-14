@@ -1,0 +1,430 @@
+{
+  "id": "C-W7242368124",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7242368124",
+  "title": "The Implementation of Accountability Theory in the Sustainability Report Disclosure of PT Wilmar Cahaya Indonesia Tbk",
+  "authors": [
+    "Yesy Maharani",
+    "Rezeki Putri Utami",
+    "Alyaa qistina najwa binti Razali"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-11-30",
+  "type": "article",
+  "language": "en",
+  "doi": null,
+  "url": "https://jurnal.adai.or.id/index.php/ijtar/article/view/1511",
+  "found_on": "INTERNATIONAL JOURNAL OF TRENDS IN ACCOUNTING RESEARCH",
+  "abstract_inverted_index": {
+    "This": [
+      0
+    ],
+    "study": [
+      1,
+      30
+    ],
+    "looks": [
+      2
+    ],
+    "at": [
+      3
+    ],
+    "how": [
+      4
+    ],
+    "Accountability": [
+      5,
+      125
+    ],
+    "Theory": [
+      6
+    ],
+    "is": [
+      7
+    ],
+    "applied": [
+      8
+    ],
+    "in": [
+      9
+    ],
+    "the": [
+      10,
+      35,
+      55,
+      106
+    ],
+    "2025": [
+      11,
+      36
+    ],
+    "sustainability": [
+      12,
+      64,
+      127
+    ],
+    "report": [
+      13
+    ],
+    "of": [
+      14,
+      60
+    ],
+    "PT": [
+      15
+    ],
+    "Wilmar": [
+      16
+    ],
+    "Cahaya": [
+      17
+    ],
+    "Indonesia": [
+      18
+    ],
+    "Tbk.": [
+      19
+    ],
+    "The": [
+      20,
+      51
+    ],
+    "research": [
+      21
+    ],
+    "uses": [
+      22
+    ],
+    "a": [
+      23,
+      28,
+      58
+    ],
+    "qualitative": [
+      24
+    ],
+    "descriptive": [
+      25
+    ],
+    "method": [
+      26
+    ],
+    "with": [
+      27
+    ],
+    "documentation": [
+      29
+    ],
+    "approach.": [
+      31
+    ],
+    "Data": [
+      32
+    ],
+    "come": [
+      33
+    ],
+    "from": [
+      34
+    ],
+    "Sustainability": [
+      37
+    ],
+    "Report": [
+      38
+    ],
+    "and": [
+      39,
+      48,
+      82,
+      85,
+      97,
+      110,
+      120,
+      144
+    ],
+    "are": [
+      40,
+      141
+    ],
+    "analyzed": [
+      41
+    ],
+    "through": [
+      42
+    ],
+    "content": [
+      43
+    ],
+    "analysis": [
+      44
+    ],
+    "across": [
+      45
+    ],
+    "economic,": [
+      46
+    ],
+    "environmental,": [
+      47
+    ],
+    "social": [
+      49,
+      77,
+      109
+    ],
+    "aspects.": [
+      50
+    ],
+    "results": [
+      52,
+      119
+    ],
+    "show": [
+      53
+    ],
+    "that": [
+      54,
+      140
+    ],
+    "company": [
+      56
+    ],
+    "shares": [
+      57
+    ],
+    "lot": [
+      59
+    ],
+    "information": [
+      61
+    ],
+    "about": [
+      62
+    ],
+    "its": [
+      63
+    ],
+    "performance,": [
+      65
+    ],
+    "like": [
+      66
+    ],
+    "sales": [
+      67,
+      88
+    ],
+    "growth,": [
+      68
+    ],
+    "profit,": [
+      69
+    ],
+    "production": [
+      70,
+      98
+    ],
+    "levels,": [
+      71
+    ],
+    "emissions": [
+      72
+    ],
+    "management,": [
+      73
+    ],
+    "energy": [
+      74
+    ],
+    "use,": [
+      75
+    ],
+    "waste,": [
+      76
+    ],
+    "responsibility": [
+      78
+    ],
+    "programs,": [
+      79
+    ],
+    "employee": [
+      80
+    ],
+    "training,": [
+      81
+    ],
+    "workplace": [
+      83
+    ],
+    "health": [
+      84
+    ],
+    "safety.": [
+      86
+    ],
+    "However,": [
+      87
+    ],
+    "growth": [
+      89
+    ],
+    "has": [
+      90
+    ],
+    "not": [
+      91,
+      101
+    ],
+    "yet": [
+      92
+    ],
+    "led": [
+      93
+    ],
+    "to": [
+      94,
+      133
+    ],
+    "higher": [
+      95
+    ],
+    "profits,": [
+      96
+    ],
+    "targets": [
+      99
+    ],
+    "have": [
+      100
+    ],
+    "been": [
+      102
+    ],
+    "fully": [
+      103
+    ],
+    "met.": [
+      104
+    ],
+    "Also,": [
+      105
+    ],
+    "reporting": [
+      107
+    ],
+    "on": [
+      108,
+      117,
+      124,
+      146
+    ],
+    "environmental": [
+      111
+    ],
+    "programs": [
+      112
+    ],
+    "could": [
+      113
+    ],
+    "include": [
+      114
+    ],
+    "more": [
+      115
+    ],
+    "info": [
+      116
+    ],
+    "actual": [
+      118
+    ],
+    "measurable": [
+      121
+    ],
+    "impacts.": [
+      122
+    ],
+    "Based": [
+      123
+    ],
+    "Theory,": [
+      126
+    ],
+    "reports": [
+      128
+    ],
+    "help": [
+      129
+    ],
+    "companies": [
+      130
+    ],
+    "be": [
+      131
+    ],
+    "accountable": [
+      132
+    ],
+    "stakeholders.": [
+      134
+    ],
+    "More": [
+      135
+    ],
+    "substantive": [
+      136
+    ],
+    "accountability": [
+      137
+    ],
+    "requires": [
+      138
+    ],
+    "disclosures": [
+      139
+    ],
+    "balanced,": [
+      142
+    ],
+    "measurable,": [
+      143
+    ],
+    "focused": [
+      145
+    ],
+    "impact.": [
+      147
+    ]
+  },
+  "no_doi": true,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-14T0502Z",
+    "discovered_on": "2026-12-14",
+    "source": "openalex",
+    "facet": "F5",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22digital+literacy%22+OR+%22digital+skills%22+OR+%22digital+competence%22+OR+%22employee+training%22+OR+%22technology+acceptance%22+OR+%22technology+adoption%22+OR+%22knowledge+management%22+OR+intranet+OR+%22digitale+Kompetenz%22+OR+%22digitale+Kompetenzen%22+OR+Wissensmanagement%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-30%2Cto_publication_date%3A2026-12-14%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "not_met",
+      "facet": "not_met",
+      "impact": "not_met",
+      "digital_lever": "not_met"
+    },
+    "facets": [],
+    "exclusion_signals": [],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

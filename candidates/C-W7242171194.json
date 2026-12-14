@@ -1,0 +1,810 @@
+{
+  "id": "C-W7242171194",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7242171194",
+  "title": "Peran Website Knowledge Management System Sebagai Media Komunikasi Informasi Terhadap Kinerja Pegawai P2KA Kementerian Kesehatan",
+  "authors": [
+    "Matius Salomo Nababan",
+    "Alfi Rahmawati",
+    "Fikry Fachrrurizal"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-02",
+  "type": "article",
+  "language": "en",
+  "doi": "10.31980/japefv44",
+  "url": "https://doi.org/10.31980/japefv44",
+  "found_on": "JURNAL PETIK",
+  "abstract_inverted_index": {
+    "Abstrak": [
+      0
+    ],
+    "Perkembangan": [
+      1
+    ],
+    "transformasi": [
+      2
+    ],
+    "digital": [
+      3,
+      101,
+      167,
+      280
+    ],
+    "dalam": [
+      4,
+      39,
+      56
+    ],
+    "organisasi": [
+      5,
+      154
+    ],
+    "pemerintahan": [
+      6
+    ],
+    "mendorong": [
+      7
+    ],
+    "kebutuhan": [
+      8,
+      107
+    ],
+    "terhadap": [
+      9
+    ],
+    "sistem": [
+      10,
+      99,
+      140
+    ],
+    "informasi": [
+      11,
+      37,
+      90,
+      122,
+      150
+    ],
+    "yang": [
+      12,
+      68,
+      102
+    ],
+    "mampu": [
+      13
+    ],
+    "mendukung": [
+      14,
+      40,
+      142
+    ],
+    "pengelolaan": [
+      15,
+      132
+    ],
+    "pengetahuan": [
+      16,
+      60,
+      125
+    ],
+    "dan": [
+      17,
+      62,
+      79,
+      96,
+      123,
+      137
+    ],
+    "komunikasi": [
+      18,
+      36,
+      149
+    ],
+    "internal": [
+      19,
+      38,
+      151,
+      185,
+      207,
+      340
+    ],
+    "secara": [
+      20,
+      92
+    ],
+    "lebih": [
+      21,
+      93
+    ],
+    "efektif.": [
+      22
+    ],
+    "Penelitian": [
+      23,
+      127
+    ],
+    "ini": [
+      24,
+      128
+    ],
+    "bertujuan": [
+      25
+    ],
+    "untuk": [
+      26
+    ],
+    "menganalisis": [
+      27
+    ],
+    "peran": [
+      28
+    ],
+    "website": [
+      29,
+      54,
+      85,
+      112,
+      145,
+      202,
+      235,
+      267,
+      335
+    ],
+    "Knowledge": [
+      30,
+      198
+    ],
+    "Management": [
+      31,
+      199
+    ],
+    "System": [
+      32,
+      200
+    ],
+    "(KMS)": [
+      33,
+      201
+    ],
+    "sebagai": [
+      34,
+      119,
+      147
+    ],
+    "media": [
+      35,
+      120,
+      148
+    ],
+    "kinerja": [
+      41
+    ],
+    "pegawai": [
+      42,
+      88
+    ],
+    "di": [
+      43,
+      152
+    ],
+    "lingkungan": [
+      44,
+      153
+    ],
+    "P2KA": [
+      45,
+      216
+    ],
+    "Kementerian": [
+      46
+    ],
+    "Kesehatan.": [
+      47
+    ],
+    "Ruang": [
+      48
+    ],
+    "lingkup": [
+      49
+    ],
+    "penelitian": [
+      50,
+      67,
+      82
+    ],
+    "difokuskan": [
+      51
+    ],
+    "pada": [
+      52
+    ],
+    "pemanfaatan": [
+      53,
+      144
+    ],
+    "KMS": [
+      55,
+      86,
+      116,
+      146,
+      234,
+      266,
+      300,
+      334
+    ],
+    "penyebaran": [
+      57
+    ],
+    "informasi,": [
+      58
+    ],
+    "dokumentasi": [
+      59,
+      100,
+      124
+    ],
+    "organisasi,": [
+      61
+    ],
+    "aktivitas": [
+      63
+    ],
+    "kerja": [
+      64,
+      91
+    ],
+    "pegawai.": [
+      65
+    ],
+    "Metode": [
+      66
+    ],
+    "digunakan": [
+      69
+    ],
+    "adalah": [
+      70
+    ],
+    "deskriptif": [
+      71
+    ],
+    "kualitatif": [
+      72
+    ],
+    "dengan": [
+      73
+    ],
+    "teknik": [
+      74
+    ],
+    "pengumpulan": [
+      75
+    ],
+    "data": [
+      76,
+      254,
+      295
+    ],
+    "melalui": [
+      77,
+      98
+    ],
+    "wawancara": [
+      78
+    ],
+    "dokumentasi.": [
+      80
+    ],
+    "Hasil": [
+      81
+    ],
+    "menunjukkan": [
+      83,
+      114,
+      129
+    ],
+    "bahwa": [
+      84,
+      115,
+      130
+    ],
+    "membantu": [
+      87
+    ],
+    "memperoleh": [
+      89
+    ],
+    "cepat,": [
+      94
+    ],
+    "mudah,": [
+      95
+    ],
+    "fleksibel": [
+      97
+    ],
+    "dapat": [
+      103,
+      141
+    ],
+    "diakses": [
+      104
+    ],
+    "kembali": [
+      105
+    ],
+    "sesuai": [
+      106
+    ],
+    "kerja.": [
+      108
+    ],
+    "Data": [
+      109
+    ],
+    "akses": [
+      110
+    ],
+    "konten": [
+      111
+    ],
+    "juga": [
+      113
+    ],
+    "telah": [
+      117
+    ],
+    "dimanfaatkan": [
+      118
+    ],
+    "pencarian": [
+      121
+    ],
+    "organisasi.": [
+      126
+    ],
+    "optimalisasi": [
+      131
+    ],
+    "konten,": [
+      133
+    ],
+    "pengembangan": [
+      134
+    ],
+    "fitur": [
+      135
+    ],
+    "komunikasi,": [
+      136
+    ],
+    "penguatan": [
+      138
+    ],
+    "keamanan": [
+      139
+    ],
+    "peningkatan": [
+      143
+    ],
+    "pemerintahan.": [
+      155
+    ],
+    "Kata": [
+      156
+    ],
+    "Kunci:": [
+      157
+    ],
+    "Knowledge;": [
+      158,
+      348
+    ],
+    "Kinerja;": [
+      159
+    ],
+    "Media;": [
+      160,
+      349
+    ],
+    "Pegawai;": [
+      161
+    ],
+    "Website": [
+      162,
+      292,
+      351
+    ],
+    "Abstract": [
+      163
+    ],
+    "The": [
+      164,
+      223,
+      246,
+      261
+    ],
+    "advancement": [
+      165
+    ],
+    "of": [
+      166,
+      180,
+      196,
+      218,
+      221,
+      225,
+      232,
+      332
+    ],
+    "transformation": [
+      168
+    ],
+    "within": [
+      169,
+      214,
+      343
+    ],
+    "government": [
+      170,
+      344
+    ],
+    "organizations": [
+      171
+    ],
+    "has": [
+      172,
+      301
+    ],
+    "driven": [
+      173
+    ],
+    "the": [
+      174,
+      194,
+      197,
+      215,
+      219,
+      226,
+      230,
+      233,
+      265,
+      299,
+      333
+    ],
+    "need": [
+      175
+    ],
+    "for": [
+      176,
+      206,
+      289,
+      307,
+      339
+    ],
+    "information": [
+      177,
+      208,
+      237,
+      272,
+      308,
+      341
+    ],
+    "systems": [
+      178
+    ],
+    "capable": [
+      179
+    ],
+    "supporting": [
+      181,
+      211
+    ],
+    "knowledge": [
+      182,
+      240,
+      312
+    ],
+    "management": [
+      183
+    ],
+    "and": [
+      184,
+      242,
+      259,
+      276,
+      310,
+      324
+    ],
+    "communication": [
+      186,
+      209,
+      322,
+      342
+    ],
+    "more": [
+      187,
+      273
+    ],
+    "effectively.": [
+      188
+    ],
+    "This": [
+      189,
+      314
+    ],
+    "study": [
+      190,
+      227,
+      315
+    ],
+    "aims": [
+      191
+    ],
+    "to": [
+      192
+    ],
+    "analyze": [
+      193
+    ],
+    "role": [
+      195
+    ],
+    "as": [
+      203,
+      287,
+      304,
+      336
+    ],
+    "a": [
+      204,
+      279,
+      305,
+      337
+    ],
+    "medium": [
+      205,
+      306,
+      338
+    ],
+    "in": [
+      210,
+      236
+    ],
+    "employee": [
+      212,
+      243
+    ],
+    "performance": [
+      213
+    ],
+    "unit": [
+      217
+    ],
+    "Ministry": [
+      220
+    ],
+    "Health.": [
+      222
+    ],
+    "scope": [
+      224
+    ],
+    "focuses": [
+      228
+    ],
+    "on": [
+      229
+    ],
+    "utilization": [
+      231,
+      331
+    ],
+    "dissemination,": [
+      238
+    ],
+    "organizational": [
+      239,
+      311
+    ],
+    "documentation,": [
+      241
+    ],
+    "work": [
+      244,
+      290
+    ],
+    "activities.": [
+      245
+    ],
+    "research": [
+      247
+    ],
+    "method": [
+      248
+    ],
+    "employed": [
+      249
+    ],
+    "is": [
+      250
+    ],
+    "qualitative": [
+      251
+    ],
+    "descriptive,": [
+      252
+    ],
+    "with": [
+      253
+    ],
+    "collection": [
+      255
+    ],
+    "techniques": [
+      256
+    ],
+    "involving": [
+      257
+    ],
+    "interviews": [
+      258
+    ],
+    "documentation.": [
+      260,
+      313
+    ],
+    "results": [
+      262
+    ],
+    "indicate": [
+      263
+    ],
+    "that": [
+      264,
+      283,
+      298,
+      317
+    ],
+    "helps": [
+      268
+    ],
+    "employees": [
+      269
+    ],
+    "access": [
+      270,
+      294
+    ],
+    "work-related": [
+      271
+    ],
+    "quickly,": [
+      274
+    ],
+    "easily,": [
+      275
+    ],
+    "flexibly": [
+      277
+    ],
+    "through": [
+      278
+    ],
+    "documentation": [
+      281
+    ],
+    "system": [
+      282,
+      326
+    ],
+    "can": [
+      284,
+      328
+    ],
+    "be": [
+      285
+    ],
+    "retrieved": [
+      286
+    ],
+    "needed": [
+      288
+    ],
+    "purposes.": [
+      291
+    ],
+    "content": [
+      293,
+      319
+    ],
+    "also": [
+      296
+    ],
+    "indicates": [
+      297
+    ],
+    "been": [
+      302
+    ],
+    "utilized": [
+      303
+    ],
+    "retrieval": [
+      309
+    ],
+    "demonstrates": [
+      316
+    ],
+    "optimizing": [
+      318
+    ],
+    "management,": [
+      320
+    ],
+    "developing": [
+      321
+    ],
+    "features,": [
+      323
+    ],
+    "strengthening": [
+      325
+    ],
+    "security": [
+      327
+    ],
+    "support": [
+      329
+    ],
+    "increased": [
+      330
+    ],
+    "organizations.": [
+      345
+    ],
+    "Keyword:": [
+      346
+    ],
+    "Employees;": [
+      347
+    ],
+    "Performance;": [
+      350
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-14T0502Z",
+    "discovered_on": "2026-12-14",
+    "source": "openalex",
+    "facet": "F5",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22digital+literacy%22+OR+%22digital+skills%22+OR+%22digital+competence%22+OR+%22employee+training%22+OR+%22technology+acceptance%22+OR+%22technology+adoption%22+OR+%22knowledge+management%22+OR+intranet+OR+%22digitale+Kompetenz%22+OR+%22digitale+Kompetenzen%22+OR+Wissensmanagement%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-30%2Cto_publication_date%3A2026-12-14%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "met",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "met"
+    },
+    "facets": [
+      "F4",
+      "F5"
+    ],
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Consider inclusion",
+    "reason": "The study uses interviews and documentation to describe how an internal Knowledge Management System website supports employee performance in one unit of the Indonesian Ministry of Health. It covers information sharing, knowledge documentation and everyday work. All four criteria are met. The setting is employees at work. The facet is knowledge management and internal information flow (F5, F4). The effect is performance and use. The cause is a provided digital tool, so the remedy test places the remedy inside the digital workplace: better content management, communication features and system security. The recommendation is not a clear inclusion for two reasons. The abstract does not say what kind of work the staff do, and a health ministry unit sits near the healthcare-population exclusion, although the subject is general knowledge and information work. The evidence is also descriptive and qualitative, and the abstract gives no sample size. Cautions that apply: (1) Cultural cohort: the sample is from Indonesia, outside Europe and North America, which is not a ground for rejection. (2) Single industry: the sample is from public administration, a government ministry, with a general subject, which is not a ground for rejection. (3) Narrow evidence: the study covers one unit at one site. The sample size is not stated, so the rule that rejects when both conditions apply cannot be confirmed. The reviewer should check the sample size and the staff's kind of work."
+  },
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

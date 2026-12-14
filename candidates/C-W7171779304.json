@@ -1,0 +1,607 @@
+{
+  "id": "C-W7171779304",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7171779304",
+  "title": "Harnessing Digital Skills and AI: Driving Employee Performance in the Digital Era",
+  "authors": [
+    "Asih Handayani",
+    "Erni Widajanti",
+    "Aisya Putri"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-01",
+  "type": "article",
+  "language": "en",
+  "doi": "10.21776/ub.jam.2026.024.1.16",
+  "url": "https://doi.org/10.21776/ub.jam.2026.024.1.16",
+  "found_on": "Jurnal Aplikasi Manajemen",
+  "abstract_inverted_index": {
+    "The": [
+      0,
+      119,
+      187
+    ],
+    "rapid": [
+      1
+    ],
+    "digital": [
+      2,
+      34,
+      56,
+      66,
+      212
+    ],
+    "transformation": [
+      3
+    ],
+    "in": [
+      4,
+      44,
+      202
+    ],
+    "the": [
+      5,
+      17,
+      30,
+      53,
+      117,
+      154,
+      192,
+      196
+    ],
+    "banking": [
+      6
+    ],
+    "sector": [
+      7
+    ],
+    "presents": [
+      8,
+      178
+    ],
+    "critical": [
+      9,
+      170
+    ],
+    "challenges": [
+      10
+    ],
+    "for": [
+      11,
+      19,
+      172,
+      183
+    ],
+    "rural": [
+      12,
+      185
+    ],
+    "banks": [
+      13
+    ],
+    "(BPR),": [
+      14
+    ],
+    "which": [
+      15
+    ],
+    "lack": [
+      16
+    ],
+    "resources": [
+      18
+    ],
+    "structured": [
+      20,
+      96,
+      211
+    ],
+    "adaptation.": [
+      21
+    ],
+    "This": [
+      22,
+      48,
+      73,
+      176
+    ],
+    "issue": [
+      23
+    ],
+    "creates": [
+      24
+    ],
+    "an": [
+      25,
+      179,
+      226
+    ],
+    "urgent": [
+      26
+    ],
+    "need": [
+      27,
+      193
+    ],
+    "to": [
+      28,
+      51,
+      115,
+      194,
+      209
+    ],
+    "understand": [
+      29
+    ],
+    "human-centered": [
+      31
+    ],
+    "mechanisms": [
+      32
+    ],
+    "and": [
+      33,
+      58,
+      68,
+      132,
+      139,
+      148,
+      166,
+      224
+    ],
+    "competencies": [
+      35
+    ],
+    "interacting": [
+      36
+    ],
+    "with": [
+      37,
+      65,
+      98,
+      111
+    ],
+    "technology": [
+      38,
+      203
+    ],
+    "that": [
+      39,
+      123,
+      229
+    ],
+    "determine": [
+      40
+    ],
+    "successful": [
+      41
+    ],
+    "performance": [
+      42,
+      173
+    ],
+    "outcomes": [
+      43
+    ],
+    "this": [
+      45
+    ],
+    "new": [
+      46
+    ],
+    "era.": [
+      47
+    ],
+    "study": [
+      49,
+      74,
+      120,
+      177
+    ],
+    "aims": [
+      50
+    ],
+    "analyze": [
+      52
+    ],
+    "influence": [
+      54
+    ],
+    "of": [
+      55,
+      158,
+      198,
+      216
+    ],
+    "skills": [
+      57
+    ],
+    "AI": [
+      59,
+      152,
+      217
+    ],
+    "utilization": [
+      60
+    ],
+    "on": [
+      61,
+      142
+    ],
+    "BPR": [
+      62,
+      82
+    ],
+    "employee": [
+      63
+    ],
+    "performance,": [
+      64,
+      159
+    ],
+    "competence": [
+      67
+    ],
+    "innovation": [
+      69
+    ],
+    "as": [
+      70,
+      169
+    ],
+    "mediating": [
+      71
+    ],
+    "variables.": [
+      72
+    ],
+    "employed": [
+      75
+    ],
+    "a": [
+      76,
+      95,
+      99,
+      137
+    ],
+    "quantitative": [
+      77
+    ],
+    "explanatory": [
+      78
+    ],
+    "survey": [
+      79
+    ],
+    "method": [
+      80
+    ],
+    "among": [
+      81
+    ],
+    "employees.": [
+      83
+    ],
+    "Data": [
+      84,
+      103
+    ],
+    "were": [
+      85,
+      104
+    ],
+    "collected": [
+      86
+    ],
+    "from": [
+      87
+    ],
+    "250": [
+      88
+    ],
+    "respondents": [
+      89
+    ],
+    "selected": [
+      90
+    ],
+    "through": [
+      91
+    ],
+    "purposive": [
+      92
+    ],
+    "sampling,": [
+      93
+    ],
+    "using": [
+      94,
+      106
+    ],
+    "questionnaire": [
+      97
+    ],
+    "five-point": [
+      100
+    ],
+    "Likert": [
+      101
+    ],
+    "scale.": [
+      102
+    ],
+    "analyzed": [
+      105
+    ],
+    "Structural": [
+      107
+    ],
+    "Equation": [
+      108
+    ],
+    "Modeling": [
+      109
+    ],
+    "(SEM)": [
+      110
+    ],
+    "SmartPLS": [
+      112
+    ],
+    "3": [
+      113
+    ],
+    "software": [
+      114
+    ],
+    "test": [
+      116
+    ],
+    "hypotheses.": [
+      118
+    ],
+    "findings": [
+      121
+    ],
+    "prove": [
+      122
+    ],
+    "all": [
+      124
+    ],
+    "nine": [
+      125
+    ],
+    "hypotheses": [
+      126
+    ],
+    "are": [
+      127
+    ],
+    "accepted.": [
+      128
+    ],
+    "Digital": [
+      129,
+      143,
+      162,
+      164
+    ],
+    "Skills": [
+      130
+    ],
+    "(X1)": [
+      131
+    ],
+    "Artificial": [
+      133
+    ],
+    "Intelligence": [
+      134
+    ],
+    "(X2)": [
+      135
+    ],
+    "have": [
+      136
+    ],
+    "positive": [
+      138
+    ],
+    "significant": [
+      140
+    ],
+    "effect": [
+      141
+    ],
+    "Competence": [
+      144,
+      165
+    ],
+    "(Z1),": [
+      145
+    ],
+    "Innovation": [
+      146,
+      167
+    ],
+    "(Z2),": [
+      147
+    ],
+    "Employee": [
+      149
+    ],
+    "Performance": [
+      150
+    ],
+    "(Y).": [
+      151
+    ],
+    "is": [
+      153,
+      191
+    ],
+    "strongest": [
+      155
+    ],
+    "direct": [
+      156
+    ],
+    "driver": [
+      157
+    ],
+    "accompanied": [
+      160
+    ],
+    "by": [
+      161,
+      205,
+      222
+    ],
+    "Competence.": [
+      163
+    ],
+    "serve": [
+      168
+    ],
+    "mediators": [
+      171
+    ],
+    "improvement": [
+      174
+    ],
+    "investments.": [
+      175
+    ],
+    "integrated": [
+      180
+    ],
+    "empirical": [
+      181
+    ],
+    "model": [
+      182
+    ],
+    "Indonesian": [
+      184
+    ],
+    "banks.": [
+      186
+    ],
+    "main": [
+      188
+    ],
+    "practical": [
+      189
+    ],
+    "implication": [
+      190
+    ],
+    "prioritize": [
+      195
+    ],
+    "development": [
+      197
+    ],
+    "human": [
+      199
+    ],
+    "resource": [
+      200
+    ],
+    "capabilities": [
+      201
+    ],
+    "procurement": [
+      204
+    ],
+    "implementing": [
+      206
+    ],
+    "tiered": [
+      207
+    ],
+    "training": [
+      208
+    ],
+    "build": [
+      210
+    ],
+    "competencies,": [
+      213
+    ],
+    "targeted": [
+      214
+    ],
+    "integration": [
+      215
+    ],
+    "into": [
+      218
+    ],
+    "core": [
+      219
+    ],
+    "processes": [
+      220
+    ],
+    "supported": [
+      221
+    ],
+    "training,": [
+      223
+    ],
+    "building": [
+      225
+    ],
+    "organizational": [
+      227
+    ],
+    "culture": [
+      228
+    ],
+    "encourages": [
+      230
+    ],
+    "technology-based": [
+      231
+    ],
+    "innovation.": [
+      232
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-14T0502Z",
+    "discovered_on": "2026-12-14",
+    "source": "openalex",
+    "facet": "F5",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22digital+literacy%22+OR+%22digital+skills%22+OR+%22digital+competence%22+OR+%22employee+training%22+OR+%22technology+acceptance%22+OR+%22technology+adoption%22+OR+%22knowledge+management%22+OR+intranet+OR+%22digitale+Kompetenz%22+OR+%22digitale+Kompetenzen%22+OR+Wissensmanagement%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-30%2Cto_publication_date%3A2026-12-14%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "met",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "met"
+    },
+    "facets": [
+      "F2",
+      "F5"
+    ],
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Recommend inclusion",
+    "reason": "The study surveys 250 rural-bank employees. It uses structural equation modelling to test how digital skills and AI use affect their job performance, with digital competence and innovation as mediators. All four criteria are met: it covers employees at work, the facets are enablement and skills (F5) and AI (F2), the effects are performance- and usage-related, and the cause is the digital skills and AI use of the workforce. The remedy test places the remedy inside the digital workplace. The main remedy is tiered training and targeted integration of AI into core processes, which is enablement to use the tools. The mention of an innovation-friendly culture is secondary and does not move the remedy outside the scope. The effects are performance outcomes, not psychological strain, but the impact criterion allows these. Cautions: cultural cohort, because the sample comes from Indonesia, outside Europe and North America. Single industry, because the sample is from banking (rural banks) with a general subject, which is not a ground for rejection. The narrow-evidence caution does not apply, because 250 respondents is not a very small sample."
+  },
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

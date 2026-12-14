@@ -1,0 +1,576 @@
+{
+  "id": "C-W7223114411",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7223114411",
+  "title": "The interplay of mergers and acquisition and digitization on employee turnover in commercial banks",
+  "authors": [
+    "Liwayway Fatima Reyes",
+    "Dulce Amor Padilla"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-01",
+  "type": "article",
+  "language": "en",
+  "doi": "10.53378/ijair.353385",
+  "url": "https://doi.org/10.53378/ijair.353385",
+  "found_on": "International Journal of Academe and Industry Research",
+  "abstract_inverted_index": {
+    "This": [
+      0
+    ],
+    "study": [
+      1,
+      28,
+      206
+    ],
+    "investigates": [
+      2
+    ],
+    "the": [
+      3,
+      22,
+      27,
+      30,
+      150,
+      231,
+      234
+    ],
+    "interplay": [
+      4
+    ],
+    "between": [
+      5
+    ],
+    "mergers": [
+      6,
+      164
+    ],
+    "and": [
+      7,
+      9,
+      11,
+      34,
+      40,
+      76,
+      87,
+      114,
+      134,
+      163,
+      165,
+      172,
+      192,
+      201,
+      225
+    ],
+    "acquisitions": [
+      8,
+      166
+    ],
+    "digitalization": [
+      10,
+      162
+    ],
+    "their": [
+      12
+    ],
+    "effects": [
+      13,
+      160
+    ],
+    "on": [
+      14,
+      21,
+      37
+    ],
+    "employee": [
+      15,
+      169,
+      179,
+      190,
+      203
+    ],
+    "turnover": [
+      16,
+      42,
+      121,
+      142
+    ],
+    "in": [
+      17,
+      59,
+      216
+    ],
+    "commercial": [
+      18,
+      57,
+      214
+    ],
+    "banks.": [
+      19
+    ],
+    "Based": [
+      20
+    ],
+    "Job": [
+      23
+    ],
+    "Demands-Resources": [
+      24
+    ],
+    "(JD-R)": [
+      25
+    ],
+    "Theory,": [
+      26
+    ],
+    "analyzed": [
+      29,
+      77
+    ],
+    "influence": [
+      31
+    ],
+    "of": [
+      32,
+      140,
+      153,
+      161,
+      233
+    ],
+    "organizational": [
+      33,
+      132,
+      199
+    ],
+    "technological": [
+      35,
+      110
+    ],
+    "changes": [
+      36
+    ],
+    "job": [
+      38,
+      98,
+      104,
+      130
+    ],
+    "demands": [
+      39,
+      99
+    ],
+    "employees’": [
+      41,
+      141,
+      154
+    ],
+    "intentions.": [
+      43,
+      122,
+      143
+    ],
+    "A": [
+      44
+    ],
+    "descriptive-correlational": [
+      45
+    ],
+    "research": [
+      46
+    ],
+    "design": [
+      47
+    ],
+    "was": [
+      48,
+      149,
+      207
+    ],
+    "employed.": [
+      49
+    ],
+    "The": [
+      50,
+      91,
+      158,
+      205
+    ],
+    "participants": [
+      51
+    ],
+    "were": [
+      52,
+      64,
+      70,
+      137
+    ],
+    "100": [
+      53,
+      210
+    ],
+    "employees": [
+      54,
+      95,
+      211
+    ],
+    "from": [
+      55,
+      212
+    ],
+    "selected": [
+      56,
+      65,
+      213
+    ],
+    "banks": [
+      58,
+      215
+    ],
+    "Nueva": [
+      60,
+      217
+    ],
+    "Ecija,": [
+      61
+    ],
+    "Philippines,": [
+      62
+    ],
+    "who": [
+      63
+    ],
+    "through": [
+      66
+    ],
+    "purposive": [
+      67
+    ],
+    "sampling.": [
+      68
+    ],
+    "Data": [
+      69
+    ],
+    "collected": [
+      71
+    ],
+    "using": [
+      72,
+      78
+    ],
+    "a": [
+      73,
+      183
+    ],
+    "structured": [
+      74
+    ],
+    "questionnaire": [
+      75
+    ],
+    "frequency,": [
+      79
+    ],
+    "percentage,": [
+      80
+    ],
+    "weighted": [
+      81
+    ],
+    "mean,": [
+      82
+    ],
+    "standard": [
+      83
+    ],
+    "deviation,": [
+      84
+    ],
+    "Pearson": [
+      85
+    ],
+    "correlation,": [
+      86
+    ],
+    "multiple": [
+      88
+    ],
+    "regression": [
+      89,
+      124
+    ],
+    "analysis.": [
+      90
+    ],
+    "results": [
+      92
+    ],
+    "showed": [
+      93
+    ],
+    "that": [
+      94,
+      127
+    ],
+    "experienced": [
+      96
+    ],
+    "moderate": [
+      97,
+      120
+    ],
+    "related": [
+      100
+    ],
+    "to": [
+      101,
+      156,
+      185,
+      196,
+      209,
+      229
+    ],
+    "company": [
+      102
+    ],
+    "restructuring,": [
+      103,
+      133
+    ],
+    "security,": [
+      105,
+      131
+    ],
+    "role": [
+      106,
+      128,
+      147
+    ],
+    "clarity,": [
+      107,
+      129
+    ],
+    "cultural": [
+      108,
+      135
+    ],
+    "integration,": [
+      109
+    ],
+    "adaptation,": [
+      111
+    ],
+    "skill": [
+      112
+    ],
+    "requirements,": [
+      113
+    ],
+    "workload": [
+      115
+    ],
+    "changes,": [
+      116
+    ],
+    "as": [
+      117,
+      119
+    ],
+    "well": [
+      118
+    ],
+    "Multiple": [
+      123
+    ],
+    "analysis": [
+      125
+    ],
+    "revealed": [
+      126
+    ],
+    "integration": [
+      136
+    ],
+    "significant": [
+      138
+    ],
+    "predictors": [
+      139
+    ],
+    "Among": [
+      144
+    ],
+    "these": [
+      145
+    ],
+    "factors,": [
+      146
+    ],
+    "clarity": [
+      148
+    ],
+    "strongest": [
+      151
+    ],
+    "indicator": [
+      152
+    ],
+    "intention": [
+      155
+    ],
+    "leave.": [
+      157
+    ],
+    "combined": [
+      159
+    ],
+    "may": [
+      167,
+      176
+    ],
+    "increase": [
+      168
+    ],
+    "stress,": [
+      170
+    ],
+    "workload,": [
+      171
+    ],
+    "adjustment": [
+      173
+    ],
+    "challenges,": [
+      174
+    ],
+    "which": [
+      175
+    ],
+    "negatively": [
+      177
+    ],
+    "affect": [
+      178
+    ],
+    "retention.": [
+      180,
+      204
+    ],
+    "There": [
+      181
+    ],
+    "is": [
+      182
+    ],
+    "need": [
+      184
+    ],
+    "strengthen": [
+      186
+    ],
+    "leadership": [
+      187
+    ],
+    "support,": [
+      188
+    ],
+    "communication,": [
+      189
+    ],
+    "training,": [
+      191
+    ],
+    "change": [
+      193,
+      200
+    ],
+    "management": [
+      194
+    ],
+    "practices": [
+      195
+    ],
+    "facilitate": [
+      197
+    ],
+    "successful": [
+      198
+    ],
+    "enhance": [
+      202,
+      230
+    ],
+    "limited": [
+      208
+    ],
+    "Ecija.": [
+      218
+    ],
+    "Thus,": [
+      219
+    ],
+    "future": [
+      220
+    ],
+    "studies": [
+      221
+    ],
+    "should": [
+      222
+    ],
+    "involve": [
+      223
+    ],
+    "larger": [
+      224
+    ],
+    "more": [
+      226
+    ],
+    "diverse": [
+      227
+    ],
+    "samples": [
+      228
+    ],
+    "generalizability": [
+      232
+    ],
+    "findings.": [
+      235
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-14T0502Z",
+    "discovered_on": "2026-12-14",
+    "source": "openalex",
+    "facet": "F5",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22digital+literacy%22+OR+%22digital+skills%22+OR+%22digital+competence%22+OR+%22employee+training%22+OR+%22technology+acceptance%22+OR+%22technology+adoption%22+OR+%22knowledge+management%22+OR+intranet+OR+%22digitale+Kompetenz%22+OR+%22digitale+Kompetenzen%22+OR+Wissensmanagement%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-30%2Cto_publication_date%3A2026-12-14%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "met",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "unclear"
+    },
+    "facets": [
+      "F1"
+    ],
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Recommend rejection",
+    "reason": "The study uses a questionnaire of 100 bank employees to look at how a merger or acquisition combined with digitalization relates to turnover intentions, through the lens of job demands. The digital_lever criterion tips the recommendation, and screening left it unclear. The significant predictors were role clarity, job security, organisational restructuring and cultural integration. None of these is a property of the provided digital workplace. Technological adaptation appears only as one of several moderate job demands and was not a significant predictor. Under the remedy test, a remedy would lie in leadership support, communication, training and change management around the restructuring. That places it outside the scope, even though digitalization is named in the title. Cautions: the sample comes from the Philippines, outside Europe and North America (cultural cohort). It also comes from one industry, commercial banking, with a general subject (single industry). Neither is the ground for rejection. The sample is also confined to a few banks in one province, but 100 employees is not very small, so I do not treat the narrow-evidence caution as met."
+  },
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

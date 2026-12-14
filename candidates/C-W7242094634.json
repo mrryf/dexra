@@ -1,0 +1,664 @@
+{
+  "id": "C-W7242094634",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7242094634",
+  "title": "Exploring the Role of Training Transfer in Enhancing Job Performance Among Support Staff",
+  "authors": [
+    "Noorul Huda Zakaria",
+    "Wan Asna Wan Dzaki",
+    "Syahrul Hezrin Mahmud"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-02",
+  "type": "article",
+  "language": "en",
+  "doi": "10.47772/ijriss.2026.101100651",
+  "url": "https://doi.org/10.47772/ijriss.2026.101100651",
+  "found_on": "International Journal of Research and Innovation in Social Science",
+  "abstract_inverted_index": {
+    "Employee": [
+      0
+    ],
+    "training": [
+      1,
+      13,
+      36,
+      46,
+      53,
+      78,
+      97,
+      101,
+      108,
+      191,
+      198,
+      207,
+      225,
+      264
+    ],
+    "is": [
+      2,
+      14,
+      38,
+      112,
+      193
+    ],
+    "essential": [
+      3
+    ],
+    "for": [
+      4,
+      183,
+      258
+    ],
+    "improving": [
+      5
+    ],
+    "employees'": [
+      6,
+      235
+    ],
+    "knowledge,": [
+      7
+    ],
+    "skills,": [
+      8
+    ],
+    "and": [
+      9,
+      52,
+      80,
+      107,
+      121,
+      130,
+      174,
+      200,
+      211,
+      231,
+      242
+    ],
+    "job": [
+      10,
+      81,
+      201,
+      245
+    ],
+    "performance.": [
+      11,
+      269
+    ],
+    "However,": [
+      12
+    ],
+    "only": [
+      15
+    ],
+    "effective": [
+      16,
+      232,
+      263
+    ],
+    "when": [
+      17
+    ],
+    "employees": [
+      18
+    ],
+    "are": [
+      19,
+      216
+    ],
+    "able": [
+      20
+    ],
+    "to": [
+      21,
+      59,
+      126,
+      237,
+      266
+    ],
+    "apply": [
+      22
+    ],
+    "what": [
+      23
+    ],
+    "they": [
+      24
+    ],
+    "have": [
+      25,
+      32
+    ],
+    "learned": [
+      26
+    ],
+    "in": [
+      27,
+      260
+    ],
+    "their": [
+      28
+    ],
+    "workplace.": [
+      29
+    ],
+    "Recent": [
+      30
+    ],
+    "studies": [
+      31
+    ],
+    "shown": [
+      33
+    ],
+    "that": [
+      34,
+      190,
+      223
+    ],
+    "successful": [
+      35
+    ],
+    "transfer": [
+      37,
+      79,
+      199,
+      238
+    ],
+    "influenced": [
+      39
+    ],
+    "by": [
+      40,
+      119,
+      132,
+      204
+    ],
+    "factors": [
+      41
+    ],
+    "such": [
+      42
+    ],
+    "as": [
+      43
+    ],
+    "trainees’": [
+      44,
+      99,
+      209
+    ],
+    "characteristics,": [
+      45,
+      100,
+      106,
+      206,
+      210
+    ],
+    "design,": [
+      47,
+      102
+    ],
+    "work": [
+      48,
+      103,
+      212
+    ],
+    "environment,": [
+      49,
+      104
+    ],
+    "trainers’": [
+      50,
+      105,
+      205
+    ],
+    "characteristics": [
+      51
+    ],
+    "evaluation,": [
+      54,
+      208
+    ],
+    "all": [
+      55
+    ],
+    "of": [
+      56,
+      96
+    ],
+    "which": [
+      57,
+      124,
+      221
+    ],
+    "contribute": [
+      58
+    ],
+    "better": [
+      60
+    ],
+    "employee": [
+      61,
+      268
+    ],
+    "performance": [
+      62,
+      82,
+      246
+    ],
+    "(Abd": [
+      63,
+      135
+    ],
+    "Razak": [
+      64,
+      136
+    ],
+    "&": [
+      65,
+      69,
+      137
+    ],
+    "Zahidi,": [
+      66,
+      138
+    ],
+    "2024;": [
+      67
+    ],
+    "Khoso": [
+      68
+    ],
+    "Akaraborworn,": [
+      70
+    ],
+    "2022).": [
+      71
+    ],
+    "This": [
+      72
+    ],
+    "study": [
+      73,
+      111,
+      254
+    ],
+    "examines": [
+      74
+    ],
+    "the": [
+      75,
+      115,
+      175,
+      180,
+      194
+    ],
+    "relationship": [
+      76
+    ],
+    "between": [
+      77
+    ],
+    "among": [
+      83
+    ],
+    "support": [
+      84,
+      150
+    ],
+    "staff": [
+      85,
+      151
+    ],
+    "at": [
+      86
+    ],
+    "Bank": [
+      87
+    ],
+    "Islam": [
+      88
+    ],
+    "Kuala": [
+      89
+    ],
+    "Terengganu.": [
+      90
+    ],
+    "It": [
+      91
+    ],
+    "focuses": [
+      92
+    ],
+    "on": [
+      93,
+      114
+    ],
+    "five": [
+      94
+    ],
+    "dimensions": [
+      95
+    ],
+    "transfer:": [
+      98
+    ],
+    "evaluation.": [
+      109
+    ],
+    "The": [
+      110,
+      187,
+      253
+    ],
+    "based": [
+      113
+    ],
+    "Training": [
+      116
+    ],
+    "Transfer": [
+      117
+    ],
+    "Model": [
+      118
+    ],
+    "Baldwin": [
+      120
+    ],
+    "Ford": [
+      122
+    ],
+    "(1988),": [
+      123
+    ],
+    "continues": [
+      125
+    ],
+    "be": [
+      127
+    ],
+    "widely": [
+      128
+    ],
+    "applied": [
+      129
+    ],
+    "supported": [
+      131
+    ],
+    "recent": [
+      133,
+      219
+    ],
+    "research": [
+      134,
+      142
+    ],
+    "2024).": [
+      139
+    ],
+    "A": [
+      140
+    ],
+    "correlational": [
+      141
+    ],
+    "design": [
+      143,
+      192
+    ],
+    "was": [
+      144,
+      147,
+      177
+    ],
+    "used.": [
+      145
+    ],
+    "Data": [
+      146
+    ],
+    "collected": [
+      148
+    ],
+    "from": [
+      149
+    ],
+    "through": [
+      152
+    ],
+    "a": [
+      153,
+      159,
+      170
+    ],
+    "simple": [
+      154
+    ],
+    "random": [
+      155
+    ],
+    "sampling": [
+      156
+    ],
+    "technique": [
+      157
+    ],
+    "using": [
+      158,
+      169,
+      179
+    ],
+    "structured": [
+      160
+    ],
+    "questionnaire": [
+      161
+    ],
+    "distributed": [
+      162
+    ],
+    "via": [
+      163
+    ],
+    "Google": [
+      164
+    ],
+    "Forms.": [
+      165
+    ],
+    "Responses": [
+      166
+    ],
+    "were": [
+      167
+    ],
+    "measured": [
+      168
+    ],
+    "five-point": [
+      171
+    ],
+    "Likert": [
+      172
+    ],
+    "Scale": [
+      173
+    ],
+    "data": [
+      176
+    ],
+    "analysed": [
+      178
+    ],
+    "Statistical": [
+      181
+    ],
+    "Package": [
+      182
+    ],
+    "Social": [
+      184
+    ],
+    "Sciences": [
+      185
+    ],
+    "(SPSS).": [
+      186
+    ],
+    "findings": [
+      188,
+      215
+    ],
+    "indicate": [
+      189
+    ],
+    "strongest": [
+      195
+    ],
+    "factor": [
+      196
+    ],
+    "influencing": [
+      197
+    ],
+    "performance,": [
+      202
+    ],
+    "followed": [
+      203
+    ],
+    "environment.": [
+      213
+    ],
+    "These": [
+      214
+    ],
+    "consistent": [
+      217
+    ],
+    "with": [
+      218
+    ],
+    "studies,": [
+      220
+    ],
+    "suggest": [
+      222
+    ],
+    "well-designed": [
+      224
+    ],
+    "programmes,": [
+      226
+    ],
+    "competent": [
+      227
+    ],
+    "trainers,": [
+      228
+    ],
+    "supportive": [
+      229
+    ],
+    "workplaces,": [
+      230
+    ],
+    "evaluation": [
+      233
+    ],
+    "improve": [
+      234,
+      267
+    ],
+    "ability": [
+      236
+    ],
+    "learning": [
+      239
+    ],
+    "into": [
+      240
+    ],
+    "practice": [
+      241
+    ],
+    "enhance": [
+      243
+    ],
+    "overall": [
+      244
+    ],
+    "(Van": [
+      247
+    ],
+    "der": [
+      248
+    ],
+    "Locht": [
+      249
+    ],
+    "et": [
+      250
+    ],
+    "al.,": [
+      251
+    ],
+    "2013).": [
+      252
+    ],
+    "provides": [
+      255
+    ],
+    "useful": [
+      256
+    ],
+    "insights": [
+      257
+    ],
+    "organizations": [
+      259
+    ],
+    "designing": [
+      261
+    ],
+    "more": [
+      262
+    ],
+    "programmes": [
+      265
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-14T0502Z",
+    "discovered_on": "2026-12-14",
+    "source": "openalex",
+    "facet": "F5",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22digital+literacy%22+OR+%22digital+skills%22+OR+%22digital+competence%22+OR+%22employee+training%22+OR+%22technology+acceptance%22+OR+%22technology+adoption%22+OR+%22knowledge+management%22+OR+intranet+OR+%22digitale+Kompetenz%22+OR+%22digitale+Kompetenzen%22+OR+Wissensmanagement%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-30%2Cto_publication_date%3A2026-12-14%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "met",
+      "facet": "not_met",
+      "impact": "met",
+      "digital_lever": "not_met"
+    },
+    "facets": [],
+    "exclusion_signals": [],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

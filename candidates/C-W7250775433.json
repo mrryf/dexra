@@ -1,0 +1,407 @@
+{
+  "id": "C-W7250775433",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7250775433",
+  "title": "Artificial Intelligence and the Transformation of the Labor Market: A Contemporary Interpretation of Economic Theory",
+  "authors": [
+    "Bekzod Abdijalilovich Iskandarov",
+    "Ibadullayev Shoxruxbek"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-11",
+  "type": "article",
+  "language": "en",
+  "doi": null,
+  "url": "https://semantjournals.org/index.php/AJBP/article/view/4586",
+  "found_on": "American Journal of Business Practice",
+  "abstract_inverted_index": {
+    "Background:": [
+      0
+    ],
+    "Advances": [
+      1
+    ],
+    "in": [
+      2
+    ],
+    "artificial": [
+      3
+    ],
+    "intelligence": [
+      4
+    ],
+    "(AI),": [
+      5
+    ],
+    "especially": [
+      6
+    ],
+    "generative": [
+      7,
+      86
+    ],
+    "models,": [
+      8
+    ],
+    "have": [
+      9
+    ],
+    "renewed": [
+      10
+    ],
+    "the": [
+      11,
+      32,
+      66,
+      107
+    ],
+    "debate": [
+      12
+    ],
+    "over": [
+      13
+    ],
+    "whether": [
+      14,
+      126
+    ],
+    "technology": [
+      15,
+      127
+    ],
+    "destroys": [
+      16
+    ],
+    "or": [
+      17,
+      133
+    ],
+    "creates": [
+      18
+    ],
+    "work.": [
+      19
+    ],
+    "Objective:": [
+      20
+    ],
+    "This": [
+      21
+    ],
+    "article": [
+      22
+    ],
+    "examines": [
+      23
+    ],
+    "how": [
+      24,
+      101
+    ],
+    "established": [
+      25
+    ],
+    "economic": [
+      26
+    ],
+    "theories": [
+      27
+    ],
+    "of": [
+      28,
+      34,
+      46,
+      109,
+      115
+    ],
+    "technological": [
+      29,
+      110
+    ],
+    "change": [
+      30
+    ],
+    "explain": [
+      31
+    ],
+    "effects": [
+      33,
+      63,
+      114
+    ],
+    "AI": [
+      35,
+      70,
+      87,
+      116
+    ],
+    "on": [
+      36,
+      85,
+      100,
+      106,
+      117,
+      125,
+      137
+    ],
+    "employment,": [
+      37
+    ],
+    "wages,": [
+      38
+    ],
+    "and": [
+      39,
+      49,
+      54,
+      79,
+      105,
+      136,
+      140
+    ],
+    "productivity.": [
+      40
+    ],
+    "Methods:": [
+      41
+    ],
+    "A": [
+      42
+    ],
+    "structured": [
+      43
+    ],
+    "narrative": [
+      44
+    ],
+    "review": [
+      45
+    ],
+    "foundational": [
+      47
+    ],
+    "theoretical": [
+      48
+    ],
+    "empirical": [
+      50
+    ],
+    "studies": [
+      51
+    ],
+    "was": [
+      52
+    ],
+    "conducted": [
+      53
+    ],
+    "organized": [
+      55
+    ],
+    "thematically.": [
+      56
+    ],
+    "Results:": [
+      57
+    ],
+    "The": [
+      58,
+      113
+    ],
+    "task-based": [
+      59
+    ],
+    "framework": [
+      60
+    ],
+    "explains": [
+      61
+    ],
+    "AI's": [
+      62
+    ],
+    "better": [
+      64
+    ],
+    "than": [
+      65
+    ],
+    "traditional": [
+      67
+    ],
+    "skill-based": [
+      68
+    ],
+    "view:": [
+      69
+    ],
+    "displaces": [
+      71
+    ],
+    "some": [
+      72
+    ],
+    "tasks,": [
+      73,
+      78
+    ],
+    "reinstates": [
+      74
+    ],
+    "others": [
+      75
+    ],
+    "through": [
+      76
+    ],
+    "new": [
+      77
+    ],
+    "raises": [
+      80
+    ],
+    "productivity": [
+      81
+    ],
+    "unevenly.": [
+      82
+    ],
+    "Early": [
+      83
+    ],
+    "evidence": [
+      84
+    ],
+    "shows": [
+      88
+    ],
+    "sizeable": [
+      89
+    ],
+    "gains,": [
+      90
+    ],
+    "concentrated": [
+      91
+    ],
+    "among": [
+      92
+    ],
+    "less": [
+      93
+    ],
+    "experienced": [
+      94
+    ],
+    "workers,": [
+      95
+    ],
+    "while": [
+      96
+    ],
+    "distributional": [
+      97
+    ],
+    "risks": [
+      98
+    ],
+    "depend": [
+      99,
+      124
+    ],
+    "gains": [
+      102
+    ],
+    "are": [
+      103,
+      120
+    ],
+    "shared": [
+      104
+    ],
+    "direction": [
+      108
+    ],
+    "development.": [
+      111
+    ],
+    "Conclusion:": [
+      112
+    ],
+    "labor": [
+      118
+    ],
+    "markets": [
+      119
+    ],
+    "not": [
+      121
+    ],
+    "predetermined;": [
+      122
+    ],
+    "they": [
+      123
+    ],
+    "is": [
+      128
+    ],
+    "directed": [
+      129
+    ],
+    "toward": [
+      130
+    ],
+    "augmenting": [
+      131
+    ],
+    "workers": [
+      132
+    ],
+    "replacing": [
+      134
+    ],
+    "them,": [
+      135
+    ],
+    "supporting": [
+      138
+    ],
+    "institutions": [
+      139
+    ],
+    "policy.": [
+      141
+    ]
+  },
+  "no_doi": true,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-14T0502Z",
+    "discovered_on": "2026-12-14",
+    "source": "openalex",
+    "facet": "F2",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22generative+AI%22+OR+%22generative+artificial+intelligence%22+OR+%22AI+assistant%22+OR+%22AI+adoption%22+OR+%22human-AI+collaboration%22+OR+%22algorithmic+management%22+OR+%22generative+KI%22+OR+%22k%C3%BCnstliche+Intelligenz%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-30%2Cto_publication_date%3A2026-12-14%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "unclear",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "not_met"
+    },
+    "facets": [
+      "F2"
+    ],
+    "exclusion_signals": [],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

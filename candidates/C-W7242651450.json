@@ -1,0 +1,638 @@
+{
+  "id": "C-W7242651450",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7242651450",
+  "title": "The Influence of Artificial Intelligence on Budgeting Effectiveness among Selected Pension Funds in Zimbabwe.",
+  "authors": [
+    "David Mugadza",
+    "Zingwina Moses",
+    "Winnie Tinonetsana",
+    "Dalton Chiseure",
+    "Chinjanja S"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-11-30",
+  "type": "article",
+  "language": "en",
+  "doi": "10.5281/zenodo.24814046",
+  "url": "https://doi.org/10.5281/zenodo.24814046",
+  "found_on": "Zenodo (CERN European Organization for Nuclear Research)",
+  "abstract_inverted_index": {
+    "The": [
+      0,
+      18,
+      76,
+      105,
+      127,
+      221
+    ],
+    "study": [
+      1,
+      77,
+      128,
+      222
+    ],
+    "examined": [
+      2
+    ],
+    "the": [
+      3,
+      81,
+      91,
+      101,
+      111,
+      117,
+      145
+    ],
+    "influence": [
+      4
+    ],
+    "of": [
+      5,
+      21,
+      84,
+      144
+    ],
+    "Artificial": [
+      6
+    ],
+    "Intelligence": [
+      7
+    ],
+    "(AI)": [
+      8
+    ],
+    "on": [
+      9,
+      98
+    ],
+    "budgeting": [
+      10,
+      99,
+      190,
+      228
+    ],
+    "effectiveness": [
+      11,
+      191,
+      229
+    ],
+    "among": [
+      12
+    ],
+    "selected": [
+      13,
+      152
+    ],
+    "pension": [
+      14,
+      35,
+      45,
+      103,
+      153,
+      231
+    ],
+    "funds": [
+      15,
+      36,
+      46,
+      232
+    ],
+    "in": [
+      16,
+      44,
+      70,
+      87,
+      230,
+      237
+    ],
+    "Zimbabwe.": [
+      17
+    ],
+    "increasing": [
+      19
+    ],
+    "complexity": [
+      20
+    ],
+    "financial": [
+      22,
+      88,
+      165
+    ],
+    "management,": [
+      23
+    ],
+    "coupled": [
+      24
+    ],
+    "with": [
+      25
+    ],
+    "economic": [
+      26
+    ],
+    "uncertainties": [
+      27
+    ],
+    "and": [
+      28,
+      57,
+      66,
+      73,
+      90,
+      124,
+      136,
+      158,
+      164,
+      173,
+      202,
+      217,
+      233,
+      242
+    ],
+    "technological": [
+      29
+    ],
+    "advancements,": [
+      30
+    ],
+    "created": [
+      31
+    ],
+    "a": [
+      32,
+      130,
+      141
+    ],
+    "need": [
+      33,
+      92
+    ],
+    "for": [
+      34
+    ],
+    "to": [
+      37,
+      41,
+      93,
+      139,
+      151,
+      219
+    ],
+    "adopt": [
+      38
+    ],
+    "innovative": [
+      39
+    ],
+    "approaches": [
+      40
+    ],
+    "budgeting.": [
+      42
+    ],
+    "Budgeting": [
+      43
+    ],
+    "had": [
+      47
+    ],
+    "been": [
+      48
+    ],
+    "challenged": [
+      49
+    ],
+    "by": [
+      50,
+      80,
+      116
+    ],
+    "data": [
+      51,
+      138,
+      168,
+      179,
+      214,
+      244
+    ],
+    "inaccuracies,": [
+      52
+    ],
+    "cost": [
+      53
+    ],
+    "overruns,": [
+      54
+    ],
+    "manual": [
+      55
+    ],
+    "processes,": [
+      56
+    ],
+    "limited": [
+      58
+    ],
+    "predictive": [
+      59
+    ],
+    "capacity,": [
+      60
+    ],
+    "raising": [
+      61
+    ],
+    "concerns": [
+      62
+    ],
+    "about": [
+      63
+    ],
+    "long-term": [
+      64
+    ],
+    "sustainability": [
+      65
+    ],
+    "member": [
+      67
+    ],
+    "benefit": [
+      68
+    ],
+    "security": [
+      69
+    ],
+    "an": [
+      71
+    ],
+    "inflationary": [
+      72
+    ],
+    "volatile": [
+      74
+    ],
+    "environment.": [
+      75
+    ],
+    "was": [
+      78
+    ],
+    "motivated": [
+      79
+    ],
+    "growing": [
+      82
+    ],
+    "adoption": [
+      83,
+      187
+    ],
+    "AI": [
+      85,
+      186,
+      225,
+      238
+    ],
+    "tools": [
+      86
+    ],
+    "services": [
+      89
+    ],
+    "assess": [
+      94
+    ],
+    "their": [
+      95
+    ],
+    "practical": [
+      96
+    ],
+    "impact": [
+      97
+    ],
+    "within": [
+      100
+    ],
+    "local": [
+      102
+    ],
+    "industry.": [
+      104
+    ],
+    "Technology": [
+      106
+    ],
+    "Acceptance": [
+      107
+    ],
+    "Model": [
+      108
+    ],
+    "(TAM)": [
+      109
+    ],
+    "provided": [
+      110,
+      161
+    ],
+    "main": [
+      112
+    ],
+    "theoretical": [
+      113
+    ],
+    "foundation,": [
+      114
+    ],
+    "supported": [
+      115
+    ],
+    "Technology-Organisation-Environment": [
+      118
+    ],
+    "(TOE)": [
+      119
+    ],
+    "framework,": [
+      120
+    ],
+    "Resource-Based": [
+      121
+    ],
+    "View": [
+      122
+    ],
+    "(RBV)": [
+      123
+    ],
+    "Contingency": [
+      125
+    ],
+    "theory.": [
+      126
+    ],
+    "adopted": [
+      129
+    ],
+    "mixed-methods": [
+      131
+    ],
+    "research": [
+      132,
+      146
+    ],
+    "approach,": [
+      133
+    ],
+    "integrating": [
+      134
+    ],
+    "quantitative": [
+      135
+    ],
+    "qualitative": [
+      137,
+      163,
+      178
+    ],
+    "obtain": [
+      140
+    ],
+    "comprehensive": [
+      142
+    ],
+    "understanding": [
+      143
+    ],
+    "problem.": [
+      147
+    ],
+    "Questionnaires": [
+      148
+    ],
+    "were": [
+      149,
+      169,
+      180
+    ],
+    "administered": [
+      150
+    ],
+    "fund": [
+      154
+    ],
+    "employees,": [
+      155
+    ],
+    "while": [
+      156
+    ],
+    "interviews": [
+      157
+    ],
+    "document": [
+      159
+    ],
+    "reviews": [
+      160
+    ],
+    "supplementary": [
+      162
+    ],
+    "information.": [
+      166
+    ],
+    "Quantitative": [
+      167
+    ],
+    "analyzed": [
+      170,
+      181
+    ],
+    "using": [
+      171
+    ],
+    "descriptive": [
+      172
+    ],
+    "inferential": [
+      174
+    ],
+    "statistical": [
+      175
+    ],
+    "techniques,": [
+      176
+    ],
+    "whereas": [
+      177
+    ],
+    "thematically.": [
+      182
+    ],
+    "Findings": [
+      183
+    ],
+    "revealed": [
+      184
+    ],
+    "that": [
+      185,
+      224
+    ],
+    "significantly": [
+      188
+    ],
+    "enhances": [
+      189
+    ],
+    "through": [
+      192
+    ],
+    "improved": [
+      193
+    ],
+    "forecasting": [
+      194
+    ],
+    "accuracy,": [
+      195
+    ],
+    "real-time": [
+      196
+    ],
+    "expense": [
+      197
+    ],
+    "tracking,": [
+      198
+    ],
+    "automated": [
+      199
+    ],
+    "variance": [
+      200
+    ],
+    "analysis,": [
+      201
+    ],
+    "data-driven": [
+      203
+    ],
+    "decision": [
+      204
+    ],
+    "making.": [
+      205
+    ],
+    "However,": [
+      206
+    ],
+    "challenges": [
+      207
+    ],
+    "included": [
+      208
+    ],
+    "high": [
+      209
+    ],
+    "implementation": [
+      210
+    ],
+    "costs,": [
+      211
+    ],
+    "skills": [
+      212
+    ],
+    "gaps,": [
+      213
+    ],
+    "quality": [
+      215
+    ],
+    "issues,": [
+      216
+    ],
+    "resistance": [
+      218
+    ],
+    "change.": [
+      220
+    ],
+    "concluded": [
+      223
+    ],
+    "positively": [
+      226
+    ],
+    "influences": [
+      227
+    ],
+    "recommends": [
+      234
+    ],
+    "targeted": [
+      235
+    ],
+    "investment": [
+      236
+    ],
+    "infrastructure,": [
+      239
+    ],
+    "staff": [
+      240
+    ],
+    "upskilling,": [
+      241
+    ],
+    "enhanced": [
+      243
+    ],
+    "governance": [
+      245
+    ],
+    "frameworks.": [
+      246
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-14T0502Z",
+    "discovered_on": "2026-12-14",
+    "source": "openalex",
+    "facet": "F2",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22generative+AI%22+OR+%22generative+artificial+intelligence%22+OR+%22AI+assistant%22+OR+%22AI+adoption%22+OR+%22human-AI+collaboration%22+OR+%22algorithmic+management%22+OR+%22generative+KI%22+OR+%22k%C3%BCnstliche+Intelligenz%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-30%2Cto_publication_date%3A2026-12-14%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "met",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "unclear"
+    },
+    "facets": [
+      "F2"
+    ],
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Recommend rejection",
+    "reason": "The study tests whether AI tools make budgeting more effective in selected Zimbabwean pension funds. It uses a technology-acceptance framing, a survey of fund employees and interviews. The deciding problem is the subject. It is an industry-specific tool and task, AI for financial budgeting in pension funds, and not general office or knowledge work, so it falls under the single-industry or profession exclusion. The outcome is the accuracy and quality of the budgeting process, and the study does not measure an effect on employees. The digital_lever criterion that screening left unclear therefore does not rescue it. The cautions that apply are these. Cultural cohort: the sample is from Zimbabwe, outside Europe and North America, which is not a ground for rejection. Single industry: the sample is from the pension fund industry, but here the subject itself is industry-bound, not general."
+  },
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

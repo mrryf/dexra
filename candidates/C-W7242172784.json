@@ -1,0 +1,445 @@
+{
+  "id": "C-W7242172784",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7242172784",
+  "title": "Quantifying the Impact of AI-Driven Business Models on Achieving SDG 8: Decent Work and Economic Growth in Indonesian MSMEs (2010-2025) (Session 3: AI and the SDGs)",
+  "authors": [
+    "Yulius Eka Agung Seputra",
+    "Yulius Eka Agung Seputra Yulius Eka Agung Seputra"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-02",
+  "type": "article",
+  "language": "en",
+  "doi": "10.6084/m9.figshare.35181568",
+  "url": "https://doi.org/10.6084/m9.figshare.35181568",
+  "found_on": "Figshare",
+  "abstract_inverted_index": {
+    "This": [
+      0
+    ],
+    "study": [
+      1,
+      76
+    ],
+    "explores": [
+      2
+    ],
+    "the": [
+      3,
+      45,
+      50,
+      75,
+      101,
+      110
+    ],
+    "quantitative": [
+      4
+    ],
+    "impact": [
+      5
+    ],
+    "of": [
+      6,
+      72,
+      103
+    ],
+    "artificial": [
+      7
+    ],
+    "intelligence": [
+      8
+    ],
+    "(AI)-driven": [
+      9
+    ],
+    "business": [
+      10,
+      131
+    ],
+    "models": [
+      11
+    ],
+    "on": [
+      12,
+      20
+    ],
+    "Sustainable": [
+      13
+    ],
+    "Development": [
+      14
+    ],
+    "Goal": [
+      15
+    ],
+    "8": [
+      16,
+      105
+    ],
+    "(SDG": [
+      17
+    ],
+    "8),": [
+      18
+    ],
+    "focusing": [
+      19
+    ],
+    "decent": [
+      21
+    ],
+    "work": [
+      22
+    ],
+    "and": [
+      23,
+      29,
+      56,
+      65,
+      86,
+      100,
+      120,
+      133,
+      142
+    ],
+    "economic": [
+      24,
+      58,
+      88,
+      144
+    ],
+    "growth": [
+      25
+    ],
+    "within": [
+      26
+    ],
+    "Micro,": [
+      27
+    ],
+    "Small,": [
+      28
+    ],
+    "Medium": [
+      30
+    ],
+    "Enterprises": [
+      31
+    ],
+    "(MSMEs)": [
+      32
+    ],
+    "in": [
+      33
+    ],
+    "Indonesia": [
+      34
+    ],
+    "from": [
+      35,
+      68
+    ],
+    "2010": [
+      36
+    ],
+    "to": [
+      37,
+      48,
+      116,
+      137
+    ],
+    "2025.": [
+      38
+    ],
+    "Co-authored": [
+      39
+    ],
+    "by": [
+      40
+    ],
+    "Yulius": [
+      41
+    ],
+    "Eka": [
+      42
+    ],
+    "Agung": [
+      43
+    ],
+    "Seputra,": [
+      44
+    ],
+    "research": [
+      46,
+      125
+    ],
+    "aims": [
+      47
+    ],
+    "address": [
+      49
+    ],
+    "critical": [
+      51
+    ],
+    "nexus": [
+      52
+    ],
+    "between": [
+      53,
+      97
+    ],
+    "technological": [
+      54
+    ],
+    "advancement": [
+      55
+    ],
+    "sustainable": [
+      57,
+      143
+    ],
+    "development.": [
+      59
+    ],
+    "By": [
+      60
+    ],
+    "utilizing": [
+      61
+    ],
+    "robust": [
+      62
+    ],
+    "statistical": [
+      63
+    ],
+    "modeling": [
+      64
+    ],
+    "empirical": [
+      66
+    ],
+    "data": [
+      67
+    ],
+    "a": [
+      69,
+      93
+    ],
+    "broad": [
+      70
+    ],
+    "spectrum": [
+      71
+    ],
+    "Indonesian": [
+      73
+    ],
+    "enterprises,": [
+      74
+    ],
+    "evaluates": [
+      77
+    ],
+    "how": [
+      78
+    ],
+    "AI": [
+      79,
+      98,
+      139
+    ],
+    "adoption": [
+      80
+    ],
+    "influences": [
+      81
+    ],
+    "job": [
+      82,
+      118
+    ],
+    "creation,": [
+      83
+    ],
+    "worker": [
+      84
+    ],
+    "productivity,": [
+      85
+    ],
+    "overall": [
+      87
+    ],
+    "expansion.": [
+      89
+    ],
+    "The": [
+      90
+    ],
+    "findings": [
+      91
+    ],
+    "indicate": [
+      92
+    ],
+    "significant": [
+      94
+    ],
+    "positive": [
+      95
+    ],
+    "correlation": [
+      96
+    ],
+    "integration": [
+      99
+    ],
+    "achievement": [
+      102
+    ],
+    "SDG": [
+      104
+    ],
+    "targets,": [
+      106
+    ],
+    "while": [
+      107
+    ],
+    "also": [
+      108
+    ],
+    "highlighting": [
+      109
+    ],
+    "pressing": [
+      111
+    ],
+    "need": [
+      112
+    ],
+    "for": [
+      113,
+      129,
+      140
+    ],
+    "policy": [
+      114
+    ],
+    "frameworks": [
+      115
+    ],
+    "mitigate": [
+      117
+    ],
+    "displacement": [
+      119
+    ],
+    "regulatory": [
+      121
+    ],
+    "challenges.": [
+      122
+    ],
+    "Ultimately,": [
+      123
+    ],
+    "this": [
+      124
+    ],
+    "provides": [
+      126
+    ],
+    "actionable": [
+      127
+    ],
+    "insights": [
+      128
+    ],
+    "policymakers,": [
+      130
+    ],
+    "leaders,": [
+      132
+    ],
+    "academic": [
+      134
+    ],
+    "communities": [
+      135
+    ],
+    "striving": [
+      136
+    ],
+    "leverage": [
+      138
+    ],
+    "inclusive": [
+      141
+    ],
+    "growth.": [
+      145
+    ],
+    "Diterbitkan": [
+      146
+    ],
+    "pada": [
+      147
+    ],
+    "JurnalNusa.": [
+      148
+    ],
+    "Halaman": [
+      149
+    ],
+    "artikel:": [
+      150,
+      153
+    ],
+    "https://jurnalyes.base44.app/view/6abb0c2404acbd5127bcf056": [
+      151
+    ],
+    "DOI": [
+      152
+    ],
+    "https://doi.org/10.5281/zenodo.24656367": [
+      154
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-14T0502Z",
+    "discovered_on": "2026-12-14",
+    "source": "openalex",
+    "facet": "F2",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22generative+AI%22+OR+%22generative+artificial+intelligence%22+OR+%22AI+assistant%22+OR+%22AI+adoption%22+OR+%22human-AI+collaboration%22+OR+%22algorithmic+management%22+OR+%22generative+KI%22+OR+%22k%C3%BCnstliche+Intelligenz%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-30%2Cto_publication_date%3A2026-12-14%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "unclear",
+      "facet": "unclear",
+      "impact": "met",
+      "digital_lever": "unclear"
+    },
+    "facets": [
+      "F2"
+    ],
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Recommend rejection",
+    "reason": "The study looks at how AI-driven business models relate to national sustainable-development targets (SDG 8) in Indonesian small and medium enterprises. Its outcomes are job creation, productivity and economic growth, measured across firms. Screening left work_context, facet and digital_lever as unclear, and a closer reading does not settle them in the study's favour. The digital_lever criterion tips the recommendation. The cause is firm-level AI adoption in business models, not a property of the digital workplace as provided to employees, such as tool reliability, usability, information load or enablement. It does not examine employees' experience of their work or any psychological effect. The remedy test places the remedy in policy and regulatory frameworks, which lie outside the provided digital workplace. The abstract's concern with job displacement also falls under the exclusion on fear of job loss through AI. Caution, cultural cohort: the sample comes from Indonesia, outside Europe and North America. This is not a ground for rejection here, because the rejection rests on the criteria above."
+  },
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

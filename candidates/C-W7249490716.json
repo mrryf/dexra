@@ -1,0 +1,521 @@
+{
+  "id": "C-W7249490716",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7249490716",
+  "title": "System Quality and Information Quality Effects on KNG User Performance: The Mediating Role of Perceived Usefulness",
+  "authors": [
+    "Urga Reswara Rustiawan",
+    "Muhammad Fajar Wahyudi Rahman",
+    "Diki Putra Setianto"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-11-30",
+  "type": "article",
+  "language": "en",
+  "doi": "10.31294/jab.v6i2.14761",
+  "url": "https://doi.org/10.31294/jab.v6i2.14761",
+  "found_on": "Jurnal Administrasi Bisnis",
+  "abstract_inverted_index": {
+    "This": [
+      0,
+      146
+    ],
+    "study": [
+      1,
+      147
+    ],
+    "examines": [
+      2
+    ],
+    "the": [
+      3,
+      27,
+      31,
+      62,
+      100,
+      119,
+      138,
+      154,
+      187,
+      190,
+      195
+    ],
+    "effect": [
+      4
+    ],
+    "of": [
+      5,
+      56,
+      140,
+      157,
+      178,
+      189,
+      197
+    ],
+    "System": [
+      6,
+      114,
+      158
+    ],
+    "Quality": [
+      7,
+      10,
+      98,
+      115,
+      159,
+      162
+    ],
+    "and": [
+      8,
+      16,
+      34,
+      65,
+      85,
+      90,
+      125,
+      160,
+      170
+    ],
+    "Information": [
+      9,
+      97,
+      161
+    ],
+    "on": [
+      11,
+      143
+    ],
+    "User": [
+      12,
+      144,
+      166
+    ],
+    "Performance,": [
+      13,
+      167
+    ],
+    "both": [
+      14,
+      141,
+      168
+    ],
+    "directly": [
+      15,
+      169
+    ],
+    "through": [
+      17,
+      42,
+      172
+    ],
+    "Perceived": [
+      18,
+      104,
+      133,
+      173
+    ],
+    "Usefulness": [
+      19,
+      105,
+      134
+    ],
+    "as": [
+      20,
+      130
+    ],
+    "a": [
+      21,
+      43,
+      52,
+      149,
+      179
+    ],
+    "mediating": [
+      22
+    ],
+    "variable,": [
+      23
+    ],
+    "among": [
+      24,
+      175
+    ],
+    "employees": [
+      25
+    ],
+    "using": [
+      26,
+      68
+    ],
+    "KNG": [
+      28
+    ],
+    "platform": [
+      29
+    ],
+    "at": [
+      30
+    ],
+    "Surabaya": [
+      32
+    ],
+    "Population": [
+      33
+    ],
+    "Civil": [
+      35
+    ],
+    "Registration": [
+      36
+    ],
+    "Office.": [
+      37
+    ],
+    "A": [
+      38
+    ],
+    "quantitative": [
+      39
+    ],
+    "explanatory": [
+      40
+    ],
+    "approach": [
+      41
+    ],
+    "cross-sectional": [
+      44
+    ],
+    "survey": [
+      45
+    ],
+    "was": [
+      46,
+      121
+    ],
+    "used.": [
+      47
+    ],
+    "Data": [
+      48
+    ],
+    "were": [
+      49,
+      66,
+      94
+    ],
+    "collected": [
+      50
+    ],
+    "via": [
+      51
+    ],
+    "five-point": [
+      53
+    ],
+    "Likert-scale": [
+      54
+    ],
+    "questionnaire;": [
+      55
+    ],
+    "105": [
+      57
+    ],
+    "responses": [
+      58
+    ],
+    "received,": [
+      59
+    ],
+    "90": [
+      60
+    ],
+    "met": [
+      61
+    ],
+    "screening": [
+      63
+    ],
+    "criteria": [
+      64
+    ],
+    "analyzed": [
+      67
+    ],
+    "Partial": [
+      69
+    ],
+    "Least": [
+      70
+    ],
+    "Squares": [
+      71
+    ],
+    "Structural": [
+      72
+    ],
+    "Equation": [
+      73
+    ],
+    "Modeling": [
+      74
+    ],
+    "(PLS-SEM)": [
+      75
+    ],
+    "with": [
+      76
+    ],
+    "SmartPLS": [
+      77
+    ],
+    "4.": [
+      78
+    ],
+    "The": [
+      79,
+      184
+    ],
+    "measurement": [
+      80
+    ],
+    "model": [
+      81
+    ],
+    "confirmed": [
+      82
+    ],
+    "satisfactory": [
+      83
+    ],
+    "reliability": [
+      84
+    ],
+    "validity": [
+      86
+    ],
+    "across": [
+      87
+    ],
+    "all": [
+      88,
+      91
+    ],
+    "constructs,": [
+      89
+    ],
+    "seven": [
+      92
+    ],
+    "hypotheses": [
+      93
+    ],
+    "empirically": [
+      95
+    ],
+    "supported.": [
+      96
+    ],
+    "had": [
+      99
+    ],
+    "largest": [
+      101
+    ],
+    "coefficient": [
+      102
+    ],
+    "for": [
+      103
+    ],
+    "in": [
+      106,
+      163,
+      194
+    ],
+    "this": [
+      107
+    ],
+    "sample": [
+      108
+    ],
+    "(β": [
+      109,
+      116
+    ],
+    "=": [
+      110,
+      117
+    ],
+    "0.528),": [
+      111
+    ],
+    "followed": [
+      112
+    ],
+    "by": [
+      113,
+      152
+    ],
+    "0.397);": [
+      118
+    ],
+    "difference": [
+      120
+    ],
+    "not": [
+      122,
+      127
+    ],
+    "formally": [
+      123
+    ],
+    "tested": [
+      124
+    ],
+    "should": [
+      126
+    ],
+    "be": [
+      128
+    ],
+    "interpreted": [
+      129
+    ],
+    "statistically": [
+      131
+    ],
+    "significant.": [
+      132
+    ],
+    "also": [
+      135
+    ],
+    "significantly": [
+      136
+    ],
+    "mediated": [
+      137
+    ],
+    "effects": [
+      139
+    ],
+    "variables": [
+      142
+    ],
+    "Performance.": [
+      145
+    ],
+    "makes": [
+      148
+    ],
+    "contextual": [
+      150
+    ],
+    "contribution": [
+      151
+    ],
+    "examining": [
+      153
+    ],
+    "simultaneous": [
+      155
+    ],
+    "roles": [
+      156
+    ],
+    "explaining": [
+      164
+    ],
+    "self-reported": [
+      165
+    ],
+    "indirectly": [
+      171
+    ],
+    "Usefulness,": [
+      174
+    ],
+    "internal": [
+      176
+    ],
+    "users": [
+      177
+    ],
+    "digital": [
+      180,
+      198
+    ],
+    "population": [
+      181
+    ],
+    "administration": [
+      182
+    ],
+    "service.": [
+      183
+    ],
+    "findings": [
+      185
+    ],
+    "extend": [
+      186
+    ],
+    "application": [
+      188
+    ],
+    "Technology": [
+      191
+    ],
+    "Acceptance": [
+      192
+    ],
+    "Model": [
+      193
+    ],
+    "context": [
+      196
+    ],
+    "public": [
+      199
+    ],
+    "services.": [
+      200
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-14T0502Z",
+    "discovered_on": "2026-12-14",
+    "source": "openalex",
+    "facet": "F5",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22digital+literacy%22+OR+%22digital+skills%22+OR+%22digital+competence%22+OR+%22employee+training%22+OR+%22technology+acceptance%22+OR+%22technology+adoption%22+OR+%22knowledge+management%22+OR+intranet+OR+%22digitale+Kompetenz%22+OR+%22digitale+Kompetenzen%22+OR+Wissensmanagement%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-30%2Cto_publication_date%3A2026-12-14%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "met",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "met"
+    },
+    "facets": [
+      "F1",
+      "F3"
+    ],
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Consider inclusion",
+    "reason": "The study surveys 90 employees of a municipal civil registration office. It tests whether the quality of the KNG platform's system and information raises perceived usefulness, and through it self-reported job performance, in a technology-acceptance model. The work context is met. The cause is a property of the provided digital workplace, namely system and information quality, so a remedy would lie in better tools and clearer information. That passes the remedy test, and the impact is performance and usage. The case is not a clear inclusion because the abstract does not say what the KNG platform is. It is therefore unclear whether the platform is a general knowledge or information tool or a tool specific to population administration. The outcome is self-reported performance, not a psychological effect. Cautions: (1) Cultural cohort: the sample comes from an Indonesian public office, outside Europe and North America, which is not a ground for rejection. (2) Single industry: the sample is from public administration, and the subject (system and information quality) is fairly general. (3) Narrow evidence: it is one site with a small sample of 90. Only one of the two narrow-evidence conditions is clearly met, so this is noted and not a ground for rejection."
+  },
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

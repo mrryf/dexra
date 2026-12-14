@@ -1,0 +1,411 @@
+{
+  "id": "C-W7250724592",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7250724592",
+  "title": "Employee Resilience During the Shift from Manual to Digital Work Systems: A Narrative Literature Review",
+  "authors": [
+    "Amrun Rosyid",
+    "Elok Damayanti",
+    "Chriestine Ayu Ashari",
+    "Putu Artaya",
+    "Joko Suyono"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-12",
+  "type": "article",
+  "language": "en",
+  "doi": "10.60079/ajeb.v4i5.1301",
+  "url": "https://doi.org/10.60079/ajeb.v4i5.1301",
+  "found_on": "Advances Jurnal Ekonomi & Bisnis",
+  "abstract_inverted_index": {
+    "Purpose—": [
+      0
+    ],
+    "To": [
+      1
+    ],
+    "synthesize": [
+      2
+    ],
+    "how": [
+      3
+    ],
+    "employees": [
+      4,
+      68
+    ],
+    "adapt": [
+      5
+    ],
+    "psychologically": [
+      6
+    ],
+    "during": [
+      7,
+      135
+    ],
+    "the": [
+      8,
+      81,
+      94,
+      136
+    ],
+    "shift": [
+      9,
+      46
+    ],
+    "from": [
+      10,
+      138
+    ],
+    "manual": [
+      11,
+      139
+    ],
+    "to": [
+      12,
+      47,
+      103,
+      140
+    ],
+    "digital": [
+      13,
+      48,
+      141
+    ],
+    "work": [
+      14,
+      38,
+      49,
+      142
+    ],
+    "systems": [
+      15,
+      50
+    ],
+    "and": [
+      16,
+      40,
+      63,
+      76,
+      91,
+      99,
+      111,
+      126
+    ],
+    "which": [
+      17
+    ],
+    "organizational": [
+      18,
+      127
+    ],
+    "conditions": [
+      19
+    ],
+    "support": [
+      20,
+      80,
+      128
+    ],
+    "resilience.": [
+      21
+    ],
+    "Research": [
+      22,
+      86
+    ],
+    "Methodology—": [
+      23
+    ],
+    "An": [
+      24
+    ],
+    "integrative": [
+      25
+    ],
+    "narrative": [
+      26,
+      89
+    ],
+    "review": [
+      27,
+      119
+    ],
+    "brings": [
+      28
+    ],
+    "together": [
+      29
+    ],
+    "literature": [
+      30,
+      95
+    ],
+    "on": [
+      31
+    ],
+    "technostress,": [
+      32
+    ],
+    "employee": [
+      33,
+      112
+    ],
+    "resilience,": [
+      34
+    ],
+    "self-efficacy,": [
+      35
+    ],
+    "psychological": [
+      36,
+      77,
+      124
+    ],
+    "safety,": [
+      37
+    ],
+    "design,": [
+      39
+    ],
+    "human": [
+      41
+    ],
+    "resource": [
+      42
+    ],
+    "management.": [
+      43
+    ],
+    "Results—": [
+      44
+    ],
+    "The": [
+      45,
+      88
+    ],
+    "can": [
+      51,
+      79
+    ],
+    "present": [
+      52
+    ],
+    "learning": [
+      53
+    ],
+    "opportunities": [
+      54
+    ],
+    "as": [
+      55,
+      57
+    ],
+    "well": [
+      56
+    ],
+    "new": [
+      58
+    ],
+    "demands.": [
+      59
+    ],
+    "Self-efficacy,": [
+      60
+    ],
+    "cognitive": [
+      61
+    ],
+    "flexibility,": [
+      62
+    ],
+    "emotion": [
+      64
+    ],
+    "regulation": [
+      65
+    ],
+    "may": [
+      66
+    ],
+    "help": [
+      67
+    ],
+    "adapt,": [
+      69
+    ],
+    "while": [
+      70
+    ],
+    "training,": [
+      71
+    ],
+    "peer": [
+      72
+    ],
+    "support,": [
+      73
+    ],
+    "responsive": [
+      74
+    ],
+    "leadership,": [
+      75
+    ],
+    "safety": [
+      78
+    ],
+    "use": [
+      82
+    ],
+    "of": [
+      83,
+      93,
+      133
+    ],
+    "these": [
+      84
+    ],
+    "resources.": [
+      85
+    ],
+    "limitations/Implications—": [
+      87
+    ],
+    "scope": [
+      90
+    ],
+    "heterogeneity": [
+      92
+    ],
+    "limit": [
+      96
+    ],
+    "causal": [
+      97
+    ],
+    "inference": [
+      98
+    ],
+    "generalizability.": [
+      100
+    ],
+    "Organizations": [
+      101
+    ],
+    "need": [
+      102
+    ],
+    "align": [
+      104
+    ],
+    "phased": [
+      105
+    ],
+    "learning,": [
+      106
+    ],
+    "realistic": [
+      107
+    ],
+    "workloads,": [
+      108
+    ],
+    "system": [
+      109
+    ],
+    "reliability,": [
+      110
+    ],
+    "well-being": [
+      113
+    ],
+    "with": [
+      114
+    ],
+    "technology": [
+      115
+    ],
+    "implementation.": [
+      116
+    ],
+    "Originality—": [
+      117
+    ],
+    "This": [
+      118
+    ],
+    "integrates": [
+      120
+    ],
+    "technological": [
+      121
+    ],
+    "demands,": [
+      122
+    ],
+    "individual": [
+      123
+    ],
+    "resources,": [
+      125
+    ],
+    "into": [
+      129
+    ],
+    "an": [
+      130
+    ],
+    "interpretive": [
+      131
+    ],
+    "framework": [
+      132
+    ],
+    "resilience": [
+      134
+    ],
+    "transition": [
+      137
+    ],
+    "routines.": [
+      143
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-14T0502Z",
+    "discovered_on": "2026-12-14",
+    "source": "openalex",
+    "facet": "F1",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22digital+workplace%22+OR+%22digital+work%22+OR+%22digitalization+of+work%22+OR+%22workplace+digitalization%22+OR+%22workplace+digitization%22+OR+%22digital+employee+experience%22+OR+%22digitaler+Arbeitsplatz%22+OR+%22digitale+Arbeit%22+OR+%22Digitalisierung+der+Arbeit%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-30%2Cto_publication_date%3A2026-12-14%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "met",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "unclear"
+    },
+    "facets": [
+      "F1",
+      "F3",
+      "F5"
+    ],
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Consider inclusion",
+    "reason": "This narrative review looks at how employees adapt psychologically, and what helps them stay resilient, when work moves from manual routines to digital work systems. It draws on technostress, self-efficacy, psychological safety, work design and HR literature. Work context, facet and impact are met. The open criterion is digital_lever, which screening left unclear. The cause under study is the digital transition itself, which is a property of the provided workplace. Some of the remedies the abstract names lie in the digital workplace: training and enablement, and system reliability. Many others lie in leadership, peer support, psychological safety, workload and HR alignment, so the remedy test gives a mixed result and does not clearly place the study outside scope. Two further points are open. The abstract does not say whether the employees are office or knowledge workers, since 'manual work' could mean other kinds of work. It is also a general review with no stated sample, so the cultural cohort, single industry and narrow evidence cautions cannot be applied. A reviewer should check how much the review centres on tool and system properties as the cause, as opposed to organisational conditions."
+  },
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

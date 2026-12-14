@@ -1,0 +1,441 @@
+{
+  "id": "C-W7222991271",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7222991271",
+  "title": "Critical Engagement with Generative AI: Development and Validation of a Scale",
+  "authors": [
+    "Anjali Tripathi",
+    "Soumyakanti Chakraborty",
+    "Abhipsa Pal",
+    "Rajiv Kumar",
+    "Tejaswini C. Herath"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-14",
+  "type": "article",
+  "language": "en",
+  "doi": null,
+  "url": "https://aisel.aisnet.org/icis2026/hti/hti/20",
+  "found_on": "AIS Electronic Library (AISeL)",
+  "abstract_inverted_index": {
+    "The": [
+      0
+    ],
+    "use": [
+      1
+    ],
+    "of": [
+      2,
+      52,
+      55,
+      114,
+      119
+    ],
+    "large": [
+      3
+    ],
+    "language": [
+      4
+    ],
+    "model-based": [
+      5
+    ],
+    "generative": [
+      6
+    ],
+    "artificial": [
+      7
+    ],
+    "intelligence": [
+      8
+    ],
+    "(GenAI)": [
+      9
+    ],
+    "in": [
+      10,
+      71
+    ],
+    "knowledge": [
+      11,
+      32
+    ],
+    "work": [
+      12,
+      39
+    ],
+    "differs": [
+      13
+    ],
+    "fundamentally": [
+      14
+    ],
+    "from": [
+      15
+    ],
+    "traditional": [
+      16
+    ],
+    "technologies,": [
+      17
+    ],
+    "as": [
+      18,
+      103
+    ],
+    "these": [
+      19
+    ],
+    "systems": [
+      20
+    ],
+    "are": [
+      21
+    ],
+    "probabilistic": [
+      22
+    ],
+    "models": [
+      23
+    ],
+    "trained": [
+      24
+    ],
+    "on": [
+      25,
+      40,
+      84,
+      87
+    ],
+    "vast,": [
+      26
+    ],
+    "diverse": [
+      27
+    ],
+    "data.": [
+      28
+    ],
+    "Their": [
+      29
+    ],
+    "adoption": [
+      30
+    ],
+    "by": [
+      31,
+      95,
+      137
+    ],
+    "workers": [
+      33
+    ],
+    "necessitates": [
+      34
+    ],
+    "“skillful": [
+      35
+    ],
+    "navigation”.": [
+      36
+    ],
+    "Despite": [
+      37
+    ],
+    "prior": [
+      38
+    ],
+    "“effective”": [
+      41
+    ],
+    "and": [
+      42,
+      68,
+      91,
+      93,
+      105,
+      116
+    ],
+    "“mindful”": [
+      43
+    ],
+    "use,": [
+      44
+    ],
+    "existing": [
+      45
+    ],
+    "scales": [
+      46
+    ],
+    "provide": [
+      47
+    ],
+    "only": [
+      48
+    ],
+    "a": [
+      49,
+      76,
+      143
+    ],
+    "partial": [
+      50
+    ],
+    "understanding": [
+      51
+    ],
+    "the": [
+      53,
+      85,
+      107
+    ],
+    "nuances": [
+      54
+    ],
+    "GenAI": [
+      56,
+      148
+    ],
+    "interaction.": [
+      57
+    ],
+    "To": [
+      58
+    ],
+    "address": [
+      59
+    ],
+    "this": [
+      60,
+      101,
+      128
+    ],
+    "gap,": [
+      61
+    ],
+    "we": [
+      62,
+      99,
+      132
+    ],
+    "follow": [
+      63
+    ],
+    "MacKenzie": [
+      64
+    ],
+    "et": [
+      65
+    ],
+    "al.": [
+      66
+    ],
+    "(2011)": [
+      67
+    ],
+    "best": [
+      69
+    ],
+    "practices": [
+      70
+    ],
+    "scale": [
+      72
+    ],
+    "development": [
+      73
+    ],
+    "to": [
+      74,
+      134
+    ],
+    "propose": [
+      75,
+      133
+    ],
+    "multidimensional": [
+      77
+    ],
+    "construct-": [
+      78
+    ],
+    "Critical": [
+      79
+    ],
+    "Engagement": [
+      80
+    ],
+    "with": [
+      81
+    ],
+    "GenAI.": [
+      82
+    ],
+    "Drawing": [
+      83
+    ],
+    "literature": [
+      86
+    ],
+    "critical": [
+      88
+    ],
+    "thinking,": [
+      89
+    ],
+    "problem-solving,": [
+      90
+    ],
+    "skepticism,": [
+      92
+    ],
+    "informed": [
+      94
+    ],
+    "focus": [
+      96
+    ],
+    "group": [
+      97
+    ],
+    "insights,": [
+      98
+    ],
+    "conceptualize": [
+      100
+    ],
+    "construct": [
+      102
+    ],
+    "reflective": [
+      104
+    ],
+    "refine": [
+      106
+    ],
+    "items": [
+      108
+    ],
+    "into": [
+      109
+    ],
+    "two": [
+      110
+    ],
+    "sub-dimensions:": [
+      111
+    ],
+    "Thoughtful": [
+      112
+    ],
+    "Structuring": [
+      113
+    ],
+    "Input": [
+      115
+    ],
+    "Skeptical": [
+      117
+    ],
+    "Review": [
+      118
+    ],
+    "Output,": [
+      120
+    ],
+    "using": [
+      121,
+      138
+    ],
+    "content": [
+      122
+    ],
+    "validity.": [
+      123
+    ],
+    "Exploratory": [
+      124
+    ],
+    "factor": [
+      125,
+      140
+    ],
+    "analysis": [
+      126
+    ],
+    "supports": [
+      127
+    ],
+    "theoretical": [
+      129
+    ],
+    "conceptualization,": [
+      130
+    ],
+    "which": [
+      131
+    ],
+    "further": [
+      135
+    ],
+    "validate": [
+      136
+    ],
+    "confirmatory": [
+      139
+    ],
+    "analysis,": [
+      141
+    ],
+    "providing": [
+      142
+    ],
+    "foundation": [
+      144
+    ],
+    "for": [
+      145
+    ],
+    "measuring": [
+      146
+    ],
+    "skillful": [
+      147
+    ],
+    "use.": [
+      149
+    ]
+  },
+  "no_doi": true,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-14T0502Z",
+    "discovered_on": "2026-12-14",
+    "source": "openalex",
+    "facet": "F2",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22generative+AI%22+OR+%22generative+artificial+intelligence%22+OR+%22AI+assistant%22+OR+%22AI+adoption%22+OR+%22human-AI+collaboration%22+OR+%22algorithmic+management%22+OR+%22generative+KI%22+OR+%22k%C3%BCnstliche+Intelligenz%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-30%2Cto_publication_date%3A2026-12-14%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "met",
+      "facet": "met",
+      "impact": "not_met",
+      "digital_lever": "not_met"
+    },
+    "facets": [
+      "F2",
+      "F5"
+    ],
+    "exclusion_signals": [],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

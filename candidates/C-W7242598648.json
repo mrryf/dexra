@@ -1,0 +1,333 @@
+{
+  "id": "C-W7242598648",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7242598648",
+  "title": "Are employees ready for human-AI collaboration? A workplace investigation among creative organizations",
+  "authors": [
+    "K. W. Lau"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-11-30",
+  "type": "article",
+  "language": "en",
+  "doi": "10.56140/jocis-v14-2",
+  "url": "https://doi.org/10.56140/jocis-v14-2",
+  "found_on": "Journal of Creative Industries and Cultural Studies",
+  "abstract_inverted_index": {
+    "This": [
+      0,
+      97
+    ],
+    "research": [
+      1,
+      40,
+      98,
+      116
+    ],
+    "examines": [
+      2
+    ],
+    "the": [
+      3,
+      16,
+      63,
+      69,
+      87,
+      100,
+      106
+    ],
+    "adoption": [
+      4
+    ],
+    "and": [
+      5,
+      18,
+      26,
+      46,
+      61,
+      86,
+      104,
+      108
+    ],
+    "acceptance": [
+      6
+    ],
+    "of": [
+      7,
+      21,
+      65,
+      102
+    ],
+    "human-AI": [
+      8,
+      66,
+      112
+    ],
+    "collaboration": [
+      9,
+      22,
+      67
+    ],
+    "in": [
+      10,
+      32,
+      68,
+      76,
+      117
+    ],
+    "professional": [
+      11
+    ],
+    "design": [
+      12,
+      30,
+      83
+    ],
+    "practices.": [
+      13
+    ],
+    "It": [
+      14
+    ],
+    "explores": [
+      15
+    ],
+    "experiences": [
+      17
+    ],
+    "identified": [
+      19
+    ],
+    "features": [
+      20
+    ],
+    "between": [
+      23
+    ],
+    "creative": [
+      24,
+      54,
+      70,
+      80,
+      90
+    ],
+    "employees": [
+      25,
+      91
+    ],
+    "AI,": [
+      27
+    ],
+    "focusing": [
+      28
+    ],
+    "on": [
+      29
+    ],
+    "agencies": [
+      31
+    ],
+    "Hong": [
+      33
+    ],
+    "Kong.": [
+      34
+    ],
+    "The": [
+      35,
+      56,
+      72
+    ],
+    "study": [
+      36
+    ],
+    "employs": [
+      37
+    ],
+    "a": [
+      38
+    ],
+    "multiple-case": [
+      39
+    ],
+    "method,": [
+      41
+    ],
+    "including": [
+      42
+    ],
+    "literature": [
+      43
+    ],
+    "analysis,": [
+      44
+    ],
+    "interviews,": [
+      45
+    ],
+    "field": [
+      47
+    ],
+    "visits,": [
+      48
+    ],
+    "to": [
+      49,
+      92,
+      111
+    ],
+    "gather": [
+      50
+    ],
+    "data": [
+      51
+    ],
+    "from": [
+      52
+    ],
+    "six": [
+      53
+    ],
+    "agencies.": [
+      55
+    ],
+    "analysis": [
+      57
+    ],
+    "highlights": [
+      58
+    ],
+    "theoretical": [
+      59
+    ],
+    "aspects": [
+      60
+    ],
+    "discusses": [
+      62
+    ],
+    "potential": [
+      64
+    ],
+    "industries.": [
+      71
+    ],
+    "findings": [
+      73
+    ],
+    "reveal": [
+      74
+    ],
+    "challenges": [
+      75
+    ],
+    "areas": [
+      77
+    ],
+    "such": [
+      78
+    ],
+    "as": [
+      79
+    ],
+    "employees’": [
+      81
+    ],
+    "acceptance,": [
+      82
+    ],
+    "originality,": [
+      84
+    ],
+    "efficiency,": [
+      85
+    ],
+    "need": [
+      88
+    ],
+    "for": [
+      89
+    ],
+    "acquire": [
+      93
+    ],
+    "new": [
+      94
+    ],
+    "technological": [
+      95
+    ],
+    "skills.": [
+      96
+    ],
+    "emphasizes": [
+      99
+    ],
+    "importance": [
+      101
+    ],
+    "discussing": [
+      103
+    ],
+    "exploring": [
+      105
+    ],
+    "factors": [
+      107
+    ],
+    "concerns": [
+      109
+    ],
+    "related": [
+      110
+    ],
+    "collaboration,": [
+      113
+    ],
+    "stimulating": [
+      114
+    ],
+    "further": [
+      115
+    ],
+    "this": [
+      118
+    ],
+    "field.": [
+      119
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-14T0502Z",
+    "discovered_on": "2026-12-14",
+    "source": "openalex",
+    "facet": "F2",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22generative+AI%22+OR+%22generative+artificial+intelligence%22+OR+%22AI+assistant%22+OR+%22AI+adoption%22+OR+%22human-AI+collaboration%22+OR+%22algorithmic+management%22+OR+%22generative+KI%22+OR+%22k%C3%BCnstliche+Intelligenz%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-30%2Cto_publication_date%3A2026-12-14%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "unclear",
+      "facet": "met",
+      "impact": "unclear",
+      "digital_lever": "unclear"
+    },
+    "facets": [
+      "F2"
+    ],
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Recommend rejection",
+    "reason": "The study uses a multiple-case design with interviews and field visits at six Hong Kong design agencies. It asks how ready creative employees are to accept and adopt human-AI collaboration in professional design practice. The criterion that tips it is the exclusion for subjects bound to one profession. The subject is design work, including design originality and creative acceptance, and not general office or knowledge work. The abstract also never names a property of the provided digital workplace as the cause, such as tool reliability, usability or enablement. So the digital_lever criterion stays open, and so do work_context and impact (acceptance would count as usage). Skills needs are mentioned only as one finding. If the reviewer reads creative agency staff as general knowledge workers, this would move to Consider inclusion. Cautions: Cultural cohort applies, because the sample comes from Hong Kong, outside Europe and North America. This is not a ground for rejection. Single industry applies, because the sample comes from design and creative agencies. Here the subject is also industry-bound, not general. Narrow evidence does not apply, because the study covers six agencies and not a single site."
+  },
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

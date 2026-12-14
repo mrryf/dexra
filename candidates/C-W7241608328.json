@@ -1,0 +1,531 @@
+{
+  "id": "C-W7241608328",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7241608328",
+  "title": "Job Satisfaction and Psychological Well-Being Among Employees: A Systematic Review of Empirical Relationships, Associated Factors, and Mediating Roles",
+  "authors": [
+    "Syarifah Sufiyah",
+    "Muhammad Nuril Mukminin"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-11-30",
+  "type": "review",
+  "language": "en",
+  "doi": "10.61255/jupiter.v4i5.2563",
+  "url": "https://doi.org/10.61255/jupiter.v4i5.2563",
+  "found_on": "Jurnal Pendidikan Terapan",
+  "abstract_inverted_index": {
+    "Purpose:": [
+      0
+    ],
+    "This": [
+      1,
+      169
+    ],
+    "study": [
+      2
+    ],
+    "aims": [
+      3
+    ],
+    "to": [
+      4,
+      143
+    ],
+    "synthesize": [
+      5
+    ],
+    "empirical": [
+      6,
+      81
+    ],
+    "evidence": [
+      7
+    ],
+    "on": [
+      8
+    ],
+    "the": [
+      9,
+      20,
+      23,
+      25,
+      32,
+      48,
+      58,
+      84,
+      154,
+      172,
+      191
+    ],
+    "relationship": [
+      10,
+      100,
+      111
+    ],
+    "between": [
+      11,
+      71,
+      101
+    ],
+    "job": [
+      12,
+      102,
+      158,
+      161,
+      175,
+      194,
+      199
+    ],
+    "satisfaction": [
+      13,
+      103,
+      176
+    ],
+    "and": [
+      14,
+      31,
+      73,
+      87,
+      104,
+      118,
+      125,
+      128,
+      132,
+      146,
+      160,
+      177,
+      183,
+      189,
+      198
+    ],
+    "psychological": [
+      15,
+      105,
+      178,
+      196
+    ],
+    "well-being": [
+      16,
+      106,
+      179
+    ],
+    "among": [
+      17
+    ],
+    "employees,": [
+      18
+    ],
+    "covering": [
+      19
+    ],
+    "direction": [
+      21
+    ],
+    "of": [
+      22,
+      34,
+      122,
+      156,
+      174
+    ],
+    "relationship,": [
+      24
+    ],
+    "organizational": [
+      26,
+      115
+    ],
+    "factors": [
+      27
+    ],
+    "that": [
+      28
+    ],
+    "shape": [
+      29
+    ],
+    "it,": [
+      30
+    ],
+    "role": [
+      33
+    ],
+    "both": [
+      35
+    ],
+    "variables": [
+      36,
+      135
+    ],
+    "as": [
+      37,
+      138,
+      180
+    ],
+    "mediating": [
+      38
+    ],
+    "mechanisms.": [
+      39
+    ],
+    "Methods:": [
+      40
+    ],
+    "A": [
+      41
+    ],
+    "systematic": [
+      42
+    ],
+    "literature": [
+      43
+    ],
+    "review": [
+      44,
+      170
+    ],
+    "was": [
+      45,
+      55
+    ],
+    "conducted": [
+      46
+    ],
+    "following": [
+      47
+    ],
+    "PRISMA": [
+      49
+    ],
+    "2020": [
+      50
+    ],
+    "guideline.": [
+      51
+    ],
+    "The": [
+      52,
+      94,
+      110,
+      151
+    ],
+    "Scopus": [
+      53
+    ],
+    "database": [
+      54
+    ],
+    "searched": [
+      56
+    ],
+    "using": [
+      57
+    ],
+    "keywords": [
+      59
+    ],
+    "\"job": [
+      60
+    ],
+    "satisfaction\"": [
+      61
+    ],
+    "AND": [
+      62,
+      66
+    ],
+    "\"psychological": [
+      63
+    ],
+    "well": [
+      64
+    ],
+    "being\"": [
+      65
+    ],
+    "\"employee\"": [
+      67
+    ],
+    "for": [
+      68
+    ],
+    "articles": [
+      69
+    ],
+    "published": [
+      70
+    ],
+    "2021": [
+      72
+    ],
+    "2026,": [
+      74
+    ],
+    "yielding": [
+      75
+    ],
+    "741": [
+      76
+    ],
+    "records;": [
+      77
+    ],
+    "after": [
+      78
+    ],
+    "screening,": [
+      79
+    ],
+    "twelve": [
+      80
+    ],
+    "studies": [
+      82
+    ],
+    "met": [
+      83
+    ],
+    "inclusion": [
+      85
+    ],
+    "criteria": [
+      86
+    ],
+    "were": [
+      88
+    ],
+    "analyzed": [
+      89
+    ],
+    "through": [
+      90
+    ],
+    "thematic": [
+      91
+    ],
+    "synthesis.": [
+      92
+    ],
+    "Findings:": [
+      93
+    ],
+    "synthesis": [
+      95
+    ],
+    "shows": [
+      96
+    ],
+    "a": [
+      97
+    ],
+    "consistent": [
+      98
+    ],
+    "positive": [
+      99
+    ],
+    "across": [
+      107
+    ],
+    "employment": [
+      108
+    ],
+    "sectors.": [
+      109
+    ],
+    "is": [
+      112
+    ],
+    "strengthened": [
+      113
+    ],
+    "by": [
+      114,
+      130
+    ],
+    "climate,": [
+      116
+    ],
+    "transformational": [
+      117
+    ],
+    "virtuous": [
+      119
+    ],
+    "leadership,": [
+      120
+    ],
+    "quality": [
+      121
+    ],
+    "work": [
+      123
+    ],
+    "life,": [
+      124
+    ],
+    "work-life": [
+      126
+    ],
+    "balance,": [
+      127
+    ],
+    "weakened": [
+      129
+    ],
+    "burnout": [
+      131
+    ],
+    "technostress.": [
+      133
+    ],
+    "Both": [
+      134
+    ],
+    "also": [
+      136
+    ],
+    "act": [
+      137
+    ],
+    "mediators": [
+      139,
+      184
+    ],
+    "linking": [
+      140
+    ],
+    "working": [
+      141
+    ],
+    "conditions": [
+      142
+    ],
+    "performance,": [
+      144
+    ],
+    "commitment,": [
+      145
+    ],
+    "employee": [
+      147
+    ],
+    "retention.": [
+      148
+    ],
+    "Research": [
+      149
+    ],
+    "Implications:": [
+      150
+    ],
+    "findings": [
+      152,
+      192
+    ],
+    "underscore": [
+      153
+    ],
+    "importance": [
+      155
+    ],
+    "balancing": [
+      157
+    ],
+    "resources": [
+      159
+    ],
+    "demands": [
+      162
+    ],
+    "in": [
+      163,
+      185
+    ],
+    "human": [
+      164
+    ],
+    "resource": [
+      165
+    ],
+    "management": [
+      166
+    ],
+    "practice.": [
+      167
+    ],
+    "Originality:": [
+      168
+    ],
+    "maps": [
+      171
+    ],
+    "position": [
+      173
+    ],
+    "predictors,": [
+      181
+    ],
+    "outcomes,": [
+      182
+    ],
+    "recent": [
+      186
+    ],
+    "Scopus-indexed": [
+      187
+    ],
+    "research": [
+      188
+    ],
+    "integrates": [
+      190
+    ],
+    "within": [
+      193
+    ],
+    "satisfaction,": [
+      195
+    ],
+    "well-being,": [
+      197
+    ],
+    "demands–resources": [
+      200
+    ],
+    "frameworks.": [
+      201
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-14T0502Z",
+    "discovered_on": "2026-12-14",
+    "source": "openalex",
+    "facet": "F3",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22techno-unreliability%22+OR+%22techno-complexity%22+OR+%22technology+hassles%22+OR+%22technical+difficulties%22+OR+%22technical+problems%22+OR+%22enterprise+software%22+OR+%22IT+support%22+OR+technostress+OR+%22technische+St%C3%B6rungen%22+OR+%22IT-Support%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-30%2Cto_publication_date%3A2026-12-14%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "met",
+      "facet": "unclear",
+      "impact": "met",
+      "digital_lever": "not_met"
+    },
+    "facets": [
+      "F3"
+    ],
+    "exclusion_signals": [],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

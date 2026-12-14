@@ -1,0 +1,536 @@
+{
+  "id": "C-W7242389876",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7242389876",
+  "title": "The influence of AI literacy on the cognitive determinants of generative AI adoption in the workplace",
+  "authors": [
+    "Diego Albino Figueiredo",
+    "Marco Alexandre Terlizzi"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-03",
+  "type": "article",
+  "language": "en",
+  "doi": "10.5585/2026.31652",
+  "url": "https://doi.org/10.5585/2026.31652",
+  "found_on": "Revista de Gestão e Projetos",
+  "abstract_inverted_index": {
+    "Generative": [
+      0,
+      185
+    ],
+    "Artificial": [
+      1,
+      30,
+      45
+    ],
+    "Intelligence": [
+      2,
+      31,
+      46
+    ],
+    "is": [
+      3,
+      56
+    ],
+    "rapidly": [
+      4
+    ],
+    "transforming": [
+      5
+    ],
+    "organizational": [
+      6,
+      60
+    ],
+    "work.": [
+      7,
+      104
+    ],
+    "However,": [
+      8
+    ],
+    "successful": [
+      9
+    ],
+    "adoption": [
+      10,
+      172,
+      187
+    ],
+    "depends": [
+      11
+    ],
+    "not": [
+      12,
+      205
+    ],
+    "only": [
+      13
+    ],
+    "on": [
+      14,
+      21,
+      41,
+      69,
+      90
+    ],
+    "the": [
+      15,
+      82,
+      153,
+      189
+    ],
+    "availability": [
+      16
+    ],
+    "of": [
+      17,
+      51,
+      93,
+      134,
+      156,
+      197,
+      202
+    ],
+    "technology": [
+      18,
+      52,
+      171
+    ],
+    "but": [
+      19
+    ],
+    "also": [
+      20
+    ],
+    "employees’": [
+      22
+    ],
+    "ability": [
+      23
+    ],
+    "to": [
+      24,
+      99,
+      145,
+      170
+    ],
+    "understand": [
+      25
+    ],
+    "and": [
+      26,
+      87,
+      97,
+      115,
+      136,
+      160,
+      191
+    ],
+    "effectively": [
+      27
+    ],
+    "engage": [
+      28
+    ],
+    "with": [
+      29
+    ],
+    "Systems.": [
+      32
+    ],
+    "Despite": [
+      33
+    ],
+    "growing": [
+      34
+    ],
+    "academic": [
+      35
+    ],
+    "interest,": [
+      36
+    ],
+    "empirical": [
+      37,
+      64
+    ],
+    "evidence": [
+      38
+    ],
+    "remains": [
+      39
+    ],
+    "limited": [
+      40
+    ],
+    "how": [
+      42,
+      176
+    ],
+    "literacy": [
+      43,
+      76,
+      128
+    ],
+    "in": [
+      44,
+      59,
+      121,
+      184,
+      188
+    ],
+    "(AI)": [
+      47
+    ],
+    "influences": [
+      48
+    ],
+    "key": [
+      49
+    ],
+    "determinants": [
+      50
+    ],
+    "acceptance.": [
+      53
+    ],
+    "This": [
+      54,
+      72
+    ],
+    "gap": [
+      55
+    ],
+    "particularly": [
+      57
+    ],
+    "salient": [
+      58
+    ],
+    "contexts,": [
+      61
+    ],
+    "as": [
+      62,
+      77,
+      142,
+      152,
+      180,
+      199
+    ],
+    "prior": [
+      63
+    ],
+    "research": [
+      65,
+      173
+    ],
+    "has": [
+      66
+    ],
+    "predominantly": [
+      67
+    ],
+    "focused": [
+      68
+    ],
+    "educational": [
+      70
+    ],
+    "settings.": [
+      71
+    ],
+    "study": [
+      73,
+      168
+    ],
+    "examines": [
+      74
+    ],
+    "AI": [
+      75,
+      102,
+      127,
+      177,
+      186
+    ],
+    "a": [
+      78,
+      181,
+      193
+    ],
+    "cognitive": [
+      79,
+      182
+    ],
+    "antecedent": [
+      80,
+      144,
+      183
+    ],
+    "within": [
+      81
+    ],
+    "Technology": [
+      83
+    ],
+    "Acceptance": [
+      84
+    ],
+    "Model": [
+      85
+    ],
+    "(TAM)": [
+      86
+    ],
+    "its": [
+      88,
+      140
+    ],
+    "effects": [
+      89
+    ],
+    "perceived": [
+      91,
+      95,
+      132,
+      137,
+      200
+    ],
+    "ease": [
+      92,
+      133,
+      201
+    ],
+    "use,": [
+      94
+    ],
+    "usefulness,": [
+      96,
+      138
+    ],
+    "intention": [
+      98,
+      164
+    ],
+    "use": [
+      100,
+      135,
+      159,
+      203
+    ],
+    "generative": [
+      101
+    ],
+    "at": [
+      103
+    ],
+    "Data": [
+      105
+    ],
+    "were": [
+      106
+    ],
+    "collected": [
+      107
+    ],
+    "from": [
+      108
+    ],
+    "210": [
+      109
+    ],
+    "Brazilian": [
+      110
+    ],
+    "professionals": [
+      111
+    ],
+    "across": [
+      112
+    ],
+    "multiple": [
+      113
+    ],
+    "industries": [
+      114
+    ],
+    "analyzed": [
+      116
+    ],
+    "using": [
+      117
+    ],
+    "structural": [
+      118
+    ],
+    "equation": [
+      119
+    ],
+    "modeling": [
+      120
+    ],
+    "R.": [
+      122
+    ],
+    "The": [
+      123,
+      167
+    ],
+    "results": [
+      124
+    ],
+    "show": [
+      125
+    ],
+    "that": [
+      126
+    ],
+    "positively": [
+      129
+    ],
+    "affects": [
+      130
+    ],
+    "both": [
+      131
+    ],
+    "supporting": [
+      139
+    ],
+    "role": [
+      141
+    ],
+    "an": [
+      143
+    ],
+    "core": [
+      146
+    ],
+    "TAM": [
+      147
+    ],
+    "beliefs.": [
+      148
+    ],
+    "Perceived": [
+      149
+    ],
+    "usefulness": [
+      150
+    ],
+    "emerged": [
+      151
+    ],
+    "strongest": [
+      154
+    ],
+    "predictor": [
+      155
+    ],
+    "attitude": [
+      157,
+      208
+    ],
+    "toward": [
+      158,
+      209
+    ],
+    "indirectly": [
+      161
+    ],
+    "influenced": [
+      162
+    ],
+    "behavioral": [
+      163
+    ],
+    "through": [
+      165
+    ],
+    "attitude.": [
+      166
+    ],
+    "contributes": [
+      169
+    ],
+    "by": [
+      174
+    ],
+    "showing": [
+      175
+    ],
+    "Literacy": [
+      178
+    ],
+    "operates": [
+      179
+    ],
+    "workplace": [
+      190
+    ],
+    "identifying": [
+      192
+    ],
+    "potential": [
+      194
+    ],
+    "boundary": [
+      195
+    ],
+    "condition": [
+      196
+    ],
+    "TAM,": [
+      198
+    ],
+    "did": [
+      204
+    ],
+    "directly": [
+      206
+    ],
+    "influence": [
+      207
+    ],
+    "use.": [
+      210
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-14T0502Z",
+    "discovered_on": "2026-12-14",
+    "source": "openalex",
+    "facet": "F2",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22generative+AI%22+OR+%22generative+artificial+intelligence%22+OR+%22AI+assistant%22+OR+%22AI+adoption%22+OR+%22human-AI+collaboration%22+OR+%22algorithmic+management%22+OR+%22generative+KI%22+OR+%22k%C3%BCnstliche+Intelligenz%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-30%2Cto_publication_date%3A2026-12-14%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "met",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "unclear"
+    },
+    "facets": [
+      "F2",
+      "F5"
+    ],
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Consider inclusion",
+    "reason": "The study surveys 210 professionals about how their AI literacy shapes the beliefs behind adopting generative AI at work. It covers perceived ease of use, perceived usefulness and intention to use. Work context, facet (F2 and F5) and impact (usage and acceptance) are clearly met. The criterion that keeps this from a full recommendation is digital_lever, which screening left unclear. AI literacy is a personal skill, not a property of a tool. Under the remedy test, though, a remedy would be training and enablement to use the provided AI tools, and the scope counts that as part of the digital workplace, so the study probably lies inside the scope. The reviewer should confirm this reading of the lever. Cultural cohort caution: the sample is Brazilian, which is outside Europe and North America. This is not a ground for rejection."
+  },
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

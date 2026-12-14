@@ -1,0 +1,601 @@
+{
+  "id": "C-W7242212636",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7242212636",
+  "title": "Influence of artificial intelligence-assisted strategic decision-making on organizational performance of public revenue agencies in Kenya: a case study of the Kenya Revenue Authority",
+  "authors": [
+    "Yvonne Emmaculate Mukunzi",
+    "Stephen Ntuara Kiriinya",
+    "Benjamin Mwanzia Mulili"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-02",
+  "type": "article",
+  "language": "en",
+  "doi": "10.47264/idea.lassij/10.1.8",
+  "url": "https://doi.org/10.47264/idea.lassij/10.1.8",
+  "found_on": "Liberal Arts and Social Sciences International Journal (LASSIJ)",
+  "abstract_inverted_index": {
+    "Revenue": [
+      0,
+      36
+    ],
+    "authorities": [
+      1
+    ],
+    "are": [
+      2
+    ],
+    "increasingly": [
+      3
+    ],
+    "using": [
+      4
+    ],
+    "AI-enabled": [
+      5
+    ],
+    "technologies": [
+      6
+    ],
+    "so": [
+      7
+    ],
+    "as": [
+      8,
+      54
+    ],
+    "to": [
+      9,
+      208,
+      231,
+      237
+    ],
+    "strengthen": [
+      10,
+      232
+    ],
+    "tax": [
+      11
+    ],
+    "compliance,": [
+      12
+    ],
+    "improve": [
+      13
+    ],
+    "revenue": [
+      14
+    ],
+    "collection": [
+      15
+    ],
+    "and": [
+      16,
+      49,
+      78,
+      90,
+      122,
+      161,
+      214,
+      227
+    ],
+    "enhance": [
+      17
+    ],
+    "operational": [
+      18
+    ],
+    "efficiency.": [
+      19
+    ],
+    "This": [
+      20
+    ],
+    "study": [
+      21,
+      67,
+      218
+    ],
+    "examined": [
+      22
+    ],
+    "the": [
+      23,
+      34,
+      63,
+      74,
+      79,
+      187,
+      204,
+      233
+    ],
+    "influence": [
+      24
+    ],
+    "of": [
+      25,
+      56,
+      104,
+      128,
+      130,
+      145,
+      152,
+      159,
+      168,
+      176,
+      190,
+      206,
+      235
+    ],
+    "AI-assisted": [
+      26,
+      50,
+      57,
+      191
+    ],
+    "strategic": [
+      27,
+      58,
+      192
+    ],
+    "decision": [
+      28,
+      51,
+      162,
+      193
+    ],
+    "making": [
+      29,
+      194
+    ],
+    "on": [
+      30
+    ],
+    "organizational": [
+      31,
+      179,
+      238
+    ],
+    "performance": [
+      32,
+      61,
+      180
+    ],
+    "at": [
+      33
+    ],
+    "Kenya": [
+      35
+    ],
+    "Authority": [
+      37
+    ],
+    "(KRA)": [
+      38
+    ],
+    "Headquarters.": [
+      39,
+      97
+    ],
+    "Specifically,": [
+      40
+    ],
+    "it": [
+      41
+    ],
+    "assessed": [
+      42
+    ],
+    "predictive": [
+      43,
+      146
+    ],
+    "risk": [
+      44,
+      147
+    ],
+    "assessment,": [
+      45
+    ],
+    "intelligent": [
+      46
+    ],
+    "resource": [
+      47,
+      154,
+      215
+    ],
+    "allocation": [
+      48,
+      155
+    ],
+    "support": [
+      52,
+      163
+    ],
+    "systems": [
+      53,
+      164
+    ],
+    "dimensions": [
+      55,
+      189
+    ],
+    "decision-making.": [
+      59
+    ],
+    "Organizational": [
+      60
+    ],
+    "was": [
+      62,
+      68,
+      88,
+      91,
+      117,
+      195
+    ],
+    "dependent": [
+      64
+    ],
+    "variable.": [
+      65
+    ],
+    "The": [
+      66,
+      183,
+      217
+    ],
+    "guided": [
+      69
+    ],
+    "by": [
+      70
+    ],
+    "Dynamic": [
+      71
+    ],
+    "Capability": [
+      72
+    ],
+    "Theory,": [
+      73
+    ],
+    "Technology": [
+      75
+    ],
+    "Acceptance": [
+      76
+    ],
+    "Model": [
+      77
+    ],
+    "Resource-Based": [
+      80
+    ],
+    "View.": [
+      81
+    ],
+    "A": [
+      82,
+      126
+    ],
+    "convergent": [
+      83
+    ],
+    "parallel": [
+      84
+    ],
+    "mixed": [
+      85
+    ],
+    "methods": [
+      86
+    ],
+    "design": [
+      87
+    ],
+    "adopted": [
+      89
+    ],
+    "targeting": [
+      92
+    ],
+    "500": [
+      93
+    ],
+    "employees": [
+      94
+    ],
+    "from": [
+      95
+    ],
+    "KRA": [
+      96
+    ],
+    "Yamane's": [
+      98
+    ],
+    "formula": [
+      99
+    ],
+    "produced": [
+      100
+    ],
+    "a": [
+      101,
+      150,
+      157,
+      166,
+      174
+    ],
+    "quantitative": [
+      102
+    ],
+    "sample": [
+      103
+    ],
+    "222": [
+      105,
+      131
+    ],
+    "respondents": [
+      106,
+      202
+    ],
+    "while": [
+      107,
+      178
+    ],
+    "17": [
+      108
+    ],
+    "senior": [
+      109
+    ],
+    "managers": [
+      110
+    ],
+    "were": [
+      111,
+      133
+    ],
+    "purposively": [
+      112
+    ],
+    "selected": [
+      113
+    ],
+    "for": [
+      114,
+      186
+    ],
+    "interviews.": [
+      115
+    ],
+    "Data": [
+      116,
+      170
+    ],
+    "collected": [
+      118
+    ],
+    "through": [
+      119
+    ],
+    "structured": [
+      120
+    ],
+    "questionnaires": [
+      121,
+      132
+    ],
+    "semi-structured": [
+      123
+    ],
+    "interview": [
+      124
+    ],
+    "guides.": [
+      125
+    ],
+    "total": [
+      127
+    ],
+    "180": [
+      129
+    ],
+    "completed,": [
+      134
+    ],
+    "representing": [
+      135
+    ],
+    "an": [
+      136
+    ],
+    "81.08%": [
+      137
+    ],
+    "response": [
+      138
+    ],
+    "rate.": [
+      139
+    ],
+    "Descriptive": [
+      140
+    ],
+    "findings": [
+      141,
+      199
+    ],
+    "showed": [
+      142
+    ],
+    "positive": [
+      143
+    ],
+    "perceptions": [
+      144
+    ],
+    "assessment": [
+      148
+    ],
+    "with": [
+      149,
+      156,
+      165
+    ],
+    "mean": [
+      151,
+      158,
+      167,
+      175,
+      185
+    ],
+    "3.86,": [
+      153
+    ],
+    "3.79,": [
+      160
+    ],
+    "3.89.": [
+      169
+    ],
+    "privacy": [
+      171
+    ],
+    "regulations": [
+      172
+    ],
+    "recorded": [
+      173,
+      181
+    ],
+    "3.98,": [
+      177
+    ],
+    "3.90.": [
+      182
+    ],
+    "combined": [
+      184
+    ],
+    "three": [
+      188
+    ],
+    "approximately": [
+      196
+    ],
+    "3.85.": [
+      197
+    ],
+    "These": [
+      198
+    ],
+    "indicate": [
+      200
+    ],
+    "that": [
+      201
+    ],
+    "recognize": [
+      203
+    ],
+    "contribution": [
+      205,
+      234
+    ],
+    "AI": [
+      207,
+      222,
+      236
+    ],
+    "evidence-based": [
+      209
+    ],
+    "management,": [
+      210
+    ],
+    "forecasting,": [
+      211
+    ],
+    "managerial": [
+      212
+    ],
+    "productivity": [
+      213
+    ],
+    "utilization.": [
+      216
+    ],
+    "recommends": [
+      219
+    ],
+    "investment": [
+      220
+    ],
+    "in": [
+      221
+    ],
+    "infrastructure,": [
+      223
+    ],
+    "employee": [
+      224
+    ],
+    "digital": [
+      225
+    ],
+    "competencies": [
+      226
+    ],
+    "institutional": [
+      228
+    ],
+    "data": [
+      229
+    ],
+    "governance": [
+      230
+    ],
+    "performance.": [
+      239
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-14T0502Z",
+    "discovered_on": "2026-12-14",
+    "source": "openalex",
+    "facet": "F5",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22digital+literacy%22+OR+%22digital+skills%22+OR+%22digital+competence%22+OR+%22employee+training%22+OR+%22technology+acceptance%22+OR+%22technology+adoption%22+OR+%22knowledge+management%22+OR+intranet+OR+%22digitale+Kompetenz%22+OR+%22digitale+Kompetenzen%22+OR+Wissensmanagement%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-30%2Cto_publication_date%3A2026-12-14%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "met",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "unclear"
+    },
+    "facets": [
+      "F2"
+    ],
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Consider inclusion",
+    "reason": "The study surveys and interviews employees and senior managers at one Kenyan tax authority. It asks how AI-assisted strategic decision-making (predictive risk assessment, resource allocation, decision support systems) relates to organizational performance. Work context, facet F2 (AI in knowledge work) and impact (organizational performance and perceived productivity) are met. The criterion that tips the value is digital_lever, which screening left unclear. The cause is a set of AI tools provided to staff, and the remedy test places remedies in the digital workplace: AI infrastructure, employee digital competencies and data governance. So there is no ground for rejection. Two things stay open. The tools are tax-specific, such as risk assessment for revenue collection, so the reviewer should check whether this is general knowledge work or an industry-bound subject. The outcome is organizational performance based on perceptions, not psychological effects on employees. Cautions: (1) Cultural cohort: the sample comes from Kenya, outside Europe and North America. (2) Single industry: the sample is from one industry, public revenue administration, and it is not clear that the subject is general. (3) Narrow evidence: it is a single-site study, but 180 completed questionnaires plus 17 interviews is not a very small sample, so this does not require rejection."
+  },
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

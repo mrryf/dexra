@@ -1,0 +1,802 @@
+{
+  "id": "C-W7242000902",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7242000902",
+  "title": "Artificial Intelligence in Human Resource Management: Adoption Trends, Perceived Value and the Case for Human-Centred Governance",
+  "authors": [
+    "Nileshkumar D. Pawar",
+    "M. M. Bokare"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-11-30",
+  "type": "article",
+  "language": "en",
+  "doi": "10.22214/ijraset.2026.85982",
+  "url": "https://doi.org/10.22214/ijraset.2026.85982",
+  "found_on": "International Journal for Research in Applied Science and Engineering Technology",
+  "abstract_inverted_index": {
+    "Human": [
+      0,
+      110
+    ],
+    "Resource": [
+      1,
+      111
+    ],
+    "Management": [
+      2,
+      112
+    ],
+    "(HRM)": [
+      3
+    ],
+    "is": [
+      4
+    ],
+    "one": [
+      5
+    ],
+    "of": [
+      6,
+      136,
+      149,
+      174,
+      254
+    ],
+    "the": [
+      7,
+      107,
+      115,
+      123,
+      147,
+      177,
+      221,
+      243
+    ],
+    "organisational": [
+      8,
+      263
+    ],
+    "functions": [
+      9
+    ],
+    "where": [
+      10
+    ],
+    "Artificial": [
+      11
+    ],
+    "Intelligence": [
+      12
+    ],
+    "(AI)": [
+      13
+    ],
+    "has": [
+      14,
+      60
+    ],
+    "moved": [
+      15
+    ],
+    "fastest": [
+      16
+    ],
+    "from": [
+      17,
+      67,
+      93,
+      158
+    ],
+    "experiment": [
+      18
+    ],
+    "to": [
+      19,
+      77,
+      162,
+      219,
+      249
+    ],
+    "routine": [
+      20
+    ],
+    "use.": [
+      21
+    ],
+    "Tools": [
+      22
+    ],
+    "based": [
+      23
+    ],
+    "on": [
+      24,
+      89
+    ],
+    "machine": [
+      25
+    ],
+    "learning,": [
+      26
+    ],
+    "natural": [
+      27
+    ],
+    "language": [
+      28
+    ],
+    "processing,": [
+      29
+    ],
+    "predictive": [
+      30
+    ],
+    "analytics,": [
+      31
+    ],
+    "conversational": [
+      32
+    ],
+    "agents": [
+      33
+    ],
+    "and": [
+      34,
+      49,
+      69,
+      98,
+      104,
+      120,
+      129,
+      166,
+      180,
+      212,
+      280,
+      287
+    ],
+    "generative": [
+      35,
+      155
+    ],
+    "AI": [
+      36,
+      156,
+      255,
+      269
+    ],
+    "now": [
+      37
+    ],
+    "draft": [
+      38
+    ],
+    "job": [
+      39
+    ],
+    "advertisements,": [
+      40
+    ],
+    "sort": [
+      41
+    ],
+    "applications,": [
+      42
+    ],
+    "answer": [
+      43
+    ],
+    "employee": [
+      44
+    ],
+    "queries,": [
+      45
+    ],
+    "suggest": [
+      46
+    ],
+    "learning": [
+      47
+    ],
+    "content": [
+      48
+    ],
+    "flag": [
+      50
+    ],
+    "possible": [
+      51
+    ],
+    "attrition.": [
+      52
+    ],
+    "This": [
+      53
+    ],
+    "paper": [
+      54,
+      266
+    ],
+    "examines": [
+      55
+    ],
+    "how": [
+      56
+    ],
+    "far": [
+      57,
+      189
+    ],
+    "that": [
+      58,
+      268
+    ],
+    "adoption": [
+      59
+    ],
+    "actually": [
+      61
+    ],
+    "progressed,": [
+      62
+    ],
+    "what": [
+      63
+    ],
+    "value": [
+      64
+    ],
+    "organisations": [
+      65,
+      215
+    ],
+    "report": [
+      66
+    ],
+    "it,": [
+      68
+    ],
+    "which": [
+      70
+    ],
+    "safeguards": [
+      71
+    ],
+    "are": [
+      72,
+      170
+    ],
+    "needed": [
+      73
+    ],
+    "when": [
+      74
+    ],
+    "software": [
+      75
+    ],
+    "begins": [
+      76
+    ],
+    "shape": [
+      78
+    ],
+    "decisions": [
+      79
+    ],
+    "about": [
+      80
+    ],
+    "people.": [
+      81
+    ],
+    "The": [
+      82,
+      139,
+      265
+    ],
+    "study": [
+      83
+    ],
+    "follows": [
+      84
+    ],
+    "a": [
+      85,
+      134,
+      142,
+      203,
+      259,
+      283,
+      288
+    ],
+    "descriptive-analytical": [
+      86
+    ],
+    "design": [
+      87
+    ],
+    "built": [
+      88
+    ],
+    "secondary": [
+      90
+    ],
+    "data": [
+      91
+    ],
+    "drawn": [
+      92
+    ],
+    "eleven": [
+      94
+    ],
+    "large": [
+      95
+    ],
+    "published": [
+      96
+    ],
+    "surveys": [
+      97
+    ],
+    "policy": [
+      99
+    ],
+    "studies": [
+      100,
+      294
+    ],
+    "released": [
+      101
+    ],
+    "between": [
+      102
+    ],
+    "2023": [
+      103
+    ],
+    "2026": [
+      105
+    ],
+    "by": [
+      106,
+      133
+    ],
+    "Society": [
+      108
+    ],
+    "for": [
+      109,
+      117,
+      291
+    ],
+    "(SHRM),": [
+      113
+    ],
+    "Gartner,": [
+      114
+    ],
+    "Organisation": [
+      116
+    ],
+    "Economic": [
+      118
+    ],
+    "Co-operation": [
+      119
+    ],
+    "Development": [
+      121
+    ],
+    "(OECD),": [
+      122
+    ],
+    "International": [
+      124
+    ],
+    "Labour": [
+      125
+    ],
+    "Organization": [
+      126
+    ],
+    "(ILO),": [
+      127
+    ],
+    "EY": [
+      128
+    ],
+    "other": [
+      130
+    ],
+    "bodies,": [
+      131
+    ],
+    "supported": [
+      132
+    ],
+    "review": [
+      135
+    ],
+    "peer-reviewed": [
+      137
+    ],
+    "literature.": [
+      138
+    ],
+    "evidence": [
+      140,
+      247
+    ],
+    "shows": [
+      141
+    ],
+    "steep": [
+      143
+    ],
+    "rise": [
+      144
+    ],
+    "in": [
+      145,
+      160,
+      164,
+      172,
+      176,
+      262,
+      277,
+      295
+    ],
+    "use:": [
+      146
+    ],
+    "share": [
+      148
+    ],
+    "HR": [
+      150,
+      193
+    ],
+    "leaders": [
+      151,
+      194
+    ],
+    "piloting": [
+      152
+    ],
+    "or": [
+      153
+    ],
+    "using": [
+      154
+    ],
+    "grew": [
+      157
+    ],
+    "19%": [
+      159
+    ],
+    "mid-2023": [
+      161
+    ],
+    "61%": [
+      163
+    ],
+    "2025,": [
+      165
+    ],
+    "algorithmic": [
+      167
+    ],
+    "management": [
+      168
+    ],
+    "tools": [
+      169,
+      228
+    ],
+    "present": [
+      171
+    ],
+    "76–90%": [
+      173
+    ],
+    "firms": [
+      175
+    ],
+    "United": [
+      178
+    ],
+    "States": [
+      179
+    ],
+    "four": [
+      181
+    ],
+    "major": [
+      182
+    ],
+    "European": [
+      183
+    ],
+    "economies.": [
+      184
+    ],
+    "Reported": [
+      185
+    ],
+    "value,": [
+      186
+    ],
+    "however,": [
+      187
+    ],
+    "lags": [
+      188
+    ],
+    "behind": [
+      190
+    ],
+    "adoption.": [
+      191
+    ],
+    "Most": [
+      192
+    ],
+    "have": [
+      195,
+      216
+    ],
+    "not": [
+      196
+    ],
+    "yet": [
+      197,
+      234
+    ],
+    "seen": [
+      198
+    ],
+    "significant": [
+      199
+    ],
+    "business": [
+      200
+    ],
+    "returns,": [
+      201
+    ],
+    "only": [
+      202
+    ],
+    "small": [
+      204
+    ],
+    "minority": [
+      205
+    ],
+    "describe": [
+      206
+    ],
+    "their": [
+      207
+    ],
+    "implementation": [
+      208
+    ],
+    "as": [
+      209
+    ],
+    "highly": [
+      210
+    ],
+    "successful,": [
+      211
+    ],
+    "very": [
+      213
+    ],
+    "few": [
+      214
+    ],
+    "prepared": [
+      217
+    ],
+    "managers": [
+      218
+    ],
+    "use": [
+      220,
+      226,
+      253
+    ],
+    "technology": [
+      222
+    ],
+    "well.": [
+      223
+    ],
+    "Managers": [
+      224
+    ],
+    "who": [
+      225
+    ],
+    "these": [
+      227
+    ],
+    "say": [
+      229
+    ],
+    "they": [
+      230
+    ],
+    "improve": [
+      231
+    ],
+    "decision": [
+      232
+    ],
+    "quality,": [
+      233
+    ],
+    "nearly": [
+      235
+    ],
+    "two-thirds": [
+      236
+    ],
+    "also": [
+      237
+    ],
+    "voice": [
+      238
+    ],
+    "concerns,": [
+      239
+    ],
+    "with": [
+      240
+    ],
+    "unclear": [
+      241
+    ],
+    "accountability": [
+      242
+    ],
+    "most": [
+      244
+    ],
+    "frequent.": [
+      245
+    ],
+    "Indian": [
+      246,
+      296
+    ],
+    "points": [
+      248
+    ],
+    "unusually": [
+      250
+    ],
+    "high": [
+      251
+    ],
+    "individual": [
+      252
+    ],
+    "at": [
+      256
+    ],
+    "work": [
+      257
+    ],
+    "alongside": [
+      258
+    ],
+    "clear": [
+      260
+    ],
+    "gap": [
+      261
+    ],
+    "readiness.": [
+      264
+    ],
+    "argues": [
+      267
+    ],
+    "should": [
+      270
+    ],
+    "strengthen": [
+      271
+    ],
+    "rather": [
+      272
+    ],
+    "than": [
+      273
+    ],
+    "replace": [
+      274
+    ],
+    "human": [
+      275
+    ],
+    "judgement": [
+      276
+    ],
+    "employment": [
+      278
+    ],
+    "decisions,": [
+      279
+    ],
+    "it": [
+      281
+    ],
+    "offers": [
+      282
+    ],
+    "five-layer": [
+      284
+    ],
+    "governance": [
+      285
+    ],
+    "framework": [
+      286
+    ],
+    "research": [
+      289
+    ],
+    "instrument": [
+      290
+    ],
+    "future": [
+      292
+    ],
+    "primary": [
+      293
+    ],
+    "institutions.": [
+      297
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-14T0502Z",
+    "discovered_on": "2026-12-14",
+    "source": "openalex",
+    "facet": "F2",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22generative+AI%22+OR+%22generative+artificial+intelligence%22+OR+%22AI+assistant%22+OR+%22AI+adoption%22+OR+%22human-AI+collaboration%22+OR+%22algorithmic+management%22+OR+%22generative+KI%22+OR+%22k%C3%BCnstliche+Intelligenz%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-30%2Cto_publication_date%3A2026-12-14%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "met",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "unclear"
+    },
+    "facets": [
+      "F2"
+    ],
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Recommend rejection",
+    "reason": "The paper is a secondary-data review of eleven industry and policy surveys, plus peer-reviewed literature. It tracks how far AI has spread in HR work, what value HR leaders report, and what governance is needed when software shapes decisions about people. Screening left the digital lever criterion unclear, and on a closer reading it tips against inclusion. The AI tools studied are HR systems used for hiring, attrition flagging and employment decisions. They are not tools provided to employees for their own knowledge work, and HR systems and HR policies are named exclusions. Under the remedy test, the remedy it proposes is a five-layer governance framework, human oversight of employment decisions and manager preparation. That lies in organisational and HR measures, not in the design, usability or enablement of the digital workplace. The abstract also reports no psychological effect on employees. It reports adoption, business returns and managers' concerns about accountability. The study also touches algorithmic management and is tied to the HR profession. Caution on cultural cohort: the abstract gives some Indian evidence and proposes a future instrument for Indian institutions. Most of its data comes from the US and Europe, so this is a minor point and not a ground for rejection."
+  },
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

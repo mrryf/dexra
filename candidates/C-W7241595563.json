@@ -1,0 +1,749 @@
+{
+  "id": "C-W7241595563",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7241595563",
+  "title": "Inventory Management Practices, Operational Efficiency and Technology Adoption: A Comparative Study of Public and Private Warehouses in Guntur District, Andhra Pradesh, India",
+  "authors": [
+    "Shaik Neha",
+    "M Satish Rahul",
+    "Y. Prabhavathi",
+    "S. Rajeswari"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-11-30",
+  "type": "article",
+  "language": "en",
+  "doi": "10.9734/acri/2026/v26i122315",
+  "url": "https://doi.org/10.9734/acri/2026/v26i122315",
+  "found_on": "Archives of Current Research International",
+  "abstract_inverted_index": {
+    "Background:": [
+      0
+    ],
+    "Effective": [
+      1
+    ],
+    "inventory": [
+      2,
+      46
+    ],
+    "management,": [
+      3,
+      285
+    ],
+    "operational": [
+      4,
+      29,
+      49
+    ],
+    "efficiency": [
+      5,
+      50,
+      142
+    ],
+    "and": [
+      6,
+      15,
+      28,
+      33,
+      51,
+      63,
+      73,
+      83,
+      89,
+      117,
+      127,
+      134,
+      143,
+      165,
+      179,
+      196,
+      216,
+      221,
+      251,
+      282
+    ],
+    "technology": [
+      7,
+      52
+    ],
+    "adoption": [
+      8,
+      53
+    ],
+    "are": [
+      9
+    ],
+    "essential": [
+      10
+    ],
+    "for": [
+      11,
+      218
+    ],
+    "maintaining": [
+      12
+    ],
+    "the": [
+      13,
+      139,
+      151,
+      173,
+      206,
+      245,
+      255
+    ],
+    "quality": [
+      14
+    ],
+    "accessibility": [
+      16
+    ],
+    "of": [
+      17,
+      40,
+      162,
+      244
+    ],
+    "stored": [
+      18
+    ],
+    "agricultural": [
+      19
+    ],
+    "commodities.": [
+      20
+    ],
+    "However,": [
+      21
+    ],
+    "differences": [
+      22
+    ],
+    "in": [
+      23,
+      68,
+      95,
+      236,
+      242
+    ],
+    "storage": [
+      24,
+      66,
+      181,
+      290
+    ],
+    "practices,": [
+      25,
+      48
+    ],
+    "technological": [
+      26
+    ],
+    "infrastructure": [
+      27
+    ],
+    "constraints": [
+      30
+    ],
+    "between": [
+      31
+    ],
+    "public": [
+      32,
+      239
+    ],
+    "private": [
+      34,
+      64,
+      119,
+      222,
+      247
+    ],
+    "warehouses": [
+      35,
+      112,
+      240
+    ],
+    "necessitate": [
+      36
+    ],
+    "a": [
+      37,
+      144,
+      156
+    ],
+    "comparative": [
+      38,
+      90,
+      157
+    ],
+    "assessment": [
+      39
+    ],
+    "their": [
+      41,
+      76
+    ],
+    "performance.": [
+      42
+    ],
+    "Aims:": [
+      43
+    ],
+    "To": [
+      44
+    ],
+    "compare": [
+      45
+    ],
+    "management": [
+      47,
+      233
+    ],
+    "among": [
+      54
+    ],
+    "Central": [
+      55
+    ],
+    "Warehousing": [
+      56,
+      60
+    ],
+    "Corporation": [
+      57,
+      61
+    ],
+    "(CWC),": [
+      58
+    ],
+    "State": [
+      59
+    ],
+    "(SWC)": [
+      62
+    ],
+    "cold": [
+      65,
+      120,
+      185
+    ],
+    "facilities": [
+      67
+    ],
+    "Guntur": [
+      69,
+      96
+    ],
+    "district,": [
+      70,
+      97
+    ],
+    "Andhra": [
+      71,
+      98
+    ],
+    "Pradesh,": [
+      72,
+      99
+    ],
+    "to": [
+      74,
+      289
+    ],
+    "identify": [
+      75
+    ],
+    "principal": [
+      77
+    ],
+    "operating": [
+      78,
+      250
+    ],
+    "constraints.": [
+      79
+    ],
+    "Study": [
+      80
+    ],
+    "Design,": [
+      81
+    ],
+    "Place": [
+      82
+    ],
+    "Duration:": [
+      84
+    ],
+    "A": [
+      85,
+      104,
+      231
+    ],
+    "descriptive,": [
+      86
+    ],
+    "cross-sectional,": [
+      87
+    ],
+    "ex-post-facto": [
+      88
+    ],
+    "field": [
+      91
+    ],
+    "study": [
+      92
+    ],
+    "was": [
+      93,
+      108,
+      213
+    ],
+    "conducted": [
+      94
+    ],
+    "India,": [
+      100
+    ],
+    "during": [
+      101
+    ],
+    "May–July": [
+      102
+    ],
+    "2026.": [
+      103
+    ],
+    "purposive": [
+      105
+    ],
+    "sampling": [
+      106
+    ],
+    "design": [
+      107
+    ],
+    "used.": [
+      109,
+      169
+    ],
+    "Methodology:": [
+      110
+    ],
+    "Ten": [
+      111
+    ],
+    "(two": [
+      113
+    ],
+    "CWC,": [
+      114,
+      219
+    ],
+    "three": [
+      115
+    ],
+    "SWC": [
+      116,
+      204,
+      220
+    ],
+    "five": [
+      118,
+      238,
+      246
+    ],
+    "stores;": [
+      121
+    ],
+    "combined": [
+      122
+    ],
+    "capacity": [
+      123,
+      190,
+      284
+    ],
+    "80,190": [
+      124
+    ],
+    "metric": [
+      125
+    ],
+    "tonnes)": [
+      126
+    ],
+    "40": [
+      128
+    ],
+    "personnel": [
+      129
+    ],
+    "were": [
+      130,
+      136,
+      168,
+      254
+    ],
+    "studied.": [
+      131
+    ],
+    "Inventory": [
+      132
+    ],
+    "practices": [
+      133
+    ],
+    "challenges": [
+      135
+    ],
+    "assessed": [
+      137
+    ],
+    "at": [
+      138,
+      150
+    ],
+    "respondent": [
+      140
+    ],
+    "level;": [
+      141
+    ],
+    "14-component": [
+      145
+    ],
+    "Technology": [
+      146
+    ],
+    "Adoption": [
+      147
+    ],
+    "Index": [
+      148
+    ],
+    "(TAI)": [
+      149
+    ],
+    "warehouse": [
+      152,
+      232
+    ],
+    "level.": [
+      153
+    ],
+    "Descriptive": [
+      154
+    ],
+    "statistics,": [
+      155
+    ],
+    "indicator": [
+      158
+    ],
+    "matrix,": [
+      159
+    ],
+    "one-way": [
+      160
+    ],
+    "analysis": [
+      161
+    ],
+    "variance": [
+      163
+    ],
+    "(ANOVA)": [
+      164
+    ],
+    "Garrett": [
+      166
+    ],
+    "ranking": [
+      167
+    ],
+    "Results:": [
+      170
+    ],
+    "CWC": [
+      171
+    ],
+    "had": [
+      172,
+      187,
+      205
+    ],
+    "highest": [
+      174
+    ],
+    "mean": [
+      175
+    ],
+    "inventory-practice": [
+      176
+    ],
+    "score": [
+      177
+    ],
+    "(4.58/5)": [
+      178
+    ],
+    "lowest": [
+      180
+    ],
+    "loss": [
+      182
+    ],
+    "(0.25%).": [
+      183
+    ],
+    "Private": [
+      184
+    ],
+    "stores": [
+      186
+    ],
+    "100.00%": [
+      188
+    ],
+    "recorded": [
+      189
+    ],
+    "utilisation,": [
+      191
+    ],
+    "1.80-hour": [
+      192
+    ],
+    "inward": [
+      193
+    ],
+    "handling": [
+      194
+    ],
+    "time": [
+      195,
+      209
+    ],
+    "62.00": [
+      197
+    ],
+    "tonnes": [
+      198
+    ],
+    "per": [
+      199,
+      201
+    ],
+    "worker": [
+      200
+    ],
+    "day,": [
+      202
+    ],
+    "whereas": [
+      203
+    ],
+    "shortest": [
+      207
+    ],
+    "retrieval": [
+      208
+    ],
+    "(2.33": [
+      210
+    ],
+    "hours).": [
+      211
+    ],
+    "TAI": [
+      212
+    ],
+    "64.29%,": [
+      214
+    ],
+    "57.14%": [
+      215
+    ],
+    "42.00%": [
+      217
+    ],
+    "facilities,": [
+      223
+    ],
+    "respectively": [
+      224
+    ],
+    "(F(2,7)": [
+      225
+    ],
+    "=": [
+      226,
+      229
+    ],
+    "16.75,": [
+      227
+    ],
+    "p": [
+      228
+    ],
+    "0.0021).": [
+      230
+    ],
+    "system": [
+      234
+    ],
+    "existed": [
+      235
+    ],
+    "all": [
+      237
+    ],
+    "but": [
+      241
+    ],
+    "none": [
+      243
+    ],
+    "units.": [
+      248
+    ],
+    "High": [
+      249
+    ],
+    "maintenance": [
+      252
+    ],
+    "costs": [
+      253
+    ],
+    "most": [
+      256
+    ],
+    "severe": [
+      257
+    ],
+    "challenge": [
+      258
+    ],
+    "(mean": [
+      259
+    ],
+    "3.75/5).": [
+      260
+    ],
+    "Conclusion:": [
+      261
+    ],
+    "Performance": [
+      262
+    ],
+    "varied": [
+      263
+    ],
+    "by": [
+      264
+    ],
+    "dimension": [
+      265
+    ],
+    "rather": [
+      266
+    ],
+    "than": [
+      267
+    ],
+    "ownership": [
+      268
+    ],
+    "alone.": [
+      269
+    ],
+    "Improvements": [
+      270
+    ],
+    "should": [
+      271
+    ],
+    "prioritise": [
+      272
+    ],
+    "stock": [
+      273
+    ],
+    "rotation,": [
+      274
+    ],
+    "accessible": [
+      275
+    ],
+    "digital": [
+      276
+    ],
+    "tools,": [
+      277
+    ],
+    "operating-cost": [
+      278
+    ],
+    "control,": [
+      279
+    ],
+    "staff": [
+      280
+    ],
+    "training": [
+      281
+    ],
+    "seasonal": [
+      283
+    ],
+    "with": [
+      286
+    ],
+    "interventions": [
+      287
+    ],
+    "tailored": [
+      288
+    ],
+    "type.": [
+      291
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-14T0502Z",
+    "discovered_on": "2026-12-14",
+    "source": "openalex",
+    "facet": "F5",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22digital+literacy%22+OR+%22digital+skills%22+OR+%22digital+competence%22+OR+%22employee+training%22+OR+%22technology+acceptance%22+OR+%22technology+adoption%22+OR+%22knowledge+management%22+OR+intranet+OR+%22digitale+Kompetenz%22+OR+%22digitale+Kompetenzen%22+OR+Wissensmanagement%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-30%2Cto_publication_date%3A2026-12-14%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "not_met",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "not_met"
+    },
+    "facets": [
+      "F5"
+    ],
+    "exclusion_signals": [
+      "wrong_population"
+    ],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

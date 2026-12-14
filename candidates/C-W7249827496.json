@@ -1,0 +1,589 @@
+{
+  "id": "C-W7249827496",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7249827496",
+  "title": "Risk-Based Management and AI-Enabled Innovation: The Role of Co-Design Across Generations",
+  "authors": [
+    "Muafi Muafi"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-04",
+  "type": "article",
+  "language": "en",
+  "doi": "10.35912/jakman.v8.n1.p373-392.2026",
+  "url": "https://doi.org/10.35912/jakman.v8.n1.p373-392.2026",
+  "found_on": "Jurnal Akuntansi Keuangan dan Manajemen",
+  "abstract_inverted_index": {
+    "Purpose:": [
+      0
+    ],
+    "This": [
+      1
+    ],
+    "study": [
+      2
+    ],
+    "analyses": [
+      3
+    ],
+    "the": [
+      4,
+      16,
+      33,
+      49,
+      62,
+      74,
+      104,
+      112,
+      131,
+      134,
+      139,
+      181,
+      190
+    ],
+    "effect": [
+      5
+    ],
+    "of": [
+      6,
+      58,
+      83,
+      133,
+      223
+    ],
+    "risk-based": [
+      7
+    ],
+    "policy": [
+      8
+    ],
+    "design": [
+      9,
+      177
+    ],
+    "on": [
+      10,
+      192
+    ],
+    "innovation": [
+      11,
+      35,
+      218
+    ],
+    "performance,": [
+      12
+    ],
+    "directly": [
+      13,
+      101
+    ],
+    "and": [
+      14,
+      19,
+      45,
+      90,
+      102,
+      164,
+      189,
+      216
+    ],
+    "through": [
+      15,
+      103
+    ],
+    "co-design": [
+      17,
+      105
+    ],
+    "process,": [
+      18,
+      106
+    ],
+    "examines": [
+      20
+    ],
+    "AI-enabled": [
+      21,
+      108
+    ],
+    "learning": [
+      22,
+      109,
+      214
+    ],
+    "systems": [
+      23,
+      110
+    ],
+    "as": [
+      24
+    ],
+    "a": [
+      25
+    ],
+    "moderator": [
+      26
+    ],
+    "strengthening": [
+      27
+    ],
+    "these": [
+      28
+    ],
+    "relationships.": [
+      29,
+      114
+    ],
+    "It": [
+      30
+    ],
+    "further": [
+      31
+    ],
+    "compares": [
+      32
+    ],
+    "AI": [
+      34,
+      121,
+      161
+    ],
+    "performance": [
+      36,
+      219
+    ],
+    "relationship": [
+      37
+    ],
+    "across": [
+      38,
+      123,
+      184,
+      220
+    ],
+    "generational": [
+      39
+    ],
+    "cohorts": [
+      40
+    ],
+    "(Gen": [
+      41
+    ],
+    "X,": [
+      42
+    ],
+    "Gen": [
+      43,
+      46,
+      145
+    ],
+    "Y,": [
+      44
+    ],
+    "Z)": [
+      47
+    ],
+    "in": [
+      48,
+      65,
+      120,
+      130,
+      153,
+      162,
+      170,
+      204
+    ],
+    "pharmaceutical": [
+      50,
+      63,
+      195
+    ],
+    "industry.": [
+      51
+    ],
+    "Research": [
+      52
+    ],
+    "Methodology:": [
+      53
+    ],
+    "An": [
+      54
+    ],
+    "explanatory": [
+      55,
+      141
+    ],
+    "quantitative": [
+      56
+    ],
+    "survey": [
+      57
+    ],
+    "300": [
+      59
+    ],
+    "respondents": [
+      60
+    ],
+    "from": [
+      61,
+      157,
+      168
+    ],
+    "industry": [
+      64
+    ],
+    "West": [
+      66,
+      193
+    ],
+    "Java": [
+      67,
+      194
+    ],
+    "was": [
+      68
+    ],
+    "analyzed": [
+      69
+    ],
+    "using": [
+      70
+    ],
+    "Statistical": [
+      71
+    ],
+    "Package": [
+      72
+    ],
+    "for": [
+      73,
+      144
+    ],
+    "Social": [
+      75
+    ],
+    "Sciences": [
+      76
+    ],
+    "(SPSS)": [
+      77
+    ],
+    "PROCESS": [
+      78
+    ],
+    "Macro": [
+      79
+    ],
+    "Model": [
+      80
+    ],
+    "59,": [
+      81
+    ],
+    "Analysis": [
+      82
+    ],
+    "Variance": [
+      84
+    ],
+    "(ANOVA)": [
+      85
+    ],
+    "with": [
+      86,
+      138
+    ],
+    "Post": [
+      87
+    ],
+    "Hoc": [
+      88
+    ],
+    "Tukey,": [
+      89
+    ],
+    "comparative": [
+      91,
+      126
+    ],
+    "regression.": [
+      92
+    ],
+    "Results:": [
+      93
+    ],
+    "Risk-Based": [
+      94
+    ],
+    "Policy": [
+      95
+    ],
+    "Design": [
+      96
+    ],
+    "significantly": [
+      97
+    ],
+    "influences": [
+      98
+    ],
+    "Innovation": [
+      99
+    ],
+    "Performance": [
+      100,
+      136
+    ],
+    "whereas": [
+      107,
+      125
+    ],
+    "strengthen": [
+      111,
+      217
+    ],
+    "main": [
+      113
+    ],
+    "ANOVA": [
+      115
+    ],
+    "indicates": [
+      116
+    ],
+    "no": [
+      117
+    ],
+    "significant": [
+      118
+    ],
+    "difference": [
+      119
+    ],
+    "utilization": [
+      122
+    ],
+    "generations,": [
+      124
+    ],
+    "regression": [
+      127
+    ],
+    "shows": [
+      128
+    ],
+    "variation": [
+      129
+    ],
+    "strength": [
+      132
+    ],
+    "AI–Innovation": [
+      135
+    ],
+    "association,": [
+      137
+    ],
+    "highest": [
+      140
+    ],
+    "pattern": [
+      142
+    ],
+    "observed": [
+      143
+    ],
+    "X": [
+      146
+    ],
+    "(R²": [
+      147
+    ],
+    "=": [
+      148
+    ],
+    ".515).": [
+      149
+    ],
+    "Conclusions:": [
+      150
+    ],
+    "Generational": [
+      151
+    ],
+    "differences": [
+      152,
+      169
+    ],
+    "innovative": [
+      154
+    ],
+    "responses": [
+      155
+    ],
+    "stem": [
+      156
+    ],
+    "strategic": [
+      158
+    ],
+    "sensitivity": [
+      159
+    ],
+    "to": [
+      160
+    ],
+    "collaboration": [
+      163
+    ],
+    "learning,": [
+      165
+    ],
+    "rather": [
+      166
+    ],
+    "than": [
+      167
+    ],
+    "basic": [
+      171
+    ],
+    "technology": [
+      172
+    ],
+    "adoption.": [
+      173
+    ],
+    "Limitations:": [
+      174
+    ],
+    "The": [
+      175,
+      200
+    ],
+    "cross-sectional": [
+      176
+    ],
+    "limits": [
+      178,
+      197
+    ],
+    "causal": [
+      179
+    ],
+    "inference,": [
+      180
+    ],
+    "respondent": [
+      182
+    ],
+    "distribution": [
+      183
+    ],
+    "job": [
+      185
+    ],
+    "levels": [
+      186
+    ],
+    "is": [
+      187
+    ],
+    "unbalanced,": [
+      188
+    ],
+    "focus": [
+      191
+    ],
+    "sector": [
+      196
+    ],
+    "generalizability.": [
+      198
+    ],
+    "Contributions:": [
+      199
+    ],
+    "findings": [
+      201
+    ],
+    "guide": [
+      202
+    ],
+    "organizations": [
+      203
+    ],
+    "designing": [
+      205
+    ],
+    "risk-based,": [
+      206
+    ],
+    "participatory,": [
+      207
+    ],
+    "AI-supported": [
+      208
+    ],
+    "policies": [
+      209
+    ],
+    "that": [
+      210
+    ],
+    "build": [
+      211
+    ],
+    "an": [
+      212
+    ],
+    "inclusive": [
+      213
+    ],
+    "culture": [
+      215
+    ],
+    "all": [
+      221
+    ],
+    "generations": [
+      222
+    ],
+    "workers.": [
+      224
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-14T0502Z",
+    "discovered_on": "2026-12-14",
+    "source": "openalex",
+    "facet": "F5",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22digital+literacy%22+OR+%22digital+skills%22+OR+%22digital+competence%22+OR+%22employee+training%22+OR+%22technology+acceptance%22+OR+%22technology+adoption%22+OR+%22knowledge+management%22+OR+intranet+OR+%22digitale+Kompetenz%22+OR+%22digitale+Kompetenzen%22+OR+Wissensmanagement%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-30%2Cto_publication_date%3A2026-12-14%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "unclear",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "not_met"
+    },
+    "facets": [
+      "F2"
+    ],
+    "exclusion_signals": [],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

@@ -1,0 +1,578 @@
+{
+  "id": "C-W7242059000",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7242059000",
+  "title": "AKSELERASI REFORMASI BIROKRSI MELALUI DIGITALISASI PELAYANAN PAJAK: ANALISIS KOMPETENSI APARATUR DALAM OPTIMALISASI PENDAPATAN DAERAH PADA BAPENDA PROVINSI SULAWESI TENGAH",
+  "authors": [
+    "Azmi Mardia Putri",
+    "Nabilah Safana",
+    "Nurhayati Nurhayati",
+    "Rivani Arva Riyanti",
+    "Yulizar Pramudika Tawil",
+    "Muzakir Tawil",
+    "Gita Farista"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-11-30",
+  "type": "article",
+  "language": "en",
+  "doi": null,
+  "url": "https://ejurnal.kampusakademik.co.id/index.php/japm/article/view/13678",
+  "found_on": "JURNAL AKADEMIK PENGABDIAN MASYARAKAT",
+  "abstract_inverted_index": {
+    "Bureaucratic": [
+      0
+    ],
+    "reform": [
+      1,
+      30,
+      169
+    ],
+    "through": [
+      2,
+      31,
+      74,
+      170
+    ],
+    "the": [
+      3,
+      11,
+      26,
+      36,
+      43,
+      51,
+      80,
+      97,
+      150,
+      157,
+      165,
+      182,
+      220
+    ],
+    "digitalization": [
+      4,
+      34,
+      171
+    ],
+    "of": [
+      5,
+      10,
+      28,
+      38,
+      45,
+      56,
+      99,
+      167,
+      186,
+      191,
+      223
+    ],
+    "public": [
+      6,
+      39,
+      187
+    ],
+    "services": [
+      7
+    ],
+    "is": [
+      8,
+      123,
+      128,
+      172,
+      193
+    ],
+    "one": [
+      9
+    ],
+    "government's": [
+      12
+    ],
+    "efforts": [
+      13
+    ],
+    "to": [
+      14,
+      24,
+      119,
+      152,
+      218
+    ],
+    "improve": [
+      15,
+      153
+    ],
+    "service": [
+      16,
+      33,
+      114,
+      214
+    ],
+    "effectiveness,": [
+      17
+    ],
+    "transparency,": [
+      18
+    ],
+    "and": [
+      19,
+      35,
+      77,
+      112,
+      127,
+      133,
+      149,
+      156,
+      184,
+      203,
+      213
+    ],
+    "quality.": [
+      20
+    ],
+    "This": [
+      21,
+      60
+    ],
+    "study": [
+      22,
+      69
+    ],
+    "aims": [
+      23
+    ],
+    "analyze": [
+      25
+    ],
+    "implementation": [
+      27,
+      98,
+      137
+    ],
+    "bureaucratic": [
+      29,
+      168
+    ],
+    "tax": [
+      32,
+      110
+    ],
+    "competence": [
+      37,
+      185,
+      202
+    ],
+    "officials": [
+      40
+    ],
+    "in": [
+      41,
+      107,
+      195,
+      208
+    ],
+    "supporting": [
+      42,
+      196
+    ],
+    "optimization": [
+      44,
+      222
+    ],
+    "Regional": [
+      46,
+      52
+    ],
+    "Original": [
+      47
+    ],
+    "Revenue": [
+      48,
+      53
+    ],
+    "(PAD)": [
+      49
+    ],
+    "at": [
+      50
+    ],
+    "Agency": [
+      54
+    ],
+    "(BAPENDA)": [
+      55
+    ],
+    "Central": [
+      57
+    ],
+    "Sulawesi": [
+      58
+    ],
+    "Province.": [
+      59
+    ],
+    "research": [
+      61
+    ],
+    "employs": [
+      62
+    ],
+    "a": [
+      63,
+      67
+    ],
+    "qualitative": [
+      64
+    ],
+    "method": [
+      65
+    ],
+    "with": [
+      66
+    ],
+    "case": [
+      68
+    ],
+    "approach.": [
+      70
+    ],
+    "Data": [
+      71
+    ],
+    "were": [
+      72
+    ],
+    "collected": [
+      73
+    ],
+    "interviews,": [
+      75
+    ],
+    "observation,": [
+      76
+    ],
+    "documentation,": [
+      78
+    ],
+    "while": [
+      79
+    ],
+    "analysis": [
+      81
+    ],
+    "was": [
+      82
+    ],
+    "guided": [
+      83
+    ],
+    "by": [
+      84,
+      130,
+      176,
+      181
+    ],
+    "Christopher": [
+      85
+    ],
+    "Hood's": [
+      86
+    ],
+    "(1991)": [
+      87
+    ],
+    "New": [
+      88
+    ],
+    "Public": [
+      89,
+      116
+    ],
+    "Management": [
+      90
+    ],
+    "(NPM)": [
+      91
+    ],
+    "theory.": [
+      92
+    ],
+    "The": [
+      93,
+      161,
+      189
+    ],
+    "findings": [
+      94,
+      162
+    ],
+    "indicate": [
+      95
+    ],
+    "that": [
+      96,
+      164
+    ],
+    "Samsat": [
+      100
+    ],
+    "Online": [
+      101
+    ],
+    "provides": [
+      102
+    ],
+    "greater": [
+      103
+    ],
+    "convenience": [
+      104
+    ],
+    "for": [
+      105
+    ],
+    "taxpayers": [
+      106
+    ],
+    "accessing": [
+      108
+    ],
+    "vehicle": [
+      109
+    ],
+    "information": [
+      111
+    ],
+    "supports": [
+      113
+    ],
+    "transparency.": [
+      115
+    ],
+    "officials'": [
+      117
+    ],
+    "ability": [
+      118
+    ],
+    "operate": [
+      120
+    ],
+    "digital": [
+      121,
+      159
+    ],
+    "systems": [
+      122
+    ],
+    "considered": [
+      124
+    ],
+    "fairly": [
+      125
+    ],
+    "good": [
+      126
+    ],
+    "supported": [
+      129
+    ],
+    "socialization": [
+      131
+    ],
+    "activities": [
+      132
+    ],
+    "technical": [
+      134
+    ],
+    "guidance.": [
+      135
+    ],
+    "However,": [
+      136
+    ],
+    "still": [
+      138
+    ],
+    "faces": [
+      139
+    ],
+    "several": [
+      140
+    ],
+    "challenges,": [
+      141
+    ],
+    "including": [
+      142
+    ],
+    "internet": [
+      143
+    ],
+    "network": [
+      144
+    ],
+    "disruptions,": [
+      145
+    ],
+    "application": [
+      146
+    ],
+    "security": [
+      147
+    ],
+    "issues,": [
+      148
+    ],
+    "need": [
+      151
+    ],
+    "employees'": [
+      154
+    ],
+    "competencies": [
+      155
+    ],
+    "public's": [
+      158
+    ],
+    "literacy.": [
+      160
+    ],
+    "suggest": [
+      163
+    ],
+    "success": [
+      166
+    ],
+    "determined": [
+      173
+    ],
+    "not": [
+      174
+    ],
+    "only": [
+      175
+    ],
+    "technological": [
+      177,
+      211
+    ],
+    "availability": [
+      178
+    ],
+    "but": [
+      179
+    ],
+    "also": [
+      180
+    ],
+    "professionalism": [
+      183
+    ],
+    "officials.": [
+      188
+    ],
+    "principle": [
+      190
+    ],
+    "meritocracy": [
+      192
+    ],
+    "important": [
+      194
+    ],
+    "human": [
+      197
+    ],
+    "resource": [
+      198
+    ],
+    "development": [
+      199
+    ],
+    "based": [
+      200
+    ],
+    "on": [
+      201
+    ],
+    "performance.": [
+      204
+    ],
+    "Therefore,": [
+      205
+    ],
+    "continuous": [
+      206
+    ],
+    "improvements": [
+      207
+    ],
+    "employee": [
+      209
+    ],
+    "competencies,": [
+      210
+    ],
+    "infrastructure,": [
+      212
+    ],
+    "evaluation": [
+      215
+    ],
+    "are": [
+      216
+    ],
+    "necessary": [
+      217
+    ],
+    "support": [
+      219
+    ],
+    "sustainable": [
+      221
+    ],
+    "regional": [
+      224
+    ],
+    "revenue.": [
+      225
+    ]
+  },
+  "no_doi": true,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-14T0502Z",
+    "discovered_on": "2026-12-14",
+    "source": "openalex",
+    "facet": "F5",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22digital+literacy%22+OR+%22digital+skills%22+OR+%22digital+competence%22+OR+%22employee+training%22+OR+%22technology+acceptance%22+OR+%22technology+adoption%22+OR+%22knowledge+management%22+OR+intranet+OR+%22digitale+Kompetenz%22+OR+%22digitale+Kompetenzen%22+OR+Wissensmanagement%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-30%2Cto_publication_date%3A2026-12-14%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "met",
+      "facet": "met",
+      "impact": "unclear",
+      "digital_lever": "unclear"
+    },
+    "facets": [
+      "F3",
+      "F5"
+    ],
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Recommend rejection",
+    "reason": "The study is a qualitative case study of one provincial revenue agency in Indonesia. It looks at how a citizen-facing online tax service (Samsat Online) is rolled out under a public-management reform, and at how well officials can operate it, with regional revenue as the outcome. The impact criterion tips the recommendation. Screening left it unclear, and on a closer reading the outcomes are service convenience, transparency and revenue, not a psychological, performance or usage effect on employees. The digital lever criterion is also weak. The system under study is a public service for taxpayers, not a tool provided to employees for their own work. Staff competence and training do appear as an enabling factor, but they are a secondary theme, and the organisational focus (reform, meritocracy, HR development) places the problem and its remedy outside the digital workplace. Cautions: the sample is from outside Europe and North America (Indonesia). The setting is a single government tax agency, which is also narrow evidence because it is one site, but the abstract gives no sample size, so that caution does not on its own justify rejection."
+  },
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

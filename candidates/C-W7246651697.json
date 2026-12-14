@@ -1,0 +1,730 @@
+{
+  "id": "C-W7246651697",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7246651697",
+  "title": "The Role of Blockchain Technology in Transforming Digital Payments and Financial Inclusion in India.",
+  "authors": [
+    "Rohini satpute"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-01",
+  "type": "article",
+  "language": "en",
+  "doi": "10.55041/ijsrem69915",
+  "url": "https://doi.org/10.55041/ijsrem69915",
+  "found_on": "INTERANTIONAL JOURNAL OF SCIENTIFIC RESEARCH IN ENGINEERING AND MANAGEMENT",
+  "abstract_inverted_index": {
+    "India": [
+      0
+    ],
+    "has": [
+      1
+    ],
+    "built": [
+      2
+    ],
+    "one": [
+      3
+    ],
+    "of": [
+      4,
+      31,
+      33,
+      54,
+      76,
+      89,
+      108,
+      125,
+      183,
+      223
+    ],
+    "the": [
+      5,
+      17,
+      22,
+      36,
+      55,
+      130,
+      148,
+      151,
+      163,
+      210,
+      220
+    ],
+    "world's": [
+      6
+    ],
+    "most": [
+      7,
+      265
+    ],
+    "successful": [
+      8
+    ],
+    "digital": [
+      9,
+      44,
+      116,
+      139,
+      187,
+      234
+    ],
+    "payment": [
+      10,
+      45
+    ],
+    "ecosystems.": [
+      11
+    ],
+    "The": [
+      12,
+      248
+    ],
+    "Unified": [
+      13
+    ],
+    "Payments": [
+      14
+    ],
+    "Interface": [
+      15
+    ],
+    "(UPI),": [
+      16
+    ],
+    "Aadhaar": [
+      18
+    ],
+    "identity": [
+      19,
+      203
+    ],
+    "system,": [
+      20
+    ],
+    "and": [
+      21,
+      40,
+      51,
+      71,
+      79,
+      81,
+      94,
+      97,
+      122,
+      141,
+      150,
+      154,
+      166,
+      169,
+      199,
+      202,
+      217,
+      232,
+      238,
+      241,
+      260,
+      270,
+      289
+    ],
+    "Jan": [
+      23
+    ],
+    "Dhan": [
+      24
+    ],
+    "account": [
+      25
+    ],
+    "programme": [
+      26
+    ],
+    "have": [
+      27
+    ],
+    "together": [
+      28
+    ],
+    "moved": [
+      29
+    ],
+    "hundreds": [
+      30
+    ],
+    "millions": [
+      32,
+      88
+    ],
+    "people": [
+      34
+    ],
+    "into": [
+      35
+    ],
+    "formal": [
+      37
+    ],
+    "financial": [
+      38,
+      58,
+      142,
+      287
+    ],
+    "system": [
+      39
+    ],
+    "made": [
+      41
+    ],
+    "instant,": [
+      42
+    ],
+    "low-cost": [
+      43
+    ],
+    "an": [
+      46,
+      194
+    ],
+    "everyday": [
+      47
+    ],
+    "habit": [
+      48
+    ],
+    "in": [
+      49,
+      137,
+      144,
+      267
+    ],
+    "cities": [
+      50
+    ],
+    "large": [
+      52
+    ],
+    "parts": [
+      53
+    ],
+    "countryside.": [
+      56
+    ],
+    "Yet": [
+      57
+    ],
+    "inclusion": [
+      59,
+      143,
+      155
+    ],
+    "is": [
+      60,
+      102,
+      253
+    ],
+    "not": [
+      61
+    ],
+    "complete.": [
+      62
+    ],
+    "Many": [
+      63
+    ],
+    "adults,": [
+      64
+    ],
+    "particularly": [
+      65
+    ],
+    "women,": [
+      66
+    ],
+    "rural": [
+      67,
+      240
+    ],
+    "residents,": [
+      68
+    ],
+    "informal": [
+      69
+    ],
+    "workers,": [
+      70
+    ],
+    "migrants,": [
+      72
+    ],
+    "still": [
+      73
+    ],
+    "face": [
+      74
+    ],
+    "barriers": [
+      75
+    ],
+    "access,": [
+      77
+    ],
+    "usage,": [
+      78
+    ],
+    "quality,": [
+      80
+    ],
+    "cross-border": [
+      82
+    ],
+    "remittances,": [
+      83
+    ],
+    "which": [
+      84
+    ],
+    "are": [
+      85,
+      219
+    ],
+    "vital": [
+      86
+    ],
+    "to": [
+      87,
+      208,
+      225
+    ],
+    "Indian": [
+      90,
+      152
+    ],
+    "households,": [
+      91
+    ],
+    "remain": [
+      92
+    ],
+    "costly": [
+      93
+    ],
+    "slow.": [
+      95
+    ],
+    "Blockchain": [
+      96
+    ],
+    "distributed": [
+      98
+    ],
+    "ledger": [
+      99
+    ],
+    "technology": [
+      100,
+      149,
+      164,
+      290
+    ],
+    "(DLT)": [
+      101
+    ],
+    "frequently": [
+      103
+    ],
+    "proposed": [
+      104
+    ],
+    "as": [
+      105,
+      256,
+      276
+    ],
+    "a": [
+      106,
+      158,
+      171,
+      175,
+      184,
+      190,
+      200,
+      257,
+      277
+    ],
+    "way": [
+      107
+    ],
+    "addressing": [
+      109
+    ],
+    "these": [
+      110
+    ],
+    "gaps": [
+      111
+    ],
+    "through": [
+      112
+    ],
+    "cheaper": [
+      113
+    ],
+    "settlement,": [
+      114
+    ],
+    "verifiable": [
+      115
+    ],
+    "identity,": [
+      117
+    ],
+    "programmable": [
+      118,
+      271
+    ],
+    "money,": [
+      119
+    ],
+    "tamper-proof": [
+      120
+    ],
+    "records,": [
+      121
+    ],
+    "new": [
+      123
+    ],
+    "forms": [
+      124
+    ],
+    "credit.": [
+      126
+    ],
+    "This": [
+      127
+    ],
+    "paper": [
+      128,
+      249
+    ],
+    "examines": [
+      129
+    ],
+    "role": [
+      131
+    ],
+    "that": [
+      132,
+      213,
+      229,
+      239,
+      251,
+      263
+    ],
+    "blockchain": [
+      133,
+      252
+    ],
+    "can": [
+      134
+    ],
+    "realistically": [
+      135
+    ],
+    "play": [
+      136
+    ],
+    "transforming": [
+      138
+    ],
+    "payments": [
+      140,
+      153
+    ],
+    "India.": [
+      145
+    ],
+    "It": [
+      146,
+      281
+    ],
+    "reviews": [
+      147
+    ],
+    "landscape,": [
+      156
+    ],
+    "develops": [
+      157
+    ],
+    "conceptual": [
+      159
+    ],
+    "framework": [
+      160
+    ],
+    "drawn": [
+      161
+    ],
+    "from": [
+      162
+    ],
+    "acceptance": [
+      165
+    ],
+    "technology–organisation–environment": [
+      167
+    ],
+    "traditions,": [
+      168
+    ],
+    "proposes": [
+      170
+    ],
+    "mixed-methods": [
+      172
+    ],
+    "design": [
+      173
+    ],
+    "combining": [
+      174
+    ],
+    "stratified": [
+      176
+    ],
+    "user": [
+      177
+    ],
+    "survey": [
+      178
+    ],
+    "with": [
+      179,
+      283
+    ],
+    "composite": [
+      180
+    ],
+    "case": [
+      181
+    ],
+    "studies": [
+      182
+    ],
+    "central": [
+      185
+    ],
+    "bank": [
+      186
+    ],
+    "currency": [
+      188
+    ],
+    "pilot,": [
+      189
+    ],
+    "blockchain-enabled": [
+      191,
+      227
+    ],
+    "remittance": [
+      192
+    ],
+    "corridor,": [
+      193
+    ],
+    "agricultural": [
+      195
+    ],
+    "supply-chain": [
+      196
+    ],
+    "finance": [
+      197
+    ],
+    "platform,": [
+      198
+    ],
+    "land-records": [
+      201
+    ],
+    "initiative.": [
+      204
+    ],
+    "Illustrative": [
+      205
+    ],
+    "results,": [
+      206
+    ],
+    "constructed": [
+      207
+    ],
+    "demonstrate": [
+      209
+    ],
+    "method,": [
+      211
+    ],
+    "indicate": [
+      212
+    ],
+    "perceived": [
+      214,
+      230
+    ],
+    "usefulness,": [
+      215
+    ],
+    "trust,": [
+      216
+    ],
+    "awareness": [
+      218
+    ],
+    "strongest": [
+      221
+    ],
+    "predictors": [
+      222
+    ],
+    "willingness": [
+      224
+    ],
+    "use": [
+      226,
+      272
+    ],
+    "services,": [
+      228
+    ],
+    "risk": [
+      231
+    ],
+    "low": [
+      233
+    ],
+    "literacy": [
+      235
+    ],
+    "depress": [
+      236
+    ],
+    "it,": [
+      237
+    ],
+    "semi-urban": [
+      242
+    ],
+    "users": [
+      243,
+      246
+    ],
+    "lag": [
+      244
+    ],
+    "urban": [
+      245
+    ],
+    "markedly.": [
+      247
+    ],
+    "argues": [
+      250
+    ],
+    "best": [
+      254
+    ],
+    "seen": [
+      255
+    ],
+    "complementary": [
+      258
+    ],
+    "settlement": [
+      259
+    ],
+    "trust": [
+      261
+    ],
+    "layer": [
+      262
+    ],
+    "adds": [
+      264
+    ],
+    "value": [
+      266
+    ],
+    "cross-border,": [
+      268
+    ],
+    "multi-party,": [
+      269
+    ],
+    "cases,": [
+      273
+    ],
+    "rather": [
+      274
+    ],
+    "than": [
+      275
+    ],
+    "replacement": [
+      278
+    ],
+    "for": [
+      279,
+      285
+    ],
+    "UPI.": [
+      280
+    ],
+    "concludes": [
+      282
+    ],
+    "recommendations": [
+      284
+    ],
+    "regulators,": [
+      286
+    ],
+    "institutions,": [
+      288
+    ],
+    "providers.": [
+      291
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-14T0502Z",
+    "discovered_on": "2026-12-14",
+    "source": "openalex",
+    "facet": "F5",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22digital+literacy%22+OR+%22digital+skills%22+OR+%22digital+competence%22+OR+%22employee+training%22+OR+%22technology+acceptance%22+OR+%22technology+adoption%22+OR+%22knowledge+management%22+OR+intranet+OR+%22digitale+Kompetenz%22+OR+%22digitale+Kompetenzen%22+OR+Wissensmanagement%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-30%2Cto_publication_date%3A2026-12-14%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "not_met",
+      "facet": "not_met",
+      "impact": "unclear",
+      "digital_lever": "not_met"
+    },
+    "facets": [],
+    "exclusion_signals": [],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

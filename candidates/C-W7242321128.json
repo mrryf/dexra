@@ -1,0 +1,348 @@
+{
+  "id": "C-W7242321128",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7242321128",
+  "title": "Digital Transformation and Artificial Intelligence in Information Systems Management: Opportunities and Challenges in the Industry 4.0 Era",
+  "authors": [
+    "Yulius Eka Agung Seputra",
+    "Yulius Eka Agung SAk ST MSI CAP"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-02",
+  "type": "article",
+  "language": "en",
+  "doi": "10.6084/m9.figshare.35181232",
+  "url": "https://doi.org/10.6084/m9.figshare.35181232",
+  "found_on": "Figshare",
+  "abstract_inverted_index": {
+    "This": [
+      0
+    ],
+    "article": [
+      1
+    ],
+    "examines": [
+      2
+    ],
+    "the": [
+      3,
+      9,
+      20,
+      52,
+      77,
+      95,
+      102
+    ],
+    "impact": [
+      4
+    ],
+    "of": [
+      5,
+      11,
+      54,
+      79,
+      90,
+      98
+    ],
+    "digital": [
+      6
+    ],
+    "transformation": [
+      7
+    ],
+    "and": [
+      8,
+      29,
+      44,
+      56,
+      70,
+      83
+    ],
+    "implementation": [
+      10
+    ],
+    "artificial": [
+      12
+    ],
+    "intelligence": [
+      13
+    ],
+    "(AI)": [
+      14
+    ],
+    "in": [
+      15,
+      19,
+      85
+    ],
+    "information": [
+      16,
+      38,
+      99
+    ],
+    "systems": [
+      17
+    ],
+    "management": [
+      18
+    ],
+    "Industry": [
+      21
+    ],
+    "4.0": [
+      22
+    ],
+    "era.": [
+      23
+    ],
+    "Through": [
+      24
+    ],
+    "a": [
+      25
+    ],
+    "systematic": [
+      26
+    ],
+    "literature": [
+      27
+    ],
+    "review": [
+      28
+    ],
+    "secondary": [
+      30
+    ],
+    "data": [
+      31
+    ],
+    "analysis,": [
+      32
+    ],
+    "this": [
+      33,
+      91
+    ],
+    "study": [
+      34,
+      92
+    ],
+    "identifies": [
+      35
+    ],
+    "how": [
+      36
+    ],
+    "modern": [
+      37
+    ],
+    "technology": [
+      39,
+      100
+    ],
+    "enhances": [
+      40
+    ],
+    "operational": [
+      41
+    ],
+    "efficiency,": [
+      42
+    ],
+    "decision-making,": [
+      43
+    ],
+    "organizational": [
+      45
+    ],
+    "competitive": [
+      46
+    ],
+    "advantage.": [
+      47
+    ],
+    "Research": [
+      48
+    ],
+    "results": [
+      49
+    ],
+    "show": [
+      50
+    ],
+    "that": [
+      51,
+      94
+    ],
+    "adoption": [
+      53
+    ],
+    "AI": [
+      55
+    ],
+    "cloud": [
+      57
+    ],
+    "computing": [
+      58
+    ],
+    "significantly": [
+      59
+    ],
+    "accelerates": [
+      60
+    ],
+    "business": [
+      61,
+      106
+    ],
+    "processes,": [
+      62
+    ],
+    "although": [
+      63
+    ],
+    "there": [
+      64
+    ],
+    "are": [
+      65
+    ],
+    "challenges": [
+      66
+    ],
+    "related": [
+      67
+    ],
+    "to": [
+      68,
+      104
+    ],
+    "cybersecurity": [
+      69
+    ],
+    "human": [
+      71
+    ],
+    "resource": [
+      72
+    ],
+    "readiness.": [
+      73
+    ],
+    "The": [
+      74,
+      88
+    ],
+    "discussion": [
+      75
+    ],
+    "highlights": [
+      76
+    ],
+    "importance": [
+      78
+    ],
+    "risk": [
+      80
+    ],
+    "mitigation": [
+      81
+    ],
+    "strategies": [
+      82
+    ],
+    "investment": [
+      84
+    ],
+    "employee": [
+      86
+    ],
+    "training.": [
+      87
+    ],
+    "conclusions": [
+      89
+    ],
+    "affirm": [
+      93
+    ],
+    "proper": [
+      96
+    ],
+    "integration": [
+      97
+    ],
+    "is": [
+      101
+    ],
+    "key": [
+      103
+    ],
+    "future": [
+      105
+    ],
+    "sustainability.": [
+      107
+    ],
+    "Diterbitkan": [
+      108
+    ],
+    "pada": [
+      109
+    ],
+    "JurnalNusa.": [
+      110
+    ],
+    "Halaman": [
+      111
+    ],
+    "artikel:": [
+      112,
+      115
+    ],
+    "https://jurnalyes.base44.app/view/6abcd1feca7b78a68b8b3618": [
+      113
+    ],
+    "DOI": [
+      114
+    ],
+    "https://doi.org/10.5281/zenodo.24656221": [
+      116
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-14T0502Z",
+    "discovered_on": "2026-12-14",
+    "source": "openalex",
+    "facet": "F5",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22digital+literacy%22+OR+%22digital+skills%22+OR+%22digital+competence%22+OR+%22employee+training%22+OR+%22technology+acceptance%22+OR+%22technology+adoption%22+OR+%22knowledge+management%22+OR+intranet+OR+%22digitale+Kompetenz%22+OR+%22digitale+Kompetenzen%22+OR+Wissensmanagement%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-30%2Cto_publication_date%3A2026-12-14%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "unclear",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "unclear"
+    },
+    "facets": [
+      "F1",
+      "F2"
+    ],
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Recommend rejection",
+    "reason": "The study is a systematic literature review of how digital transformation, AI and cloud computing affect business operations in information systems management. It looks at efficiency, decision-making and competitive advantage at firm level. It does not study employees at work, and it does not study their psychological, performance-related or usage-related responses. That leaves the work_context criterion unclear and the impact criterion weak, although screening marked impact as met. Employee training and human resource readiness appear only as side points in the discussion. The digital_lever criterion is also unclear, because the abstract names no property of the digital workplace as the cause of an employee outcome. The remedy test does not help either, since the problems it names are cybersecurity risk and organisational investment. The tipping criteria are work_context and impact: the study sits at the organisational and business-strategy level, outside the core of the digital workplace and its psychological effects on employees. No caution applies, because the abstract describes no sample."
+  },
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

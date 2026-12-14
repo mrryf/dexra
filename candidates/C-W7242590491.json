@@ -1,0 +1,515 @@
+{
+  "id": "C-W7242590491",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7242590491",
+  "title": "Determining Saving Behavior through Financial Literacy and Lifestyle with Financial Technology as an Intervening Variable Among Mining Sector Workers in Indonesia",
+  "authors": [
+    "Irdawati",
+    "Septy Indra Santoso",
+    "Johannes Baptista Halik",
+    "Nurlia"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-02",
+  "type": "article",
+  "language": "en",
+  "doi": "10.47353/ijema.v4i4.481",
+  "url": "https://doi.org/10.47353/ijema.v4i4.481",
+  "found_on": "International Journal of Economics Management and Accounting (IJEMA)",
+  "abstract_inverted_index": {
+    "This": [
+      0,
+      160
+    ],
+    "study": [
+      1,
+      161
+    ],
+    "examines": [
+      2
+    ],
+    "the": [
+      3,
+      44,
+      121,
+      164,
+      168,
+      182,
+      186,
+      189,
+      198
+    ],
+    "effects": [
+      4,
+      79
+    ],
+    "of": [
+      5,
+      37,
+      170,
+      191,
+      201
+    ],
+    "financial": [
+      6,
+      14,
+      71,
+      81,
+      94,
+      117,
+      124,
+      141,
+      151,
+      172,
+      193,
+      202
+    ],
+    "literacy": [
+      7,
+      72,
+      85,
+      125,
+      194
+    ],
+    "and": [
+      8,
+      73,
+      77,
+      88,
+      126,
+      134,
+      153,
+      176,
+      196
+    ],
+    "lifestyle": [
+      9,
+      74,
+      105,
+      133,
+      154
+    ],
+    "on": [
+      10,
+      80,
+      101,
+      113
+    ],
+    "saving": [
+      11,
+      91,
+      102,
+      114,
+      127,
+      135,
+      158,
+      207
+    ],
+    "behavior,": [
+      12,
+      92,
+      128
+    ],
+    "with": [
+      13,
+      65
+    ],
+    "technology": [
+      15,
+      82,
+      95,
+      118,
+      142,
+      203
+    ],
+    "serving": [
+      16
+    ],
+    "as": [
+      17,
+      129,
+      131,
+      144
+    ],
+    "an": [
+      18,
+      145
+    ],
+    "intervening": [
+      19
+    ],
+    "variable": [
+      20
+    ],
+    "among": [
+      21,
+      209
+    ],
+    "mining": [
+      22,
+      183
+    ],
+    "sector": [
+      23
+    ],
+    "workers": [
+      24,
+      180
+    ],
+    "in": [
+      25,
+      43,
+      181
+    ],
+    "Indonesia.": [
+      26
+    ],
+    "A": [
+      27
+    ],
+    "quantitative": [
+      28
+    ],
+    "explanatory": [
+      29
+    ],
+    "research": [
+      30
+    ],
+    "design": [
+      31
+    ],
+    "was": [
+      32
+    ],
+    "employed,": [
+      33
+    ],
+    "involving": [
+      34
+    ],
+    "105": [
+      35
+    ],
+    "employees": [
+      36
+    ],
+    "PT": [
+      38
+    ],
+    "Obsidian": [
+      39
+    ],
+    "Stainless": [
+      40
+    ],
+    "Steel": [
+      41
+    ],
+    "(OSS)": [
+      42
+    ],
+    "Morosi": [
+      45
+    ],
+    "Industrial": [
+      46
+    ],
+    "Estate,": [
+      47
+    ],
+    "Southeast": [
+      48
+    ],
+    "Sulawesi,": [
+      49
+    ],
+    "selected": [
+      50
+    ],
+    "through": [
+      51,
+      148
+    ],
+    "purposive": [
+      52
+    ],
+    "sampling.": [
+      53
+    ],
+    "Data": [
+      54
+    ],
+    "were": [
+      55
+    ],
+    "analyzed": [
+      56
+    ],
+    "using": [
+      57
+    ],
+    "Partial": [
+      58
+    ],
+    "Least": [
+      59
+    ],
+    "Squares": [
+      60
+    ],
+    "Structural": [
+      61
+    ],
+    "Equation": [
+      62
+    ],
+    "Modeling": [
+      63
+    ],
+    "(PLS-SEM)": [
+      64
+    ],
+    "Smart-PLS.": [
+      66
+    ],
+    "The": [
+      67
+    ],
+    "findings": [
+      68,
+      138,
+      187
+    ],
+    "reveal": [
+      69
+    ],
+    "that": [
+      70,
+      140
+    ],
+    "have": [
+      75,
+      108
+    ],
+    "positive": [
+      76,
+      99
+    ],
+    "significant": [
+      78,
+      98,
+      110
+    ],
+    "adoption.": [
+      83
+    ],
+    "Financial": [
+      84
+    ],
+    "also": [
+      86
+    ],
+    "positively": [
+      87
+    ],
+    "significantly": [
+      89,
+      119
+    ],
+    "influences": [
+      90
+    ],
+    "while": [
+      93
+    ],
+    "has": [
+      96
+    ],
+    "a": [
+      97,
+      109
+    ],
+    "effect": [
+      100,
+      112
+    ],
+    "behavior.": [
+      103,
+      115,
+      136,
+      159
+    ],
+    "However,": [
+      104
+    ],
+    "does": [
+      106
+    ],
+    "not": [
+      107
+    ],
+    "direct": [
+      111
+    ],
+    "Importantly,": [
+      116
+    ],
+    "mediates": [
+      120
+    ],
+    "relationships": [
+      122
+    ],
+    "between": [
+      123,
+      132
+    ],
+    "well": [
+      130
+    ],
+    "These": [
+      137
+    ],
+    "suggest": [
+      139
+    ],
+    "serves": [
+      143
+    ],
+    "important": [
+      146
+    ],
+    "mechanism": [
+      147
+    ],
+    "which": [
+      149
+    ],
+    "individual": [
+      150
+    ],
+    "knowledge": [
+      152
+    ],
+    "patterns": [
+      155
+    ],
+    "translate": [
+      156
+    ],
+    "into": [
+      157
+    ],
+    "contributes": [
+      162
+    ],
+    "to": [
+      163,
+      179,
+      204
+    ],
+    "literature": [
+      165
+    ],
+    "by": [
+      166
+    ],
+    "extending": [
+      167
+    ],
+    "understanding": [
+      169
+    ],
+    "digital": [
+      171
+    ],
+    "behavior": [
+      173
+    ],
+    "beyond": [
+      174
+    ],
+    "student": [
+      175
+    ],
+    "urban": [
+      177
+    ],
+    "populations": [
+      178
+    ],
+    "industry.": [
+      184
+    ],
+    "Practically,": [
+      185
+    ],
+    "highlight": [
+      188
+    ],
+    "importance": [
+      190
+    ],
+    "strengthening": [
+      192
+    ],
+    "programs": [
+      195
+    ],
+    "promoting": [
+      197
+    ],
+    "responsible": [
+      199
+    ],
+    "adoption": [
+      200
+    ],
+    "encourage": [
+      205
+    ],
+    "sustainable": [
+      206
+    ],
+    "practices": [
+      208
+    ],
+    "industrial": [
+      210
+    ],
+    "workers.": [
+      211
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-14T0502Z",
+    "discovered_on": "2026-12-14",
+    "source": "openalex",
+    "facet": "F5",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22digital+literacy%22+OR+%22digital+skills%22+OR+%22digital+competence%22+OR+%22employee+training%22+OR+%22technology+acceptance%22+OR+%22technology+adoption%22+OR+%22knowledge+management%22+OR+intranet+OR+%22digitale+Kompetenz%22+OR+%22digitale+Kompetenzen%22+OR+Wissensmanagement%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-30%2Cto_publication_date%3A2026-12-14%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "not_met",
+      "facet": "not_met",
+      "impact": "not_met",
+      "digital_lever": "not_met"
+    },
+    "facets": [],
+    "exclusion_signals": [
+      "wrong_population"
+    ],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

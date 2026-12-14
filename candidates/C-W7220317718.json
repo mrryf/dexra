@@ -1,0 +1,732 @@
+{
+  "id": "C-W7220317718",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7220317718",
+  "title": "The value of “Makkunrai” in digital performance management: The role of artificial intelligence and digital well-being for professional women in South Sulawesi",
+  "authors": [
+    "Tenri Sayu Puspitaningsih Dipoatmodjo",
+    "Agung Widhi Kurniawan",
+    "Rezky Amalia Hamka",
+    "Hery Maulana Arif",
+    "Wiwin Riski Windarsari"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-01",
+  "type": "article",
+  "language": "en",
+  "doi": "10.31893/multirev.2027332",
+  "url": "https://doi.org/10.31893/multirev.2027332",
+  "found_on": "Multidisciplinary Reviews",
+  "abstract_inverted_index": {
+    "This": [
+      0
+    ],
+    "study": [
+      1,
+      35
+    ],
+    "examines": [
+      2
+    ],
+    "how": [
+      3,
+      241
+    ],
+    "local": [
+      4
+    ],
+    "cultural": [
+      5
+    ],
+    "values": [
+      6,
+      95,
+      101,
+      107,
+      121,
+      289
+    ],
+    "mediate": [
+      7
+    ],
+    "the": [
+      8,
+      29,
+      34,
+      179,
+      196,
+      216,
+      227,
+      256,
+      273
+    ],
+    "relationship": [
+      9
+    ],
+    "between": [
+      10,
+      96,
+      108
+    ],
+    "artificial": [
+      11
+    ],
+    "intelligence": [
+      12
+    ],
+    "(AI),": [
+      13
+    ],
+    "digital": [
+      14,
+      17,
+      133,
+      162,
+      174,
+      184,
+      207,
+      244,
+      248,
+      262,
+      282,
+      296
+    ],
+    "well-being,": [
+      15
+    ],
+    "and": [
+      16,
+      48,
+      56,
+      65,
+      84,
+      98,
+      104,
+      110,
+      161,
+      193,
+      206,
+      243,
+      261,
+      285,
+      294
+    ],
+    "performance": [
+      18,
+      175,
+      185,
+      249,
+      263
+    ],
+    "management": [
+      19,
+      186
+    ],
+    "among": [
+      20
+    ],
+    "professional": [
+      21
+    ],
+    "women": [
+      22
+    ],
+    "in": [
+      23,
+      28,
+      75,
+      235,
+      258,
+      299
+    ],
+    "South": [
+      24
+    ],
+    "Sulawesi,": [
+      25
+    ],
+    "Indonesia.": [
+      26
+    ],
+    "Grounded": [
+      27
+    ],
+    "Bugis-Makassar": [
+      30
+    ],
+    "concept": [
+      31
+    ],
+    "of": [
+      32,
+      198,
+      255
+    ],
+    "“Makkunrai”,": [
+      33
+    ],
+    "applies": [
+      36
+    ],
+    "a": [
+      37,
+      137,
+      230
+    ],
+    "quantitative": [
+      38
+    ],
+    "explanatory": [
+      39
+    ],
+    "design": [
+      40
+    ],
+    "involving": [
+      41
+    ],
+    "400": [
+      42
+    ],
+    "female": [
+      43
+    ],
+    "professionals": [
+      44
+    ],
+    "from": [
+      45
+    ],
+    "business/private,": [
+      46
+    ],
+    "government,": [
+      47
+    ],
+    "education": [
+      49
+    ],
+    "sectors": [
+      50
+    ],
+    "across": [
+      51
+    ],
+    "Makassar,": [
+      52
+    ],
+    "Gowa,": [
+      53
+    ],
+    "Parepare,": [
+      54
+    ],
+    "Bone,": [
+      55
+    ],
+    "other": [
+      57
+    ],
+    "districts.": [
+      58
+    ],
+    "Data": [
+      59
+    ],
+    "were": [
+      60,
+      219,
+      225
+    ],
+    "collected": [
+      61
+    ],
+    "through": [
+      62
+    ],
+    "structured": [
+      63
+    ],
+    "questionnaires": [
+      64
+    ],
+    "analyzed": [
+      66
+    ],
+    "using": [
+      67
+    ],
+    "partial": [
+      68
+    ],
+    "least": [
+      69
+    ],
+    "squares": [
+      70
+    ],
+    "structural": [
+      71,
+      113
+    ],
+    "equation": [
+      72
+    ],
+    "modeling": [
+      73
+    ],
+    "(PLS-SEM)": [
+      74
+    ],
+    "R": [
+      76
+    ],
+    "Studio.": [
+      77
+    ],
+    "The": [
+      78,
+      112,
+      251
+    ],
+    "measurement": [
+      79
+    ],
+    "model": [
+      80,
+      114,
+      252
+    ],
+    "demonstrated": [
+      81
+    ],
+    "adequate": [
+      82
+    ],
+    "validity": [
+      83
+    ],
+    "reliability,": [
+      85
+    ],
+    "with": [
+      86
+    ],
+    "all": [
+      87
+    ],
+    "factor": [
+      88
+    ],
+    "loadings": [
+      89
+    ],
+    "above": [
+      90
+    ],
+    "0.708,": [
+      91
+    ],
+    "average": [
+      92
+    ],
+    "variance": [
+      93,
+      257
+    ],
+    "extracted": [
+      94
+    ],
+    "0.625": [
+      97
+    ],
+    "0.706,": [
+      99
+    ],
+    "HTMT": [
+      100
+    ],
+    "below": [
+      102
+    ],
+    "0.90,": [
+      103
+    ],
+    "composite": [
+      105
+    ],
+    "reliability": [
+      106
+    ],
+    "0.909": [
+      109
+    ],
+    "0.934.": [
+      111
+    ],
+    "showed": [
+      115
+    ],
+    "that": [
+      116,
+      276
+    ],
+    "AI": [
+      117,
+      154,
+      199,
+      242,
+      280
+    ],
+    "significantly": [
+      118,
+      194
+    ],
+    "strengthened": [
+      119
+    ],
+    "“Makkunrai”": [
+      120,
+      142,
+      177,
+      260
+    ],
+    "(β": [
+      122,
+      143,
+      155,
+      164,
+      187,
+      200,
+      209
+    ],
+    "=": [
+      123,
+      126,
+      144,
+      147,
+      156,
+      159,
+      165,
+      168,
+      188,
+      191,
+      201,
+      204,
+      210,
+      213
+    ],
+    "0.458,": [
+      124
+    ],
+    "t": [
+      125,
+      146,
+      158,
+      167,
+      190,
+      203,
+      212
+    ],
+    "14.337,": [
+      127
+    ],
+    "95%": [
+      128,
+      149
+    ],
+    "CI": [
+      129,
+      150
+    ],
+    "[0.415,": [
+      130
+    ],
+    "0.520]),": [
+      131
+    ],
+    "while": [
+      132,
+      221
+    ],
+    "well-being": [
+      134,
+      163,
+      208,
+      245,
+      283
+    ],
+    "also": [
+      135
+    ],
+    "had": [
+      136
+    ],
+    "significant": [
+      138
+    ],
+    "positive": [
+      139
+    ],
+    "effect": [
+      140,
+      182
+    ],
+    "on": [
+      141,
+      183
+    ],
+    "0.240,": [
+      145
+    ],
+    "6.804,": [
+      148
+    ],
+    "[0.176,": [
+      151
+    ],
+    "0.304]).": [
+      152
+    ],
+    "However,": [
+      153
+    ],
+    "0.017,": [
+      157
+    ],
+    "0.348)": [
+      160
+    ],
+    "0.013,": [
+      166
+    ],
+    "0.291)": [
+      169
+    ],
+    "did": [
+      170
+    ],
+    "not": [
+      171
+    ],
+    "directly": [
+      172
+    ],
+    "affect": [
+      173
+    ],
+    "management.": [
+      176,
+      250,
+      264
+    ],
+    "exerted": [
+      178
+    ],
+    "strongest": [
+      180
+    ],
+    "direct": [
+      181,
+      217
+    ],
+    "0.549,": [
+      189
+    ],
+    "11.693),": [
+      192
+    ],
+    "mediated": [
+      195
+    ],
+    "effects": [
+      197
+    ],
+    "0.252,": [
+      202
+    ],
+    "8.234)": [
+      205
+    ],
+    "0.132,": [
+      211
+    ],
+    "6.053).": [
+      214
+    ],
+    "Because": [
+      215
+    ],
+    "paths": [
+      218,
+      224
+    ],
+    "non-significant": [
+      220
+    ],
+    "both": [
+      222,
+      259
+    ],
+    "indirect": [
+      223
+    ],
+    "significant,": [
+      226
+    ],
+    "results": [
+      228,
+      266
+    ],
+    "indicate": [
+      229,
+      267
+    ],
+    "full": [
+      231
+    ],
+    "(indirect-only)": [
+      232
+    ],
+    "mediation": [
+      233,
+      270
+    ],
+    "pattern,": [
+      234
+    ],
+    "which": [
+      236
+    ],
+    "\"Makkunrai\"": [
+      237
+    ],
+    "fully": [
+      238
+    ],
+    "accounts": [
+      239
+    ],
+    "for": [
+      240
+    ],
+    "translate": [
+      246
+    ],
+    "into": [
+      247
+    ],
+    "explained": [
+      253
+    ],
+    "31.7%": [
+      254
+    ],
+    "These": [
+      265
+    ],
+    "an": [
+      268
+    ],
+    "indirect-only": [
+      269
+    ],
+    "pattern.": [
+      271
+    ],
+    "Practically,": [
+      272
+    ],
+    "findings": [
+      274
+    ],
+    "suggest": [
+      275
+    ],
+    "organizations": [
+      277
+    ],
+    "should": [
+      278
+    ],
+    "integrate": [
+      279
+    ],
+    "literacy,": [
+      281
+    ],
+    "policies,": [
+      284
+    ],
+    "culturally": [
+      286
+    ],
+    "grounded": [
+      287
+    ],
+    "gender-responsive": [
+      288
+    ],
+    "to": [
+      290
+    ],
+    "support": [
+      291
+    ],
+    "ethical,": [
+      292
+    ],
+    "resilient,": [
+      293
+    ],
+    "sustainable": [
+      295
+    ],
+    "work": [
+      297
+    ],
+    "practices": [
+      298
+    ],
+    "technology-mediated": [
+      300
+    ],
+    "workplaces.": [
+      301
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-14T0502Z",
+    "discovered_on": "2026-12-14",
+    "source": "openalex",
+    "facet": "F1",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22digital+workplace%22+OR+%22digital+work%22+OR+%22digitalization+of+work%22+OR+%22workplace+digitalization%22+OR+%22workplace+digitization%22+OR+%22digital+employee+experience%22+OR+%22digitaler+Arbeitsplatz%22+OR+%22digitale+Arbeit%22+OR+%22Digitalisierung+der+Arbeit%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-30%2Cto_publication_date%3A2026-12-14%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "met",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "unclear"
+    },
+    "facets": [
+      "F1",
+      "F2"
+    ],
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Consider inclusion",
+    "reason": "The study surveys 400 women professionals from business, government and education in South Sulawesi. It tests whether a local cultural value (\"Makkunrai\") carries the effects of AI use and digital well-being onto performance management in technology-mediated workplaces. Work context, facet (AI at work) and impact (performance) are met. The digital_lever criterion stays open and tips the value to Consider. AI is a provided tool, but digital well-being is vaguely defined. The study's main finding is that the cultural value, not the tools, carries the effect, and AI and digital well-being have no direct effect on performance. Mediators do not change the lever verdict, so the study is probably inside the scope. The remedy test is mixed. AI literacy and digital well-being policies point to enablement in the digital workplace, while culturally grounded, gender-responsive values point to organisational culture. The reviewer should check how AI and digital well-being were measured. The sample is mixed-sector and not tied to one profession. The education sector may include teachers, but the abstract does not say. Caution, cultural cohort: the sample is from Indonesia, outside Europe and North America. This is not a ground for rejection."
+  },
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

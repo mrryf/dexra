@@ -1,0 +1,1436 @@
+{
+  "id": "C-W7250709905",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7250709905",
+  "title": "**The Augmented Workforce: Navigating the Impact of Generative AI on Global Employment and Graduate Pathways**",
+  "authors": [
+    "Sudhakar Geruganti"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-12",
+  "type": "preprint",
+  "language": "en",
+  "doi": "10.5281/zenodo.25121778",
+  "url": "https://doi.org/10.5281/zenodo.25121778",
+  "found_on": "Zenodo (CERN European Organization for Nuclear Research)",
+  "abstract_inverted_index": {
+    "###": [
+      0,
+      18,
+      43
+    ],
+    "**ALTERNATIVE": [
+      1
+    ],
+    "TITLE****Beyond": [
+      2
+    ],
+    "Replacement:": [
+      3
+    ],
+    "How": [
+      4
+    ],
+    "Task": [
+      5
+    ],
+    "Automation,": [
+      6
+    ],
+    "Entry-Level": [
+      7,
+      32,
+      348
+    ],
+    "Disruption,": [
+      8
+    ],
+    "and": [
+      9,
+      34,
+      47,
+      104,
+      155,
+      160,
+      170,
+      205,
+      235,
+      290,
+      301,
+      319,
+      420,
+      427,
+      478,
+      498,
+      529
+    ],
+    "Human-AI": [
+      10
+    ],
+    "Complementarity": [
+      11
+    ],
+    "are": [
+      12,
+      178
+    ],
+    "Reshaping": [
+      13
+    ],
+    "the": [
+      14,
+      22,
+      31,
+      57,
+      94,
+      116,
+      121,
+      128,
+      132,
+      141,
+      146,
+      209,
+      297,
+      309,
+      316,
+      332,
+      342,
+      353,
+      356,
+      405,
+      412,
+      433,
+      458,
+      461,
+      506,
+      539,
+      548,
+      551,
+      577,
+      586,
+      594,
+      599,
+      608
+    ],
+    "Future": [
+      15
+    ],
+    "of": [
+      16,
+      21,
+      25,
+      51,
+      124,
+      134,
+      241,
+      249,
+      315,
+      352,
+      397,
+      401,
+      415,
+      485,
+      550,
+      559,
+      576,
+      585
+    ],
+    "Work**": [
+      17
+    ],
+    "**SUBTITLE****An": [
+      19
+    ],
+    "Analysis": [
+      20
+    ],
+    "Differential": [
+      23,
+      264
+    ],
+    "Impacts": [
+      24
+    ],
+    "Artificial": [
+      26,
+      53
+    ],
+    "Intelligence": [
+      27,
+      54
+    ],
+    "on": [
+      28,
+      127,
+      286
+    ],
+    "White-Collar": [
+      29
+    ],
+    "Labor,": [
+      30
+    ],
+    "Dilemma,": [
+      33
+    ],
+    "Strategic": [
+      35
+    ],
+    "Recommendations": [
+      36
+    ],
+    "for": [
+      37,
+      76,
+      359,
+      430
+    ],
+    "an": [
+      38
+    ],
+    "Inclusive": [
+      39
+    ],
+    "Economic": [
+      40
+    ],
+    "Transition**": [
+      41
+    ],
+    "---": [
+      42
+    ],
+    "**DETAILED": [
+      44
+    ],
+    "DESCRIPTION**": [
+      45
+    ],
+    "**Overview": [
+      46
+    ],
+    "Context**The": [
+      48
+    ],
+    "rapid": [
+      49
+    ],
+    "integration": [
+      50
+    ],
+    "Generative": [
+      52,
+      192,
+      283,
+      543
+    ],
+    "(AI)": [
+      55
+    ],
+    "into": [
+      56,
+      445
+    ],
+    "global": [
+      58,
+      317,
+      587
+    ],
+    "economy": [
+      59
+    ],
+    "has": [
+      60
+    ],
+    "sparked": [
+      61
+    ],
+    "widespread": [
+      62
+    ],
+    "anxiety": [
+      63
+    ],
+    "regarding": [
+      64,
+      150,
+      603
+    ],
+    "job": [
+      65,
+      88,
+      189
+    ],
+    "displacement.": [
+      66
+    ],
+    "Across": [
+      67
+    ],
+    "many": [
+      68,
+      176
+    ],
+    "nations—particularly": [
+      69
+    ],
+    "those": [
+      70
+    ],
+    "characterized": [
+      71
+    ],
+    "by": [
+      72,
+      93,
+      140,
+      145,
+      511,
+      593,
+      598
+    ],
+    "a": [
+      73,
+      165,
+      197,
+      268,
+      329,
+      380,
+      398,
+      483,
+      556
+    ],
+    "high": [
+      74
+    ],
+    "demand": [
+      75
+    ],
+    "secure,": [
+      77
+    ],
+    "graduate-level": [
+      78
+    ],
+    "employment—the": [
+      79
+    ],
+    "societal": [
+      80,
+      600
+    ],
+    "conditioning": [
+      81
+    ],
+    "that": [
+      82,
+      96,
+      131,
+      174,
+      212,
+      278,
+      307,
+      383,
+      542
+    ],
+    "heavily": [
+      83
+    ],
+    "correlates": [
+      84
+    ],
+    "university": [
+      85
+    ],
+    "degrees": [
+      86
+    ],
+    "with": [
+      87,
+      460
+    ],
+    "security": [
+      89
+    ],
+    "is": [
+      90,
+      245,
+      296,
+      341,
+      355,
+      379,
+      562
+    ],
+    "being": [
+      91,
+      509
+    ],
+    "challenged": [
+      92
+    ],
+    "realization": [
+      95
+    ],
+    "AI": [
+      97,
+      193,
+      213,
+      253,
+      284,
+      372,
+      429,
+      443,
+      465,
+      489,
+      544
+    ],
+    "can": [
+      98
+    ],
+    "often": [
+      99
+    ],
+    "write": [
+      100
+    ],
+    "code,": [
+      101
+    ],
+    "draft": [
+      102
+    ],
+    "reports,": [
+      103
+    ],
+    "respond": [
+      105
+    ],
+    "to": [
+      106,
+      119,
+      181,
+      187,
+      230,
+      251,
+      254,
+      336,
+      345,
+      368,
+      410,
+      463,
+      504,
+      523,
+      571,
+      607
+    ],
+    "queries": [
+      107
+    ],
+    "faster": [
+      108
+    ],
+    "than": [
+      109,
+      259,
+      534
+    ],
+    "humans.": [
+      110
+    ],
+    "This": [
+      111,
+      327
+    ],
+    "research": [
+      112
+    ],
+    "paper": [
+      113,
+      163,
+      210,
+      266,
+      354,
+      395,
+      434,
+      540
+    ],
+    "cuts": [
+      114
+    ],
+    "through": [
+      115,
+      500
+    ],
+    "public": [
+      117
+    ],
+    "hysteria": [
+      118
+    ],
+    "examine": [
+      120
+    ],
+    "nuanced": [
+      122
+    ],
+    "reality": [
+      123
+    ],
+    "AI's": [
+      125
+    ],
+    "impact": [
+      126
+    ],
+    "workforce,": [
+      129,
+      553
+    ],
+    "arguing": [
+      130
+    ],
+    "future": [
+      133,
+      242,
+      417,
+      584
+    ],
+    "employment": [
+      135,
+      527
+    ],
+    "will": [
+      136,
+      214,
+      385,
+      589
+    ],
+    "be": [
+      137,
+      492,
+      581,
+      590
+    ],
+    "determined": [
+      138
+    ],
+    "not": [
+      139,
+      185,
+      451,
+      546,
+      592
+    ],
+    "technology": [
+      142
+    ],
+    "itself,": [
+      143
+    ],
+    "but": [
+      144,
+      554,
+      597
+    ],
+    "systemic": [
+      147,
+      566
+    ],
+    "choices": [
+      148,
+      601
+    ],
+    "made": [
+      149,
+      493,
+      602
+    ],
+    "equitable": [
+      151
+    ],
+    "access,": [
+      152
+    ],
+    "educational": [
+      153,
+      569
+    ],
+    "reform,": [
+      154
+    ],
+    "corporate": [
+      156
+    ],
+    "restructuring.": [
+      157
+    ],
+    "**Core": [
+      158
+    ],
+    "Arguments": [
+      159
+    ],
+    "Theoretical": [
+      161
+    ],
+    "Framework**The": [
+      162
+    ],
+    "establishes": [
+      164
+    ],
+    "critical": [
+      166
+    ],
+    "distinction": [
+      167
+    ],
+    "between": [
+      168
+    ],
+    "**\"exposure\"**": [
+      169
+    ],
+    "**\"replacement.\"**": [
+      171
+    ],
+    "It": [
+      172
+    ],
+    "argues": [
+      173
+    ],
+    "while": [
+      175,
+      227
+    ],
+    "occupations": [
+      177
+    ],
+    "highly": [
+      179,
+      298
+    ],
+    "exposed": [
+      180
+    ],
+    "AI,": [
+      182,
+      481
+    ],
+    "this": [
+      183
+    ],
+    "does": [
+      184,
+      545
+    ],
+    "equate": [
+      186
+    ],
+    "total": [
+      188
+    ],
+    "elimination.": [
+      190
+    ],
+    "Instead,": [
+      191
+    ],
+    "primarily": [
+      194,
+      279
+    ],
+    "acts": [
+      195
+    ],
+    "as": [
+      196
+    ],
+    "task-automation": [
+      198
+    ],
+    "tool.": [
+      199
+    ],
+    "By": [
+      200
+    ],
+    "analyzing": [
+      201
+    ],
+    "historical": [
+      202
+    ],
+    "technological": [
+      203,
+      573
+    ],
+    "shifts": [
+      204
+    ],
+    "economic": [
+      206,
+      431
+    ],
+    "labor": [
+      207,
+      272,
+      406,
+      521
+    ],
+    "trends,": [
+      208
+    ],
+    "demonstrates": [
+      211
+    ],
+    "eliminate": [
+      215
+    ],
+    "specific": [
+      216
+    ],
+    "routine": [
+      217,
+      291
+    ],
+    "tasks": [
+      218,
+      367
+    ],
+    "(like": [
+      219
+    ],
+    "basic": [
+      220,
+      501
+    ],
+    "data": [
+      221
+    ],
+    "entry": [
+      222
+    ],
+    "or": [
+      223
+    ],
+    "repetitive": [
+      224,
+      366
+    ],
+    "clerical": [
+      225
+    ],
+    "work)": [
+      226
+    ],
+    "transforming": [
+      228
+    ],
+    "roles": [
+      229
+    ],
+    "require": [
+      231,
+      386
+    ],
+    "higher-level": [
+      232
+    ],
+    "oversight,": [
+      233
+    ],
+    "creativity,": [
+      234
+    ],
+    "strategic": [
+      236
+    ],
+    "thinking.": [
+      237
+    ],
+    "The": [
+      238,
+      394,
+      583
+    ],
+    "key": [
+      239
+    ],
+    "determinant": [
+      240
+    ],
+    "workforce": [
+      243,
+      304,
+      321,
+      459,
+      588
+    ],
+    "success": [
+      244
+    ],
+    "**human-AI": [
+      246
+    ],
+    "complementarity**—the": [
+      247
+    ],
+    "ability": [
+      248
+    ],
+    "workers": [
+      250,
+      403
+    ],
+    "leverage": [
+      252
+    ],
+    "enhance": [
+      255
+    ],
+    "their": [
+      256
+    ],
+    "productivity": [
+      257
+    ],
+    "rather": [
+      258,
+      533,
+      555
+    ],
+    "compete": [
+      260
+    ],
+    "against": [
+      261
+    ],
+    "it.": [
+      262
+    ],
+    "**The": [
+      263,
+      347
+    ],
+    "Impact**The": [
+      265
+    ],
+    "highlights": [
+      267
+    ],
+    "paradoxical": [
+      269
+    ],
+    "shift": [
+      270
+    ],
+    "in": [
+      271,
+      495
+    ],
+    "disruption.": [
+      273,
+      346
+    ],
+    "Unlike": [
+      274
+    ],
+    "previous": [
+      275
+    ],
+    "industrial": [
+      276
+    ],
+    "revolutions": [
+      277
+    ],
+    "affected": [
+      280
+    ],
+    "manual": [
+      281,
+      320
+    ],
+    "laborers,": [
+      282
+    ],
+    "focuses": [
+      285
+    ],
+    "language,": [
+      287
+    ],
+    "information": [
+      288
+    ],
+    "processing,": [
+      289
+    ],
+    "cognitive": [
+      292
+    ],
+    "tasks.": [
+      293
+    ],
+    "Consequently,": [
+      294
+    ],
+    "it": [
+      295
+    ],
+    "educated,": [
+      299
+    ],
+    "urban,": [
+      300,
+      512
+    ],
+    "formal": [
+      302
+    ],
+    "sector": [
+      303
+    ],
+    "(white-collar": [
+      305
+    ],
+    "workers)": [
+      306,
+      323
+    ],
+    "faces": [
+      308
+    ],
+    "most": [
+      310,
+      334,
+      343
+    ],
+    "immediate": [
+      311
+    ],
+    "exposure.": [
+      312
+    ],
+    "Conversely,": [
+      313
+    ],
+    "much": [
+      314
+    ],
+    "informal": [
+      318
+    ],
+    "(blue-collar": [
+      322
+    ],
+    "remains": [
+      324
+    ],
+    "largely": [
+      325
+    ],
+    "unaffected.": [
+      326
+    ],
+    "creates": [
+      328
+    ],
+    "scenario": [
+      330
+    ],
+    "where": [
+      331,
+      474
+    ],
+    "demographic": [
+      333
+    ],
+    "conditioned": [
+      335
+    ],
+    "seek": [
+      337
+    ],
+    "secure": [
+      338
+    ],
+    "office": [
+      339
+    ],
+    "jobs": [
+      340
+    ],
+    "vulnerable": [
+      344
+    ],
+    "Dilemma**A": [
+      349
+    ],
+    "central": [
+      350
+    ],
+    "focus": [
+      351
+    ],
+    "looming": [
+      357
+    ],
+    "crisis": [
+      358
+    ],
+    "new": [
+      360
+    ],
+    "graduates.": [
+      361
+    ],
+    "Companies": [
+      362,
+      469
+    ],
+    "traditionally": [
+      363
+    ],
+    "assign": [
+      364
+    ],
+    "routine,": [
+      365
+    ],
+    "entry-level": [
+      369
+    ],
+    "employees.": [
+      370
+    ],
+    "Because": [
+      371
+    ],
+    "excels": [
+      373
+    ],
+    "at": [
+      374
+    ],
+    "these": [
+      375,
+      425
+    ],
+    "exact": [
+      376
+    ],
+    "tasks,": [
+      377
+    ],
+    "there": [
+      378
+    ],
+    "growing": [
+      381
+    ],
+    "risk": [
+      382
+    ],
+    "companies": [
+      384
+    ],
+    "fewer": [
+      387
+    ],
+    "fresh": [
+      388,
+      475
+    ],
+    "graduates,": [
+      389
+    ],
+    "exacerbating": [
+      390
+    ],
+    "youth": [
+      391
+    ],
+    "unemployment": [
+      392
+    ],
+    "globally.": [
+      393
+    ],
+    "warns": [
+      396
+    ],
+    "\"gradual": [
+      399
+    ],
+    "exclusion\"": [
+      400
+    ],
+    "young": [
+      402
+    ],
+    "from": [
+      404,
+      508,
+      568
+    ],
+    "market,": [
+      407
+    ],
+    "which": [
+      408
+    ],
+    "threatens": [
+      409
+    ],
+    "break": [
+      411
+    ],
+    "traditional": [
+      413
+    ],
+    "pipeline": [
+      414,
+      484
+    ],
+    "developing": [
+      416
+    ],
+    "senior": [
+      418
+    ],
+    "experts": [
+      419
+    ],
+    "managers.": [
+      421
+    ],
+    "**Strategic": [
+      422
+    ],
+    "Recommendations**To": [
+      423
+    ],
+    "mitigate": [
+      424
+    ],
+    "risks": [
+      426
+    ],
+    "harness": [
+      428
+    ],
+    "growth,": [
+      432
+    ],
+    "proposes": [
+      435
+    ],
+    "actionable": [
+      436
+    ],
+    "strategies:1.": [
+      437
+    ],
+    "**Educational": [
+      438
+    ],
+    "Reform:**": [
+      439
+    ],
+    "Universities": [
+      440
+    ],
+    "must": [
+      441,
+      470,
+      491,
+      518
+    ],
+    "integrate": [
+      442
+    ],
+    "technologies": [
+      444,
+      490
+    ],
+    "everyday": [
+      446
+    ],
+    "teaching": [
+      447
+    ],
+    "across": [
+      448
+    ],
+    "all": [
+      449
+    ],
+    "disciplines,": [
+      450
+    ],
+    "just": [
+      452
+    ],
+    "STEM": [
+      453
+    ],
+    "fields,": [
+      454
+    ],
+    "ensuring": [
+      455,
+      531
+    ],
+    "graduates": [
+      456,
+      476
+    ],
+    "enter": [
+      457
+    ],
+    "skills": [
+      462
+    ],
+    "manage": [
+      464
+    ],
+    "systems.2.": [
+      466
+    ],
+    "**Corporate": [
+      467
+    ],
+    "Restructuring:**": [
+      468
+    ],
+    "create": [
+      471
+    ],
+    "apprenticeship": [
+      472
+    ],
+    "models": [
+      473
+    ],
+    "supervise": [
+      477
+    ],
+    "work": [
+      479,
+      561
+    ],
+    "alongside": [
+      480
+    ],
+    "maintaining": [
+      482
+    ],
+    "experienced": [
+      486
+    ],
+    "professionals.3.": [
+      487
+    ],
+    "**Inclusivity:**": [
+      488
+    ],
+    "effective": [
+      494
+    ],
+    "local": [
+      496
+    ],
+    "languages": [
+      497
+    ],
+    "accessible": [
+      499
+    ],
+    "digital": [
+      502
+    ],
+    "devices": [
+      503
+    ],
+    "prevent": [
+      505
+    ],
+    "benefits": [
+      507
+    ],
+    "monopolized": [
+      510
+    ],
+    "English-speaking": [
+      513
+    ],
+    "elites.4.": [
+      514
+    ],
+    "**Policy": [
+      515
+    ],
+    "Making:**": [
+      516
+    ],
+    "Governments": [
+      517
+    ],
+    "conduct": [
+      519
+    ],
+    "periodic": [
+      520
+    ],
+    "surveys": [
+      522
+    ],
+    "monitor": [
+      524
+    ],
+    "task": [
+      525
+    ],
+    "allocation,": [
+      526
+    ],
+    "rates,": [
+      528
+    ],
+    "wages,": [
+      530
+    ],
+    "proactive": [
+      532
+    ],
+    "reactive": [
+      535
+    ],
+    "policy": [
+      536
+    ],
+    "interventions.": [
+      537
+    ],
+    "**Conclusion**Ultimately,": [
+      538
+    ],
+    "concludes": [
+      541
+    ],
+    "signify": [
+      547
+    ],
+    "obsolescence": [
+      549
+    ],
+    "human": [
+      552
+    ],
+    "fundamental": [
+      557
+    ],
+    "restructuring": [
+      558
+    ],
+    "how": [
+      560
+    ],
+    "performed.": [
+      563
+    ],
+    "Without": [
+      564
+    ],
+    "deliberate,": [
+      565
+    ],
+    "choices—ranging": [
+      567
+    ],
+    "reform": [
+      570
+    ],
+    "inclusive": [
+      572
+    ],
+    "development—the": [
+      574
+    ],
+    "potential": [
+      575
+    ],
+    "younger": [
+      578
+    ],
+    "generation": [
+      579
+    ],
+    "could": [
+      580
+    ],
+    "undermined.": [
+      582
+    ],
+    "shaped": [
+      591
+    ],
+    "algorithms": [
+      595
+    ],
+    "themselves,": [
+      596
+    ],
+    "who": [
+      604
+    ],
+    "gets": [
+      605
+    ],
+    "access": [
+      606
+    ],
+    "opportunities": [
+      609
+    ],
+    "they": [
+      610
+    ],
+    "create.": [
+      611
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-14T0502Z",
+    "discovered_on": "2026-12-14",
+    "source": "openalex",
+    "facet": "F2",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22generative+AI%22+OR+%22generative+artificial+intelligence%22+OR+%22AI+assistant%22+OR+%22AI+adoption%22+OR+%22human-AI+collaboration%22+OR+%22algorithmic+management%22+OR+%22generative+KI%22+OR+%22k%C3%BCnstliche+Intelligenz%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-30%2Cto_publication_date%3A2026-12-14%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "unclear",
+      "facet": "met",
+      "impact": "not_met",
+      "digital_lever": "unclear"
+    },
+    "facets": [
+      "F2"
+    ],
+    "exclusion_signals": [],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

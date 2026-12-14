@@ -1,0 +1,998 @@
+{
+  "id": "C-W7242217426",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7242217426",
+  "title": "Quantum-inspired threshold modeling of collective opinion activation during organizational AI adoption",
+  "authors": [
+    "A. P. Alodjants",
+    "Petr V. Zakharenko",
+    "A. D. Shukalov",
+    "A. V. Boukhanovsky"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-02",
+  "type": "article",
+  "language": "en",
+  "doi": "10.1038/s41598-026-81149-x",
+  "url": "https://doi.org/10.1038/s41598-026-81149-x",
+  "found_on": "Scientific Reports",
+  "abstract_inverted_index": {
+    "As": [
+      0
+    ],
+    "enterprises": [
+      1
+    ],
+    "deploy": [
+      2
+    ],
+    "LLM-based": [
+      3
+    ],
+    "AI": [
+      4,
+      67,
+      329
+    ],
+    "assistants": [
+      5,
+      68
+    ],
+    "at": [
+      6
+    ],
+    "scale,": [
+      7
+    ],
+    "similar": [
+      8
+    ],
+    "rollout": [
+      9
+    ],
+    "strategies": [
+      10
+    ],
+    "may": [
+      11,
+      236,
+      252,
+      356
+    ],
+    "generate": [
+      12
+    ],
+    "markedly": [
+      13
+    ],
+    "different": [
+      14
+    ],
+    "early-stage": [
+      15
+    ],
+    "patterns": [
+      16
+    ],
+    "of": [
+      17,
+      98,
+      131,
+      402
+    ],
+    "collective": [
+      18,
+      32,
+      99,
+      403
+    ],
+    "opinion": [
+      19,
+      100,
+      404
+    ],
+    "activation": [
+      20,
+      37,
+      153,
+      260
+    ],
+    "and": [
+      21,
+      46,
+      75,
+      82,
+      177,
+      213,
+      298,
+      363,
+      386,
+      393,
+      399
+    ],
+    "activity": [
+      22
+    ],
+    "through": [
+      23
+    ],
+    "approved": [
+      24
+    ],
+    "AI-agent": [
+      25
+    ],
+    "channels.": [
+      26
+    ],
+    "Within": [
+      27
+    ],
+    "the": [
+      28,
+      108,
+      113,
+      128,
+      166,
+      192,
+      197,
+      203,
+      209,
+      215,
+      230,
+      238,
+      248,
+      259,
+      270,
+      276,
+      282,
+      308,
+      336,
+      343,
+      367,
+      372,
+      397
+    ],
+    "present": [
+      29
+    ],
+    "framework,": [
+      30
+    ],
+    "these": [
+      31
+    ],
+    "modes": [
+      33,
+      266
+    ],
+    "undergo": [
+      34
+    ],
+    "threshold-like": [
+      35
+    ],
+    "linear": [
+      36,
+      152,
+      170,
+      240,
+      361,
+      373
+    ],
+    "governed": [
+      38
+    ],
+    "by": [
+      39,
+      61,
+      80,
+      156,
+      296
+    ],
+    "AI-access": [
+      40,
+      318
+    ],
+    "allocation,": [
+      41
+    ],
+    "peer": [
+      42,
+      76
+    ],
+    "communication,": [
+      43
+    ],
+    "influence": [
+      44,
+      77,
+      110
+    ],
+    "topology,": [
+      45
+    ],
+    "baseline": [
+      47
+    ],
+    "cognitive": [
+      48,
+      64
+    ],
+    "readiness.": [
+      49
+    ],
+    "We": [
+      50,
+      173
+    ],
+    "examine": [
+      51,
+      303
+    ],
+    "a": [
+      52,
+      86,
+      94,
+      138,
+      183,
+      315,
+      354
+    ],
+    "quantum-inspired": [
+      53
+    ],
+    "open-system": [
+      54
+    ],
+    "model": [
+      55
+    ],
+    "in": [
+      56,
+      195
+    ],
+    "which": [
+      57,
+      196,
+      247,
+      323
+    ],
+    "employees": [
+      58
+    ],
+    "are": [
+      59,
+      69,
+      326
+    ],
+    "represented": [
+      60
+    ],
+    "two": [
+      62
+    ],
+    "latent": [
+      63
+    ],
+    "orientations,": [
+      65
+    ],
+    "assigned": [
+      66,
+      327
+    ],
+    "treated": [
+      70
+    ],
+    "as": [
+      71,
+      191,
+      366
+    ],
+    "local": [
+      72
+    ],
+    "information": [
+      73
+    ],
+    "modes,": [
+      74
+    ],
+    "is": [
+      78,
+      93,
+      105,
+      123,
+      159,
+      340,
+      370
+    ],
+    "described": [
+      79
+    ],
+    "coherent": [
+      81
+    ],
+    "reservoir-mediated": [
+      83,
+      227
+    ],
+    "exchange": [
+      84
+    ],
+    "on": [
+      85
+    ],
+    "finite": [
+      87,
+      134
+    ],
+    "scale-free": [
+      88
+    ],
+    "network.": [
+      89
+    ],
+    "The": [
+      90,
+      102,
+      149,
+      331,
+      382
+    ],
+    "central": [
+      91
+    ],
+    "contribution": [
+      92
+    ],
+    "bright–dark": [
+      95,
+      265
+    ],
+    "spectral": [
+      96,
+      254,
+      305
+    ],
+    "description": [
+      97
+    ],
+    "activation.": [
+      101,
+      405
+    ],
+    "bright": [
+      103,
+      211
+    ],
+    "channel": [
+      104
+    ],
+    "aligned": [
+      106
+    ],
+    "with": [
+      107,
+      162,
+      187,
+      288,
+      335
+    ],
+    "principal": [
+      109
+    ],
+    "direction,": [
+      111
+    ],
+    "whereas": [
+      112,
+      233
+    ],
+    "dark": [
+      114
+    ],
+    "channels": [
+      115,
+      273
+    ],
+    "comprise": [
+      116
+    ],
+    "orthogonal": [
+      117
+    ],
+    "non-Perron": [
+      118,
+      244
+    ],
+    "responses": [
+      119
+    ],
+    "whose": [
+      120
+    ],
+    "organizational": [
+      121,
+      224
+    ],
+    "interpretation": [
+      122
+    ],
+    "necessarily": [
+      124
+    ],
+    "context-dependent.": [
+      125
+    ],
+    "Starting": [
+      126
+    ],
+    "from": [
+      127,
+      165
+    ],
+    "exact": [
+      129
+    ],
+    "spectrum": [
+      130,
+      283
+    ],
+    "each": [
+      132
+    ],
+    "fixed": [
+      133,
+      184
+    ],
+    "network,": [
+      135
+    ],
+    "we": [
+      136,
+      313
+    ],
+    "construct": [
+      137,
+      314
+    ],
+    "low-order": [
+      139
+    ],
+    "Rayleigh–Ritz": [
+      140
+    ],
+    "reduction": [
+      141,
+      158,
+      251
+    ],
+    "that": [
+      142,
+      163,
+      321,
+      353
+    ],
+    "yields": [
+      143,
+      384
+    ],
+    "an": [
+      144,
+      289,
+      328
+    ],
+    "analytically": [
+      145
+    ],
+    "tractable": [
+      146
+    ],
+    "near-threshold": [
+      147
+    ],
+    "doublet.": [
+      148
+    ],
+    "lowest": [
+      150
+    ],
+    "positive": [
+      151
+    ],
+    "threshold": [
+      154,
+      362
+    ],
+    "predicted": [
+      155
+    ],
+    "this": [
+      157,
+      217,
+      304
+    ],
+    "compared": [
+      160
+    ],
+    "quantitatively": [
+      161
+    ],
+    "obtained": [
+      164,
+      332
+    ],
+    "complete": [
+      167
+    ],
+    "$$N\\times": [
+      168
+    ],
+    "N$$": [
+      169
+    ],
+    "stability": [
+      171
+    ],
+    "matrix.": [
+      172
+    ],
+    "compare": [
+      174
+    ],
+    "hub-first,": [
+      175
+    ],
+    "random,": [
+      176
+    ],
+    "periphery-first": [
+      178,
+      214
+    ],
+    "binary": [
+      179,
+      317
+    ],
+    "access": [
+      180,
+      189,
+      391
+    ],
+    "allocations": [
+      181
+    ],
+    "under": [
+      182
+    ],
+    "license": [
+      185
+    ],
+    "budget,": [
+      186
+    ],
+    "universal": [
+      188
+    ],
+    "serving": [
+      190
+    ],
+    "limiting": [
+      193
+    ],
+    "case": [
+      194
+    ],
+    "adjacency": [
+      198
+    ],
+    "eigenmodes": [
+      199
+    ],
+    "decouple": [
+      200
+    ],
+    "exactly.": [
+      201
+    ],
+    "Among": [
+      202
+    ],
+    "tested": [
+      204
+    ],
+    "partial-deployment": [
+      205
+    ],
+    "strategies,": [
+      206
+    ],
+    "hub-first": [
+      207
+    ],
+    "produces": [
+      208
+    ],
+    "largest": [
+      210
+    ],
+    "overlap": [
+      212
+    ],
+    "smallest;": [
+      216
+    ],
+    "comparison": [
+      218
+    ],
+    "characterizes": [
+      219
+    ],
+    "network": [
+      220,
+      324
+    ],
+    "alignment": [
+      221
+    ],
+    "rather": [
+      222,
+      267
+    ],
+    "than": [
+      223,
+      268
+    ],
+    "utility.": [
+      225
+    ],
+    "Positive": [
+      226
+    ],
+    "coupling": [
+      228,
+      235,
+      311
+    ],
+    "favors": [
+      229
+    ],
+    "Perron-aligned": [
+      231
+    ],
+    "response,": [
+      232
+    ],
+    "sign-reversed": [
+      234
+    ],
+    "shift": [
+      237
+    ],
+    "leading": [
+      239
+    ],
+    "response": [
+      241
+    ],
+    "toward": [
+      242
+    ],
+    "lower-edge": [
+      243
+    ],
+    "directions,": [
+      245
+    ],
+    "for": [
+      246
+    ],
+    "minimal": [
+      249
+    ],
+    "two-mode": [
+      250
+    ],
+    "require": [
+      253
+    ],
+    "enrichment.": [
+      255
+    ],
+    "Under": [
+      256
+    ],
+    "partial": [
+      257
+    ],
+    "deployment,": [
+      258
+    ],
+    "thresholds": [
+      261,
+      374
+    ],
+    "correspond": [
+      262
+    ],
+    "to": [
+      263,
+      269,
+      342
+    ],
+    "hybrid": [
+      264
+    ],
+    "structural": [
+      271
+    ],
+    "basis": [
+      272
+    ],
+    "themselves.": [
+      274
+    ],
+    "For": [
+      275
+    ],
+    "exactly": [
+      277
+    ],
+    "resonant,": [
+      278
+    ],
+    "gain-balanced": [
+      279
+    ],
+    "reduced": [
+      280,
+      345,
+      348
+    ],
+    "doublet,": [
+      281
+    ],
+    "exhibits": [
+      284
+    ],
+    "parity–time": [
+      285
+    ],
+    "(PT)": [
+      286
+    ],
+    "symmetry,": [
+      287
+    ],
+    "exceptional": [
+      290
+    ],
+    "point": [
+      291
+    ],
+    "(EP)": [
+      292
+    ],
+    "separating": [
+      293
+    ],
+    "regimes": [
+      294
+    ],
+    "characterized": [
+      295
+    ],
+    "growth-rate": [
+      297
+    ],
+    "frequency": [
+      299
+    ],
+    "splitting,": [
+      300
+    ],
+    "respectively.": [
+      301
+    ],
+    "To": [
+      302
+    ],
+    "structure": [
+      306
+    ],
+    "within": [
+      307
+    ],
+    "microscopically": [
+      309
+    ],
+    "admissible": [
+      310
+    ],
+    "regime,": [
+      312
+    ],
+    "near-balanced": [
+      316
+    ],
+    "deployment": [
+      319
+    ],
+    "mask": [
+      320
+    ],
+    "specifies": [
+      322
+    ],
+    "nodes": [
+      325
+    ],
+    "assistant.": [
+      330
+    ],
+    "classification,": [
+      333
+    ],
+    "together": [
+      334
+    ],
+    "associated": [
+      337
+    ],
+    "threshold-selectivity–legibility": [
+      338
+    ],
+    "diagnostics,": [
+      339
+    ],
+    "restricted": [
+      341
+    ],
+    "symmetric": [
+      344
+    ],
+    "manifold.": [
+      346
+    ],
+    "A": [
+      347
+    ],
+    "nonlinear": [
+      349
+    ],
+    "closure": [
+      350
+    ],
+    "further": [
+      351
+    ],
+    "illustrates": [
+      352
+    ],
+    "mode": [
+      355
+    ],
+    "initially": [
+      357
+    ],
+    "grow": [
+      358
+    ],
+    "above": [
+      359
+    ],
+    "its": [
+      360
+    ],
+    "subsequently": [
+      364
+    ],
+    "decay": [
+      365
+    ],
+    "shared": [
+      368
+    ],
+    "readiness": [
+      369
+    ],
+    "depleted;": [
+      371
+    ],
+    "therefore": [
+      375
+    ],
+    "do": [
+      376
+    ],
+    "not": [
+      377
+    ],
+    "imply": [
+      378
+    ],
+    "stable": [
+      379
+    ],
+    "multimode": [
+      380
+    ],
+    "coexistence.": [
+      381
+    ],
+    "framework": [
+      383
+    ],
+    "qualitative": [
+      385
+    ],
+    "testable": [
+      387
+    ],
+    "hypotheses": [
+      388
+    ],
+    "concerning": [
+      389
+    ],
+    "how": [
+      390
+    ],
+    "allocation": [
+      392
+    ],
+    "communication": [
+      394
+    ],
+    "conditions": [
+      395
+    ],
+    "shape": [
+      396
+    ],
+    "onset": [
+      398
+    ],
+    "modal": [
+      400
+    ],
+    "composition": [
+      401
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-14T0502Z",
+    "discovered_on": "2026-12-14",
+    "source": "openalex",
+    "facet": "F2",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22generative+AI%22+OR+%22generative+artificial+intelligence%22+OR+%22AI+assistant%22+OR+%22AI+adoption%22+OR+%22human-AI+collaboration%22+OR+%22algorithmic+management%22+OR+%22generative+KI%22+OR+%22k%C3%BCnstliche+Intelligenz%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-30%2Cto_publication_date%3A2026-12-14%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "unclear",
+      "facet": "met",
+      "impact": "unclear",
+      "digital_lever": "unclear"
+    },
+    "facets": [
+      "F2"
+    ],
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Consider inclusion",
+    "reason": "This is a theoretical network model, with no empirical sample, of how opinions and activity around LLM-based AI assistants start to spread among employees during an enterprise rollout. It asks how the allocation of AI access (hub-first, random or periphery-first licensing under a fixed budget) and peer communication shape the onset of that activation. Facet F2 (AI in knowledge work) is clearly met, and theory contributions are in scope. Allocating licenses and access is a property of the provided digital workplace, and the remedy test therefore points to the workplace, not to leadership or HR. Three criteria stay open, as in screening. Work context is only implied, because employees are modelled abstractly with no stated kind of work. Impact is not clearly psychological, performance-related or usage-related, since it concerns collective opinion activation and activity through AI channels, which reads at most as an adoption or usage proxy. The digital lever (access allocation) is plausible but is not tied to a stress, well-being or usage outcome. The reviewer should decide whether this abstract model of opinion dynamics counts as an effect on employees. No caution applies, because there is no sample, region or industry."
+  },
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

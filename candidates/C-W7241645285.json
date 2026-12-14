@@ -1,0 +1,592 @@
+{
+  "id": "C-W7241645285",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7241645285",
+  "title": "Exploring Human-AI Collaboration in Intelligent Manufacturing Systems",
+  "authors": [
+    "Bella Pertiwi Miller",
+    "Daniel Wilson",
+    "Tane Williams"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-11-30",
+  "type": "article",
+  "language": "en",
+  "doi": "10.33050/italic.v5i1.1289",
+  "url": "https://doi.org/10.33050/italic.v5i1.1289",
+  "found_on": "International Transactions on Artificial Intelligence (ITALIC)",
+  "abstract_inverted_index": {
+    "The": [
+      0,
+      91,
+      113
+    ],
+    "increasing": [
+      1
+    ],
+    "adoption": [
+      2
+    ],
+    "of": [
+      3,
+      36,
+      196
+    ],
+    "Artificial": [
+      4
+    ],
+    "Intelligence": [
+      5
+    ],
+    "(AI)": [
+      6
+    ],
+    "in": [
+      7,
+      70,
+      87,
+      172,
+      182,
+      225
+    ],
+    "intelligent": [
+      8,
+      71,
+      183,
+      226
+    ],
+    "manufacturing": [
+      9,
+      51,
+      72,
+      89,
+      184,
+      227
+    ],
+    "systems": [
+      10,
+      132
+    ],
+    "is": [
+      11
+    ],
+    "transforming": [
+      12
+    ],
+    "how": [
+      13,
+      50
+    ],
+    "employees,": [
+      14
+    ],
+    "engineers,": [
+      15
+    ],
+    "and": [
+      16,
+      20,
+      29,
+      42,
+      54,
+      58,
+      63,
+      110,
+      125,
+      137,
+      152,
+      170,
+      213,
+      222
+    ],
+    "managers": [
+      17
+    ],
+    "perform": [
+      18
+    ],
+    "tasks": [
+      19
+    ],
+    "make": [
+      21
+    ],
+    "operational": [
+      22,
+      121
+    ],
+    "decisions,": [
+      23,
+      169
+    ],
+    "yet": [
+      24
+    ],
+    "effective": [
+      25,
+      68,
+      140
+    ],
+    "collaboration": [
+      26,
+      57,
+      69,
+      118,
+      141,
+      181,
+      224
+    ],
+    "between": [
+      27
+    ],
+    "humans": [
+      28
+    ],
+    "AI": [
+      30,
+      131,
+      204,
+      216
+    ],
+    "remains": [
+      31
+    ],
+    "challenging": [
+      32
+    ],
+    "due": [
+      33
+    ],
+    "to": [
+      34,
+      48,
+      59,
+      99,
+      104,
+      127,
+      177,
+      201,
+      218
+    ],
+    "issues": [
+      35
+    ],
+    "trust,": [
+      37,
+      107
+    ],
+    "role": [
+      38,
+      150
+    ],
+    "adaptation,": [
+      39
+    ],
+    "decision": [
+      40
+    ],
+    "autonomy,": [
+      41
+    ],
+    "human": [
+      43,
+      64,
+      145,
+      197,
+      211
+    ],
+    "oversight.": [
+      44
+    ],
+    "This": [
+      45
+    ],
+    "study": [
+      46,
+      77
+    ],
+    "aims": [
+      47
+    ],
+    "explore": [
+      49
+    ],
+    "professionals": [
+      52,
+      85
+    ],
+    "experience": [
+      53
+    ],
+    "perceive": [
+      55
+    ],
+    "human-AI": [
+      56,
+      105,
+      117
+    ],
+    "identify": [
+      60,
+      100
+    ],
+    "the": [
+      61
+    ],
+    "organizational": [
+      62,
+      153
+    ],
+    "factors": [
+      65
+    ],
+    "that": [
+      66,
+      116
+    ],
+    "influence": [
+      67
+    ],
+    "environments.": [
+      73
+    ],
+    "A": [
+      74
+    ],
+    "qualitative": [
+      75
+    ],
+    "case": [
+      76
+    ],
+    "approach": [
+      78
+    ],
+    "was": [
+      79
+    ],
+    "employed": [
+      80
+    ],
+    "using": [
+      81
+    ],
+    "semi-structured": [
+      82
+    ],
+    "interviews": [
+      83
+    ],
+    "with": [
+      84
+    ],
+    "involved": [
+      86
+    ],
+    "AI-supported": [
+      88
+    ],
+    "activities.": [
+      90
+    ],
+    "collected": [
+      92
+    ],
+    "data": [
+      93
+    ],
+    "were": [
+      94
+    ],
+    "analyzed": [
+      95
+    ],
+    "through": [
+      96
+    ],
+    "thematic": [
+      97
+    ],
+    "analysis": [
+      98
+    ],
+    "recurring": [
+      101
+    ],
+    "patterns": [
+      102
+    ],
+    "related": [
+      103
+    ],
+    "interaction,": [
+      106
+    ],
+    "responsibility,": [
+      108
+    ],
+    "decision-making,": [
+      109,
+      122
+    ],
+    "workplace": [
+      111
+    ],
+    "adaptation.": [
+      112
+    ],
+    "findings": [
+      114
+    ],
+    "indicate": [
+      115
+    ],
+    "can": [
+      119
+    ],
+    "improve": [
+      120
+    ],
+    "task": [
+      123
+    ],
+    "efficiency,": [
+      124
+    ],
+    "access": [
+      126
+    ],
+    "data-driven": [
+      128
+    ],
+    "insights": [
+      129
+    ],
+    "when": [
+      130
+    ],
+    "are": [
+      133
+    ],
+    "perceived": [
+      134
+    ],
+    "as": [
+      135,
+      188
+    ],
+    "reliable": [
+      136
+    ],
+    "understandable.": [
+      138
+    ],
+    "However,": [
+      139
+    ],
+    "depends": [
+      142
+    ],
+    "strongly": [
+      143
+    ],
+    "on": [
+      144,
+      162
+    ],
+    "oversight,": [
+      146,
+      212
+    ],
+    "employee": [
+      147,
+      203
+    ],
+    "competence,": [
+      148
+    ],
+    "clear": [
+      149,
+      207
+    ],
+    "allocation,": [
+      151
+    ],
+    "support.": [
+      154
+    ],
+    "Participants": [
+      155
+    ],
+    "also": [
+      156
+    ],
+    "highlighted": [
+      157
+    ],
+    "concerns": [
+      158
+    ],
+    "regarding": [
+      159
+    ],
+    "excessive": [
+      160
+    ],
+    "reliance": [
+      161
+    ],
+    "AI,": [
+      163
+    ],
+    "uncertainty": [
+      164
+    ],
+    "about": [
+      165
+    ],
+    "responsibility": [
+      166
+    ],
+    "for": [
+      167
+    ],
+    "AI-assisted": [
+      168
+    ],
+    "difficulties": [
+      171
+    ],
+    "adapting": [
+      173
+    ],
+    "existing": [
+      174
+    ],
+    "work": [
+      175
+    ],
+    "practices": [
+      176,
+      217
+    ],
+    "AI-enabled": [
+      178
+    ],
+    "processes.": [
+      179
+    ],
+    "Human-AI": [
+      180
+    ],
+    "should": [
+      185
+    ],
+    "be": [
+      186
+    ],
+    "approached": [
+      187
+    ],
+    "a": [
+      189,
+      194
+    ],
+    "complementary": [
+      190
+    ],
+    "relationship": [
+      191
+    ],
+    "rather": [
+      192
+    ],
+    "than": [
+      193
+    ],
+    "replacement": [
+      195
+    ],
+    "capabilities.": [
+      198
+    ],
+    "Organizations": [
+      199
+    ],
+    "need": [
+      200
+    ],
+    "strengthen": [
+      202
+    ],
+    "competencies,": [
+      205
+    ],
+    "establish": [
+      206
+    ],
+    "responsibilities,": [
+      208
+    ],
+    "maintain": [
+      209
+    ],
+    "appropriate": [
+      210
+    ],
+    "develop": [
+      214
+    ],
+    "transparent": [
+      215
+    ],
+    "support": [
+      219
+    ],
+    "effective,": [
+      220
+    ],
+    "trustworthy,": [
+      221
+    ],
+    "sustainable": [
+      223
+    ],
+    "systems.": [
+      228
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-14T0502Z",
+    "discovered_on": "2026-12-14",
+    "source": "openalex",
+    "facet": "F2",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22generative+AI%22+OR+%22generative+artificial+intelligence%22+OR+%22AI+assistant%22+OR+%22AI+adoption%22+OR+%22human-AI+collaboration%22+OR+%22algorithmic+management%22+OR+%22generative+KI%22+OR+%22k%C3%BCnstliche+Intelligenz%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-30%2Cto_publication_date%3A2026-12-14%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "unclear",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "unclear"
+    },
+    "facets": [
+      "F2"
+    ],
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Recommend rejection",
+    "reason": "The study interviews manufacturing professionals about trust, responsibility and role adaptation when working with AI in intelligent manufacturing systems. Two criteria tip it out of scope. On work_context, which screening left unclear, the subject is tied to one industry and to an industry-specific AI system, not to general office or knowledge work. That falls under the single-industry exclusion and the wrong-population signal. On digital_lever, also left unclear, the problems and remedies the abstract names are human oversight, employee AI competence, clear role allocation, responsibility rules and organisational support. By the remedy test these lie in how people and the organisation are managed, not in the provided digital workplace. The F2 facet and the impact criterion are met, but they do not offset this. The single-industry caution does not apply as a reason to keep it, because the subject is industry-specific, not general. The abstract does not name the country of the sample or the number of sites or participants, so the cultural-cohort and narrow-evidence cautions cannot be judged."
+  },
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

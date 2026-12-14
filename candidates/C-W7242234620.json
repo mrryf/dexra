@@ -1,0 +1,646 @@
+{
+  "id": "C-W7242234620",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7242234620",
+  "title": "Strategic Subtraction and the Reverse Bucket List: A Multi domain Behavioral Framework for Mitigating Cognitive Overload, Burnout, and Relational Friction",
+  "authors": [
+    "Imran Rana"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-02",
+  "type": "article",
+  "language": "en",
+  "doi": "10.5281/zenodo.24748202",
+  "url": "https://doi.org/10.5281/zenodo.24748202",
+  "found_on": "Zenodo (CERN European Organization for Nuclear Research)",
+  "abstract_inverted_index": {
+    "Economic": [
+      0
+    ],
+    "volatility,": [
+      1
+    ],
+    "always-on": [
+      2
+    ],
+    "digital": [
+      3
+    ],
+    "work,": [
+      4,
+      197
+    ],
+    "and": [
+      5,
+      23,
+      29,
+      111,
+      137,
+      150,
+      153,
+      156,
+      158,
+      160,
+      167,
+      185,
+      200,
+      218
+    ],
+    "cultural": [
+      6
+    ],
+    "norms": [
+      7
+    ],
+    "that": [
+      8,
+      70,
+      118,
+      220
+    ],
+    "equate": [
+      9
+    ],
+    "progress": [
+      10
+    ],
+    "with": [
+      11
+    ],
+    "constant": [
+      12
+    ],
+    "accumulation": [
+      13
+    ],
+    "have": [
+      14
+    ],
+    "placed": [
+      15
+    ],
+    "unprecedented": [
+      16
+    ],
+    "strain": [
+      17
+    ],
+    "on": [
+      18,
+      127
+    ],
+    "human": [
+      19
+    ],
+    "attention,": [
+      20
+    ],
+    "executive": [
+      21
+    ],
+    "functioning,": [
+      22
+    ],
+    "close": [
+      24
+    ],
+    "relationships.": [
+      25
+    ],
+    "Yet": [
+      26
+    ],
+    "mainstream": [
+      27
+    ],
+    "productivity": [
+      28
+    ],
+    "self-improvement": [
+      30
+    ],
+    "advice": [
+      31
+    ],
+    "remains": [
+      32
+    ],
+    "overwhelmingly": [
+      33
+    ],
+    "additive:": [
+      34
+    ],
+    "when": [
+      35,
+      81
+    ],
+    "people": [
+      36,
+      76
+    ],
+    "feel": [
+      37
+    ],
+    "overwhelmed,": [
+      38
+    ],
+    "they": [
+      39,
+      63
+    ],
+    "are": [
+      40
+    ],
+    "told": [
+      41
+    ],
+    "to": [
+      42,
+      56,
+      83
+    ],
+    "adopt": [
+      43
+    ],
+    "another": [
+      44,
+      47,
+      52
+    ],
+    "habit,": [
+      45
+    ],
+    "download": [
+      46
+    ],
+    "scheduling": [
+      48
+    ],
+    "tool,": [
+      49
+    ],
+    "or": [
+      50,
+      123,
+      227
+    ],
+    "pursue": [
+      51
+    ],
+    "milestone,": [
+      53
+    ],
+    "rarely": [
+      54
+    ],
+    "pausing": [
+      55
+    ],
+    "audit": [
+      57,
+      104
+    ],
+    "the": [
+      58,
+      93,
+      97,
+      140,
+      172,
+      210
+    ],
+    "cumulative": [
+      59
+    ],
+    "drag": [
+      60
+    ],
+    "of": [
+      61,
+      105
+    ],
+    "obligations": [
+      62
+    ],
+    "already": [
+      64
+    ],
+    "carry.": [
+      65
+    ],
+    "Experimental": [
+      66
+    ],
+    "behavioral": [
+      67
+    ],
+    "science": [
+      68
+    ],
+    "suggests": [
+      69
+    ],
+    "this": [
+      71,
+      90
+    ],
+    "reflex": [
+      72
+    ],
+    "is": [
+      73,
+      223
+    ],
+    "not": [
+      74
+    ],
+    "accidental;": [
+      75
+    ],
+    "routinely": [
+      77
+    ],
+    "overlook": [
+      78
+    ],
+    "subtractive": [
+      79
+    ],
+    "solutions": [
+      80
+    ],
+    "trying": [
+      82
+    ],
+    "improve": [
+      84
+    ],
+    "an": [
+      85,
+      175
+    ],
+    "existing": [
+      86
+    ],
+    "system.": [
+      87
+    ],
+    "To": [
+      88
+    ],
+    "address": [
+      89
+    ],
+    "blind": [
+      91
+    ],
+    "spot,": [
+      92
+    ],
+    "present": [
+      94
+    ],
+    "paper": [
+      95,
+      173
+    ],
+    "introduces": [
+      96
+    ],
+    "Reverse": [
+      98,
+      179
+    ],
+    "Bucket": [
+      99,
+      180
+    ],
+    "List": [
+      100,
+      181
+    ],
+    "(RBL)—a": [
+      101
+    ],
+    "structured,": [
+      102
+    ],
+    "recurring": [
+      103
+    ],
+    "commitments,": [
+      106
+    ],
+    "routines,": [
+      107
+    ],
+    "expenses,": [
+      108
+    ],
+    "interpersonal": [
+      109,
+      152
+    ],
+    "expectations,": [
+      110
+    ],
+    "information": [
+      112
+    ],
+    "streams": [
+      113
+    ],
+    "aimed": [
+      114
+    ],
+    "at": [
+      115
+    ],
+    "identifying": [
+      116
+    ],
+    "demands": [
+      117
+    ],
+    "warrant": [
+      119
+    ],
+    "elimination,": [
+      120
+    ],
+    "reduction,": [
+      121
+    ],
+    "delegation,": [
+      122
+    ],
+    "renegotiation.": [
+      124
+    ],
+    "Synthesizing": [
+      125
+    ],
+    "evidence": [
+      126
+    ],
+    "addition": [
+      128
+    ],
+    "bias,": [
+      129
+    ],
+    "cognitive": [
+      130,
+      159
+    ],
+    "load,": [
+      131
+    ],
+    "occupational": [
+      132,
+      149
+    ],
+    "burnout,": [
+      133
+    ],
+    "work–family": [
+      134
+    ],
+    "boundary": [
+      135
+    ],
+    "dynamics,": [
+      136
+    ],
+    "opportunity-cost": [
+      138
+    ],
+    "neglect,": [
+      139
+    ],
+    "framework": [
+      141
+    ],
+    "organizes": [
+      142
+    ],
+    "strategic": [
+      143
+    ],
+    "subtraction": [
+      144
+    ],
+    "across": [
+      145
+    ],
+    "four": [
+      146
+    ],
+    "interdependent": [
+      147
+    ],
+    "domains:": [
+      148
+    ],
+    "career,": [
+      151
+    ],
+    "relational,": [
+      154
+    ],
+    "material": [
+      155
+    ],
+    "financial,": [
+      157
+    ],
+    "attentional.": [
+      161
+    ],
+    "Alongside": [
+      162
+    ],
+    "a": [
+      163,
+      168
+    ],
+    "conceptual": [
+      164
+    ],
+    "pathway": [
+      165
+    ],
+    "model": [
+      166
+    ],
+    "quarterly": [
+      169
+    ],
+    "implementation": [
+      170
+    ],
+    "protocol,": [
+      171
+    ],
+    "proposes": [
+      174
+    ],
+    "initial": [
+      176
+    ],
+    "research": [
+      177
+    ],
+    "instrument—the": [
+      178
+    ],
+    "Assessment": [
+      182
+    ],
+    "Instrument": [
+      183
+    ],
+    "(RBL-AI)": [
+      184
+    ],
+    "illustrates": [
+      186
+    ],
+    "cross-contextual": [
+      187
+    ],
+    "application": [
+      188
+    ],
+    "through": [
+      189
+    ],
+    "three": [
+      190
+    ],
+    "composite": [
+      191
+    ],
+    "vignettes": [
+      192
+    ],
+    "spanning": [
+      193
+    ],
+    "digitally": [
+      194
+    ],
+    "intensive": [
+      195
+    ],
+    "knowledge": [
+      196
+    ],
+    "multigenerational": [
+      198
+    ],
+    "households,": [
+      199
+    ],
+    "economically": [
+      201
+    ],
+    "constrained": [
+      202
+    ],
+    "early-career": [
+      203
+    ],
+    "settings.": [
+      204
+    ],
+    "Rather": [
+      205
+    ],
+    "than": [
+      206
+    ],
+    "advocating": [
+      207
+    ],
+    "indiscriminate": [
+      208
+    ],
+    "withdrawal,": [
+      209
+    ],
+    "RBL": [
+      211
+    ],
+    "distinguishes": [
+      212
+    ],
+    "non-negotiable": [
+      213
+    ],
+    "duties": [
+      214
+    ],
+    "from": [
+      215
+    ],
+    "avoidable": [
+      216
+    ],
+    "burdens": [
+      217
+    ],
+    "emphasizes": [
+      219
+    ],
+    "empirical": [
+      221
+    ],
+    "validation": [
+      222
+    ],
+    "needed": [
+      224
+    ],
+    "before": [
+      225
+    ],
+    "clinical": [
+      226
+    ],
+    "organizational": [
+      228
+    ],
+    "adoption.": [
+      229
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-14T0502Z",
+    "discovered_on": "2026-12-14",
+    "source": "openalex",
+    "facet": "F1",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22digital+workplace%22+OR+%22digital+work%22+OR+%22digitalization+of+work%22+OR+%22workplace+digitalization%22+OR+%22workplace+digitization%22+OR+%22digital+employee+experience%22+OR+%22digitaler+Arbeitsplatz%22+OR+%22digitale+Arbeit%22+OR+%22Digitalisierung+der+Arbeit%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-30%2Cto_publication_date%3A2026-12-14%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "unclear",
+      "facet": "not_met",
+      "impact": "unclear",
+      "digital_lever": "not_met"
+    },
+    "facets": [],
+    "exclusion_signals": [],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

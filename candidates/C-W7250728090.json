@@ -1,0 +1,685 @@
+{
+  "id": "C-W7250728090",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7250728090",
+  "title": "Strategi Digital Competency Bagi Para Digital Freelancer di Kota Bandung: Analisis SWOT",
+  "authors": [
+    "Siska Ayudia Adiyanti",
+    "Granit Agustina",
+    "Gunawan Gunawan",
+    "Galuh Boga Kuswara"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-12",
+  "type": "article",
+  "language": "en",
+  "doi": "10.59841/excellence.v4i4.4577",
+  "url": "https://doi.org/10.59841/excellence.v4i4.4577",
+  "found_on": "Journal Economic Excellence Ibnu Sina",
+  "abstract_inverted_index": {
+    "The": [
+      0
+    ],
+    "rapid": [
+      1,
+      168
+    ],
+    "expansion": [
+      2
+    ],
+    "of": [
+      3,
+      24,
+      201
+    ],
+    "the": [
+      4,
+      10
+    ],
+    "global": [
+      5,
+      192
+    ],
+    "digital": [
+      6,
+      18,
+      74,
+      78,
+      100
+    ],
+    "economy": [
+      7,
+      47
+    ],
+    "has": [
+      8
+    ],
+    "accelerated": [
+      9
+    ],
+    "shift": [
+      11
+    ],
+    "toward": [
+      12
+    ],
+    "decentralized": [
+      13
+    ],
+    "remote": [
+      14,
+      197
+    ],
+    "work,": [
+      15
+    ],
+    "positioning": [
+      16
+    ],
+    "self-directed": [
+      17,
+      174
+    ],
+    "capabilities": [
+      19
+    ],
+    "as": [
+      20,
+      36,
+      180
+    ],
+    "a": [
+      21,
+      37,
+      83
+    ],
+    "decisive": [
+      22
+    ],
+    "determinant": [
+      23
+    ],
+    "career": [
+      25
+    ],
+    "sustainability": [
+      26
+    ],
+    "for": [
+      27,
+      77,
+      195
+    ],
+    "independent": [
+      28
+    ],
+    "knowledge": [
+      29
+    ],
+    "workers.": [
+      30
+    ],
+    "Although": [
+      31
+    ],
+    "Bandung": [
+      32
+    ],
+    "is": [
+      33
+    ],
+    "widely": [
+      34
+    ],
+    "recognized": [
+      35
+    ],
+    "vibrant": [
+      38
+    ],
+    "creative": [
+      39,
+      46
+    ],
+    "hub,": [
+      40
+    ],
+    "existing": [
+      41
+    ],
+    "studies": [
+      42
+    ],
+    "primarily": [
+      43
+    ],
+    "examine": [
+      44
+    ],
+    "macro-level": [
+      45
+    ],
+    "policies": [
+      48
+    ],
+    "or": [
+      49
+    ],
+    "general": [
+      50
+    ],
+    "gig-worker": [
+      51
+    ],
+    "precarity,": [
+      52
+    ],
+    "leaving": [
+      53
+    ],
+    "an": [
+      54,
+      223
+    ],
+    "empirical": [
+      55
+    ],
+    "gap": [
+      56
+    ],
+    "in": [
+      57,
+      80,
+      215
+    ],
+    "individual-level": [
+      58
+    ],
+    "strategic": [
+      59,
+      69
+    ],
+    "competency": [
+      60,
+      75
+    ],
+    "modeling.": [
+      61
+    ],
+    "This": [
+      62
+    ],
+    "study": [
+      63
+    ],
+    "systematically": [
+      64
+    ],
+    "maps": [
+      65
+    ],
+    "internal": [
+      66,
+      177
+    ],
+    "and": [
+      67,
+      109,
+      135,
+      145,
+      159,
+      173,
+      183,
+      204,
+      236
+    ],
+    "external": [
+      68
+    ],
+    "factors": [
+      70
+    ],
+    "to": [
+      71,
+      102,
+      221
+    ],
+    "formulate": [
+      72
+    ],
+    "actionable": [
+      73
+    ],
+    "strategies": [
+      76
+    ],
+    "freelancers": [
+      79,
+      101
+    ],
+    "Bandung.": [
+      81
+    ],
+    "Employing": [
+      82
+    ],
+    "convergent": [
+      84
+    ],
+    "parallel": [
+      85
+    ],
+    "mixed-methods": [
+      86
+    ],
+    "design,": [
+      87
+    ],
+    "quantitative": [
+      88
+    ],
+    "survey": [
+      89
+    ],
+    "data": [
+      90
+    ],
+    "were": [
+      91,
+      137
+    ],
+    "collected": [
+      92
+    ],
+    "via": [
+      93,
+      139
+    ],
+    "criterion-based": [
+      94
+    ],
+    "purposive": [
+      95
+    ],
+    "sampling": [
+      96,
+      129
+    ],
+    "from": [
+      97
+    ],
+    "30": [
+      98
+    ],
+    "active": [
+      99
+    ],
+    "construct": [
+      103
+    ],
+    "Internal": [
+      104
+    ],
+    "Factor": [
+      105,
+      111
+    ],
+    "Analysis": [
+      106,
+      112
+    ],
+    "Summary": [
+      107,
+      113
+    ],
+    "(IFAS)": [
+      108
+    ],
+    "External": [
+      110
+    ],
+    "(EFAS)": [
+      114
+    ],
+    "matrices,": [
+      115
+    ],
+    "complemented": [
+      116
+    ],
+    "by": [
+      117
+    ],
+    "qualitative": [
+      118,
+      152
+    ],
+    "semi-structured": [
+      119
+    ],
+    "interviews": [
+      120
+    ],
+    "with": [
+      121
+    ],
+    "10": [
+      122
+    ],
+    "key": [
+      123
+    ],
+    "informants": [
+      124
+    ],
+    "selected": [
+      125
+    ],
+    "through": [
+      126,
+      156
+    ],
+    "maximum-variation": [
+      127
+    ],
+    "theoretical": [
+      128
+    ],
+    "until": [
+      130
+    ],
+    "thematic": [
+      131
+    ],
+    "saturation.": [
+      132
+    ],
+    "Instrument": [
+      133
+    ],
+    "validity": [
+      134
+    ],
+    "reliability": [
+      136
+    ],
+    "verified": [
+      138
+    ],
+    "Pearson": [
+      140
+    ],
+    "correlation": [
+      141
+    ],
+    "(r": [
+      142
+    ],
+    ">": [
+      143
+    ],
+    "0.361)": [
+      144
+    ],
+    "Cronbach's": [
+      146
+    ],
+    "Alpha": [
+      147
+    ],
+    "(α": [
+      148
+    ],
+    "≥": [
+      149
+    ],
+    "0.70),": [
+      150
+    ],
+    "while": [
+      151
+    ],
+    "rigor": [
+      153
+    ],
+    "was": [
+      154
+    ],
+    "maintained": [
+      155
+    ],
+    "methodological": [
+      157
+    ],
+    "triangulation": [
+      158
+    ],
+    "member": [
+      160
+    ],
+    "checking.": [
+      161
+    ],
+    "Results": [
+      162
+    ],
+    "indicate": [
+      163
+    ],
+    "that": [
+      164
+    ],
+    "technical": [
+      165
+    ],
+    "software": [
+      166
+    ],
+    "mastery,": [
+      167
+    ],
+    "generative": [
+      169
+    ],
+    "artificial": [
+      170
+    ],
+    "intelligence": [
+      171
+    ],
+    "adaptation,": [
+      172
+    ],
+    "upskilling": [
+      175
+    ],
+    "outweigh": [
+      176
+    ],
+    "vulnerabilities": [
+      178
+    ],
+    "such": [
+      179
+    ],
+    "cognitive": [
+      181
+    ],
+    "burnout": [
+      182
+    ],
+    "informal": [
+      184
+    ],
+    "negotiation": [
+      185
+    ],
+    "habits": [
+      186
+    ],
+    "(IFAS": [
+      187
+    ],
+    "=": [
+      188,
+      208
+    ],
+    "2.96),": [
+      189
+    ],
+    "whereas": [
+      190
+    ],
+    "strong": [
+      191
+    ],
+    "corporate": [
+      193
+    ],
+    "demand": [
+      194
+    ],
+    "specialized": [
+      196
+    ],
+    "talent": [
+      198
+    ],
+    "surpasses": [
+      199
+    ],
+    "threats": [
+      200
+    ],
+    "task": [
+      202
+    ],
+    "automation": [
+      203
+    ],
+    "platform": [
+      205
+    ],
+    "dependency": [
+      206
+    ],
+    "(EFAS": [
+      207
+    ],
+    "2.97).": [
+      209
+    ],
+    "Positioned": [
+      210
+    ],
+    "at": [
+      211
+    ],
+    "coordinates": [
+      212
+    ],
+    "(+1.50;": [
+      213
+    ],
+    "+1.61)": [
+      214
+    ],
+    "Quadrant": [
+      216
+    ],
+    "I,": [
+      217
+    ],
+    "practitioners": [
+      218
+    ],
+    "are": [
+      219
+    ],
+    "advised": [
+      220
+    ],
+    "execute": [
+      222
+    ],
+    "Aggressive": [
+      224
+    ],
+    "Growth": [
+      225
+    ],
+    "Strategy": [
+      226
+    ],
+    "centered": [
+      227
+    ],
+    "on": [
+      228
+    ],
+    "AI-integrated": [
+      229
+    ],
+    "hybrid": [
+      230
+    ],
+    "upskilling,": [
+      231
+    ],
+    "direct": [
+      232
+    ],
+    "off-platform": [
+      233
+    ],
+    "client": [
+      234
+    ],
+    "pipelines,": [
+      235
+    ],
+    "collaborative": [
+      237
+    ],
+    "micro-agency": [
+      238
+    ],
+    "networks.": [
+      239
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-14T0502Z",
+    "discovered_on": "2026-12-14",
+    "source": "openalex",
+    "facet": "F2",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22generative+AI%22+OR+%22generative+artificial+intelligence%22+OR+%22AI+assistant%22+OR+%22AI+adoption%22+OR+%22human-AI+collaboration%22+OR+%22algorithmic+management%22+OR+%22generative+KI%22+OR+%22k%C3%BCnstliche+Intelligenz%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-30%2Cto_publication_date%3A2026-12-14%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "unclear",
+      "facet": "met",
+      "impact": "unclear",
+      "digital_lever": "unclear"
+    },
+    "facets": [
+      "F2",
+      "F5"
+    ],
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Recommend rejection",
+    "reason": "The study uses a SWOT analysis to build a strategy for digital competency among 30 freelancers in Bandung, backed by 10 interviews. It examines independent gig workers rather than employees, and its outcome is career strategy, not a psychological, performance or usage effect of the provided digital workplace. This leaves work_context, impact and digital_lever unclear at screening, and the abstract does not settle them in the study's favour. The remedy test tips the verdict. The advised remedies are personal upskilling, direct off-platform client pipelines and micro-agency networks. These are personal development and self-organisation, so they lie outside the provided digital workplace. Cautions: (1) Cultural cohort applies, because the sample is from Indonesia, outside Europe and North America. (2) Narrow evidence applies, because the study covers one site (Bandung) with a very small sample of 30 survey respondents. Under the scope rule, both together are a further ground for rejection."
+  },
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

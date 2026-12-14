@@ -1,0 +1,559 @@
+{
+  "id": "C-W7242000409",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7242000409",
+  "title": "Digital Exclusion and Social Sustainability: A Conceptual Perspective on QR Code Ordering in Restaurants",
+  "authors": [
+    "Shun‐Hsing Chen"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-01",
+  "type": "article",
+  "language": "en",
+  "doi": "10.3390/su182312277",
+  "url": "https://doi.org/10.3390/su182312277",
+  "found_on": "Sustainability",
+  "abstract_inverted_index": {
+    "QR": [
+      0,
+      136
+    ],
+    "code": [
+      1,
+      137
+    ],
+    "ordering": [
+      2,
+      24,
+      138
+    ],
+    "has": [
+      3,
+      55
+    ],
+    "become": [
+      4
+    ],
+    "increasingly": [
+      5
+    ],
+    "common": [
+      6
+    ],
+    "in": [
+      7,
+      69,
+      122,
+      212
+    ],
+    "restaurants,": [
+      8
+    ],
+    "where": [
+      9
+    ],
+    "it": [
+      10
+    ],
+    "can": [
+      11
+    ],
+    "streamline": [
+      12
+    ],
+    "transactions": [
+      13
+    ],
+    "and": [
+      14,
+      31,
+      49,
+      66,
+      87,
+      94,
+      105,
+      115,
+      165,
+      182
+    ],
+    "reduce": [
+      15
+    ],
+    "some": [
+      16
+    ],
+    "operating": [
+      17
+    ],
+    "costs.": [
+      18
+    ],
+    "However,": [
+      19
+    ],
+    "relying": [
+      20
+    ],
+    "heavily": [
+      21
+    ],
+    "on": [
+      22,
+      100
+    ],
+    "digital": [
+      23,
+      36,
+      60,
+      109,
+      150,
+      158
+    ],
+    "may": [
+      25,
+      133
+    ],
+    "create": [
+      26
+    ],
+    "difficulties": [
+      27,
+      131
+    ],
+    "for": [
+      28
+    ],
+    "older": [
+      29,
+      111
+    ],
+    "adults": [
+      30
+    ],
+    "other": [
+      32
+    ],
+    "customers": [
+      33
+    ],
+    "with": [
+      34,
+      197
+    ],
+    "limited": [
+      35
+    ],
+    "skills": [
+      37
+    ],
+    "or": [
+      38,
+      142
+    ],
+    "access": [
+      39
+    ],
+    "to": [
+      40,
+      58,
+      63,
+      127,
+      187,
+      189
+    ],
+    "suitable": [
+      41
+    ],
+    "devices.": [
+      42
+    ],
+    "Previous": [
+      43
+    ],
+    "studies": [
+      44
+    ],
+    "have": [
+      45
+    ],
+    "examined": [
+      46
+    ],
+    "technology": [
+      47
+    ],
+    "acceptance": [
+      48
+    ],
+    "self-service": [
+      50,
+      113
+    ],
+    "technologies,": [
+      51,
+      114
+    ],
+    "but": [
+      52,
+      160
+    ],
+    "less": [
+      53
+    ],
+    "attention": [
+      54
+    ],
+    "been": [
+      56
+    ],
+    "paid": [
+      57
+    ],
+    "how": [
+      59
+    ],
+    "exclusion": [
+      61,
+      151
+    ],
+    "relates": [
+      62
+    ],
+    "consumer": [
+      64,
+      195
+    ],
+    "vulnerability": [
+      65,
+      196
+    ],
+    "social": [
+      67,
+      81,
+      84,
+      89,
+      198
+    ],
+    "sustainability": [
+      68
+    ],
+    "restaurant": [
+      70,
+      213
+    ],
+    "services.": [
+      71
+    ],
+    "This": [
+      72
+    ],
+    "review": [
+      73,
+      104,
+      147,
+      201
+    ],
+    "examines": [
+      74
+    ],
+    "these": [
+      75
+    ],
+    "issues": [
+      76
+    ],
+    "through": [
+      77
+    ],
+    "the": [
+      78,
+      88,
+      129,
+      140,
+      203
+    ],
+    "perspectives": [
+      79
+    ],
+    "of": [
+      80,
+      91,
+      108,
+      205
+    ],
+    "sustainability,": [
+      82,
+      199
+    ],
+    "corporate": [
+      83
+    ],
+    "responsibility": [
+      85
+    ],
+    "(CSR),": [
+      86
+    ],
+    "dimension": [
+      90
+    ],
+    "environmental,": [
+      92
+    ],
+    "social,": [
+      93
+    ],
+    "governance": [
+      95
+    ],
+    "(ESG)": [
+      96
+    ],
+    "principles.": [
+      97
+    ],
+    "It": [
+      98,
+      168
+    ],
+    "draws": [
+      99
+    ],
+    "a": [
+      101
+    ],
+    "structured": [
+      102
+    ],
+    "literature": [
+      103
+    ],
+    "conceptual": [
+      106
+    ],
+    "analysis": [
+      107
+    ],
+    "exclusion,": [
+      110
+    ],
+    "consumers,": [
+      112
+    ],
+    "sustainable": [
+      116
+    ],
+    "service": [
+      117,
+      144,
+      163,
+      176,
+      180,
+      207
+    ],
+    "management.": [
+      118,
+      214
+    ],
+    "A": [
+      119
+    ],
+    "media-reported": [
+      120
+    ],
+    "incident": [
+      121
+    ],
+    "Taiwan": [
+      123
+    ],
+    "is": [
+      124,
+      152
+    ],
+    "also": [
+      125,
+      161
+    ],
+    "used": [
+      126
+    ],
+    "illustrate": [
+      128
+    ],
+    "potential": [
+      130
+    ],
+    "that": [
+      132,
+      149
+    ],
+    "arise": [
+      134
+    ],
+    "when": [
+      135
+    ],
+    "becomes": [
+      139
+    ],
+    "primary": [
+      141
+    ],
+    "exclusive": [
+      143
+    ],
+    "channel.": [
+      145
+    ],
+    "The": [
+      146
+    ],
+    "suggests": [
+      148
+    ],
+    "shaped": [
+      153
+    ],
+    "not": [
+      154
+    ],
+    "only": [
+      155
+    ],
+    "by": [
+      156,
+      162
+    ],
+    "individual": [
+      157
+    ],
+    "capabilities": [
+      159
+    ],
+    "design": [
+      164
+    ],
+    "organizational": [
+      166
+    ],
+    "practices.": [
+      167
+    ],
+    "discusses": [
+      169
+    ],
+    "several": [
+      170
+    ],
+    "management": [
+      171
+    ],
+    "measures,": [
+      172
+    ],
+    "including": [
+      173
+    ],
+    "maintaining": [
+      174
+    ],
+    "staff-assisted": [
+      175
+    ],
+    "alternatives,": [
+      177
+    ],
+    "adopting": [
+      178
+    ],
+    "age-friendly": [
+      179
+    ],
+    "procedures,": [
+      181
+    ],
+    "improving": [
+      183
+    ],
+    "frontline": [
+      184
+    ],
+    "employees’": [
+      185
+    ],
+    "ability": [
+      186
+    ],
+    "respond": [
+      188
+    ],
+    "different": [
+      190
+    ],
+    "customer": [
+      191
+    ],
+    "needs.": [
+      192
+    ],
+    "By": [
+      193
+    ],
+    "linking": [
+      194
+    ],
+    "this": [
+      200
+    ],
+    "highlights": [
+      202
+    ],
+    "importance": [
+      204
+    ],
+    "considering": [
+      206
+    ],
+    "accessibility": [
+      208
+    ],
+    "alongside": [
+      209
+    ],
+    "operational": [
+      210
+    ],
+    "efficiency": [
+      211
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-14T0502Z",
+    "discovered_on": "2026-12-14",
+    "source": "openalex",
+    "facet": "F5",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22digital+literacy%22+OR+%22digital+skills%22+OR+%22digital+competence%22+OR+%22employee+training%22+OR+%22technology+acceptance%22+OR+%22technology+adoption%22+OR+%22knowledge+management%22+OR+intranet+OR+%22digitale+Kompetenz%22+OR+%22digitale+Kompetenzen%22+OR+Wissensmanagement%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-30%2Cto_publication_date%3A2026-12-14%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "not_met",
+      "facet": "not_met",
+      "impact": "not_met",
+      "digital_lever": "not_met"
+    },
+    "facets": [],
+    "exclusion_signals": [],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

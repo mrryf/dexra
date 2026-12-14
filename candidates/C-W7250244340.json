@@ -1,0 +1,659 @@
+{
+  "id": "C-W7250244340",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7250244340",
+  "title": "The Effects of Digital Platform Utilization, Pedagogical Competence, and Work Climate on Teacher Performance in Public Elementary Schools of Banding Agung",
+  "authors": [
+    "Eka Melia",
+    "Yulita Pujilestari",
+    "Sugiyanto Sugiyanto"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-11-30",
+  "type": "article",
+  "language": "en",
+  "doi": "10.61132/greeninflation.v3i4.790",
+  "url": "https://doi.org/10.61132/greeninflation.v3i4.790",
+  "found_on": "Green Inflation: International Journal of Management and Strategic Business Leadership",
+  "abstract_inverted_index": {
+    "Teacher": [
+      0
+    ],
+    "performance": [
+      1,
+      121,
+      183,
+      209
+    ],
+    "is": [
+      2,
+      189
+    ],
+    "an": [
+      3,
+      161
+    ],
+    "indicator": [
+      4
+    ],
+    "of": [
+      5,
+      36,
+      163,
+      174,
+      182
+    ],
+    "educational": [
+      6
+    ],
+    "quality.": [
+      7
+    ],
+    "However,": [
+      8
+    ],
+    "preliminary": [
+      9
+    ],
+    "observations": [
+      10
+    ],
+    "in": [
+      11,
+      20,
+      98,
+      245
+    ],
+    "elementary": [
+      12
+    ],
+    "schools": [
+      13
+    ],
+    "across": [
+      14
+    ],
+    "Banding": [
+      15
+    ],
+    "Agung": [
+      16
+    ],
+    "Sub-District": [
+      17
+    ],
+    "revealed": [
+      18
+    ],
+    "weaknesses": [
+      19
+    ],
+    "accountability,": [
+      21
+    ],
+    "initiative,": [
+      22,
+      242
+    ],
+    "integrity,": [
+      23
+    ],
+    "punctuality,": [
+      24
+    ],
+    "and": [
+      25,
+      33,
+      42,
+      61,
+      80,
+      116,
+      133,
+      165,
+      217,
+      224,
+      234,
+      243
+    ],
+    "work": [
+      26
+    ],
+    "effectiveness.": [
+      27
+    ],
+    "This": [
+      28
+    ],
+    "study": [
+      29
+    ],
+    "examined": [
+      30
+    ],
+    "the": [
+      31,
+      62,
+      153,
+      178,
+      186,
+      194,
+      200
+    ],
+    "individual": [
+      32
+    ],
+    "simultaneous": [
+      34
+    ],
+    "effects": [
+      35
+    ],
+    "digital": [
+      37,
+      110,
+      212,
+      229
+    ],
+    "platform": [
+      38,
+      111,
+      197
+    ],
+    "utilization,": [
+      39
+    ],
+    "pedagogical": [
+      40,
+      215
+    ],
+    "competence,": [
+      41,
+      216
+    ],
+    "workplace": [
+      43,
+      144,
+      221
+    ],
+    "climate": [
+      44,
+      145
+    ],
+    "on": [
+      45,
+      119
+    ],
+    "teacher": [
+      46,
+      120,
+      158,
+      208
+    ],
+    "performance.": [
+      47
+    ],
+    "A": [
+      48
+    ],
+    "quantitative": [
+      49
+    ],
+    "associative": [
+      50
+    ],
+    "approach": [
+      51
+    ],
+    "involved": [
+      52
+    ],
+    "157": [
+      53
+    ],
+    "civil": [
+      54
+    ],
+    "servant": [
+      55
+    ],
+    "teachers.": [
+      56
+    ],
+    "Using": [
+      57
+    ],
+    "simple": [
+      58
+    ],
+    "random": [
+      59
+    ],
+    "sampling": [
+      60
+    ],
+    "Slovin": [
+      63
+    ],
+    "formula,": [
+      64
+    ],
+    "113": [
+      65
+    ],
+    "teachers": [
+      66
+    ],
+    "were": [
+      67,
+      70,
+      92
+    ],
+    "selected.": [
+      68
+    ],
+    "Data": [
+      69
+    ],
+    "collected": [
+      71
+    ],
+    "through": [
+      72
+    ],
+    "a": [
+      73,
+      114,
+      131,
+      166,
+      219
+    ],
+    "five-point": [
+      74
+    ],
+    "Likert": [
+      75
+    ],
+    "questionnaire,": [
+      76
+    ],
+    "which": [
+      77
+    ],
+    "demonstrated": [
+      78
+    ],
+    "validity": [
+      79
+    ],
+    "reliability,": [
+      81
+    ],
+    "with": [
+      82,
+      160,
+      191
+    ],
+    "Cronbach’s": [
+      83
+    ],
+    "Alpha": [
+      84
+    ],
+    "coefficients": [
+      85
+    ],
+    "ranging": [
+      86
+    ],
+    "from": [
+      87
+    ],
+    "0.949": [
+      88
+    ],
+    "to": [
+      89
+    ],
+    "0.962.": [
+      90
+    ],
+    "Responses": [
+      91
+    ],
+    "analyzed": [
+      93
+    ],
+    "using": [
+      94
+    ],
+    "multiple": [
+      95
+    ],
+    "linear": [
+      96
+    ],
+    "regression": [
+      97
+    ],
+    "SPSS": [
+      99
+    ],
+    "version": [
+      100
+    ],
+    "27": [
+      101
+    ],
+    "after": [
+      102
+    ],
+    "classical": [
+      103
+    ],
+    "assumption": [
+      104
+    ],
+    "testing.": [
+      105
+    ],
+    "The": [
+      106,
+      171
+    ],
+    "results": [
+      107
+    ],
+    "showed": [
+      108
+    ],
+    "that": [
+      109,
+      177,
+      206,
+      237
+    ],
+    "utilization": [
+      112,
+      198
+    ],
+    "had": [
+      113,
+      130
+    ],
+    "positive": [
+      115,
+      132
+    ],
+    "significant": [
+      117,
+      134
+    ],
+    "effect": [
+      118,
+      135
+    ],
+    "(t": [
+      122,
+      136,
+      146
+    ],
+    "=": [
+      123,
+      126,
+      137,
+      140,
+      147,
+      150
+    ],
+    "9.265;": [
+      124
+    ],
+    "β": [
+      125,
+      139,
+      149
+    ],
+    "0.529).": [
+      127
+    ],
+    "Pedagogical": [
+      128
+    ],
+    "competence": [
+      129
+    ],
+    "8.044;": [
+      138
+    ],
+    "0.461),": [
+      141
+    ],
+    "as": [
+      142
+    ],
+    "did": [
+      143
+    ],
+    "7.261;": [
+      148
+    ],
+    "0.416).": [
+      151
+    ],
+    "Simultaneously,": [
+      152
+    ],
+    "three": [
+      154
+    ],
+    "variables": [
+      155
+    ],
+    "significantly": [
+      156
+    ],
+    "explained": [
+      157
+    ],
+    "performance,": [
+      159
+    ],
+    "F-statistic": [
+      162
+    ],
+    "65.908": [
+      164
+    ],
+    "significance": [
+      167
+    ],
+    "value": [
+      168
+    ],
+    "below": [
+      169
+    ],
+    "0.001.": [
+      170
+    ],
+    "Adjusted": [
+      172
+    ],
+    "R²": [
+      173
+    ],
+    "0.635": [
+      175
+    ],
+    "indicates": [
+      176
+    ],
+    "model": [
+      179
+    ],
+    "explains": [
+      180
+    ],
+    "63.5%": [
+      181
+    ],
+    "variation,": [
+      184
+    ],
+    "while": [
+      185
+    ],
+    "remaining": [
+      187
+    ],
+    "36.5%": [
+      188
+    ],
+    "associated": [
+      190
+    ],
+    "factors": [
+      192
+    ],
+    "outside": [
+      193
+    ],
+    "model.": [
+      195
+    ],
+    "Digital": [
+      196
+    ],
+    "was": [
+      199
+    ],
+    "strongest": [
+      201
+    ],
+    "predictor.": [
+      202
+    ],
+    "These": [
+      203
+    ],
+    "findings": [
+      204
+    ],
+    "indicate": [
+      205
+    ],
+    "improving": [
+      207
+    ],
+    "requires": [
+      210
+    ],
+    "strengthening": [
+      211
+    ],
+    "skills,": [
+      213
+    ],
+    "enhancing": [
+      214
+    ],
+    "creating": [
+      218
+    ],
+    "supportive": [
+      220
+    ],
+    "climate.": [
+      222
+    ],
+    "Schools": [
+      223
+    ],
+    "education": [
+      225
+    ],
+    "authorities": [
+      226
+    ],
+    "should": [
+      227
+    ],
+    "provide": [
+      228
+    ],
+    "training,": [
+      230
+    ],
+    "encourage": [
+      231
+    ],
+    "professional": [
+      232
+    ],
+    "development,": [
+      233
+    ],
+    "maintain": [
+      235
+    ],
+    "conditions": [
+      236
+    ],
+    "promote": [
+      238
+    ],
+    "teachers’": [
+      239
+    ],
+    "responsibility,": [
+      240
+    ],
+    "discipline,": [
+      241
+    ],
+    "effectiveness": [
+      244
+    ],
+    "fulfilling": [
+      246
+    ],
+    "their": [
+      247
+    ],
+    "duties.": [
+      248
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-14T0502Z",
+    "discovered_on": "2026-12-14",
+    "source": "openalex",
+    "facet": "F5",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22digital+literacy%22+OR+%22digital+skills%22+OR+%22digital+competence%22+OR+%22employee+training%22+OR+%22technology+acceptance%22+OR+%22technology+adoption%22+OR+%22knowledge+management%22+OR+intranet+OR+%22digitale+Kompetenz%22+OR+%22digitale+Kompetenzen%22+OR+Wissensmanagement%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-30%2Cto_publication_date%3A2026-12-14%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "not_met",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "unclear"
+    },
+    "facets": [
+      "F1"
+    ],
+    "exclusion_signals": [
+      "wrong_population"
+    ],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

@@ -1,0 +1,504 @@
+{
+  "id": "C-W7243732296",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7243732296",
+  "title": "Perceived Organizational Support, Digital Literacy, And Employee Retention: The Mediating Role Of Job Satisfaction At Pt Columbus Bali",
+  "authors": [
+    "Ni Komang Ayu Citradewi",
+    "Ida Ayu Widani Sugianingrat",
+    "I Made Astrama"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-01",
+  "type": "article",
+  "language": "en",
+  "doi": "10.69965/malacca.v3i2.986",
+  "url": "https://doi.org/10.69965/malacca.v3i2.986",
+  "found_on": "Malacca: Journal of Management and Business Development",
+  "abstract_inverted_index": {
+    "Employee": [
+      0
+    ],
+    "retention": [
+      1,
+      118
+    ],
+    "is": [
+      2
+    ],
+    "a": [
+      3,
+      41,
+      66,
+      159,
+      164
+    ],
+    "strategic": [
+      4
+    ],
+    "concern": [
+      5
+    ],
+    "for": [
+      6
+    ],
+    "retail-credit": [
+      7
+    ],
+    "companies": [
+      8
+    ],
+    "that": [
+      9
+    ],
+    "are": [
+      10,
+      168
+    ],
+    "digitalizing": [
+      11
+    ],
+    "their": [
+      12
+    ],
+    "operations": [
+      13
+    ],
+    "while": [
+      14
+    ],
+    "still": [
+      15
+    ],
+    "depending": [
+      16
+    ],
+    "on": [
+      17,
+      117,
+      135
+    ],
+    "large": [
+      18
+    ],
+    "field": [
+      19
+    ],
+    "sales": [
+      20
+    ],
+    "forces.": [
+      21
+    ],
+    "This": [
+      22
+    ],
+    "study": [
+      23,
+      153
+    ],
+    "examines": [
+      24
+    ],
+    "how": [
+      25
+    ],
+    "perceived": [
+      26
+    ],
+    "organizational": [
+      27,
+      95
+    ],
+    "support": [
+      28,
+      96
+    ],
+    "and": [
+      29,
+      36,
+      61,
+      71,
+      83,
+      91,
+      97,
+      101,
+      107,
+      110,
+      147,
+      179
+    ],
+    "digital": [
+      30,
+      98
+    ],
+    "literacy": [
+      31,
+      99
+    ],
+    "affect": [
+      32
+    ],
+    "employee": [
+      33,
+      108,
+      150
+    ],
+    "retention,": [
+      34,
+      109
+    ],
+    "directly": [
+      35
+    ],
+    "through": [
+      37
+    ],
+    "job": [
+      38,
+      105,
+      111,
+      145,
+      155,
+      160
+    ],
+    "satisfaction,": [
+      39
+    ],
+    "at": [
+      40
+    ],
+    "conventional": [
+      42
+    ],
+    "credit-retail": [
+      43
+    ],
+    "company": [
+      44
+    ],
+    "in": [
+      45,
+      144,
+      149,
+      163
+    ],
+    "Bali.": [
+      46
+    ],
+    "A": [
+      47
+    ],
+    "quantitative": [
+      48
+    ],
+    "causal-associative": [
+      49
+    ],
+    "design": [
+      50
+    ],
+    "was": [
+      51
+    ],
+    "applied.": [
+      52
+    ],
+    "All": [
+      53
+    ],
+    "164": [
+      54
+    ],
+    "employees": [
+      55
+    ],
+    "of": [
+      56,
+      132,
+      141
+    ],
+    "the": [
+      57,
+      72,
+      89,
+      114,
+      130,
+      142
+    ],
+    "company’s": [
+      58
+    ],
+    "Denpasar,": [
+      59
+    ],
+    "Gianyar,": [
+      60
+    ],
+    "Singaraja": [
+      62
+    ],
+    "business": [
+      63
+    ],
+    "units": [
+      64
+    ],
+    "completed": [
+      65
+    ],
+    "closed-ended": [
+      67
+    ],
+    "five-point": [
+      68
+    ],
+    "Likert": [
+      69
+    ],
+    "questionnaire,": [
+      70
+    ],
+    "data": [
+      73
+    ],
+    "were": [
+      74
+    ],
+    "analyzed": [
+      75
+    ],
+    "with": [
+      76,
+      158
+    ],
+    "partial": [
+      77
+    ],
+    "least": [
+      78
+    ],
+    "squares": [
+      79
+    ],
+    "structural": [
+      80
+    ],
+    "equation": [
+      81
+    ],
+    "modeling": [
+      82
+    ],
+    "bootstrapping.": [
+      84
+    ],
+    "The": [
+      85,
+      137,
+      152
+    ],
+    "measurement": [
+      86
+    ],
+    "model": [
+      87,
+      138
+    ],
+    "met": [
+      88
+    ],
+    "validity": [
+      90
+    ],
+    "reliability": [
+      92
+    ],
+    "criteria.": [
+      93
+    ],
+    "Perceived": [
+      94
+    ],
+    "significantly": [
+      100
+    ],
+    "positively": [
+      102
+    ],
+    "affected": [
+      103
+    ],
+    "both": [
+      104,
+      133
+    ],
+    "satisfaction": [
+      106,
+      112,
+      127,
+      146
+    ],
+    "had": [
+      113
+    ],
+    "strongest": [
+      115
+    ],
+    "effect": [
+      116
+    ],
+    "among": [
+      119
+    ],
+    "all": [
+      120
+    ],
+    "direct": [
+      121
+    ],
+    "paths": [
+      122
+    ],
+    "(path": [
+      123
+    ],
+    "coefficient": [
+      124
+    ],
+    "0.519).": [
+      125
+    ],
+    "Job": [
+      126
+    ],
+    "partially": [
+      128
+    ],
+    "mediated": [
+      129
+    ],
+    "effects": [
+      131
+    ],
+    "predictors": [
+      134
+    ],
+    "retention.": [
+      136,
+      151
+    ],
+    "explained": [
+      139
+    ],
+    "58.5%": [
+      140
+    ],
+    "variance": [
+      143
+    ],
+    "75.7%": [
+      148
+    ],
+    "integrates": [
+      154
+    ],
+    "embeddedness": [
+      156
+    ],
+    "theory": [
+      157
+    ],
+    "demands–resources": [
+      161
+    ],
+    "perspective": [
+      162
+    ],
+    "single": [
+      165
+    ],
+    "model.": [
+      166
+    ],
+    "Managers": [
+      167
+    ],
+    "advised": [
+      169
+    ],
+    "to": [
+      170,
+      182
+    ],
+    "combine": [
+      171
+    ],
+    "supportive": [
+      172
+    ],
+    "human": [
+      173
+    ],
+    "resource": [
+      174
+    ],
+    "policies,": [
+      175
+    ],
+    "continuous": [
+      176
+    ],
+    "digital-skills": [
+      177
+    ],
+    "training,": [
+      178
+    ],
+    "satisfaction-oriented": [
+      180
+    ],
+    "practices": [
+      181
+    ],
+    "retain": [
+      183
+    ],
+    "employees.": [
+      184
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-14T0502Z",
+    "discovered_on": "2026-12-14",
+    "source": "openalex",
+    "facet": "F5",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22digital+literacy%22+OR+%22digital+skills%22+OR+%22digital+competence%22+OR+%22employee+training%22+OR+%22technology+acceptance%22+OR+%22technology+adoption%22+OR+%22knowledge+management%22+OR+intranet+OR+%22digitale+Kompetenz%22+OR+%22digitale+Kompetenzen%22+OR+Wissensmanagement%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-30%2Cto_publication_date%3A2026-12-14%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "met",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "unclear"
+    },
+    "facets": [
+      "F5"
+    ],
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Consider inclusion",
+    "reason": "The study surveys 164 employees of one credit-retail company in Bali. It tests whether perceived organizational support and digital literacy affect job satisfaction and retention, with satisfaction as a partial mediator. Work context, facet (F5, digital skills) and impact (retention, satisfaction) are met. The criterion that tips the value is digital_lever, which screening left unclear. Digital literacy and digital-skills training count as enablement to use the tools, which is inside the scope. The other predictor, organizational support, is an HR and management factor, and the outcome is retention. A remedy for low retention would therefore lie partly in HR policies and satisfaction practices and only partly in digital enablement, so the reviewer should confirm that the digital-literacy path is enough. The population is also at the edge: the company depends on large field sales forces, which may not be general office or knowledge work. Cautions: Cultural cohort, because the sample comes from Indonesia, outside Europe and North America. Single industry, because the sample is from retail credit and finance with a general subject. Narrow evidence applies only in part, because the study covers one company across three business units with a moderate sample of 164, so it does not trigger rejection."
+  },
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

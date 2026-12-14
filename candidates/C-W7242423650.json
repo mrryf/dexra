@@ -1,0 +1,867 @@
+{
+  "id": "C-W7242423650",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7242423650",
+  "title": "Human Resource Development and Employee Performance in the Branding Industry in Nairobi City County, Kenya",
+  "authors": [
+    "Erick Ombati Nyatangi",
+    "Scholastica Wamwayi"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-03",
+  "type": "article",
+  "language": "en",
+  "doi": "10.61108/ijsshr.v4i3.362",
+  "url": "https://doi.org/10.61108/ijsshr.v4i3.362",
+  "found_on": "International Journal of Social Science and Humanities Research (IJSSHR)",
+  "abstract_inverted_index": {
+    "Human": [
+      0,
+      113
+    ],
+    "resource": [
+      1,
+      76
+    ],
+    "development": [
+      2,
+      61,
+      77,
+      227,
+      261,
+      269
+    ],
+    "(HRD)": [
+      3
+    ],
+    "is": [
+      4
+    ],
+    "widely": [
+      5
+    ],
+    "regarded": [
+      6
+    ],
+    "as": [
+      7
+    ],
+    "a": [
+      8,
+      179
+    ],
+    "means": [
+      9
+    ],
+    "of": [
+      10,
+      66,
+      74,
+      143,
+      155,
+      173,
+      182,
+      223
+    ],
+    "strengthening": [
+      11
+    ],
+    "employee": [
+      12,
+      79,
+      217
+    ],
+    "capability": [
+      13,
+      41
+    ],
+    "and,": [
+      14
+    ],
+    "through": [
+      15
+    ],
+    "it,": [
+      16
+    ],
+    "organizational": [
+      17,
+      101,
+      260
+    ],
+    "performance,": [
+      18
+    ],
+    "yet": [
+      19
+    ],
+    "little": [
+      20
+    ],
+    "empirical": [
+      21
+    ],
+    "evidence": [
+      22
+    ],
+    "exists": [
+      23
+    ],
+    "for": [
+      24,
+      350
+    ],
+    "the": [
+      25,
+      64,
+      72,
+      82,
+      229
+    ],
+    "branding": [
+      26,
+      44,
+      83,
+      291
+    ],
+    "industry": [
+      27,
+      84,
+      341
+    ],
+    "in": [
+      28,
+      46,
+      81,
+      85,
+      196
+    ],
+    "Kenya,": [
+      29
+    ],
+    "where": [
+      30
+    ],
+    "creativity,": [
+      31
+    ],
+    "rapid": [
+      32
+    ],
+    "technology": [
+      33
+    ],
+    "adoption": [
+      34
+    ],
+    "and": [
+      35,
+      103,
+      106,
+      116,
+      125,
+      131,
+      149,
+      162,
+      192,
+      200,
+      212,
+      219,
+      251,
+      259,
+      279,
+      297,
+      307,
+      322,
+      337,
+      343,
+      353
+    ],
+    "strict": [
+      36
+    ],
+    "client": [
+      37
+    ],
+    "deadlines": [
+      38
+    ],
+    "make": [
+      39
+    ],
+    "workforce": [
+      40
+    ],
+    "critical.": [
+      42
+    ],
+    "Many": [
+      43
+    ],
+    "firms": [
+      45,
+      292
+    ],
+    "Nairobi": [
+      47,
+      86
+    ],
+    "City": [
+      48,
+      87
+    ],
+    "County": [
+      49
+    ],
+    "appear": [
+      50
+    ],
+    "to": [
+      51,
+      70,
+      168,
+      310,
+      325
+    ],
+    "rely": [
+      52
+    ],
+    "on": [
+      53,
+      78,
+      112,
+      317
+    ],
+    "informal,": [
+      54
+    ],
+    "ad": [
+      55
+    ],
+    "hoc": [
+      56
+    ],
+    "learning": [
+      57
+    ],
+    "rather": [
+      58
+    ],
+    "than": [
+      59
+    ],
+    "structured": [
+      60,
+      163
+    ],
+    "frameworks.": [
+      62
+    ],
+    "Therefore,": [
+      63
+    ],
+    "purpose": [
+      65
+    ],
+    "this": [
+      67
+    ],
+    "study": [
+      68,
+      109,
+      288
+    ],
+    "was": [
+      69,
+      110,
+      135,
+      140,
+      157,
+      270,
+      281
+    ],
+    "assess": [
+      71
+    ],
+    "effect": [
+      73
+    ],
+    "human": [
+      75
+    ],
+    "performance": [
+      80,
+      218
+    ],
+    "County,": [
+      88
+    ],
+    "Kenya.": [
+      89
+    ],
+    "It": [
+      90,
+      328
+    ],
+    "examined": [
+      91
+    ],
+    "four": [
+      92,
+      207
+    ],
+    "HRD": [
+      93,
+      208,
+      348
+    ],
+    "practices,": [
+      94
+    ],
+    "namely": [
+      95
+    ],
+    "training": [
+      96,
+      240,
+      309
+    ],
+    "needs": [
+      97,
+      241,
+      342
+    ],
+    "analysis,": [
+      98
+    ],
+    "career": [
+      99,
+      295
+    ],
+    "development,": [
+      100,
+      102
+    ],
+    "workplace": [
+      104,
+      249,
+      277
+    ],
+    "mentorship": [
+      105,
+      250,
+      278
+    ],
+    "coaching.": [
+      107
+    ],
+    "The": [
+      108,
+      137,
+      202,
+      287
+    ],
+    "anchored": [
+      111
+    ],
+    "Capital": [
+      114
+    ],
+    "Theory": [
+      115,
+      124
+    ],
+    "supported": [
+      117
+    ],
+    "by": [
+      118,
+      239,
+      315
+    ],
+    "Career": [
+      119,
+      226
+    ],
+    "Development": [
+      120
+    ],
+    "Theory,": [
+      121
+    ],
+    "General": [
+      122
+    ],
+    "Systems": [
+      123
+    ],
+    "Social": [
+      126
+    ],
+    "Learning": [
+      127
+    ],
+    "Theory.": [
+      128
+    ],
+    "A": [
+      129,
+      153
+    ],
+    "descriptive": [
+      130,
+      188
+    ],
+    "correlational": [
+      132
+    ],
+    "research": [
+      133
+    ],
+    "design": [
+      134
+    ],
+    "adopted.": [
+      136
+    ],
+    "target": [
+      138
+    ],
+    "population": [
+      139
+    ],
+    "650": [
+      141
+    ],
+    "employees": [
+      142
+    ],
+    "branding,": [
+      144
+    ],
+    "signage,": [
+      145
+    ],
+    "printing,": [
+      146
+    ],
+    "advertising": [
+      147
+    ],
+    "production": [
+      148
+    ],
+    "experiential": [
+      150
+    ],
+    "marketing": [
+      151
+    ],
+    "firms.": [
+      152
+    ],
+    "sample": [
+      154
+    ],
+    "248": [
+      156,
+      175
+    ],
+    "determined": [
+      158
+    ],
+    "using": [
+      159,
+      187
+    ],
+    "Yamane’s": [
+      160
+    ],
+    "formula,": [
+      161
+    ],
+    "online": [
+      164
+    ],
+    "questionnaires": [
+      165
+    ],
+    "were": [
+      166,
+      185
+    ],
+    "sent": [
+      167
+    ],
+    "300": [
+      169
+    ],
+    "randomly": [
+      170
+    ],
+    "selected": [
+      171
+    ],
+    "employees,": [
+      172
+    ],
+    "whom": [
+      174
+    ],
+    "returned": [
+      176
+    ],
+    "usable": [
+      177
+    ],
+    "responses,": [
+      178
+    ],
+    "response": [
+      180
+    ],
+    "rate": [
+      181
+    ],
+    "82.7%.": [
+      183
+    ],
+    "Data": [
+      184
+    ],
+    "analysed": [
+      186
+    ],
+    "statistics,": [
+      189
+    ],
+    "Pearson": [
+      190
+    ],
+    "correlation": [
+      191
+    ],
+    "multiple": [
+      193
+    ],
+    "linear": [
+      194
+    ],
+    "regression": [
+      195
+    ],
+    "SPSS": [
+      197
+    ],
+    "Version": [
+      198
+    ],
+    "23": [
+      199
+    ],
+    "R.": [
+      201
+    ],
+    "findings": [
+      203
+    ],
+    "revealed": [
+      204
+    ],
+    "that": [
+      205,
+      290,
+      331,
+      344
+    ],
+    "all": [
+      206
+    ],
+    "practices": [
+      209
+    ],
+    "had": [
+      210,
+      228
+    ],
+    "positive": [
+      211
+    ],
+    "statistically": [
+      213
+    ],
+    "significant": [
+      214
+    ],
+    "relationships": [
+      215
+    ],
+    "with": [
+      216,
+      340
+    ],
+    "jointly": [
+      220
+    ],
+    "explained": [
+      221
+    ],
+    "59.0%": [
+      222
+    ],
+    "its": [
+      224
+    ],
+    "variation.": [
+      225
+    ],
+    "strongest": [
+      230
+    ],
+    "relationship": [
+      231
+    ],
+    "(r": [
+      232,
+      243,
+      253,
+      262
+    ],
+    "=": [
+      233,
+      236,
+      244,
+      247,
+      254,
+      257,
+      263,
+      266,
+      274,
+      285
+    ],
+    "0.612;": [
+      234
+    ],
+    "B": [
+      235,
+      246,
+      256,
+      265
+    ],
+    "0.312),": [
+      237
+    ],
+    "followed": [
+      238
+    ],
+    "analysis": [
+      242
+    ],
+    "0.584;": [
+      245
+    ],
+    "0.242),": [
+      248
+    ],
+    "coaching": [
+      252,
+      280
+    ],
+    "0.536;": [
+      255
+    ],
+    "0.214)": [
+      258
+    ],
+    "0.495;": [
+      264
+    ],
+    "0.171).": [
+      267
+    ],
+    "Organizational": [
+      268
+    ],
+    "rated": [
+      271,
+      282
+    ],
+    "highest": [
+      272
+    ],
+    "(mean": [
+      273,
+      284
+    ],
+    "3.84),": [
+      275
+    ],
+    "while": [
+      276
+    ],
+    "lowest": [
+      283
+    ],
+    "2.78).": [
+      286
+    ],
+    "recommends": [
+      289,
+      330
+    ],
+    "communicate": [
+      293
+    ],
+    "transparent": [
+      294
+    ],
+    "progression": [
+      296
+    ],
+    "promotion": [
+      298
+    ],
+    "criteria,": [
+      299
+    ],
+    "conduct": [
+      300
+    ],
+    "formal": [
+      301
+    ],
+    "skills": [
+      302
+    ],
+    "assessments": [
+      303
+    ],
+    "at": [
+      304
+    ],
+    "least": [
+      305
+    ],
+    "annually": [
+      306
+    ],
+    "link": [
+      308
+    ],
+    "strategic": [
+      311
+    ],
+    "objectives,": [
+      312
+    ],
+    "formalize": [
+      313
+    ],
+    "mentoring": [
+      314
+    ],
+    "building": [
+      316
+    ],
+    "existing": [
+      318
+    ],
+    "on-the-job": [
+      319
+    ],
+    "technical": [
+      320
+    ],
+    "coaching,": [
+      321
+    ],
+    "strengthen": [
+      323
+    ],
+    "responsiveness": [
+      324
+    ],
+    "market": [
+      326
+    ],
+    "changes.": [
+      327
+    ],
+    "further": [
+      329
+    ],
+    "TVET": [
+      332
+    ],
+    "institutions": [
+      333
+    ],
+    "align": [
+      334
+    ],
+    "graphic": [
+      335
+    ],
+    "arts": [
+      336
+    ],
+    "print": [
+      338
+    ],
+    "curricula": [
+      339
+    ],
+    "NITA": [
+      345
+    ],
+    "develop": [
+      346
+    ],
+    "affordable": [
+      347
+    ],
+    "toolkits": [
+      349
+    ],
+    "creative": [
+      351
+    ],
+    "small": [
+      352
+    ],
+    "medium-sized": [
+      354
+    ],
+    "enterprises.": [
+      355
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-14T0502Z",
+    "discovered_on": "2026-12-14",
+    "source": "openalex",
+    "facet": "F5",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22digital+literacy%22+OR+%22digital+skills%22+OR+%22digital+competence%22+OR+%22employee+training%22+OR+%22technology+acceptance%22+OR+%22technology+adoption%22+OR+%22knowledge+management%22+OR+intranet+OR+%22digitale+Kompetenz%22+OR+%22digitale+Kompetenzen%22+OR+Wissensmanagement%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-30%2Cto_publication_date%3A2026-12-14%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "unclear",
+      "facet": "not_met",
+      "impact": "met",
+      "digital_lever": "not_met"
+    },
+    "facets": [],
+    "exclusion_signals": [],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

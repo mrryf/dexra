@@ -1,0 +1,598 @@
+{
+  "id": "C-W7241944308",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7241944308",
+  "title": "Digital Transformation, Financial Technology Adoption, and Investment Efficiency: The Mediating Role of Business Intelligence Quality and the Moderating Role of Corporate Governance",
+  "authors": [
+    "Obada Almajali"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-01",
+  "type": "article",
+  "language": "en",
+  "doi": "10.47738/jads.v7i4.1600",
+  "url": "https://doi.org/10.47738/jads.v7i4.1600",
+  "found_on": "Journal of Applied Data Sciences",
+  "abstract_inverted_index": {
+    "The": [
+      0,
+      76,
+      122,
+      139,
+      205
+    ],
+    "aim": [
+      1
+    ],
+    "of": [
+      2,
+      10,
+      20,
+      34,
+      45,
+      47,
+      59,
+      109,
+      127,
+      137,
+      145,
+      155,
+      164,
+      178,
+      191,
+      217,
+      228
+    ],
+    "this": [
+      3
+    ],
+    "study": [
+      4,
+      39
+    ],
+    "is": [
+      5,
+      40,
+      131,
+      186,
+      208
+    ],
+    "to": [
+      6,
+      29,
+      52,
+      244,
+      256
+    ],
+    "investigate": [
+      7
+    ],
+    "the": [
+      8,
+      18,
+      31,
+      43,
+      107,
+      135,
+      146,
+      156,
+      176,
+      196,
+      218,
+      226,
+      237
+    ],
+    "influence": [
+      9
+    ],
+    "digital": [
+      11,
+      49,
+      110,
+      165,
+      234,
+      246
+    ],
+    "transformation": [
+      12,
+      111,
+      166
+    ],
+    "and": [
+      13,
+      28,
+      72,
+      86,
+      89,
+      101,
+      112,
+      116,
+      124,
+      152,
+      167,
+      202,
+      252,
+      260
+    ],
+    "financial": [
+      14,
+      21,
+      60,
+      113,
+      168,
+      241
+    ],
+    "technology": [
+      15,
+      114,
+      169
+    ],
+    "adoption": [
+      16,
+      108
+    ],
+    "on": [
+      17,
+      134,
+      171,
+      175,
+      195
+    ],
+    "efficiency": [
+      19,
+      136,
+      173,
+      227
+    ],
+    "institutions'": [
+      22
+    ],
+    "investments": [
+      23,
+      53,
+      247
+    ],
+    "using": [
+      24,
+      81
+    ],
+    "business": [
+      25,
+      119,
+      128,
+      149,
+      179,
+      199,
+      210
+    ],
+    "intelligence": [
+      26,
+      120,
+      129,
+      150,
+      180,
+      200,
+      211
+    ],
+    "quality": [
+      27,
+      130,
+      151,
+      177,
+      201,
+      212
+    ],
+    "determine": [
+      30
+    ],
+    "moderating": [
+      32
+    ],
+    "effect": [
+      33,
+      190
+    ],
+    "corporate": [
+      35,
+      192
+    ],
+    "governance": [
+      36,
+      193
+    ],
+    "effectiveness.": [
+      37,
+      204
+    ],
+    "This": [
+      38
+    ],
+    "motivated": [
+      41
+    ],
+    "by": [
+      42,
+      230
+    ],
+    "lack": [
+      44
+    ],
+    "understanding": [
+      46
+    ],
+    "how": [
+      48
+    ],
+    "capabilities": [
+      50
+    ],
+    "translate": [
+      51
+    ],
+    "value.": [
+      54
+    ],
+    "A": [
+      55
+    ],
+    "Quantitative": [
+      56
+    ],
+    "cross-sectional": [
+      57
+    ],
+    "survey": [
+      58
+    ],
+    "institutions": [
+      61,
+      242
+    ],
+    "employees": [
+      62
+    ],
+    "was": [
+      63,
+      79
+    ],
+    "shown": [
+      64
+    ],
+    "in": [
+      65,
+      148,
+      158,
+      225
+    ],
+    "Jordan.": [
+      66
+    ],
+    "400": [
+      67
+    ],
+    "questionnaires": [
+      68
+    ],
+    "were": [
+      69,
+      74
+    ],
+    "sent": [
+      70
+    ],
+    "out": [
+      71
+    ],
+    "350": [
+      73
+    ],
+    "returned.": [
+      75
+    ],
+    "proposed": [
+      77
+    ],
+    "model": [
+      78,
+      85,
+      140
+    ],
+    "tested": [
+      80
+    ],
+    "partial": [
+      82
+    ],
+    "least": [
+      83
+    ],
+    "squares": [
+      84
+    ],
+    "included": [
+      87
+    ],
+    "reliability": [
+      88
+    ],
+    "validity": [
+      90
+    ],
+    "assessments,": [
+      91
+    ],
+    "structural": [
+      92
+    ],
+    "path": [
+      93
+    ],
+    "analysis,": [
+      94
+    ],
+    "mediation,": [
+      95
+    ],
+    "moderation,": [
+      96
+    ],
+    "explanatory": [
+      97
+    ],
+    "power,": [
+      98
+    ],
+    "predictive": [
+      99
+    ],
+    "relevance": [
+      100
+    ],
+    "bootstrapping": [
+      102
+    ],
+    "procedures.": [
+      103
+    ],
+    "Results": [
+      104
+    ],
+    "indicate": [
+      105,
+      239
+    ],
+    "that": [
+      106,
+      221,
+      240
+    ],
+    "positively": [
+      115
+    ],
+    "significantly": [
+      117
+    ],
+    "affect": [
+      118
+    ],
+    "quality.": [
+      121
+    ],
+    "positive": [
+      123
+    ],
+    "significant": [
+      125,
+      188
+    ],
+    "impact": [
+      126
+    ],
+    "also": [
+      132
+    ],
+    "reflected": [
+      133
+    ],
+    "investment.": [
+      138
+    ],
+    "accounted": [
+      141
+    ],
+    "for": [
+      142
+    ],
+    "58.4": [
+      143
+    ],
+    "percent": [
+      144,
+      154
+    ],
+    "variance": [
+      147,
+      157
+    ],
+    "49.7": [
+      153
+    ],
+    "investment": [
+      159,
+      172,
+      203,
+      229,
+      258
+    ],
+    "efficiency.": [
+      160
+    ],
+    "Moreover,": [
+      161
+    ],
+    "indirect": [
+      162
+    ],
+    "effects": [
+      163
+    ],
+    "acceptance": [
+      170
+    ],
+    "based": [
+      174
+    ],
+    "are": [
+      181
+    ],
+    "statistically": [
+      182
+    ],
+    "significant.": [
+      183
+    ],
+    "However,": [
+      184
+    ],
+    "there": [
+      185
+    ],
+    "no": [
+      187
+    ],
+    "moderation": [
+      189
+    ],
+    "effectiveness": [
+      194
+    ],
+    "relationship": [
+      197
+    ],
+    "between": [
+      198
+    ],
+    "study's": [
+      206
+    ],
+    "contribution": [
+      207
+    ],
+    "giving": [
+      209
+    ],
+    "a": [
+      213,
+      223
+    ],
+    "spotlight": [
+      214
+    ],
+    "as": [
+      215
+    ],
+    "one": [
+      216
+    ],
+    "important": [
+      219
+    ],
+    "mechanisms": [
+      220
+    ],
+    "plays": [
+      222
+    ],
+    "role": [
+      224
+    ],
+    "linking": [
+      231
+    ],
+    "it": [
+      232
+    ],
+    "with": [
+      233,
+      249
+    ],
+    "capability.": [
+      235
+    ],
+    "Realistically,": [
+      236
+    ],
+    "results": [
+      238
+    ],
+    "need": [
+      243
+    ],
+    "incorporate": [
+      245
+    ],
+    "along": [
+      248
+    ],
+    "robust": [
+      250
+    ],
+    "analytical": [
+      251
+    ],
+    "information": [
+      253
+    ],
+    "processing": [
+      254
+    ],
+    "skills": [
+      255
+    ],
+    "enhance": [
+      257
+    ],
+    "decisions": [
+      259
+    ],
+    "resources": [
+      261
+    ],
+    "allocation.": [
+      262
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-14T0502Z",
+    "discovered_on": "2026-12-14",
+    "source": "openalex",
+    "facet": "F5",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22digital+literacy%22+OR+%22digital+skills%22+OR+%22digital+competence%22+OR+%22employee+training%22+OR+%22technology+acceptance%22+OR+%22technology+adoption%22+OR+%22knowledge+management%22+OR+intranet+OR+%22digitale+Kompetenz%22+OR+%22digitale+Kompetenzen%22+OR+Wissensmanagement%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-30%2Cto_publication_date%3A2026-12-14%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "unclear",
+      "facet": "unclear",
+      "impact": "met",
+      "digital_lever": "unclear"
+    },
+    "facets": [
+      "F1"
+    ],
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Recommend rejection",
+    "reason": "The study uses a survey of 350 financial-institution employees in Jordan to test whether digital transformation and fintech adoption improve business intelligence quality, and through it investment efficiency, with corporate governance as a moderator. The employees only answer the questionnaire. The outcome is an institutional financial result, not an effect on employees in their work, so the work_context and facet criteria are not met, and screening left them unclear. The digital_lever criterion is not met either, because the cause is a strategic, institution-level capability and not a property of the digital workplace provided to employees. The study is also tied to investment decisions in finance, not general office or knowledge work, and it has no psychological or employee-experience focus, so it lies outside the core. Cautions: the sample is from Jordan, outside Europe and North America (cultural cohort). The sample is also from one industry, financial institutions. Neither caution is the ground for rejection."
+  },
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

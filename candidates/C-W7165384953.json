@@ -1,0 +1,626 @@
+{
+  "id": "C-W7165384953",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7165384953",
+  "title": "Agile Leadership in Digital Work Systems: Psychological Pathways to Innovation and Employee Performance",
+  "authors": [
+    "Piter Tiong",
+    "Yusram Adi",
+    "Andi Nuryadin",
+    "Partono Soemaryo",
+    "Andi Irwan"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-01",
+  "type": "article",
+  "language": "en",
+  "doi": "10.21776/ub.jam.2026.024.1.01",
+  "url": "https://doi.org/10.21776/ub.jam.2026.024.1.01",
+  "found_on": "Jurnal Aplikasi Manajemen",
+  "abstract_inverted_index": {
+    "Organizations": [
+      0
+    ],
+    "increasingly": [
+      1
+    ],
+    "rely": [
+      2
+    ],
+    "on": [
+      3,
+      42,
+      183
+    ],
+    "adaptive": [
+      4,
+      209
+    ],
+    "leadership": [
+      5,
+      52,
+      113,
+      166,
+      181,
+      190,
+      202,
+      231
+    ],
+    "practices": [
+      6,
+      169
+    ],
+    "and": [
+      7,
+      16,
+      38,
+      45,
+      54,
+      64,
+      94,
+      115,
+      122,
+      133,
+      154,
+      162,
+      167,
+      203,
+      214,
+      241,
+      243,
+      254
+    ],
+    "Digital": [
+      8,
+      55
+    ],
+    "Human": [
+      9,
+      56
+    ],
+    "Resource": [
+      10,
+      57
+    ],
+    "Management": [
+      11,
+      58
+    ],
+    "systems": [
+      12
+    ],
+    "to": [
+      13,
+      170,
+      201
+    ],
+    "sustain": [
+      14
+    ],
+    "innovation": [
+      15,
+      253
+    ],
+    "Work": [
+      17,
+      131,
+      146,
+      156
+    ],
+    "Performance": [
+      18
+    ],
+    "in": [
+      19,
+      91,
+      194,
+      229
+    ],
+    "rapidly": [
+      20
+    ],
+    "changing": [
+      21
+    ],
+    "work": [
+      22,
+      62,
+      65,
+      124,
+      134,
+      138,
+      185
+    ],
+    "environments.": [
+      23
+    ],
+    "However,": [
+      24
+    ],
+    "limited": [
+      25
+    ],
+    "studies": [
+      26
+    ],
+    "have": [
+      27
+    ],
+    "examined": [
+      28
+    ],
+    "how": [
+      29,
+      51
+    ],
+    "these": [
+      30
+    ],
+    "organizational": [
+      31
+    ],
+    "factors": [
+      32
+    ],
+    "jointly": [
+      33
+    ],
+    "influence": [
+      34,
+      59,
+      179
+    ],
+    "employees’": [
+      35,
+      120
+    ],
+    "psychological": [
+      36,
+      70,
+      161,
+      175,
+      216
+    ],
+    "resources": [
+      37
+    ],
+    "behavioral": [
+      39,
+      163
+    ],
+    "outcomes.": [
+      40,
+      172
+    ],
+    "Drawing": [
+      41
+    ],
+    "social": [
+      43
+    ],
+    "cognitive": [
+      44
+    ],
+    "socio-technical": [
+      46
+    ],
+    "perspectives,": [
+      47
+    ],
+    "this": [
+      48
+    ],
+    "study": [
+      49,
+      199
+    ],
+    "investigates": [
+      50
+    ],
+    "agility": [
+      53,
+      114,
+      182
+    ],
+    "Self-Efficacy,": [
+      60
+    ],
+    "innovative": [
+      61,
+      123,
+      137,
+      184
+    ],
+    "behavior,": [
+      63,
+      186
+    ],
+    "performance,": [
+      66,
+      135
+    ],
+    "while": [
+      67,
+      136
+    ],
+    "also": [
+      68
+    ],
+    "examining": [
+      69
+    ],
+    "safety": [
+      71,
+      176
+    ],
+    "as": [
+      72,
+      141,
+      159
+    ],
+    "a": [
+      73,
+      219
+    ],
+    "contextual": [
+      74
+    ],
+    "boundary": [
+      75
+    ],
+    "condition.": [
+      76
+    ],
+    "A": [
+      77
+    ],
+    "quantitative": [
+      78
+    ],
+    "explanatory": [
+      79
+    ],
+    "design": [
+      80
+    ],
+    "was": [
+      81,
+      100
+    ],
+    "employed": [
+      82
+    ],
+    "using": [
+      83,
+      102
+    ],
+    "survey": [
+      84
+    ],
+    "data": [
+      85
+    ],
+    "collected": [
+      86
+    ],
+    "from": [
+      87
+    ],
+    "392": [
+      88
+    ],
+    "employees": [
+      89
+    ],
+    "working": [
+      90
+    ],
+    "education,": [
+      92
+    ],
+    "service,": [
+      93
+    ],
+    "digital-based": [
+      95
+    ],
+    "organizations.": [
+      96
+    ],
+    "The": [
+      97,
+      109,
+      198
+    ],
+    "proposed": [
+      98
+    ],
+    "model": [
+      99
+    ],
+    "tested": [
+      101
+    ],
+    "partial": [
+      103
+    ],
+    "least": [
+      104
+    ],
+    "squares": [
+      105
+    ],
+    "structural": [
+      106
+    ],
+    "equation": [
+      107
+    ],
+    "modeling.": [
+      108
+    ],
+    "findings": [
+      110,
+      225
+    ],
+    "indicate": [
+      111
+    ],
+    "that": [
+      112,
+      152,
+      188,
+      227,
+      237
+    ],
+    "digital": [
+      116,
+      204,
+      211,
+      234
+    ],
+    "HRM": [
+      117,
+      168,
+      205,
+      212
+    ],
+    "significantly": [
+      118,
+      250
+    ],
+    "enhance": [
+      119,
+      251
+    ],
+    "Self-Efficacy": [
+      121,
+      126,
+      153
+    ],
+    "behavior.": [
+      125
+    ],
+    "positively": [
+      127
+    ],
+    "influences": [
+      128
+    ],
+    "both": [
+      129
+    ],
+    "Innovative": [
+      130,
+      155
+    ],
+    "Behavior": [
+      132,
+      157
+    ],
+    "behavior": [
+      139
+    ],
+    "emerges": [
+      140
+    ],
+    "the": [
+      142,
+      178,
+      224
+    ],
+    "strongest": [
+      143
+    ],
+    "predictor": [
+      144
+    ],
+    "of": [
+      145,
+      180
+    ],
+    "Performance.": [
+      147
+    ],
+    "Mediation": [
+      148
+    ],
+    "analysis": [
+      149
+    ],
+    "further": [
+      150
+    ],
+    "reveals": [
+      151
+    ],
+    "serve": [
+      158
+    ],
+    "key": [
+      160
+    ],
+    "mechanisms": [
+      164,
+      217
+    ],
+    "linking": [
+      165
+    ],
+    "performance": [
+      171
+    ],
+    "In": [
+      173
+    ],
+    "addition,": [
+      174
+    ],
+    "strengthens": [
+      177
+    ],
+    "suggesting": [
+      187
+    ],
+    "agile": [
+      189,
+      230
+    ],
+    "becomes": [
+      191
+    ],
+    "more": [
+      192
+    ],
+    "effective": [
+      193
+    ],
+    "supportive": [
+      195
+    ],
+    "interpersonal": [
+      196
+    ],
+    "climates.": [
+      197
+    ],
+    "contributes": [
+      200
+    ],
+    "literature": [
+      206
+    ],
+    "by": [
+      207
+    ],
+    "integrating": [
+      208
+    ],
+    "leadership,": [
+      210
+    ],
+    "practices,": [
+      213
+    ],
+    "employee": [
+      215,
+      252
+    ],
+    "within": [
+      218
+    ],
+    "unified": [
+      220
+    ],
+    "framework.": [
+      221
+    ],
+    "For": [
+      222
+    ],
+    "managers,": [
+      223
+    ],
+    "highlight": [
+      226
+    ],
+    "investing": [
+      228
+    ],
+    "development,": [
+      232
+    ],
+    "implementing": [
+      233
+    ],
+    "HR": [
+      235
+    ],
+    "platforms": [
+      236
+    ],
+    "support": [
+      238
+    ],
+    "continuous": [
+      239
+    ],
+    "learning": [
+      240
+    ],
+    "feedback,": [
+      242
+    ],
+    "fostering": [
+      244
+    ],
+    "psychologically": [
+      245
+    ],
+    "safe": [
+      246
+    ],
+    "team": [
+      247
+    ],
+    "environments": [
+      248
+    ],
+    "can": [
+      249
+    ],
+    "performance.": [
+      255
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-14T0502Z",
+    "discovered_on": "2026-12-14",
+    "source": "openalex",
+    "facet": "F1",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22digital+workplace%22+OR+%22digital+work%22+OR+%22digitalization+of+work%22+OR+%22workplace+digitalization%22+OR+%22workplace+digitization%22+OR+%22digital+employee+experience%22+OR+%22digitaler+Arbeitsplatz%22+OR+%22digitale+Arbeit%22+OR+%22Digitalisierung+der+Arbeit%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-30%2Cto_publication_date%3A2026-12-14%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "met",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "not_met"
+    },
+    "facets": [
+      "F1"
+    ],
+    "exclusion_signals": [],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

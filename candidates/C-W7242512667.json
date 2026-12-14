@@ -1,0 +1,555 @@
+{
+  "id": "C-W7242512667",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7242512667",
+  "title": "Analysis of Human Resource Competency Development in Improving Competitiveness of Pressure-Cooked Milkfish MSMEs in Sayung District Demak Regency",
+  "authors": [
+    "Dyah Handayani Dewi",
+    "Nova Riandi"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-11-30",
+  "type": "article",
+  "language": "en",
+  "doi": "10.61132/greeninflation.v3i4.784",
+  "url": "https://doi.org/10.61132/greeninflation.v3i4.784",
+  "found_on": "Green Inflation: International Journal of Management and Strategic Business Leadership",
+  "abstract_inverted_index": {
+    "This": [
+      0,
+      51
+    ],
+    "study": [
+      1,
+      52
+    ],
+    "examines": [
+      2
+    ],
+    "human": [
+      3
+    ],
+    "resource": [
+      4
+    ],
+    "competency": [
+      5,
+      185
+    ],
+    "development": [
+      6,
+      59,
+      186
+    ],
+    "to": [
+      7,
+      30,
+      54,
+      64,
+      189
+    ],
+    "enhance": [
+      8
+    ],
+    "the": [
+      9
+    ],
+    "competitiveness": [
+      10
+    ],
+    "of": [
+      11
+    ],
+    "pressure-cooked": [
+      12
+    ],
+    "milkfish": [
+      13,
+      32,
+      129
+    ],
+    "Micro,": [
+      14
+    ],
+    "Small,": [
+      15
+    ],
+    "and": [
+      16,
+      28,
+      46,
+      61,
+      80,
+      95,
+      103,
+      121,
+      131,
+      142,
+      155,
+      164,
+      176,
+      181,
+      197
+    ],
+    "Medium": [
+      17
+    ],
+    "Enterprises": [
+      18
+    ],
+    "(MSMEs)": [
+      19
+    ],
+    "in": [
+      20,
+      125
+    ],
+    "Sayung,": [
+      21
+    ],
+    "Demak,": [
+      22
+    ],
+    "Central": [
+      23
+    ],
+    "Java.": [
+      24
+    ],
+    "Despite": [
+      25
+    ],
+    "their": [
+      26
+    ],
+    "potential": [
+      27
+    ],
+    "access": [
+      29
+    ],
+    "local": [
+      31
+    ],
+    "resources,": [
+      33
+    ],
+    "these": [
+      34
+    ],
+    "businesses": [
+      35
+    ],
+    "face": [
+      36
+    ],
+    "limited": [
+      37
+    ],
+    "capital,": [
+      38
+    ],
+    "inadequate": [
+      39
+    ],
+    "facilities,": [
+      40
+    ],
+    "unequal": [
+      41
+    ],
+    "employee": [
+      42
+    ],
+    "competencies,": [
+      43,
+      57
+    ],
+    "insufficient": [
+      44
+    ],
+    "training,": [
+      45,
+      171
+    ],
+    "low": [
+      47
+    ],
+    "digital": [
+      48,
+      143,
+      179
+    ],
+    "technology": [
+      49
+    ],
+    "adoption.": [
+      50
+    ],
+    "aims": [
+      53
+    ],
+    "assess": [
+      55
+    ],
+    "existing": [
+      56
+    ],
+    "identify": [
+      58
+    ],
+    "factors,": [
+      60
+    ],
+    "formulate": [
+      62
+    ],
+    "strategies": [
+      63
+    ],
+    "strengthen": [
+      65
+    ],
+    "competitiveness.": [
+      66,
+      199
+    ],
+    "A": [
+      67
+    ],
+    "descriptive": [
+      68
+    ],
+    "qualitative": [
+      69
+    ],
+    "approach": [
+      70
+    ],
+    "was": [
+      71
+    ],
+    "employed": [
+      72
+    ],
+    "through": [
+      73,
+      100,
+      118
+    ],
+    "field": [
+      74
+    ],
+    "research": [
+      75
+    ],
+    "involving": [
+      76
+    ],
+    "semi-structured": [
+      77
+    ],
+    "interviews,": [
+      78
+    ],
+    "observation,": [
+      79
+    ],
+    "documentation.": [
+      81
+    ],
+    "Informants": [
+      82
+    ],
+    "were": [
+      83,
+      98
+    ],
+    "purposively": [
+      84
+    ],
+    "selected": [
+      85
+    ],
+    "from": [
+      86
+    ],
+    "MSME": [
+      87,
+      198
+    ],
+    "owners": [
+      88
+    ],
+    "or": [
+      89
+    ],
+    "managers,": [
+      90
+    ],
+    "employees,": [
+      91
+    ],
+    "government": [
+      92,
+      162
+    ],
+    "representatives,": [
+      93
+    ],
+    "consumers,": [
+      94
+    ],
+    "resellers.": [
+      96
+    ],
+    "Data": [
+      97
+    ],
+    "analyzed": [
+      99
+    ],
+    "reduction,": [
+      101
+    ],
+    "presentation,": [
+      102
+    ],
+    "conclusion": [
+      104
+    ],
+    "drawing,": [
+      105
+    ],
+    "supported": [
+      106
+    ],
+    "by": [
+      107
+    ],
+    "source": [
+      108
+    ],
+    "triangulation.": [
+      109
+    ],
+    "Findings": [
+      110
+    ],
+    "indicate": [
+      111
+    ],
+    "that": [
+      112
+    ],
+    "employees": [
+      113
+    ],
+    "acquire": [
+      114
+    ],
+    "basic": [
+      115
+    ],
+    "technical": [
+      116
+    ],
+    "skills": [
+      117
+    ],
+    "work": [
+      119,
+      152
+    ],
+    "experience": [
+      120
+    ],
+    "owner": [
+      122,
+      156
+    ],
+    "guidance,": [
+      123,
+      157
+    ],
+    "particularly": [
+      124
+    ],
+    "raw": [
+      126
+    ],
+    "material": [
+      127
+    ],
+    "handling,": [
+      128
+    ],
+    "processing,": [
+      130
+    ],
+    "packaging.": [
+      132
+    ],
+    "However,": [
+      133
+    ],
+    "product": [
+      134,
+      172,
+      191
+    ],
+    "innovation,": [
+      135,
+      173
+    ],
+    "modern": [
+      136
+    ],
+    "production": [
+      137,
+      175,
+      193
+    ],
+    "technology,": [
+      138,
+      178
+    ],
+    "quality": [
+      139
+    ],
+    "control,": [
+      140
+    ],
+    "management,": [
+      141
+    ],
+    "marketing": [
+      144
+    ],
+    "require": [
+      145
+    ],
+    "further": [
+      146
+    ],
+    "development.": [
+      147
+    ],
+    "Internal": [
+      148
+    ],
+    "supporting": [
+      149
+    ],
+    "factors": [
+      150,
+      160
+    ],
+    "include": [
+      151,
+      161
+    ],
+    "experience,": [
+      153
+    ],
+    "motivation,": [
+      154
+    ],
+    "while": [
+      158
+    ],
+    "external": [
+      159
+    ],
+    "assistance": [
+      163
+    ],
+    "institutional": [
+      165,
+      182
+    ],
+    "support.": [
+      166
+    ],
+    "Strategies": [
+      167
+    ],
+    "should": [
+      168
+    ],
+    "prioritize": [
+      169
+    ],
+    "structured": [
+      170
+    ],
+    "improved": [
+      174
+    ],
+    "packaging": [
+      177
+    ],
+    "marketing,": [
+      180
+    ],
+    "collaboration.": [
+      183
+    ],
+    "Continuous": [
+      184
+    ],
+    "is": [
+      187
+    ],
+    "essential": [
+      188
+    ],
+    "improve": [
+      190
+    ],
+    "quality,": [
+      192
+    ],
+    "efficiency,": [
+      194
+    ],
+    "market": [
+      195
+    ],
+    "access,": [
+      196
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-14T0502Z",
+    "discovered_on": "2026-12-14",
+    "source": "openalex",
+    "facet": "F5",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22digital+literacy%22+OR+%22digital+skills%22+OR+%22digital+competence%22+OR+%22employee+training%22+OR+%22technology+acceptance%22+OR+%22technology+adoption%22+OR+%22knowledge+management%22+OR+intranet+OR+%22digitale+Kompetenz%22+OR+%22digitale+Kompetenzen%22+OR+Wissensmanagement%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-30%2Cto_publication_date%3A2026-12-14%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "not_met",
+      "facet": "unclear",
+      "impact": "unclear",
+      "digital_lever": "not_met"
+    },
+    "facets": [
+      "F5"
+    ],
+    "exclusion_signals": [
+      "wrong_population"
+    ],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

@@ -1,0 +1,580 @@
+{
+  "id": "C-W7242650622",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7242650622",
+  "title": "Fintech Adoption, Financial Literacy, and Livelihood Enhancement among Rural Women in Pudukkottai District",
+  "authors": [
+    "C. Muthukumar",
+    "C. Paramasivan"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-11-30",
+  "type": "article",
+  "language": "en",
+  "doi": "10.5281/zenodo.24841169",
+  "url": "https://doi.org/10.5281/zenodo.24841169",
+  "found_on": "Pandian Journal of Women's Studies",
+  "abstract_inverted_index": {
+    "FinTech": [
+      0,
+      23,
+      140,
+      226
+    ],
+    "adoption": [
+      1
+    ],
+    "and": [
+      2,
+      11,
+      27,
+      45,
+      59,
+      108,
+      145,
+      160,
+      182,
+      186,
+      200,
+      228
+    ],
+    "financial": [
+      3,
+      25,
+      173,
+      202,
+      208,
+      221
+    ],
+    "literacy": [
+      4,
+      26,
+      79,
+      174,
+      222
+    ],
+    "are": [
+      5,
+      116,
+      149
+    ],
+    "key": [
+      6
+    ],
+    "to": [
+      7,
+      54,
+      167,
+      210,
+      217
+    ],
+    "enabling": [
+      8
+    ],
+    "rural": [
+      9,
+      60,
+      69,
+      162,
+      230
+    ],
+    "women": [
+      10,
+      31
+    ],
+    "improving": [
+      12
+    ],
+    "their": [
+      13
+    ],
+    "micro": [
+      14
+    ],
+    "livelihoods.": [
+      15
+    ],
+    "This": [
+      16
+    ],
+    "study": [
+      17
+    ],
+    "looks": [
+      18
+    ],
+    "at": [
+      19
+    ],
+    "the": [
+      20,
+      40,
+      49,
+      56,
+      63,
+      87,
+      104,
+      118,
+      168,
+      196,
+      201
+    ],
+    "interplay": [
+      21
+    ],
+    "between": [
+      22
+    ],
+    "usage,": [
+      24
+    ],
+    "socio-economic": [
+      28
+    ],
+    "empowerment": [
+      29
+    ],
+    "for": [
+      30,
+      86
+    ],
+    "in": [
+      32,
+      117,
+      193
+    ],
+    "Pudukkottai": [
+      33
+    ],
+    "district": [
+      34,
+      66
+    ],
+    "of": [
+      35,
+      48,
+      62,
+      75,
+      103,
+      114,
+      130,
+      155,
+      198,
+      204
+    ],
+    "Tamil": [
+      36
+    ],
+    "Nadu.": [
+      37
+    ],
+    "Data": [
+      38
+    ],
+    "from": [
+      39
+    ],
+    "District": [
+      41
+    ],
+    "Statistical": [
+      42
+    ],
+    "Handbook": [
+      43
+    ],
+    "(2024–25)": [
+      44
+    ],
+    "a": [
+      46,
+      72,
+      92,
+      190
+    ],
+    "review": [
+      47
+    ],
+    "relevant": [
+      50
+    ],
+    "literature": [
+      51
+    ],
+    "is": [
+      52,
+      67,
+      81,
+      98,
+      127,
+      175,
+      189
+    ],
+    "used": [
+      53
+    ],
+    "assess": [
+      55
+    ],
+    "demographic,": [
+      57
+    ],
+    "educational": [
+      58
+    ],
+    "infrastructure": [
+      61
+    ],
+    "district.": [
+      64
+    ],
+    "The": [
+      65,
+      77,
+      96,
+      121,
+      164
+    ],
+    "overwhelmingly": [
+      68
+    ],
+    "(80.5%)": [
+      70
+    ],
+    "with": [
+      71,
+      101,
+      177
+    ],
+    "female": [
+      73,
+      78
+    ],
+    "population": [
+      74
+    ],
+    "815,157.": [
+      76
+    ],
+    "rate": [
+      80
+    ],
+    "69.00%": [
+      82
+    ],
+    "(as": [
+      83
+    ],
+    "against": [
+      84
+    ],
+    "77.19%": [
+      85
+    ],
+    "overall": [
+      88
+    ],
+    "population)": [
+      89
+    ],
+    "which": [
+      90
+    ],
+    "indicates": [
+      91
+    ],
+    "significant": [
+      93
+    ],
+    "gender": [
+      94,
+      224
+    ],
+    "gap.": [
+      95
+    ],
+    "economy": [
+      97
+    ],
+    "largely": [
+      99
+    ],
+    "agricultural": [
+      100,
+      110
+    ],
+    "81.21%": [
+      102
+    ],
+    "farmers": [
+      105
+    ],
+    "being": [
+      106
+    ],
+    "marginal": [
+      107
+    ],
+    "234,344": [
+      109
+    ],
+    "workers": [
+      111
+    ],
+    "(the": [
+      112
+    ],
+    "majority": [
+      113
+    ],
+    "whom": [
+      115
+    ],
+    "informal": [
+      119
+    ],
+    "sector).": [
+      120
+    ],
+    "secondary": [
+      122
+    ],
+    "data": [
+      123
+    ],
+    "suggests": [
+      124
+    ],
+    "that": [
+      125,
+      170
+    ],
+    "there": [
+      126,
+      188
+    ],
+    "some": [
+      128
+    ],
+    "penetration": [
+      129
+    ],
+    "basic": [
+      131
+    ],
+    "mobile": [
+      132
+    ],
+    "payment": [
+      133
+    ],
+    "platforms": [
+      134,
+      148
+    ],
+    "(e.g.": [
+      135
+    ],
+    "UPI),": [
+      136
+    ],
+    "but": [
+      137
+    ],
+    "more": [
+      138
+    ],
+    "sophisticated": [
+      139
+    ],
+    "services": [
+      141
+    ],
+    "such": [
+      142
+    ],
+    "as": [
+      143
+    ],
+    "micro-credit": [
+      144
+    ],
+    "digital": [
+      146,
+      156,
+      172,
+      220,
+      231
+    ],
+    "investment": [
+      147
+    ],
+    "still": [
+      150
+    ],
+    "constrained": [
+      151
+    ],
+    "by": [
+      152
+    ],
+    "low": [
+      153
+    ],
+    "levels": [
+      154
+    ],
+    "literacy,": [
+      157
+    ],
+    "security": [
+      158,
+      180
+    ],
+    "issues": [
+      159
+    ],
+    "poor": [
+      161
+    ],
+    "infrastructure.": [
+      163
+    ],
+    "findings": [
+      165
+    ],
+    "point": [
+      166
+    ],
+    "fact": [
+      169
+    ],
+    "when": [
+      171
+    ],
+    "combined": [
+      176
+    ],
+    "government": [
+      178
+    ],
+    "social": [
+      179
+    ],
+    "schemes": [
+      181,
+      184
+    ],
+    "microfinance": [
+      183
+    ],
+    "(PMMY": [
+      185
+    ],
+    "PMJDY)": [
+      187
+    ],
+    "marked": [
+      191
+    ],
+    "improvement": [
+      192
+    ],
+    "household": [
+      194
+    ],
+    "budgeting,": [
+      195
+    ],
+    "development": [
+      197
+    ],
+    "micro-enterprises": [
+      199
+    ],
+    "independence": [
+      203
+    ],
+    "women.": [
+      205
+    ],
+    "For": [
+      206
+    ],
+    "real": [
+      207
+    ],
+    "inclusion": [
+      209
+    ],
+    "be": [
+      211,
+      215
+    ],
+    "achieved": [
+      212
+    ],
+    "it": [
+      213
+    ],
+    "will": [
+      214
+    ],
+    "necessary": [
+      216
+    ],
+    "have": [
+      218
+    ],
+    "targeted": [
+      219
+    ],
+    "training,": [
+      223
+    ],
+    "specific": [
+      225
+    ],
+    "solutions": [
+      227
+    ],
+    "better": [
+      229
+    ],
+    "connectivity.": [
+      232
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-14T0502Z",
+    "discovered_on": "2026-12-14",
+    "source": "openalex",
+    "facet": "F5",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22digital+literacy%22+OR+%22digital+skills%22+OR+%22digital+competence%22+OR+%22employee+training%22+OR+%22technology+acceptance%22+OR+%22technology+adoption%22+OR+%22knowledge+management%22+OR+intranet+OR+%22digitale+Kompetenz%22+OR+%22digitale+Kompetenzen%22+OR+Wissensmanagement%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-30%2Cto_publication_date%3A2026-12-14%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "not_met",
+      "facet": "unclear",
+      "impact": "unclear",
+      "digital_lever": "not_met"
+    },
+    "facets": [
+      "F5"
+    ],
+    "exclusion_signals": [
+      "wrong_population"
+    ],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

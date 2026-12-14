@@ -1,0 +1,489 @@
+{
+  "id": "C-W7241611736",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7241611736",
+  "title": "Building Adaptive Human Resources: The Role of Reskilling in Accelerating Careers in the Digital Era",
+  "authors": [
+    "Maisaroh",
+    "Isnayni Khamidah",
+    "By Sulfa Nadiya",
+    "Mochammad Isa Anshori"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-11-30",
+  "type": "article",
+  "language": "en",
+  "doi": "10.55927/fjhs5d93",
+  "url": "https://doi.org/10.55927/fjhs5d93",
+  "found_on": "International Journal of Contemporary Sciences",
+  "abstract_inverted_index": {
+    "The": [
+      0,
+      86
+    ],
+    "acceleration": [
+      1,
+      51,
+      95
+    ],
+    "of": [
+      2,
+      8,
+      17,
+      35,
+      111,
+      120,
+      133,
+      151,
+      156
+    ],
+    "digital": [
+      3,
+      54,
+      114,
+      140
+    ],
+    "transformation": [
+      4
+    ],
+    "and": [
+      5,
+      43,
+      67,
+      77,
+      84,
+      107,
+      138
+    ],
+    "the": [
+      6,
+      15,
+      33,
+      53,
+      109,
+      118,
+      131,
+      149
+    ],
+    "adoption": [
+      7
+    ],
+    "Artificial": [
+      9
+    ],
+    "Intelligence": [
+      10
+    ],
+    "(AI)": [
+      11
+    ],
+    "have": [
+      12
+    ],
+    "fundamentally": [
+      13
+    ],
+    "changed": [
+      14
+    ],
+    "structure": [
+      16
+    ],
+    "workforce": [
+      18
+    ],
+    "requirements,": [
+      19
+    ],
+    "triggering": [
+      20
+    ],
+    "skill": [
+      21
+    ],
+    "mismatch": [
+      22
+    ],
+    "issues": [
+      23
+    ],
+    "across": [
+      24
+    ],
+    "various": [
+      25
+    ],
+    "industrial": [
+      26
+    ],
+    "sectors.": [
+      27
+    ],
+    "This": [
+      28,
+      56,
+      142
+    ],
+    "study": [
+      29,
+      57,
+      143
+    ],
+    "aims": [
+      30
+    ],
+    "to": [
+      31,
+      44,
+      93,
+      113
+    ],
+    "analyze": [
+      32
+    ],
+    "urgency": [
+      34
+    ],
+    "reskilling": [
+      36,
+      90,
+      121
+    ],
+    "in": [
+      37,
+      52,
+      170,
+      176
+    ],
+    "developing": [
+      38
+    ],
+    "adaptive": [
+      39
+    ],
+    "Human": [
+      40,
+      159
+    ],
+    "Resources": [
+      41
+    ],
+    "(HR)": [
+      42
+    ],
+    "evaluate": [
+      45
+    ],
+    "its": [
+      46
+    ],
+    "impact": [
+      47
+    ],
+    "on": [
+      48,
+      130
+    ],
+    "employee": [
+      49
+    ],
+    "career": [
+      50,
+      94,
+      105
+    ],
+    "era.": [
+      55
+    ],
+    "adopts": [
+      58
+    ],
+    "a": [
+      59,
+      145
+    ],
+    "Systematic": [
+      60
+    ],
+    "Literature": [
+      61
+    ],
+    "Review": [
+      62
+    ],
+    "(SLR)": [
+      63
+    ],
+    "approach": [
+      64
+    ],
+    "by": [
+      65
+    ],
+    "aggregating": [
+      66
+    ],
+    "critically": [
+      68
+    ],
+    "analyzing": [
+      69
+    ],
+    "secondary": [
+      70
+    ],
+    "data": [
+      71
+    ],
+    "from": [
+      72
+    ],
+    "15": [
+      73
+    ],
+    "indexed": [
+      74
+    ],
+    "journal": [
+      75
+    ],
+    "articles": [
+      76
+    ],
+    "reputable": [
+      78
+    ],
+    "industry": [
+      79
+    ],
+    "reports": [
+      80
+    ],
+    "published": [
+      81
+    ],
+    "between": [
+      82
+    ],
+    "2018": [
+      83
+    ],
+    "2023.": [
+      85
+    ],
+    "results": [
+      87
+    ],
+    "indicate": [
+      88
+    ],
+    "that": [
+      89
+    ],
+    "contributes": [
+      91
+    ],
+    "significantly": [
+      92
+    ],
+    "through": [
+      96,
+      148
+    ],
+    "three": [
+      97
+    ],
+    "main": [
+      98
+    ],
+    "pathways:": [
+      99
+    ],
+    "enhancing": [
+      100
+    ],
+    "employability,": [
+      101
+    ],
+    "providing": [
+      102
+    ],
+    "opportunities": [
+      103
+    ],
+    "for": [
+      104,
+      166
+    ],
+    "pivots,": [
+      106
+    ],
+    "increasing": [
+      108
+    ],
+    "likelihood": [
+      110
+    ],
+    "promotion": [
+      112
+    ],
+    "leadership": [
+      115
+    ],
+    "positions.": [
+      116
+    ],
+    "However,": [
+      117
+    ],
+    "effectiveness": [
+      119
+    ],
+    "does": [
+      122
+    ],
+    "not": [
+      123
+    ],
+    "operate": [
+      124
+    ],
+    "independently;": [
+      125
+    ],
+    "rather,": [
+      126
+    ],
+    "it": [
+      127
+    ],
+    "strongly": [
+      128
+    ],
+    "depends": [
+      129
+    ],
+    "integration": [
+      132
+    ],
+    "an": [
+      134,
+      152
+    ],
+    "organizational": [
+      135
+    ],
+    "learning": [
+      136
+    ],
+    "culture": [
+      137
+    ],
+    "individual": [
+      139
+    ],
+    "literacy.": [
+      141
+    ],
+    "provides": [
+      144
+    ],
+    "theoretical": [
+      146
+    ],
+    "contribution": [
+      147
+    ],
+    "development": [
+      150,
+      174
+    ],
+    "integrative": [
+      153
+    ],
+    "conceptual": [
+      154
+    ],
+    "framework": [
+      155
+    ],
+    "Reskilling-Based": [
+      157
+    ],
+    "Adaptive": [
+      158
+    ],
+    "Resources.": [
+      160
+    ],
+    "It": [
+      161
+    ],
+    "also": [
+      162
+    ],
+    "offers": [
+      163
+    ],
+    "practical": [
+      164
+    ],
+    "implications": [
+      165
+    ],
+    "human": [
+      167
+    ],
+    "resource": [
+      168
+    ],
+    "management": [
+      169
+    ],
+    "designing": [
+      171
+    ],
+    "sustainable": [
+      172
+    ],
+    "talent": [
+      173
+    ],
+    "programs": [
+      175
+    ],
+    "Indonesia": [
+      177
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-14T0502Z",
+    "discovered_on": "2026-12-14",
+    "source": "openalex",
+    "facet": "F5",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22digital+literacy%22+OR+%22digital+skills%22+OR+%22digital+competence%22+OR+%22employee+training%22+OR+%22technology+acceptance%22+OR+%22technology+adoption%22+OR+%22knowledge+management%22+OR+intranet+OR+%22digitale+Kompetenz%22+OR+%22digitale+Kompetenzen%22+OR+Wissensmanagement%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-30%2Cto_publication_date%3A2026-12-14%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "met",
+      "facet": "met",
+      "impact": "not_met",
+      "digital_lever": "not_met"
+    },
+    "facets": [
+      "F5"
+    ],
+    "exclusion_signals": [],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

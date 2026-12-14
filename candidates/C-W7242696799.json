@@ -1,0 +1,474 @@
+{
+  "id": "C-W7242696799",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7242696799",
+  "title": "Gaya Kepemimpinan Ideal di Era Digital: Tinjauan Integratif Perilaku Pemimpin dan Komunikasi Organisasi di Indonesia",
+  "authors": [
+    "Widiyatmo Ekoputro",
+    "Erlangga Satryo Agong",
+    "Sony Davidson Tjam",
+    "Shafa Dwi Annisha Hermanto Putri"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-03",
+  "type": "article",
+  "language": "en",
+  "doi": null,
+  "url": "https://jurnal.globalscients.com/index.php/jmc/article/view/2380",
+  "found_on": "Journal of Media and Communication",
+  "abstract_inverted_index": {
+    "Organizational": [
+      0
+    ],
+    "leaders": [
+      1
+    ],
+    "in": [
+      2,
+      47,
+      93,
+      160
+    ],
+    "Indonesia": [
+      3,
+      48
+    ],
+    "face": [
+      4
+    ],
+    "uneven": [
+      5
+    ],
+    "digital": [
+      6,
+      75,
+      110
+    ],
+    "readiness,": [
+      7,
+      82
+    ],
+    "changing": [
+      8
+    ],
+    "work": [
+      9,
+      99
+    ],
+    "routines,": [
+      10
+    ],
+    "and": [
+      11,
+      29,
+      49,
+      54,
+      66,
+      85,
+      96,
+      109,
+      121,
+      136,
+      146,
+      154
+    ],
+    "the": [
+      12,
+      150,
+      155,
+      161
+    ],
+    "need": [
+      13
+    ],
+    "to": [
+      14
+    ],
+    "retain": [
+      15
+    ],
+    "employee": [
+      16
+    ],
+    "involvement": [
+      17
+    ],
+    "during": [
+      18
+    ],
+    "transformation.": [
+      19
+    ],
+    "This": [
+      20
+    ],
+    "article": [
+      21
+    ],
+    "examines": [
+      22
+    ],
+    "which": [
+      23
+    ],
+    "leadership": [
+      24,
+      73
+    ],
+    "behaviors": [
+      25
+    ],
+    "fit": [
+      26
+    ],
+    "these": [
+      27
+    ],
+    "conditions": [
+      28
+    ],
+    "how": [
+      30
+    ],
+    "organizational": [
+      31,
+      83,
+      137
+    ],
+    "communication": [
+      32,
+      113
+    ],
+    "translates": [
+      33
+    ],
+    "them": [
+      34
+    ],
+    "into": [
+      35
+    ],
+    "practice.": [
+      36
+    ],
+    "A": [
+      37
+    ],
+    "focused": [
+      38
+    ],
+    "integrative": [
+      39
+    ],
+    "review": [
+      40
+    ],
+    "compared": [
+      41,
+      62
+    ],
+    "ten": [
+      42
+    ],
+    "empirical": [
+      43
+    ],
+    "studies,": [
+      44
+    ],
+    "six": [
+      45
+    ],
+    "conducted": [
+      46
+    ],
+    "four": [
+      50
+    ],
+    "used": [
+      51
+    ],
+    "for": [
+      52
+    ],
+    "comparison,": [
+      53
+    ],
+    "drew": [
+      55
+    ],
+    "on": [
+      56,
+      130
+    ],
+    "sixteen": [
+      57
+    ],
+    "complementary": [
+      58
+    ],
+    "sources.": [
+      59
+    ],
+    "The": [
+      60,
+      101,
+      124,
+      139
+    ],
+    "analysis": [
+      61
+    ],
+    "setting,": [
+      63
+    ],
+    "design,": [
+      64
+    ],
+    "findings,": [
+      65
+    ],
+    "limits": [
+      67
+    ],
+    "of": [
+      68,
+      126,
+      157
+    ],
+    "inference.": [
+      69
+    ],
+    "Indonesian": [
+      70,
+      162
+    ],
+    "surveys": [
+      71
+    ],
+    "link": [
+      72
+    ],
+    "with": [
+      74,
+      112
+    ],
+    "change": [
+      76
+    ],
+    "through": [
+      77
+    ],
+    "different": [
+      78
+    ],
+    "pathways,": [
+      79
+    ],
+    "including": [
+      80
+    ],
+    "technological": [
+      81
+    ],
+    "culture,": [
+      84
+    ],
+    "technology": [
+      86
+    ],
+    "adoption.": [
+      87
+    ],
+    "Comparison": [
+      88
+    ],
+    "studies": [
+      89
+    ],
+    "identify": [
+      90
+    ],
+    "distinct": [
+      91
+    ],
+    "challenges": [
+      92
+    ],
+    "information": [
+      94
+    ],
+    "exchange": [
+      95
+    ],
+    "collaboration": [
+      97
+    ],
+    "across": [
+      98
+    ],
+    "arrangements.": [
+      100
+    ],
+    "synthesis": [
+      102
+    ],
+    "proposes": [
+      103
+    ],
+    "combining": [
+      104
+    ],
+    "transformational": [
+      105
+    ],
+    "direction,": [
+      106
+    ],
+    "structured": [
+      107
+    ],
+    "participation,": [
+      108
+    ],
+    "competence,": [
+      111
+    ],
+    "practices": [
+      114
+    ],
+    "that": [
+      115
+    ],
+    "document": [
+      116
+    ],
+    "decisions,": [
+      117
+    ],
+    "invite": [
+      118
+    ],
+    "staff": [
+      119
+    ],
+    "feedback,": [
+      120
+    ],
+    "address": [
+      122
+    ],
+    "conflict.": [
+      123
+    ],
+    "relevance": [
+      125
+    ],
+    "each": [
+      127
+    ],
+    "practice": [
+      128
+    ],
+    "depends": [
+      129
+    ],
+    "infrastructure,": [
+      131
+    ],
+    "member": [
+      132
+    ],
+    "capabilities,": [
+      133
+    ],
+    "task": [
+      134
+    ],
+    "risk,": [
+      135
+    ],
+    "goals.": [
+      138
+    ],
+    "resulting": [
+      140
+    ],
+    "propositions": [
+      141
+    ],
+    "can": [
+      142
+    ],
+    "guide": [
+      143
+    ],
+    "field": [
+      144
+    ],
+    "research": [
+      145
+    ],
+    "are": [
+      147
+    ],
+    "bounded": [
+      148
+    ],
+    "by": [
+      149
+    ],
+    "review’s": [
+      151
+    ],
+    "selective": [
+      152
+    ],
+    "search": [
+      153
+    ],
+    "predominance": [
+      156
+    ],
+    "cross-sectional": [
+      158
+    ],
+    "evidence": [
+      159
+    ],
+    "studies.": [
+      163
+    ]
+  },
+  "no_doi": true,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-14T0502Z",
+    "discovered_on": "2026-12-14",
+    "source": "openalex",
+    "facet": "F5",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22digital+literacy%22+OR+%22digital+skills%22+OR+%22digital+competence%22+OR+%22employee+training%22+OR+%22technology+acceptance%22+OR+%22technology+adoption%22+OR+%22knowledge+management%22+OR+intranet+OR+%22digitale+Kompetenz%22+OR+%22digitale+Kompetenzen%22+OR+Wissensmanagement%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-30%2Cto_publication_date%3A2026-12-14%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "met",
+      "facet": "met",
+      "impact": "unclear",
+      "digital_lever": "not_met"
+    },
+    "facets": [
+      "F1",
+      "F5"
+    ],
+    "exclusion_signals": [],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

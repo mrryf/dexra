@@ -1,0 +1,801 @@
+{
+  "id": "C-W7241964846",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7241964846",
+  "title": "Digital Transformation and Employment Research: A Bibliometric Analysis of Knowledge Structure and Thematic Evolution, 2015–2025",
+  "authors": [
+    "Hongyu Chen",
+    "Wenfang Wang",
+    "Nor Asmat Ismail"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-02",
+  "type": "article",
+  "language": "en",
+  "doi": "10.70517/revcc2624242",
+  "url": "https://doi.org/10.70517/revcc2624242",
+  "found_on": "Revista Cultura Científica",
+  "abstract_inverted_index": {
+    "Research": [
+      0
+    ],
+    "on": [
+      1,
+      149
+    ],
+    "digital": [
+      2,
+      17,
+      186,
+      221,
+      317
+    ],
+    "transformation": [
+      3,
+      256
+    ],
+    "and": [
+      4,
+      19,
+      31,
+      53,
+      78,
+      95,
+      105,
+      124,
+      153,
+      158,
+      161,
+      166,
+      183,
+      188,
+      191,
+      194,
+      196,
+      208,
+      226,
+      243,
+      266,
+      276,
+      284,
+      289,
+      304,
+      306
+    ],
+    "employment": [
+      5,
+      184,
+      295,
+      314
+    ],
+    "has": [
+      6,
+      119
+    ],
+    "expanded": [
+      7
+    ],
+    "rapidly,": [
+      8
+    ],
+    "yet": [
+      9
+    ],
+    "studies": [
+      10
+    ],
+    "of": [
+      11,
+      27,
+      46,
+      83,
+      142,
+      252,
+      273,
+      280,
+      312,
+      316
+    ],
+    "automation,": [
+      12,
+      206
+    ],
+    "platform": [
+      13,
+      162,
+      215
+    ],
+    "work,": [
+      14,
+      16,
+      163,
+      216,
+      218
+    ],
+    "remote": [
+      15,
+      217
+    ],
+    "skills,": [
+      18,
+      222
+    ],
+    "artificial": [
+      20,
+      224
+    ],
+    "intelligence": [
+      21
+    ],
+    "remain": [
+      22
+    ],
+    "differentiated": [
+      23
+    ],
+    "in": [
+      24,
+      292
+    ],
+    "their": [
+      25
+    ],
+    "units": [
+      26
+    ],
+    "analysis,": [
+      28
+    ],
+    "outcome": [
+      29,
+      259
+    ],
+    "measures,": [
+      30
+    ],
+    "evidence": [
+      32,
+      311
+    ],
+    "types.": [
+      33,
+      260
+    ],
+    "Existing": [
+      34
+    ],
+    "reviews": [
+      35,
+      77
+    ],
+    "have": [
+      36,
+      56
+    ],
+    "addressed": [
+      37
+    ],
+    "these": [
+      38,
+      131
+    ],
+    "topics": [
+      39
+    ],
+    "from": [
+      40,
+      80
+    ],
+    "different": [
+      41
+    ],
+    "perspectives,": [
+      42
+    ],
+    "but": [
+      43,
+      235
+    ],
+    "the": [
+      44,
+      49,
+      81,
+      88,
+      140,
+      230,
+      239,
+      278,
+      300,
+      313
+    ],
+    "structure": [
+      45,
+      303
+    ],
+    "knowledge": [
+      47,
+      302
+    ],
+    "production,": [
+      48
+    ],
+    "shared": [
+      50,
+      145
+    ],
+    "intellectual": [
+      51,
+      146,
+      241
+    ],
+    "base,": [
+      52
+    ],
+    "thematic": [
+      54,
+      180,
+      244
+    ],
+    "evolution": [
+      55,
+      200,
+      305
+    ],
+    "not": [
+      57,
+      136,
+      308
+    ],
+    "always": [
+      58
+    ],
+    "been": [
+      59
+    ],
+    "examined": [
+      60
+    ],
+    "together": [
+      61
+    ],
+    "within": [
+      62
+    ],
+    "a": [
+      63
+    ],
+    "single": [
+      64
+    ],
+    "analytical": [
+      65,
+      90,
+      271
+    ],
+    "framework.": [
+      66
+    ],
+    "This": [
+      67
+    ],
+    "study": [
+      68,
+      247
+    ],
+    "analyzes": [
+      69
+    ],
+    "2,384": [
+      70
+    ],
+    "English-language": [
+      71
+    ],
+    "records": [
+      72
+    ],
+    "classified": [
+      73
+    ],
+    "as": [
+      74,
+      269
+    ],
+    "articles": [
+      75
+    ],
+    "or": [
+      76
+    ],
+    "retrieved": [
+      79
+    ],
+    "Web": [
+      82
+    ],
+    "Science": [
+      84
+    ],
+    "Core": [
+      85
+    ],
+    "Collection": [
+      86
+    ],
+    "for": [
+      87,
+      98
+    ],
+    "2015–2025": [
+      89
+    ],
+    "window,": [
+      91
+    ],
+    "combining": [
+      92
+    ],
+    "VOSviewer": [
+      93
+    ],
+    "1.6.20": [
+      94
+    ],
+    "CiteSpace": [
+      96
+    ],
+    "6.4.R1": [
+      97
+    ],
+    "collaboration-network,": [
+      99
+    ],
+    "document": [
+      100
+    ],
+    "co-citation,": [
+      101
+    ],
+    "keyword": [
+      102,
+      172
+    ],
+    "co-occurrence,": [
+      103
+    ],
+    "clustering,": [
+      104
+    ],
+    "temporal": [
+      106
+    ],
+    "analyses.": [
+      107
+    ],
+    "The": [
+      108,
+      115,
+      144,
+      169,
+      261
+    ],
+    "results": [
+      109
+    ],
+    "show": [
+      110
+    ],
+    "an": [
+      111,
+      249
+    ],
+    "interdisciplinary": [
+      112
+    ],
+    "source": [
+      113
+    ],
+    "structure.": [
+      114
+    ],
+    "country-level": [
+      116
+    ],
+    "collaboration": [
+      117
+    ],
+    "network": [
+      118
+    ],
+    "multiple": [
+      120
+    ],
+    "centers,": [
+      121
+    ],
+    "whereas": [
+      122
+    ],
+    "institutional": [
+      123,
+      290
+    ],
+    "author": [
+      125
+    ],
+    "networks": [
+      126
+    ],
+    "are": [
+      127
+    ],
+    "more": [
+      128
+    ],
+    "dispersed.": [
+      129
+    ],
+    "Across": [
+      130
+    ],
+    "levels,": [
+      132
+    ],
+    "research": [
+      133
+    ],
+    "output": [
+      134
+    ],
+    "does": [
+      135
+    ],
+    "necessarily": [
+      137
+    ],
+    "correspond": [
+      138
+    ],
+    "to": [
+      139,
+      214
+    ],
+    "strength": [
+      141
+    ],
+    "collaboration.": [
+      143
+    ],
+    "base": [
+      147,
+      242
+    ],
+    "centers": [
+      148
+    ],
+    "task-based": [
+      150
+    ],
+    "technological": [
+      151
+    ],
+    "change": [
+      152
+    ],
+    "job": [
+      154,
+      219,
+      285
+    ],
+    "polarization,": [
+      155
+    ],
+    "automation": [
+      156
+    ],
+    "adoption": [
+      157
+    ],
+    "labor-market": [
+      159,
+      197
+    ],
+    "adjustment,": [
+      160,
+      288
+    ],
+    "algorithmic": [
+      164
+    ],
+    "management,": [
+      165
+    ],
+    "labor": [
+      167
+    ],
+    "protection.": [
+      168
+    ],
+    "nine": [
+      170
+    ],
+    "major": [
+      171
+    ],
+    "clusters": [
+      173
+    ],
+    "can": [
+      174
+    ],
+    "be": [
+      175
+    ],
+    "summarized": [
+      176
+    ],
+    "into": [
+      177
+    ],
+    "four": [
+      178
+    ],
+    "interrelated": [
+      179
+    ],
+    "domains:": [
+      181
+    ],
+    "technology": [
+      182
+    ],
+    "restructuring;": [
+      185
+    ],
+    "work": [
+      187
+    ],
+    "governance;": [
+      189
+    ],
+    "skills": [
+      190
+    ],
+    "human-capital": [
+      192
+    ],
+    "adaptation;": [
+      193
+    ],
+    "institutions": [
+      195
+    ],
+    "inclusion.": [
+      198
+    ],
+    "Thematic": [
+      199
+    ],
+    "is": [
+      201,
+      232
+    ],
+    "cumulative:": [
+      202
+    ],
+    "earlier": [
+      203
+    ],
+    "concerns": [
+      204
+    ],
+    "with": [
+      205
+    ],
+    "tasks,": [
+      207
+    ],
+    "wages": [
+      209
+    ],
+    "persist": [
+      210
+    ],
+    "while": [
+      211
+    ],
+    "progressively": [
+      212
+    ],
+    "extending": [
+      213
+    ],
+    "quality,": [
+      220
+    ],
+    "generative": [
+      223
+    ],
+    "intelligence,": [
+      225
+    ],
+    "group": [
+      227
+    ],
+    "differences.": [
+      228
+    ],
+    "Overall,": [
+      229
+    ],
+    "field": [
+      231
+    ],
+    "structurally": [
+      233
+    ],
+    "dispersed": [
+      234
+    ],
+    "conceptually": [
+      236
+    ],
+    "connected.": [
+      237
+    ],
+    "Synthesizing": [
+      238
+    ],
+    "co-citation": [
+      240
+    ],
+    "evolution,": [
+      245
+    ],
+    "this": [
+      246
+    ],
+    "proposes": [
+      248
+    ],
+    "integrative": [
+      250
+    ],
+    "framework": [
+      251,
+      262
+    ],
+    "structural": [
+      253
+    ],
+    "conditions": [
+      254
+    ],
+    "→": [
+      255,
+      258
+    ],
+    "processes": [
+      257
+    ],
+    "distinguishes": [
+      263
+    ],
+    "substitution,": [
+      264
+    ],
+    "augmentation,": [
+      265
+    ],
+    "risk": [
+      267
+    ],
+    "transfer": [
+      268
+    ],
+    "three": [
+      270
+    ],
+    "types": [
+      272
+    ],
+    "employment-related": [
+      274
+    ],
+    "outcomes": [
+      275
+    ],
+    "emphasizes": [
+      277
+    ],
+    "importance": [
+      279
+    ],
+    "organizational": [
+      281
+    ],
+    "adoption,": [
+      282
+    ],
+    "task": [
+      283
+    ],
+    "restructuring,": [
+      286
+    ],
+    "worker": [
+      287
+    ],
+    "distribution": [
+      291
+    ],
+    "understanding": [
+      293
+    ],
+    "heterogeneous": [
+      294
+    ],
+    "outcomes.": [
+      296
+    ],
+    "These": [
+      297
+    ],
+    "findings": [
+      298
+    ],
+    "describe": [
+      299
+    ],
+    "field’s": [
+      301
+    ],
+    "do": [
+      307
+    ],
+    "constitute": [
+      309
+    ],
+    "causal": [
+      310
+    ],
+    "effects": [
+      315
+    ],
+    "technologies.": [
+      318
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-14T0502Z",
+    "discovered_on": "2026-12-14",
+    "source": "openalex",
+    "facet": "F1",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22digital+workplace%22+OR+%22digital+work%22+OR+%22digitalization+of+work%22+OR+%22workplace+digitalization%22+OR+%22workplace+digitization%22+OR+%22digital+employee+experience%22+OR+%22digitaler+Arbeitsplatz%22+OR+%22digitale+Arbeit%22+OR+%22Digitalisierung+der+Arbeit%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-30%2Cto_publication_date%3A2026-12-14%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "not_met",
+      "facet": "unclear",
+      "impact": "not_met",
+      "digital_lever": "not_met"
+    },
+    "facets": [
+      "F1",
+      "F2",
+      "F5"
+    ],
+    "exclusion_signals": [],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

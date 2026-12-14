@@ -1,0 +1,548 @@
+{
+  "id": "C-W7250349198",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7250349198",
+  "title": "Model Penguatan Ekosistem Pembelajaran Menuju Corporate University: Analisis Praktik Pengembangan Kompetensi ASN di Kementerian ESDM (2021–2025)",
+  "authors": [
+    "Tim Tim Tauhidin Pambudhi Supartawijaya",
+    "Tris Sutrisno",
+    "Vita Novrita"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-01",
+  "type": "article",
+  "language": "en",
+  "doi": "10.52596/thtrzp48",
+  "url": "https://doi.org/10.52596/thtrzp48",
+  "found_on": "JURNAL APARATUR",
+  "abstract_inverted_index": {
+    "Bureaucratic": [
+      0
+    ],
+    "transformation": [
+      1
+    ],
+    "requires": [
+      2
+    ],
+    "civil": [
+      3
+    ],
+    "servants": [
+      4
+    ],
+    "(ASN)": [
+      5
+    ],
+    "whose": [
+      6
+    ],
+    "competencies": [
+      7
+    ],
+    "align": [
+      8
+    ],
+    "with": [
+      9,
+      115,
+      177
+    ],
+    "organizational": [
+      10,
+      123,
+      195
+    ],
+    "priorities.": [
+      11
+    ],
+    "This": [
+      12,
+      37
+    ],
+    "need": [
+      13
+    ],
+    "is": [
+      14,
+      108
+    ],
+    "particularly": [
+      15
+    ],
+    "critical": [
+      16
+    ],
+    "for": [
+      17,
+      170
+    ],
+    "Indonesia’s": [
+      18
+    ],
+    "Ministry": [
+      19,
+      44,
+      133,
+      178
+    ],
+    "of": [
+      20,
+      64,
+      95,
+      149,
+      174
+    ],
+    "Energy": [
+      21
+    ],
+    "and": [
+      22,
+      35,
+      61,
+      69,
+      93,
+      122,
+      143,
+      152,
+      156,
+      182,
+      194,
+      199
+    ],
+    "Mineral": [
+      23
+    ],
+    "Resources": [
+      24
+    ],
+    "(EMR),": [
+      25
+    ],
+    "given": [
+      26
+    ],
+    "its": [
+      27
+    ],
+    "strategic": [
+      28,
+      139,
+      180
+    ],
+    "role": [
+      29
+    ],
+    "in": [
+      30,
+      129
+    ],
+    "energy": [
+      31
+    ],
+    "transition,": [
+      32
+    ],
+    "industrial": [
+      33
+    ],
+    "downstreaming,": [
+      34
+    ],
+    "digitalization.": [
+      36
+    ],
+    "study": [
+      38
+    ],
+    "examines": [
+      39
+    ],
+    "ASN": [
+      40
+    ],
+    "competency": [
+      41,
+      106,
+      140,
+      175,
+      192
+    ],
+    "development": [
+      42,
+      107,
+      176
+    ],
+    "at": [
+      43
+    ],
+    "EMR": [
+      45,
+      134
+    ],
+    "from": [
+      46,
+      186
+    ],
+    "a": [
+      47,
+      53,
+      160,
+      167
+    ],
+    "Corporate": [
+      48
+    ],
+    "University": [
+      49
+    ],
+    "(CorpU)": [
+      50
+    ],
+    "perspective": [
+      51
+    ],
+    "using": [
+      52
+    ],
+    "qualitative": [
+      54
+    ],
+    "descriptive": [
+      55
+    ],
+    "approach": [
+      56
+    ],
+    "based": [
+      57
+    ],
+    "on": [
+      58
+    ],
+    "literature": [
+      59
+    ],
+    "review": [
+      60
+    ],
+    "document": [
+      62
+    ],
+    "analysis": [
+      63
+    ],
+    "regulations,": [
+      65
+    ],
+    "institutional": [
+      66
+    ],
+    "performance": [
+      67
+    ],
+    "reports,": [
+      68
+    ],
+    "relevant": [
+      70
+    ],
+    "public-sector": [
+      71
+    ],
+    "CorpU": [
+      72,
+      135
+    ],
+    "studies.": [
+      73
+    ],
+    "The": [
+      74,
+      125,
+      164
+    ],
+    "findings": [
+      75
+    ],
+    "identify": [
+      76
+    ],
+    "diverse": [
+      77
+    ],
+    "learning": [
+      78,
+      84,
+      113,
+      187
+    ],
+    "practices": [
+      79
+    ],
+    "during": [
+      80
+    ],
+    "2021–2025,": [
+      81
+    ],
+    "including": [
+      82
+    ],
+    "digital": [
+      83,
+      142
+    ],
+    "through": [
+      85,
+      112
+    ],
+    "One": [
+      86
+    ],
+    "Stop": [
+      87
+    ],
+    "Learning": [
+      88
+    ],
+    "(OSL),": [
+      89
+    ],
+    "webinars,": [
+      90
+    ],
+    "knowledge": [
+      91,
+      146,
+      190
+    ],
+    "sharing,": [
+      92
+    ],
+    "communities": [
+      94,
+      148
+    ],
+    "practice,": [
+      96,
+      150
+    ],
+    "alongside": [
+      97
+    ],
+    "experiential": [
+      98,
+      144
+    ],
+    "learning.": [
+      99
+    ],
+    "However,": [
+      100
+    ],
+    "the": [
+      101,
+      172,
+      184
+    ],
+    "available": [
+      102
+    ],
+    "evidence": [
+      103
+    ],
+    "indicates": [
+      104
+    ],
+    "that": [
+      105
+    ],
+    "still": [
+      109
+    ],
+    "predominantly": [
+      110
+    ],
+    "assessed": [
+      111
+    ],
+    "outputs,": [
+      114
+    ],
+    "limited": [
+      116
+    ],
+    "documented": [
+      117
+    ],
+    "linkage": [
+      118
+    ],
+    "to": [
+      119
+    ],
+    "workplace": [
+      120
+    ],
+    "application": [
+      121
+    ],
+    "performance.": [
+      124,
+      196
+    ],
+    "study’s": [
+      126
+    ],
+    "novelty": [
+      127
+    ],
+    "lies": [
+      128
+    ],
+    "proposing": [
+      130
+    ],
+    "an": [
+      131
+    ],
+    "integrated": [
+      132
+    ],
+    "conceptual": [
+      136,
+      168
+    ],
+    "model": [
+      137,
+      165
+    ],
+    "connecting": [
+      138
+    ],
+    "needs,": [
+      141
+    ],
+    "learning,": [
+      145
+    ],
+    "management,": [
+      147
+    ],
+    "coaching": [
+      151
+    ],
+    "mentoring,": [
+      153
+    ],
+    "talent": [
+      154
+    ],
+    "development,": [
+      155
+    ],
+    "impact": [
+      157
+    ],
+    "evaluation": [
+      158
+    ],
+    "within": [
+      159
+    ],
+    "continuous": [
+      161
+    ],
+    "feedback": [
+      162
+    ],
+    "cycle.": [
+      163
+    ],
+    "provides": [
+      166
+    ],
+    "basis": [
+      169
+    ],
+    "strengthening": [
+      171
+    ],
+    "alignment": [
+      173
+    ],
+    "EMR’s": [
+      179
+    ],
+    "priorities": [
+      181
+    ],
+    "shifting": [
+      183
+    ],
+    "focus": [
+      185
+    ],
+    "participation": [
+      188
+    ],
+    "toward": [
+      189
+    ],
+    "transfer,": [
+      191
+    ],
+    "application,": [
+      193
+    ],
+    "Further": [
+      197
+    ],
+    "validation": [
+      198
+    ],
+    "implementation": [
+      200
+    ],
+    "testing": [
+      201
+    ],
+    "are": [
+      202
+    ],
+    "required.": [
+      203
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-14T0502Z",
+    "discovered_on": "2026-12-14",
+    "source": "openalex",
+    "facet": "F5",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22digital+literacy%22+OR+%22digital+skills%22+OR+%22digital+competence%22+OR+%22employee+training%22+OR+%22technology+acceptance%22+OR+%22technology+adoption%22+OR+%22knowledge+management%22+OR+intranet+OR+%22digitale+Kompetenz%22+OR+%22digitale+Kompetenzen%22+OR+Wissensmanagement%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-30%2Cto_publication_date%3A2026-12-14%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "unclear",
+      "facet": "met",
+      "impact": "unclear",
+      "digital_lever": "not_met"
+    },
+    "facets": [
+      "F5"
+    ],
+    "exclusion_signals": [],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

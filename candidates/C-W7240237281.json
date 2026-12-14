@@ -1,0 +1,608 @@
+{
+  "id": "C-W7240237281",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7240237281",
+  "title": "When AI value creation becomes value erosion: work reconfiguration and the risk of employee fatigue",
+  "authors": [
+    "Mudit Gera"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-01",
+  "type": "article",
+  "language": "en",
+  "doi": "10.1108/ijoa-06-2026-7275",
+  "url": "https://doi.org/10.1108/ijoa-06-2026-7275",
+  "found_on": "International journal of organizational analysis",
+  "abstract_inverted_index": {
+    "Purpose": [
+      0
+    ],
+    "This": [
+      1,
+      31
+    ],
+    "study": [
+      2
+    ],
+    "aims": [
+      3
+    ],
+    "to": [
+      4,
+      114
+    ],
+    "explain": [
+      5
+    ],
+    "how": [
+      6
+    ],
+    "artificial": [
+      7
+    ],
+    "intelligence": [
+      8
+    ],
+    "(AI)-enabled": [
+      9
+    ],
+    "work": [
+      10,
+      28,
+      50,
+      78,
+      131
+    ],
+    "arrangements": [
+      11,
+      101
+    ],
+    "redistribute": [
+      12,
+      80
+    ],
+    "employee": [
+      13
+    ],
+    "demands": [
+      14,
+      111,
+      210
+    ],
+    "and": [
+      15,
+      17,
+      26,
+      43,
+      73,
+      82,
+      89,
+      91,
+      97,
+      105,
+      117,
+      136,
+      150,
+      163,
+      167,
+      190,
+      214
+    ],
+    "resources,": [
+      16
+    ],
+    "why": [
+      18
+    ],
+    "organisational": [
+      19,
+      141,
+      170,
+      206
+    ],
+    "value": [
+      20,
+      216,
+      219
+    ],
+    "may": [
+      21,
+      70,
+      86,
+      112,
+      129,
+      139
+    ],
+    "coexist": [
+      22
+    ],
+    "with": [
+      23,
+      185,
+      204
+    ],
+    "fatigue": [
+      24,
+      156
+    ],
+    "risks": [
+      25
+    ],
+    "divergent": [
+      27
+    ],
+    "outcomes.": [
+      29
+    ],
+    "Design/methodology/approach": [
+      30
+    ],
+    "conceptual,": [
+      32
+    ],
+    "theory-building": [
+      33
+    ],
+    "synthesis": [
+      34
+    ],
+    "examines": [
+      35
+    ],
+    "30": [
+      36
+    ],
+    "purposively": [
+      37
+    ],
+    "selected": [
+      38
+    ],
+    "studies": [
+      39
+    ],
+    "informed": [
+      40
+    ],
+    "by": [
+      41
+    ],
+    "exploratory": [
+      42
+    ],
+    "targeted": [
+      44
+    ],
+    "Scopus": [
+      45
+    ],
+    "searches.": [
+      46
+    ],
+    "Four": [
+      47
+    ],
+    "overlapping": [
+      48
+    ],
+    "AI-enabled": [
+      49
+    ],
+    "configurations": [
+      51
+    ],
+    "guide": [
+      52
+    ],
+    "the": [
+      53
+    ],
+    "analysis;": [
+      54
+    ],
+    "incomplete": [
+      55,
+      147
+    ],
+    "screening": [
+      56,
+      148
+    ],
+    "records": [
+      57,
+      149
+    ],
+    "preclude": [
+      58
+    ],
+    "claims": [
+      59
+    ],
+    "of": [
+      60
+    ],
+    "exhaustive": [
+      61
+    ],
+    "coverage": [
+      62
+    ],
+    "or": [
+      63,
+      126
+    ],
+    "reproducible": [
+      64
+    ],
+    "systematic": [
+      65
+    ],
+    "selection.": [
+      66
+    ],
+    "Findings": [
+      67
+    ],
+    "Generative": [
+      68
+    ],
+    "co-production": [
+      69
+    ],
+    "introduce": [
+      71
+    ],
+    "verification": [
+      72
+    ],
+    "output-accountability": [
+      74
+    ],
+    "demands;": [
+      75
+    ],
+    "AI-supported": [
+      76
+    ],
+    "decision": [
+      77,
+      183
+    ],
+    "can": [
+      79,
+      94,
+      122
+    ],
+    "judgement": [
+      81
+    ],
+    "responsibility;": [
+      83
+    ],
+    "algorithmic": [
+      84
+    ],
+    "control": [
+      85
+    ],
+    "constrain": [
+      87,
+      153
+    ],
+    "autonomy": [
+      88
+    ],
+    "contestability;": [
+      90
+    ],
+    "human–AI": [
+      92
+    ],
+    "interdependence": [
+      93
+    ],
+    "intensify": [
+      95
+    ],
+    "coordination": [
+      96
+    ],
+    "role-boundary": [
+      98
+    ],
+    "demands.": [
+      99
+    ],
+    "These": [
+      100
+    ],
+    "also": [
+      102
+    ],
+    "provide": [
+      103,
+      187
+    ],
+    "resources": [
+      104,
+      189
+    ],
+    "performance": [
+      106
+    ],
+    "benefits.": [
+      107
+    ],
+    "Persistent,": [
+      108
+    ],
+    "insufficiently": [
+      109
+    ],
+    "resourced": [
+      110
+    ],
+    "contribute": [
+      113
+    ],
+    "cognitive": [
+      115
+    ],
+    "depletion": [
+      116
+    ],
+    "emotional": [
+      118
+    ],
+    "exhaustion.": [
+      119
+    ],
+    "Employee": [
+      120
+    ],
+    "responses": [
+      121
+    ],
+    "diverge:": [
+      123
+    ],
+    "mechanical": [
+      124
+    ],
+    "reliance": [
+      125
+    ],
+    "indiscriminate": [
+      127
+    ],
+    "avoidance": [
+      128
+    ],
+    "undermine": [
+      130
+    ],
+    "quality,": [
+      132
+    ],
+    "whereas": [
+      133
+    ],
+    "justified": [
+      134
+    ],
+    "resistance": [
+      135
+    ],
+    "corrective": [
+      137
+    ],
+    "workarounds": [
+      138
+    ],
+    "preserve": [
+      140
+    ],
+    "value.": [
+      142
+    ],
+    "Research": [
+      143
+    ],
+    "limitations/implications": [
+      144
+    ],
+    "Scopus-only": [
+      145
+    ],
+    "retrieval,": [
+      146
+    ],
+    "single-author": [
+      151
+    ],
+    "coding": [
+      152
+    ],
+    "auditability.": [
+      154
+    ],
+    "AI": [
+      155
+    ],
+    "remains": [
+      157
+    ],
+    "provisional;": [
+      158
+    ],
+    "its": [
+      159,
+      168
+    ],
+    "distinctiveness": [
+      160
+    ],
+    "from": [
+      161,
+      194,
+      211,
+      218
+    ],
+    "technostress": [
+      162
+    ],
+    "established": [
+      164
+    ],
+    "occupational": [
+      165
+    ],
+    "strain,": [
+      166
+    ],
+    "proposed": [
+      169
+    ],
+    "consequences,": [
+      171
+    ],
+    "require": [
+      172
+    ],
+    "empirical": [
+      173
+    ],
+    "validation.": [
+      174
+    ],
+    "Practical": [
+      175
+    ],
+    "implications": [
+      176
+    ],
+    "Managers": [
+      177
+    ],
+    "should": [
+      178
+    ],
+    "assess": [
+      179
+    ],
+    "hidden": [
+      180
+    ],
+    "work,": [
+      181
+    ],
+    "align": [
+      182
+    ],
+    "authority": [
+      184
+    ],
+    "accountability,": [
+      186
+    ],
+    "configuration-matched": [
+      188
+    ],
+    "distinguish": [
+      191
+    ],
+    "constructive": [
+      192
+    ],
+    "challenges": [
+      193
+    ],
+    "harmful": [
+      195
+    ],
+    "disengagement.": [
+      196
+    ],
+    "Originality/value": [
+      197
+    ],
+    "The": [
+      198
+    ],
+    "framework": [
+      199
+    ],
+    "connects": [
+      200
+    ],
+    "configuration-specific": [
+      201
+    ],
+    "work-reconfiguration": [
+      202
+    ],
+    "mechanisms": [
+      203
+    ],
+    "conditional": [
+      205
+    ],
+    "outcomes,": [
+      207
+    ],
+    "distinguishing": [
+      208
+    ],
+    "literature-informed": [
+      209
+    ],
+    "untested": [
+      212
+    ],
+    "propositions": [
+      213
+    ],
+    "potential": [
+      215
+    ],
+    "erosion": [
+      217
+    ],
+    "preservation.": [
+      220
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-14T0502Z",
+    "discovered_on": "2026-12-14",
+    "source": "openalex",
+    "facet": "F3",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22techno-unreliability%22+OR+%22techno-complexity%22+OR+%22technology+hassles%22+OR+%22technical+difficulties%22+OR+%22technical+problems%22+OR+%22enterprise+software%22+OR+%22IT+support%22+OR+technostress+OR+%22technische+St%C3%B6rungen%22+OR+%22IT-Support%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-30%2Cto_publication_date%3A2026-12-14%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "met",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "unclear"
+    },
+    "facets": [
+      "F2"
+    ],
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Recommend rejection",
+    "reason": "This conceptual synthesis of 30 studies asks how four kinds of AI-enabled work arrangement shift demands and resources onto employees. These arrangements are generative co-production, AI-supported decisions, algorithmic control and human–AI interdependence. It links them to cognitive depletion, emotional exhaustion and differing work outcomes. Work context, facet (F2, AI in knowledge work) and impact are met. The digital_lever criterion, which screening left unclear, tips the recommendation. The cause is mainly how work is reconfigured: who holds judgement, responsibility, decision authority and accountability, and how roles are bounded. It is not a property of the tools themselves, such as reliability, usability or complexity. The remedy test agrees. The advice is for managers to assess hidden work, align decision authority with accountability and distinguish constructive challenge from disengagement. That points to work design and management, not to a better or simpler provided tool, so the candidate lies outside the scope. One point is open. The advice to provide configuration-matched resources could partly mean enablement, and the reviewer may weigh that differently. Algorithmic control also sits close to the monitoring exclusion. No caution applies: the study has no empirical sample, so no cultural cohort, single industry or narrow-evidence issue arises."
+  },
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

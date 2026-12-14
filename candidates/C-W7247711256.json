@@ -1,0 +1,640 @@
+{
+  "id": "C-W7247711256",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7247711256",
+  "title": "Coretax System Implementation Strategy To Improve Annual Tax Return Reporting Compliance of Individual Taxpayers (A Study on Individual Taxpayer Employees of PT Riset Perkebunan Nusantara)",
+  "authors": [
+    "Rio Rianto",
+    "Sri Wahyuni",
+    "Pretty Luci Lumbanraja"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-01",
+  "type": "article",
+  "language": "en",
+  "doi": "10.55927/mudima.v6i11.157",
+  "url": "https://doi.org/10.55927/mudima.v6i11.157",
+  "found_on": "Jurnal Multidisiplin Madani",
+  "abstract_inverted_index": {
+    "The": [
+      0
+    ],
+    "implementation": [
+      1,
+      31
+    ],
+    "of": [
+      2,
+      36,
+      53,
+      167,
+      175
+    ],
+    "the": [
+      3,
+      33,
+      119
+    ],
+    "Coretax": [
+      4,
+      30,
+      131,
+      170,
+      219
+    ],
+    "system": [
+      5
+    ],
+    "effective": [
+      6
+    ],
+    "January": [
+      7
+    ],
+    "1,": [
+      8
+    ],
+    "2025,": [
+      9
+    ],
+    "marks": [
+      10
+    ],
+    "a": [
+      11,
+      57,
+      73,
+      95,
+      148
+    ],
+    "major": [
+      12
+    ],
+    "digital": [
+      13
+    ],
+    "transformation": [
+      14
+    ],
+    "in": [
+      15,
+      152,
+      159,
+      163
+    ],
+    "Indonesian": [
+      16
+    ],
+    "tax": [
+      17,
+      154,
+      187
+    ],
+    "administration": [
+      18
+    ],
+    "requiring": [
+      19
+    ],
+    "technological,": [
+      20
+    ],
+    "user,": [
+      21
+    ],
+    "and": [
+      22,
+      32,
+      50,
+      55,
+      90,
+      103,
+      124,
+      189,
+      196,
+      214,
+      228
+    ],
+    "organizational": [
+      23
+    ],
+    "readiness.": [
+      24
+    ],
+    "This": [
+      25
+    ],
+    "study": [
+      26,
+      76
+    ],
+    "aims": [
+      27
+    ],
+    "to": [
+      28,
+      60,
+      147,
+      161
+    ],
+    "analyze": [
+      29
+    ],
+    "internal": [
+      34,
+      104
+    ],
+    "response": [
+      35,
+      144
+    ],
+    "PT": [
+      37,
+      200
+    ],
+    "Riset": [
+      38
+    ],
+    "Perkebunan": [
+      39
+    ],
+    "Nusantara": [
+      40
+    ],
+    "(PT": [
+      41
+    ],
+    "RPN),": [
+      42
+    ],
+    "explore": [
+      43
+    ],
+    "employees'": [
+      44
+    ],
+    "experiences,": [
+      45
+    ],
+    "operational": [
+      46,
+      197
+    ],
+    "barriers,": [
+      47
+    ],
+    "perceived": [
+      48,
+      51,
+      169,
+      173
+    ],
+    "usefulness,": [
+      49
+    ],
+    "ease": [
+      52,
+      174
+    ],
+    "use,": [
+      54
+    ],
+    "formulate": [
+      56
+    ],
+    "cross-functional": [
+      58,
+      207
+    ],
+    "strategy": [
+      59,
+      209
+    ],
+    "enhance": [
+      61
+    ],
+    "Annual": [
+      62
+    ],
+    "Tax": [
+      63
+    ],
+    "Return": [
+      64
+    ],
+    "(SPT": [
+      65
+    ],
+    "Tahunan)": [
+      66
+    ],
+    "reporting": [
+      67
+    ],
+    "compliance": [
+      68,
+      105,
+      156
+    ],
+    "among": [
+      69
+    ],
+    "individual": [
+      70
+    ],
+    "taxpayers.": [
+      71
+    ],
+    "Employing": [
+      72
+    ],
+    "qualitative": [
+      74
+    ],
+    "single-case": [
+      75
+    ],
+    "approach,": [
+      77
+    ],
+    "primary": [
+      78
+    ],
+    "data": [
+      79
+    ],
+    "were": [
+      80
+    ],
+    "collected": [
+      81
+    ],
+    "through": [
+      82,
+      217
+    ],
+    "semi-structured": [
+      83
+    ],
+    "in-depth": [
+      84
+    ],
+    "interviews": [
+      85
+    ],
+    "with": [
+      86,
+      94,
+      140
+    ],
+    "10": [
+      87
+    ],
+    "key,": [
+      88
+    ],
+    "supporting,": [
+      89
+    ],
+    "end-user": [
+      91
+    ],
+    "informants,": [
+      92
+    ],
+    "triangulated": [
+      93
+    ],
+    "descriptive": [
+      96
+    ],
+    "user": [
+      97
+    ],
+    "experience": [
+      98
+    ],
+    "survey": [
+      99
+    ],
+    "(n": [
+      100
+    ],
+    "=": [
+      101
+    ],
+    "23)": [
+      102
+    ],
+    "records": [
+      106
+    ],
+    "for": [
+      107
+    ],
+    "2025–2026.": [
+      108
+    ],
+    "Thematic": [
+      109
+    ],
+    "analysis": [
+      110
+    ],
+    "was": [
+      111,
+      177
+    ],
+    "conducted": [
+      112
+    ],
+    "using": [
+      113
+    ],
+    "NVivo": [
+      114
+    ],
+    "guided": [
+      115
+    ],
+    "by": [
+      116,
+      179
+    ],
+    "Institutional": [
+      117
+    ],
+    "Theory,": [
+      118
+    ],
+    "Technology": [
+      120,
+      216
+    ],
+    "Acceptance": [
+      121
+    ],
+    "Model": [
+      122
+    ],
+    "(TAM),": [
+      123
+    ],
+    "Strategic": [
+      125
+    ],
+    "Management.": [
+      126
+    ],
+    "Findings": [
+      127
+    ],
+    "reveal": [
+      128
+    ],
+    "that": [
+      129,
+      145
+    ],
+    "mandatory": [
+      130
+    ],
+    "adoption": [
+      132
+    ],
+    "exerted": [
+      133
+    ],
+    "strong": [
+      134
+    ],
+    "coercive": [
+      135
+    ],
+    "regulatory": [
+      136
+    ],
+    "pressure,": [
+      137
+    ],
+    "initially": [
+      138
+    ],
+    "met": [
+      139
+    ],
+    "an": [
+      141,
+      205
+    ],
+    "ad-hoc": [
+      142
+    ],
+    "corporate": [
+      143
+    ],
+    "contributed": [
+      146
+    ],
+    "22.88": [
+      149
+    ],
+    "percentage-point": [
+      150
+    ],
+    "drop": [
+      151
+    ],
+    "employee": [
+      153
+    ],
+    "return": [
+      155
+    ],
+    "(from": [
+      157
+    ],
+    "73.64%": [
+      158
+    ],
+    "2025": [
+      160
+    ],
+    "50.76%": [
+      162
+    ],
+    "2026).": [
+      164
+    ],
+    "While": [
+      165
+    ],
+    "100%": [
+      166
+    ],
+    "respondents": [
+      168
+    ],
+    "as": [
+      171
+    ],
+    "useful,": [
+      172
+    ],
+    "use": [
+      176
+    ],
+    "hindered": [
+      178
+    ],
+    "server": [
+      180
+    ],
+    "access": [
+      181
+    ],
+    "disruptions,": [
+      182
+    ],
+    "account": [
+      183
+    ],
+    "activation": [
+      184
+    ],
+    "bottlenecks,": [
+      185
+    ],
+    "unfamiliar": [
+      186
+    ],
+    "terminology,": [
+      188
+    ],
+    "technological": [
+      190
+    ],
+    "anxiety—most": [
+      191
+    ],
+    "severely": [
+      192
+    ],
+    "affecting": [
+      193
+    ],
+    "Grade": [
+      194
+    ],
+    "I": [
+      195
+    ],
+    "staff.": [
+      198
+    ],
+    "Consequently,": [
+      199
+    ],
+    "RPN": [
+      201
+    ],
+    "must": [
+      202
+    ],
+    "transition": [
+      203
+    ],
+    "toward": [
+      204
+    ],
+    "integrated": [
+      206
+    ],
+    "support": [
+      208
+    ],
+    "uniting": [
+      210
+    ],
+    "Finance/Taxation,": [
+      211
+    ],
+    "Human": [
+      212
+    ],
+    "Resources,": [
+      213
+    ],
+    "Information": [
+      215
+    ],
+    "scheduled": [
+      218,
+      226
+    ],
+    "Clinics,": [
+      220
+    ],
+    "segmented": [
+      221
+    ],
+    "socialization,": [
+      222
+    ],
+    "practical": [
+      223
+    ],
+    "troubleshooting": [
+      224
+    ],
+    "guides,": [
+      225
+    ],
+    "reminders,": [
+      227
+    ],
+    "formal": [
+      229
+    ],
+    "escalation": [
+      230
+    ],
+    "channels": [
+      231
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-14T0502Z",
+    "discovered_on": "2026-12-14",
+    "source": "openalex",
+    "facet": "F5",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22digital+literacy%22+OR+%22digital+skills%22+OR+%22digital+competence%22+OR+%22employee+training%22+OR+%22technology+acceptance%22+OR+%22technology+adoption%22+OR+%22knowledge+management%22+OR+intranet+OR+%22digitale+Kompetenz%22+OR+%22digitale+Kompetenzen%22+OR+Wissensmanagement%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-30%2Cto_publication_date%3A2026-12-14%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "met",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "unclear"
+    },
+    "facets": [
+      "F3",
+      "F5"
+    ],
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Recommend rejection",
+    "reason": "The study looks at how employees of one Indonesian state-linked company experienced the national Coretax tax platform, and at why their annual tax return filing compliance fell. Screening left digital_lever as unclear, and a closer reading tips it against inclusion. Coretax is a government system that employees use for their personal tax duty. It is not a tool, device or infrastructure that the employer provides for their work. The outcome is private tax-filing compliance, not a psychological, performance or usage effect in the employees' work. The remedy the authors propose (Coretax Clinics, socialization, reminders, escalation channels across Finance, HR and IT) is an organisational support programme. It does not improve a provided digital workplace. Caution, cultural cohort: the sample comes from Indonesia, outside Europe and North America. Caution, narrow evidence: it is a single-case study at one site with a very small sample (10 interviewees, 23 survey respondents), so both conditions apply, and under the scope rule this also calls for rejection. Caution, single industry: the sample is from one company, a plantation research firm, but the subject is not general office work, so this adds little."
+  },
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

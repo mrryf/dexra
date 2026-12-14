@@ -1,0 +1,724 @@
+{
+  "id": "C-W7242170897",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7242170897",
+  "title": "Technostress, Employee Well-being and Job Performance in Banking and Financial Services: A Critical Evidence Review with Implications for Bangladesh",
+  "authors": [
+    "Tahsin Ahmed",
+    "Saimum Sairas"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-01",
+  "type": "article",
+  "language": "en",
+  "doi": "10.68995/qjmr.v1i1.18",
+  "url": "https://doi.org/10.68995/qjmr.v1i1.18",
+  "found_on": null,
+  "abstract_inverted_index": {
+    "Purpose:": [
+      0
+    ],
+    "Banks": [
+      1
+    ],
+    "and": [
+      2,
+      9,
+      26,
+      38,
+      50,
+      73,
+      110,
+      127,
+      132,
+      158,
+      161,
+      176,
+      188,
+      191,
+      199,
+      224,
+      246,
+      262
+    ],
+    "financial": [
+      3
+    ],
+    "services": [
+      4
+    ],
+    "firms": [
+      5
+    ],
+    "are": [
+      6
+    ],
+    "rapidly": [
+      7
+    ],
+    "digitalising": [
+      8
+    ],
+    "adopting": [
+      10
+    ],
+    "artificial": [
+      11
+    ],
+    "intelligence": [
+      12
+    ],
+    "(AI).": [
+      13
+    ],
+    "This": [
+      14
+    ],
+    "review": [
+      15,
+      238
+    ],
+    "examines": [
+      16,
+      239
+    ],
+    "how": [
+      17
+    ],
+    "technology-related": [
+      18
+    ],
+    "stress": [
+      19,
+      258
+    ],
+    "(technostress)": [
+      20
+    ],
+    "relates": [
+      21
+    ],
+    "to": [
+      22,
+      139,
+      272
+    ],
+    "the": [
+      23,
+      40,
+      51,
+      62,
+      82,
+      94,
+      120,
+      140,
+      171,
+      183
+    ],
+    "well-being,": [
+      24,
+      153
+    ],
+    "engagement": [
+      25
+    ],
+    "job": [
+      27
+    ],
+    "performance": [
+      28
+    ],
+    "of": [
+      29,
+      218,
+      234
+    ],
+    "these": [
+      30,
+      36
+    ],
+    "employees,": [
+      31
+    ],
+    "whether": [
+      32
+    ],
+    "organisational": [
+      33,
+      168,
+      251
+    ],
+    "support": [
+      34,
+      169,
+      181,
+      252
+    ],
+    "moderates": [
+      35
+    ],
+    "associations,": [
+      37
+    ],
+    "what": [
+      39
+    ],
+    "limited": [
+      41
+    ],
+    "AI-specific": [
+      42,
+      205,
+      257
+    ],
+    "evidence": [
+      43
+    ],
+    "shows.": [
+      44
+    ],
+    "Design/methodology/approach:": [
+      45
+    ],
+    "PubMed,": [
+      46
+    ],
+    "Wiley": [
+      47
+    ],
+    "Scholar": [
+      48
+    ],
+    "Gateway": [
+      49
+    ],
+    "Claude": [
+      52
+    ],
+    "web": [
+      53,
+      63
+    ],
+    "search": [
+      54,
+      64,
+      71
+    ],
+    "tool": [
+      55
+    ],
+    "were": [
+      56,
+      105,
+      134
+    ],
+    "searched": [
+      57
+    ],
+    "in": [
+      58,
+      66,
+      207
+    ],
+    "October": [
+      59
+    ],
+    "2026,": [
+      60
+    ],
+    "with": [
+      61,
+      85,
+      93,
+      137,
+      151,
+      214
+    ],
+    "broadened": [
+      65
+    ],
+    "November": [
+      67
+    ],
+    "2026.": [
+      68
+    ],
+    "Of": [
+      69
+    ],
+    "94": [
+      70
+    ],
+    "records": [
+      72
+    ],
+    "two": [
+      74
+    ],
+    "peer-identified": [
+      75
+    ],
+    "reports,": [
+      76
+    ],
+    "16": [
+      77,
+      219
+    ],
+    "empirical": [
+      78
+    ],
+    "studies": [
+      79,
+      148,
+      203
+    ],
+    "(2016–2026)": [
+      80
+    ],
+    "met": [
+      81
+    ],
+    "inclusion": [
+      83
+    ],
+    "criteria,": [
+      84
+    ],
+    "reported": [
+      86,
+      163
+    ],
+    "samples": [
+      87
+    ],
+    "totalling": [
+      88
+    ],
+    "4,639.": [
+      89
+    ],
+    "Quality": [
+      90
+    ],
+    "was": [
+      91,
+      212
+    ],
+    "appraised": [
+      92
+    ],
+    "Mixed": [
+      95
+    ],
+    "Methods": [
+      96
+    ],
+    "Appraisal": [
+      97
+    ],
+    "Tool": [
+      98
+    ],
+    "(MMAT)": [
+      99
+    ],
+    "for": [
+      100,
+      124,
+      268
+    ],
+    "non-randomised": [
+      101
+    ],
+    "studies;": [
+      102
+    ],
+    "13": [
+      103
+    ],
+    "reports": [
+      104,
+      220
+    ],
+    "checked": [
+      106
+    ],
+    "against": [
+      107,
+      112
+    ],
+    "full": [
+      108
+    ],
+    "texts": [
+      109
+    ],
+    "three": [
+      111
+    ],
+    "abstracts": [
+      113
+    ],
+    "or": [
+      114,
+      156
+    ],
+    "metadata.": [
+      115
+    ],
+    "Selection": [
+      116
+    ],
+    "reporting": [
+      117
+    ],
+    "drew": [
+      118
+    ],
+    "on": [
+      119,
+      227
+    ],
+    "Preferred": [
+      121
+    ],
+    "Reporting": [
+      122
+    ],
+    "Items": [
+      123
+    ],
+    "Systematic": [
+      125
+    ],
+    "Reviews": [
+      126
+    ],
+    "Meta-Analyses": [
+      128
+    ],
+    "(PRISMA)": [
+      129
+    ],
+    "2020": [
+      130
+    ],
+    "statement,": [
+      131
+    ],
+    "findings": [
+      133
+    ],
+    "synthesised": [
+      135
+    ],
+    "narratively": [
+      136
+    ],
+    "reference": [
+      138
+    ],
+    "Synthesis": [
+      141
+    ],
+    "Without": [
+      142
+    ],
+    "Meta-analysis": [
+      143
+    ],
+    "(SWiM)": [
+      144
+    ],
+    "guideline.": [
+      145
+    ],
+    "Findings:": [
+      146
+    ],
+    "Individual": [
+      147
+    ],
+    "associated": [
+      149,
+      213
+    ],
+    "technostress": [
+      150,
+      187,
+      211
+    ],
+    "poorer": [
+      152,
+      215
+    ],
+    "greater": [
+      154
+    ],
+    "burnout": [
+      155
+    ],
+    "exhaustion,": [
+      157
+    ],
+    "both": [
+      159
+    ],
+    "higher": [
+      160,
+      180
+    ],
+    "lower": [
+      162
+    ],
+    "work": [
+      164
+    ],
+    "performance.": [
+      165,
+      193
+    ],
+    "In": [
+      166,
+      178
+    ],
+    "Vietnam,": [
+      167
+    ],
+    "moderated": [
+      170
+    ],
+    "association": [
+      172,
+      185
+    ],
+    "between": [
+      173,
+      186
+    ],
+    "work–family": [
+      174
+    ],
+    "conflict": [
+      175
+    ],
+    "well-being.": [
+      177,
+      216
+    ],
+    "Bangladesh,": [
+      179
+    ],
+    "strengthened": [
+      182
+    ],
+    "positive": [
+      184
+    ],
+    "self-rated": [
+      189
+    ],
+    "extra-role": [
+      190
+    ],
+    "adaptive": [
+      192
+    ],
+    "Technostress": [
+      194
+    ],
+    "inhibitors": [
+      195
+    ],
+    "showed": [
+      196
+    ],
+    "positive,": [
+      197
+    ],
+    "negative": [
+      198
+    ],
+    "non-significant": [
+      200
+    ],
+    "interactions.": [
+      201
+    ],
+    "Three": [
+      202
+    ],
+    "examined": [
+      204
+    ],
+    "stress;": [
+      206
+    ],
+    "Indonesia,": [
+      208
+    ],
+    "generative": [
+      209
+    ],
+    "AI": [
+      210
+    ],
+    "Fifteen": [
+      217
+    ],
+    "used": [
+      221
+    ],
+    "single-wave": [
+      222
+    ],
+    "designs,": [
+      223
+    ],
+    "all": [
+      225
+    ],
+    "relied": [
+      226
+    ],
+    "self-report.": [
+      228
+    ],
+    "Originality/value:": [
+      229
+    ],
+    "Unlike": [
+      230
+    ],
+    "earlier": [
+      231
+    ],
+    "thematic": [
+      232
+    ],
+    "syntheses": [
+      233
+    ],
+    "banking": [
+      235
+    ],
+    "technostress,": [
+      236
+    ],
+    "this": [
+      237
+    ],
+    "methodological": [
+      240
+    ],
+    "limitations,": [
+      241
+    ],
+    "separates": [
+      242
+    ],
+    "correlations": [
+      243
+    ],
+    "from": [
+      244
+    ],
+    "direct": [
+      245
+    ],
+    "indirect": [
+      247
+    ],
+    "model": [
+      248
+    ],
+    "estimates,": [
+      249
+    ],
+    "assesses": [
+      250
+    ],
+    "as": [
+      253,
+      259
+    ],
+    "a": [
+      254,
+      260
+    ],
+    "moderator,": [
+      255
+    ],
+    "treats": [
+      256
+    ],
+    "subgroup,": [
+      261
+    ],
+    "derives": [
+      263
+    ],
+    "human": [
+      264
+    ],
+    "resource": [
+      265
+    ],
+    "(HR)": [
+      266
+    ],
+    "suggestions": [
+      267
+    ],
+    "Bangladesh": [
+      269
+    ],
+    "that": [
+      270
+    ],
+    "remain": [
+      271
+    ],
+    "be": [
+      273
+    ],
+    "tested.": [
+      274
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-14T0502Z",
+    "discovered_on": "2026-12-14",
+    "source": "openalex",
+    "facet": "F2",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22generative+AI%22+OR+%22generative+artificial+intelligence%22+OR+%22AI+assistant%22+OR+%22AI+adoption%22+OR+%22human-AI+collaboration%22+OR+%22algorithmic+management%22+OR+%22generative+KI%22+OR+%22k%C3%BCnstliche+Intelligenz%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-30%2Cto_publication_date%3A2026-12-14%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "met",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "unclear"
+    },
+    "facets": [
+      "F2",
+      "F3"
+    ],
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Consider inclusion",
+    "reason": "This is a narrative review of 16 empirical studies on how technostress relates to well-being, burnout, engagement and job performance among bank and financial-services employees. It also looks at organisational support as a moderator and treats AI-specific stress as a subgroup. Work context, facet (F2 and F3) and impact are met. The criterion that tips the value is digital_lever, which screening left unclear. Technostress is a technology-related cause, but the abstract does not say which tool properties drive it, such as reliability, complexity or overload. It also frames its practical output as HR suggestions, so under the remedy test the remedy could lie in HR or organisational support rather than in the provided tools. I therefore do not recommend rejection, but the reviewer should check whether the cause under study is the digital workplace itself. Cautions: (1) Cultural cohort: the evidence comes mostly from outside Europe and North America (Bangladesh, Vietnam, Indonesia), which is not a ground for rejection. (2) Single industry: the sample is banking and financial services with a general technostress subject, which is not excluded. Narrow evidence does not apply, because the review pools 16 studies with 4,639 participants."
+  },
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

@@ -1,0 +1,664 @@
+{
+  "id": "C-W7241982949",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7241982949",
+  "title": "From honeymoon to hangover: how implementation stages alter the impact of technostress on organizational trust and well-being",
+  "authors": [
+    "María José Foncubierta Rodríguez",
+    "Magdalena Holgado-Herrero",
+    "Raquel Arguedas Sanz"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-02",
+  "type": "article",
+  "language": "en",
+  "doi": "10.1108/pr-01-2026-0095",
+  "url": "https://doi.org/10.1108/pr-01-2026-0095",
+  "found_on": "Personnel Review",
+  "abstract_inverted_index": {
+    "Purpose": [
+      0
+    ],
+    "Rapid": [
+      1
+    ],
+    "digitalization": [
+      2
+    ],
+    "introduces": [
+      3
+    ],
+    "cognitive": [
+      4
+    ],
+    "stressors": [
+      5,
+      21,
+      112,
+      125,
+      139,
+      160
+    ],
+    "–": [
+      6,
+      12
+    ],
+    "privacy,": [
+      7
+    ],
+    "cybersecurity": [
+      8,
+      159
+    ],
+    "risks,": [
+      9
+    ],
+    "and": [
+      10,
+      27,
+      72,
+      89,
+      185,
+      196,
+      230
+    ],
+    "automation": [
+      11,
+      151
+    ],
+    "that": [
+      13,
+      218
+    ],
+    "challenge": [
+      14
+    ],
+    "well-being.": [
+      15
+    ],
+    "This": [
+      16
+    ],
+    "study": [
+      17,
+      211
+    ],
+    "analyzes": [
+      18
+    ],
+    "how": [
+      19
+    ],
+    "these": [
+      20,
+      138
+    ],
+    "influence": [
+      22
+    ],
+    "relational": [
+      23,
+      142
+    ],
+    "conflict,": [
+      24,
+      143
+    ],
+    "organizational": [
+      25
+    ],
+    "trust,": [
+      26
+    ],
+    "subjective": [
+      28
+    ],
+    "well-being": [
+      29
+    ],
+    "among": [
+      30
+    ],
+    "public": [
+      31,
+      53,
+      201
+    ],
+    "sector": [
+      32,
+      54
+    ],
+    "knowledge": [
+      33,
+      55
+    ],
+    "workers": [
+      34,
+      56
+    ],
+    "across": [
+      35
+    ],
+    "distinct": [
+      36,
+      61
+    ],
+    "digital": [
+      37,
+      191,
+      228
+    ],
+    "implementation": [
+      38,
+      229
+    ],
+    "stages.": [
+      39
+    ],
+    "Design/methodology/approach": [
+      40
+    ],
+    "Adopting": [
+      41
+    ],
+    "a": [
+      42,
+      90,
+      95,
+      101,
+      116,
+      147
+    ],
+    "repeated": [
+      43
+    ],
+    "cross-sectional": [
+      44
+    ],
+    "trend": [
+      45,
+      91
+    ],
+    "design,": [
+      46
+    ],
+    "we": [
+      47
+    ],
+    "analyzed": [
+      48
+    ],
+    "two": [
+      49
+    ],
+    "independent": [
+      50
+    ],
+    "samples": [
+      51
+    ],
+    "of": [
+      52,
+      63,
+      227
+    ],
+    "in": [
+      57,
+      134,
+      200
+    ],
+    "Southern": [
+      58
+    ],
+    "Spain": [
+      59
+    ],
+    "at": [
+      60
+    ],
+    "phases": [
+      62
+    ],
+    "technology": [
+      64
+    ],
+    "adoption:": [
+      65
+    ],
+    "initial": [
+      66,
+      123,
+      174
+    ],
+    "novelty": [
+      67
+    ],
+    "(T0,": [
+      68
+    ],
+    "n": [
+      69,
+      76
+    ],
+    "=": [
+      70,
+      77
+    ],
+    "101)": [
+      71
+    ],
+    "post-implementation": [
+      73
+    ],
+    "adaptation": [
+      74,
+      136
+    ],
+    "(T1,": [
+      75
+    ],
+    "119).": [
+      78
+    ],
+    "Methodological": [
+      79
+    ],
+    "limitations": [
+      80
+    ],
+    "include": [
+      81
+    ],
+    "the": [
+      82,
+      135,
+      235
+    ],
+    "reliance": [
+      83
+    ],
+    "on": [
+      84
+    ],
+    "single-item": [
+      85
+    ],
+    "measures,": [
+      86
+    ],
+    "non-probabilistic": [
+      87
+    ],
+    "sampling,": [
+      88
+    ],
+    "design": [
+      92
+    ],
+    "rather": [
+      93
+    ],
+    "than": [
+      94
+    ],
+    "longitudinal": [
+      96
+    ],
+    "panel.": [
+      97
+    ],
+    "Findings": [
+      98
+    ],
+    "Results": [
+      99
+    ],
+    "reveal": [
+      100
+    ],
+    "significant": [
+      102
+    ],
+    "“polarity": [
+      103
+    ],
+    "shift,”": [
+      104
+    ],
+    "where": [
+      105
+    ],
+    "initially": [
+      106
+    ],
+    "positive": [
+      107
+    ],
+    "perceptions": [
+      108
+    ],
+    "invert": [
+      109
+    ],
+    "into": [
+      110
+    ],
+    "systemic": [
+      111
+    ],
+    "over": [
+      113,
+      222
+    ],
+    "time,": [
+      114,
+      223
+    ],
+    "driving": [
+      115
+    ],
+    "transition": [
+      117
+    ],
+    "from": [
+      118
+    ],
+    "acceptance": [
+      119
+    ],
+    "to": [
+      120,
+      182,
+      213,
+      233
+    ],
+    "friction.": [
+      121
+    ],
+    "During": [
+      122
+    ],
+    "novelty,": [
+      124
+    ],
+    "associated": [
+      126
+    ],
+    "with": [
+      127
+    ],
+    "lower": [
+      128
+    ],
+    "conflict": [
+      129,
+      155,
+      163,
+      239
+    ],
+    "(a": [
+      130
+    ],
+    "“honeymoon”": [
+      131
+    ],
+    "period).": [
+      132
+    ],
+    "However,": [
+      133
+    ],
+    "phase,": [
+      137
+    ],
+    "triggered": [
+      140
+    ],
+    "manifest": [
+      141
+    ],
+    "eroding": [
+      144
+    ],
+    "trust.": [
+      145
+    ],
+    "Crucially,": [
+      146
+    ],
+    "dual": [
+      148
+    ],
+    "pathway": [
+      149
+    ],
+    "emerges:": [
+      150
+    ],
+    "anxiety": [
+      152
+    ],
+    "fuels": [
+      153
+    ],
+    "horizontal": [
+      154,
+      186
+    ],
+    "(between": [
+      156
+    ],
+    "peers),": [
+      157
+    ],
+    "while": [
+      158
+    ],
+    "drive": [
+      161
+    ],
+    "vertical": [
+      162,
+      184
+    ],
+    "(employee-organization).": [
+      164
+    ],
+    "Practical": [
+      165
+    ],
+    "implications": [
+      166,
+      189
+    ],
+    "Human": [
+      167
+    ],
+    "resource": [
+      168
+    ],
+    "(HR)": [
+      169
+    ],
+    "managers": [
+      170,
+      232
+    ],
+    "must": [
+      171
+    ],
+    "not": [
+      172
+    ],
+    "mistake": [
+      173
+    ],
+    "silence": [
+      175
+    ],
+    "for": [
+      176,
+      206
+    ],
+    "acceptance.": [
+      177
+    ],
+    "Specific": [
+      178
+    ],
+    "interventions": [
+      179
+    ],
+    "are": [
+      180
+    ],
+    "proposed": [
+      181
+    ],
+    "manage": [
+      183
+    ],
+    "tensions.": [
+      187
+    ],
+    "Social": [
+      188
+    ],
+    "Safeguarding": [
+      190
+    ],
+    "rights": [
+      192
+    ],
+    "ensures": [
+      193
+    ],
+    "social": [
+      194
+    ],
+    "sustainability": [
+      195
+    ],
+    "human-centric": [
+      197
+    ],
+    "work": [
+      198
+    ],
+    "environments": [
+      199
+    ],
+    "education,": [
+      202
+    ],
+    "enhancing": [
+      203
+    ],
+    "educational": [
+      204
+    ],
+    "quality": [
+      205
+    ],
+    "future": [
+      207
+    ],
+    "generations.": [
+      208
+    ],
+    "Originality/value": [
+      209
+    ],
+    "The": [
+      210
+    ],
+    "contributes": [
+      212
+    ],
+    "HR": [
+      214
+    ],
+    "literature": [
+      215
+    ],
+    "by": [
+      216
+    ],
+    "demonstrating": [
+      217
+    ],
+    "technostress": [
+      219
+    ],
+    "effects": [
+      220
+    ],
+    "incubate": [
+      221
+    ],
+    "challenging": [
+      224
+    ],
+    "static": [
+      225
+    ],
+    "views": [
+      226
+    ],
+    "urging": [
+      231
+    ],
+    "address": [
+      234
+    ],
+    "deceptive": [
+      236
+    ],
+    "calm": [
+      237
+    ],
+    "before": [
+      238
+    ],
+    "erupts.": [
+      240
+    ],
+    "Highligths": [
+      241
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-14T0502Z",
+    "discovered_on": "2026-12-14",
+    "source": "openalex",
+    "facet": "F3",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22techno-unreliability%22+OR+%22techno-complexity%22+OR+%22technology+hassles%22+OR+%22technical+difficulties%22+OR+%22technical+problems%22+OR+%22enterprise+software%22+OR+%22IT+support%22+OR+technostress+OR+%22technische+St%C3%B6rungen%22+OR+%22IT-Support%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-30%2Cto_publication_date%3A2026-12-14%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "met",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "unclear"
+    },
+    "facets": [
+      "F1",
+      "F3"
+    ],
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Consider inclusion",
+    "reason": "The study compares two samples of public sector knowledge workers in Southern Spain, one at the novelty stage of a digital rollout and one after adaptation. It tests how technostress from privacy, cybersecurity and automation concerns relates to conflict with peers or the organisation, trust and well-being. The work context, facet (F1/F3) and impact criteria are met. The digital_lever criterion, which screening left unclear, tips the recommendation to Consider rather than Recommend. Privacy and cybersecurity stressors can be read as properties of the provided digital workplace. The automation anxiety stressor sits near the exclusion on fear of job loss through automation, which the digital workplace cannot act on. The remedy test is also ambiguous. The interventions the abstract proposes are HR measures for managing conflict, but the stressors themselves could be addressed through tool and security design. The reviewer should check these points. Caution, single industry: the sample appears to come from the public sector, and the social implications point to public education. If the participants are teachers or education staff, the wrong_population signal could apply, and the abstract does not say. It is not a ground for rejection by itself. The Spanish sample is within Europe, and the two samples (n = 101 and n = 119) are not clearly a single-site, very small study."
+  },
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

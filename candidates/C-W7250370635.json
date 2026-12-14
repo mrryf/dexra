@@ -1,0 +1,316 @@
+{
+  "id": "C-W7250370635",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7250370635",
+  "title": "Building Workforce to Transform Cancer Care Delivery: Perspectives of the Evidence, Challenges and Opportunities in Relation to the Australian Cancer Plan",
+  "authors": [
+    "Lisa Beatty",
+    "Prue Cormie",
+    "Fiona M. Crawford-Williams",
+    "Carolyn Ee",
+    "Chad Y. Han",
+    "Lachaln McDowell",
+    "Sabe S. Sabesan",
+    "Carla Thamm",
+    "Karen van Gorp",
+    "Matthew P. Wallen",
+    "Christos Karapetis"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-01",
+  "type": "article",
+  "language": "en",
+  "doi": "10.5694/mja2.70357",
+  "url": "https://doi.org/10.5694/mja2.70357",
+  "found_on": "The Medical Journal of Australia",
+  "abstract_inverted_index": {
+    "Australia": [
+      0
+    ],
+    "faces": [
+      1
+    ],
+    "critical": [
+      2
+    ],
+    "cancer": [
+      3,
+      98
+    ],
+    "workforce": [
+      4,
+      21,
+      29,
+      46,
+      61,
+      77
+    ],
+    "challenges,": [
+      5
+    ],
+    "with": [
+      6,
+      37
+    ],
+    "projected": [
+      7
+    ],
+    "increases": [
+      8
+    ],
+    "in": [
+      9,
+      20,
+      35
+    ],
+    "incidence": [
+      10
+    ],
+    "and": [
+      11,
+      25,
+      33,
+      56,
+      59,
+      68,
+      84,
+      96
+    ],
+    "survivorship": [
+      12,
+      57
+    ],
+    "outpacing": [
+      13
+    ],
+    "capacity.": [
+      14
+    ],
+    "This": [
+      15
+    ],
+    "article": [
+      16
+    ],
+    "synthesises": [
+      17
+    ],
+    "current": [
+      18
+    ],
+    "initiatives": [
+      19
+    ],
+    "planning,": [
+      22
+    ],
+    "access,": [
+      23
+    ],
+    "education": [
+      24
+    ],
+    "training,": [
+      26
+    ],
+    "cultural": [
+      27
+    ],
+    "safety,": [
+      28
+    ],
+    "diversification,": [
+      30
+    ],
+    "technology": [
+      31
+    ],
+    "adoption": [
+      32
+    ],
+    "sustainability,": [
+      34
+    ],
+    "alignment": [
+      36
+    ],
+    "the": [
+      38
+    ],
+    "Australian": [
+      39
+    ],
+    "Cancer": [
+      40
+    ],
+    "Plan.": [
+      41
+    ],
+    "Key": [
+      42
+    ],
+    "challenges": [
+      43
+    ],
+    "arising": [
+      44
+    ],
+    "include": [
+      45,
+      65
+    ],
+    "shortages,": [
+      47
+    ],
+    "maldistribution,": [
+      48
+    ],
+    "insufficient": [
+      49
+    ],
+    "training": [
+      50,
+      73
+    ],
+    "pathways,": [
+      51,
+      74
+    ],
+    "limited": [
+      52
+    ],
+    "access": [
+      53
+    ],
+    "to": [
+      54,
+      91
+    ],
+    "psychosocial": [
+      55
+    ],
+    "care": [
+      58
+    ],
+    "poor": [
+      60
+    ],
+    "retention.": [
+      62
+    ],
+    "Identified": [
+      63
+    ],
+    "opportunities": [
+      64
+    ],
+    "expanding": [
+      66
+    ],
+    "non-specialist": [
+      67
+    ],
+    "community-based": [
+      69
+    ],
+    "models,": [
+      70
+    ],
+    "strengthening": [
+      71
+    ],
+    "regional": [
+      72
+    ],
+    "culturally": [
+      75
+    ],
+    "safe": [
+      76
+    ],
+    "development,": [
+      78
+    ],
+    "micro-credentialling,": [
+      79
+    ],
+    "responsibly": [
+      80
+    ],
+    "used": [
+      81
+    ],
+    "artificial": [
+      82
+    ],
+    "intelligence": [
+      83
+    ],
+    "embedding": [
+      85
+    ],
+    "contemporary": [
+      86
+    ],
+    "healthy": [
+      87
+    ],
+    "workplace": [
+      88
+    ],
+    "culture": [
+      89
+    ],
+    "frameworks": [
+      90
+    ],
+    "ensure": [
+      92
+    ],
+    "a": [
+      93
+    ],
+    "capable,": [
+      94
+    ],
+    "equitable": [
+      95
+    ],
+    "future-focused": [
+      97
+    ],
+    "workforce.": [
+      99
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-14T0502Z",
+    "discovered_on": "2026-12-14",
+    "source": "openalex",
+    "facet": "F5",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22digital+literacy%22+OR+%22digital+skills%22+OR+%22digital+competence%22+OR+%22employee+training%22+OR+%22technology+acceptance%22+OR+%22technology+adoption%22+OR+%22knowledge+management%22+OR+intranet+OR+%22digitale+Kompetenz%22+OR+%22digitale+Kompetenzen%22+OR+Wissensmanagement%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-30%2Cto_publication_date%3A2026-12-14%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "not_met",
+      "facet": "unclear",
+      "impact": "unclear",
+      "digital_lever": "not_met"
+    },
+    "facets": [],
+    "exclusion_signals": [
+      "wrong_population"
+    ],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

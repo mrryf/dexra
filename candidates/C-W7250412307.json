@@ -1,0 +1,544 @@
+{
+  "id": "C-W7250412307",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7250412307",
+  "title": "Leadership and employee motivation in the gig economy: A review of the literature",
+  "authors": [
+    "Saurabh Kumar",
+    "Gaurav Petkar"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-01",
+  "type": "article",
+  "language": "en",
+  "doi": "10.33545/27068919.2026.v8.i12a.94141",
+  "url": "https://doi.org/10.33545/27068919.2026.v8.i12a.94141",
+  "found_on": "International Journal of Advanced Academic Studies",
+  "abstract_inverted_index": {
+    "The": [
+      0
+    ],
+    "traditional": [
+      1,
+      28
+    ],
+    "employer-employee": [
+      2
+    ],
+    "relationship": [
+      3
+    ],
+    "has": [
+      4
+    ],
+    "largely": [
+      5
+    ],
+    "been": [
+      6
+    ],
+    "replaced": [
+      7
+    ],
+    "by": [
+      8,
+      148
+    ],
+    "technology": [
+      9
+    ],
+    "in": [
+      10,
+      159,
+      186,
+      207
+    ],
+    "the": [
+      11,
+      55,
+      81,
+      96,
+      112,
+      117,
+      149,
+      180,
+      194,
+      208
+    ],
+    "‘gig": [
+      12
+    ],
+    "economy’.": [
+      13
+    ],
+    "Here,": [
+      14
+    ],
+    "motivation": [
+      15,
+      46
+    ],
+    "to": [
+      16,
+      41,
+      78,
+      98,
+      130,
+      192
+    ],
+    "work": [
+      17,
+      99,
+      174
+    ],
+    "is": [
+      18,
+      23,
+      183
+    ],
+    "mostly": [
+      19
+    ],
+    "self-motivated": [
+      20
+    ],
+    "since": [
+      21
+    ],
+    "there": [
+      22
+    ],
+    "very": [
+      24
+    ],
+    "little,": [
+      25
+    ],
+    "if": [
+      26
+    ],
+    "any,": [
+      27
+    ],
+    "leadership": [
+      29
+    ],
+    "present.": [
+      30
+    ],
+    "This": [
+      31
+    ],
+    "narrative": [
+      32
+    ],
+    "review": [
+      33
+    ],
+    "consists": [
+      34
+    ],
+    "of": [
+      35,
+      47,
+      67,
+      83,
+      114,
+      123,
+      134,
+      141,
+      196,
+      199
+    ],
+    "33": [
+      36
+    ],
+    "articles": [
+      37
+    ],
+    "published": [
+      38
+    ],
+    "from": [
+      39
+    ],
+    "2015": [
+      40
+    ],
+    "2026": [
+      42
+    ],
+    "and": [
+      43,
+      52,
+      71,
+      110,
+      136,
+      145,
+      151,
+      161,
+      169,
+      175,
+      203
+    ],
+    "focuses": [
+      44
+    ],
+    "on": [
+      45,
+      179,
+      205
+    ],
+    "gig": [
+      48,
+      62,
+      209
+    ],
+    "workers,": [
+      49,
+      63
+    ],
+    "algorithmic": [
+      50
+    ],
+    "management": [
+      51,
+      104
+    ],
+    "self-leadership.": [
+      53
+    ],
+    "From": [
+      54
+    ],
+    "studies": [
+      56,
+      189
+    ],
+    "reviewed,": [
+      57
+    ],
+    "it": [
+      58,
+      182
+    ],
+    "appears": [
+      59
+    ],
+    "that": [
+      60
+    ],
+    "for": [
+      61,
+      128
+    ],
+    "two": [
+      64
+    ],
+    "main": [
+      65
+    ],
+    "aspects": [
+      66,
+      198
+    ],
+    "their": [
+      68,
+      132,
+      173
+    ],
+    "job,": [
+      69
+    ],
+    "autonomy": [
+      70,
+      109
+    ],
+    "flexibility,": [
+      72
+    ],
+    "are": [
+      73,
+      89
+    ],
+    "intrinsically": [
+      74
+    ],
+    "motivating.": [
+      75
+    ],
+    "Extrinsic": [
+      76
+    ],
+    "motivators": [
+      77
+    ],
+    "work,": [
+      79
+    ],
+    "including": [
+      80
+    ],
+    "level": [
+      82,
+      113,
+      122,
+      133
+    ],
+    "income": [
+      84
+    ],
+    "one": [
+      85
+    ],
+    "can": [
+      86,
+      105
+    ],
+    "potentially": [
+      87,
+      119
+    ],
+    "earn,": [
+      88
+    ],
+    "also": [
+      90
+    ],
+    "taken": [
+      91
+    ],
+    "into": [
+      92
+    ],
+    "account": [
+      93
+    ],
+    "when": [
+      94
+    ],
+    "making": [
+      95
+    ],
+    "decision": [
+      97
+    ],
+    "a": [
+      100
+    ],
+    "particular": [
+      101
+    ],
+    "gig.": [
+      102
+    ],
+    "Algorithmic": [
+      103
+    ],
+    "negatively": [
+      106
+    ],
+    "impact": [
+      107,
+      195
+    ],
+    "workers’": [
+      108,
+      121
+    ],
+    "increase": [
+      111,
+      131
+    ],
+    "control": [
+      115
+    ],
+    "over": [
+      116
+    ],
+    "worker,": [
+      118
+    ],
+    "increasing": [
+      120
+    ],
+    "burnout.": [
+      124
+    ],
+    "Other": [
+      125
+    ],
+    "compensating": [
+      126
+    ],
+    "factors": [
+      127
+    ],
+    "workers": [
+      129,
+      158,
+      206
+    ],
+    "engagement": [
+      135
+    ],
+    "well-being": [
+      137
+    ],
+    "include": [
+      138
+    ],
+    "effective": [
+      139
+    ],
+    "use": [
+      140
+    ],
+    "self-leadership": [
+      142
+    ],
+    "skills,": [
+      143
+    ],
+    "positive": [
+      144,
+      152
+    ],
+    "fair": [
+      146
+    ],
+    "treatment": [
+      147
+    ],
+    "organisation,": [
+      150
+    ],
+    "interaction": [
+      153
+    ],
+    "with": [
+      154,
+      172
+    ],
+    "other": [
+      155,
+      162
+    ],
+    "workers.": [
+      156
+    ],
+    "Gig": [
+      157
+    ],
+    "India": [
+      160
+    ],
+    "developing": [
+      163
+    ],
+    "countries": [
+      164
+    ],
+    "often": [
+      165
+    ],
+    "face": [
+      166
+    ],
+    "additional": [
+      167
+    ],
+    "pressures": [
+      168
+    ],
+    "conflicts": [
+      170
+    ],
+    "associated": [
+      171
+    ],
+    "personal": [
+      176
+    ],
+    "life.": [
+      177
+    ],
+    "Based": [
+      178
+    ],
+    "review,": [
+      181
+    ],
+    "recommended": [
+      184
+    ],
+    "that,": [
+      185
+    ],
+    "future,": [
+      187
+    ],
+    "long-term": [
+      188
+    ],
+    "be": [
+      190
+    ],
+    "conducted": [
+      191
+    ],
+    "assess": [
+      193
+    ],
+    "various": [
+      197
+    ],
+    "leadership,": [
+      200
+    ],
+    "both": [
+      201
+    ],
+    "human": [
+      202
+    ],
+    "algorithmic,": [
+      204
+    ],
+    "economy.": [
+      210
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-14T0502Z",
+    "discovered_on": "2026-12-14",
+    "source": "openalex",
+    "facet": "F2",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22generative+AI%22+OR+%22generative+artificial+intelligence%22+OR+%22AI+assistant%22+OR+%22AI+adoption%22+OR+%22human-AI+collaboration%22+OR+%22algorithmic+management%22+OR+%22generative+KI%22+OR+%22k%C3%BCnstliche+Intelligenz%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-30%2Cto_publication_date%3A2026-12-14%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "not_met",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "unclear"
+    },
+    "facets": [
+      "F2"
+    ],
+    "exclusion_signals": [
+      "wrong_population"
+    ],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

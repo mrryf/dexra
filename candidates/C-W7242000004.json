@@ -1,0 +1,486 @@
+{
+  "id": "C-W7242000004",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7242000004",
+  "title": "The Role of Digital Technology Support in Improving Employee Performance at PT Indo Human Resource",
+  "authors": [
+    "Faradhila Awatef Andrina",
+    "Ahmad Nazir"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-01",
+  "type": "article",
+  "language": "en",
+  "doi": "10.38035/gmbr.v3i1.886",
+  "url": "https://doi.org/10.38035/gmbr.v3i1.886",
+  "found_on": "Greenation Management and Business Review",
+  "abstract_inverted_index": {
+    "Digital": [
+      0
+    ],
+    "reporting": [
+      1
+    ],
+    "systems": [
+      2,
+      151
+    ],
+    "have": [
+      3
+    ],
+    "become": [
+      4
+    ],
+    "central": [
+      5
+    ],
+    "to": [
+      6,
+      13
+    ],
+    "telecommunications": [
+      7
+    ],
+    "project": [
+      8
+    ],
+    "coordination,": [
+      9,
+      66
+    ],
+    "yet": [
+      10
+    ],
+    "their": [
+      11,
+      119
+    ],
+    "contribution": [
+      12,
+      143
+    ],
+    "employee": [
+      14,
+      19,
+      49
+    ],
+    "performance": [
+      15,
+      50,
+      154
+    ],
+    "depends": [
+      16
+    ],
+    "on": [
+      17
+    ],
+    "connectivity,": [
+      18
+    ],
+    "capabilities,": [
+      20
+    ],
+    "and": [
+      21,
+      69,
+      75,
+      84,
+      89,
+      103,
+      114,
+      127,
+      156,
+      163
+    ],
+    "organizational": [
+      22
+    ],
+    "support.": [
+      23
+    ],
+    "Research": [
+      24
+    ],
+    "has": [
+      25
+    ],
+    "seldom": [
+      26
+    ],
+    "examined": [
+      27
+    ],
+    "how": [
+      28,
+      147
+    ],
+    "personnel-service": [
+      29
+    ],
+    "employees": [
+      30,
+      64
+    ],
+    "navigate": [
+      31
+    ],
+    "multiple": [
+      32
+    ],
+    "external": [
+      33,
+      129,
+      149
+    ],
+    "vendor": [
+      34,
+      112
+    ],
+    "platforms": [
+      35,
+      96
+    ],
+    "in": [
+      36,
+      48,
+      137,
+      145
+    ],
+    "daily": [
+      37
+    ],
+    "work.": [
+      38
+    ],
+    "This": [
+      39
+    ],
+    "study": [
+      40
+    ],
+    "explores": [
+      41
+    ],
+    "the": [
+      42,
+      128,
+      135
+    ],
+    "role": [
+      43
+    ],
+    "of": [
+      44
+    ],
+    "digital": [
+      45,
+      95,
+      116,
+      150
+    ],
+    "technology": [
+      46,
+      170
+    ],
+    "support": [
+      47
+    ],
+    "at": [
+      51
+    ],
+    "PT": [
+      52
+    ],
+    "Indo": [
+      53
+    ],
+    "Human": [
+      54
+    ],
+    "Resource.": [
+      55
+    ],
+    "A": [
+      56
+    ],
+    "qualitative": [
+      57,
+      82
+    ],
+    "single-case": [
+      58
+    ],
+    "design": [
+      59
+    ],
+    "combined": [
+      60
+    ],
+    "interviews": [
+      61
+    ],
+    "with": [
+      62
+    ],
+    "four": [
+      63
+    ],
+    "occupying": [
+      65
+    ],
+    "permit,": [
+      67
+    ],
+    "document-control,": [
+      68
+    ],
+    "engineering": [
+      70
+    ],
+    "roles,": [
+      71
+    ],
+    "supported": [
+      72
+    ],
+    "by": [
+      73
+    ],
+    "observation": [
+      74
+    ],
+    "documentation.": [
+      76
+    ],
+    "Data": [
+      77
+    ],
+    "were": [
+      78
+    ],
+    "interpreted": [
+      79
+    ],
+    "using": [
+      80
+    ],
+    "iterative": [
+      81
+    ],
+    "analysis": [
+      83
+    ],
+    "a": [
+      85,
+      138
+    ],
+    "strengths,": [
+      86
+    ],
+    "weaknesses,": [
+      87
+    ],
+    "opportunities,": [
+      88
+    ],
+    "threats": [
+      90
+    ],
+    "assessment.": [
+      91
+    ],
+    "Findings": [
+      92
+    ],
+    "indicate": [
+      93
+    ],
+    "that": [
+      94,
+      159
+    ],
+    "facilitate": [
+      97
+    ],
+    "reporting,": [
+      98
+    ],
+    "standardized": [
+      99,
+      164
+    ],
+    "documentation,": [
+      100
+    ],
+    "real-time": [
+      101
+    ],
+    "monitoring,": [
+      102
+    ],
+    "timely": [
+      104
+    ],
+    "task": [
+      105
+    ],
+    "completion.": [
+      106
+    ],
+    "However,": [
+      107
+    ],
+    "unstable": [
+      108
+    ],
+    "project-site": [
+      109
+    ],
+    "internet,": [
+      110
+    ],
+    "differing": [
+      111
+    ],
+    "interfaces,": [
+      113
+    ],
+    "uneven": [
+      115
+    ],
+    "skills": [
+      117
+    ],
+    "constrain": [
+      118
+    ],
+    "benefits.": [
+      120
+    ],
+    "The": [
+      121,
+      142
+    ],
+    "internal": [
+      122
+    ],
+    "factor": [
+      123,
+      130
+    ],
+    "score": [
+      124,
+      131
+    ],
+    "was": [
+      125,
+      132
+    ],
+    "2.51": [
+      126
+    ],
+    "2.65,": [
+      133
+    ],
+    "positioning": [
+      134
+    ],
+    "case": [
+      136
+    ],
+    "strengths–opportunities": [
+      139
+    ],
+    "strategic": [
+      140
+    ],
+    "quadrant.": [
+      141
+    ],
+    "lies": [
+      144
+    ],
+    "identifying": [
+      146
+    ],
+    "fragmented": [
+      148
+    ],
+    "create": [
+      152
+    ],
+    "role-dependent": [
+      153
+    ],
+    "benefits": [
+      155
+    ],
+    "constraints,": [
+      157
+    ],
+    "suggesting": [
+      158
+    ],
+    "training,": [
+      160
+    ],
+    "technical": [
+      161
+    ],
+    "support,": [
+      162
+    ],
+    "workflows": [
+      165
+    ],
+    "are": [
+      166
+    ],
+    "as": [
+      167,
+      169
+    ],
+    "important": [
+      168
+    ],
+    "availability.": [
+      171
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-14T0502Z",
+    "discovered_on": "2026-12-14",
+    "source": "openalex",
+    "facet": "F5",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22digital+literacy%22+OR+%22digital+skills%22+OR+%22digital+competence%22+OR+%22employee+training%22+OR+%22technology+acceptance%22+OR+%22technology+adoption%22+OR+%22knowledge+management%22+OR+intranet+OR+%22digitale+Kompetenz%22+OR+%22digitale+Kompetenzen%22+OR+Wissensmanagement%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-30%2Cto_publication_date%3A2026-12-14%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "unclear",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "met"
+    },
+    "facets": [
+      "F1",
+      "F3",
+      "F5"
+    ],
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Recommend rejection",
+    "reason": "The study is a qualitative single-case study. It looks at how digital reporting platforms and external vendor systems shape employee performance in one Indonesian personnel-service firm that works on telecommunications projects. It rests on interviews with four employees. The narrow-evidence caution applies on both counts, because it covers one site and a very small sample. The scope rules say to recommend rejection when both apply, and that tips the recommendation. Otherwise the digital lever (unreliable connectivity, differing tool interfaces, uneven skills and training) and the performance impact fit the scope, and the remedy would lie with the digital workplace. Two more cautions apply but do not change the value. The cultural-cohort caution applies because the sample comes from outside Europe and North America (Indonesia). The single-industry caution applies because the sample comes from telecommunications project work. Screening left work_context as unclear. The abstract describes project coordination, permit, document-control and engineering roles. It is not certain that this is general office or knowledge work."
+  },
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

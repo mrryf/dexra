@@ -1,0 +1,596 @@
+{
+  "id": "C-W7241653143",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7241653143",
+  "title": "Technostress and Innovative Work Behavior Among Digital Technology-Using Msme Employees: The Mediating Role of Work Engagement and the Moderating Role of Technostress Inhibitors in South Tangerang City",
+  "authors": [
+    "Acifico Shorea Rotaria",
+    "Angga Juanda"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-11-30",
+  "type": "article",
+  "language": "en",
+  "doi": "10.55681/economina.v5i11.5273",
+  "url": "https://doi.org/10.55681/economina.v5i11.5273",
+  "found_on": "JURNAL ECONOMINA",
+  "abstract_inverted_index": {
+    "This": [
+      0,
+      55,
+      178
+    ],
+    "study": [
+      1,
+      56,
+      86,
+      179
+    ],
+    "aims": [
+      2
+    ],
+    "to": [
+      3,
+      21,
+      104,
+      129,
+      182,
+      185,
+      218
+    ],
+    "examine": [
+      4
+    ],
+    "the": [
+      5,
+      23,
+      30,
+      60,
+      131,
+      150,
+      186,
+      194,
+      202,
+      214
+    ],
+    "effect": [
+      6
+    ],
+    "of": [
+      7,
+      26,
+      39,
+      152,
+      188,
+      196
+    ],
+    "technostress": [
+      8,
+      27,
+      33,
+      67,
+      74
+    ],
+    "on": [
+      9
+    ],
+    "innovative": [
+      10,
+      210,
+      235
+    ],
+    "work": [
+      11,
+      14,
+      35,
+      207,
+      211,
+      231,
+      236
+    ],
+    "behavior,": [
+      12
+    ],
+    "with": [
+      13,
+      149
+    ],
+    "engagement": [
+      15,
+      36
+    ],
+    "as": [
+      16,
+      68,
+      76
+    ],
+    "a": [
+      17,
+      69,
+      93,
+      116,
+      125
+    ],
+    "mediating": [
+      18
+    ],
+    "variable,": [
+      19
+    ],
+    "and": [
+      20,
+      34,
+      42,
+      73,
+      174,
+      209,
+      233
+    ],
+    "investigate": [
+      22
+    ],
+    "moderating": [
+      24
+    ],
+    "role": [
+      25
+    ],
+    "inhibitors": [
+      28,
+      75
+    ],
+    "in": [
+      29,
+      50,
+      59,
+      111,
+      193
+    ],
+    "relationship": [
+      31
+    ],
+    "between": [
+      32
+    ],
+    "among": [
+      37
+    ],
+    "employees": [
+      38,
+      81,
+      106
+    ],
+    "micro,": [
+      40
+    ],
+    "small,": [
+      41
+    ],
+    "medium": [
+      43
+    ],
+    "enterprises": [
+      44
+    ],
+    "(MSMEs)": [
+      45
+    ],
+    "who": [
+      46
+    ],
+    "use": [
+      47
+    ],
+    "digital": [
+      48,
+      70,
+      197
+    ],
+    "technology": [
+      49,
+      227
+    ],
+    "South": [
+      51,
+      112
+    ],
+    "Tangerang": [
+      52,
+      113
+    ],
+    "City,": [
+      53
+    ],
+    "Indonesia.": [
+      54
+    ],
+    "is": [
+      57,
+      180
+    ],
+    "grounded": [
+      58
+    ],
+    "Job": [
+      61
+    ],
+    "Demands-Resources": [
+      62
+    ],
+    "(JD-R)": [
+      63
+    ],
+    "Theory,": [
+      64
+    ],
+    "which": [
+      65
+    ],
+    "conceptualizes": [
+      66
+    ],
+    "job": [
+      71
+    ],
+    "demand": [
+      72
+    ],
+    "organizational": [
+      77,
+      226
+    ],
+    "resources": [
+      78
+    ],
+    "that": [
+      79
+    ],
+    "help": [
+      80
+    ],
+    "manage": [
+      82
+    ],
+    "technology-related": [
+      83,
+      205
+    ],
+    "pressures.": [
+      84
+    ],
+    "The": [
+      85,
+      120,
+      135,
+      155
+    ],
+    "adopts": [
+      87
+    ],
+    "an": [
+      88
+    ],
+    "explanatory": [
+      89
+    ],
+    "quantitative": [
+      90
+    ],
+    "approach": [
+      91
+    ],
+    "using": [
+      92,
+      115,
+      141
+    ],
+    "cross-sectional": [
+      94
+    ],
+    "survey": [
+      95
+    ],
+    "design.": [
+      96
+    ],
+    "Data": [
+      97
+    ],
+    "will": [
+      98,
+      123,
+      138,
+      158
+    ],
+    "be": [
+      99,
+      139
+    ],
+    "collected": [
+      100,
+      136
+    ],
+    "through": [
+      101
+    ],
+    "questionnaires": [
+      102
+    ],
+    "distributed": [
+      103
+    ],
+    "MSME": [
+      105,
+      222
+    ],
+    "across": [
+      107
+    ],
+    "various": [
+      108
+    ],
+    "business": [
+      109
+    ],
+    "sectors": [
+      110
+    ],
+    "City": [
+      114
+    ],
+    "purposive": [
+      117
+    ],
+    "sampling": [
+      118
+    ],
+    "technique.": [
+      119
+    ],
+    "research": [
+      121,
+      133,
+      192
+    ],
+    "instrument": [
+      122
+    ],
+    "employ": [
+      124
+    ],
+    "five-point": [
+      126
+    ],
+    "Likert": [
+      127
+    ],
+    "scale": [
+      128
+    ],
+    "measure": [
+      130
+    ],
+    "four": [
+      132
+    ],
+    "variables.": [
+      134
+    ],
+    "data": [
+      137
+    ],
+    "analyzed": [
+      140
+    ],
+    "Partial": [
+      142
+    ],
+    "Least": [
+      143
+    ],
+    "Squares": [
+      144
+    ],
+    "Structural": [
+      145
+    ],
+    "Equation": [
+      146
+    ],
+    "Modeling": [
+      147
+    ],
+    "(PLS-SEM)": [
+      148
+    ],
+    "assistance": [
+      151
+    ],
+    "SmartPLS": [
+      153
+    ],
+    "software.": [
+      154
+    ],
+    "analytical": [
+      156
+    ],
+    "procedures": [
+      157
+    ],
+    "include": [
+      159
+    ],
+    "measurement": [
+      160
+    ],
+    "model": [
+      161,
+      166
+    ],
+    "assessment": [
+      162
+    ],
+    "(outer": [
+      163
+    ],
+    "model),": [
+      164,
+      169
+    ],
+    "structural": [
+      165
+    ],
+    "evaluation": [
+      167
+    ],
+    "(inner": [
+      168
+    ],
+    "mediation": [
+      170,
+      176
+    ],
+    "analysis,": [
+      171,
+      173
+    ],
+    "moderation": [
+      172
+    ],
+    "moderated": [
+      175
+    ],
+    "testing.": [
+      177
+    ],
+    "expected": [
+      181,
+      217
+    ],
+    "contribute": [
+      183
+    ],
+    "theoretically": [
+      184
+    ],
+    "development": [
+      187
+    ],
+    "human": [
+      189
+    ],
+    "resource": [
+      190
+    ],
+    "management": [
+      191
+    ],
+    "context": [
+      195
+    ],
+    "transformation,": [
+      198
+    ],
+    "particularly": [
+      199
+    ],
+    "by": [
+      200
+    ],
+    "explaining": [
+      201
+    ],
+    "mechanisms": [
+      203
+    ],
+    "linking": [
+      204
+    ],
+    "stress,": [
+      206
+    ],
+    "engagement,": [
+      208,
+      232
+    ],
+    "behavior.": [
+      212
+    ],
+    "Practically,": [
+      213
+    ],
+    "findings": [
+      215
+    ],
+    "are": [
+      216
+    ],
+    "provide": [
+      219
+    ],
+    "insights": [
+      220
+    ],
+    "for": [
+      221
+    ],
+    "managers": [
+      223
+    ],
+    "into": [
+      224
+    ],
+    "developing": [
+      225
+    ],
+    "support,": [
+      228
+    ],
+    "strengthening": [
+      229
+    ],
+    "employee": [
+      230
+    ],
+    "fostering": [
+      234
+    ],
+    "behavior": [
+      237
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-14T0502Z",
+    "discovered_on": "2026-12-14",
+    "source": "openalex",
+    "facet": "F3",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22techno-unreliability%22+OR+%22techno-complexity%22+OR+%22technology+hassles%22+OR+%22technical+difficulties%22+OR+%22technical+problems%22+OR+%22enterprise+software%22+OR+%22IT+support%22+OR+technostress+OR+%22technische+St%C3%B6rungen%22+OR+%22IT-Support%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-30%2Cto_publication_date%3A2026-12-14%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "met",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "unclear"
+    },
+    "facets": [
+      "F3"
+    ],
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Consider inclusion",
+    "reason": "The study plans a survey of employees at micro, small and medium enterprises who use digital technology. It tests whether technostress lowers innovative work behavior, whether work engagement mediates this, and whether organizational technology support moderates the link to engagement. Work context, facet F3 (technostress) and impact are met. The criterion that tips the value is the digital lever, which screening left unclear. The abstract treats technostress as a general digital job demand and names no cause such as unreliable, complex or overloading tools. The moderators (inhibitors, technology support) do not change that verdict. A remedy, technology support, would partly lie with the provided digital workplace, so the study is probably inside the scope, but the reviewer should check whether the technostress measure refers to properties of the tools. The abstract describes a design and expected contributions, not results. Cautions: Cultural cohort applies, because the sample comes from Indonesia (South Tangerang City), which is outside Europe and North America. This is not a ground for rejection. The abstract does not state a sample size, so the narrow-evidence caution cannot be confirmed. The sample is one city, but it spans various business sectors, so the single-industry caution does not apply."
+  },
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

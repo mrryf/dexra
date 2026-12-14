@@ -1,0 +1,673 @@
+{
+  "id": "C-W7241618106",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7241618106",
+  "title": "The Effect of Artificial Intelligence Adoption on Employee Performance Through Ai Self-Efficacy Among Employees of Companies Using Ai Technology",
+  "authors": [
+    "Hatim Syayidah Aslami",
+    "Rijatul Anwar"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-11-30",
+  "type": "article",
+  "language": "en",
+  "doi": "10.55681/economina.v5i11.5276",
+  "url": "https://doi.org/10.55681/economina.v5i11.5276",
+  "found_on": "JURNAL ECONOMINA",
+  "abstract_inverted_index": {
+    "This": [
+      0
+    ],
+    "study": [
+      1,
+      30,
+      100,
+      252
+    ],
+    "examines": [
+      2
+    ],
+    "the": [
+      3,
+      29,
+      58,
+      175,
+      178,
+      232,
+      239
+    ],
+    "effect": [
+      4,
+      224
+    ],
+    "of": [
+      5,
+      17,
+      114,
+      140,
+      148
+    ],
+    "Artificial": [
+      6
+    ],
+    "Intelligence": [
+      7
+    ],
+    "Adoption": [
+      8,
+      54,
+      201,
+      218
+    ],
+    "on": [
+      9,
+      135,
+      185
+    ],
+    "Employee": [
+      10,
+      89,
+      209,
+      220
+    ],
+    "Performance": [
+      11,
+      90
+    ],
+    "through": [
+      12,
+      156
+    ],
+    "AI": [
+      13,
+      36,
+      53,
+      67,
+      72,
+      83,
+      123,
+      150,
+      200,
+      203,
+      206,
+      217,
+      270
+    ],
+    "Self-Efficacy": [
+      14,
+      73,
+      207
+    ],
+    "among": [
+      15
+    ],
+    "employees": [
+      16,
+      62,
+      116
+    ],
+    "companies": [
+      18,
+      119
+    ],
+    "using": [
+      19,
+      106,
+      163,
+      269
+    ],
+    "artificial": [
+      20
+    ],
+    "intelligence": [
+      21
+    ],
+    "(AI)": [
+      22
+    ],
+    "technology.": [
+      23
+    ],
+    "Grounded": [
+      24
+    ],
+    "in": [
+      25,
+      78,
+      117,
+      124,
+      268
+    ],
+    "Social": [
+      26
+    ],
+    "Cognitive": [
+      27
+    ],
+    "Theory,": [
+      28
+    ],
+    "argues": [
+      31
+    ],
+    "that": [
+      32,
+      120
+    ],
+    "employees’": [
+      33,
+      76,
+      266
+    ],
+    "experience": [
+      34
+    ],
+    "with": [
+      35,
+      171
+    ],
+    "can": [
+      37
+    ],
+    "strengthen": [
+      38
+    ],
+    "their": [
+      39,
+      42,
+      79,
+      125
+    ],
+    "beliefs": [
+      40
+    ],
+    "about": [
+      41
+    ],
+    "ability": [
+      43,
+      80
+    ],
+    "to": [
+      44,
+      60,
+      75,
+      81,
+      84,
+      130,
+      255,
+      257
+    ],
+    "use": [
+      45,
+      82
+    ],
+    "AI,": [
+      46
+    ],
+    "which": [
+      47,
+      61
+    ],
+    "may": [
+      48,
+      271
+    ],
+    "subsequently": [
+      49
+    ],
+    "influence": [
+      50
+    ],
+    "work": [
+      51,
+      70,
+      126,
+      277
+    ],
+    "outcomes.": [
+      52
+    ],
+    "is": [
+      55,
+      225,
+      253
+    ],
+    "defined": [
+      56
+    ],
+    "as": [
+      57,
+      248
+    ],
+    "extent": [
+      59
+    ],
+    "accept,": [
+      63
+    ],
+    "use,": [
+      64
+    ],
+    "and": [
+      65,
+      88,
+      96,
+      143,
+      161,
+      202,
+      208,
+      211,
+      219,
+      228,
+      243
+    ],
+    "integrate": [
+      66
+    ],
+    "technology": [
+      68,
+      273
+    ],
+    "into": [
+      69,
+      275
+    ],
+    "activities;": [
+      71
+    ],
+    "refers": [
+      74
+    ],
+    "confidence": [
+      77,
+      267
+    ],
+    "perform": [
+      85
+    ],
+    "work-related": [
+      86,
+      149
+    ],
+    "tasks;": [
+      87
+    ],
+    "comprises": [
+      91
+    ],
+    "task": [
+      92,
+      94,
+      97
+    ],
+    "proficiency,": [
+      93
+    ],
+    "adaptivity,": [
+      95
+    ],
+    "proactivity.": [
+      98
+    ],
+    "The": [
+      99,
+      110,
+      193,
+      222,
+      251
+    ],
+    "adopts": [
+      101
+    ],
+    "an": [
+      102
+    ],
+    "explanatory": [
+      103
+    ],
+    "quantitative": [
+      104
+    ],
+    "approach": [
+      105
+    ],
+    "a": [
+      107,
+      136,
+      157,
+      212
+    ],
+    "cross-sectional": [
+      108
+    ],
+    "survey.": [
+      109
+    ],
+    "target": [
+      111
+    ],
+    "population": [
+      112
+    ],
+    "consists": [
+      113
+    ],
+    "active": [
+      115
+    ],
+    "Indonesian": [
+      118
+    ],
+    "have": [
+      121
+    ],
+    "implemented": [
+      122
+    ],
+    "processes.": [
+      127
+    ],
+    "Respondents": [
+      128
+    ],
+    "are": [
+      129
+    ],
+    "be": [
+      131,
+      154,
+      246
+    ],
+    "selected": [
+      132
+    ],
+    "purposively": [
+      133
+    ],
+    "based": [
+      134,
+      184
+    ],
+    "minimum": [
+      137
+    ],
+    "organizational": [
+      138
+    ],
+    "tenure": [
+      139
+    ],
+    "six": [
+      141
+    ],
+    "months": [
+      142,
+      147
+    ],
+    "at": [
+      144
+    ],
+    "least": [
+      145
+    ],
+    "three": [
+      146
+    ],
+    "use.": [
+      151
+    ],
+    "Data": [
+      152
+    ],
+    "will": [
+      153
+    ],
+    "collected": [
+      155
+    ],
+    "five-point": [
+      158
+    ],
+    "Likert": [
+      159
+    ],
+    "questionnaire": [
+      160
+    ],
+    "analyzed": [
+      162
+    ],
+    "Partial": [
+      164
+    ],
+    "Least": [
+      165
+    ],
+    "Squares": [
+      166
+    ],
+    "Structural": [
+      167
+    ],
+    "Equation": [
+      168
+    ],
+    "Modeling": [
+      169
+    ],
+    "(PLS-SEM)": [
+      170
+    ],
+    "SmartPLS.": [
+      172
+    ],
+    "To": [
+      173
+    ],
+    "demonstrate": [
+      174,
+      238
+    ],
+    "analytical": [
+      176
+    ],
+    "procedures,": [
+      177
+    ],
+    "findings": [
+      179
+    ],
+    "section": [
+      180
+    ],
+    "reports": [
+      181
+    ],
+    "numerical": [
+      182,
+      236
+    ],
+    "calculations": [
+      183
+    ],
+    "200": [
+      186
+    ],
+    "simulated": [
+      187,
+      194,
+      233
+    ],
+    "observations": [
+      188
+    ],
+    "rather": [
+      189
+    ],
+    "than": [
+      190
+    ],
+    "field-survey": [
+      191
+    ],
+    "data.": [
+      192
+    ],
+    "results": [
+      195,
+      237
+    ],
+    "show": [
+      196
+    ],
+    "positive": [
+      197,
+      213,
+      227
+    ],
+    "relationships": [
+      198
+    ],
+    "between": [
+      199,
+      205,
+      216
+    ],
+    "Self-Efficacy,": [
+      204
+    ],
+    "Performance,": [
+      210
+    ],
+    "direct": [
+      214
+    ],
+    "relationship": [
+      215
+    ],
+    "Performance.": [
+      221
+    ],
+    "indirect": [
+      223
+    ],
+    "also": [
+      226
+    ],
+    "statistically": [
+      229
+    ],
+    "significant": [
+      230
+    ],
+    "within": [
+      231
+    ],
+    "dataset.": [
+      234
+    ],
+    "These": [
+      235
+    ],
+    "reporting": [
+      240
+    ],
+    "procedure": [
+      241
+    ],
+    "only": [
+      242
+    ],
+    "must": [
+      244
+    ],
+    "not": [
+      245
+    ],
+    "interpreted": [
+      247
+    ],
+    "empirical": [
+      249
+    ],
+    "evidence.": [
+      250
+    ],
+    "expected": [
+      254
+    ],
+    "contribute": [
+      256
+    ],
+    "digital": [
+      258
+    ],
+    "human": [
+      259
+    ],
+    "resource": [
+      260
+    ],
+    "management": [
+      261
+    ],
+    "research": [
+      262
+    ],
+    "by": [
+      263
+    ],
+    "explaining": [
+      264
+    ],
+    "how": [
+      265
+    ],
+    "translate": [
+      272
+    ],
+    "adoption": [
+      274
+    ],
+    "individual": [
+      276
+    ],
+    "performance.": [
+      278
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-14T0502Z",
+    "discovered_on": "2026-12-14",
+    "source": "openalex",
+    "facet": "F2",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22generative+AI%22+OR+%22generative+artificial+intelligence%22+OR+%22AI+assistant%22+OR+%22AI+adoption%22+OR+%22human-AI+collaboration%22+OR+%22algorithmic+management%22+OR+%22generative+KI%22+OR+%22k%C3%BCnstliche+Intelligenz%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-30%2Cto_publication_date%3A2026-12-14%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "met",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "unclear"
+    },
+    "facets": [
+      "F2"
+    ],
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Consider inclusion",
+    "reason": "The study proposes a survey design for testing whether AI adoption raises employee performance (task proficiency, adaptivity, proactivity) through AI self-efficacy, in Indonesian companies that use AI. Work context, facet (F2, AI in knowledge work) and impact (performance and usage) are met. The criterion that tips the value is digital_lever, which screening left unclear. The cause is the adoption and use of AI tools, and self-efficacy is a mediator that does not change the verdict. The remedy test also points inside the scope, because the remedy would be enablement to use the tools. Two points stay open for the reviewer. The abstract states that its results come from 200 simulated observations, that they only demonstrate the reporting procedure, and that they must not be read as empirical evidence. The study therefore currently offers no findings, only a design and a theoretical argument. The abstract also describes the sample only as employees, with no kind of work given, which does not count against it. Caution, cultural cohort: the sample is from Indonesia, outside Europe and North America. This is not a ground for rejection."
+  },
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

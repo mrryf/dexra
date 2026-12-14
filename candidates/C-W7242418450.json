@@ -1,0 +1,301 @@
+{
+  "id": "C-W7242418450",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7242418450",
+  "title": "Collective Voice and Generative AI at Work: Workplace Representation, Bargaining Coverage, Job Quality and Well-being in Europe",
+  "authors": [
+    "Matías Arriagada-Venegas"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-03",
+  "type": "preprint",
+  "language": "en",
+  "doi": "10.31235/osf.io/kpvyq_v1",
+  "url": "https://doi.org/10.31235/osf.io/kpvyq_v1",
+  "found_on": "SocArXiv (OSF Preprints)",
+  "abstract_inverted_index": {
+    "Who": [
+      0
+    ],
+    "decides": [
+      1
+    ],
+    "how": [
+      2,
+      26
+    ],
+    "technology": [
+      3
+    ],
+    "changes": [
+      4
+    ],
+    "work": [
+      5,
+      68,
+      81
+    ],
+    "is": [
+      6,
+      60,
+      83
+    ],
+    "a": [
+      7
+    ],
+    "central": [
+      8
+    ],
+    "question": [
+      9
+    ],
+    "for": [
+      10,
+      45
+    ],
+    "industrial": [
+      11
+    ],
+    "democracy.": [
+      12
+    ],
+    "This": [
+      13
+    ],
+    "study": [
+      14
+    ],
+    "examines": [
+      15
+    ],
+    "whether": [
+      16
+    ],
+    "workplace": [
+      17,
+      86
+    ],
+    "collective": [
+      18,
+      22
+    ],
+    "representation": [
+      19,
+      87
+    ],
+    "and": [
+      20,
+      36,
+      66
+    ],
+    "national": [
+      21
+    ],
+    "bargaining": [
+      23,
+      90
+    ],
+    "coverage": [
+      24,
+      91
+    ],
+    "condition": [
+      25
+    ],
+    "generative": [
+      27,
+      57
+    ],
+    "artificial": [
+      28
+    ],
+    "intelligence": [
+      29
+    ],
+    "(AI)": [
+      30
+    ],
+    "use": [
+      31,
+      59
+    ],
+    "relates": [
+      32
+    ],
+    "to": [
+      33
+    ],
+    "job": [
+      34
+    ],
+    "quality": [
+      35
+    ],
+    "well-being.": [
+      37,
+      77
+    ],
+    "Using": [
+      38
+    ],
+    "European": [
+      39
+    ],
+    "Working": [
+      40
+    ],
+    "Conditions": [
+      41
+    ],
+    "Survey": [
+      42
+    ],
+    "2024": [
+      43
+    ],
+    "data": [
+      44
+    ],
+    "19,847": [
+      46
+    ],
+    "employees": [
+      47
+    ],
+    "in": [
+      48
+    ],
+    "29": [
+      49
+    ],
+    "countries,": [
+      50
+    ],
+    "two-level": [
+      51
+    ],
+    "moderated": [
+      52
+    ],
+    "mediation": [
+      53
+    ],
+    "models": [
+      54
+    ],
+    "show": [
+      55
+    ],
+    "that": [
+      56
+    ],
+    "AI": [
+      58
+    ],
+    "associated": [
+      61
+    ],
+    "with": [
+      62,
+      70,
+      80
+    ],
+    "higher": [
+      63,
+      67
+    ],
+    "task": [
+      64
+    ],
+    "autonomy": [
+      65
+    ],
+    "intensity,": [
+      69
+    ],
+    "indirect": [
+      71
+    ],
+    "effects": [
+      72
+    ],
+    "of": [
+      73
+    ],
+    "opposite": [
+      74
+    ],
+    "sign": [
+      75
+    ],
+    "on": [
+      76
+    ],
+    "The": [
+      78
+    ],
+    "association": [
+      79
+    ],
+    "intensity": [
+      82
+    ],
+    "weaker": [
+      84
+    ],
+    "where": [
+      85
+    ],
+    "exists,": [
+      88
+    ],
+    "whereas": [
+      89
+    ],
+    "shows": [
+      92
+    ],
+    "no": [
+      93
+    ],
+    "such": [
+      94
+    ],
+    "pattern.": [
+      95
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-14T0502Z",
+    "discovered_on": "2026-12-14",
+    "source": "openalex",
+    "facet": "F2",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22generative+AI%22+OR+%22generative+artificial+intelligence%22+OR+%22AI+assistant%22+OR+%22AI+adoption%22+OR+%22human-AI+collaboration%22+OR+%22algorithmic+management%22+OR+%22generative+KI%22+OR+%22k%C3%BCnstliche+Intelligenz%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-30%2Cto_publication_date%3A2026-12-14%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "met",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "unclear"
+    },
+    "facets": [
+      "F2"
+    ],
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Recommend rejection",
+    "reason": "The study uses European Working Conditions Survey data on about 20,000 employees in 29 countries. It asks whether workplace representation and national bargaining coverage change how generative AI use relates to job quality and well-being. Generative AI use goes with more task autonomy and more work intensity, and these have opposite indirect effects on well-being. The work-intensity link is weaker where workplace representation exists. Work context, facet (F2) and impact are met. The criterion that tips the recommendation is digital_lever, which screening left unclear, together with the remedy test. The problem is the work intensity that comes with AI use, and the study points to a remedy in worker voice, meaning how the organisation is governed and managed. It does not point to a change in the tools, information or enablement of the provided digital workplace. By the remedy test that places the candidate outside the scope. The reviewer could still read generative AI use itself as the cause under study, which would make this a borderline case. The sample is general employees across all sectors, and I found no cautions that apply."
+  },
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

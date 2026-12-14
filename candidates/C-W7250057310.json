@@ -1,0 +1,546 @@
+{
+  "id": "C-W7250057310",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7250057310",
+  "title": "THE IMPACT OF ARTIFICIAL INTELLIGENCE AND FINANCIAL TECHNOLOGY ON FINANCIAL DECISION-MAKING, EMPLOYEE PRODUCTIVITY AND HUMAN RESOURCE MANAGEMENT IN MODERN ORGANISATIONS",
+  "authors": [
+    "Mahek Khabia",
+    "Mohamed Junior Sesay"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-01",
+  "type": "article",
+  "language": "en",
+  "doi": "10.55041/ijsrem69971",
+  "url": "https://doi.org/10.55041/ijsrem69971",
+  "found_on": "INTERANTIONAL JOURNAL OF SCIENTIFIC RESEARCH IN ENGINEERING AND MANAGEMENT",
+  "abstract_inverted_index": {
+    "Artificial": [
+      0
+    ],
+    "intelligence": [
+      1
+    ],
+    "(AI)": [
+      2
+    ],
+    "and": [
+      3,
+      18,
+      32,
+      70,
+      85,
+      100,
+      106,
+      113,
+      118,
+      134,
+      154,
+      171,
+      181,
+      188
+    ],
+    "financial": [
+      4,
+      28,
+      62,
+      78,
+      101
+    ],
+    "technology": [
+      5,
+      138,
+      150
+    ],
+    "(FinTech)": [
+      6
+    ],
+    "are": [
+      7,
+      123
+    ],
+    "reshaping": [
+      8
+    ],
+    "how": [
+      9
+    ],
+    "modern": [
+      10
+    ],
+    "organisations": [
+      11,
+      173
+    ],
+    "collect": [
+      12
+    ],
+    "information,": [
+      13
+    ],
+    "evaluate": [
+      14
+    ],
+    "risk,": [
+      15,
+      63
+    ],
+    "allocate": [
+      16
+    ],
+    "capital": [
+      17
+    ],
+    "manage": [
+      19
+    ],
+    "people.": [
+      20
+    ],
+    "This": [
+      21
+    ],
+    "paper": [
+      22,
+      143,
+      185
+    ],
+    "examines": [
+      23
+    ],
+    "their": [
+      24
+    ],
+    "combined": [
+      25
+    ],
+    "influence": [
+      26,
+      157
+    ],
+    "on": [
+      27,
+      44,
+      56
+    ],
+    "decision-making,": [
+      29
+    ],
+    "employee": [
+      30,
+      68,
+      132
+    ],
+    "productivity": [
+      31
+    ],
+    "human": [
+      33,
+      152
+    ],
+    "resource": [
+      34
+    ],
+    "management": [
+      35
+    ],
+    "(HRM).": [
+      36
+    ],
+    "It": [
+      37,
+      160
+    ],
+    "adopts": [
+      38
+    ],
+    "a": [
+      39
+    ],
+    "conceptual,": [
+      40
+    ],
+    "descriptive": [
+      41
+    ],
+    "approach": [
+      42
+    ],
+    "based": [
+      43
+    ],
+    "secondary": [
+      45
+    ],
+    "literature": [
+      46
+    ],
+    "supplied": [
+      47
+    ],
+    "for": [
+      48
+    ],
+    "the": [
+      49,
+      82
+    ],
+    "study,": [
+      50
+    ],
+    "with": [
+      51
+    ],
+    "particular": [
+      52
+    ],
+    "attention": [
+      53
+    ],
+    "to": [
+      54,
+      96
+    ],
+    "research": [
+      55
+    ],
+    "sentiment": [
+      57
+    ],
+    "analysis,": [
+      58
+    ],
+    "deep-learning-based": [
+      59
+    ],
+    "market": [
+      60
+    ],
+    "forecasting,": [
+      61
+    ],
+    "sustainable": [
+      64,
+      140
+    ],
+    "finance,": [
+      65
+    ],
+    "corporate": [
+      66
+    ],
+    "governance,": [
+      67
+    ],
+    "motivation": [
+      69
+    ],
+    "workplace": [
+      71
+    ],
+    "performance.": [
+      72
+    ],
+    "The": [
+      73,
+      142,
+      184
+    ],
+    "review": [
+      74
+    ],
+    "suggests": [
+      75
+    ],
+    "that": [
+      76,
+      162,
+      172
+    ],
+    "AI-enabled": [
+      77
+    ],
+    "tools": [
+      79
+    ],
+    "can": [
+      80,
+      93,
+      108
+    ],
+    "improve": [
+      81
+    ],
+    "speed,": [
+      83
+    ],
+    "consistency": [
+      84
+    ],
+    "informational": [
+      86
+    ],
+    "depth": [
+      87
+    ],
+    "of": [
+      88
+    ],
+    "decisions,": [
+      89
+    ],
+    "while": [
+      90
+    ],
+    "FinTech": [
+      91
+    ],
+    "platforms": [
+      92
+    ],
+    "expand": [
+      94
+    ],
+    "access": [
+      95
+    ],
+    "digital": [
+      97,
+      177
+    ],
+    "payments,": [
+      98
+    ],
+    "analytics": [
+      99,
+      107
+    ],
+    "services.": [
+      102
+    ],
+    "In": [
+      103
+    ],
+    "HRM,": [
+      104
+    ],
+    "automation": [
+      105
+    ],
+    "reduce": [
+      109
+    ],
+    "routine": [
+      110
+    ],
+    "administrative": [
+      111
+    ],
+    "work": [
+      112
+    ],
+    "support": [
+      114
+    ],
+    "workforce": [
+      115
+    ],
+    "planning,": [
+      116
+    ],
+    "learning": [
+      117
+    ],
+    "performance": [
+      119
+    ],
+    "management.": [
+      120,
+      183
+    ],
+    "These": [
+      121
+    ],
+    "benefits": [
+      122
+    ],
+    "conditional:": [
+      124
+    ],
+    "data": [
+      125
+    ],
+    "quality,": [
+      126
+    ],
+    "explainability,": [
+      127
+    ],
+    "privacy,": [
+      128
+    ],
+    "cybersecurity,": [
+      129
+    ],
+    "algorithmic": [
+      130
+    ],
+    "bias,": [
+      131
+    ],
+    "trust": [
+      133
+    ],
+    "governance": [
+      135,
+      155
+    ],
+    "determine": [
+      136
+    ],
+    "whether": [
+      137
+    ],
+    "creates": [
+      139
+    ],
+    "value.": [
+      141
+    ],
+    "proposes": [
+      144
+    ],
+    "an": [
+      145
+    ],
+    "integrated": [
+      146
+    ],
+    "framework": [
+      147
+    ],
+    "in": [
+      148,
+      176
+    ],
+    "which": [
+      149
+    ],
+    "capability,": [
+      151
+    ],
+    "capability": [
+      153
+    ],
+    "jointly": [
+      156
+    ],
+    "organisational": [
+      158
+    ],
+    "outcomes.": [
+      159
+    ],
+    "concludes": [
+      161
+    ],
+    "AI": [
+      163
+    ],
+    "should": [
+      164,
+      174
+    ],
+    "augment": [
+      165
+    ],
+    "rather": [
+      166
+    ],
+    "than": [
+      167
+    ],
+    "replace": [
+      168
+    ],
+    "professional": [
+      169
+    ],
+    "judgement": [
+      170
+    ],
+    "invest": [
+      175
+    ],
+    "skills,": [
+      178
+    ],
+    "ethical": [
+      179
+    ],
+    "controls": [
+      180
+    ],
+    "change": [
+      182
+    ],
+    "is": [
+      186
+    ],
+    "literature-based": [
+      187
+    ],
+    "does": [
+      189
+    ],
+    "not": [
+      190
+    ],
+    "claim": [
+      191
+    ],
+    "primary": [
+      192
+    ],
+    "empirical": [
+      193
+    ],
+    "findings.": [
+      194
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-14T0502Z",
+    "discovered_on": "2026-12-14",
+    "source": "openalex",
+    "facet": "F5",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22digital+literacy%22+OR+%22digital+skills%22+OR+%22digital+competence%22+OR+%22employee+training%22+OR+%22technology+acceptance%22+OR+%22technology+adoption%22+OR+%22knowledge+management%22+OR+intranet+OR+%22digitale+Kompetenz%22+OR+%22digitale+Kompetenzen%22+OR+Wissensmanagement%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-30%2Cto_publication_date%3A2026-12-14%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "unclear",
+      "facet": "met",
+      "impact": "unclear",
+      "digital_lever": "unclear"
+    },
+    "facets": [
+      "F1",
+      "F2"
+    ],
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Recommend rejection",
+    "reason": "This is a conceptual, literature-based review of how AI and FinTech affect financial decision-making, employee productivity and HR management. It reports no primary data. Screening left work_context, impact and digital_lever as unclear, and a closer reading does not settle them in the study's favour. Its main subject is financial tools such as market forecasting, risk, sustainable finance and payments. That is bound to the finance industry and is not general office or knowledge work. Its HR strand covers automation and analytics in HRM, which the scope excludes as HR systems. Employee effects appear only briefly, as productivity and motivation, with no psychological or usage effect examined. The remedy test places the problem outside the provided digital workplace. The paper names data governance, ethical controls, change management and organisational investment in skills as the conditions for value. These lie in management and HR measures, not in the tools employees are given. No caution applies, because there is no sample."
+  },
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

@@ -1,0 +1,613 @@
+{
+  "id": "C-W7242261622",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7242261622",
+  "title": "Artificial intelligence, green intellectual capital and reputation outcomes: integrating SEM and ANN for manufacturing SME insights",
+  "authors": [
+    "Cao Yang",
+    "Yuyiqi Shen",
+    "Dandan Li",
+    "Noradiva Hamzah",
+    "Maizatulakma Binti Abdullah",
+    "Amizawati Mohd Amir"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-03",
+  "type": "article",
+  "language": "en",
+  "doi": "10.1108/jmtm-07-2025-0693",
+  "url": "https://doi.org/10.1108/jmtm-07-2025-0693",
+  "found_on": "Journal of Manufacturing Technology Management",
+  "abstract_inverted_index": {
+    "Purpose": [
+      0
+    ],
+    "Driven": [
+      1
+    ],
+    "by": [
+      2
+    ],
+    "the": [
+      3,
+      120,
+      167,
+      182,
+      202,
+      210
+    ],
+    "dual-carbon": [
+      4
+    ],
+    "strategy": [
+      5
+    ],
+    "and": [
+      6,
+      11,
+      22,
+      39,
+      46,
+      64,
+      96,
+      105,
+      143,
+      209
+    ],
+    "Industry": [
+      7
+    ],
+    "4.0,": [
+      8
+    ],
+    "manufacturing": [
+      9,
+      36,
+      73,
+      188,
+      197
+    ],
+    "small-": [
+      10
+    ],
+    "medium-sized": [
+      12
+    ],
+    "enterprises": [
+      13
+    ],
+    "(SMEs)": [
+      14
+    ],
+    "in": [
+      15,
+      19,
+      42,
+      196
+    ],
+    "China": [
+      16
+    ],
+    "face": [
+      17
+    ],
+    "challenges": [
+      18
+    ],
+    "green": [
+      20,
+      33,
+      103,
+      168,
+      206,
+      219
+    ],
+    "transformation": [
+      21
+    ],
+    "financing.": [
+      23
+    ],
+    "This": [
+      24,
+      179
+    ],
+    "study": [
+      25,
+      180
+    ],
+    "investigates": [
+      26
+    ],
+    "whether": [
+      27
+    ],
+    "artificial": [
+      28
+    ],
+    "intelligence": [
+      29
+    ],
+    "(AI)": [
+      30
+    ],
+    "adoption": [
+      31
+    ],
+    "stimulates": [
+      32
+    ],
+    "intellectual": [
+      34,
+      55,
+      207
+    ],
+    "capital,": [
+      35,
+      107
+    ],
+    "firm": [
+      37,
+      189
+    ],
+    "performance,": [
+      38
+    ],
+    "financing": [
+      40,
+      169,
+      193,
+      222
+    ],
+    "reputation": [
+      41,
+      194,
+      223
+    ],
+    "National": [
+      43
+    ],
+    "Equities": [
+      44
+    ],
+    "Exchange": [
+      45
+    ],
+    "Quotations": [
+      47
+    ],
+    "(NEEQ)-listed": [
+      48
+    ],
+    "SMEs,": [
+      49
+    ],
+    "addressing": [
+      50
+    ],
+    "conflicting": [
+      51
+    ],
+    "evidence": [
+      52
+    ],
+    "on": [
+      53
+    ],
+    "AI–green": [
+      54
+    ],
+    "capital": [
+      56,
+      112,
+      208
+    ],
+    "(GIC)": [
+      57
+    ],
+    "synergies.": [
+      58
+    ],
+    "Design/methodology/approach": [
+      59
+    ],
+    "Using": [
+      60
+    ],
+    "a": [
+      61,
+      215
+    ],
+    "positivist": [
+      62
+    ],
+    "philosophy": [
+      63
+    ],
+    "longitudinal": [
+      65
+    ],
+    "design,": [
+      66
+    ],
+    "data": [
+      67
+    ],
+    "were": [
+      68
+    ],
+    "collected": [
+      69
+    ],
+    "from": [
+      70
+    ],
+    "350": [
+      71
+    ],
+    "NEEQ-listed": [
+      72
+    ],
+    "SMEs": [
+      74,
+      198
+    ],
+    "at": [
+      75
+    ],
+    "three": [
+      76
+    ],
+    "time": [
+      77
+    ],
+    "points": [
+      78
+    ],
+    "(response": [
+      79
+    ],
+    "rate": [
+      80
+    ],
+    "67.2%).": [
+      81
+    ],
+    "The": [
+      82
+    ],
+    "hybrid": [
+      83
+    ],
+    "Structural": [
+      84
+    ],
+    "Equation": [
+      85
+    ],
+    "Modelling–Artificial": [
+      86
+    ],
+    "Neural": [
+      87
+    ],
+    "Network": [
+      88
+    ],
+    "(SEM-ANN)": [
+      89
+    ],
+    "technique": [
+      90
+    ],
+    "was": [
+      91
+    ],
+    "employed": [
+      92
+    ],
+    "to": [
+      93,
+      130,
+      147,
+      157,
+      221
+    ],
+    "test": [
+      94
+    ],
+    "linear": [
+      95
+    ],
+    "nonlinear": [
+      97
+    ],
+    "effects.": [
+      98
+    ],
+    "Findings": [
+      99
+    ],
+    "AI": [
+      100,
+      125,
+      139,
+      184
+    ],
+    "significantly": [
+      101
+    ],
+    "enhances": [
+      102
+    ],
+    "human": [
+      104
+    ],
+    "structural": [
+      106
+    ],
+    "improving": [
+      108
+    ],
+    "performance.": [
+      109
+    ],
+    "Green": [
+      110
+    ],
+    "relational": [
+      111
+    ],
+    "shows": [
+      113
+    ],
+    "no": [
+      114
+    ],
+    "direct": [
+      115,
+      124
+    ],
+    "impact.": [
+      116
+    ],
+    "Performance": [
+      117
+    ],
+    "fully": [
+      118
+    ],
+    "mediates": [
+      119
+    ],
+    "AI-reputation": [
+      121
+    ],
+    "relationship,": [
+      122
+    ],
+    "while": [
+      123
+    ],
+    "effects": [
+      126
+    ],
+    "are": [
+      127
+    ],
+    "negative": [
+      128
+    ],
+    "due": [
+      129
+    ],
+    "technological": [
+      131
+    ],
+    "legality": [
+      132
+    ],
+    "risks.": [
+      133
+    ],
+    "Practical": [
+      134
+    ],
+    "implications": [
+      135,
+      161
+    ],
+    "Managers": [
+      136
+    ],
+    "should": [
+      137,
+      154
+    ],
+    "integrate": [
+      138
+    ],
+    "with": [
+      140
+    ],
+    "employee": [
+      141
+    ],
+    "training": [
+      142
+    ],
+    "blockchain-based": [
+      144
+    ],
+    "carbon": [
+      145,
+      176
+    ],
+    "tracking": [
+      146
+    ],
+    "convert": [
+      148
+    ],
+    "technology": [
+      149
+    ],
+    "into": [
+      150
+    ],
+    "verifiable": [
+      151
+    ],
+    "gains.": [
+      152
+    ],
+    "Regulators": [
+      153
+    ],
+    "link": [
+      155
+    ],
+    "subsidies": [
+      156
+    ],
+    "data-driven": [
+      158
+    ],
+    "evidence.": [
+      159
+    ],
+    "Social": [
+      160
+    ],
+    "Credible": [
+      162
+    ],
+    "emission": [
+      163
+    ],
+    "reductions": [
+      164
+    ],
+    "could": [
+      165
+    ],
+    "narrow": [
+      166
+    ],
+    "trust": [
+      170
+    ],
+    "gap,": [
+      171
+    ],
+    "supporting": [
+      172
+    ],
+    "inclusive": [
+      173
+    ],
+    "progress": [
+      174
+    ],
+    "toward": [
+      175
+    ],
+    "neutrality.": [
+      177
+    ],
+    "Originality/value": [
+      178
+    ],
+    "validates": [
+      181
+    ],
+    "chained": [
+      183
+    ],
+    "→": [
+      185,
+      187,
+      192
+    ],
+    "GIC": [
+      186
+    ],
+    "performance": [
+      190
+    ],
+    "(MFP)": [
+      191
+    ],
+    "mechanism": [
+      195,
+      217
+    ],
+    "using": [
+      199
+    ],
+    "SEM-ANN,": [
+      200
+    ],
+    "highlighting": [
+      201
+    ],
+    "context-dependent": [
+      203
+    ],
+    "value": [
+      204
+    ],
+    "of": [
+      205,
+      212
+    ],
+    "role": [
+      211
+    ],
+    "MFP": [
+      213
+    ],
+    "as": [
+      214
+    ],
+    "critical": [
+      216
+    ],
+    "linking": [
+      218
+    ],
+    "resources": [
+      220
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-14T0502Z",
+    "discovered_on": "2026-12-14",
+    "source": "openalex",
+    "facet": "F2",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22generative+AI%22+OR+%22generative+artificial+intelligence%22+OR+%22AI+assistant%22+OR+%22AI+adoption%22+OR+%22human-AI+collaboration%22+OR+%22algorithmic+management%22+OR+%22generative+KI%22+OR+%22k%C3%BCnstliche+Intelligenz%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-30%2Cto_publication_date%3A2026-12-14%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "not_met",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "unclear"
+    },
+    "facets": [
+      "F2"
+    ],
+    "exclusion_signals": [],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

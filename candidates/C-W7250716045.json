@@ -1,0 +1,508 @@
+{
+  "id": "C-W7250716045",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7250716045",
+  "title": "FINANCIAL TECHNOLOGY ADOPTION AND EMPLOYMENT GROWTH OF MSMEs IN KANO METROPOLIS, NIGERIA",
+  "authors": [
+    "Gambo Zakari",
+    "Muhammad Rabiu Danlami"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-12",
+  "type": "article",
+  "language": "en",
+  "doi": "10.5281/zenodo.25130333",
+  "url": "https://doi.org/10.5281/zenodo.25130333",
+  "found_on": "Journal of Economics and Allied Research",
+  "abstract_inverted_index": {
+    "Micro,": [
+      0
+    ],
+    "small": [
+      1
+    ],
+    "and": [
+      2,
+      29,
+      43,
+      70,
+      103,
+      139,
+      168,
+      181
+    ],
+    "medium": [
+      3
+    ],
+    "enterprises": [
+      4
+    ],
+    "(MSMEs)": [
+      5
+    ],
+    "provide": [
+      6
+    ],
+    "most": [
+      7
+    ],
+    "private": [
+      8
+    ],
+    "jobs": [
+      9
+    ],
+    "in": [
+      10,
+      35,
+      115,
+      127
+    ],
+    "Nigeria,": [
+      11
+    ],
+    "yet": [
+      12
+    ],
+    "mostremain": [
+      13
+    ],
+    "micro": [
+      14
+    ],
+    "firms": [
+      15
+    ],
+    "with": [
+      16,
+      75,
+      87,
+      110,
+      120
+    ],
+    "very": [
+      17
+    ],
+    "few": [
+      18
+    ],
+    "workers.": [
+      19
+    ],
+    "This": [
+      20
+    ],
+    "study": [
+      21
+    ],
+    "examines": [
+      22
+    ],
+    "the": [
+      23,
+      30,
+      71,
+      143,
+      147,
+      155,
+      169
+    ],
+    "relationship": [
+      24
+    ],
+    "betweenfinancial": [
+      25
+    ],
+    "technology": [
+      26
+    ],
+    "(fintech)": [
+      27
+    ],
+    "adoption": [
+      28,
+      83,
+      117
+    ],
+    "employment": [
+      31,
+      88
+    ],
+    "growth": [
+      32,
+      55
+    ],
+    "of": [
+      33,
+      45,
+      125,
+      166
+    ],
+    "MSMEs": [
+      34,
+      47
+    ],
+    "KanoMetropolis,": [
+      36
+    ],
+    "using": [
+      37
+    ],
+    "survey": [
+      38
+    ],
+    "data": [
+      39,
+      148
+    ],
+    "from": [
+      40
+    ],
+    "492": [
+      41
+    ],
+    "owners": [
+      42
+    ],
+    "managers": [
+      44
+    ],
+    "fintech-using": [
+      46
+    ],
+    "acrossthe": [
+      48
+    ],
+    "eight": [
+      49
+    ],
+    "metropolitan": [
+      50
+    ],
+    "Local": [
+      51
+    ],
+    "Government": [
+      52,
+      172
+    ],
+    "Areas.": [
+      53
+    ],
+    "Employment": [
+      54
+    ],
+    "was": [
+      56
+    ],
+    "modelled": [
+      57
+    ],
+    "withPartial": [
+      58
+    ],
+    "Least": [
+      59
+    ],
+    "Squares": [
+      60
+    ],
+    "Structural": [
+      61
+    ],
+    "Equation": [
+      62
+    ],
+    "Modelling": [
+      63
+    ],
+    "(PLS-SEM),": [
+      64
+    ],
+    "separately": [
+      65
+    ],
+    "for": [
+      66,
+      178
+    ],
+    "realised": [
+      67,
+      99
+    ],
+    "andintended": [
+      68
+    ],
+    "growth,": [
+      69
+    ],
+    "current": [
+      72
+    ],
+    "enterprise": [
+      73
+    ],
+    "category": [
+      74,
+      131
+    ],
+    "ordered": [
+      76
+    ],
+    "logistic": [
+      77
+    ],
+    "regression": [
+      78
+    ],
+    "thatincludes": [
+      79
+    ],
+    "sector": [
+      80
+    ],
+    "dummies.": [
+      81
+    ],
+    "Fintech": [
+      82
+    ],
+    "is": [
+      84,
+      118
+    ],
+    "positively": [
+      85
+    ],
+    "associated": [
+      86,
+      119
+    ],
+    "growth(β": [
+      89
+    ],
+    "=": [
+      90,
+      96,
+      101,
+      106,
+      134
+    ],
+    "0.342,": [
+      91
+    ],
+    "p": [
+      92,
+      136
+    ],
+    "<": [
+      93,
+      137
+    ],
+    "0.01;": [
+      94
+    ],
+    "f²": [
+      95
+    ],
+    "0.129),": [
+      97
+    ],
+    "both": [
+      98
+    ],
+    "(β": [
+      100,
+      105
+    ],
+    "0.223)": [
+      102
+    ],
+    "intended": [
+      104
+    ],
+    "0.354),": [
+      107
+    ],
+    "althoughmore": [
+      108
+    ],
+    "strongly": [
+      109
+    ],
+    "intentions.": [
+      111
+    ],
+    "A": [
+      112
+    ],
+    "one-point": [
+      113
+    ],
+    "increase": [
+      114
+    ],
+    "fintech": [
+      116,
+      153,
+      175
+    ],
+    "aboutthree": [
+      121
+    ],
+    "times": [
+      122
+    ],
+    "higher": [
+      123
+    ],
+    "odds": [
+      124
+    ],
+    "being": [
+      126
+    ],
+    "a": [
+      128
+    ],
+    "larger": [
+      129
+    ],
+    "size": [
+      130
+    ],
+    "(odds": [
+      132
+    ],
+    "ratio": [
+      133
+    ],
+    "2.96,": [
+      135
+    ],
+    "0.01),": [
+      138
+    ],
+    "aBrant-type": [
+      140
+    ],
+    "test": [
+      141
+    ],
+    "supports": [
+      142
+    ],
+    "proportional-odds": [
+      144
+    ],
+    "assumption.": [
+      145
+    ],
+    "As": [
+      146
+    ],
+    "are": [
+      149,
+      157
+    ],
+    "cross-sectional": [
+      150
+    ],
+    "andcover": [
+      151
+    ],
+    "only": [
+      152
+    ],
+    "users,": [
+      154
+    ],
+    "results": [
+      156
+    ],
+    "associations": [
+      158
+    ],
+    "rather": [
+      159
+    ],
+    "than": [
+      160
+    ],
+    "causal": [
+      161
+    ],
+    "effects.": [
+      162
+    ],
+    "SMEDAN,": [
+      163
+    ],
+    "theCentral": [
+      164
+    ],
+    "Bank": [
+      165
+    ],
+    "Nigeria": [
+      167
+    ],
+    "Kano": [
+      170
+    ],
+    "State": [
+      171
+    ],
+    "should": [
+      173
+    ],
+    "combine": [
+      174
+    ],
+    "promotionwith": [
+      176
+    ],
+    "support": [
+      177
+    ],
+    "asset": [
+      179
+    ],
+    "acquisition": [
+      180
+    ],
+    "hiring.": [
+      182
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-14T0502Z",
+    "discovered_on": "2026-12-14",
+    "source": "openalex",
+    "facet": "F5",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22digital+literacy%22+OR+%22digital+skills%22+OR+%22digital+competence%22+OR+%22employee+training%22+OR+%22technology+acceptance%22+OR+%22technology+adoption%22+OR+%22knowledge+management%22+OR+intranet+OR+%22digitale+Kompetenz%22+OR+%22digitale+Kompetenzen%22+OR+Wissensmanagement%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-30%2Cto_publication_date%3A2026-12-14%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "not_met",
+      "facet": "unclear",
+      "impact": "unclear",
+      "digital_lever": "not_met"
+    },
+    "facets": [
+      "F5"
+    ],
+    "exclusion_signals": [],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

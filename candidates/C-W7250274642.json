@@ -1,0 +1,606 @@
+{
+  "id": "C-W7250274642",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7250274642",
+  "title": "Digital or print? Rethinking internal communication in the era of digitalization and sustainability",
+  "authors": [
+    "Marketa Zajarosova",
+    "Kateřina Mokrá",
+    "Anežka Šenkýřová",
+    "Michael Christofi",
+    "Balázs Lajos Pelsőci"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-14",
+  "type": "article",
+  "language": "en",
+  "doi": "10.1108/ccij-06-2026-0262",
+  "url": "https://doi.org/10.1108/ccij-06-2026-0262",
+  "found_on": "Corporate Communications An International Journal",
+  "abstract_inverted_index": {
+    "Purpose": [
+      0
+    ],
+    "This": [
+      1
+    ],
+    "paper": [
+      2
+    ],
+    "examines": [
+      3
+    ],
+    "employee": [
+      4
+    ],
+    "preferences": [
+      5,
+      167
+    ],
+    "regarding": [
+      6
+    ],
+    "internal": [
+      7,
+      172,
+      219
+    ],
+    "corporate": [
+      8,
+      124,
+      137
+    ],
+    "communication": [
+      9,
+      173
+    ],
+    "channels": [
+      10,
+      174
+    ],
+    "during": [
+      11
+    ],
+    "digital": [
+      12,
+      87,
+      101,
+      125,
+      169
+    ],
+    "transformation.": [
+      13
+    ],
+    "It": [
+      14,
+      184
+    ],
+    "analyses": [
+      15
+    ],
+    "how": [
+      16,
+      202
+    ],
+    "age": [
+      17,
+      94
+    ],
+    "influences": [
+      18
+    ],
+    "channel": [
+      19
+    ],
+    "usage": [
+      20
+    ],
+    "and": [
+      21,
+      23,
+      76,
+      143,
+      170,
+      190,
+      192,
+      200
+    ],
+    "satisfaction": [
+      22,
+      99,
+      122
+    ],
+    "evaluates": [
+      24
+    ],
+    "employees'": [
+      25
+    ],
+    "readiness": [
+      26,
+      104
+    ],
+    "to": [
+      27,
+      105
+    ],
+    "accept": [
+      28,
+      106
+    ],
+    "the": [
+      29,
+      52,
+      107,
+      154,
+      186,
+      213
+    ],
+    "discontinuation": [
+      30,
+      108
+    ],
+    "of": [
+      31,
+      45,
+      109,
+      116,
+      218
+    ],
+    "printed": [
+      32,
+      136
+    ],
+    "media": [
+      33
+    ],
+    "considering": [
+      34
+    ],
+    "sustainability": [
+      35
+    ],
+    "commitments.": [
+      36
+    ],
+    "Design/methodology/approach": [
+      37
+    ],
+    "A": [
+      38
+    ],
+    "quantitative": [
+      39
+    ],
+    "survey": [
+      40
+    ],
+    "was": [
+      41
+    ],
+    "conducted": [
+      42
+    ],
+    "among": [
+      43
+    ],
+    "employees": [
+      44
+    ],
+    "a": [
+      46,
+      83,
+      131,
+      176,
+      181
+    ],
+    "major": [
+      47
+    ],
+    "European": [
+      48
+    ],
+    "manufacturing": [
+      49,
+      182
+    ],
+    "plant": [
+      50
+    ],
+    "in": [
+      51,
+      180
+    ],
+    "Czech": [
+      53
+    ],
+    "Republic.": [
+      54
+    ],
+    "Valid": [
+      55
+    ],
+    "responses": [
+      56
+    ],
+    "(N": [
+      57
+    ],
+    "=": [
+      58
+    ],
+    "981,": [
+      59
+    ],
+    "30.7%": [
+      60
+    ],
+    "response": [
+      61
+    ],
+    "rate)": [
+      62
+    ],
+    "collected": [
+      63
+    ],
+    "via": [
+      64
+    ],
+    "an": [
+      65,
+      162,
+      210
+    ],
+    "human": [
+      66
+    ],
+    "resource": [
+      67
+    ],
+    "application": [
+      68
+    ],
+    "were": [
+      69
+    ],
+    "analyzed": [
+      70
+    ],
+    "using": [
+      71
+    ],
+    "factor": [
+      72
+    ],
+    "analysis,": [
+      73
+    ],
+    "Spearman": [
+      74
+    ],
+    "correlation,": [
+      75
+    ],
+    "ordinal": [
+      77
+    ],
+    "logistic": [
+      78
+    ],
+    "regression.": [
+      79
+    ],
+    "Findings": [
+      80
+    ],
+    "Results": [
+      81
+    ],
+    "reveal": [
+      82
+    ],
+    "predominant": [
+      84
+    ],
+    "preference": [
+      85
+    ],
+    "for": [
+      86
+    ],
+    "formats": [
+      88
+    ],
+    "over": [
+      89
+    ],
+    "traditional": [
+      90
+    ],
+    "print": [
+      91,
+      110,
+      171
+    ],
+    "channels.": [
+      92
+    ],
+    "Crucially,": [
+      93
+    ],
+    "does": [
+      95
+    ],
+    "not": [
+      96
+    ],
+    "influence": [
+      97
+    ],
+    "overall": [
+      98
+    ],
+    "with": [
+      100,
+      123,
+      130,
+      149
+    ],
+    "applications": [
+      102
+    ],
+    "or": [
+      103
+    ],
+    "materials,": [
+      111
+    ],
+    "robustly": [
+      112
+    ],
+    "challenging": [
+      113
+    ],
+    "generational": [
+      114
+    ],
+    "stereotypes": [
+      115
+    ],
+    "workplace": [
+      117
+    ],
+    "technology": [
+      118,
+      198
+    ],
+    "resistance.": [
+      119
+    ],
+    "Furthermore,": [
+      120
+    ],
+    "higher": [
+      121
+    ],
+    "tools": [
+      126
+    ],
+    "is": [
+      127
+    ],
+    "directly": [
+      128
+    ],
+    "associated": [
+      129
+    ],
+    "reduced": [
+      132
+    ],
+    "resistance": [
+      133
+    ],
+    "toward": [
+      134
+    ],
+    "eliminating": [
+      135
+    ],
+    "media.": [
+      138
+    ],
+    "Finally,": [
+      139
+    ],
+    "both": [
+      140
+    ],
+    "user": [
+      141,
+      151,
+      204
+    ],
+    "experience": [
+      142,
+      152,
+      205
+    ],
+    "informational": [
+      144
+    ],
+    "value": [
+      145
+    ],
+    "drive": [
+      146
+    ],
+    "platform": [
+      147
+    ],
+    "satisfaction,": [
+      148
+    ],
+    "holistic": [
+      150,
+      203
+    ],
+    "being": [
+      153
+    ],
+    "slightly": [
+      155
+    ],
+    "stronger": [
+      156
+    ],
+    "predictor.": [
+      157
+    ],
+    "Originality/value": [
+      158
+    ],
+    "The": [
+      159
+    ],
+    "study": [
+      160
+    ],
+    "fills": [
+      161
+    ],
+    "empirical": [
+      163
+    ],
+    "gap": [
+      164
+    ],
+    "by": [
+      165,
+      195
+    ],
+    "evaluating": [
+      166
+    ],
+    "across": [
+      168
+    ],
+    "within": [
+      175
+    ],
+    "single": [
+      177
+    ],
+    "statistical": [
+      178
+    ],
+    "framework": [
+      179
+    ],
+    "context.": [
+      183
+    ],
+    "advances": [
+      185
+    ],
+    "Technology": [
+      187
+    ],
+    "Acceptance": [
+      188
+    ],
+    "Model": [
+      189
+    ],
+    "Uses": [
+      191
+    ],
+    "Gratifications": [
+      193
+    ],
+    "Theory": [
+      194
+    ],
+    "demonstrating": [
+      196
+    ],
+    "cross-generational": [
+      197
+    ],
+    "alignment": [
+      199
+    ],
+    "establishing": [
+      201
+    ],
+    "drives": [
+      206
+    ],
+    "system": [
+      207
+    ],
+    "satisfaction.": [
+      208
+    ],
+    "From": [
+      209
+    ],
+    "applied": [
+      211
+    ],
+    "perspective,": [
+      212
+    ],
+    "findings": [
+      214
+    ],
+    "support": [
+      215
+    ],
+    "age-inclusive": [
+      216
+    ],
+    "digitalization": [
+      217
+    ],
+    "communication.": [
+      220
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-14T0502Z",
+    "discovered_on": "2026-12-14",
+    "source": "openalex",
+    "facet": "F5",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22digital+literacy%22+OR+%22digital+skills%22+OR+%22digital+competence%22+OR+%22employee+training%22+OR+%22technology+acceptance%22+OR+%22technology+adoption%22+OR+%22knowledge+management%22+OR+intranet+OR+%22digitale+Kompetenz%22+OR+%22digitale+Kompetenzen%22+OR+Wissensmanagement%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-30%2Cto_publication_date%3A2026-12-14%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "met",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "met"
+    },
+    "facets": [
+      "F1",
+      "F3",
+      "F4"
+    ],
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Consider inclusion",
+    "reason": "The study surveys 981 employees at one manufacturing plant about their internal communication channels. It asks whether they prefer digital or print, whether age affects satisfaction with the digital applications and acceptance of dropping print, and whether user experience or informational value drives platform satisfaction. Work context, facet (communication and information channels, with tool adoption), impact (usage and satisfaction) and digital lever (usability and information value of the provided platform) are all met. The remedy test also places the remedy in the provided digital workplace, because better user experience and information value in the tools would improve satisfaction. The case is not a clear inclusion for two reasons. The sample is production-plant employees whose kind of work the abstract does not describe, so the white-collar population is open. The impact is satisfaction and acceptance, not a strongly psychological outcome. Caution, single industry: the sample comes from manufacturing and the subject is general, which is not a ground for rejection. Narrow evidence does not apply, because the study covers one site but has a large sample. The Czech sample lies within Europe, so the cultural cohort caution does not apply."
+  },
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

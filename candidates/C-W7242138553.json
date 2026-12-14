@@ -1,0 +1,679 @@
+{
+  "id": "C-W7242138553",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7242138553",
+  "title": "Are we talking to AI instead of people? Perceived AI dependency, social connectedness and well-being among regular conversational AI users in India: a qualitative interview study",
+  "authors": [
+    "Ankita Chauhan",
+    "Rigoberto García Contreras",
+    "Shalini Sayiwal"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-02",
+  "type": "preprint",
+  "language": "en",
+  "doi": "10.21203/rs.3.rs-11607079/v1",
+  "url": "https://doi.org/10.21203/rs.3.rs-11607079/v1",
+  "found_on": "Research Square",
+  "abstract_inverted_index": {
+    "Conversational": [
+      0
+    ],
+    "AI": [
+      1,
+      46,
+      52,
+      116,
+      130,
+      161,
+      197
+    ],
+    "tools": [
+      2
+    ],
+    "such": [
+      3
+    ],
+    "as": [
+      4,
+      47,
+      53,
+      117,
+      124,
+      131,
+      178
+    ],
+    "ChatGPT,": [
+      5
+    ],
+    "Gemini": [
+      6
+    ],
+    "and": [
+      7,
+      19,
+      39,
+      51,
+      88,
+      120,
+      166,
+      173,
+      199,
+      214,
+      227,
+      229,
+      254,
+      257
+    ],
+    "Claude": [
+      8
+    ],
+    "are": [
+      9
+    ],
+    "now": [
+      10
+    ],
+    "consulted": [
+      11
+    ],
+    "by": [
+      12,
+      86,
+      154
+    ],
+    "many": [
+      13
+    ],
+    "people": [
+      14
+    ],
+    "several": [
+      15
+    ],
+    "times": [
+      16
+    ],
+    "a": [
+      17,
+      48,
+      54,
+      96,
+      118,
+      132,
+      143,
+      151
+    ],
+    "day,": [
+      18
+    ],
+    "for": [
+      20,
+      56,
+      250
+    ],
+    "more": [
+      21
+    ],
+    "than": [
+      22,
+      223
+    ],
+    "drafting": [
+      23
+    ],
+    "emails": [
+      24
+    ],
+    "or": [
+      25,
+      234
+    ],
+    "checking": [
+      26,
+      196
+    ],
+    "facts.": [
+      27
+    ],
+    "This": [
+      28
+    ],
+    "study": [
+      29,
+      208
+    ],
+    "asks": [
+      30
+    ],
+    "how": [
+      31
+    ],
+    "regular": [
+      32,
+      62
+    ],
+    "users": [
+      33,
+      63,
+      194
+    ],
+    "in": [
+      34,
+      70,
+      73
+    ],
+    "India": [
+      35
+    ],
+    "experience": [
+      36
+    ],
+    "that": [
+      37,
+      107,
+      160
+    ],
+    "shift,": [
+      38
+    ],
+    "where": [
+      40
+    ],
+    "they": [
+      41
+    ],
+    "see": [
+      42
+    ],
+    "the": [
+      43,
+      84,
+      110,
+      125,
+      136,
+      157,
+      188,
+      207,
+      258
+    ],
+    "line": [
+      44
+    ],
+    "between": [
+      45
+    ],
+    "useful": [
+      49
+    ],
+    "aid": [
+      50
+    ],
+    "substitute": [
+      55
+    ],
+    "human": [
+      57,
+      149,
+      164
+    ],
+    "contact.": [
+      58
+    ],
+    "We": [
+      59,
+      112,
+      246
+    ],
+    "interviewed": [
+      60
+    ],
+    "20": [
+      61,
+      158
+    ],
+    "(aged": [
+      64
+    ],
+    "19": [
+      65
+    ],
+    "to": [
+      66,
+      78,
+      192
+    ],
+    "54,": [
+      67
+    ],
+    "mostly": [
+      68
+    ],
+    "based": [
+      69
+    ],
+    "Northern": [
+      71
+    ],
+    "India)": [
+      72
+    ],
+    "semi-structured": [
+      74
+    ],
+    "sessions": [
+      75
+    ],
+    "of": [
+      76,
+      127,
+      139,
+      147,
+      156,
+      181,
+      260
+    ],
+    "30": [
+      77
+    ],
+    "45": [
+      79
+    ],
+    "minutes.": [
+      80
+    ],
+    "Two": [
+      81
+    ],
+    "researchers": [
+      82
+    ],
+    "coded": [
+      83
+    ],
+    "transcripts": [
+      85
+    ],
+    "hand": [
+      87
+    ],
+    "analysed": [
+      89
+    ],
+    "them": [
+      90,
+      191
+    ],
+    "with": [
+      91,
+      105
+    ],
+    "reflexive": [
+      92
+    ],
+    "thematic": [
+      93
+    ],
+    "analysis,": [
+      94
+    ],
+    "combining": [
+      95
+    ],
+    "deductive": [
+      97
+    ],
+    "frame": [
+      98
+    ],
+    "(AI": [
+      99
+    ],
+    "dependency,": [
+      100,
+      225
+    ],
+    "emotional": [
+      101,
+      134,
+      244
+    ],
+    "regulation,": [
+      102
+    ],
+    "social": [
+      103
+    ],
+    "displacement)": [
+      104
+    ],
+    "codes": [
+      106
+    ],
+    "emerged": [
+      108
+    ],
+    "from": [
+      109
+    ],
+    "data.": [
+      111
+    ],
+    "identified": [
+      113
+    ],
+    "seven": [
+      114
+    ],
+    "themes:": [
+      115
+    ],
+    "cognitive": [
+      119
+    ],
+    "decision-making": [
+      121
+    ],
+    "aid;": [
+      122
+    ],
+    "convenience": [
+      123
+    ],
+    "driver": [
+      126
+    ],
+    "habitual": [
+      128
+    ],
+    "use;": [
+      129
+    ],
+    "low-stakes": [
+      133
+    ],
+    "outlet;": [
+      135
+    ],
+    "gradual": [
+      137
+    ],
+    "formation": [
+      138
+    ],
+    "an": [
+      140
+    ],
+    "‘AI-first’": [
+      141
+    ],
+    "reflex;": [
+      142
+    ],
+    "bounded,": [
+      144
+    ],
+    "perceived": [
+      145,
+      221
+    ],
+    "displacement": [
+      146,
+      226
+    ],
+    "casual": [
+      148
+    ],
+    "interaction;": [
+      150
+    ],
+    "view,": [
+      152
+    ],
+    "voiced": [
+      153
+    ],
+    "11": [
+      155
+    ],
+    "participants,": [
+      159
+    ],
+    "cannot": [
+      162,
+      231
+    ],
+    "replace": [
+      163
+    ],
+    "relationships;": [
+      165
+    ],
+    "deliberate": [
+      167
+    ],
+    "boundary-setting.": [
+      168
+    ],
+    "In": [
+      169
+    ],
+    "these": [
+      170
+    ],
+    "accounts,": [
+      171
+    ],
+    "dependency": [
+      172
+    ],
+    "withdrawal": [
+      174
+    ],
+    "were": [
+      175
+    ],
+    "not": [
+      176
+    ],
+    "described": [
+      177,
+      241
+    ],
+    "automatic": [
+      179
+    ],
+    "results": [
+      180
+    ],
+    "frequent": [
+      182
+    ],
+    "use.": [
+      183
+    ],
+    "The": [
+      184,
+      236
+    ],
+    "participants": [
+      185,
+      240
+    ],
+    "who": [
+      186
+    ],
+    "addressed": [
+      187
+    ],
+    "point": [
+      189
+    ],
+    "linked": [
+      190
+    ],
+    "whether": [
+      193
+    ],
+    "keep": [
+      195
+    ],
+    "output": [
+      198
+    ],
+    "set": [
+      200
+    ],
+    "limits": [
+      201
+    ],
+    "on": [
+      202,
+      212
+    ],
+    "their": [
+      203
+    ],
+    "own": [
+      204
+    ],
+    "engagement.": [
+      205
+    ],
+    "Because": [
+      206
+    ],
+    "is": [
+      209
+    ],
+    "cross-sectional,": [
+      210
+    ],
+    "relies": [
+      211
+    ],
+    "self-report": [
+      213
+    ],
+    "used": [
+      215
+    ],
+    "no": [
+      216
+    ],
+    "validated": [
+      217
+    ],
+    "measures,": [
+      218
+    ],
+    "it": [
+      219,
+      230
+    ],
+    "describes": [
+      220
+    ],
+    "rather": [
+      222
+    ],
+    "measured": [
+      224
+    ],
+    "well-being,": [
+      228
+    ],
+    "show": [
+      232
+    ],
+    "causes": [
+      233
+    ],
+    "effects.": [
+      235
+    ],
+    "only": [
+      237
+    ],
+    "well-being": [
+      238
+    ],
+    "effect": [
+      239
+    ],
+    "was": [
+      242
+    ],
+    "short-term": [
+      243
+    ],
+    "relief.": [
+      245
+    ],
+    "discuss": [
+      247
+    ],
+    "tentative": [
+      248
+    ],
+    "implications": [
+      249
+    ],
+    "digital": [
+      251
+    ],
+    "literacy,": [
+      252
+    ],
+    "workplace": [
+      253
+    ],
+    "educational": [
+      255
+    ],
+    "policy,": [
+      256
+    ],
+    "design": [
+      259
+    ],
+    "conversational": [
+      261
+    ],
+    "AI.": [
+      262
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-14T0502Z",
+    "discovered_on": "2026-12-14",
+    "source": "openalex",
+    "facet": "F5",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22digital+literacy%22+OR+%22digital+skills%22+OR+%22digital+competence%22+OR+%22employee+training%22+OR+%22technology+acceptance%22+OR+%22technology+adoption%22+OR+%22knowledge+management%22+OR+intranet+OR+%22digitale+Kompetenz%22+OR+%22digitale+Kompetenzen%22+OR+Wissensmanagement%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-30%2Cto_publication_date%3A2026-12-14%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "not_met",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "not_met"
+    },
+    "facets": [
+      "F2"
+    ],
+    "exclusion_signals": [
+      "private_life"
+    ],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

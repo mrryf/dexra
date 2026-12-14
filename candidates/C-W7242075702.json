@@ -1,0 +1,643 @@
+{
+  "id": "C-W7242075702",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7242075702",
+  "title": "The impact of generative artificial intelligence on the labour market",
+  "authors": [
+    "Olena Petukhova"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-11-30",
+  "type": "article",
+  "language": "en",
+  "doi": "10.33111/ee.2026.57.pietukhovao",
+  "url": "https://doi.org/10.33111/ee.2026.57.pietukhovao",
+  "found_on": "Economy and Entrepreneurship",
+  "abstract_inverted_index": {
+    "The": [
+      0,
+      22,
+      47,
+      64
+    ],
+    "article": [
+      1
+    ],
+    "examines": [
+      2
+    ],
+    "the": [
+      3,
+      12,
+      20,
+      28,
+      34,
+      37,
+      51,
+      57,
+      87,
+      109,
+      159,
+      228,
+      239,
+      246,
+      260
+    ],
+    "impact": [
+      4
+    ],
+    "of": [
+      5,
+      14,
+      24,
+      30,
+      36,
+      39,
+      54,
+      60,
+      66,
+      99,
+      111,
+      130,
+      144,
+      155,
+      196,
+      230,
+      241,
+      248,
+      262
+    ],
+    "generative": [
+      6,
+      68
+    ],
+    "artificial": [
+      7,
+      40,
+      69
+    ],
+    "intelligence": [
+      8,
+      41,
+      70
+    ],
+    "on": [
+      9
+    ],
+    "employment": [
+      10
+    ],
+    "and": [
+      11,
+      27,
+      79,
+      137,
+      183,
+      192,
+      203,
+      216,
+      223,
+      232
+    ],
+    "specifics": [
+      13
+    ],
+    "technological": [
+      15
+    ],
+    "unemployment": [
+      16
+    ],
+    "in": [
+      17,
+      71,
+      89,
+      93,
+      122,
+      255
+    ],
+    "Ukraine": [
+      18
+    ],
+    "during": [
+      19
+    ],
+    "war.": [
+      21
+    ],
+    "effectiveness": [
+      23
+    ],
+    "replacement,": [
+      25
+    ],
+    "productivity,": [
+      26
+    ],
+    "creation": [
+      29
+    ],
+    "new": [
+      31
+    ],
+    "tasks": [
+      32,
+      102
+    ],
+    "under": [
+      33,
+      227
+    ],
+    "influence": [
+      35,
+      229
+    ],
+    "integration": [
+      38
+    ],
+    "into": [
+      42
+    ],
+    "business": [
+      43
+    ],
+    "processes": [
+      44
+    ],
+    "are": [
+      45
+    ],
+    "distinguished.": [
+      46
+    ],
+    "need": [
+      48
+    ],
+    "to": [
+      49,
+      150
+    ],
+    "distinguish": [
+      50
+    ],
+    "technical": [
+      52
+    ],
+    "ability": [
+      53
+    ],
+    "models": [
+      55
+    ],
+    "from": [
+      56,
+      116
+    ],
+    "actual": [
+      58
+    ],
+    "release": [
+      59
+    ],
+    "employees": [
+      61
+    ],
+    "is": [
+      62,
+      81,
+      84,
+      91,
+      158,
+      236,
+      245
+    ],
+    "substantiated.": [
+      63
+    ],
+    "practice": [
+      65
+    ],
+    "implementing": [
+      67
+    ],
+    "such": [
+      72,
+      242
+    ],
+    "areas": [
+      73
+    ],
+    "as": [
+      74
+    ],
+    "customer": [
+      75
+    ],
+    "service,": [
+      76
+    ],
+    "translation,": [
+      77
+    ],
+    "copywriting,": [
+      78
+    ],
+    "design": [
+      80
+    ],
+    "generalized.": [
+      82
+    ],
+    "It": [
+      83,
+      235
+    ],
+    "determined": [
+      85
+    ],
+    "that": [
+      86,
+      103,
+      121,
+      238
+    ],
+    "reduction": [
+      88,
+      170
+    ],
+    "demand": [
+      90,
+      180,
+      212
+    ],
+    "concentrated": [
+      92
+    ],
+    "professions": [
+      94
+    ],
+    "with": [
+      95,
+      146
+    ],
+    "a": [
+      96,
+      142,
+      243,
+      253
+    ],
+    "high": [
+      97
+    ],
+    "level": [
+      98
+    ],
+    "similar": [
+      100
+    ],
+    "non-creative": [
+      101
+    ],
+    "can": [
+      104
+    ],
+    "be": [
+      105
+    ],
+    "easily": [
+      106
+    ],
+    "automated": [
+      107
+    ],
+    "through": [
+      108
+    ],
+    "use": [
+      110
+    ],
+    "appropriate": [
+      112
+    ],
+    "algorithms.": [
+      113
+    ],
+    "Survey": [
+      114
+    ],
+    "evidence": [
+      115
+    ],
+    "one": [
+      117
+    ],
+    "thousand": [
+      118
+    ],
+    "employers": [
+      119
+    ],
+    "shows": [
+      120
+    ],
+    "2025": [
+      123
+    ],
+    "people": [
+      124
+    ],
+    "alone": [
+      125
+    ],
+    "performed": [
+      126
+    ],
+    "forty-seven": [
+      127
+    ],
+    "per": [
+      128,
+      135,
+      139,
+      166,
+      176,
+      188,
+      201,
+      209,
+      225
+    ],
+    "cent": [
+      129,
+      140,
+      189,
+      202,
+      226
+    ],
+    "work": [
+      131
+    ],
+    "tasks,": [
+      132
+    ],
+    "technology": [
+      133
+    ],
+    "twenty-two": [
+      134
+    ],
+    "cent,": [
+      136,
+      167,
+      210
+    ],
+    "thirty": [
+      138
+    ],
+    "required": [
+      141
+    ],
+    "combination": [
+      143
+    ],
+    "both,": [
+      145
+    ],
+    "these": [
+      147
+    ],
+    "shares": [
+      148
+    ],
+    "expected": [
+      149
+    ],
+    "converge": [
+      151
+    ],
+    "by": [
+      152,
+      186,
+      199,
+      207,
+      220
+    ],
+    "2030.": [
+      153
+    ],
+    "Reskilling": [
+      154
+    ],
+    "existing": [
+      156
+    ],
+    "staff": [
+      157
+    ],
+    "most": [
+      160
+    ],
+    "widespread": [
+      161
+    ],
+    "corporate": [
+      162
+    ],
+    "response": [
+      163
+    ],
+    "at": [
+      164,
+      174
+    ],
+    "seventy-seven": [
+      165
+    ],
+    "whereas": [
+      168
+    ],
+    "workforce": [
+      169
+    ],
+    "ranks": [
+      171
+    ],
+    "only": [
+      172
+    ],
+    "sixth": [
+      173
+    ],
+    "forty-one": [
+      175
+    ],
+    "cent.": [
+      177
+    ],
+    "In": [
+      178
+    ],
+    "Ukraine,": [
+      179
+    ],
+    "for": [
+      181,
+      194,
+      204,
+      213
+    ],
+    "copywriters": [
+      182
+    ],
+    "translators": [
+      184
+    ],
+    "declined": [
+      185
+    ],
+    "sixty": [
+      187
+    ],
+    "between": [
+      190,
+      221
+    ],
+    "2023": [
+      191
+    ],
+    "2026,": [
+      193
+    ],
+    "administrators": [
+      195
+    ],
+    "online": [
+      197
+    ],
+    "stores": [
+      198
+    ],
+    "forty-two": [
+      200
+    ],
+    "web": [
+      205
+    ],
+    "designers": [
+      206
+    ],
+    "thirty-nine": [
+      208
+    ],
+    "while": [
+      211
+    ],
+    "welders,": [
+      214
+    ],
+    "builders": [
+      215
+    ],
+    "general": [
+      217
+    ],
+    "labourers": [
+      218
+    ],
+    "grew": [
+      219
+    ],
+    "twenty-eight": [
+      222
+    ],
+    "fifty-three": [
+      224
+    ],
+    "mobilisation": [
+      231
+    ],
+    "outward": [
+      233
+    ],
+    "migration.": [
+      234
+    ],
+    "proven": [
+      237
+    ],
+    "consequence": [
+      240
+    ],
+    "counter-movement": [
+      244
+    ],
+    "deepening": [
+      247
+    ],
+    "structural": [
+      249
+    ],
+    "unemployment,": [
+      250
+    ],
+    "rather": [
+      251
+    ],
+    "than": [
+      252
+    ],
+    "decrease": [
+      254
+    ],
+    "aggregate": [
+      256
+    ],
+    "employment,": [
+      257
+    ],
+    "which": [
+      258
+    ],
+    "determines": [
+      259
+    ],
+    "priority": [
+      261
+    ],
+    "retraining": [
+      263
+    ],
+    "policies.": [
+      264
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-14T0502Z",
+    "discovered_on": "2026-12-14",
+    "source": "openalex",
+    "facet": "F2",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22generative+AI%22+OR+%22generative+artificial+intelligence%22+OR+%22AI+assistant%22+OR+%22AI+adoption%22+OR+%22human-AI+collaboration%22+OR+%22algorithmic+management%22+OR+%22generative+KI%22+OR+%22k%C3%BCnstliche+Intelligenz%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-30%2Cto_publication_date%3A2026-12-14%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "unclear",
+      "facet": "met",
+      "impact": "unclear",
+      "digital_lever": "not_met"
+    },
+    "facets": [
+      "F2"
+    ],
+    "exclusion_signals": [],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

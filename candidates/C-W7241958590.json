@@ -1,0 +1,722 @@
+{
+  "id": "C-W7241958590",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7241958590",
+  "title": "AI-Driven Gastropreneurship: A Conceptual Framework Linking Menu Personalization, Customer Analytics and Entrepreneurial Value Creation",
+  "authors": [
+    "Ramraini Ali Hassan",
+    "Ahmad Shakani Abdullah"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-01",
+  "type": "article",
+  "language": "en",
+  "doi": "10.47772/ijriss.2026.101100582",
+  "url": "https://doi.org/10.47772/ijriss.2026.101100582",
+  "found_on": "International Journal of Research and Innovation in Social Science",
+  "abstract_inverted_index": {
+    "Artificial": [
+      0
+    ],
+    "intelligence": [
+      1
+    ],
+    "(AI)": [
+      2
+    ],
+    "creates": [
+      3
+    ],
+    "opportunities": [
+      4
+    ],
+    "for": [
+      5,
+      33,
+      154,
+      174,
+      221,
+      225,
+      252
+    ],
+    "foodservice": [
+      6
+    ],
+    "entrepreneurs": [
+      7
+    ],
+    "to": [
+      8,
+      162,
+      203,
+      254
+    ],
+    "learn": [
+      9
+    ],
+    "from": [
+      10,
+      223
+    ],
+    "transactions,": [
+      11
+    ],
+    "recommend": [
+      12
+    ],
+    "suitable": [
+      13
+    ],
+    "meals": [
+      14
+    ],
+    "and": [
+      15,
+      58,
+      68,
+      78,
+      80,
+      88,
+      96,
+      136,
+      148,
+      167,
+      171,
+      211,
+      245,
+      263
+    ],
+    "coordinate": [
+      16
+    ],
+    "digital": [
+      17
+    ],
+    "customer": [
+      18,
+      27,
+      59,
+      76,
+      90,
+      229,
+      261
+    ],
+    "interactions.": [
+      19
+    ],
+    "Yet": [
+      20
+    ],
+    "technical": [
+      21
+    ],
+    "prediction": [
+      22
+    ],
+    "does": [
+      23
+    ],
+    "not": [
+      24
+    ],
+    "automatically": [
+      25
+    ],
+    "produce": [
+      26
+    ],
+    "trust": [
+      28
+    ],
+    "or": [
+      29,
+      108
+    ],
+    "financially": [
+      30
+    ],
+    "viable": [
+      31
+    ],
+    "outcomes": [
+      32,
+      220,
+      224
+    ],
+    "small": [
+      34
+    ],
+    "culinary": [
+      35,
+      155
+    ],
+    "ventures.": [
+      36
+    ],
+    "This": [
+      37
+    ],
+    "conceptual": [
+      38,
+      210,
+      216
+    ],
+    "article": [
+      39,
+      158
+    ],
+    "develops": [
+      40
+    ],
+    "an": [
+      41,
+      120,
+      232
+    ],
+    "AI-driven": [
+      42
+    ],
+    "gastropreneurship": [
+      43
+    ],
+    "framework": [
+      44,
+      126,
+      241
+    ],
+    "by": [
+      45
+    ],
+    "integrating": [
+      46
+    ],
+    "published": [
+      47
+    ],
+    "research": [
+      48,
+      122
+    ],
+    "on": [
+      49
+    ],
+    "food": [
+      50
+    ],
+    "recommender": [
+      51
+    ],
+    "systems,": [
+      52
+    ],
+    "hospitality": [
+      53
+    ],
+    "service": [
+      54
+    ],
+    "encounters,": [
+      55
+    ],
+    "AI": [
+      56,
+      165
+    ],
+    "marketing": [
+      57
+    ],
+    "experience.": [
+      60
+    ],
+    "The": [
+      61,
+      124,
+      157,
+      215,
+      240
+    ],
+    "argument": [
+      62
+    ],
+    "distinguishes": [
+      63
+    ],
+    "five": [
+      64
+    ],
+    "linked": [
+      65
+    ],
+    "stages:": [
+      66
+    ],
+    "data": [
+      67,
+      149
+    ],
+    "analytics": [
+      69
+    ],
+    "readiness,": [
+      70
+    ],
+    "actionable": [
+      71
+    ],
+    "insight,": [
+      72
+    ],
+    "responsible": [
+      73
+    ],
+    "menu": [
+      74,
+      189
+    ],
+    "personalization,": [
+      75
+    ],
+    "experience": [
+      77
+    ],
+    "engagement,": [
+      79
+    ],
+    "venture-level": [
+      81
+    ],
+    "outcomes.": [
+      82,
+      266
+    ],
+    "Six": [
+      83
+    ],
+    "propositions": [
+      84
+    ],
+    "explain": [
+      85
+    ],
+    "these": [
+      86
+    ],
+    "relationships": [
+      87,
+      208,
+      262
+    ],
+    "identify": [
+      89
+    ],
+    "control,": [
+      91
+    ],
+    "trust-supporting": [
+      92
+    ],
+    "governance,": [
+      93
+    ],
+    "operational": [
+      94
+    ],
+    "capability": [
+      95
+    ],
+    "platform": [
+      97
+    ],
+    "dependence": [
+      98
+    ],
+    "as": [
+      99,
+      248
+    ],
+    "boundary": [
+      100
+    ],
+    "conditions.": [
+      101
+    ],
+    "Rather": [
+      102
+    ],
+    "than": [
+      103
+    ],
+    "claim": [
+      104
+    ],
+    "a": [
+      105,
+      115,
+      182,
+      228,
+      237
+    ],
+    "systematic": [
+      106
+    ],
+    "review": [
+      107
+    ],
+    "present": [
+      109
+    ],
+    "unverified": [
+      110
+    ],
+    "findings,": [
+      111
+    ],
+    "the": [
+      112,
+      128,
+      176
+    ],
+    "paper": [
+      113
+    ],
+    "offers": [
+      114
+    ],
+    "selective,": [
+      116
+    ],
+    "theory-informed": [
+      117
+    ],
+    "synthesis": [
+      118
+    ],
+    "with": [
+      119
+    ],
+    "explicit": [
+      121
+    ],
+    "agenda.": [
+      123
+    ],
+    "proposed": [
+      125
+    ],
+    "highlights": [
+      127
+    ],
+    "difference": [
+      129
+    ],
+    "between": [
+      130
+    ],
+    "algorithmic": [
+      131
+    ],
+    "recommendation": [
+      132
+    ],
+    "accuracy,": [
+      133
+    ],
+    "perceived": [
+      134
+    ],
+    "relevance": [
+      135
+    ],
+    "economic": [
+      137
+    ],
+    "value": [
+      138,
+      246
+    ],
+    "capture.": [
+      139
+    ],
+    "It": [
+      140
+    ],
+    "also": [
+      141,
+      218
+    ],
+    "argues": [
+      142
+    ],
+    "that": [
+      143
+    ],
+    "dietary": [
+      144
+    ],
+    "constraints,": [
+      145
+    ],
+    "ingredient": [
+      146
+    ],
+    "availability": [
+      147
+    ],
+    "practices": [
+      150
+    ],
+    "create": [
+      151,
+      192
+    ],
+    "distinctive": [
+      152
+    ],
+    "requirements": [
+      153
+    ],
+    "personalization.": [
+      156
+    ],
+    "suggests": [
+      159
+    ],
+    "practical": [
+      160
+    ],
+    "ways": [
+      161
+    ],
+    "evaluate": [
+      163
+    ],
+    "low-risk": [
+      164
+    ],
+    "adoption": [
+      166,
+      244
+    ],
+    "outlines": [
+      168
+    ],
+    "mixed-method,": [
+      169
+    ],
+    "experimental": [
+      170
+    ],
+    "longitudinal": [
+      172
+    ],
+    "approaches": [
+      173
+    ],
+    "testing": [
+      175
+    ],
+    "propositions.": [
+      177
+    ],
+    "Its": [
+      178
+    ],
+    "intended": [
+      179
+    ],
+    "contribution": [
+      180
+    ],
+    "is": [
+      181
+    ],
+    "more": [
+      183
+    ],
+    "conditional": [
+      184
+    ],
+    "account": [
+      185
+    ],
+    "of": [
+      186,
+      258
+    ],
+    "how": [
+      187
+    ],
+    "AI-enabled": [
+      188
+    ],
+    "recommendations": [
+      190
+    ],
+    "may": [
+      191,
+      230
+    ],
+    "entrepreneurial": [
+      193,
+      226
+    ],
+    "value,": [
+      194
+    ],
+    "including": [
+      195
+    ],
+    "situations": [
+      196
+    ],
+    "where": [
+      197
+    ],
+    "personalization": [
+      198
+    ],
+    "increases": [
+      199
+    ],
+    "engagement": [
+      200
+    ],
+    "but": [
+      201
+    ],
+    "fails": [
+      202
+    ],
+    "improve": [
+      204
+    ],
+    "venture": [
+      205
+    ],
+    "sustainability.": [
+      206
+    ],
+    "These": [
+      207
+    ],
+    "remain": [
+      209
+    ],
+    "require": [
+      212
+    ],
+    "empirical": [
+      213
+    ],
+    "validation.": [
+      214
+    ],
+    "reasoning": [
+      217
+    ],
+    "differentiates": [
+      219
+    ],
+    "diners": [
+      222
+    ],
+    "firms:": [
+      227
+    ],
+    "appreciate": [
+      231
+    ],
+    "accurate": [
+      233
+    ],
+    "suggestion": [
+      234
+    ],
+    "without": [
+      235
+    ],
+    "making": [
+      236
+    ],
+    "profitable": [
+      238
+    ],
+    "purchase.": [
+      239
+    ],
+    "therefore": [
+      242
+    ],
+    "treats": [
+      243
+    ],
+    "realization": [
+      247
+    ],
+    "separate": [
+      249
+    ],
+    "questions,": [
+      250
+    ],
+    "calling": [
+      251
+    ],
+    "attention": [
+      253
+    ],
+    "employee": [
+      255
+    ],
+    "judgment,": [
+      256
+    ],
+    "costs": [
+      257
+    ],
+    "implementation,": [
+      259
+    ],
+    "recurring": [
+      260
+    ],
+    "measurable": [
+      264
+    ],
+    "business": [
+      265
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-14T0502Z",
+    "discovered_on": "2026-12-14",
+    "source": "openalex",
+    "facet": "F2",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22generative+AI%22+OR+%22generative+artificial+intelligence%22+OR+%22AI+assistant%22+OR+%22AI+adoption%22+OR+%22human-AI+collaboration%22+OR+%22algorithmic+management%22+OR+%22generative+KI%22+OR+%22k%C3%BCnstliche+Intelligenz%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-30%2Cto_publication_date%3A2026-12-14%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "not_met",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "not_met"
+    },
+    "facets": [
+      "F2"
+    ],
+    "exclusion_signals": [
+      "wrong_population"
+    ],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

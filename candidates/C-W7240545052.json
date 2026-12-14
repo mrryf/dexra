@@ -1,0 +1,715 @@
+{
+  "id": "C-W7240545052",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7240545052",
+  "title": "Effect of Employee Training on Institutional Performance at the High Court of Tanzania, Moshi Zone",
+  "authors": [
+    "Nasihi E. Hassani",
+    "Hezron Onyancha",
+    "Felician Mutasa"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-11-30",
+  "type": "article",
+  "language": "en",
+  "doi": "10.54105/ijef.b2670.06021126",
+  "url": "https://doi.org/10.54105/ijef.b2670.06021126",
+  "found_on": "Indian Journal of Economics and Finance",
+  "abstract_inverted_index": {
+    "High": [
+      0,
+      37,
+      64,
+      264,
+      275
+    ],
+    "levels": [
+      1
+    ],
+    "of": [
+      2,
+      29,
+      39,
+      62,
+      66,
+      134,
+      139,
+      152,
+      206,
+      266
+    ],
+    "institutional": [
+      3,
+      33,
+      210,
+      250,
+      260,
+      301
+    ],
+    "performance": [
+      4,
+      34,
+      211,
+      261
+    ],
+    "are": [
+      5
+    ],
+    "essential": [
+      6
+    ],
+    "for": [
+      7
+    ],
+    "public": [
+      8
+    ],
+    "institutions": [
+      9
+    ],
+    "to": [
+      10,
+      115,
+      209,
+      291
+    ],
+    "deliver": [
+      11
+    ],
+    "quality": [
+      12
+    ],
+    "services,": [
+      13
+    ],
+    "operate": [
+      14
+    ],
+    "efficiently,": [
+      15
+    ],
+    "secure": [
+      16
+    ],
+    "employee": [
+      17,
+      30,
+      207,
+      256,
+      293
+    ],
+    "commitment,": [
+      18
+    ],
+    "and": [
+      19,
+      52,
+      88,
+      100,
+      118,
+      168,
+      194,
+      237,
+      284,
+      288,
+      299
+    ],
+    "resolve": [
+      20
+    ],
+    "cases": [
+      21
+    ],
+    "on": [
+      22,
+      32,
+      249
+    ],
+    "time.": [
+      23
+    ],
+    "This": [
+      24
+    ],
+    "study": [
+      25,
+      49,
+      57,
+      76,
+      93,
+      121,
+      127,
+      156,
+      184,
+      253,
+      271
+    ],
+    "investigated": [
+      26
+    ],
+    "the": [
+      27,
+      36,
+      48,
+      63,
+      112,
+      125,
+      137,
+      140,
+      150,
+      204,
+      263,
+      274
+    ],
+    "impact": [
+      28
+    ],
+    "training": [
+      31,
+      208,
+      224,
+      229,
+      257,
+      282
+    ],
+    "at": [
+      35,
+      107,
+      262
+    ],
+    "Court": [
+      38,
+      65,
+      90,
+      265,
+      276
+    ],
+    "Tanzania,": [
+      40,
+      67,
+      267
+    ],
+    "Moshi": [
+      41,
+      68,
+      268
+    ],
+    "Zone.": [
+      42,
+      269
+    ],
+    "Using": [
+      43
+    ],
+    "a": [
+      44,
+      71,
+      119,
+      244
+    ],
+    "convergent": [
+      45
+    ],
+    "mixed-methods": [
+      46
+    ],
+    "design,": [
+      47
+    ],
+    "collected": [
+      50,
+      94
+    ],
+    "qualitative": [
+      51,
+      101,
+      153,
+      180
+    ],
+    "quantitative": [
+      53,
+      95,
+      141,
+      158
+    ],
+    "data": [
+      54,
+      96,
+      102,
+      159,
+      181
+    ],
+    "concurrently.": [
+      55
+    ],
+    "The": [
+      56,
+      75,
+      92,
+      155,
+      183,
+      252,
+      270
+    ],
+    "targeted": [
+      58
+    ],
+    "all": [
+      59
+    ],
+    "143": [
+      60
+    ],
+    "employees": [
+      61,
+      202
+    ],
+    "Zone,": [
+      69
+    ],
+    "using": [
+      70,
+      97,
+      160
+    ],
+    "census": [
+      72
+    ],
+    "sampling": [
+      73
+    ],
+    "approach.": [
+      74
+    ],
+    "also": [
+      77
+    ],
+    "purposively": [
+      78
+    ],
+    "selected": [
+      79
+    ],
+    "three": [
+      80
+    ],
+    "key": [
+      81
+    ],
+    "informants:": [
+      82
+    ],
+    "one": [
+      83,
+      85,
+      89
+    ],
+    "Judge,": [
+      84
+    ],
+    "Deputy": [
+      86
+    ],
+    "Registrar,": [
+      87
+    ],
+    "Administrator.": [
+      91
+    ],
+    "structured": [
+      98
+    ],
+    "questionnaires": [
+      99
+    ],
+    "through": [
+      103
+    ],
+    "interview": [
+      104
+    ],
+    "guides.": [
+      105
+    ],
+    "Experts": [
+      106
+    ],
+    "Mwenge": [
+      108
+    ],
+    "Catholic": [
+      109
+    ],
+    "University": [
+      110
+    ],
+    "reviewed": [
+      111
+    ],
+    "research": [
+      113
+    ],
+    "instruments": [
+      114
+    ],
+    "establish": [
+      116,
+      285
+    ],
+    "validity,": [
+      117
+    ],
+    "pilot": [
+      120
+    ],
+    "with": [
+      122
+    ],
+    "individuals": [
+      123
+    ],
+    "outside": [
+      124
+    ],
+    "main": [
+      126
+    ],
+    "group": [
+      128
+    ],
+    "assessed": [
+      129
+    ],
+    "instrument": [
+      130
+    ],
+    "suitability.": [
+      131
+    ],
+    "Cronbachs": [
+      132
+    ],
+    "alpha": [
+      133
+    ],
+    "0.955": [
+      135
+    ],
+    "confirmed": [
+      136
+    ],
+    "reliability": [
+      138
+    ],
+    "Likert-scale": [
+      142
+    ],
+    "items,": [
+      143
+    ],
+    "indicating": [
+      144
+    ],
+    "excellent": [
+      145
+    ],
+    "internal": [
+      146
+    ],
+    "consistency.": [
+      147
+    ],
+    "Triangulation": [
+      148
+    ],
+    "enhanced": [
+      149
+    ],
+    "credibility": [
+      151
+    ],
+    "data.": [
+      154
+    ],
+    "analysed": [
+      157
+    ],
+    "descriptive": [
+      161
+    ],
+    "statistics": [
+      162,
+      170
+    ],
+    "(frequencies,": [
+      163
+    ],
+    "percentages,": [
+      164
+    ],
+    "means,": [
+      165
+    ],
+    "standard": [
+      166
+    ],
+    "deviations)": [
+      167
+    ],
+    "inferential": [
+      169
+    ],
+    "(multiple": [
+      171
+    ],
+    "linear": [
+      172
+    ],
+    "regression)": [
+      173
+    ],
+    "in": [
+      174
+    ],
+    "SPSS": [
+      175
+    ],
+    "Version": [
+      176
+    ],
+    "27,": [
+      177
+    ],
+    "while": [
+      178
+    ],
+    "analysing": [
+      179
+    ],
+    "thematically.": [
+      182
+    ],
+    "observed": [
+      185
+    ],
+    "ethical": [
+      186
+    ],
+    "principles": [
+      187
+    ],
+    "throughout,": [
+      188
+    ],
+    "ensuring": [
+      189
+    ],
+    "confidentiality,": [
+      190
+    ],
+    "anonymity,": [
+      191
+    ],
+    "voluntary": [
+      192
+    ],
+    "participation,": [
+      193
+    ],
+    "protection": [
+      195
+    ],
+    "from": [
+      196
+    ],
+    "harm.": [
+      197
+    ],
+    "Descriptive": [
+      198
+    ],
+    "results": [
+      199
+    ],
+    "indicated": [
+      200
+    ],
+    "that": [
+      201,
+      222,
+      255,
+      273
+    ],
+    "rated": [
+      203
+    ],
+    "contribution": [
+      205
+    ],
+    "as": [
+      212
+    ],
+    "very": [
+      213
+    ],
+    "high": [
+      214
+    ],
+    "(grand": [
+      215
+    ],
+    "mean": [
+      216
+    ],
+    "=": [
+      217,
+      226,
+      231,
+      235,
+      240
+    ],
+    "4.5).": [
+      218
+    ],
+    "Statistical": [
+      219
+    ],
+    "analysis": [
+      220
+    ],
+    "revealed": [
+      221
+    ],
+    "induction": [
+      223,
+      278
+    ],
+    "(p": [
+      225,
+      230,
+      234,
+      239
+    ],
+    "0.001),": [
+      227,
+      232,
+      236
+    ],
+    "on-the-job": [
+      228,
+      281
+    ],
+    "coaching": [
+      233,
+      287
+    ],
+    "mentoring": [
+      238,
+      289
+    ],
+    "0.001)": [
+      241
+    ],
+    "each": [
+      242
+    ],
+    "had": [
+      243
+    ],
+    "statistically": [
+      245
+    ],
+    "significant": [
+      246
+    ],
+    "positive": [
+      247
+    ],
+    "effect": [
+      248
+    ],
+    "performance.": [
+      251,
+      302
+    ],
+    "concluded": [
+      254
+    ],
+    "significantly": [
+      258
+    ],
+    "improves": [
+      259
+    ],
+    "recommends": [
+      272
+    ],
+    "strengthen": [
+      277
+    ],
+    "training,": [
+      279
+    ],
+    "expand": [
+      280
+    ],
+    "opportunities,": [
+      283
+    ],
+    "regular": [
+      286
+    ],
+    "programmes": [
+      290
+    ],
+    "enhance": [
+      292
+    ],
+    "competencies,": [
+      294
+    ],
+    "work": [
+      295
+    ],
+    "efficiency,": [
+      296
+    ],
+    "service": [
+      297
+    ],
+    "quality,": [
+      298
+    ],
+    "overall": [
+      300
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-14T0502Z",
+    "discovered_on": "2026-12-14",
+    "source": "openalex",
+    "facet": "F5",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22digital+literacy%22+OR+%22digital+skills%22+OR+%22digital+competence%22+OR+%22employee+training%22+OR+%22technology+acceptance%22+OR+%22technology+adoption%22+OR+%22knowledge+management%22+OR+intranet+OR+%22digitale+Kompetenz%22+OR+%22digitale+Kompetenzen%22+OR+Wissensmanagement%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-30%2Cto_publication_date%3A2026-12-14%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "unclear",
+      "facet": "not_met",
+      "impact": "met",
+      "digital_lever": "not_met"
+    },
+    "facets": [],
+    "exclusion_signals": [],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

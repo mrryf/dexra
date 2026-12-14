@@ -1,0 +1,1079 @@
+{
+  "id": "C-W7242495118",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7242495118",
+  "title": "Usage intention of archival techniques for climate change resilience among libraries in Nigeria: the role of Fifth Industrial Revolution (5IR) adaptation",
+  "authors": [
+    "Yusuf Ayodeji Ajani",
+    "Isu Michael Egbe",
+    "Ganiyu Ojo Adigun",
+    "Firdausi Abdullahi"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-04",
+  "type": "article",
+  "language": "en",
+  "doi": "10.1108/pmm-05-2026-0049",
+  "url": "https://doi.org/10.1108/pmm-05-2026-0049",
+  "found_on": "Performance Measurement and Metrics",
+  "abstract_inverted_index": {
+    "Purpose": [
+      0
+    ],
+    "This": [
+      1,
+      297,
+      393
+    ],
+    "study": [
+      2,
+      298,
+      394
+    ],
+    "investigates": [
+      3
+    ],
+    "the": [
+      4,
+      22,
+      46,
+      79,
+      86,
+      108,
+      110,
+      116,
+      178,
+      190,
+      274,
+      318,
+      328,
+      372,
+      397,
+      431
+    ],
+    "usage": [
+      5
+    ],
+    "intention": [
+      6,
+      222,
+      239
+    ],
+    "of": [
+      7,
+      24,
+      48,
+      83,
+      115,
+      169,
+      186,
+      233,
+      255,
+      276,
+      330,
+      433
+    ],
+    "archival": [
+      8,
+      39,
+      171,
+      249,
+      403
+    ],
+    "techniques": [
+      9
+    ],
+    "for": [
+      10,
+      103,
+      374,
+      389,
+      405,
+      427
+    ],
+    "climate": [
+      11,
+      390,
+      406
+    ],
+    "change": [
+      12
+    ],
+    "resilience": [
+      13,
+      407
+    ],
+    "in": [
+      14,
+      45,
+      96,
+      283,
+      311,
+      343,
+      346,
+      408,
+      430
+    ],
+    "Nigerian": [
+      15,
+      164,
+      409
+    ],
+    "libraries,": [
+      16
+    ],
+    "with": [
+      17,
+      220,
+      238,
+      417
+    ],
+    "a": [
+      18,
+      100,
+      126
+    ],
+    "particular": [
+      19
+    ],
+    "focus": [
+      20
+    ],
+    "on": [
+      21
+    ],
+    "adaptation": [
+      23
+    ],
+    "Fifth": [
+      25
+    ],
+    "Industrial": [
+      26
+    ],
+    "Revolution": [
+      27
+    ],
+    "(5IR)": [
+      28
+    ],
+    "technologies.": [
+      29
+    ],
+    "It": [
+      30,
+      422
+    ],
+    "examines": [
+      31
+    ],
+    "how": [
+      32
+    ],
+    "librarians": [
+      33,
+      67,
+      95,
+      247,
+      333
+    ],
+    "perceive,": [
+      34
+    ],
+    "adopt,": [
+      35
+    ],
+    "and": [
+      36,
+      91,
+      133,
+      151,
+      174,
+      203,
+      212,
+      265,
+      279,
+      292,
+      361,
+      381,
+      419
+    ],
+    "integrate": [
+      37
+    ],
+    "innovative": [
+      38
+    ],
+    "practices": [
+      40,
+      250,
+      404
+    ],
+    "to": [
+      41,
+      160,
+      223,
+      301,
+      338,
+      384,
+      399
+    ],
+    "strengthen": [
+      42,
+      385
+    ],
+    "institutional": [
+      43,
+      376,
+      420
+    ],
+    "sustainability": [
+      44,
+      418
+    ],
+    "face": [
+      47
+    ],
+    "escalating": [
+      49
+    ],
+    "climate-related": [
+      50
+    ],
+    "risks.": [
+      51
+    ],
+    "Design/methodology/approach": [
+      52
+    ],
+    "A": [
+      53
+    ],
+    "sequential": [
+      54
+    ],
+    "explanatory": [
+      55
+    ],
+    "mixed-methods": [
+      56
+    ],
+    "design": [
+      57,
+      351
+    ],
+    "was": [
+      58,
+      76,
+      189,
+      299,
+      316
+    ],
+    "employed.": [
+      59
+    ],
+    "The": [
+      60,
+      73,
+      182,
+      349,
+      369
+    ],
+    "target": [
+      61
+    ],
+    "population": [
+      62,
+      329
+    ],
+    "comprised": [
+      63
+    ],
+    "approximately": [
+      64
+    ],
+    "5,900": [
+      65
+    ],
+    "professional": [
+      66,
+      94,
+      104,
+      332,
+      379
+    ],
+    "across": [
+      68,
+      364
+    ],
+    "Nigeria's": [
+      69
+    ],
+    "six": [
+      70
+    ],
+    "geopolitical": [
+      71
+    ],
+    "zones.": [
+      72
+    ],
+    "sampling": [
+      74,
+      315
+    ],
+    "frame": [
+      75,
+      114
+    ],
+    "drawn": [
+      77
+    ],
+    "from": [
+      78
+    ],
+    "Librarian": [
+      80
+    ],
+    "Registration": [
+      81
+    ],
+    "Council": [
+      82
+    ],
+    "Nigeria": [
+      84,
+      187,
+      344
+    ],
+    "(LRCN),": [
+      85
+    ],
+    "statutory": [
+      87
+    ],
+    "body": [
+      88
+    ],
+    "that": [
+      89
+    ],
+    "registers": [
+      90
+    ],
+    "regulates": [
+      92
+    ],
+    "all": [
+      93,
+      308,
+      340
+    ],
+    "Nigeria;": [
+      97
+    ],
+    "registration": [
+      98
+    ],
+    "is": [
+      99,
+      395
+    ],
+    "legal": [
+      101
+    ],
+    "requirement": [
+      102
+    ],
+    "practice,": [
+      105
+    ],
+    "which": [
+      106,
+      304
+    ],
+    "makes": [
+      107
+    ],
+    "register": [
+      109
+    ],
+    "most": [
+      111,
+      179
+    ],
+    "complete": [
+      112
+    ],
+    "available": [
+      113
+    ],
+    "national": [
+      117
+    ],
+    "population.": [
+      118
+    ],
+    "Using": [
+      119
+    ],
+    "convenience": [
+      120,
+      314
+    ],
+    "sampling,": [
+      121
+    ],
+    "data": [
+      122,
+      141
+    ],
+    "were": [
+      123,
+      142,
+      158,
+      177
+    ],
+    "collected": [
+      124
+    ],
+    "via": [
+      125
+    ],
+    "structured": [
+      127
+    ],
+    "online": [
+      128
+    ],
+    "questionnaire": [
+      129
+    ],
+    "administered": [
+      130
+    ],
+    "between": [
+      131
+    ],
+    "January": [
+      132
+    ],
+    "May": [
+      134
+    ],
+    "2026,": [
+      135
+    ],
+    "yielding": [
+      136
+    ],
+    "1,729": [
+      137
+    ],
+    "valid": [
+      138
+    ],
+    "responses.": [
+      139
+    ],
+    "Quantitative": [
+      140
+    ],
+    "analysed": [
+      143
+    ],
+    "using": [
+      144,
+      411
+    ],
+    "descriptive": [
+      145
+    ],
+    "statistics,": [
+      146
+    ],
+    "Pearson": [
+      147
+    ],
+    "Product-Moment": [
+      148
+    ],
+    "Correlation": [
+      149
+    ],
+    "(PPMC)": [
+      150
+    ],
+    "hierarchical": [
+      152
+    ],
+    "multiple": [
+      153
+    ],
+    "regression,": [
+      154
+    ],
+    "whilst": [
+      155
+    ],
+    "qualitative": [
+      156
+    ],
+    "responses": [
+      157
+    ],
+    "subjected": [
+      159
+    ],
+    "thematic": [
+      161
+    ],
+    "analysis.": [
+      162
+    ],
+    "Findings": [
+      163
+    ],
+    "libraries": [
+      165,
+      208,
+      410
+    ],
+    "showed": [
+      166
+    ],
+    "moderate": [
+      167
+    ],
+    "adoption": [
+      168,
+      416
+    ],
+    "climate-resilient": [
+      170
+    ],
+    "techniques.": [
+      172
+    ],
+    "Digitisation": [
+      173
+    ],
+    "cloud-based": [
+      175
+    ],
+    "storage": [
+      176
+    ],
+    "common": [
+      180
+    ],
+    "practices.": [
+      181
+    ],
+    "National": [
+      183
+    ],
+    "Assembly": [
+      184
+    ],
+    "Library": [
+      185
+    ],
+    "(NANL)": [
+      188
+    ],
+    "only": [
+      191
+    ],
+    "institution": [
+      192
+    ],
+    "reporting": [
+      193
+    ],
+    "operational": [
+      194
+    ],
+    "5IR": [
+      195,
+      269
+    ],
+    "systems.": [
+      196
+    ],
+    "These": [
+      197
+    ],
+    "included": [
+      198
+    ],
+    "AI-assisted": [
+      199
+    ],
+    "cataloguing,": [
+      200
+    ],
+    "RFID-enabled": [
+      201
+    ],
+    "circulation,": [
+      202
+    ],
+    "solar-powered": [
+      204
+    ],
+    "humidity": [
+      205
+    ],
+    "monitoring.": [
+      206
+    ],
+    "Other": [
+      207
+    ],
+    "reported": [
+      209
+    ],
+    "early": [
+      210
+    ],
+    "digitisation": [
+      211
+    ],
+    "cloud": [
+      213
+    ],
+    "backup": [
+      214
+    ],
+    "only.": [
+      215
+    ],
+    "Perceived": [
+      216,
+      231
+    ],
+    "usefulness": [
+      217
+    ],
+    "correlated": [
+      218,
+      236
+    ],
+    "strongly": [
+      219
+    ],
+    "behavioural": [
+      221
+    ],
+    "adopt": [
+      224
+    ],
+    "(r": [
+      225,
+      240
+    ],
+    "=": [
+      226,
+      241
+    ],
+    "0.71,": [
+      227
+    ],
+    "p": [
+      228,
+      243
+    ],
+    "<": [
+      229,
+      244
+    ],
+    "0.001).": [
+      230,
+      245
+    ],
+    "ease": [
+      232,
+      254
+    ],
+    "implementation": [
+      234,
+      256
+    ],
+    "also": [
+      235
+    ],
+    "positively": [
+      237
+    ],
+    "0.63,": [
+      242
+    ],
+    "Whilst": [
+      246
+    ],
+    "perceived": [
+      248
+    ],
+    "as": [
+      251
+    ],
+    "highly": [
+      252
+    ],
+    "beneficial,": [
+      253
+    ],
+    "remained": [
+      257
+    ],
+    "constrained": [
+      258
+    ],
+    "by": [
+      259,
+      289
+    ],
+    "infrastructural": [
+      260
+    ],
+    "deficits,": [
+      261
+    ],
+    "limited": [
+      262,
+      288,
+      300
+    ],
+    "technical": [
+      263
+    ],
+    "skills,": [
+      264
+    ],
+    "fragmented": [
+      266
+    ],
+    "policy": [
+      267,
+      428
+    ],
+    "frameworks.": [
+      268
+    ],
+    "technologies,": [
+      270
+    ],
+    "including": [
+      271
+    ],
+    "artificial": [
+      272
+    ],
+    "intelligence,": [
+      273
+    ],
+    "Internet": [
+      275
+    ],
+    "Things,": [
+      277
+    ],
+    "blockchain,": [
+      278
+    ],
+    "robotics,": [
+      280
+    ],
+    "are": [
+      281
+    ],
+    "emerging": [
+      282
+    ],
+    "library": [
+      284,
+      309,
+      341
+    ],
+    "contexts": [
+      285
+    ],
+    "but": [
+      286,
+      334
+    ],
+    "remain": [
+      287
+    ],
+    "financial,": [
+      290
+    ],
+    "infrastructural,": [
+      291
+    ],
+    "capacity": [
+      293,
+      388
+    ],
+    "barriers.": [
+      294
+    ],
+    "Research": [
+      295
+    ],
+    "limitations/implications": [
+      296
+    ],
+    "LRCN-registered": [
+      302,
+      331
+    ],
+    "librarians,": [
+      303
+    ],
+    "may": [
+      305
+    ],
+    "not": [
+      306
+    ],
+    "capture": [
+      307
+    ],
+    "professionals": [
+      310
+    ],
+    "Nigeria.": [
+      312
+    ],
+    "Because": [
+      313
+    ],
+    "used,": [
+      317
+    ],
+    "findings": [
+      319,
+      370
+    ],
+    "support": [
+      320,
+      371
+    ],
+    "analytic": [
+      321
+    ],
+    "rather": [
+      322
+    ],
+    "than": [
+      323
+    ],
+    "statistical": [
+      324
+    ],
+    "generalisation.": [
+      325
+    ],
+    "They": [
+      326
+    ],
+    "describe": [
+      327
+    ],
+    "cannot": [
+      335
+    ],
+    "be": [
+      336
+    ],
+    "assumed": [
+      337
+    ],
+    "represent": [
+      339
+    ],
+    "workers": [
+      342
+    ],
+    "or": [
+      345
+    ],
+    "other": [
+      347
+    ],
+    "countries.": [
+      348
+    ],
+    "cross-sectional": [
+      350
+    ],
+    "limits": [
+      352
+    ],
+    "causal": [
+      353
+    ],
+    "inference.": [
+      354
+    ],
+    "Future": [
+      355
+    ],
+    "research": [
+      356
+    ],
+    "should": [
+      357
+    ],
+    "consider": [
+      358
+    ],
+    "longitudinal": [
+      359
+    ],
+    "designs": [
+      360
+    ],
+    "comparative": [
+      362
+    ],
+    "analyses": [
+      363
+    ],
+    "African": [
+      365
+    ],
+    "regions.": [
+      366
+    ],
+    "Practical": [
+      367
+    ],
+    "implications": [
+      368
+    ],
+    "need": [
+      373
+    ],
+    "coordinated": [
+      375
+    ],
+    "policies,": [
+      377
+    ],
+    "targeted": [
+      378
+    ],
+    "development,": [
+      380
+    ],
+    "infrastructure": [
+      382
+    ],
+    "investment": [
+      383
+    ],
+    "libraries'": [
+      386
+    ],
+    "adaptive": [
+      387
+    ],
+    "resilience.": [
+      391
+    ],
+    "Originality/value": [
+      392
+    ],
+    "among": [
+      396
+    ],
+    "first": [
+      398
+    ],
+    "empirically": [
+      400
+    ],
+    "examine": [
+      401
+    ],
+    "5IR-driven": [
+      402
+    ],
+    "inferential": [
+      412
+    ],
+    "analysis,": [
+      413
+    ],
+    "linking": [
+      414
+    ],
+    "technology": [
+      415
+    ],
+    "capacity.": [
+      421
+    ],
+    "contributes": [
+      423
+    ],
+    "an": [
+      424
+    ],
+    "evidence-based": [
+      425
+    ],
+    "framework": [
+      426
+    ],
+    "formulation": [
+      429
+    ],
+    "era": [
+      432
+    ],
+    "human–machine": [
+      434
+    ],
+    "collaboration.": [
+      435
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-14T0502Z",
+    "discovered_on": "2026-12-14",
+    "source": "openalex",
+    "facet": "F5",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22digital+literacy%22+OR+%22digital+skills%22+OR+%22digital+competence%22+OR+%22employee+training%22+OR+%22technology+acceptance%22+OR+%22technology+adoption%22+OR+%22knowledge+management%22+OR+intranet+OR+%22digitale+Kompetenz%22+OR+%22digitale+Kompetenzen%22+OR+Wissensmanagement%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-30%2Cto_publication_date%3A2026-12-14%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "unclear",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "unclear"
+    },
+    "facets": [
+      "F2",
+      "F5"
+    ],
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Recommend rejection",
+    "reason": "The study surveys professional librarians in Nigeria on their intention to adopt archival preservation techniques, including some 5IR technologies, for climate resilience of libraries. It fails the scope on the work_context and digital_lever criteria, which screening left `unclear`. The subject is bound to one profession and an industry-specific task (archival and preservation practice), so it is not general office or knowledge work and meets the exclusion for profession-bound subjects. The technologies studied are tools for protecting collections and the institution, not a digital workplace provided to employees. The outcomes are institutional sustainability and adoption intention, with no psychological effect on employees. Even on the usage-related reading of impact, the remedy lies in library policy, infrastructure funding and professional development for a sector-specific purpose, not in the employees' digital workplace. Cautions: the cultural cohort applies, because the sample is from Nigeria, outside Europe and North America. The single-industry caution applies too, because the sample comes only from libraries. Here the subject is not general, so it adds to the rejection. The sample is large (1,729 responses) and not one site, so the narrow-evidence caution does not apply."
+  },
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

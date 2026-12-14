@@ -1,0 +1,499 @@
+{
+  "id": "C-W7242182866",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7242182866",
+  "title": "Human-AI Synergy in Traditional Indonesian Manufacturing: Measuring Labor Productivity Shifts in Local Enterprises (Session 11: Human-AI Collaboration in Business)",
+  "authors": [
+    "Yulius Eka Agung Seputra",
+    "Yulius Eka Agung Seputra Yulius Eka Agung Seputra"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-02",
+  "type": "article",
+  "language": "en",
+  "doi": "10.6084/m9.figshare.35181484",
+  "url": "https://doi.org/10.6084/m9.figshare.35181484",
+  "found_on": "Figshare",
+  "abstract_inverted_index": {
+    "This": [
+      0,
+      126
+    ],
+    "study": [
+      1
+    ],
+    "explores": [
+      2
+    ],
+    "the": [
+      3,
+      36,
+      43,
+      106,
+      116,
+      130,
+      160
+    ],
+    "evolving": [
+      4
+    ],
+    "dynamics": [
+      5
+    ],
+    "of": [
+      6,
+      110
+    ],
+    "human-AI": [
+      7,
+      119
+    ],
+    "collaboration": [
+      8,
+      120
+    ],
+    "within": [
+      9
+    ],
+    "traditional": [
+      10
+    ],
+    "Indonesian": [
+      11
+    ],
+    "manufacturing": [
+      12
+    ],
+    "and": [
+      13,
+      31,
+      60,
+      65,
+      101,
+      149
+    ],
+    "craft": [
+      14
+    ],
+    "sectors,": [
+      15
+    ],
+    "focusing": [
+      16
+    ],
+    "on": [
+      17,
+      132
+    ],
+    "how": [
+      18
+    ],
+    "artificial": [
+      19
+    ],
+    "intelligence": [
+      20
+    ],
+    "complements": [
+      21
+    ],
+    "rather": [
+      22
+    ],
+    "than": [
+      23
+    ],
+    "replaces": [
+      24
+    ],
+    "human": [
+      25,
+      108
+    ],
+    "labor.": [
+      26
+    ],
+    "By": [
+      27
+    ],
+    "examining": [
+      28
+    ],
+    "local": [
+      29,
+      161
+    ],
+    "Small": [
+      30
+    ],
+    "Medium": [
+      32
+    ],
+    "Enterprises": [
+      33
+    ],
+    "(SMEs)": [
+      34
+    ],
+    "during": [
+      35
+    ],
+    "2010-2025": [
+      37
+    ],
+    "period,": [
+      38
+    ],
+    "we": [
+      39
+    ],
+    "aim": [
+      40
+    ],
+    "to": [
+      41,
+      122,
+      129,
+      152
+    ],
+    "measure": [
+      42
+    ],
+    "labor": [
+      44,
+      83
+    ],
+    "productivity": [
+      45,
+      58,
+      84
+    ],
+    "shifts": [
+      46
+    ],
+    "resulting": [
+      47
+    ],
+    "from": [
+      48,
+      63,
+      139
+    ],
+    "this": [
+      49
+    ],
+    "synergy.": [
+      50
+    ],
+    "A": [
+      51
+    ],
+    "mixed-methods": [
+      52
+    ],
+    "approach": [
+      53
+    ],
+    "was": [
+      54
+    ],
+    "employed,": [
+      55
+    ],
+    "gathering": [
+      56
+    ],
+    "quantitative": [
+      57
+    ],
+    "data": [
+      59
+    ],
+    "qualitative": [
+      61
+    ],
+    "insights": [
+      62
+    ],
+    "artisans": [
+      64
+    ],
+    "factory": [
+      66
+    ],
+    "workers": [
+      67
+    ],
+    "who": [
+      68
+    ],
+    "have": [
+      69
+    ],
+    "integrated": [
+      70
+    ],
+    "AI": [
+      71,
+      86
+    ],
+    "tools": [
+      72
+    ],
+    "into": [
+      73
+    ],
+    "their": [
+      74
+    ],
+    "workflows.": [
+      75
+    ],
+    "The": [
+      76,
+      112
+    ],
+    "findings": [
+      77
+    ],
+    "reveal": [
+      78
+    ],
+    "a": [
+      79,
+      90,
+      140,
+      154
+    ],
+    "significant": [
+      80
+    ],
+    "increase": [
+      81
+    ],
+    "in": [
+      82,
+      94
+    ],
+    "when": [
+      85
+    ],
+    "is": [
+      87
+    ],
+    "used": [
+      88
+    ],
+    "as": [
+      89
+    ],
+    "collaborative": [
+      91
+    ],
+    "tool,": [
+      92
+    ],
+    "particularly": [
+      93
+    ],
+    "optimizing": [
+      95
+    ],
+    "supply": [
+      96
+    ],
+    "chain": [
+      97
+    ],
+    "operations,": [
+      98
+    ],
+    "predictive": [
+      99
+    ],
+    "maintenance,": [
+      100
+    ],
+    "quality": [
+      102
+    ],
+    "control,": [
+      103
+    ],
+    "while": [
+      104
+    ],
+    "preserving": [
+      105
+    ],
+    "irreplaceable": [
+      107
+    ],
+    "element": [
+      109
+    ],
+    "craftsmanship.": [
+      111
+    ],
+    "statistical": [
+      113
+    ],
+    "analysis": [
+      114
+    ],
+    "supports": [
+      115
+    ],
+    "hypothesis": [
+      117
+    ],
+    "that": [
+      118,
+      158
+    ],
+    "leads": [
+      121
+    ],
+    "enhanced": [
+      123
+    ],
+    "operational": [
+      124
+    ],
+    "efficiency.": [
+      125
+    ],
+    "research": [
+      127
+    ],
+    "contributes": [
+      128
+    ],
+    "discourse": [
+      131
+    ],
+    "Industry": [
+      133
+    ],
+    "5.0": [
+      134
+    ],
+    "by": [
+      135
+    ],
+    "providing": [
+      136
+    ],
+    "empirical": [
+      137
+    ],
+    "evidence": [
+      138
+    ],
+    "developing": [
+      141
+    ],
+    "economy": [
+      142
+    ],
+    "context,": [
+      143
+    ],
+    "offering": [
+      144
+    ],
+    "strategic": [
+      145
+    ],
+    "recommendations": [
+      146
+    ],
+    "for": [
+      147
+    ],
+    "policymakers": [
+      148
+    ],
+    "business": [
+      150
+    ],
+    "owners": [
+      151
+    ],
+    "foster": [
+      153
+    ],
+    "balanced": [
+      155
+    ],
+    "technological": [
+      156
+    ],
+    "integration": [
+      157
+    ],
+    "empowers": [
+      159
+    ],
+    "workforce.": [
+      162
+    ],
+    "Diterbitkan": [
+      163
+    ],
+    "pada": [
+      164
+    ],
+    "JurnalNusa.": [
+      165
+    ],
+    "Halaman": [
+      166
+    ],
+    "artikel:": [
+      167,
+      170
+    ],
+    "https://jurnalyes.base44.app/view/6abb0e0e7bb0d1ffc80310c0": [
+      168
+    ],
+    "DOI": [
+      169
+    ],
+    "https://doi.org/10.5281/zenodo.24656344": [
+      171
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-14T0502Z",
+    "discovered_on": "2026-12-14",
+    "source": "openalex",
+    "facet": "F2",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22generative+AI%22+OR+%22generative+artificial+intelligence%22+OR+%22AI+assistant%22+OR+%22AI+adoption%22+OR+%22human-AI+collaboration%22+OR+%22algorithmic+management%22+OR+%22generative+KI%22+OR+%22k%C3%BCnstliche+Intelligenz%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-30%2Cto_publication_date%3A2026-12-14%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "not_met",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "unclear"
+    },
+    "facets": [
+      "F2"
+    ],
+    "exclusion_signals": [
+      "wrong_population"
+    ],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

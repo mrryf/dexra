@@ -1,0 +1,563 @@
+{
+  "id": "C-W7242015481",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7242015481",
+  "title": "Towards a Sustainable Workplace: Effect of AI-enabled performance feedback, Learning Tools, Perceived Usefulness, and Digital Literacy on Employee Engagement in a Service Organization",
+  "authors": [
+    "Vinod Kumar Patel",
+    "Anurag Jain",
+    "Anand Trivedi",
+    "Shivangi Banerjee",
+    "Hitendra Bargal"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-01",
+  "type": "preprint",
+  "language": "en",
+  "doi": "10.21203/rs.3.rs-11765793/v1",
+  "url": "https://doi.org/10.21203/rs.3.rs-11765793/v1",
+  "found_on": "Research Square",
+  "abstract_inverted_index": {
+    "In": [
+      0
+    ],
+    "today's": [
+      1
+    ],
+    "rapidly": [
+      2
+    ],
+    "evolving": [
+      3
+    ],
+    "digital": [
+      4,
+      37,
+      171,
+      207
+    ],
+    "landscape,": [
+      5
+    ],
+    "workforce": [
+      6
+    ],
+    "sustainability": [
+      7
+    ],
+    "relies": [
+      8
+    ],
+    "heavily": [
+      9
+    ],
+    "on": [
+      10,
+      51,
+      190
+    ],
+    "AI's": [
+      11
+    ],
+    "role": [
+      12
+    ],
+    "in": [
+      13,
+      46,
+      203,
+      209,
+      213
+    ],
+    "enabling": [
+      14
+    ],
+    "employee": [
+      15,
+      40,
+      66,
+      140,
+      160,
+      211
+    ],
+    "adaptability,": [
+      16
+    ],
+    "capability": [
+      17
+    ],
+    "building,": [
+      18
+    ],
+    "and": [
+      19,
+      36,
+      56,
+      80,
+      100,
+      129,
+      138,
+      156,
+      170,
+      193,
+      206
+    ],
+    "long-term": [
+      20
+    ],
+    "engagement.": [
+      21
+    ],
+    "This": [
+      22
+    ],
+    "study": [
+      23,
+      49,
+      183
+    ],
+    "explores": [
+      24
+    ],
+    "how": [
+      25
+    ],
+    "AI-powered": [
+      26,
+      29
+    ],
+    "performance": [
+      27,
+      163
+    ],
+    "feedback,": [
+      28,
+      164
+    ],
+    "learning": [
+      30,
+      166
+    ],
+    "tools,": [
+      31,
+      167
+    ],
+    "perceived": [
+      32,
+      168,
+      176
+    ],
+    "usefulness": [
+      33,
+      79,
+      177
+    ],
+    "of": [
+      34,
+      77,
+      83,
+      136,
+      188,
+      200
+    ],
+    "AI,": [
+      35
+    ],
+    "literacy": [
+      38
+    ],
+    "affect": [
+      39
+    ],
+    "engagement": [
+      41,
+      67,
+      141,
+      212
+    ],
+    "within": [
+      42
+    ],
+    "AI-enabled": [
+      43,
+      162,
+      165
+    ],
+    "service": [
+      44
+    ],
+    "organizations": [
+      45
+    ],
+    "India.": [
+      47
+    ],
+    "The": [
+      48,
+      149,
+      182
+    ],
+    "draws": [
+      50
+    ],
+    "sustainable": [
+      52,
+      65,
+      191
+    ],
+    "human": [
+      53
+    ],
+    "resource": [
+      54
+    ],
+    "management": [
+      55,
+      205
+    ],
+    "technology": [
+      57
+    ],
+    "acceptance": [
+      58
+    ],
+    "theories": [
+      59
+    ],
+    "to": [
+      60,
+      117,
+      159,
+      185
+    ],
+    "support": [
+      61
+    ],
+    "the": [
+      62,
+      78,
+      119,
+      126,
+      130,
+      146,
+      179,
+      186,
+      198
+    ],
+    "argument": [
+      63
+    ],
+    "that": [
+      64,
+      152
+    ],
+    "requires": [
+      68
+    ],
+    "not": [
+      69
+    ],
+    "only": [
+      70
+    ],
+    "AI": [
+      71
+    ],
+    "adoption": [
+      72
+    ],
+    "but": [
+      73
+    ],
+    "also": [
+      74
+    ],
+    "a": [
+      75,
+      93,
+      101
+    ],
+    "perception": [
+      76
+    ],
+    "development": [
+      81
+    ],
+    "potential": [
+      82
+    ],
+    "workplace": [
+      84
+    ],
+    "systems": [
+      85
+    ],
+    "enabled": [
+      86
+    ],
+    "by": [
+      87,
+      145,
+      196
+    ],
+    "AI.": [
+      88
+    ],
+    "Data": [
+      89
+    ],
+    "were": [
+      90
+    ],
+    "collected": [
+      91
+    ],
+    "using": [
+      92,
+      121
+    ],
+    "convenience": [
+      94
+    ],
+    "sampling": [
+      95
+    ],
+    "method": [
+      96
+    ],
+    "from": [
+      97
+    ],
+    "310": [
+      98
+    ],
+    "employees,": [
+      99
+    ],
+    "quantitative": [
+      102
+    ],
+    "cross-sectional": [
+      103
+    ],
+    "research": [
+      104
+    ],
+    "design": [
+      105
+    ],
+    "was": [
+      106,
+      115,
+      142,
+      178
+    ],
+    "used.": [
+      107
+    ],
+    "Partial": [
+      108
+    ],
+    "Least": [
+      109
+    ],
+    "Squares": [
+      110
+    ],
+    "Structural": [
+      111
+    ],
+    "Equation": [
+      112
+    ],
+    "Modeling": [
+      113
+    ],
+    "(PLS-SEM)": [
+      114
+    ],
+    "used": [
+      116
+    ],
+    "analyze": [
+      118
+    ],
+    "data": [
+      120
+    ],
+    "SmartPLS": [
+      122
+    ],
+    "4.0": [
+      123
+    ],
+    "software.": [
+      124
+    ],
+    "Both": [
+      125
+    ],
+    "measurement": [
+      127
+    ],
+    "model": [
+      128,
+      132
+    ],
+    "structural": [
+      131,
+      147
+    ],
+    "had": [
+      133
+    ],
+    "acceptable": [
+      134
+    ],
+    "levels": [
+      135
+    ],
+    "reliability": [
+      137
+    ],
+    "validity;": [
+      139
+    ],
+    "37.4%": [
+      143
+    ],
+    "explained": [
+      144
+    ],
+    "model.": [
+      148
+    ],
+    "results": [
+      150
+    ],
+    "show": [
+      151
+    ],
+    "every": [
+      153
+    ],
+    "factor": [
+      154
+    ],
+    "positively": [
+      155
+    ],
+    "significantly": [
+      157
+    ],
+    "contributes": [
+      158
+    ],
+    "engagement:": [
+      161
+    ],
+    "usefulness,": [
+      169
+    ],
+    "literacy.": [
+      172
+    ],
+    "Of": [
+      173
+    ],
+    "these": [
+      174
+    ],
+    "variables,": [
+      175
+    ],
+    "most": [
+      180
+    ],
+    "significant.": [
+      181
+    ],
+    "adds": [
+      184
+    ],
+    "body": [
+      187
+    ],
+    "knowledge": [
+      189
+    ],
+    "HRM": [
+      192
+    ],
+    "AI-supported": [
+      194
+    ],
+    "workplaces": [
+      195
+    ],
+    "showing": [
+      197
+    ],
+    "importance": [
+      199
+    ],
+    "responsible": [
+      201
+    ],
+    "practices": [
+      202
+    ],
+    "developmental": [
+      204
+    ],
+    "capabilities": [
+      208
+    ],
+    "maintaining": [
+      210
+    ],
+    "digitally": [
+      214
+    ],
+    "transforming": [
+      215
+    ],
+    "organizations.": [
+      216
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-14T0502Z",
+    "discovered_on": "2026-12-14",
+    "source": "openalex",
+    "facet": "F2",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22generative+AI%22+OR+%22generative+artificial+intelligence%22+OR+%22AI+assistant%22+OR+%22AI+adoption%22+OR+%22human-AI+collaboration%22+OR+%22algorithmic+management%22+OR+%22generative+KI%22+OR+%22k%C3%BCnstliche+Intelligenz%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-30%2Cto_publication_date%3A2026-12-14%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "met",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "unclear"
+    },
+    "facets": [
+      "F2",
+      "F5"
+    ],
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Consider inclusion",
+    "reason": "The study surveyed 310 employees of AI-enabled service organizations in India. It tests how AI-powered performance feedback, AI-powered learning tools, perceived usefulness of AI and digital literacy relate to work engagement. Work context, facet (F2 and F5) and impact (positive, usage) are met. The criterion that leaves this open is digital_lever, which screening marked unclear. Learning tools, perceived usefulness and digital literacy are enablement and tool properties, and a remedy for low engagement would lie in better tools and enablement, so the remedy test places the study inside the scope. AI-powered performance feedback sits at the edge, because it resembles an HR or performance-management system rather than a work tool. The reviewer should decide whether that predictor tips the study out. Caution, cultural cohort: the sample comes from India, outside Europe and North America. This is not a ground for rejection. The abstract names the sector only as service organizations, so I do not apply the single-industry caution. The sample is not a single site and not very small, so the narrow-evidence caution does not apply."
+  },
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

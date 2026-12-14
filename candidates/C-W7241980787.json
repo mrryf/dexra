@@ -1,0 +1,412 @@
+{
+  "id": "C-W7241980787",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7241980787",
+  "title": "Pengaruh Knowledge Management dan Talent Management Terhadap Competitive Advantage: Literature Riview",
+  "authors": [
+    "Nadya Dwi Amanda",
+    "Muttia Rahayu",
+    "Eka Nuraziz",
+    "Kania Laelawati"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-01",
+  "type": "article",
+  "language": "en",
+  "doi": "10.35870/jemsi.v12i6.7303",
+  "url": "https://doi.org/10.35870/jemsi.v12i6.7303",
+  "found_on": "JEMSI (Jurnal Ekonomi Manajemen dan Akuntansi)",
+  "abstract_inverted_index": {
+    "This": [
+      0
+    ],
+    "research": [
+      1,
+      68
+    ],
+    "is": [
+      2,
+      29,
+      82
+    ],
+    "motivated": [
+      3
+    ],
+    "by": [
+      4
+    ],
+    "the": [
+      5,
+      32,
+      61,
+      67,
+      71,
+      108,
+      120,
+      165
+    ],
+    "significance": [
+      6
+    ],
+    "of": [
+      7,
+      26,
+      34,
+      94,
+      110,
+      122,
+      146,
+      167
+    ],
+    "knowledge": [
+      8,
+      35,
+      99,
+      131,
+      151
+    ],
+    "management": [
+      9,
+      12,
+      36,
+      39,
+      100,
+      114,
+      132,
+      135,
+      154
+    ],
+    "and": [
+      10,
+      37,
+      59,
+      89,
+      107,
+      126,
+      133,
+      152
+    ],
+    "talent": [
+      11,
+      38,
+      113,
+      134,
+      153
+    ],
+    "in": [
+      13,
+      79,
+      118,
+      140
+    ],
+    "generating": [
+      14
+    ],
+    "competitive": [
+      15,
+      42,
+      169
+    ],
+    "advantage": [
+      16,
+      43
+    ],
+    "for": [
+      17,
+      70
+    ],
+    "organizations": [
+      18
+    ],
+    "amidst": [
+      19
+    ],
+    "increasingly": [
+      20
+    ],
+    "fierce": [
+      21
+    ],
+    "business": [
+      22
+    ],
+    "competition.": [
+      23
+    ],
+    "The": [
+      24,
+      49,
+      76,
+      92,
+      144
+    ],
+    "purpose": [
+      25
+    ],
+    "this": [
+      27,
+      80,
+      95,
+      147
+    ],
+    "study": [
+      28,
+      81,
+      96,
+      148
+    ],
+    "to": [
+      30,
+      66,
+      74,
+      102
+    ],
+    "investigate": [
+      31
+    ],
+    "impact": [
+      33
+    ],
+    "on": [
+      40,
+      164
+    ],
+    "organizational": [
+      41,
+      138,
+      168
+    ],
+    "through": [
+      44
+    ],
+    "a": [
+      45,
+      83,
+      116,
+      141,
+      156,
+      161
+    ],
+    "literature": [
+      46,
+      87
+    ],
+    "review": [
+      47,
+      88
+    ],
+    "approach.": [
+      48
+    ],
+    "objects": [
+      50
+    ],
+    "studied": [
+      51
+    ],
+    "include": [
+      52
+    ],
+    "various": [
+      53
+    ],
+    "scientific": [
+      54
+    ],
+    "journals": [
+      55
+    ],
+    "from": [
+      56
+    ],
+    "both": [
+      57
+    ],
+    "within": [
+      58
+    ],
+    "outside": [
+      60
+    ],
+    "country": [
+      62
+    ],
+    "that": [
+      63,
+      98,
+      150,
+      159
+    ],
+    "are": [
+      64
+    ],
+    "relevant": [
+      65
+    ],
+    "theme": [
+      69
+    ],
+    "period": [
+      72
+    ],
+    "2021": [
+      73
+    ],
+    "2025.": [
+      75
+    ],
+    "method": [
+      77
+    ],
+    "applied": [
+      78
+    ],
+    "qualitative": [
+      84
+    ],
+    "approach": [
+      85
+    ],
+    "using": [
+      86
+    ],
+    "content": [
+      90
+    ],
+    "analysis.": [
+      91
+    ],
+    "findings": [
+      93
+    ],
+    "indicate": [
+      97
+    ],
+    "contributes": [
+      101
+    ],
+    "increased": [
+      103
+    ],
+    "innovation,": [
+      104
+    ],
+    "work": [
+      105
+    ],
+    "efficiency,": [
+      106
+    ],
+    "quality": [
+      109,
+      121
+    ],
+    "decision-making,": [
+      111
+    ],
+    "while": [
+      112
+    ],
+    "plays": [
+      115
+    ],
+    "role": [
+      117,
+      158
+    ],
+    "improving": [
+      119
+    ],
+    "human": [
+      123
+    ],
+    "resources,": [
+      124
+    ],
+    "productivity,": [
+      125
+    ],
+    "employee": [
+      127
+    ],
+    "engagement.": [
+      128
+    ],
+    "Collaboration": [
+      129
+    ],
+    "between": [
+      130
+    ],
+    "can": [
+      136
+    ],
+    "increase": [
+      137
+    ],
+    "competitiveness": [
+      139
+    ],
+    "sustainable": [
+      142
+    ],
+    "manner.": [
+      143
+    ],
+    "conclusion": [
+      145
+    ],
+    "shows": [
+      149
+    ],
+    "have": [
+      155
+    ],
+    "strategic": [
+      157
+    ],
+    "has": [
+      160
+    ],
+    "positive": [
+      162
+    ],
+    "influence": [
+      163
+    ],
+    "creation": [
+      166
+    ],
+    "advantage.": [
+      170
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-14T0502Z",
+    "discovered_on": "2026-12-14",
+    "source": "openalex",
+    "facet": "F5",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22digital+literacy%22+OR+%22digital+skills%22+OR+%22digital+competence%22+OR+%22employee+training%22+OR+%22technology+acceptance%22+OR+%22technology+adoption%22+OR+%22knowledge+management%22+OR+intranet+OR+%22digitale+Kompetenz%22+OR+%22digitale+Kompetenzen%22+OR+Wissensmanagement%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-30%2Cto_publication_date%3A2026-12-14%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "unclear",
+      "facet": "not_met",
+      "impact": "met",
+      "digital_lever": "not_met"
+    },
+    "facets": [],
+    "exclusion_signals": [],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

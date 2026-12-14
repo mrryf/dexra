@@ -1,0 +1,614 @@
+{
+  "id": "C-W7246384290",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7246384290",
+  "title": "UZBEKISTAN'S POSITION IN THE GLOBAL TEXTILE AND APPAREL ECONOMY: A COMPARATIVE ASSESSMENT OF CIS COUNTRIES BASED ON INDUSTRIAL, EXPORT AND HUMAN CAPITAL INDICATORS",
+  "authors": [
+    "Zilola Asatulla qizi Murodova"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-11-30",
+  "type": "article",
+  "language": "en",
+  "doi": "10.5281/zenodo.24902276",
+  "url": "https://doi.org/10.5281/zenodo.24902276",
+  "found_on": "ECONOSCITECH INTEGRATION",
+  "abstract_inverted_index": {
+    "This": [
+      0
+    ],
+    "article": [
+      1,
+      203
+    ],
+    "examines": [
+      2
+    ],
+    "Uzbekistan's": [
+      3,
+      133,
+      151
+    ],
+    "position": [
+      4,
+      88
+    ],
+    "in": [
+      5,
+      11,
+      148,
+      167,
+      175
+    ],
+    "the": [
+      6,
+      28,
+      62,
+      65,
+      70,
+      104,
+      109,
+      162,
+      168,
+      194,
+      206
+    ],
+    "textile": [
+      7
+    ],
+    "and": [
+      8,
+      38,
+      40,
+      49,
+      75,
+      94,
+      137,
+      200,
+      224,
+      232
+    ],
+    "apparel": [
+      9
+    ],
+    "economy": [
+      10
+    ],
+    "comparison": [
+      12
+    ],
+    "with": [
+      13,
+      193
+    ],
+    "selected": [
+      14
+    ],
+    "Commonwealth": [
+      15
+    ],
+    "of": [
+      16,
+      26,
+      43,
+      99
+    ],
+    "Independent": [
+      17
+    ],
+    "States": [
+      18
+    ],
+    "(CIS)": [
+      19
+    ],
+    "countries.": [
+      20
+    ],
+    "The": [
+      21,
+      52,
+      82,
+      119,
+      202
+    ],
+    "assessment": [
+      22
+    ],
+    "combines": [
+      23
+    ],
+    "three": [
+      24
+    ],
+    "groups": [
+      25
+    ],
+    "indicators:": [
+      27
+    ],
+    "sector's": [
+      29
+    ],
+    "contribution": [
+      30
+    ],
+    "to": [
+      31,
+      80,
+      125,
+      178,
+      215
+    ],
+    "manufacturing": [
+      32,
+      100
+    ],
+    "value": [
+      33,
+      101,
+      122,
+      222
+    ],
+    "added,": [
+      34,
+      102
+    ],
+    "its": [
+      35
+    ],
+    "export": [
+      36,
+      139
+    ],
+    "scale": [
+      37
+    ],
+    "composition,": [
+      39
+    ],
+    "national": [
+      41
+    ],
+    "indicators": [
+      42
+    ],
+    "human": [
+      44,
+      46,
+      218
+    ],
+    "capital,": [
+      45
+    ],
+    "development,": [
+      47,
+      229
+    ],
+    "innovation,": [
+      48
+    ],
+    "labour": [
+      50,
+      149,
+      225
+    ],
+    "productivity.": [
+      51,
+      150
+    ],
+    "analysis": [
+      53
+    ],
+    "is": [
+      54
+    ],
+    "based": [
+      55
+    ],
+    "on": [
+      56
+    ],
+    "publicly": [
+      57
+    ],
+    "available": [
+      58,
+      78
+    ],
+    "data": [
+      59,
+      116
+    ],
+    "reported": [
+      60,
+      106,
+      197
+    ],
+    "by": [
+      61
+    ],
+    "World": [
+      63,
+      71
+    ],
+    "Bank,": [
+      64
+    ],
+    "United": [
+      66
+    ],
+    "Nations": [
+      67
+    ],
+    "Development": [
+      68
+    ],
+    "Programme,": [
+      69
+    ],
+    "Intellectual": [
+      72
+    ],
+    "Property": [
+      73
+    ],
+    "Organization,": [
+      74
+    ],
+    "sector-related": [
+      76
+    ],
+    "publications": [
+      77
+    ],
+    "up": [
+      79
+    ],
+    "2025.": [
+      81
+    ],
+    "findings": [
+      83
+    ],
+    "indicate": [
+      84
+    ],
+    "a": [
+      85,
+      142
+    ],
+    "distinctive": [
+      86
+    ],
+    "structural": [
+      87
+    ],
+    "for": [
+      89,
+      97,
+      113,
+      145,
+      189,
+      198
+    ],
+    "Uzbekistan.": [
+      90
+    ],
+    "In": [
+      91
+    ],
+    "2023,": [
+      92
+    ],
+    "textiles": [
+      93
+    ],
+    "clothing": [
+      95
+    ],
+    "accounted": [
+      96
+    ],
+    "13.67%": [
+      98
+    ],
+    "representing": [
+      103
+    ],
+    "highest": [
+      105
+    ],
+    "share": [
+      107
+    ],
+    "among": [
+      108,
+      161
+    ],
+    "eight": [
+      110
+    ],
+    "CIS": [
+      111,
+      164
+    ],
+    "countries": [
+      112,
+      165
+    ],
+    "which": [
+      114
+    ],
+    "comparable": [
+      115
+    ],
+    "were": [
+      117
+    ],
+    "available.": [
+      118
+    ],
+    "estimated": [
+      120
+    ],
+    "sectoral": [
+      121
+    ],
+    "added": [
+      123,
+      223
+    ],
+    "amounted": [
+      124,
+      177
+    ],
+    "USD": [
+      126,
+      179
+    ],
+    "2.83": [
+      127
+    ],
+    "billion,": [
+      128
+    ],
+    "ranking": [
+      129
+    ],
+    "second": [
+      130
+    ],
+    "after": [
+      131
+    ],
+    "Russia.": [
+      132
+    ],
+    "strong": [
+      134
+    ],
+    "industrial": [
+      135
+    ],
+    "specialisation": [
+      136
+    ],
+    "sizeable": [
+      138
+    ],
+    "base": [
+      140
+    ],
+    "provide": [
+      141
+    ],
+    "solid": [
+      143
+    ],
+    "foundation": [
+      144
+    ],
+    "further": [
+      146
+    ],
+    "improvements": [
+      147
+    ],
+    "Human": [
+      152
+    ],
+    "Capital": [
+      153
+    ],
+    "Index": [
+      154
+    ],
+    "score": [
+      155
+    ],
+    "was": [
+      156
+    ],
+    "0.623,": [
+      157
+    ],
+    "placing": [
+      158
+    ],
+    "it": [
+      159
+    ],
+    "fourth": [
+      160
+    ],
+    "nine": [
+      163
+    ],
+    "included": [
+      166
+    ],
+    "comparison,": [
+      169
+    ],
+    "while": [
+      170
+    ],
+    "GDP": [
+      171
+    ],
+    "per": [
+      172
+    ],
+    "person": [
+      173
+    ],
+    "employed": [
+      174
+    ],
+    "2024": [
+      176
+    ],
+    "28,948": [
+      180
+    ],
+    "(at": [
+      181
+    ],
+    "2021": [
+      182
+    ],
+    "purchasing": [
+      183
+    ],
+    "power": [
+      184
+    ],
+    "parity),": [
+      185
+    ],
+    "indicating": [
+      186
+    ],
+    "considerable": [
+      187
+    ],
+    "potential": [
+      188
+    ],
+    "productivity": [
+      190,
+      226
+    ],
+    "growth": [
+      191
+    ],
+    "compared": [
+      192
+    ],
+    "higher": [
+      195,
+      221
+    ],
+    "levels": [
+      196
+    ],
+    "Russia": [
+      199
+    ],
+    "Kazakhstan.": [
+      201
+    ],
+    "argues": [
+      204
+    ],
+    "that": [
+      205
+    ],
+    "key": [
+      207
+    ],
+    "strategic": [
+      208
+    ],
+    "priority": [
+      209
+    ],
+    "extends": [
+      210
+    ],
+    "beyond": [
+      211
+    ],
+    "expanding": [
+      212
+    ],
+    "production": [
+      213
+    ],
+    "capacity": [
+      214
+    ],
+    "converting": [
+      216
+    ],
+    "existing": [
+      217
+    ],
+    "capital": [
+      219
+    ],
+    "into": [
+      220
+    ],
+    "through": [
+      227
+    ],
+    "skills": [
+      228
+    ],
+    "technology": [
+      230
+    ],
+    "adoption,": [
+      231
+    ],
+    "effective": [
+      233
+    ],
+    "workplace": [
+      234
+    ],
+    "management.": [
+      235
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-14T0502Z",
+    "discovered_on": "2026-12-14",
+    "source": "openalex",
+    "facet": "F5",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22digital+literacy%22+OR+%22digital+skills%22+OR+%22digital+competence%22+OR+%22employee+training%22+OR+%22technology+acceptance%22+OR+%22technology+adoption%22+OR+%22knowledge+management%22+OR+intranet+OR+%22digitale+Kompetenz%22+OR+%22digitale+Kompetenzen%22+OR+Wissensmanagement%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-30%2Cto_publication_date%3A2026-12-14%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "not_met",
+      "facet": "not_met",
+      "impact": "not_met",
+      "digital_lever": "not_met"
+    },
+    "facets": [],
+    "exclusion_signals": [],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

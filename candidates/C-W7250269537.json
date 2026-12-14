@@ -1,0 +1,494 @@
+{
+  "id": "C-W7250269537",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7250269537",
+  "title": "Pemanfaatan Desain Grafis Berbasis Teknologi Digital untuk Mendukung Efektivitas Komunikasi Program Corporate Social Responsibility di PT Tanjungenim Lestari Pulp and Paper",
+  "authors": [
+    "Amin Hum",
+    "Phinton Panglipur",
+    "Nurmayanti Nurmayanti"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-11-30",
+  "type": "article",
+  "language": "en",
+  "doi": "10.47747/jismab.v7i4.3724",
+  "url": "https://doi.org/10.47747/jismab.v7i4.3724",
+  "found_on": "Jurnal Ilmu Sosial Manajemen Akuntansi dan Bisnis",
+  "abstract_inverted_index": {
+    "This": [
+      0
+    ],
+    "study": [
+      1,
+      25
+    ],
+    "examines": [
+      2
+    ],
+    "how": [
+      3
+    ],
+    "digital": [
+      4,
+      62,
+      153
+    ],
+    "technology-based": [
+      5
+    ],
+    "graphic": [
+      6
+    ],
+    "design": [
+      7,
+      180
+    ],
+    "supports": [
+      8
+    ],
+    "the": [
+      9,
+      37,
+      45,
+      70,
+      100,
+      127,
+      131,
+      139
+    ],
+    "effectiveness": [
+      10
+    ],
+    "of": [
+      11,
+      51,
+      79,
+      114,
+      138,
+      176
+    ],
+    "Corporate": [
+      12
+    ],
+    "Social": [
+      13
+    ],
+    "Responsibility": [
+      14
+    ],
+    "(CSR)": [
+      15
+    ],
+    "communication": [
+      16,
+      88,
+      121,
+      142
+    ],
+    "at": [
+      17
+    ],
+    "PT": [
+      18
+    ],
+    "Tanjungenim": [
+      19
+    ],
+    "Lestari": [
+      20
+    ],
+    "Pulp": [
+      21
+    ],
+    "and": [
+      22,
+      40,
+      42,
+      61,
+      76,
+      96,
+      111,
+      117,
+      145,
+      158,
+      168,
+      174
+    ],
+    "Paper.": [
+      23
+    ],
+    "The": [
+      24
+    ],
+    "used": [
+      26
+    ],
+    "an": [
+      27
+    ],
+    "explanatory": [
+      28,
+      46
+    ],
+    "sequential": [
+      29
+    ],
+    "mixed-methods": [
+      30
+    ],
+    "design,": [
+      31
+    ],
+    "with": [
+      32,
+      123
+    ],
+    "a": [
+      33,
+      65,
+      135
+    ],
+    "quantitative": [
+      34
+    ],
+    "survey": [
+      35
+    ],
+    "as": [
+      36,
+      44,
+      83,
+      178
+    ],
+    "main": [
+      38
+    ],
+    "stage": [
+      39
+    ],
+    "observation": [
+      41
+    ],
+    "documentation": [
+      43,
+      146
+    ],
+    "stage.": [
+      47
+    ],
+    "A": [
+      48
+    ],
+    "saturated": [
+      49
+    ],
+    "sample": [
+      50
+    ],
+    "employees": [
+      52
+    ],
+    "involved": [
+      53
+    ],
+    "in": [
+      54,
+      91,
+      141
+    ],
+    "CSR,": [
+      55
+    ],
+    "corporate": [
+      56,
+      97,
+      183
+    ],
+    "communication,": [
+      57
+    ],
+    "documentation,": [
+      58
+    ],
+    "information": [
+      59,
+      164
+    ],
+    "technology,": [
+      60
+    ],
+    "media": [
+      63
+    ],
+    "completed": [
+      64
+    ],
+    "Likert-scale": [
+      66
+    ],
+    "questionnaire.": [
+      67
+    ],
+    "Based": [
+      68
+    ],
+    "on": [
+      69
+    ],
+    "Technology": [
+      71
+    ],
+    "Acceptance": [
+      72
+    ],
+    "Model,": [
+      73
+    ],
+    "perceived": [
+      74,
+      77,
+      109,
+      112,
+      124
+    ],
+    "usefulness": [
+      75,
+      110,
+      125,
+      173
+    ],
+    "ease": [
+      78,
+      113,
+      175
+    ],
+    "use": [
+      80,
+      115,
+      177
+    ],
+    "were": [
+      81
+    ],
+    "treated": [
+      82
+    ],
+    "independent": [
+      84
+    ],
+    "variables,": [
+      85
+    ],
+    "while": [
+      86
+    ],
+    "CSR": [
+      87,
+      120,
+      163,
+      184
+    ],
+    "effectiveness,": [
+      89,
+      122
+    ],
+    "reflected": [
+      90
+    ],
+    "understanding,": [
+      92
+    ],
+    "interest,": [
+      93
+    ],
+    "participation,": [
+      94
+    ],
+    "support,": [
+      95
+    ],
+    "image,": [
+      98
+    ],
+    "was": [
+      99
+    ],
+    "dependent": [
+      101
+    ],
+    "variable.": [
+      102
+    ],
+    "Multiple": [
+      103
+    ],
+    "linear": [
+      104
+    ],
+    "regression": [
+      105
+    ],
+    "showed": [
+      106
+    ],
+    "that": [
+      107,
+      152
+    ],
+    "both": [
+      108
+    ],
+    "positively": [
+      116
+    ],
+    "significantly": [
+      118
+    ],
+    "affect": [
+      119
+    ],
+    "making": [
+      126
+    ],
+    "stronger": [
+      128
+    ],
+    "contribution.": [
+      129
+    ],
+    "Together,": [
+      130
+    ],
+    "two": [
+      132
+    ],
+    "variables": [
+      133
+    ],
+    "explain": [
+      134
+    ],
+    "substantial": [
+      136
+    ],
+    "share": [
+      137
+    ],
+    "variation": [
+      140
+    ],
+    "effectiveness.": [
+      143
+    ],
+    "Observation": [
+      144
+    ],
+    "supported": [
+      147
+    ],
+    "this": [
+      148
+    ],
+    "pattern": [
+      149
+    ],
+    "by": [
+      150
+    ],
+    "showing": [
+      151
+    ],
+    "posters,": [
+      154
+    ],
+    "infographics,": [
+      155
+    ],
+    "social-media": [
+      156
+    ],
+    "content,": [
+      157
+    ],
+    "other": [
+      159
+    ],
+    "visual": [
+      160
+    ],
+    "publications": [
+      161
+    ],
+    "made": [
+      162
+    ],
+    "more": [
+      165
+    ],
+    "concise,": [
+      166
+    ],
+    "accessible,": [
+      167
+    ],
+    "engaging.": [
+      169
+    ],
+    "These": [
+      170
+    ],
+    "findings": [
+      171
+    ],
+    "position": [
+      172
+    ],
+    "important": [
+      179
+    ],
+    "criteria": [
+      181
+    ],
+    "for": [
+      182
+    ],
+    "communication.": [
+      185
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-14T0502Z",
+    "discovered_on": "2026-12-14",
+    "source": "openalex",
+    "facet": "F5",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22digital+literacy%22+OR+%22digital+skills%22+OR+%22digital+competence%22+OR+%22employee+training%22+OR+%22technology+acceptance%22+OR+%22technology+adoption%22+OR+%22knowledge+management%22+OR+intranet+OR+%22digitale+Kompetenz%22+OR+%22digitale+Kompetenzen%22+OR+Wissensmanagement%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-30%2Cto_publication_date%3A2026-12-14%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "met",
+      "facet": "met",
+      "impact": "unclear",
+      "digital_lever": "met"
+    },
+    "facets": [
+      "F3",
+      "F5"
+    ],
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Recommend rejection",
+    "reason": "The study surveys employees of one pulp and paper company who work in CSR, communication and digital media. It uses the Technology Acceptance Model to ask whether perceived usefulness and ease of use of digital graphic design (posters, infographics, social-media content) predict how effective the company's CSR communication is. It fails on the digital_lever criterion, and the impact criterion that screening left unclear is not met either. The digital design is a communication product aimed at outside audiences. It is not a property of the digital workplace provided to employees, such as tool reliability, usability or enablement. The outcomes are audience understanding, interest, support and corporate image, not psychological, performance-related or usage-related effects on employees. No employee-facing problem is under study, so the remedy test has nothing to place inside the provided digital workplace. The subject is also tied to one professional function, CSR and corporate communication, rather than general office or knowledge work. Cautions: Cultural cohort applies, since the company name and setting point to an Indonesian sample outside Europe and North America (not a ground for rejection). Single industry applies (pulp and paper), but the subject is not general. Narrow evidence is possible, because this is one site with a saturated sample whose size the abstract does not give, but it is not the deciding factor."
+  },
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

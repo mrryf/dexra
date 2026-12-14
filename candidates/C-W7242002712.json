@@ -1,0 +1,1182 @@
+{
+  "id": "C-W7242002712",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7242002712",
+  "title": "End-to-End Associate Experience as the Core Operating System of Custom Retail: A Human-Centered Systems Design Framework",
+  "authors": [
+    "Mazdul Hasan Choudhury"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-11-30",
+  "type": "article",
+  "language": "en",
+  "doi": "10.70917/ijcisim-2026-6182",
+  "url": "https://doi.org/10.70917/ijcisim-2026-6182",
+  "found_on": "International Journal of Computer Information Systems and Industrial Management Applications",
+  "abstract_inverted_index": {
+    "Purpose:": [
+      0
+    ],
+    "The": [
+      1,
+      64,
+      79,
+      128,
+      152,
+      190,
+      215,
+      231,
+      297,
+      326,
+      361,
+      406
+    ],
+    "assumption": [
+      2
+    ],
+    "is": [
+      3,
+      37,
+      48,
+      92,
+      130,
+      192,
+      199,
+      318,
+      346,
+      456,
+      464,
+      491
+    ],
+    "that": [
+      4,
+      107,
+      234,
+      392,
+      499
+    ],
+    "the": [
+      5,
+      7,
+      11,
+      13,
+      20,
+      42,
+      44,
+      53,
+      57,
+      71,
+      109,
+      114,
+      193,
+      196,
+      203,
+      237,
+      262,
+      272,
+      329,
+      353,
+      444,
+      474,
+      485,
+      505
+    ],
+    "better": [
+      6,
+      12,
+      428
+    ],
+    "back": [
+      8,
+      65
+    ],
+    "end": [
+      9,
+      66
+    ],
+    "systems,": [
+      10,
+      224
+    ],
+    "customer": [
+      14,
+      72,
+      80,
+      180,
+      197,
+      471,
+      482
+    ],
+    "outcome,": [
+      15,
+      400
+    ],
+    "and": [
+      16,
+      62,
+      90,
+      118,
+      149,
+      166,
+      227,
+      250,
+      286,
+      322,
+      373,
+      436
+    ],
+    "that’s": [
+      17
+    ],
+    "not": [
+      18,
+      186,
+      265,
+      401
+    ],
+    "necessarily": [
+      19
+    ],
+    "case": [
+      21
+    ],
+    "for": [
+      22,
+      219,
+      352,
+      383
+    ],
+    "most": [
+      23
+    ],
+    "retail": [
+      24,
+      150,
+      173,
+      309,
+      316,
+      337,
+      354,
+      384,
+      506
+    ],
+    "leaders.": [
+      25
+    ],
+    "This": [
+      26,
+      103,
+      462,
+      489
+    ],
+    "paper": [
+      27,
+      104,
+      129,
+      463
+    ],
+    "questions": [
+      28
+    ],
+    "that.": [
+      29
+    ],
+    "When": [
+      30
+    ],
+    "it": [
+      31,
+      76,
+      479
+    ],
+    "comes": [
+      32,
+      178
+    ],
+    "to": [
+      33,
+      70,
+      124,
+      331,
+      417,
+      448
+    ],
+    "custom": [
+      34,
+      183,
+      308
+    ],
+    "retail,": [
+      35,
+      341
+    ],
+    "there": [
+      36
+    ],
+    "always": [
+      38
+    ],
+    "a": [
+      39,
+      97,
+      121,
+      167,
+      172,
+      187,
+      279,
+      332,
+      347,
+      379,
+      398,
+      465,
+      495,
+      501
+    ],
+    "person": [
+      40,
+      50
+    ],
+    "in": [
+      41,
+      171,
+      182,
+      209,
+      278,
+      303,
+      307
+    ],
+    "middle,": [
+      43
+    ],
+    "store": [
+      45,
+      418
+    ],
+    "associate.": [
+      46
+    ],
+    "It": [
+      47
+    ],
+    "this": [
+      49,
+      210
+    ],
+    "who": [
+      51
+    ],
+    "takes": [
+      52
+    ],
+    "order,": [
+      54
+    ],
+    "deals": [
+      55
+    ],
+    "with": [
+      56,
+      350,
+      443
+    ],
+    "catalog": [
+      58
+    ],
+    "restrictions,": [
+      59
+    ],
+    "handles": [
+      60
+    ],
+    "exceptions": [
+      61
+    ],
+    "communicates.": [
+      63
+    ],
+    "does": [
+      67
+    ],
+    "everything": [
+      68
+    ],
+    "either": [
+      69
+    ],
+    "via": [
+      73
+    ],
+    "associate": [
+      74,
+      84,
+      110,
+      191,
+      204,
+      267,
+      394,
+      424,
+      441
+    ],
+    "or": [
+      75
+    ],
+    "stops": [
+      77
+    ],
+    "there.": [
+      78
+    ],
+    "experience": [
+      81,
+      111,
+      177,
+      181,
+      395,
+      442,
+      472,
+      483,
+      487
+    ],
+    "collapses": [
+      82
+    ],
+    "when": [
+      83
+    ],
+    "tools": [
+      85
+    ],
+    "are": [
+      86,
+      222
+    ],
+    "less": [
+      87
+    ],
+    "than": [
+      88,
+      469
+    ],
+    "user-friendly": [
+      89
+    ],
+    "work": [
+      91
+    ],
+    "mentally": [
+      93
+    ],
+    "demanding.": [
+      94
+    ],
+    "So,": [
+      95
+    ],
+    "having": [
+      96
+    ],
+    "sophisticated": [
+      98
+    ],
+    "back-end": [
+      99
+    ],
+    "won’t": [
+      100
+    ],
+    "solve": [
+      101
+    ],
+    "it.": [
+      102
+    ],
+    "will": [
+      105
+    ],
+    "argue": [
+      106
+    ],
+    "designing": [
+      108,
+      481
+    ],
+    "should": [
+      112
+    ],
+    "be": [
+      113,
+      301
+    ],
+    "first": [
+      115
+    ],
+    "priority": [
+      116
+    ],
+    "—": [
+      117,
+      339,
+      345,
+      364,
+      377
+    ],
+    "then": [
+      119
+    ],
+    "provide": [
+      120
+    ],
+    "four-step": [
+      122
+    ],
+    "approach": [
+      123
+    ],
+    "doing": [
+      125
+    ],
+    "so.": [
+      126
+    ],
+    "Design/methodology/approach:": [
+      127
+    ],
+    "based": [
+      131,
+      200
+    ],
+    "on": [
+      132,
+      157,
+      201,
+      504
+    ],
+    "peer-reviewed": [
+      133
+    ],
+    "literature": [
+      134
+    ],
+    "from": [
+      135,
+      473,
+      484
+    ],
+    "fields": [
+      136
+    ],
+    "of": [
+      137,
+      244,
+      264,
+      328,
+      334,
+      408,
+      476
+    ],
+    "human-centered": [
+      138
+    ],
+    "design,": [
+      139
+    ],
+    "cognitive": [
+      140,
+      163,
+      225,
+      245,
+      312,
+      367,
+      432
+    ],
+    "load": [
+      141,
+      164,
+      313,
+      368
+    ],
+    "theory,": [
+      142
+    ],
+    "frontline": [
+      143
+    ],
+    "AI": [
+      144
+    ],
+    "interaction,": [
+      145,
+      211
+    ],
+    "service": [
+      146
+    ],
+    "encounter": [
+      147
+    ],
+    "design": [
+      148,
+      376,
+      430,
+      466
+    ],
+    "operations.": [
+      151
+    ],
+    "key": [
+      153
+    ],
+    "sources": [
+      154
+    ],
+    "include": [
+      155,
+      393
+    ],
+    "research": [
+      156,
+      324
+    ],
+    "Industry": [
+      158
+    ],
+    "5.0": [
+      159
+    ],
+    "(human-AI": [
+      160
+    ],
+    "collaboration),": [
+      161
+    ],
+    "controlled": [
+      162,
+      256,
+      304
+    ],
+    "studies": [
+      165
+    ],
+    "randomized": [
+      168,
+      255
+    ],
+    "scheduling": [
+      169
+    ],
+    "experiment": [
+      170,
+      257
+    ],
+    "environment.": [
+      174
+    ],
+    "Findings:": [
+      175
+    ],
+    "Associate": [
+      176
+    ],
+    "before": [
+      179
+    ],
+    "retail.": [
+      184
+    ],
+    "It’s": [
+      185
+    ],
+    "flow-dependent": [
+      188
+    ],
+    "variable.": [
+      189
+    ],
+    "translator:": [
+      194
+    ],
+    "what": [
+      195,
+      202
+    ],
+    "receives": [
+      198
+    ],
+    "can": [
+      205,
+      235
+    ],
+    "do": [
+      206
+    ],
+    "right": [
+      207
+    ],
+    "now,": [
+      208
+    ],
+    "using": [
+      212
+    ],
+    "these": [
+      213
+    ],
+    "tools.": [
+      214
+    ],
+    "primary": [
+      216
+    ],
+    "factors": [
+      217
+    ],
+    "responsible": [
+      218
+    ],
+    "translation": [
+      220
+    ],
+    "failure": [
+      221
+    ],
+    "fragmented": [
+      223
+    ],
+    "overload": [
+      226
+    ],
+    "poorly": [
+      228,
+      320
+    ],
+    "ordered": [
+      229
+    ],
+    "workflows.": [
+      230
+    ],
+    "four": [
+      232
+    ],
+    "levers": [
+      233
+    ],
+    "have": [
+      236
+    ],
+    "greatest": [
+      238
+    ],
+    "impact": [
+      239,
+      503
+    ],
+    "are:": [
+      240
+    ],
+    "Tool": [
+      241
+    ],
+    "unification,": [
+      242
+    ],
+    "Reduction": [
+      243
+    ],
+    "load,": [
+      246
+    ],
+    "Real-time": [
+      247
+    ],
+    "task": [
+      248,
+      371
+    ],
+    "orchestration": [
+      249
+    ],
+    "Feedback": [
+      251
+    ],
+    "loop": [
+      252,
+      375
+    ],
+    "design.": [
+      253
+    ],
+    "A": [
+      254
+    ],
+    "at": [
+      258
+    ],
+    "Gap,": [
+      259
+    ],
+    "Inc.": [
+      260
+    ],
+    "demonstrates": [
+      261
+    ],
+    "consequences": [
+      263
+    ],
+    "taking": [
+      266
+    ],
+    "working": [
+      268,
+      425
+    ],
+    "conditions": [
+      269,
+      416,
+      426
+    ],
+    "seriously.": [
+      270
+    ],
+    "Implementing": [
+      271
+    ],
+    "changes": [
+      273
+    ],
+    "across": [
+      274
+    ],
+    "28": [
+      275
+    ],
+    "stores": [
+      276
+    ],
+    "resulted": [
+      277
+    ],
+    "5.1%": [
+      280
+    ],
+    "productivity": [
+      281
+    ],
+    "improvement,": [
+      282
+    ],
+    "3.3%": [
+      283
+    ],
+    "sales": [
+      284
+    ],
+    "improvement": [
+      285
+    ],
+    "1.8%": [
+      287
+    ],
+    "labor": [
+      288
+    ],
+    "cost": [
+      289
+    ],
+    "savings": [
+      290
+    ],
+    "(Kesavan": [
+      291
+    ],
+    "et": [
+      292,
+      410
+    ],
+    "al.,": [
+      293
+    ],
+    "2022).": [
+      294
+    ],
+    "Research": [
+      295
+    ],
+    "limitations/implications:": [
+      296
+    ],
+    "framework": [
+      298,
+      330,
+      363
+    ],
+    "presented": [
+      299
+    ],
+    "could": [
+      300
+    ],
+    "tested": [
+      302
+    ],
+    "field": [
+      305
+    ],
+    "experiments": [
+      306
+    ],
+    "settings.": [
+      310
+    ],
+    "Associates’": [
+      311
+    ],
+    "during": [
+      314
+    ],
+    "naturalistic": [
+      315
+    ],
+    "exchanges": [
+      317
+    ],
+    "still": [
+      319
+    ],
+    "understood": [
+      321
+    ],
+    "deserves": [
+      323
+    ],
+    "attention.": [
+      325
+    ],
+    "extension": [
+      327
+    ],
+    "variety": [
+      333
+    ],
+    "high-complexity,": [
+      335
+    ],
+    "associate-driven": [
+      336
+    ],
+    "environments": [
+      338
+    ],
+    "specialty": [
+      340
+    ],
+    "pharmacy,": [
+      342
+    ],
+    "consumer": [
+      343
+    ],
+    "electronics": [
+      344
+    ],
+    "fruitful": [
+      348
+    ],
+    "area": [
+      349
+    ],
+    "implications": [
+      351
+    ],
+    "technology": [
+      355,
+      385,
+      507
+    ],
+    "investment": [
+      356,
+      508
+    ],
+    "decision-making": [
+      357
+    ],
+    "process.": [
+      358
+    ],
+    "Practical": [
+      359
+    ],
+    "implications:": [
+      360,
+      422
+    ],
+    "four-pillar": [
+      362
+    ],
+    "unified": [
+      365
+    ],
+    "tools,": [
+      366
+    ],
+    "reduction,": [
+      369
+    ],
+    "real-time": [
+      370
+    ],
+    "orchestration,": [
+      372
+    ],
+    "feedback": [
+      374
+    ],
+    "provides": [
+      378
+    ],
+    "concrete": [
+      380
+    ],
+    "operational": [
+      381,
+      415,
+      497
+    ],
+    "agenda": [
+      382
+    ],
+    "investment.": [
+      386
+    ],
+    "Leadership": [
+      387
+    ],
+    "must": [
+      388
+    ],
+    "establish": [
+      389
+    ],
+    "performance": [
+      390
+    ],
+    "frameworks": [
+      391
+    ],
+    "quality": [
+      396
+    ],
+    "as": [
+      397
+    ],
+    "business": [
+      399
+    ],
+    "merely": [
+      402
+    ],
+    "an": [
+      403
+    ],
+    "HR": [
+      404
+    ],
+    "metric.": [
+      405
+    ],
+    "findings": [
+      407
+    ],
+    "Kesavan": [
+      409
+    ],
+    "al.": [
+      411
+    ],
+    "(2022)": [
+      412
+    ],
+    "directly": [
+      413
+    ],
+    "link": [
+      414
+    ],
+    "financial": [
+      419
+    ],
+    "results.": [
+      420
+    ],
+    "Social": [
+      421
+    ],
+    "Improving": [
+      423
+    ],
+    "through": [
+      427
+    ],
+    "system": [
+      429
+    ],
+    "reduces": [
+      431
+    ],
+    "overload,": [
+      433
+    ],
+    "lowers": [
+      434
+    ],
+    "turnover,": [
+      435
+    ],
+    "preserves": [
+      437
+    ],
+    "institutional": [
+      438
+    ],
+    "knowledge.": [
+      439
+    ],
+    "Designing": [
+      440
+    ],
+    "same": [
+      445
+    ],
+    "rigor": [
+      446
+    ],
+    "applied": [
+      447
+    ],
+    "upstream": [
+      449
+    ],
+    "systems": [
+      450
+    ],
+    "creates": [
+      451
+    ],
+    "workplaces": [
+      452
+    ],
+    "where": [
+      453
+    ],
+    "human": [
+      454
+    ],
+    "agency": [
+      455
+    ],
+    "maintained": [
+      457
+    ],
+    "alongside": [
+      458
+    ],
+    "AI-assisted": [
+      459
+    ],
+    "efficiency.": [
+      460
+    ],
+    "Originality/value:": [
+      461
+    ],
+    "inversion.": [
+      467
+    ],
+    "Rather": [
+      468
+    ],
+    "creating": [
+      470
+    ],
+    "standpoint": [
+      475
+    ],
+    "process": [
+      477
+    ],
+    "efficiency,": [
+      478
+    ],
+    "suggests": [
+      480
+    ],
+    "associates’": [
+      486
+    ],
+    "layer.": [
+      488
+    ],
+    "concept": [
+      490
+    ],
+    "broken": [
+      492
+    ],
+    "down": [
+      493
+    ],
+    "into": [
+      494
+    ],
+    "specific": [
+      496
+    ],
+    "plan": [
+      498
+    ],
+    "has": [
+      500
+    ],
+    "direct": [
+      502
+    ],
+    "agenda.": [
+      509
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-14T0502Z",
+    "discovered_on": "2026-12-14",
+    "source": "openalex",
+    "facet": "F2",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22generative+AI%22+OR+%22generative+artificial+intelligence%22+OR+%22AI+assistant%22+OR+%22AI+adoption%22+OR+%22human-AI+collaboration%22+OR+%22algorithmic+management%22+OR+%22generative+KI%22+OR+%22k%C3%BCnstliche+Intelligenz%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-30%2Cto_publication_date%3A2026-12-14%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "not_met",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "met"
+    },
+    "facets": [
+      "F2",
+      "F3",
+      "F4"
+    ],
+    "exclusion_signals": [
+      "wrong_population"
+    ],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

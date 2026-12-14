@@ -1,0 +1,532 @@
+{
+  "id": "C-W7250730885",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7250730885",
+  "title": "Occupational Technostress in Healthcare Workers: Magnitude, Dimensions, and Associated Outcomes. A Systematic Review and Meta-Analysis",
+  "authors": [
+    "Rodrigo Flores-Palacios",
+    "Sandra Pajares-Centeno",
+    "Víctor Chara-Saenz",
+    "Jorge Lopez-Arce",
+    "Gustavo Martin Vera Mamani",
+    "Yessenia Danidtza Gomez-Aguilar",
+    "Silvana Beatriz Cabana-Yupanqui",
+    "Israel N. Chaparro-Cruz",
+    "Andy Williams Chamoli Falcón"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-01",
+  "type": "review",
+  "language": "en",
+  "doi": "10.1177/24705470261510935",
+  "url": "https://doi.org/10.1177/24705470261510935",
+  "found_on": "Chronic Stress",
+  "abstract_inverted_index": {
+    "Occupational": [
+      0
+    ],
+    "technostress": [
+      1,
+      134,
+      150
+    ],
+    "may": [
+      2
+    ],
+    "contribute": [
+      3
+    ],
+    "to": [
+      4,
+      131
+    ],
+    "chronic": [
+      5
+    ],
+    "strain": [
+      6
+    ],
+    "in": [
+      7,
+      35
+    ],
+    "healthcare,": [
+      8
+    ],
+    "but": [
+      9
+    ],
+    "estimates": [
+      10
+    ],
+    "vary": [
+      11
+    ],
+    "across": [
+      12,
+      111,
+      177
+    ],
+    "instruments": [
+      13
+    ],
+    "and": [
+      14,
+      23,
+      50,
+      85,
+      113,
+      123,
+      165,
+      181
+    ],
+    "settings.": [
+      15,
+      114,
+      178
+    ],
+    "We": [
+      16
+    ],
+    "searched": [
+      17
+    ],
+    "PubMed/MEDLINE,": [
+      18
+    ],
+    "Scopus,": [
+      19
+    ],
+    "Web": [
+      20
+    ],
+    "of": [
+      21,
+      32,
+      39
+    ],
+    "Science,": [
+      22
+    ],
+    "ERIC": [
+      24
+    ],
+    "through": [
+      25
+    ],
+    "30": [
+      26
+    ],
+    "October": [
+      27
+    ],
+    "2026": [
+      28
+    ],
+    "for": [
+      29,
+      46,
+      163,
+      167
+    ],
+    "observational": [
+      30
+    ],
+    "studies": [
+      31,
+      65,
+      75,
+      183
+    ],
+    "technology-attributable": [
+      33
+    ],
+    "stress": [
+      34
+    ],
+    "healthcare": [
+      36
+    ],
+    "workers.": [
+      37
+    ],
+    "Risk": [
+      38
+    ],
+    "bias": [
+      40
+    ],
+    "was": [
+      41,
+      104,
+      146
+    ],
+    "assessed": [
+      42
+    ],
+    "with": [
+      43,
+      58,
+      117,
+      137,
+      157
+    ],
+    "JBI": [
+      44
+    ],
+    "tools": [
+      45
+    ],
+    "all": [
+      47
+    ],
+    "55": [
+      48
+    ],
+    "studies,": [
+      49,
+      156
+    ],
+    "data": [
+      51
+    ],
+    "were": [
+      52,
+      76,
+      152
+    ],
+    "synthesized": [
+      53
+    ],
+    "using": [
+      54,
+      184
+    ],
+    "Paule-Mandel": [
+      55
+    ],
+    "random-effects": [
+      56
+    ],
+    "models": [
+      57
+    ],
+    "Hartung-Knapp": [
+      59
+    ],
+    "confidence": [
+      60
+    ],
+    "intervals": [
+      61,
+      172
+    ],
+    "(PROSPERO": [
+      62
+    ],
+    "CRD420261418865).": [
+      63
+    ],
+    "Fifty-five": [
+      64
+    ],
+    "included": [
+      66
+    ],
+    "at": [
+      67
+    ],
+    "least": [
+      68
+    ],
+    "40,624": [
+      69
+    ],
+    "participants.": [
+      70
+    ],
+    "Overall": [
+      71
+    ],
+    "scores": [
+      72
+    ],
+    "from": [
+      73
+    ],
+    "15": [
+      74
+    ],
+    "summarized": [
+      77
+    ],
+    "by": [
+      78
+    ],
+    "instrument": [
+      79
+    ],
+    "because": [
+      80
+    ],
+    "domain": [
+      81
+    ],
+    "coverage,": [
+      82
+    ],
+    "response": [
+      83
+    ],
+    "anchors,": [
+      84
+    ],
+    "scoring": [
+      86
+    ],
+    "rules": [
+      87
+    ],
+    "differed.": [
+      88
+    ],
+    "Across": [
+      89
+    ],
+    "five": [
+      90
+    ],
+    "exploratory": [
+      91
+    ],
+    "dimension": [
+      92
+    ],
+    "syntheses,": [
+      93
+    ],
+    "techno-overload": [
+      94
+    ],
+    "had": [
+      95
+    ],
+    "the": [
+      96
+    ],
+    "highest": [
+      97
+    ],
+    "pooled": [
+      98
+    ],
+    "point": [
+      99
+    ],
+    "estimate": [
+      100
+    ],
+    "(3.46).": [
+      101
+    ],
+    "Between-study": [
+      102
+    ],
+    "heterogeneity": [
+      103,
+      159
+    ],
+    "considerable": [
+      105
+    ],
+    "(I": [
+      106,
+      160
+    ],
+    "2,": [
+      107,
+      161
+    ],
+    "97.4%-99.7%),": [
+      108
+    ],
+    "limiting": [
+      109,
+      175
+    ],
+    "comparisons": [
+      110
+    ],
+    "dimensions": [
+      112
+    ],
+    "Technostress": [
+      115
+    ],
+    "correlated": [
+      116,
+      136
+    ],
+    "burnout": [
+      118,
+      164
+    ],
+    "(r=0.29;": [
+      119
+    ],
+    "95%": [
+      120,
+      128,
+      141
+    ],
+    "CI,": [
+      121,
+      129,
+      142
+    ],
+    "0.10-0.45)": [
+      122
+    ],
+    "lower": [
+      124
+    ],
+    "job": [
+      125,
+      138,
+      168
+    ],
+    "satisfaction": [
+      126,
+      139
+    ],
+    "(r=−0.15;": [
+      127
+    ],
+    "−0.28": [
+      130
+    ],
+    "−0.02),": [
+      132
+    ],
+    "whereas": [
+      133
+    ],
+    "inhibitors": [
+      135
+    ],
+    "(r=0.18;": [
+      140
+    ],
+    "0.10-0.26).": [
+      143
+    ],
+    "GRADE": [
+      144
+    ],
+    "certainty": [
+      145
+    ],
+    "very": [
+      147
+    ],
+    "low.": [
+      148
+    ],
+    "Both": [
+      149
+    ],
+    "correlations": [
+      151
+    ],
+    "based": [
+      153
+    ],
+    "on": [
+      154
+    ],
+    "seven": [
+      155
+    ],
+    "substantial": [
+      158
+    ],
+    "85.0%": [
+      162
+    ],
+    "80.0%": [
+      166
+    ],
+    "satisfaction).": [
+      169
+    ],
+    "Their": [
+      170
+    ],
+    "prediction": [
+      171
+    ],
+    "crossed": [
+      173
+    ],
+    "zero,": [
+      174
+    ],
+    "transferability": [
+      176
+    ],
+    "Longitudinal,": [
+      179
+    ],
+    "intervention,": [
+      180
+    ],
+    "biomarker": [
+      182
+    ],
+    "harmonized": [
+      185
+    ],
+    "measures": [
+      186
+    ],
+    "are": [
+      187
+    ],
+    "needed.": [
+      188
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-14T0502Z",
+    "discovered_on": "2026-12-14",
+    "source": "openalex",
+    "facet": "F3",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22techno-unreliability%22+OR+%22techno-complexity%22+OR+%22technology+hassles%22+OR+%22technical+difficulties%22+OR+%22technical+problems%22+OR+%22enterprise+software%22+OR+%22IT+support%22+OR+technostress+OR+%22technische+St%C3%B6rungen%22+OR+%22IT-Support%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-30%2Cto_publication_date%3A2026-12-14%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "not_met",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "met"
+    },
+    "facets": [
+      "F3",
+      "F4"
+    ],
+    "exclusion_signals": [
+      "wrong_population"
+    ],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

@@ -1,0 +1,675 @@
+{
+  "id": "C-W7250744397",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7250744397",
+  "title": "Bridging Special Education and Employment: Assessing the Transition of Learners with Disabilities Toward Job-Ready Skills in the Province of Siquijor",
+  "authors": [
+    "Michael Mahinay",
+    "Danny Tinae",
+    "Jenly Tapasao",
+    "Grace Albia",
+    "Liezl Joy Dagoy",
+    "Sallie Angeles"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-12",
+  "type": "article",
+  "language": "en",
+  "doi": "10.5281/zenodo.25127460",
+  "url": "https://doi.org/10.5281/zenodo.25127460",
+  "found_on": "International Journal of Education, Research, and Innovation Perspectives",
+  "abstract_inverted_index": {
+    "This": [
+      0
+    ],
+    "study": [
+      1,
+      233
+    ],
+    "examined": [
+      2
+    ],
+    "the": [
+      3,
+      10,
+      17,
+      47,
+      202
+    ],
+    "implementation": [
+      4
+    ],
+    "of": [
+      5,
+      12,
+      19
+    ],
+    "school-to-employment": [
+      6,
+      237
+    ],
+    "transition": [
+      7,
+      30,
+      40,
+      50,
+      125,
+      188
+    ],
+    "services": [
+      8,
+      51,
+      115,
+      189
+    ],
+    "and": [
+      9,
+      28,
+      37,
+      46,
+      52,
+      70,
+      85,
+      94,
+      105,
+      132,
+      147,
+      153,
+      173,
+      190,
+      214,
+      224,
+      229,
+      242,
+      250
+    ],
+    "job-readiness": [
+      11,
+      191
+    ],
+    "learners": [
+      13,
+      65
+    ],
+    "with": [
+      14,
+      66,
+      108
+    ],
+    "disabilities": [
+      15,
+      67
+    ],
+    "in": [
+      16,
+      68,
+      123,
+      142
+    ],
+    "Province": [
+      18
+    ],
+    "Siquijor": [
+      20
+    ],
+    "as": [
+      21
+    ],
+    "a": [
+      22,
+      78,
+      119,
+      181
+    ],
+    "basis": [
+      23
+    ],
+    "for": [
+      24,
+      111
+    ],
+    "developing": [
+      25
+    ],
+    "an": [
+      26
+    ],
+    "integrated": [
+      27
+    ],
+    "sustainable": [
+      29
+    ],
+    "program.": [
+      31
+    ],
+    "Specifically,": [
+      32
+    ],
+    "it": [
+      33
+    ],
+    "assessed": [
+      34
+    ],
+    "teacher-respondents’": [
+      35
+    ],
+    "demographic": [
+      36
+    ],
+    "professional": [
+      38
+    ],
+    "profiles,": [
+      39
+    ],
+    "services,": [
+      41
+    ],
+    "learners’": [
+      42
+    ],
+    "job-readiness,": [
+      43,
+      140
+    ],
+    "stakeholder": [
+      44,
+      230
+    ],
+    "support,": [
+      45
+    ],
+    "relationship": [
+      48,
+      186
+    ],
+    "between": [
+      49,
+      187
+    ],
+    "job-readiness.": [
+      53
+    ],
+    "A": [
+      54
+    ],
+    "quantitative": [
+      55
+    ],
+    "descriptive-correlational": [
+      56
+    ],
+    "research": [
+      57
+    ],
+    "design": [
+      58
+    ],
+    "was": [
+      59,
+      167,
+      217
+    ],
+    "employed,": [
+      60
+    ],
+    "involving": [
+      61
+    ],
+    "eight": [
+      62
+    ],
+    "teachers": [
+      63
+    ],
+    "handling": [
+      64
+    ],
+    "special": [
+      69
+    ],
+    "inclusive": [
+      71,
+      243
+    ],
+    "education": [
+      72
+    ],
+    "settings.": [
+      73
+    ],
+    "Data": [
+      74
+    ],
+    "were": [
+      75,
+      102,
+      116
+    ],
+    "gathered": [
+      76
+    ],
+    "using": [
+      77,
+      87
+    ],
+    "researcher-developed": [
+      79
+    ],
+    "questionnaire": [
+      80
+    ],
+    "administered": [
+      81
+    ],
+    "through": [
+      82
+    ],
+    "Google": [
+      83
+    ],
+    "Forms": [
+      84
+    ],
+    "analyzed": [
+      86
+    ],
+    "frequency,": [
+      88
+    ],
+    "percentage,": [
+      89
+    ],
+    "weighted": [
+      90
+    ],
+    "mean,": [
+      91
+    ],
+    "standard": [
+      92
+    ],
+    "deviation,": [
+      93
+    ],
+    "Spearman": [
+      95
+    ],
+    "rank-order": [
+      96
+    ],
+    "correlation.": [
+      97
+    ],
+    "Results": [
+      98
+    ],
+    "revealed": [
+      99,
+      180
+    ],
+    "that": [
+      100,
+      235
+    ],
+    "respondents": [
+      101
+    ],
+    "predominantly": [
+      103
+    ],
+    "female": [
+      104
+    ],
+    "early-career": [
+      106
+    ],
+    "educators": [
+      107
+    ],
+    "varying": [
+      109
+    ],
+    "opportunities": [
+      110
+    ],
+    "specialized": [
+      112
+    ],
+    "training.": [
+      113
+    ],
+    "Transition": [
+      114
+    ],
+    "implemented": [
+      117
+    ],
+    "to": [
+      118,
+      219
+    ],
+    "great": [
+      120
+    ],
+    "extent,": [
+      121
+    ],
+    "particularly": [
+      122,
+      141
+    ],
+    "individualized": [
+      124,
+      221
+    ],
+    "planning,": [
+      126,
+      222
+    ],
+    "independent": [
+      127,
+      148
+    ],
+    "living": [
+      128
+    ],
+    "preparation,": [
+      129
+    ],
+    "career": [
+      130
+    ],
+    "awareness,": [
+      131
+    ],
+    "workplace": [
+      133
+    ],
+    "readiness.": [
+      134
+    ],
+    "Learners": [
+      135
+    ],
+    "demonstrated": [
+      136
+    ],
+    "generally": [
+      137,
+      168
+    ],
+    "high": [
+      138
+    ],
+    "teacher-assessed": [
+      139
+    ],
+    "communication,": [
+      143
+    ],
+    "task": [
+      144
+    ],
+    "performance,": [
+      145
+    ],
+    "teamwork,": [
+      146
+    ],
+    "living.": [
+      149
+    ],
+    "However,": [
+      150
+    ],
+    "work-based": [
+      151
+    ],
+    "learning": [
+      152
+    ],
+    "employment": [
+      154,
+      227
+    ],
+    "exposure": [
+      155
+    ],
+    "received": [
+      156
+    ],
+    "moderate": [
+      157
+    ],
+    "ratings,": [
+      158
+    ],
+    "while": [
+      159
+    ],
+    "digital": [
+      160,
+      225
+    ],
+    "literacy": [
+      161
+    ],
+    "required": [
+      162
+    ],
+    "further": [
+      163
+    ],
+    "development.": [
+      164
+    ],
+    "Stakeholder": [
+      165
+    ],
+    "support": [
+      166
+    ],
+    "extensive,": [
+      169
+    ],
+    "although": [
+      170
+    ],
+    "family": [
+      171
+    ],
+    "participation": [
+      172
+    ],
+    "inter-agency": [
+      174
+    ],
+    "coordination": [
+      175
+    ],
+    "needed": [
+      176
+    ],
+    "improvement.": [
+      177
+    ],
+    "Correlation": [
+      178
+    ],
+    "analysis": [
+      179
+    ],
+    "positive": [
+      182
+    ],
+    "but": [
+      183
+    ],
+    "statistically": [
+      184
+    ],
+    "non-significant": [
+      185
+    ],
+    "(ρ": [
+      192
+    ],
+    "=": [
+      193,
+      196
+    ],
+    "0.645,": [
+      194
+    ],
+    "p": [
+      195
+    ],
+    "0.089),": [
+      197
+    ],
+    "warranting": [
+      198
+    ],
+    "cautious": [
+      199
+    ],
+    "interpretation": [
+      200
+    ],
+    "given": [
+      201
+    ],
+    "small": [
+      203
+    ],
+    "sample.": [
+      204
+    ],
+    "Based": [
+      205
+    ],
+    "on": [
+      206
+    ],
+    "these": [
+      207
+    ],
+    "findings,": [
+      208
+    ],
+    "PROJECT": [
+      209
+    ],
+    "S.T.E.P.": [
+      210
+    ],
+    "(Siquijor": [
+      211
+    ],
+    "Transition,": [
+      212
+    ],
+    "Employment,": [
+      213
+    ],
+    "Empowerment": [
+      215
+    ],
+    "Program)": [
+      216
+    ],
+    "proposed": [
+      218
+    ],
+    "strengthen": [
+      220
+    ],
+    "vocational": [
+      223
+    ],
+    "skills,": [
+      226
+    ],
+    "exposure,": [
+      228
+    ],
+    "collaboration.": [
+      231
+    ],
+    "The": [
+      232
+    ],
+    "concludes": [
+      234
+    ],
+    "successful": [
+      236
+    ],
+    "transitions": [
+      238
+    ],
+    "require": [
+      239
+    ],
+    "sustained,": [
+      240
+    ],
+    "coordinated,": [
+      241
+    ],
+    "efforts": [
+      244
+    ],
+    "among": [
+      245
+    ],
+    "educational": [
+      246
+    ],
+    "institutions,": [
+      247
+    ],
+    "families,": [
+      248
+    ],
+    "employers,": [
+      249
+    ],
+    "communities.": [
+      251
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-14T0502Z",
+    "discovered_on": "2026-12-14",
+    "source": "openalex",
+    "facet": "F5",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22digital+literacy%22+OR+%22digital+skills%22+OR+%22digital+competence%22+OR+%22employee+training%22+OR+%22technology+acceptance%22+OR+%22technology+adoption%22+OR+%22knowledge+management%22+OR+intranet+OR+%22digitale+Kompetenz%22+OR+%22digitale+Kompetenzen%22+OR+Wissensmanagement%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-30%2Cto_publication_date%3A2026-12-14%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "not_met",
+      "facet": "unclear",
+      "impact": "not_met",
+      "digital_lever": "not_met"
+    },
+    "facets": [],
+    "exclusion_signals": [
+      "wrong_population"
+    ],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

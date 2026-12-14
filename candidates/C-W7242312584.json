@@ -1,0 +1,506 @@
+{
+  "id": "C-W7242312584",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7242312584",
+  "title": "Design and Implementation of an Automated Feedback System Based on Korean Pronunciation Assessment Orchestration",
+  "authors": [
+    "Eun-Ai Cho"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-01",
+  "type": "article",
+  "language": "en",
+  "doi": "10.18209/iakle.2026.37.4.675",
+  "url": "https://doi.org/10.18209/iakle.2026.37.4.675",
+  "found_on": null,
+  "abstract_inverted_index": {
+    "This": [
+      0
+    ],
+    "study": [
+      1
+    ],
+    "presents": [
+      2,
+      46
+    ],
+    "the": [
+      3,
+      25,
+      52,
+      69,
+      149,
+      156,
+      179
+    ],
+    "design": [
+      4
+    ],
+    "and": [
+      5,
+      22,
+      38,
+      57,
+      67,
+      81,
+      95,
+      101,
+      113,
+      129,
+      143,
+      178
+    ],
+    "implementation": [
+      6
+    ],
+    "of": [
+      7,
+      158,
+      175,
+      182
+    ],
+    "a": [
+      8,
+      41,
+      78,
+      82,
+      159,
+      169
+    ],
+    "Korean": [
+      9,
+      165
+    ],
+    "read-aloud": [
+      10
+    ],
+    "pronunciation": [
+      11,
+      16,
+      55,
+      160
+    ],
+    "assessment": [
+      12,
+      17
+    ],
+    "system": [
+      13,
+      26,
+      162
+    ],
+    "based": [
+      14
+    ],
+    "on": [
+      15
+    ],
+    "orchestration.": [
+      18
+    ],
+    "Using": [
+      19
+    ],
+    "generative": [
+      20
+    ],
+    "AI": [
+      21
+    ],
+    "Google": [
+      23
+    ],
+    "Workspace,": [
+      24
+    ],
+    "connects": [
+      27
+    ],
+    "audio": [
+      28,
+      135
+    ],
+    "submission,": [
+      29
+    ],
+    "automated": [
+      30,
+      176
+    ],
+    "analysis,": [
+      31,
+      136
+    ],
+    "result": [
+      32,
+      137
+    ],
+    "storage,": [
+      33,
+      138
+    ],
+    "feedback": [
+      34,
+      45,
+      139
+    ],
+    "delivery,": [
+      35,
+      140
+    ],
+    "error": [
+      36,
+      144
+    ],
+    "recovery,": [
+      37
+    ],
+    "resubmission": [
+      39
+    ],
+    "in": [
+      40
+    ],
+    "single": [
+      42,
+      83
+    ],
+    "workflow.": [
+      43
+    ],
+    "Automated": [
+      44
+    ],
+    "target": [
+      47
+    ],
+    "expressions,": [
+      48
+    ],
+    "pronunciations": [
+      49
+    ],
+    "recognized": [
+      50
+    ],
+    "by": [
+      51,
+      108,
+      123
+    ],
+    "system,": [
+      53
+    ],
+    "relevant": [
+      54
+    ],
+    "rules,": [
+      56
+    ],
+    "correction": [
+      58
+    ],
+    "guidance": [
+      59
+    ],
+    "so": [
+      60
+    ],
+    "that": [
+      61,
+      134
+    ],
+    "learners": [
+      62,
+      128
+    ],
+    "can": [
+      63
+    ],
+    "review": [
+      64
+    ],
+    "their": [
+      65
+    ],
+    "performance": [
+      66
+    ],
+    "repeat": [
+      68
+    ],
+    "same": [
+      70
+    ],
+    "task.": [
+      71
+    ],
+    "Each": [
+      72
+    ],
+    "form": [
+      73
+    ],
+    "submission": [
+      74
+    ],
+    "is": [
+      75
+    ],
+    "registered": [
+      76
+    ],
+    "as": [
+      77
+    ],
+    "pending": [
+      79,
+      86
+    ],
+    "row,": [
+      80
+    ],
+    "worker": [
+      84,
+      96
+    ],
+    "processes": [
+      85
+    ],
+    "rows": [
+      87
+    ],
+    "sequentially": [
+      88
+    ],
+    "at": [
+      89,
+      109
+    ],
+    "one-minute": [
+      90
+    ],
+    "intervals.": [
+      91
+    ],
+    "Row-level": [
+      92
+    ],
+    "status": [
+      93
+    ],
+    "management": [
+      94
+    ],
+    "leases": [
+      97
+    ],
+    "prevent": [
+      98
+    ],
+    "duplicate": [
+      99
+    ],
+    "scoring": [
+      100
+    ],
+    "email": [
+      102
+    ],
+    "delivery.": [
+      103
+    ],
+    "Gemini": [
+      104
+    ],
+    "requests": [
+      105
+    ],
+    "are": [
+      106,
+      115
+    ],
+    "separated": [
+      107
+    ],
+    "least": [
+      110
+    ],
+    "4.2": [
+      111
+    ],
+    "seconds,": [
+      112
+    ],
+    "errors": [
+      114
+    ],
+    "routed": [
+      116
+    ],
+    "to": [
+      117,
+      148
+    ],
+    "reprocessing,": [
+      118
+    ],
+    "operator": [
+      119
+    ],
+    "review,": [
+      120
+    ],
+    "or": [
+      121
+    ],
+    "termination": [
+      122
+    ],
+    "type.": [
+      124
+    ],
+    "Data": [
+      125
+    ],
+    "from": [
+      126
+    ],
+    "five": [
+      127
+    ],
+    "functional": [
+      130
+    ],
+    "test": [
+      131
+    ],
+    "records": [
+      132
+    ],
+    "showed": [
+      133
+    ],
+    "duplicate-processing": [
+      141
+    ],
+    "prevention,": [
+      142
+    ],
+    "recovery": [
+      145
+    ],
+    "operated": [
+      146
+    ],
+    "according": [
+      147
+    ],
+    "defined": [
+      150
+    ],
+    "state": [
+      151
+    ],
+    "transitions.": [
+      152
+    ],
+    "The": [
+      153,
+      173
+    ],
+    "findings": [
+      154
+    ],
+    "demonstrate": [
+      155
+    ],
+    "feasibility": [
+      157
+    ],
+    "practice": [
+      161
+    ],
+    "for": [
+      163
+    ],
+    "small-scale": [
+      164
+    ],
+    "language": [
+      166
+    ],
+    "classes": [
+      167
+    ],
+    "without": [
+      168
+    ],
+    "separately": [
+      170
+    ],
+    "managed": [
+      171
+    ],
+    "server.": [
+      172
+    ],
+    "validity": [
+      174
+    ],
+    "scores": [
+      177
+    ],
+    "educational": [
+      180
+    ],
+    "effects": [
+      181
+    ],
+    "repeated": [
+      183
+    ],
+    "use": [
+      184
+    ],
+    "require": [
+      185
+    ],
+    "further": [
+      186
+    ],
+    "research.": [
+      187
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-14T0502Z",
+    "discovered_on": "2026-12-14",
+    "source": "openalex",
+    "facet": "F2",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22generative+AI%22+OR+%22generative+artificial+intelligence%22+OR+%22AI+assistant%22+OR+%22AI+adoption%22+OR+%22human-AI+collaboration%22+OR+%22algorithmic+management%22+OR+%22generative+KI%22+OR+%22k%C3%BCnstliche+Intelligenz%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-30%2Cto_publication_date%3A2026-12-14%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "not_met",
+      "facet": "not_met",
+      "impact": "not_met",
+      "digital_lever": "not_met"
+    },
+    "facets": [],
+    "exclusion_signals": [
+      "wrong_population"
+    ],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

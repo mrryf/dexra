@@ -1,0 +1,654 @@
+{
+  "id": "C-W7250713134",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7250713134",
+  "title": "A Study on the Role of Artificial Intelligence in Transforming HRM Practices and Enhancing Employee Performance with Special Reference to Selected Organisations in Hennur, Bengaluru",
+  "authors": [
+    "John Peter Kirubagaran",
+    "Maria"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-11-30",
+  "type": "article",
+  "language": "en",
+  "doi": "10.64880/ijeagr.v1i4.12",
+  "url": "https://doi.org/10.64880/ijeagr.v1i4.12",
+  "found_on": "International Journal of Educational Analysis and Global Research (IJEAGR)",
+  "abstract_inverted_index": {
+    "Artificial": [
+      0,
+      86
+    ],
+    "Intelligence": [
+      1,
+      87
+    ],
+    "(AI)": [
+      2
+    ],
+    "is": [
+      3,
+      206
+    ],
+    "increasingly": [
+      4
+    ],
+    "transforming": [
+      5,
+      89
+    ],
+    "Human": [
+      6
+    ],
+    "Resource": [
+      7
+    ],
+    "Management": [
+      8
+    ],
+    "(HRM)": [
+      9
+    ],
+    "practices": [
+      10,
+      91,
+      123
+    ],
+    "by": [
+      11
+    ],
+    "improving": [
+      12,
+      216
+    ],
+    "the": [
+      13,
+      34,
+      83,
+      109,
+      126,
+      129,
+      201,
+      247
+    ],
+    "efficiency,": [
+      14,
+      141
+    ],
+    "accuracy": [
+      15
+    ],
+    "and": [
+      16,
+      39,
+      42,
+      48,
+      62,
+      73,
+      92,
+      124,
+      134,
+      144,
+      154,
+      161,
+      181,
+      192,
+      199,
+      219,
+      235,
+      253
+    ],
+    "effectiveness": [
+      17
+    ],
+    "of": [
+      18,
+      24,
+      85,
+      111,
+      131,
+      139,
+      232,
+      249
+    ],
+    "various": [
+      19
+    ],
+    "organisational": [
+      20
+    ],
+    "functions.": [
+      21
+    ],
+    "The": [
+      22,
+      77,
+      147,
+      204,
+      241
+    ],
+    "integration": [
+      23
+    ],
+    "AI-based": [
+      25
+    ],
+    "technologies": [
+      26,
+      133
+    ],
+    "into": [
+      27,
+      211
+    ],
+    "human": [
+      28,
+      263
+    ],
+    "resource": [
+      29
+    ],
+    "activities": [
+      30
+    ],
+    "has": [
+      31
+    ],
+    "significantly": [
+      32
+    ],
+    "changed": [
+      33
+    ],
+    "traditional": [
+      35
+    ],
+    "approaches": [
+      36
+    ],
+    "to": [
+      37,
+      81,
+      99,
+      197,
+      208,
+      215,
+      238
+    ],
+    "recruitment": [
+      38,
+      60
+    ],
+    "selection,": [
+      40
+    ],
+    "training": [
+      41
+    ],
+    "development,": [
+      43
+    ],
+    "performance": [
+      44,
+      136,
+      221
+    ],
+    "appraisal,": [
+      45
+    ],
+    "employee": [
+      46,
+      94,
+      118,
+      135,
+      220,
+      236
+    ],
+    "engagement": [
+      47
+    ],
+    "workforce": [
+      49
+    ],
+    "management.": [
+      50
+    ],
+    "AI": [
+      51,
+      112,
+      132,
+      213,
+      251
+    ],
+    "tools": [
+      52,
+      185
+    ],
+    "such": [
+      53,
+      186,
+      225
+    ],
+    "as": [
+      54,
+      187,
+      226
+    ],
+    "machine": [
+      55
+    ],
+    "learning,": [
+      56
+    ],
+    "predictive": [
+      57
+    ],
+    "analytics,": [
+      58
+    ],
+    "automated": [
+      59
+    ],
+    "systems": [
+      61
+    ],
+    "AI-powered": [
+      63
+    ],
+    "chatbots": [
+      64
+    ],
+    "help": [
+      65,
+      244
+    ],
+    "organisations": [
+      66,
+      101,
+      167,
+      245
+    ],
+    "streamline": [
+      67
+    ],
+    "HR": [
+      68,
+      115,
+      122,
+      162,
+      256
+    ],
+    "operations,": [
+      69
+    ],
+    "reduce": [
+      70
+    ],
+    "administrative": [
+      71
+    ],
+    "workload": [
+      72
+    ],
+    "support": [
+      74
+    ],
+    "data-driven": [
+      75
+    ],
+    "decision-making.": [
+      76
+    ],
+    "present": [
+      78
+    ],
+    "study": [
+      79,
+      148,
+      205
+    ],
+    "aims": [
+      80
+    ],
+    "examine": [
+      82
+    ],
+    "role": [
+      84
+    ],
+    "in": [
+      88,
+      102,
+      114,
+      137,
+      165
+    ],
+    "HRM": [
+      90,
+      217
+    ],
+    "enhancing": [
+      93
+    ],
+    "performance,": [
+      95
+    ],
+    "with": [
+      96,
+      262
+    ],
+    "special": [
+      97
+    ],
+    "reference": [
+      98
+    ],
+    "selected": [
+      100,
+      166
+    ],
+    "Hennur,": [
+      103
+    ],
+    "Bengaluru.": [
+      104
+    ],
+    "It": [
+      105
+    ],
+    "focuses": [
+      106
+    ],
+    "on": [
+      107
+    ],
+    "understanding": [
+      108
+    ],
+    "extent": [
+      110
+    ],
+    "adoption": [
+      113,
+      252
+    ],
+    "activities,": [
+      116
+    ],
+    "analysing": [
+      117
+    ],
+    "perceptions": [
+      119
+    ],
+    "towards": [
+      120
+    ],
+    "AI-enabled": [
+      121
+    ],
+    "examining": [
+      125
+    ],
+    "relationship": [
+      127
+    ],
+    "between": [
+      128
+    ],
+    "use": [
+      130
+    ],
+    "terms": [
+      138
+    ],
+    "productivity,": [
+      140
+    ],
+    "work": [
+      142
+    ],
+    "quality": [
+      143
+    ],
+    "job": [
+      145
+    ],
+    "satisfaction.": [
+      146
+    ],
+    "adopts": [
+      149
+    ],
+    "a": [
+      150,
+      169
+    ],
+    "descriptive": [
+      151
+    ],
+    "research": [
+      152,
+      177
+    ],
+    "design": [
+      153
+    ],
+    "uses": [
+      155
+    ],
+    "primary": [
+      156
+    ],
+    "data": [
+      157,
+      173,
+      227
+    ],
+    "collected": [
+      158,
+      202
+    ],
+    "from": [
+      159,
+      176
+    ],
+    "employees": [
+      160
+    ],
+    "professionals": [
+      163
+    ],
+    "working": [
+      164
+    ],
+    "through": [
+      168
+    ],
+    "structured": [
+      170
+    ],
+    "questionnaire.": [
+      171
+    ],
+    "Secondary": [
+      172
+    ],
+    "are": [
+      174
+    ],
+    "gathered": [
+      175
+    ],
+    "journals,": [
+      178
+    ],
+    "books,": [
+      179
+    ],
+    "articles": [
+      180
+    ],
+    "relevant": [
+      182
+    ],
+    "publications.": [
+      183
+    ],
+    "Statistical": [
+      184
+    ],
+    "percentage": [
+      188
+    ],
+    "analysis,": [
+      189
+    ],
+    "mean,": [
+      190
+    ],
+    "correlation": [
+      191
+    ],
+    "regression": [
+      193
+    ],
+    "may": [
+      194,
+      243
+    ],
+    "be": [
+      195
+    ],
+    "used": [
+      196
+    ],
+    "analyse": [
+      198
+    ],
+    "interpret": [
+      200
+    ],
+    "data.": [
+      203
+    ],
+    "expected": [
+      207
+    ],
+    "provide": [
+      209
+    ],
+    "insights": [
+      210
+    ],
+    "how": [
+      212
+    ],
+    "contributes": [
+      214
+    ],
+    "efficiency": [
+      218
+    ],
+    "while": [
+      222
+    ],
+    "identifying": [
+      223
+    ],
+    "challenges": [
+      224
+    ],
+    "privacy,": [
+      228
+    ],
+    "algorithmic": [
+      229
+    ],
+    "bias,": [
+      230
+    ],
+    "lack": [
+      231
+    ],
+    "technical": [
+      233
+    ],
+    "knowledge": [
+      234
+    ],
+    "resistance": [
+      237
+    ],
+    "technological": [
+      239,
+      260
+    ],
+    "changes.": [
+      240
+    ],
+    "findings": [
+      242
+    ],
+    "understand": [
+      246
+    ],
+    "importance": [
+      248
+    ],
+    "responsible": [
+      250
+    ],
+    "develop": [
+      254
+    ],
+    "effective": [
+      255
+    ],
+    "strategies": [
+      257
+    ],
+    "that": [
+      258
+    ],
+    "balance": [
+      259
+    ],
+    "advancement": [
+      261
+    ],
+    "involvement.": [
+      264
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-14T0502Z",
+    "discovered_on": "2026-12-14",
+    "source": "openalex",
+    "facet": "F2",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22generative+AI%22+OR+%22generative+artificial+intelligence%22+OR+%22AI+assistant%22+OR+%22AI+adoption%22+OR+%22human-AI+collaboration%22+OR+%22algorithmic+management%22+OR+%22generative+KI%22+OR+%22k%C3%BCnstliche+Intelligenz%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-30%2Cto_publication_date%3A2026-12-14%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "met",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "not_met"
+    },
+    "facets": [
+      "F2"
+    ],
+    "exclusion_signals": [],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

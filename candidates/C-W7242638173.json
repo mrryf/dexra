@@ -1,0 +1,654 @@
+{
+  "id": "C-W7242638173",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7242638173",
+  "title": "The Impact of Artificial Intellegence on Fraud detection and risk management in Indian Fintech firms",
+  "authors": [
+    "Allen D'mello",
+    "Nathan Choppara"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-01",
+  "type": "article",
+  "language": "en",
+  "doi": "10.55041/ijsrem69818",
+  "url": "https://doi.org/10.55041/ijsrem69818",
+  "found_on": "INTERANTIONAL JOURNAL OF SCIENTIFIC RESEARCH IN ENGINEERING AND MANAGEMENT",
+  "abstract_inverted_index": {
+    "The": [
+      0,
+      159,
+      223
+    ],
+    "rapid": [
+      1
+    ],
+    "diffusion": [
+      2
+    ],
+    "of": [
+      3,
+      81,
+      157,
+      177
+    ],
+    "Artificial": [
+      4
+    ],
+    "Intelligence": [
+      5
+    ],
+    "(AI)": [
+      6
+    ],
+    "across": [
+      7
+    ],
+    "the": [
+      8,
+      32,
+      49,
+      75,
+      89,
+      171,
+      200,
+      220
+    ],
+    "Indian": [
+      9,
+      44,
+      67,
+      249
+    ],
+    "financial": [
+      10,
+      100,
+      239
+    ],
+    "technology": [
+      11,
+      101
+    ],
+    "(FinTech)": [
+      12
+    ],
+    "sector": [
+      13
+    ],
+    "has": [
+      14
+    ],
+    "fundamentally": [
+      15
+    ],
+    "reshaped": [
+      16
+    ],
+    "how": [
+      17,
+      122
+    ],
+    "firms": [
+      18,
+      46,
+      69,
+      83,
+      198,
+      218
+    ],
+    "detect": [
+      19
+    ],
+    "fraudulent": [
+      20
+    ],
+    "activity": [
+      21
+    ],
+    "and": [
+      22,
+      26,
+      38,
+      40,
+      56,
+      72,
+      99,
+      114,
+      133,
+      150,
+      166,
+      173,
+      187,
+      196,
+      211,
+      233,
+      242,
+      253
+    ],
+    "manage": [
+      23
+    ],
+    "operational,": [
+      24
+    ],
+    "credit,": [
+      25
+    ],
+    "compliance": [
+      27
+    ],
+    "risk.": [
+      28
+    ],
+    "This": [
+      29
+    ],
+    "study": [
+      30,
+      76
+    ],
+    "examines": [
+      31
+    ],
+    "relationship": [
+      33
+    ],
+    "between": [
+      34
+    ],
+    "AI": [
+      35,
+      123,
+      126,
+      135,
+      163,
+      167
+    ],
+    "adoption": [
+      36,
+      102,
+      124,
+      164
+    ],
+    "maturity": [
+      37
+    ],
+    "fraud-detection": [
+      39,
+      139,
+      179,
+      205
+    ],
+    "risk-management": [
+      41,
+      147,
+      188
+    ],
+    "outcomes": [
+      42
+    ],
+    "among": [
+      43
+    ],
+    "FinTech": [
+      45,
+      68,
+      250
+    ],
+    "operating": [
+      47
+    ],
+    "in": [
+      48,
+      88,
+      103,
+      199,
+      219
+    ],
+    "digital": [
+      50,
+      52
+    ],
+    "payments,": [
+      51
+    ],
+    "lending,": [
+      53
+    ],
+    "InsurTech,": [
+      54
+    ],
+    "WealthTech,": [
+      55
+    ],
+    "RegTech": [
+      57
+    ],
+    "segments.": [
+      58
+    ],
+    "Because": [
+      59
+    ],
+    "access": [
+      60
+    ],
+    "to": [
+      61,
+      85,
+      120,
+      138
+    ],
+    "proprietary": [
+      62
+    ],
+    "transaction-level": [
+      63,
+      259
+    ],
+    "fraud": [
+      64,
+      94,
+      152,
+      212
+    ],
+    "data": [
+      65,
+      260
+    ],
+    "from": [
+      66
+    ],
+    "is": [
+      70
+    ],
+    "commercially": [
+      71
+    ],
+    "regulatorily": [
+      73
+    ],
+    "restricted,": [
+      74
+    ],
+    "constructs": [
+      77
+    ],
+    "a": [
+      78,
+      145,
+      155,
+      244
+    ],
+    "synthetic": [
+      79,
+      228
+    ],
+    "dataset": [
+      80
+    ],
+    "240": [
+      82
+    ],
+    "calibrated": [
+      84
+    ],
+    "patterns": [
+      86
+    ],
+    "reported": [
+      87
+    ],
+    "extant": [
+      90
+    ],
+    "literature": [
+      91,
+      236
+    ],
+    "on": [
+      92,
+      227,
+      237
+    ],
+    "AI-enabled": [
+      93,
+      238
+    ],
+    "detection,": [
+      95
+    ],
+    "credit": [
+      96
+    ],
+    "risk": [
+      97,
+      240
+    ],
+    "analytics,": [
+      98
+    ],
+    "emerging": [
+      104
+    ],
+    "markets.": [
+      105
+    ],
+    "Descriptive": [
+      106
+    ],
+    "statistics,": [
+      107
+    ],
+    "Pearson": [
+      108
+    ],
+    "correlation": [
+      109
+    ],
+    "analysis,": [
+      110
+    ],
+    "multiple": [
+      111
+    ],
+    "linear": [
+      112
+    ],
+    "regression,": [
+      113
+    ],
+    "one-way": [
+      115
+    ],
+    "ANOVA/Welch": [
+      116
+    ],
+    "t-tests": [
+      117
+    ],
+    "are": [
+      118,
+      170,
+      230
+    ],
+    "used": [
+      119
+    ],
+    "examine": [
+      121
+    ],
+    "level,": [
+      125
+    ],
+    "investment": [
+      127,
+      168
+    ],
+    "intensity,": [
+      128
+    ],
+    "data-infrastructure": [
+      129
+    ],
+    "quality,": [
+      130
+    ],
+    "regulatory": [
+      131
+    ],
+    "compliance,": [
+      132
+    ],
+    "employee": [
+      134
+    ],
+    "training": [
+      136
+    ],
+    "relate": [
+      137
+    ],
+    "accuracy,": [
+      140
+    ],
+    "false-positive": [
+      141
+    ],
+    "rates,": [
+      142
+    ],
+    "detection": [
+      143
+    ],
+    "speed,": [
+      144
+    ],
+    "composite": [
+      146
+    ],
+    "effectiveness": [
+      148,
+      189
+    ],
+    "index,": [
+      149
+    ],
+    "annual": [
+      151
+    ],
+    "losses": [
+      153,
+      213
+    ],
+    "as": [
+      154
+    ],
+    "percentage": [
+      156,
+      208
+    ],
+    "revenue.": [
+      158
+    ],
+    "results": [
+      160
+    ],
+    "show": [
+      161
+    ],
+    "that": [
+      162,
+      197,
+      248
+    ],
+    "level": [
+      165
+    ],
+    "intensity": [
+      169
+    ],
+    "strongest": [
+      172
+    ],
+    "most": [
+      174
+    ],
+    "consistent": [
+      175,
+      231
+    ],
+    "predictors": [
+      176
+    ],
+    "superior": [
+      178
+    ],
+    "accuracy": [
+      180,
+      206
+    ],
+    "(β": [
+      181,
+      190
+    ],
+    "=": [
+      182,
+      191
+    ],
+    "3.43,": [
+      183
+    ],
+    "p": [
+      184,
+      193
+    ],
+    "<": [
+      185,
+      194
+    ],
+    ".001)": [
+      186
+    ],
+    "3.90,": [
+      192
+    ],
+    ".001),": [
+      195
+    ],
+    "highest": [
+      201
+    ],
+    "AI-maturity": [
+      202
+    ],
+    "tercile": [
+      203
+    ],
+    "report": [
+      204
+    ],
+    "13.3": [
+      207
+    ],
+    "points": [
+      209
+    ],
+    "higher": [
+      210
+    ],
+    "46.4": [
+      214
+    ],
+    "percent": [
+      215
+    ],
+    "lower": [
+      216
+    ],
+    "than": [
+      217
+    ],
+    "lowest": [
+      221
+    ],
+    "tercile.": [
+      222
+    ],
+    "findings,": [
+      224
+    ],
+    "while": [
+      225
+    ],
+    "based": [
+      226
+    ],
+    "data,": [
+      229
+    ],
+    "with": [
+      232
+    ],
+    "extend": [
+      234
+    ],
+    "prior": [
+      235
+    ],
+    "management": [
+      241
+    ],
+    "offer": [
+      243
+    ],
+    "reproducible": [
+      245
+    ],
+    "analytical": [
+      246
+    ],
+    "template": [
+      247
+    ],
+    "firms,": [
+      251
+    ],
+    "regulators,": [
+      252
+    ],
+    "researchers": [
+      254
+    ],
+    "can": [
+      255
+    ],
+    "adapt": [
+      256
+    ],
+    "once": [
+      257
+    ],
+    "real": [
+      258
+    ],
+    "become": [
+      261
+    ],
+    "available.": [
+      262
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-14T0502Z",
+    "discovered_on": "2026-12-14",
+    "source": "openalex",
+    "facet": "F2",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22generative+AI%22+OR+%22generative+artificial+intelligence%22+OR+%22AI+assistant%22+OR+%22AI+adoption%22+OR+%22human-AI+collaboration%22+OR+%22algorithmic+management%22+OR+%22generative+KI%22+OR+%22k%C3%BCnstliche+Intelligenz%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-30%2Cto_publication_date%3A2026-12-14%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "not_met",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "unclear"
+    },
+    "facets": [
+      "F2"
+    ],
+    "exclusion_signals": [
+      "wrong_population"
+    ],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

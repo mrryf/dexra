@@ -1,0 +1,533 @@
+{
+  "id": "C-W7242446334",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7242446334",
+  "title": "Human-Centric Supply Chain Management in the Industry 5.0 Era: A Systematic Literature Review of Human Capabilities, Digital Transformation, and Sustainability",
+  "authors": [
+    "Sofiani Nalwin Nurbani",
+    "Elisa Kusrini",
+    "Imam Djati Widodo"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-03",
+  "type": "review",
+  "language": "en",
+  "doi": "10.24014/jti.v12i2.41007",
+  "url": "https://doi.org/10.24014/jti.v12i2.41007",
+  "found_on": "Jurnal Teknik Industri Jurnal Hasil Penelitian dan Karya Ilmiah dalam Bidang Teknik Industri",
+  "abstract_inverted_index": {
+    "Human-centric": [
+      0
+    ],
+    "supply": [
+      1,
+      64
+    ],
+    "chain": [
+      2,
+      65
+    ],
+    "management": [
+      3
+    ],
+    "(HC-SCM)": [
+      4
+    ],
+    "is": [
+      5,
+      114,
+      123,
+      152
+    ],
+    "central": [
+      6
+    ],
+    "to": [
+      7,
+      49
+    ],
+    "Industry": [
+      8
+    ],
+    "5.0,": [
+      9
+    ],
+    "yet": [
+      10
+    ],
+    "its": [
+      11
+    ],
+    "concepts,": [
+      12
+    ],
+    "measures,": [
+      13
+    ],
+    "and": [
+      14,
+      45,
+      55,
+      60,
+      63,
+      67,
+      91,
+      116,
+      120,
+      133,
+      147,
+      163,
+      179,
+      186,
+      191
+    ],
+    "evidence": [
+      15,
+      77,
+      117,
+      130
+    ],
+    "base": [
+      16
+    ],
+    "remain": [
+      17,
+      166
+    ],
+    "fragmented.": [
+      18
+    ],
+    "This": [
+      19
+    ],
+    "systematic": [
+      20
+    ],
+    "literature": [
+      21
+    ],
+    "review": [
+      22,
+      95,
+      170
+    ],
+    "follows": [
+      23
+    ],
+    "PRISMA": [
+      24
+    ],
+    "2020": [
+      25
+    ],
+    "using": [
+      26
+    ],
+    "Scopus.com": [
+      27
+    ],
+    "only": [
+      28
+    ],
+    "(search": [
+      29
+    ],
+    "run": [
+      30
+    ],
+    "on": [
+      31,
+      111,
+      118
+    ],
+    "2": [
+      32
+    ],
+    "November": [
+      33
+    ],
+    "2026):": [
+      34
+    ],
+    "635": [
+      35
+    ],
+    "records": [
+      36
+    ],
+    "were": [
+      37,
+      43,
+      47
+    ],
+    "identified,": [
+      38
+    ],
+    "239": [
+      39
+    ],
+    "articles": [
+      40
+    ],
+    "from": [
+      41
+    ],
+    "2015–2026": [
+      42
+    ],
+    "screened,": [
+      44
+    ],
+    "113": [
+      46
+    ],
+    "mapped": [
+      48
+    ],
+    "four": [
+      50
+    ],
+    "themes:": [
+      51
+    ],
+    "conceptual": [
+      52,
+      93
+    ],
+    "foundations,": [
+      53
+    ],
+    "human": [
+      54,
+      139
+    ],
+    "organizational": [
+      56
+    ],
+    "capabilities,": [
+      57,
+      140,
+      146
+    ],
+    "digital": [
+      58,
+      141
+    ],
+    "transformation": [
+      59
+    ],
+    "human–technology": [
+      61
+    ],
+    "integration,": [
+      62
+    ],
+    "processes": [
+      66
+    ],
+    "sustainability.": [
+      68
+    ],
+    "Each": [
+      69
+    ],
+    "record": [
+      70
+    ],
+    "was": [
+      71
+    ],
+    "classified": [
+      72
+    ],
+    "by": [
+      73,
+      104
+    ],
+    "design": [
+      74
+    ],
+    "into": [
+      75
+    ],
+    "an": [
+      76,
+      134
+    ],
+    "tier:": [
+      78
+    ],
+    "18": [
+      79
+    ],
+    "quantitative": [
+      80
+    ],
+    "field": [
+      81
+    ],
+    "studies,": [
+      82,
+      87,
+      90
+    ],
+    "15": [
+      83
+    ],
+    "qualitative": [
+      84
+    ],
+    "or": [
+      85,
+      94,
+      127
+    ],
+    "expert-based": [
+      86
+    ],
+    "45": [
+      88
+    ],
+    "model-based": [
+      89
+    ],
+    "35": [
+      92
+    ],
+    "studies.": [
+      96
+    ],
+    "Studies": [
+      97
+    ],
+    "agree": [
+      98
+    ],
+    "that": [
+      99,
+      155,
+      183
+    ],
+    "technology": [
+      100
+    ],
+    "adoption": [
+      101
+    ],
+    "does": [
+      102
+    ],
+    "not": [
+      103,
+      157
+    ],
+    "itself": [
+      105
+    ],
+    "yield": [
+      106
+    ],
+    "human-centric": [
+      107
+    ],
+    "outcomes": [
+      108,
+      122
+    ],
+    "but": [
+      109
+    ],
+    "diverge": [
+      110
+    ],
+    "how": [
+      112
+    ],
+    "human-centricity": [
+      113
+    ],
+    "operationalized,": [
+      115
+    ],
+    "worker-level": [
+      119
+    ],
+    "sustainability": [
+      121,
+      148
+    ],
+    "mostly": [
+      124
+    ],
+    "cross-sectional,": [
+      125
+    ],
+    "modeled,": [
+      126
+    ],
+    "conceptual.": [
+      128
+    ],
+    "An": [
+      129
+    ],
+    "gap": [
+      131
+    ],
+    "map": [
+      132
+    ],
+    "evidence-graded": [
+      135
+    ],
+    "multi-level": [
+      136
+    ],
+    "framework": [
+      137,
+      151
+    ],
+    "link": [
+      138
+    ],
+    "transformation,": [
+      142
+    ],
+    "socio-technical": [
+      143
+    ],
+    "practices,": [
+      144
+    ],
+    "process": [
+      145
+    ],
+    "outcomes;": [
+      149
+    ],
+    "the": [
+      150
+    ],
+    "a": [
+      153,
+      172,
+      176,
+      180
+    ],
+    "proposition": [
+      154
+    ],
+    "has": [
+      156
+    ],
+    "been": [
+      158
+    ],
+    "empirically": [
+      159
+    ],
+    "validated.": [
+      160
+    ],
+    "Full-text": [
+      161
+    ],
+    "verification": [
+      162
+    ],
+    "criterion-level": [
+      164
+    ],
+    "appraisal": [
+      165
+    ],
+    "in": [
+      167,
+      189
+    ],
+    "progress.": [
+      168
+    ],
+    "The": [
+      169
+    ],
+    "provides": [
+      171
+    ],
+    "traceable": [
+      173
+    ],
+    "study": [
+      174
+    ],
+    "register,": [
+      175
+    ],
+    "comparative": [
+      177
+    ],
+    "synthesis,": [
+      178
+    ],
+    "research": [
+      181
+    ],
+    "agenda": [
+      182
+    ],
+    "emphasizes": [
+      184
+    ],
+    "longitudinal": [
+      185
+    ],
+    "process-level": [
+      187
+    ],
+    "studies": [
+      188
+    ],
+    "small": [
+      190
+    ],
+    "medium": [
+      192
+    ],
+    "enterprises.": [
+      193
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-14T0502Z",
+    "discovered_on": "2026-12-14",
+    "source": "openalex",
+    "facet": "F5",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22digital+literacy%22+OR+%22digital+skills%22+OR+%22digital+competence%22+OR+%22employee+training%22+OR+%22technology+acceptance%22+OR+%22technology+adoption%22+OR+%22knowledge+management%22+OR+intranet+OR+%22digitale+Kompetenz%22+OR+%22digitale+Kompetenzen%22+OR+Wissensmanagement%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-30%2Cto_publication_date%3A2026-12-14%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "unclear",
+      "facet": "met",
+      "impact": "unclear",
+      "digital_lever": "unclear"
+    },
+    "facets": [
+      "F1"
+    ],
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Recommend rejection",
+    "reason": "This systematic review maps 113 studies on human-centric supply chain management under Industry 5.0. It covers conceptual foundations, human and organisational capabilities, digital transformation, and supply chain processes and sustainability. The criterion that tips it is impact, with work context and digital lever close behind. Psychological, performance or usage effects on employees are not the object of study. The abstract mentions worker-level outcomes only as a thinly evidenced side theme. It also never describes employees doing office or knowledge work. The subject is bound to supply chain and industrial operations, which the exclusion for subjects tied to one industry or profession covers. The digital transformation theme is broad and organisational, so no property of the digital workplace as provided to employees is identified as the cause. The abstract names no remedy that lies with the digital workplace. Screening left work context, impact and digital lever as unclear, and the abstract does not resolve any of them. No caution applies. The abstract does not describe a sample region, and the review is not a single-site study."
+  },
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

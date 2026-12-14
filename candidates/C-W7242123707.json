@@ -1,0 +1,518 @@
+{
+  "id": "C-W7242123707",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7242123707",
+  "title": "How fully remote employees experience organizational culture: signals of trust, connection, and belonging",
+  "authors": [
+    "Ryan Sommer"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-02",
+  "type": "article",
+  "language": "en",
+  "doi": "10.3389/forgp.2026.1981838",
+  "url": "https://doi.org/10.3389/forgp.2026.1981838",
+  "found_on": "Frontiers in Organizational Psychology",
+  "abstract_inverted_index": {
+    "Fully": [
+      0
+    ],
+    "remote": [
+      1,
+      125,
+      184
+    ],
+    "work": [
+      2,
+      28,
+      66
+    ],
+    "changes": [
+      3
+    ],
+    "how": [
+      4,
+      42
+    ],
+    "employees": [
+      5,
+      20,
+      44
+    ],
+    "encounter": [
+      6
+    ],
+    "organizational": [
+      7,
+      58,
+      126,
+      144,
+      180
+    ],
+    "culture.": [
+      8
+    ],
+    "Without": [
+      9
+    ],
+    "routine": [
+      10
+    ],
+    "access": [
+      11,
+      133
+    ],
+    "to": [
+      12,
+      35,
+      64,
+      134
+    ],
+    "shared": [
+      13
+    ],
+    "physical": [
+      14
+    ],
+    "spaces": [
+      15
+    ],
+    "and": [
+      16,
+      33,
+      54,
+      60,
+      67,
+      93,
+      97,
+      102,
+      105,
+      118,
+      138,
+      154
+    ],
+    "informal": [
+      17
+    ],
+    "workplace": [
+      18
+    ],
+    "interaction,": [
+      19
+    ],
+    "may": [
+      21,
+      146
+    ],
+    "interpret": [
+      22
+    ],
+    "culture": [
+      23,
+      59,
+      181
+    ],
+    "through": [
+      24
+    ],
+    "leadership": [
+      25,
+      86
+    ],
+    "communication,": [
+      26,
+      114
+    ],
+    "digital": [
+      27
+    ],
+    "practices,": [
+      29
+    ],
+    "relationships,": [
+      30
+    ],
+    "performance": [
+      31
+    ],
+    "expectations,": [
+      32
+    ],
+    "opportunities": [
+      34
+    ],
+    "participate.": [
+      36
+    ],
+    "This": [
+      37
+    ],
+    "interpretive": [
+      38
+    ],
+    "qualitative": [
+      39
+    ],
+    "study": [
+      40,
+      173
+    ],
+    "examined": [
+      41
+    ],
+    "seven": [
+      43
+    ],
+    "working": [
+      45
+    ],
+    "fully": [
+      46,
+      183
+    ],
+    "remotely": [
+      47
+    ],
+    "for": [
+      48
+    ],
+    "U.S.-based": [
+      49
+    ],
+    "organizations,": [
+      50
+    ],
+    "interviewed": [
+      51
+    ],
+    "in": [
+      52,
+      108,
+      132,
+      165,
+      182
+    ],
+    "February": [
+      53
+    ],
+    "March": [
+      55
+    ],
+    "2026,": [
+      56
+    ],
+    "described": [
+      57,
+      112
+    ],
+    "perceived": [
+      61,
+      98
+    ],
+    "its": [
+      62
+    ],
+    "relationship": [
+      63
+    ],
+    "their": [
+      65
+    ],
+    "retention-related": [
+      68,
+      109
+    ],
+    "thinking.": [
+      69,
+      110
+    ],
+    "Semi-structured": [
+      70
+    ],
+    "interviews": [
+      71
+    ],
+    "were": [
+      72,
+      84
+    ],
+    "analyzed": [
+      73
+    ],
+    "using": [
+      74
+    ],
+    "thematic-analysis": [
+      75
+    ],
+    "principles": [
+      76
+    ],
+    "informed": [
+      77
+    ],
+    "by": [
+      78
+    ],
+    "phenomenological": [
+      79
+    ],
+    "inquiry.": [
+      80
+    ],
+    "Four": [
+      81
+    ],
+    "connected": [
+      82
+    ],
+    "themes": [
+      83
+    ],
+    "identified:": [
+      85
+    ],
+    "communication": [
+      87
+    ],
+    "as": [
+      88,
+      121,
+      149
+    ],
+    "a": [
+      89
+    ],
+    "signal": [
+      90
+    ],
+    "of": [
+      91,
+      124,
+      151,
+      162,
+      179
+    ],
+    "presence": [
+      92
+    ],
+    "purpose;": [
+      94
+    ],
+    "trust,": [
+      95,
+      152
+    ],
+    "autonomy,": [
+      96,
+      115
+    ],
+    "productivity;": [
+      99
+    ],
+    "connection,": [
+      100,
+      137
+    ],
+    "recognition,": [
+      101,
+      116
+    ],
+    "professional": [
+      103
+    ],
+    "isolation;": [
+      104
+    ],
+    "cultural": [
+      106,
+      157
+    ],
+    "alignment": [
+      107,
+      158
+    ],
+    "Participants": [
+      111
+    ],
+    "clear": [
+      113
+    ],
+    "mentoring,": [
+      117
+    ],
+    "peer": [
+      119
+    ],
+    "support": [
+      120
+    ],
+    "meaningful": [
+      122
+    ],
+    "features": [
+      123
+    ],
+    "life,": [
+      127
+    ],
+    "while": [
+      128
+    ],
+    "also": [
+      129
+    ],
+    "reporting": [
+      130
+    ],
+    "differences": [
+      131
+    ],
+    "leadership,": [
+      135
+    ],
+    "coworker": [
+      136
+    ],
+    "support.": [
+      139
+    ],
+    "Their": [
+      140
+    ],
+    "accounts": [
+      141
+    ],
+    "suggest": [
+      142
+    ],
+    "that": [
+      143
+    ],
+    "practices": [
+      145
+    ],
+    "be": [
+      147
+    ],
+    "interpreted": [
+      148
+    ],
+    "signals": [
+      150
+    ],
+    "inclusion,": [
+      153
+    ],
+    "belonging,": [
+      155
+    ],
+    "although": [
+      156
+    ],
+    "was": [
+      159
+    ],
+    "only": [
+      160
+    ],
+    "one": [
+      161
+    ],
+    "several": [
+      163
+    ],
+    "considerations": [
+      164
+    ],
+    "participants'": [
+      166
+    ],
+    "thinking": [
+      167
+    ],
+    "about": [
+      168
+    ],
+    "staying": [
+      169
+    ],
+    "or": [
+      170,
+      191
+    ],
+    "leaving.": [
+      171
+    ],
+    "The": [
+      172
+    ],
+    "offers": [
+      174
+    ],
+    "an": [
+      175
+    ],
+    "employee-centered,": [
+      176
+    ],
+    "context-specific": [
+      177
+    ],
+    "interpretation": [
+      178
+    ],
+    "work;": [
+      185
+    ],
+    "it": [
+      186
+    ],
+    "does": [
+      187
+    ],
+    "not": [
+      188
+    ],
+    "make": [
+      189
+    ],
+    "statistical": [
+      190
+    ],
+    "causal": [
+      192
+    ],
+    "claims.": [
+      193
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-14T0502Z",
+    "discovered_on": "2026-12-14",
+    "source": "openalex",
+    "facet": "F1",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22digital+workplace%22+OR+%22digital+work%22+OR+%22digitalization+of+work%22+OR+%22workplace+digitalization%22+OR+%22workplace+digitization%22+OR+%22digital+employee+experience%22+OR+%22digitaler+Arbeitsplatz%22+OR+%22digitale+Arbeit%22+OR+%22Digitalisierung+der+Arbeit%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-30%2Cto_publication_date%3A2026-12-14%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "met",
+      "facet": "not_met",
+      "impact": "unclear",
+      "digital_lever": "not_met"
+    },
+    "facets": [],
+    "exclusion_signals": [],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

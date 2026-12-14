@@ -1,0 +1,776 @@
+{
+  "id": "C-W7242485658",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7242485658",
+  "title": "Investment, R&D, skills, technology and growth in the UK's creative industries: Findings from the Creative Business Panel pilot survey",
+  "authors": [
+    "Hasan Bakhshi",
+    "Tom Cahill-Jones",
+    "Giorgio Fazio",
+    "Sarah Najm",
+    "Alejandro Ramirez-Guerra",
+    "John Sandow"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-01",
+  "type": "article",
+  "language": "en",
+  "doi": "10.5281/zenodo.24341270",
+  "url": "https://doi.org/10.5281/zenodo.24341270",
+  "found_on": "Zenodo (CERN European Organization for Nuclear Research)",
+  "abstract_inverted_index": {
+    "This": [
+      0
+    ],
+    "report": [
+      1
+    ],
+    "presents": [
+      2
+    ],
+    "the": [
+      3,
+      6,
+      18,
+      34,
+      96,
+      107,
+      115,
+      139,
+      156,
+      174,
+      199,
+      212,
+      235,
+      263,
+      285,
+      301,
+      310,
+      314
+    ],
+    "findings": [
+      4,
+      108,
+      203
+    ],
+    "from": [
+      5,
+      67,
+      143
+    ],
+    "Creative": [
+      7,
+      36
+    ],
+    "Business": [
+      8,
+      58
+    ],
+    "Panel": [
+      9
+    ],
+    "(CBP)": [
+      10
+    ],
+    "pilot": [
+      11,
+      64
+    ],
+    "survey": [
+      12,
+      140,
+      151
+    ],
+    "of": [
+      13,
+      114,
+      169,
+      208,
+      226,
+      237,
+      255,
+      259,
+      265,
+      274,
+      288,
+      303
+    ],
+    "creative": [
+      14,
+      93,
+      117,
+      200,
+      213,
+      311
+    ],
+    "industries": [
+      15,
+      118,
+      201,
+      312
+    ],
+    "firms": [
+      16,
+      69,
+      144
+    ],
+    "in": [
+      17,
+      33,
+      198,
+      232,
+      239,
+      313
+    ],
+    "UK,": [
+      19
+    ],
+    "which": [
+      20
+    ],
+    "was": [
+      21
+    ],
+    "undertaken": [
+      22
+    ],
+    "between": [
+      23,
+      158,
+      182
+    ],
+    "March": [
+      24
+    ],
+    "and": [
+      25,
+      45,
+      52,
+      55,
+      59,
+      77,
+      88,
+      95,
+      99,
+      128,
+      188,
+      221,
+      229,
+      245,
+      248,
+      250,
+      270,
+      284,
+      295
+    ],
+    "September": [
+      26
+    ],
+    "2025.": [
+      27
+    ],
+    "The": [
+      28,
+      63,
+      101,
+      202
+    ],
+    "CBP": [
+      29
+    ],
+    "is": [
+      30
+    ],
+    "a": [
+      31,
+      205,
+      216,
+      305
+    ],
+    "commitment": [
+      32
+    ],
+    "UK’s": [
+      35,
+      97,
+      116,
+      315
+    ],
+    "Industries": [
+      37
+    ],
+    "Sector": [
+      38
+    ],
+    "Plan": [
+      39
+    ],
+    "(Department": [
+      40
+    ],
+    "for": [
+      41,
+      49,
+      57,
+      309
+    ],
+    "Business,": [
+      42
+    ],
+    "Innovation,": [
+      43
+    ],
+    "Science": [
+      44
+    ],
+    "Trade": [
+      46,
+      60
+    ],
+    "(DBIST),": [
+      47
+    ],
+    "Department": [
+      48,
+      56
+    ],
+    "Culture,": [
+      50
+    ],
+    "Media": [
+      51
+    ],
+    "Sport": [
+      53
+    ],
+    "(DCMS)": [
+      54
+    ],
+    "(DBT),": [
+      61
+    ],
+    "2025).": [
+      62
+    ],
+    "provides": [
+      65
+    ],
+    "evidence": [
+      66
+    ],
+    "1,182": [
+      68
+    ],
+    "on": [
+      70,
+      131,
+      145,
+      219
+    ],
+    "workforce": [
+      71
+    ],
+    "structures,": [
+      72
+    ],
+    "skills,": [
+      73,
+      246
+    ],
+    "finance,": [
+      74
+    ],
+    "investment,": [
+      75
+    ],
+    "research": [
+      76
+    ],
+    "development": [
+      78
+    ],
+    "(R&D),": [
+      79
+    ],
+    "technology": [
+      80,
+      256
+    ],
+    "adoption,": [
+      81,
+      257
+    ],
+    "exports,": [
+      82
+    ],
+    "environmental": [
+      83
+    ],
+    "practices,": [
+      84
+    ],
+    "obstacles": [
+      85
+    ],
+    "to": [
+      86,
+      123,
+      161,
+      191,
+      282
+    ],
+    "success": [
+      87
+    ],
+    "business": [
+      89,
+      119,
+      189,
+      289
+    ],
+    "performance": [
+      90,
+      190
+    ],
+    "across": [
+      91,
+      211
+    ],
+    "all": [
+      92,
+      146
+    ],
+    "sub-sectors": [
+      94
+    ],
+    "nations": [
+      98
+    ],
+    "regions.": [
+      100
+    ],
+    "responses": [
+      102
+    ],
+    "are": [
+      103,
+      109,
+      172
+    ],
+    "weighted": [
+      104
+    ],
+    "so": [
+      105
+    ],
+    "that": [
+      106
+    ],
+    "as": [
+      110,
+      112,
+      272,
+      293
+    ],
+    "representative": [
+      111
+    ],
+    "possible": [
+      113
+    ],
+    "population": [
+      120
+    ],
+    "with": [
+      121,
+      133
+    ],
+    "regards": [
+      122
+    ],
+    "distribution": [
+      124
+    ],
+    "by": [
+      125,
+      280
+    ],
+    "sub-sector,": [
+      126
+    ],
+    "region": [
+      127
+    ],
+    "size,": [
+      129
+    ],
+    "focusing": [
+      130
+    ],
+    "enterprises": [
+      132
+    ],
+    "two": [
+      134
+    ],
+    "employees": [
+      135
+    ],
+    "or": [
+      136
+    ],
+    "more.": [
+      137
+    ],
+    "Uniquely,": [
+      138
+    ],
+    "collects": [
+      141
+    ],
+    "information": [
+      142
+    ],
+    "these": [
+      147,
+      159
+    ],
+    "topics": [
+      148
+    ],
+    "within": [
+      149
+    ],
+    "one": [
+      150
+    ],
+    "instrument,": [
+      152
+    ],
+    "thereby": [
+      153
+    ],
+    "also": [
+      154
+    ],
+    "allowing": [
+      155
+    ],
+    "connections": [
+      157
+    ],
+    "variables": [
+      160
+    ],
+    "be": [
+      162,
+      192
+    ],
+    "studied.": [
+      163
+    ],
+    "In": [
+      164
+    ],
+    "time,": [
+      165
+    ],
+    "when": [
+      166
+    ],
+    "future": [
+      167
+    ],
+    "waves": [
+      168
+    ],
+    "data": [
+      170
+    ],
+    "collection": [
+      171
+    ],
+    "undertaken,": [
+      173
+    ],
+    "CBP’s": [
+      175
+    ],
+    "longitudinal": [
+      176
+    ],
+    "dimension": [
+      177
+    ],
+    "should": [
+      178
+    ],
+    "permit": [
+      179
+    ],
+    "causal": [
+      180
+    ],
+    "relations": [
+      181
+    ],
+    "firm": [
+      183
+    ],
+    "behaviours,": [
+      184
+    ],
+    "public": [
+      185
+    ],
+    "policy": [
+      186
+    ],
+    "measures": [
+      187
+    ],
+    "analysed.": [
+      193
+    ],
+    "Unified": [
+      194
+    ],
+    "sector:": [
+      195
+    ],
+    "Common": [
+      196
+    ],
+    "features": [
+      197,
+      210,
+      299
+    ],
+    "highlight": [
+      204
+    ],
+    "large": [
+      206
+    ],
+    "number": [
+      207
+    ],
+    "common": [
+      209,
+      298
+    ],
+    "industries,": [
+      214
+    ],
+    "including:": [
+      215
+    ],
+    "heavy": [
+      217
+    ],
+    "reliance": [
+      218
+    ],
+    "self-employed": [
+      220
+    ],
+    "freelance": [
+      222
+    ],
+    "talent;": [
+      223
+    ],
+    "widespread": [
+      224
+    ],
+    "incidence": [
+      225
+    ],
+    "skills": [
+      227
+    ],
+    "gaps": [
+      228
+    ],
+    "shortages,": [
+      230
+    ],
+    "especially": [
+      231
+    ],
+    "digital": [
+      233
+    ],
+    "roles;": [
+      234
+    ],
+    "importance": [
+      236,
+      264,
+      302
+    ],
+    "investment": [
+      238
+    ],
+    "intangible": [
+      240
+    ],
+    "assets,": [
+      241
+    ],
+    "like": [
+      242
+    ],
+    "R&D,": [
+      243
+    ],
+    "training": [
+      244
+    ],
+    "design,": [
+      247
+    ],
+    "advertising": [
+      249
+    ],
+    "brand": [
+      251
+    ],
+    "capital;": [
+      252
+    ],
+    "high": [
+      253,
+      277
+    ],
+    "levels": [
+      254
+    ],
+    "including": [
+      258
+    ],
+    "artificial": [
+      260
+    ],
+    "intelligence": [
+      261
+    ],
+    "(AI);": [
+      262
+    ],
+    "credit": [
+      266
+    ],
+    "cards,": [
+      267
+    ],
+    "bank": [
+      268
+    ],
+    "overdrafts": [
+      269
+    ],
+    "loans": [
+      271
+    ],
+    "sources": [
+      273
+    ],
+    "external": [
+      275
+    ],
+    "finance;": [
+      276
+    ],
+    "contributions": [
+      278
+    ],
+    "made": [
+      279
+    ],
+    "exports": [
+      281
+    ],
+    "revenues;": [
+      283
+    ],
+    "consistent": [
+      286
+    ],
+    "nature": [
+      287
+    ],
+    "challenges": [
+      290
+    ],
+    "faced,": [
+      291
+    ],
+    "such": [
+      292
+    ],
+    "taxation": [
+      294
+    ],
+    "competition.": [
+      296
+    ],
+    "These": [
+      297
+    ],
+    "reaffirm": [
+      300
+    ],
+    "having": [
+      304
+    ],
+    "single,": [
+      306
+    ],
+    "sector-wide": [
+      307
+    ],
+    "plan": [
+      308
+    ],
+    "industrial": [
+      316
+    ],
+    "strategy.": [
+      317
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-14T0502Z",
+    "discovered_on": "2026-12-14",
+    "source": "openalex",
+    "facet": "F5",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22digital+literacy%22+OR+%22digital+skills%22+OR+%22digital+competence%22+OR+%22employee+training%22+OR+%22technology+acceptance%22+OR+%22technology+adoption%22+OR+%22knowledge+management%22+OR+intranet+OR+%22digitale+Kompetenz%22+OR+%22digitale+Kompetenzen%22+OR+Wissensmanagement%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-30%2Cto_publication_date%3A2026-12-14%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "not_met",
+      "facet": "met",
+      "impact": "unclear",
+      "digital_lever": "unclear"
+    },
+    "facets": [
+      "F2",
+      "F5"
+    ],
+    "exclusion_signals": [
+      "wrong_population"
+    ],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

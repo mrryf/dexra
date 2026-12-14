@@ -1,0 +1,770 @@
+{
+  "id": "C-W7242020098",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7242020098",
+  "title": "Clinical nurses’ intention to use humanoid nursing robots: a cross-sectional study with latent profile analysis",
+  "authors": [
+    "Qin Guan",
+    "Weili Ma",
+    "Jieyi Gao",
+    "Zhu Xiaoling"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-01",
+  "type": "article",
+  "language": "en",
+  "doi": "10.3389/frai.2026.2031412",
+  "url": "https://doi.org/10.3389/frai.2026.2031412",
+  "found_on": "Frontiers in Artificial Intelligence",
+  "abstract_inverted_index": {
+    "Introduction": [
+      0
+    ],
+    "Nurses": [
+      1
+    ],
+    "may": [
+      2
+    ],
+    "expect": [
+      3
+    ],
+    "humanoid": [
+      4,
+      29,
+      324
+    ],
+    "nursing": [
+      5,
+      30,
+      325
+    ],
+    "robots": [
+      6,
+      31,
+      200,
+      326
+    ],
+    "to": [
+      7,
+      27,
+      338
+    ],
+    "assist": [
+      8
+    ],
+    "with": [
+      9,
+      185,
+      196,
+      250,
+      299
+    ],
+    "clinical": [
+      10,
+      35,
+      52
+    ],
+    "tasks": [
+      11
+    ],
+    "while": [
+      12
+    ],
+    "questioning": [
+      13
+    ],
+    "whether": [
+      14,
+      323
+    ],
+    "their": [
+      15,
+      19
+    ],
+    "workplaces": [
+      16
+    ],
+    "can": [
+      17
+    ],
+    "support": [
+      18,
+      335
+    ],
+    "use.": [
+      20
+    ],
+    "We": [
+      21,
+      49,
+      67,
+      99
+    ],
+    "investigated": [
+      22
+    ],
+    "nurses’": [
+      23
+    ],
+    "self-reported": [
+      24
+    ],
+    "behavioral": [
+      25,
+      83,
+      130,
+      186,
+      214,
+      272,
+      300
+    ],
+    "intention": [
+      26,
+      84,
+      91,
+      113,
+      131,
+      187,
+      215,
+      257,
+      273,
+      301,
+      306
+    ],
+    "use": [
+      28,
+      339
+    ],
+    "in": [
+      32,
+      61,
+      95,
+      188
+    ],
+    "a": [
+      33,
+      56,
+      64,
+      134
+    ],
+    "hypothetical": [
+      34
+    ],
+    "setting": [
+      36
+    ],
+    "and": [
+      37,
+      43,
+      79,
+      85,
+      109,
+      119,
+      157,
+      173,
+      236,
+      278,
+      290,
+      332
+    ],
+    "explored": [
+      38
+    ],
+    "profiles": [
+      39,
+      102,
+      232,
+      261
+    ],
+    "of": [
+      40,
+      247
+    ],
+    "technology": [
+      41,
+      70,
+      107,
+      144
+    ],
+    "acceptance": [
+      42,
+      71,
+      108,
+      145
+    ],
+    "negative": [
+      44,
+      86,
+      110,
+      197,
+      252
+    ],
+    "attitudes": [
+      45,
+      87,
+      198,
+      253
+    ],
+    "toward": [
+      46,
+      88,
+      199,
+      254
+    ],
+    "robots.": [
+      47,
+      89,
+      255
+    ],
+    "Methods": [
+      48
+    ],
+    "surveyed": [
+      50
+    ],
+    "336": [
+      51
+    ],
+    "nurses": [
+      53,
+      210,
+      218,
+      279,
+      330,
+      336
+    ],
+    "electronically": [
+      54
+    ],
+    "at": [
+      55
+    ],
+    "tertiary": [
+      57
+    ],
+    "Grade": [
+      58
+    ],
+    "A": [
+      59
+    ],
+    "hospital": [
+      60
+    ],
+    "China": [
+      62
+    ],
+    "using": [
+      63
+    ],
+    "cross-sectional": [
+      65
+    ],
+    "design.": [
+      66
+    ],
+    "measured": [
+      68
+    ],
+    "four": [
+      69,
+      143
+    ],
+    "dimensions,": [
+      72,
+      146
+    ],
+    "performance": [
+      73,
+      147,
+      281
+    ],
+    "expectancy,": [
+      74,
+      76
+    ],
+    "effort": [
+      75
+    ],
+    "social": [
+      77,
+      174,
+      291
+    ],
+    "influence,": [
+      78
+    ],
+    "facilitating": [
+      80,
+      158,
+      248,
+      286
+    ],
+    "conditions,": [
+      81
+    ],
+    "alongside": [
+      82
+    ],
+    "Behavioral": [
+      90,
+      112,
+      256,
+      305
+    ],
+    "was": [
+      92,
+      114,
+      137,
+      201,
+      228
+    ],
+    "the": [
+      93,
+      142,
+      150,
+      160,
+      189,
+      194,
+      260,
+      275,
+      294,
+      310,
+      328
+    ],
+    "outcome": [
+      94
+    ],
+    "multiple": [
+      96
+    ],
+    "linear": [
+      97,
+      191
+    ],
+    "regression.": [
+      98
+    ],
+    "estimated": [
+      100
+    ],
+    "latent": [
+      101
+    ],
+    "from": [
+      103,
+      116
+    ],
+    "29": [
+      104
+    ],
+    "items": [
+      105
+    ],
+    "measuring": [
+      106
+    ],
+    "attitudes.": [
+      111
+    ],
+    "excluded": [
+      115
+    ],
+    "profile": [
+      117,
+      242
+    ],
+    "estimation": [
+      118
+    ],
+    "compared": [
+      120
+    ],
+    "across": [
+      121,
+      259,
+      302,
+      309
+    ],
+    "profiles,": [
+      122
+    ],
+    "accounting": [
+      123,
+      263
+    ],
+    "for": [
+      124,
+      264,
+      319
+    ],
+    "classification": [
+      125,
+      265
+    ],
+    "error.": [
+      126
+    ],
+    "Results": [
+      127
+    ],
+    "The": [
+      128,
+      230,
+      240
+    ],
+    "mean": [
+      129,
+      152
+    ],
+    "score": [
+      132,
+      153
+    ],
+    "on": [
+      133,
+      213
+    ],
+    "1–5": [
+      135
+    ],
+    "scale": [
+      136,
+      276
+    ],
+    "3.67": [
+      138
+    ],
+    "±": [
+      139,
+      155,
+      163
+    ],
+    "0.68.": [
+      140
+    ],
+    "Of": [
+      141
+    ],
+    "expectancy": [
+      148,
+      166,
+      282,
+      289
+    ],
+    "had": [
+      149
+    ],
+    "highest": [
+      151
+    ],
+    "(3.94": [
+      154
+    ],
+    "0.71)": [
+      156
+    ],
+    "conditions": [
+      159,
+      249
+    ],
+    "lowest": [
+      161
+    ],
+    "(3.06": [
+      162
+    ],
+    "0.85).": [
+      164
+    ],
+    "Performance": [
+      165,
+      288
+    ],
+    "(B": [
+      167,
+      176,
+      203,
+      219
+    ],
+    "=": [
+      168,
+      177,
+      204,
+      207,
+      220,
+      223
+    ],
+    "0.343,": [
+      169
+    ],
+    "P": [
+      170,
+      179,
+      206,
+      222
+    ],
+    "<": [
+      171,
+      180,
+      268
+    ],
+    "0.001)": [
+      172,
+      181
+    ],
+    "influence": [
+      175,
+      292
+    ],
+    "0.272,": [
+      178
+    ],
+    "showed": [
+      182,
+      293
+    ],
+    "positive": [
+      183,
+      297
+    ],
+    "associations": [
+      184,
+      298
+    ],
+    "primary": [
+      190
+    ],
+    "regression": [
+      192,
+      303
+    ],
+    "model;": [
+      193
+    ],
+    "association": [
+      195
+    ],
+    "inverse": [
+      202
+    ],
+    "−0.163,": [
+      205
+    ],
+    "0.002).": [
+      208
+    ],
+    "Male": [
+      209
+    ],
+    "scored": [
+      211
+    ],
+    "higher": [
+      212
+    ],
+    "than": [
+      216,
+      285
+    ],
+    "female": [
+      217
+    ],
+    "0.215,": [
+      221
+    ],
+    "0.029).": [
+      224
+    ],
+    "Adjusted": [
+      225
+    ],
+    "R": [
+      226
+    ],
+    "2": [
+      227
+    ],
+    "0.492.": [
+      229
+    ],
+    "three": [
+      231
+    ],
+    "comprised": [
+      233
+    ],
+    "198,": [
+      234
+    ],
+    "78,": [
+      235
+    ],
+    "60": [
+      237
+    ],
+    "nurses,": [
+      238
+    ],
+    "respectively.": [
+      239
+    ],
+    "60-nurse": [
+      241
+    ],
+    "combined": [
+      243
+    ],
+    "relatively": [
+      244
+    ],
+    "favorable": [
+      245
+    ],
+    "ratings": [
+      246
+    ],
+    "more": [
+      251,
+      283
+    ],
+    "differed": [
+      258
+    ],
+    "after": [
+      262
+    ],
+    "error": [
+      266
+    ],
+    "(P": [
+      267
+    ],
+    "0.001).": [
+      269
+    ],
+    "Conclusion": [
+      270
+    ],
+    "Mean": [
+      271
+    ],
+    "exceeded": [
+      274
+    ],
+    "midpoint,": [
+      277
+    ],
+    "rated": [
+      280
+    ],
+    "favorably": [
+      284
+    ],
+    "conditions.": [
+      287
+    ],
+    "most": [
+      295
+    ],
+    "consistent": [
+      296
+    ],
+    "specifications.": [
+      304
+    ],
+    "also": [
+      307
+    ],
+    "varied": [
+      308
+    ],
+    "exploratory": [
+      311
+    ],
+    "profiles.": [
+      312
+    ],
+    "These": [
+      313
+    ],
+    "single-site": [
+      314
+    ],
+    "findings": [
+      315
+    ],
+    "suggest": [
+      316
+    ],
+    "two": [
+      317
+    ],
+    "priorities": [
+      318
+    ],
+    "future": [
+      320
+    ],
+    "pilot": [
+      321
+    ],
+    "evaluations:": [
+      322
+    ],
+    "deliver": [
+      327
+    ],
+    "benefits": [
+      329
+    ],
+    "anticipate": [
+      331
+    ],
+    "what": [
+      333
+    ],
+    "workplace": [
+      334
+    ],
+    "need": [
+      337
+    ],
+    "them.": [
+      340
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-14T0502Z",
+    "discovered_on": "2026-12-14",
+    "source": "openalex",
+    "facet": "F5",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22digital+literacy%22+OR+%22digital+skills%22+OR+%22digital+competence%22+OR+%22employee+training%22+OR+%22technology+acceptance%22+OR+%22technology+adoption%22+OR+%22knowledge+management%22+OR+intranet+OR+%22digitale+Kompetenz%22+OR+%22digitale+Kompetenzen%22+OR+Wissensmanagement%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-30%2Cto_publication_date%3A2026-12-14%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "not_met",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "unclear"
+    },
+    "facets": [
+      "F5"
+    ],
+    "exclusion_signals": [
+      "wrong_population"
+    ],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

@@ -1,0 +1,579 @@
+{
+  "id": "C-W7244860867",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7244860867",
+  "title": "Women and Artificial Intelligence: Opportunities, Gendered Risks and Pathways for Inclusive Development",
+  "authors": [
+    "Dimpal Das",
+    "Hrisikesh Borah",
+    "Rimjhim Saikia",
+    "Priyanka Konwar"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-11-30",
+  "type": "article",
+  "language": "en",
+  "doi": "10.29032/ijhsss.vol.12.issue.06w.409",
+  "url": "https://doi.org/10.29032/ijhsss.vol.12.issue.06w.409",
+  "found_on": "International Journal of Humanities & social Science studies (IJHSSS)",
+  "abstract_inverted_index": {
+    "AI": [
+      0,
+      56,
+      85,
+      121,
+      128,
+      142,
+      165,
+      171,
+      197
+    ],
+    "is": [
+      1,
+      90
+    ],
+    "now": [
+      2
+    ],
+    "used": [
+      3
+    ],
+    "across": [
+      4,
+      202
+    ],
+    "education,": [
+      5
+    ],
+    "workplaces,": [
+      6
+    ],
+    "business,": [
+      7
+    ],
+    "healthcare,": [
+      8
+    ],
+    "communication": [
+      9
+    ],
+    "and": [
+      10,
+      26,
+      45,
+      59,
+      86,
+      95,
+      106,
+      135,
+      178,
+      186,
+      214
+    ],
+    "public": [
+      11
+    ],
+    "services.": [
+      12
+    ],
+    "Its": [
+      13
+    ],
+    "expansion": [
+      14
+    ],
+    "can": [
+      15,
+      182
+    ],
+    "give": [
+      16
+    ],
+    "women": [
+      17,
+      54,
+      114,
+      169
+    ],
+    "easier": [
+      18
+    ],
+    "access": [
+      19,
+      38,
+      74,
+      146
+    ],
+    "to": [
+      20,
+      39,
+      75,
+      147
+    ],
+    "information,": [
+      21
+    ],
+    "flexible": [
+      22
+    ],
+    "learning,": [
+      23
+    ],
+    "productivity": [
+      24
+    ],
+    "tools": [
+      25
+    ],
+    "new": [
+      27
+    ],
+    "forms": [
+      28
+    ],
+    "of": [
+      29,
+      119,
+      168
+    ],
+    "work": [
+      30
+    ],
+    "or": [
+      31
+    ],
+    "entrepreneurship.": [
+      32
+    ],
+    "These": [
+      33
+    ],
+    "opportunities": [
+      34
+    ],
+    "are": [
+      35,
+      160,
+      188
+    ],
+    "uneven": [
+      36
+    ],
+    "as": [
+      37
+    ],
+    "digital": [
+      40
+    ],
+    "technologies,": [
+      41
+    ],
+    "technical": [
+      42
+    ],
+    "skills,": [
+      43
+    ],
+    "employment": [
+      44
+    ],
+    "decision": [
+      46
+    ],
+    "making": [
+      47
+    ],
+    "remains": [
+      48
+    ],
+    "unequal": [
+      49
+    ],
+    "in": [
+      50,
+      78,
+      117,
+      170
+    ],
+    "many": [
+      51
+    ],
+    "settings.": [
+      52
+    ],
+    "Therefore,": [
+      53
+    ],
+    "encounter": [
+      55
+    ],
+    "within": [
+      57
+    ],
+    "social": [
+      58,
+      137
+    ],
+    "economic": [
+      60
+    ],
+    "conditions": [
+      61
+    ],
+    "that": [
+      62,
+      113,
+      145,
+      193
+    ],
+    "already": [
+      63
+    ],
+    "contain": [
+      64
+    ],
+    "gender": [
+      65
+    ],
+    "disparities.": [
+      66
+    ],
+    "This": [
+      67
+    ],
+    "paper": [
+      68,
+      191
+    ],
+    "reviews": [
+      69
+    ],
+    "these": [
+      70,
+      158
+    ],
+    "issues": [
+      71
+    ],
+    "through": [
+      72,
+      130
+    ],
+    "women’s": [
+      73
+    ],
+    "AI,": [
+      76
+    ],
+    "participation": [
+      77,
+      167
+    ],
+    "its": [
+      79,
+      148
+    ],
+    "development,": [
+      80,
+      172
+    ],
+    "algorithmic": [
+      81
+    ],
+    "bias,": [
+      82
+    ],
+    "employment,": [
+      83
+    ],
+    "generative": [
+      84,
+      141
+    ],
+    "governance.": [
+      87,
+      215
+    ],
+    "The": [
+      88,
+      110,
+      190
+    ],
+    "discussion": [
+      89
+    ],
+    "based": [
+      91
+    ],
+    "on": [
+      92,
+      140
+    ],
+    "peer-reviewed": [
+      93
+    ],
+    "studies": [
+      94
+    ],
+    "reports": [
+      96
+    ],
+    "from": [
+      97
+    ],
+    "UNESCO,": [
+      98
+    ],
+    "the": [
+      99,
+      103,
+      120,
+      155,
+      203
+    ],
+    "International": [
+      100
+    ],
+    "Labour": [
+      101
+    ],
+    "Organisation,": [
+      102
+    ],
+    "OECD,": [
+      104
+    ],
+    "UNDP": [
+      105
+    ],
+    "Indian": [
+      107
+    ],
+    "policy": [
+      108
+    ],
+    "institutions.": [
+      109
+    ],
+    "literature": [
+      111
+    ],
+    "shows": [
+      112
+    ],
+    "remain": [
+      115
+    ],
+    "underrepresented": [
+      116
+    ],
+    "parts": [
+      118
+    ],
+    "workforce.": [
+      122
+    ],
+    "Gender": [
+      123
+    ],
+    "stereotypes": [
+      124
+    ],
+    "may": [
+      125,
+      150
+    ],
+    "also": [
+      126
+    ],
+    "enter": [
+      127
+    ],
+    "systems": [
+      129,
+      177
+    ],
+    "training": [
+      131
+    ],
+    "data,": [
+      132
+    ],
+    "design": [
+      133
+    ],
+    "choices": [
+      134
+    ],
+    "existing": [
+      136
+    ],
+    "patterns.": [
+      138
+    ],
+    "Evidence": [
+      139
+    ],
+    "further": [
+      143
+    ],
+    "suggests": [
+      144
+    ],
+    "benefits": [
+      149,
+      185
+    ],
+    "itself": [
+      151
+    ],
+    "be": [
+      152,
+      200
+    ],
+    "uneven.": [
+      153
+    ],
+    "At": [
+      154
+    ],
+    "same": [
+      156
+    ],
+    "time,": [
+      157
+    ],
+    "outcomes": [
+      159
+    ],
+    "not": [
+      161
+    ],
+    "technologically": [
+      162
+    ],
+    "predetermined.": [
+      163
+    ],
+    "Greater": [
+      164
+    ],
+    "literacy,": [
+      166
+    ],
+    "gender-sensitive": [
+      173
+    ],
+    "impact": [
+      174
+    ],
+    "assessment,": [
+      175
+    ],
+    "transparent": [
+      176
+    ],
+    "adequate": [
+      179
+    ],
+    "institutional": [
+      180
+    ],
+    "safeguards": [
+      181
+    ],
+    "influence": [
+      183
+    ],
+    "how": [
+      184
+    ],
+    "risks": [
+      187
+    ],
+    "distributed.": [
+      189
+    ],
+    "argues": [
+      192
+    ],
+    "women's": [
+      194
+    ],
+    "relationship": [
+      195
+    ],
+    "with": [
+      196
+    ],
+    "should": [
+      198
+    ],
+    "therefore": [
+      199
+    ],
+    "examined": [
+      201
+    ],
+    "full": [
+      204
+    ],
+    "technological": [
+      205
+    ],
+    "process:": [
+      206
+    ],
+    "access,": [
+      207
+    ],
+    "use,": [
+      208
+    ],
+    "design,": [
+      209
+    ],
+    "representation,": [
+      210
+    ],
+    "labour": [
+      211
+    ],
+    "market": [
+      212
+    ],
+    "effects": [
+      213
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-14T0502Z",
+    "discovered_on": "2026-12-14",
+    "source": "openalex",
+    "facet": "F2",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22generative+AI%22+OR+%22generative+artificial+intelligence%22+OR+%22AI+assistant%22+OR+%22AI+adoption%22+OR+%22human-AI+collaboration%22+OR+%22algorithmic+management%22+OR+%22generative+KI%22+OR+%22k%C3%BCnstliche+Intelligenz%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-30%2Cto_publication_date%3A2026-12-14%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "unclear",
+      "facet": "met",
+      "impact": "unclear",
+      "digital_lever": "not_met"
+    },
+    "facets": [
+      "F2"
+    ],
+    "exclusion_signals": [],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

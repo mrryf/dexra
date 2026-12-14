@@ -1,0 +1,378 @@
+{
+  "id": "C-W7247536287",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7247536287",
+  "title": "Technology Adoption and Digital Marketing for Rice Farming Business Development: A Case Study of the Mekar Cikaok Farmers Group",
+  "authors": [
+    "Desmon Gunadi Siagian",
+    "Eka Putra Dairi Boangmanalu",
+    "Artha Putri Br Karo",
+    "Mutia Amalia",
+    "Efni Siregar"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-11-30",
+  "type": "article",
+  "language": "en",
+  "doi": "10.55927/ajcs.v5i11.95",
+  "url": "https://doi.org/10.55927/ajcs.v5i11.95",
+  "found_on": "Asian Journal of Community Services",
+  "abstract_inverted_index": {
+    "Cikaok": [
+      0,
+      14
+    ],
+    "Village,": [
+      1
+    ],
+    "in": [
+      2,
+      36
+    ],
+    "Pakpak": [
+      3
+    ],
+    "Bharat": [
+      4
+    ],
+    "Regency,": [
+      5
+    ],
+    "North": [
+      6
+    ],
+    "Sumatra,": [
+      7
+    ],
+    "has": [
+      8
+    ],
+    "rice": [
+      9
+    ],
+    "production": [
+      10
+    ],
+    "potential.": [
+      11
+    ],
+    "The": [
+      12
+    ],
+    "Mekar": [
+      13
+    ],
+    "Farmers": [
+      15
+    ],
+    "Group": [
+      16
+    ],
+    "comprises": [
+      17
+    ],
+    "25": [
+      18
+    ],
+    "active": [
+      19
+    ],
+    "farmers": [
+      20
+    ],
+    "but": [
+      21
+    ],
+    "faces": [
+      22
+    ],
+    "limited": [
+      23
+    ],
+    "threshing": [
+      24,
+      64
+    ],
+    "capacity,": [
+      25
+    ],
+    "dependence": [
+      26
+    ],
+    "on": [
+      27
+    ],
+    "middlemen,": [
+      28
+    ],
+    "and": [
+      29,
+      51,
+      59,
+      101,
+      115
+    ],
+    "weak": [
+      30
+    ],
+    "business": [
+      31
+    ],
+    "management.": [
+      32
+    ],
+    "These": [
+      33
+    ],
+    "challenges": [
+      34
+    ],
+    "result": [
+      35
+    ],
+    "monthly": [
+      37
+    ],
+    "income": [
+      38,
+      104
+    ],
+    "of": [
+      39
+    ],
+    "IDR": [
+      40,
+      107
+    ],
+    "1,800,000–2,500,000.": [
+      41
+    ],
+    "This": [
+      42
+    ],
+    "community": [
+      43
+    ],
+    "service": [
+      44
+    ],
+    "program": [
+      45
+    ],
+    "aimed": [
+      46
+    ],
+    "to": [
+      47,
+      69,
+      82,
+      91,
+      95,
+      106
+    ],
+    "improve": [
+      48
+    ],
+    "productivity,": [
+      49
+    ],
+    "income,": [
+      50
+    ],
+    "management": [
+      52
+    ],
+    "through": [
+      53,
+      98
+    ],
+    "socialization,": [
+      54
+    ],
+    "training,": [
+      55
+    ],
+    "technology": [
+      56
+    ],
+    "implementation,": [
+      57
+    ],
+    "mentoring,": [
+      58
+    ],
+    "evaluation.": [
+      60
+    ],
+    "Results": [
+      61
+    ],
+    "showed": [
+      62
+    ],
+    "that": [
+      63
+    ],
+    "capacity": [
+      65
+    ],
+    "increased": [
+      66
+    ],
+    "from": [
+      67,
+      80,
+      89
+    ],
+    "120": [
+      68
+    ],
+    "500": [
+      70
+    ],
+    "kg": [
+      71
+    ],
+    "per": [
+      72
+    ],
+    "hour,": [
+      73
+    ],
+    "a": [
+      74
+    ],
+    "316.67%": [
+      75
+    ],
+    "increase.": [
+      76
+    ],
+    "Labor": [
+      77
+    ],
+    "requirements": [
+      78
+    ],
+    "decreased": [
+      79
+    ],
+    "4–6": [
+      81
+    ],
+    "2": [
+      83
+    ],
+    "workers,": [
+      84
+    ],
+    "while": [
+      85
+    ],
+    "post-harvest": [
+      86
+    ],
+    "losses": [
+      87
+    ],
+    "fell": [
+      88
+    ],
+    "8–10%": [
+      90
+    ],
+    "5%.": [
+      92
+    ],
+    "Participants": [
+      93
+    ],
+    "learned": [
+      94
+    ],
+    "promote": [
+      96
+    ],
+    "products": [
+      97
+    ],
+    "Instagram,": [
+      99
+    ],
+    "Facebook,": [
+      100
+    ],
+    "TikTok.": [
+      102
+    ],
+    "Monthly": [
+      103
+    ],
+    "rose": [
+      105
+    ],
+    "3,000,000–4,000,000.": [
+      108
+    ],
+    "Management": [
+      109
+    ],
+    "training": [
+      110
+    ],
+    "strengthened": [
+      111
+    ],
+    "task": [
+      112
+    ],
+    "allocation,": [
+      113
+    ],
+    "coordination,": [
+      114
+    ],
+    "work": [
+      116
+    ],
+    "procedures,": [
+      117
+    ],
+    "supporting": [
+      118
+    ],
+    "sustainability.": [
+      119
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-14T0502Z",
+    "discovered_on": "2026-12-14",
+    "source": "openalex",
+    "facet": "F5",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22digital+literacy%22+OR+%22digital+skills%22+OR+%22digital+competence%22+OR+%22employee+training%22+OR+%22technology+acceptance%22+OR+%22technology+adoption%22+OR+%22knowledge+management%22+OR+intranet+OR+%22digitale+Kompetenz%22+OR+%22digitale+Kompetenzen%22+OR+Wissensmanagement%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-30%2Cto_publication_date%3A2026-12-14%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "not_met",
+      "facet": "not_met",
+      "impact": "met",
+      "digital_lever": "not_met"
+    },
+    "facets": [],
+    "exclusion_signals": [
+      "wrong_population"
+    ],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

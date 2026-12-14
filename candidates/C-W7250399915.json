@@ -1,0 +1,552 @@
+{
+  "id": "C-W7250399915",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7250399915",
+  "title": "Knowledge Management: A pathway for Knowledge Worker Productivity in Higher Education Sector",
+  "authors": [
+    "Ibrahim Abaasi Musenze",
+    "Racheal Nambafu Wandeka",
+    "Kaziba Abdul Mpaata"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-01",
+  "type": "article",
+  "language": "en",
+  "doi": "10.21608/ijahr.2026.557406.1151",
+  "url": "https://doi.org/10.21608/ijahr.2026.557406.1151",
+  "found_on": "International Journal of Advanced Humanities Research",
+  "abstract_inverted_index": {
+    "Purpose": [
+      0
+    ],
+    "–": [
+      1,
+      45,
+      81,
+      116,
+      139,
+      201
+    ],
+    "Knowledge": [
+      2,
+      140
+    ],
+    "workers’": [
+      3
+    ],
+    "productivity": [
+      4,
+      22,
+      40,
+      58,
+      142,
+      181,
+      211
+    ],
+    "is": [
+      5,
+      16,
+      32,
+      144
+    ],
+    "essential": [
+      6
+    ],
+    "for": [
+      7,
+      168
+    ],
+    "sustainable": [
+      8
+    ],
+    "growth,": [
+      9
+    ],
+    "innovation": [
+      10
+    ],
+    "and": [
+      11,
+      64,
+      89,
+      92,
+      104,
+      110,
+      121,
+      156,
+      170,
+      182
+    ],
+    "competitiveness.": [
+      12
+    ],
+    "Implementing": [
+      13
+    ],
+    "knowledge": [
+      14,
+      20,
+      36,
+      42,
+      53,
+      60,
+      86,
+      95,
+      108,
+      111,
+      213
+    ],
+    "management": [
+      15,
+      37,
+      54,
+      109,
+      173
+    ],
+    "expected": [
+      17
+    ],
+    "to": [
+      18,
+      33,
+      125,
+      152,
+      229
+    ],
+    "boost": [
+      19
+    ],
+    "worker": [
+      21,
+      96,
+      112,
+      141
+    ],
+    "in": [
+      23,
+      78,
+      131,
+      195,
+      215
+    ],
+    "knowledge-intensive": [
+      24
+    ],
+    "organizations.": [
+      25
+    ],
+    "Thus,": [
+      26
+    ],
+    "the": [
+      27,
+      39,
+      50,
+      57,
+      74,
+      99,
+      158,
+      184,
+      196,
+      205,
+      210,
+      216,
+      230
+    ],
+    "purpose": [
+      28
+    ],
+    "of": [
+      29,
+      41,
+      52,
+      59,
+      128,
+      160,
+      174,
+      186,
+      198,
+      207,
+      212,
+      220
+    ],
+    "this": [
+      30
+    ],
+    "study": [
+      31,
+      100,
+      165,
+      203
+    ],
+    "investigate": [
+      34
+    ],
+    "how": [
+      35
+    ],
+    "affects": [
+      38
+    ],
+    "workers.": [
+      43
+    ],
+    "Methodology": [
+      44
+    ],
+    "A": [
+      46
+    ],
+    "research": [
+      47,
+      193
+    ],
+    "framework": [
+      48
+    ],
+    "investigating": [
+      49
+    ],
+    "impact": [
+      51,
+      206
+    ],
+    "processes": [
+      55
+    ],
+    "on": [
+      56,
+      149,
+      172,
+      209
+    ],
+    "workers": [
+      61,
+      214
+    ],
+    "was": [
+      62
+    ],
+    "developed": [
+      63
+    ],
+    "empirically": [
+      65
+    ],
+    "tested": [
+      66
+    ],
+    "using": [
+      67
+    ],
+    "data": [
+      68
+    ],
+    "from": [
+      69,
+      146
+    ],
+    "321": [
+      70
+    ],
+    "academic": [
+      71,
+      126
+    ],
+    "staff": [
+      72,
+      127
+    ],
+    "across": [
+      73
+    ],
+    "ten": [
+      75
+    ],
+    "public": [
+      76,
+      129
+    ],
+    "universities": [
+      77,
+      130
+    ],
+    "Uganda.": [
+      79
+    ],
+    "Findings": [
+      80
+    ],
+    "The": [
+      82,
+      117,
+      164
+    ],
+    "results": [
+      83
+    ],
+    "show": [
+      84
+    ],
+    "that": [
+      85,
+      179
+    ],
+    "creation,": [
+      87
+    ],
+    "sharing": [
+      88
+    ],
+    "application": [
+      90
+    ],
+    "positively": [
+      91
+    ],
+    "significantly": [
+      93
+    ],
+    "affect": [
+      94
+    ],
+    "productivity.": [
+      97,
+      113
+    ],
+    "Additionally,": [
+      98
+    ],
+    "found": [
+      101
+    ],
+    "a": [
+      102,
+      147,
+      226
+    ],
+    "positive": [
+      103
+    ],
+    "significant": [
+      105,
+      227
+    ],
+    "association": [
+      106
+    ],
+    "between": [
+      107
+    ],
+    "Research": [
+      114
+    ],
+    "limitations": [
+      115
+    ],
+    "data’s": [
+      118
+    ],
+    "cross-sectional": [
+      119
+    ],
+    "nature": [
+      120
+    ],
+    "its": [
+      122,
+      134
+    ],
+    "geographical": [
+      123
+    ],
+    "restriction": [
+      124
+    ],
+    "Uganda": [
+      132
+    ],
+    "are": [
+      133
+    ],
+    "main": [
+      135
+    ],
+    "drawbacks/limitation.": [
+      136
+    ],
+    "Practical": [
+      137
+    ],
+    "implications": [
+      138
+    ],
+    "(KWP)": [
+      143
+    ],
+    "transitioning": [
+      145
+    ],
+    "focus": [
+      148
+    ],
+    "‘hours": [
+      150
+    ],
+    "worked’": [
+      151
+    ],
+    "measuring": [
+      153
+    ],
+    "cognitive": [
+      154,
+      162
+    ],
+    "output,": [
+      155
+    ],
+    "prioritizing": [
+      157
+    ],
+    "efficiency": [
+      159
+    ],
+    "non-routine": [
+      161
+    ],
+    "tasks.": [
+      163
+    ],
+    "offers": [
+      166
+    ],
+    "insights": [
+      167
+    ],
+    "managers": [
+      169
+    ],
+    "policymakers": [
+      171
+    ],
+    "KWP": [
+      175
+    ],
+    "practices,": [
+      176
+    ],
+    "identifying": [
+      177
+    ],
+    "factors": [
+      178
+    ],
+    "enhance": [
+      180
+    ],
+    "guiding": [
+      183
+    ],
+    "use": [
+      185
+    ],
+    "KM": [
+      187,
+      208
+    ],
+    "processes.": [
+      188
+    ],
+    "It": [
+      189
+    ],
+    "also": [
+      190
+    ],
+    "proposes": [
+      191
+    ],
+    "future": [
+      192
+    ],
+    "directions": [
+      194
+    ],
+    "field": [
+      197
+    ],
+    "KWP.": [
+      199
+    ],
+    "Originality": [
+      200
+    ],
+    "This": [
+      202
+    ],
+    "explores": [
+      204
+    ],
+    "less-explored": [
+      217
+    ],
+    "cultural": [
+      218
+    ],
+    "setting": [
+      219
+    ],
+    "Uganda’s": [
+      221
+    ],
+    "higher": [
+      222
+    ],
+    "education": [
+      223
+    ],
+    "sector,": [
+      224
+    ],
+    "marking": [
+      225
+    ],
+    "contribution": [
+      228
+    ],
+    "field.": [
+      231
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-14T0502Z",
+    "discovered_on": "2026-12-14",
+    "source": "openalex",
+    "facet": "F5",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22digital+literacy%22+OR+%22digital+skills%22+OR+%22digital+competence%22+OR+%22employee+training%22+OR+%22technology+acceptance%22+OR+%22technology+adoption%22+OR+%22knowledge+management%22+OR+intranet+OR+%22digitale+Kompetenz%22+OR+%22digitale+Kompetenzen%22+OR+Wissensmanagement%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-30%2Cto_publication_date%3A2026-12-14%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "not_met",
+      "facet": "not_met",
+      "impact": "met",
+      "digital_lever": "not_met"
+    },
+    "facets": [],
+    "exclusion_signals": [
+      "wrong_population"
+    ],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

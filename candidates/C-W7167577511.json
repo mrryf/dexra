@@ -1,0 +1,586 @@
+{
+  "id": "C-W7167577511",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7167577511",
+  "title": "Green human resource management impacts sustainable performance through the mediating roles of green innovation and green knowledge management",
+  "authors": [
+    "Vo Huu Khanh",
+    "Trinh Doan Tuan Linh"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-12",
+  "type": "article",
+  "language": "en",
+  "doi": "10.1007/s43621-026-05476-9",
+  "url": "https://doi.org/10.1007/s43621-026-05476-9",
+  "found_on": "Discover Sustainability",
+  "abstract_inverted_index": {
+    "This": [
+      0
+    ],
+    "study": [
+      1,
+      46,
+      209
+    ],
+    "examines": [
+      2
+    ],
+    "the": [
+      3,
+      27,
+      41,
+      45,
+      124,
+      134,
+      149,
+      182,
+      211
+    ],
+    "relationship": [
+      4,
+      150,
+      170
+    ],
+    "between": [
+      5,
+      136,
+      151
+    ],
+    "Green": [
+      6,
+      31,
+      35
+    ],
+    "Human": [
+      7
+    ],
+    "Resource": [
+      8
+    ],
+    "Management": [
+      9,
+      37
+    ],
+    "(GHRM)": [
+      10
+    ],
+    "and": [
+      11,
+      16,
+      34,
+      62,
+      75,
+      79,
+      95,
+      112,
+      138,
+      141,
+      153,
+      161,
+      176,
+      191,
+      226
+    ],
+    "sustainable": [
+      12,
+      121,
+      206
+    ],
+    "performance": [
+      13,
+      163,
+      173
+    ],
+    "in": [
+      14,
+      19,
+      82,
+      201
+    ],
+    "food": [
+      15,
+      78
+    ],
+    "beverage": [
+      17,
+      80
+    ],
+    "enterprises": [
+      18,
+      81
+    ],
+    "Ho": [
+      20,
+      83
+    ],
+    "Chi": [
+      21,
+      84
+    ],
+    "Minh": [
+      22,
+      85
+    ],
+    "City,": [
+      23
+    ],
+    "Vietnam,": [
+      24
+    ],
+    "focusing": [
+      25
+    ],
+    "on": [
+      26,
+      40,
+      116,
+      128,
+      159
+    ],
+    "mediating": [
+      28,
+      199
+    ],
+    "roles": [
+      29
+    ],
+    "of": [
+      30,
+      77,
+      89,
+      120,
+      184,
+      213
+    ],
+    "Innovation": [
+      32
+    ],
+    "(GI)": [
+      33
+    ],
+    "Knowledge": [
+      36
+    ],
+    "(GKM).": [
+      38
+    ],
+    "Drawing": [
+      39
+    ],
+    "Ability–Motivation–Opportunity": [
+      42
+    ],
+    "(AMO)": [
+      43
+    ],
+    "framework,": [
+      44
+    ],
+    "develops": [
+      47
+    ],
+    "an": [
+      48
+    ],
+    "integrated": [
+      49
+    ],
+    "model": [
+      50
+    ],
+    "to": [
+      51,
+      59,
+      73,
+      187,
+      235
+    ],
+    "explain": [
+      52
+    ],
+    "how": [
+      53
+    ],
+    "green": [
+      54,
+      185,
+      193,
+      219
+    ],
+    "human": [
+      55,
+      220
+    ],
+    "resource": [
+      56,
+      221
+    ],
+    "practices": [
+      57,
+      204,
+      222
+    ],
+    "contribute": [
+      58
+    ],
+    "environmental,": [
+      60,
+      139
+    ],
+    "social,": [
+      61,
+      140
+    ],
+    "economic": [
+      63,
+      142,
+      162
+    ],
+    "performance.": [
+      64,
+      130,
+      143,
+      155,
+      207
+    ],
+    "Data": [
+      65
+    ],
+    "were": [
+      66,
+      93
+    ],
+    "collected": [
+      67
+    ],
+    "through": [
+      68,
+      217
+    ],
+    "paper-based": [
+      69
+    ],
+    "questionnaires": [
+      70
+    ],
+    "distributed": [
+      71
+    ],
+    "directly": [
+      72
+    ],
+    "employees": [
+      74
+    ],
+    "managers": [
+      76
+    ],
+    "City.": [
+      86
+    ],
+    "A": [
+      87
+    ],
+    "total": [
+      88
+    ],
+    "250": [
+      90
+    ],
+    "valid": [
+      91
+    ],
+    "responses": [
+      92
+    ],
+    "obtained": [
+      94
+    ],
+    "analyzed": [
+      96
+    ],
+    "using": [
+      97
+    ],
+    "Partial": [
+      98
+    ],
+    "Least": [
+      99
+    ],
+    "Squares": [
+      100
+    ],
+    "Structural": [
+      101
+    ],
+    "Equation": [
+      102
+    ],
+    "Modeling": [
+      103
+    ],
+    "(PLS-SEM).": [
+      104
+    ],
+    "The": [
+      105,
+      208
+    ],
+    "findings": [
+      106,
+      179
+    ],
+    "indicate": [
+      107
+    ],
+    "that": [
+      108,
+      181,
+      192,
+      228
+    ],
+    "GHRM": [
+      109,
+      137,
+      152,
+      203
+    ],
+    "has": [
+      110
+    ],
+    "positive": [
+      111,
+      175
+    ],
+    "statistically": [
+      113,
+      166
+    ],
+    "significant": [
+      114
+    ],
+    "effects": [
+      115,
+      158
+    ],
+    "all": [
+      117
+    ],
+    "three": [
+      118
+    ],
+    "dimensions": [
+      119
+    ],
+    "performance,": [
+      122
+    ],
+    "with": [
+      123,
+      171
+    ],
+    "strongest": [
+      125
+    ],
+    "effect": [
+      126
+    ],
+    "observed": [
+      127
+    ],
+    "social": [
+      129,
+      154,
+      172
+    ],
+    "GKM": [
+      131
+    ],
+    "significantly": [
+      132
+    ],
+    "mediates": [
+      133,
+      147
+    ],
+    "relationships": [
+      135,
+      238
+    ],
+    "By": [
+      144
+    ],
+    "contrast,": [
+      145
+    ],
+    "GI": [
+      146
+    ],
+    "only": [
+      148
+    ],
+    "Its": [
+      156
+    ],
+    "direct": [
+      157
+    ],
+    "environmental": [
+      160
+    ],
+    "are": [
+      164
+    ],
+    "not": [
+      165
+    ],
+    "significant,": [
+      167
+    ],
+    "whereas": [
+      168
+    ],
+    "its": [
+      169
+    ],
+    "is": [
+      174,
+      189
+    ],
+    "significant.": [
+      177
+    ],
+    "These": [
+      178
+    ],
+    "demonstrate": [
+      180
+    ],
+    "contribution": [
+      183
+    ],
+    "innovation": [
+      186
+    ],
+    "sustainability": [
+      188,
+      224
+    ],
+    "outcome-specific": [
+      190
+    ],
+    "knowledge": [
+      194
+    ],
+    "management": [
+      195
+    ],
+    "plays": [
+      196
+    ],
+    "a": [
+      197
+    ],
+    "broader": [
+      198
+    ],
+    "role": [
+      200
+    ],
+    "translating": [
+      202
+    ],
+    "into": [
+      205
+    ],
+    "highlights": [
+      210
+    ],
+    "importance": [
+      212
+    ],
+    "considering": [
+      214
+    ],
+    "distinct": [
+      215
+    ],
+    "mechanisms": [
+      216
+    ],
+    "which": [
+      218
+    ],
+    "generate": [
+      223
+    ],
+    "outcomes": [
+      225
+    ],
+    "suggests": [
+      227
+    ],
+    "future": [
+      229
+    ],
+    "research": [
+      230
+    ],
+    "should": [
+      231
+    ],
+    "employ": [
+      232
+    ],
+    "longitudinal": [
+      233
+    ],
+    "data": [
+      234
+    ],
+    "examine": [
+      236
+    ],
+    "these": [
+      237
+    ],
+    "over": [
+      239
+    ],
+    "time.": [
+      240
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-14T0502Z",
+    "discovered_on": "2026-12-14",
+    "source": "openalex",
+    "facet": "F5",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22digital+literacy%22+OR+%22digital+skills%22+OR+%22digital+competence%22+OR+%22employee+training%22+OR+%22technology+acceptance%22+OR+%22technology+adoption%22+OR+%22knowledge+management%22+OR+intranet+OR+%22digitale+Kompetenz%22+OR+%22digitale+Kompetenzen%22+OR+Wissensmanagement%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-30%2Cto_publication_date%3A2026-12-14%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "not_met",
+      "facet": "not_met",
+      "impact": "met",
+      "digital_lever": "not_met"
+    },
+    "facets": [],
+    "exclusion_signals": [
+      "wrong_population"
+    ],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

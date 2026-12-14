@@ -1,0 +1,542 @@
+{
+  "id": "C-W7241644102",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7241644102",
+  "title": "Algorithmic mediation and the transformation of workplace conflict: Generational differences in legitimacy construction through technology self-efficacy and perceived fairness",
+  "authors": [
+    "K Lakshmi",
+    "Vipin Benny",
+    "Manya Sonny"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-11-30",
+  "type": "article",
+  "language": "en",
+  "doi": "10.1016/j.ssaho.2026.104121",
+  "url": "https://doi.org/10.1016/j.ssaho.2026.104121",
+  "found_on": "Social Sciences & Humanities Open",
+  "abstract_inverted_index": {
+    "The": [
+      0,
+      112
+    ],
+    "increasing": [
+      1
+    ],
+    "utilization": [
+      2
+    ],
+    "of": [
+      3,
+      15,
+      20,
+      88,
+      173
+    ],
+    "artificial": [
+      4
+    ],
+    "intelligence": [
+      5
+    ],
+    "(AI)": [
+      6
+    ],
+    "systems": [
+      7,
+      201
+    ],
+    "to": [
+      8,
+      38,
+      42
+    ],
+    "address": [
+      9
+    ],
+    "workplace": [
+      10
+    ],
+    "conflicts": [
+      11
+    ],
+    "prompts": [
+      12
+    ],
+    "an": [
+      13
+    ],
+    "examination": [
+      14
+    ],
+    "how": [
+      16,
+      60,
+      155
+    ],
+    "employees": [
+      17,
+      90
+    ],
+    "establish": [
+      18
+    ],
+    "perceptions": [
+      19
+    ],
+    "legitimacy": [
+      21,
+      160,
+      174
+    ],
+    "and": [
+      22,
+      32,
+      53,
+      67,
+      98,
+      101,
+      121,
+      136,
+      146,
+      192
+    ],
+    "fairness": [
+      23,
+      129
+    ],
+    "in": [
+      24,
+      167,
+      202
+    ],
+    "environments": [
+      25
+    ],
+    "governed": [
+      26
+    ],
+    "by": [
+      27,
+      80
+    ],
+    "algorithms.": [
+      28
+    ],
+    "This": [
+      29,
+      162
+    ],
+    "study": [
+      30,
+      106,
+      163
+    ],
+    "develops": [
+      31
+    ],
+    "tests": [
+      33,
+      107
+    ],
+    "a": [
+      34,
+      86,
+      108,
+      171
+    ],
+    "justice-based": [
+      35
+    ],
+    "cognitive": [
+      36,
+      51,
+      156
+    ],
+    "model": [
+      37,
+      58
+    ],
+    "explain": [
+      39
+    ],
+    "employees'": [
+      40
+    ],
+    "intentions": [
+      41
+    ],
+    "use": [
+      43
+    ],
+    "AI-mediated": [
+      44
+    ],
+    "conflict": [
+      45,
+      168,
+      187
+    ],
+    "resolution": [
+      46,
+      200
+    ],
+    "systems.": [
+      47
+    ],
+    "Drawing": [
+      48
+    ],
+    "on": [
+      49,
+      85
+    ],
+    "social": [
+      50
+    ],
+    "theory": [
+      52
+    ],
+    "organizational": [
+      54
+    ],
+    "justice": [
+      55
+    ],
+    "theory,": [
+      56
+    ],
+    "the": [
+      57,
+      105,
+      132,
+      142
+    ],
+    "examines": [
+      59
+    ],
+    "technology": [
+      61,
+      116,
+      182
+    ],
+    "self-efficacy": [
+      62,
+      117,
+      135,
+      145
+    ],
+    "influences": [
+      63,
+      123
+    ],
+    "behavioural": [
+      64,
+      137
+    ],
+    "intention": [
+      65,
+      120
+    ],
+    "directly": [
+      66
+    ],
+    "indirectly": [
+      68
+    ],
+    "through": [
+      69
+    ],
+    "perceived": [
+      70,
+      124,
+      147
+    ],
+    "outcome": [
+      71,
+      125,
+      128,
+      148
+    ],
+    "fairness,": [
+      72,
+      149
+    ],
+    "while": [
+      73
+    ],
+    "assessing": [
+      74
+    ],
+    "whether": [
+      75
+    ],
+    "this": [
+      76
+    ],
+    "mechanism": [
+      77
+    ],
+    "is": [
+      78
+    ],
+    "conditioned": [
+      79
+    ],
+    "generational": [
+      81
+    ],
+    "cohorts.": [
+      82
+    ],
+    "Using": [
+      83
+    ],
+    "PLS-SEM": [
+      84
+    ],
+    "sample": [
+      87
+    ],
+    "1513": [
+      89
+    ],
+    "across": [
+      91
+    ],
+    "four": [
+      92
+    ],
+    "cohorts": [
+      93,
+      140
+    ],
+    "(Generation": [
+      94
+    ],
+    "Z,": [
+      95
+    ],
+    "Millennials,": [
+      96
+    ],
+    "X,": [
+      97
+    ],
+    "Baby": [
+      99
+    ],
+    "Boomers)": [
+      100
+    ],
+    "six": [
+      102
+    ],
+    "industry": [
+      103
+    ],
+    "sectors,": [
+      104
+    ],
+    "moderated": [
+      109
+    ],
+    "mediation": [
+      110
+    ],
+    "framework.": [
+      111
+    ],
+    "findings": [
+      113
+    ],
+    "indicate": [
+      114
+    ],
+    "that": [
+      115,
+      151
+    ],
+    "predicts": [
+      118
+    ],
+    "adoption": [
+      119,
+      166
+    ],
+    "positively": [
+      122
+    ],
+    "fairness.": [
+      126
+    ],
+    "Perceived": [
+      127
+    ],
+    "partially": [
+      130
+    ],
+    "mediates": [
+      131
+    ],
+    "relationship": [
+      133
+    ],
+    "between": [
+      134,
+      144
+    ],
+    "intention.": [
+      138
+    ],
+    "Generational": [
+      139
+    ],
+    "moderate": [
+      141
+    ],
+    "pathway": [
+      143
+    ],
+    "suggesting": [
+      150
+    ],
+    "technological": [
+      152,
+      178
+    ],
+    "socialisation": [
+      153
+    ],
+    "shapes": [
+      154
+    ],
+    "competence": [
+      157
+    ],
+    "translates": [
+      158
+    ],
+    "into": [
+      159,
+      185
+    ],
+    "judgments.": [
+      161
+    ],
+    "reconceptualises": [
+      164
+    ],
+    "AI": [
+      165
+    ],
+    "settings": [
+      169
+    ],
+    "as": [
+      170
+    ],
+    "process": [
+      172
+    ],
+    "construction": [
+      175
+    ],
+    "rather": [
+      176
+    ],
+    "than": [
+      177
+    ],
+    "acceptance.": [
+      179
+    ],
+    "It": [
+      180
+    ],
+    "extends": [
+      181
+    ],
+    "acceptance": [
+      183
+    ],
+    "research": [
+      184
+    ],
+    "algorithmic": [
+      186
+    ],
+    "governance,": [
+      188
+    ],
+    "offering": [
+      189
+    ],
+    "theoretical": [
+      190
+    ],
+    "insights": [
+      191
+    ],
+    "practical": [
+      193
+    ],
+    "guidance": [
+      194
+    ],
+    "for": [
+      195
+    ],
+    "organisations": [
+      196
+    ],
+    "implementing": [
+      197
+    ],
+    "AI-based": [
+      198
+    ],
+    "dispute": [
+      199
+    ],
+    "multigenerational": [
+      203
+    ],
+    "workplaces.": [
+      204
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-14T0502Z",
+    "discovered_on": "2026-12-14",
+    "source": "openalex",
+    "facet": "F2",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22generative+AI%22+OR+%22generative+artificial+intelligence%22+OR+%22AI+assistant%22+OR+%22AI+adoption%22+OR+%22human-AI+collaboration%22+OR+%22algorithmic+management%22+OR+%22generative+KI%22+OR+%22k%C3%BCnstliche+Intelligenz%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-30%2Cto_publication_date%3A2026-12-14%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "met",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "unclear"
+    },
+    "facets": [
+      "F2"
+    ],
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Consider inclusion",
+    "reason": "The study surveys 1513 employees from six sectors. It asks whether their technology self-efficacy and their sense of fair outcomes predict intention to use AI-based conflict resolution systems, and whether generation changes that link. Work context, facet (F2, AI that changes work) and impact (usage and adoption intention) are met, and the sample is general rather than tied to one industry. The open point is the digital_lever criterion, which screening left unclear. Self-efficacy is close to enablement to use the tools, and a remedy such as training or fairer system design would lie in the provided digital workplace. However, the system is an AI dispute-resolution tool, which sits close to the excluded HR systems and conflict management. The study's emphasis on legitimacy and generational socialisation also points away from a property of the tool. The remedy test therefore does not clearly reject it, but the reviewer should decide the lever question. No caution applies: the abstract gives no sample region, so a cultural-cohort caution cannot be judged, and the sample is multi-industry."
+  },
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

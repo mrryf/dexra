@@ -1,0 +1,664 @@
+{
+  "id": "C-W7242105740",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7242105740",
+  "title": "Total Quality Management in the Tourism Industry in Catanduanes",
+  "authors": [
+    "Andrew Zandrex S. Austero II"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-02",
+  "type": "article",
+  "language": "en",
+  "doi": "10.65339/ijggsd.v1.i1.168",
+  "url": "https://doi.org/10.65339/ijggsd.v1.i1.168",
+  "found_on": "International Journal of Global Goals and Sustainable Development",
+  "abstract_inverted_index": {
+    "This": [
+      0
+    ],
+    "study": [
+      1,
+      145,
+      182,
+      213
+    ],
+    "examined": [
+      2
+    ],
+    "the": [
+      3,
+      14,
+      212
+    ],
+    "extent": [
+      4
+    ],
+    "of": [
+      5,
+      7,
+      51,
+      67
+    ],
+    "utilization": [
+      6
+    ],
+    "Total": [
+      8
+    ],
+    "Quality": [
+      9
+    ],
+    "Management": [
+      10
+    ],
+    "(TQM)": [
+      11
+    ],
+    "processes": [
+      12
+    ],
+    "in": [
+      13,
+      17,
+      115
+    ],
+    "tourism": [
+      15,
+      53,
+      187,
+      203,
+      244
+    ],
+    "industry": [
+      16
+    ],
+    "Catanduanes,": [
+      18
+    ],
+    "Philippines,": [
+      19
+    ],
+    "focusing": [
+      20
+    ],
+    "on": [
+      21,
+      193
+    ],
+    "customer": [
+      22,
+      87,
+      116,
+      141,
+      169
+    ],
+    "focus,": [
+      23
+    ],
+    "employees’": [
+      24,
+      92
+    ],
+    "involvement,": [
+      25
+    ],
+    "continual": [
+      26,
+      95,
+      172
+    ],
+    "improvement,": [
+      27
+    ],
+    "and": [
+      28,
+      45,
+      69,
+      78,
+      89,
+      94,
+      108,
+      132,
+      140,
+      161,
+      175,
+      191,
+      208,
+      224,
+      227,
+      231,
+      242
+    ],
+    "communication.": [
+      29
+    ],
+    "A": [
+      30
+    ],
+    "descriptive": [
+      31,
+      72
+    ],
+    "research": [
+      32
+    ],
+    "design": [
+      33
+    ],
+    "was": [
+      34,
+      119,
+      183
+    ],
+    "employed": [
+      35
+    ],
+    "involving": [
+      36
+    ],
+    "297": [
+      37
+    ],
+    "respondents": [
+      38
+    ],
+    "comprising": [
+      39
+    ],
+    "33": [
+      40,
+      49
+    ],
+    "managers,": [
+      41
+    ],
+    "99": [
+      42
+    ],
+    "staff": [
+      43
+    ],
+    "members,": [
+      44
+    ],
+    "165": [
+      46
+    ],
+    "customers": [
+      47
+    ],
+    "from": [
+      48
+    ],
+    "Department": [
+      50
+    ],
+    "Tourism-accredited": [
+      52
+    ],
+    "enterprises.": [
+      54
+    ],
+    "Data": [
+      55
+    ],
+    "were": [
+      56,
+      97,
+      103,
+      130
+    ],
+    "collected": [
+      57
+    ],
+    "using": [
+      58,
+      71
+    ],
+    "a": [
+      59,
+      64,
+      112
+    ],
+    "validated": [
+      60
+    ],
+    "survey": [
+      61
+    ],
+    "questionnaire": [
+      62
+    ],
+    "with": [
+      63
+    ],
+    "reliability": [
+      65
+    ],
+    "coefficient": [
+      66
+    ],
+    "0.93": [
+      68
+    ],
+    "analyzed": [
+      70
+    ],
+    "statistics,": [
+      73
+    ],
+    "Spearman’s": [
+      74
+    ],
+    "rank-order": [
+      75
+    ],
+    "correlation,": [
+      76
+    ],
+    "chi-square,": [
+      77
+    ],
+    "Kruskal–Wallis": [
+      79
+    ],
+    "tests.": [
+      80
+    ],
+    "Results": [
+      81
+    ],
+    "revealed": [
+      82
+    ],
+    "that": [
+      83,
+      147,
+      236
+    ],
+    "managers": [
+      84
+    ],
+    "consistently": [
+      85
+    ],
+    "utilized": [
+      86,
+      152
+    ],
+    "focus": [
+      88,
+      117
+    ],
+    "communication,": [
+      90
+    ],
+    "while": [
+      91
+    ],
+    "involvement": [
+      93
+    ],
+    "improvement": [
+      96,
+      173
+    ],
+    "frequently": [
+      98
+    ],
+    "practiced.": [
+      99
+    ],
+    "No": [
+      100
+    ],
+    "significant": [
+      101,
+      113
+    ],
+    "relationships": [
+      102
+    ],
+    "found": [
+      104
+    ],
+    "between": [
+      105
+    ],
+    "managers’": [
+      106
+    ],
+    "profiles": [
+      107
+    ],
+    "TQM": [
+      109,
+      148
+    ],
+    "utilization.": [
+      110
+    ],
+    "However,": [
+      111
+    ],
+    "difference": [
+      114
+    ],
+    "perceptions": [
+      118
+    ],
+    "observed": [
+      120
+    ],
+    "among": [
+      121
+    ],
+    "respondent": [
+      122
+    ],
+    "groups": [
+      123
+    ],
+    "(p": [
+      124
+    ],
+    "=": [
+      125
+    ],
+    "0.004).": [
+      126
+    ],
+    "The": [
+      127,
+      144,
+      181,
+      196
+    ],
+    "leading": [
+      128
+    ],
+    "challenges": [
+      129
+    ],
+    "training": [
+      131
+    ],
+    "development": [
+      133
+    ],
+    "(57.58%),": [
+      134
+    ],
+    "increasing": [
+      135
+    ],
+    "raw": [
+      136
+    ],
+    "material": [
+      137
+    ],
+    "prices": [
+      138
+    ],
+    "(48.48%),": [
+      139
+    ],
+    "satisfaction": [
+      142
+    ],
+    "(45.45%).": [
+      143
+    ],
+    "concludes": [
+      146
+    ],
+    "practices": [
+      149
+    ],
+    "are": [
+      150,
+      179
+    ],
+    "widely": [
+      151
+    ],
+    "but": [
+      153
+    ],
+    "require": [
+      154
+    ],
+    "stronger": [
+      155,
+      176
+    ],
+    "workforce": [
+      156,
+      238
+    ],
+    "development,": [
+      157
+    ],
+    "systematic": [
+      158
+    ],
+    "performance": [
+      159
+    ],
+    "monitoring,": [
+      160
+    ],
+    "consistent": [
+      162
+    ],
+    "customer-centered": [
+      163
+    ],
+    "implementation.": [
+      164
+    ],
+    "Structured": [
+      165
+    ],
+    "employee": [
+      166
+    ],
+    "training,": [
+      167
+    ],
+    "formal": [
+      168
+    ],
+    "feedback": [
+      170
+    ],
+    "mechanisms,": [
+      171
+    ],
+    "initiatives,": [
+      174
+    ],
+    "government–industry": [
+      177
+    ],
+    "collaboration": [
+      178
+    ],
+    "recommended.": [
+      180
+    ],
+    "limited": [
+      184
+    ],
+    "to": [
+      185
+    ],
+    "accredited": [
+      186
+    ],
+    "enterprises": [
+      188
+    ],
+    "within": [
+      189
+    ],
+    "Catanduanes": [
+      190
+    ],
+    "relied": [
+      192
+    ],
+    "respondents’": [
+      194
+    ],
+    "perceptions.": [
+      195
+    ],
+    "findings": [
+      197
+    ],
+    "provide": [
+      198
+    ],
+    "empirical": [
+      199
+    ],
+    "evidence": [
+      200
+    ],
+    "for": [
+      201
+    ],
+    "strengthening": [
+      202
+    ],
+    "quality": [
+      204
+    ],
+    "management,": [
+      205
+    ],
+    "organizational": [
+      206
+    ],
+    "competitiveness,": [
+      207
+    ],
+    "institutional": [
+      209
+    ],
+    "decision-making.": [
+      210
+    ],
+    "Furthermore,": [
+      211
+    ],
+    "supports": [
+      214
+    ],
+    "Sustainable": [
+      215
+    ],
+    "Development": [
+      216
+    ],
+    "Goals": [
+      217
+    ],
+    "4": [
+      218
+    ],
+    "(Quality": [
+      219
+    ],
+    "Education),": [
+      220
+    ],
+    "8": [
+      221
+    ],
+    "(Decent": [
+      222
+    ],
+    "Work": [
+      223
+    ],
+    "Economic": [
+      225
+    ],
+    "Growth),": [
+      226
+    ],
+    "9": [
+      228
+    ],
+    "(Industry,": [
+      229
+    ],
+    "Innovation": [
+      230
+    ],
+    "Infrastructure)": [
+      232
+    ],
+    "by": [
+      233
+    ],
+    "informing": [
+      234
+    ],
+    "strategies": [
+      235
+    ],
+    "promote": [
+      237
+    ],
+    "competencies,": [
+      239
+    ],
+    "service": [
+      240
+    ],
+    "innovation,": [
+      241
+    ],
+    "sustainable": [
+      243
+    ],
+    "development.": [
+      245
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-14T0502Z",
+    "discovered_on": "2026-12-14",
+    "source": "openalex",
+    "facet": "F5",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22digital+literacy%22+OR+%22digital+skills%22+OR+%22digital+competence%22+OR+%22employee+training%22+OR+%22technology+acceptance%22+OR+%22technology+adoption%22+OR+%22knowledge+management%22+OR+intranet+OR+%22digitale+Kompetenz%22+OR+%22digitale+Kompetenzen%22+OR+Wissensmanagement%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-30%2Cto_publication_date%3A2026-12-14%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "not_met",
+      "facet": "not_met",
+      "impact": "not_met",
+      "digital_lever": "not_met"
+    },
+    "facets": [],
+    "exclusion_signals": [
+      "wrong_population"
+    ],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

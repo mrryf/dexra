@@ -1,0 +1,701 @@
+{
+  "id": "C-W7240221823",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7240221823",
+  "title": "دور تطبيقات الذكاء الاصطناعي في تطوير خدمات المعلومات بالمكتبات الجامعية: دراسة تطبيقية على مكتبات جامعة عمر المختار",
+  "authors": [
+    "منى السنوسي",
+    "صفاء الصغير"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-03",
+  "type": "article",
+  "language": "en",
+  "doi": "10.35778/752e9k73",
+  "url": "https://doi.org/10.35778/752e9k73",
+  "found_on": "مجلة جامعة الزيتونة",
+  "abstract_inverted_index": {
+    "This": [
+      0
+    ],
+    "study": [
+      1,
+      22,
+      75,
+      238
+    ],
+    "aimed": [
+      2
+    ],
+    "to": [
+      3,
+      33,
+      84,
+      109,
+      175,
+      215,
+      227,
+      271
+    ],
+    "investigate": [
+      4
+    ],
+    "the": [
+      5,
+      24,
+      35,
+      43,
+      62,
+      77,
+      85,
+      90,
+      97,
+      112,
+      143,
+      195,
+      205,
+      217,
+      235,
+      241,
+      276
+    ],
+    "role": [
+      6,
+      55,
+      286
+    ],
+    "of": [
+      7,
+      38,
+      52,
+      89,
+      104,
+      111,
+      117,
+      130,
+      208,
+      219,
+      278
+    ],
+    "Artificial": [
+      8
+    ],
+    "Intelligence": [
+      9
+    ],
+    "(AI)": [
+      10
+    ],
+    "applications": [
+      11,
+      137,
+      210
+    ],
+    "in": [
+      12,
+      16,
+      29,
+      56,
+      71,
+      149,
+      153,
+      281,
+      287
+    ],
+    "developing": [
+      13,
+      258
+    ],
+    "information": [
+      14,
+      58,
+      150,
+      160,
+      220,
+      273
+    ],
+    "services": [
+      15,
+      151
+    ],
+    "academic": [
+      17,
+      72,
+      279
+    ],
+    "libraries": [
+      18,
+      280
+    ],
+    "through": [
+      19
+    ],
+    "an": [
+      20
+    ],
+    "applied": [
+      21
+    ],
+    "at": [
+      23,
+      142
+    ],
+    "Omar": [
+      25,
+      113,
+      144
+    ],
+    "Al-Mukhtar": [
+      26,
+      114,
+      145
+    ],
+    "University": [
+      27,
+      115,
+      146
+    ],
+    "Library": [
+      28
+    ],
+    "Libya.": [
+      30
+    ],
+    "It": [
+      31
+    ],
+    "sought": [
+      32
+    ],
+    "identify": [
+      34,
+      61
+    ],
+    "current": [
+      36
+    ],
+    "status": [
+      37
+    ],
+    "AI": [
+      39,
+      136,
+      176,
+      209,
+      265
+    ],
+    "application": [
+      40
+    ],
+    "adoption,": [
+      41,
+      177
+    ],
+    "explore": [
+      42
+    ],
+    "major": [
+      44,
+      173
+    ],
+    "challenges": [
+      45
+    ],
+    "hindering": [
+      46
+    ],
+    "their": [
+      47,
+      53,
+      68,
+      213,
+      285
+    ],
+    "implementation,": [
+      48
+    ],
+    "examine": [
+      49
+    ],
+    "employees'": [
+      50
+    ],
+    "perceptions": [
+      51
+    ],
+    "potential": [
+      54,
+      214
+    ],
+    "improving": [
+      57,
+      275
+    ],
+    "services,": [
+      59,
+      164,
+      221,
+      274
+    ],
+    "and": [
+      60,
+      87,
+      124,
+      165,
+      188,
+      191,
+      211,
+      230,
+      254,
+      257,
+      283,
+      291
+    ],
+    "most": [
+      63
+    ],
+    "important": [
+      64
+    ],
+    "proposals": [
+      65
+    ],
+    "for": [
+      66,
+      249,
+      263
+    ],
+    "promoting": [
+      67
+    ],
+    "future": [
+      69,
+      206
+    ],
+    "use": [
+      70
+    ],
+    "libraries.": [
+      73
+    ],
+    "The": [
+      74,
+      132,
+      168,
+      237
+    ],
+    "adopted": [
+      76
+    ],
+    "descriptive-analytical": [
+      78
+    ],
+    "approach,": [
+      79
+    ],
+    "which": [
+      80,
+      118
+    ],
+    "was": [
+      81,
+      94
+    ],
+    "considered": [
+      82
+    ],
+    "appropriate": [
+      83
+    ],
+    "nature": [
+      86
+    ],
+    "objectives": [
+      88
+    ],
+    "research.": [
+      91,
+      293
+    ],
+    "A": [
+      92,
+      102
+    ],
+    "questionnaire": [
+      93
+    ],
+    "used": [
+      95
+    ],
+    "as": [
+      96,
+      157
+    ],
+    "primary": [
+      98
+    ],
+    "data": [
+      99
+    ],
+    "collection": [
+      100
+    ],
+    "instrument.": [
+      101
+    ],
+    "total": [
+      103
+    ],
+    "100": [
+      105
+    ],
+    "questionnaires": [
+      106
+    ],
+    "were": [
+      107,
+      122
+    ],
+    "distributed": [
+      108
+    ],
+    "employees": [
+      110
+    ],
+    "Library,": [
+      116,
+      147
+    ],
+    "98": [
+      119
+    ],
+    "valid": [
+      120
+    ],
+    "responses": [
+      121
+    ],
+    "returned": [
+      123
+    ],
+    "analyzed,": [
+      125
+    ],
+    "representing": [
+      126
+    ],
+    "a": [
+      127,
+      259
+    ],
+    "response": [
+      128
+    ],
+    "rate": [
+      129
+    ],
+    "98%.": [
+      131
+    ],
+    "findings": [
+      133,
+      196
+    ],
+    "revealed": [
+      134
+    ],
+    "that": [
+      135,
+      198
+    ],
+    "are": [
+      138
+    ],
+    "not": [
+      139
+    ],
+    "currently": [
+      140
+    ],
+    "implemented": [
+      141
+    ],
+    "either": [
+      148
+    ],
+    "or": [
+      152
+    ],
+    "technical": [
+      154,
+      186
+    ],
+    "operations": [
+      155
+    ],
+    "such": [
+      156
+    ],
+    "intelligent": [
+      158
+    ],
+    "cataloging,": [
+      159
+    ],
+    "retrieval,": [
+      161
+    ],
+    "digital": [
+      162
+    ],
+    "reference": [
+      163
+    ],
+    "AI-powered": [
+      166
+    ],
+    "chatbots.": [
+      167
+    ],
+    "results": [
+      169
+    ],
+    "also": [
+      170
+    ],
+    "identified": [
+      171
+    ],
+    "several": [
+      172
+    ],
+    "barriers": [
+      174
+    ],
+    "including": [
+      178
+    ],
+    "inadequate": [
+      179,
+      189
+    ],
+    "technological": [
+      180,
+      243
+    ],
+    "infrastructure,": [
+      181,
+      244
+    ],
+    "limited": [
+      182
+    ],
+    "specialized": [
+      183,
+      246
+    ],
+    "training,": [
+      184
+    ],
+    "insufficient": [
+      185
+    ],
+    "expertise,": [
+      187
+    ],
+    "financial": [
+      190,
+      253
+    ],
+    "institutional": [
+      192,
+      255
+    ],
+    "support.": [
+      193
+    ],
+    "Nevertheless,": [
+      194
+    ],
+    "indicated": [
+      197
+    ],
+    "library": [
+      199,
+      250
+    ],
+    "staff": [
+      200
+    ],
+    "hold": [
+      201
+    ],
+    "positive": [
+      202
+    ],
+    "attitudes": [
+      203
+    ],
+    "toward": [
+      204
+    ],
+    "adoption": [
+      207
+    ],
+    "recognize": [
+      212
+    ],
+    "improve": [
+      216
+    ],
+    "quality": [
+      218
+    ],
+    "accelerate": [
+      222
+    ],
+    "service": [
+      223
+    ],
+    "delivery,": [
+      224
+    ],
+    "facilitate": [
+      225
+    ],
+    "access": [
+      226
+    ],
+    "scholarly": [
+      228
+    ],
+    "resources,": [
+      229
+    ],
+    "support": [
+      231
+    ],
+    "decision-making": [
+      232
+    ],
+    "processes": [
+      233
+    ],
+    "within": [
+      234
+    ],
+    "library.": [
+      236
+    ],
+    "recommends": [
+      239
+    ],
+    "upgrading": [
+      240
+    ],
+    "library's": [
+      242
+    ],
+    "providing": [
+      245
+    ],
+    "training": [
+      247
+    ],
+    "programs": [
+      248
+    ],
+    "staff,": [
+      251
+    ],
+    "increasing": [
+      252
+    ],
+    "support,": [
+      256
+    ],
+    "clear": [
+      260
+    ],
+    "strategic": [
+      261
+    ],
+    "plan": [
+      262
+    ],
+    "implementing": [
+      264
+    ],
+    "applications.": [
+      266
+    ],
+    "Such": [
+      267
+    ],
+    "measures": [
+      268
+    ],
+    "would": [
+      269
+    ],
+    "contribute": [
+      270
+    ],
+    "enhancing": [
+      272
+    ],
+    "performance": [
+      277
+    ],
+    "Libya,": [
+      282
+    ],
+    "strengthening": [
+      284
+    ],
+    "supporting": [
+      288
+    ],
+    "higher": [
+      289
+    ],
+    "education": [
+      290
+    ],
+    "scientific": [
+      292
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-14T0502Z",
+    "discovered_on": "2026-12-14",
+    "source": "openalex",
+    "facet": "F2",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22generative+AI%22+OR+%22generative+artificial+intelligence%22+OR+%22AI+assistant%22+OR+%22AI+adoption%22+OR+%22human-AI+collaboration%22+OR+%22algorithmic+management%22+OR+%22generative+KI%22+OR+%22k%C3%BCnstliche+Intelligenz%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-30%2Cto_publication_date%3A2026-12-14%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "unclear",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "met"
+    },
+    "facets": [
+      "F2"
+    ],
+    "exclusion_signals": [
+      "wrong_population"
+    ],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

@@ -1,0 +1,411 @@
+{
+  "id": "C-W7242482123",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7242482123",
+  "title": "Factors Associated With Employee Flourishing In The Workplace: A Systematic Literature Review",
+  "authors": [
+    "Berlianna Dewi Setiawan",
+    "Ulfi Pristiana",
+    "Mulyanto; Universitas 17 Agustus 1945 Surabaya Nugroho"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-02",
+  "type": "review",
+  "language": "en",
+  "doi": "10.63922/citaconomia.v5i04.7981",
+  "url": "https://doi.org/10.63922/citaconomia.v5i04.7981",
+  "found_on": "CITACONOMIA Economic and Business Studies",
+  "abstract_inverted_index": {
+    "This": [
+      0
+    ],
+    "review": [
+      1
+    ],
+    "synthesizes": [
+      2
+    ],
+    "factors": [
+      3
+    ],
+    "associated": [
+      4,
+      100,
+      107
+    ],
+    "with": [
+      5,
+      101,
+      108
+    ],
+    "employee": [
+      6
+    ],
+    "flourishing": [
+      7,
+      50,
+      55
+    ],
+    "and": [
+      8,
+      18,
+      51,
+      67,
+      82,
+      95,
+      115,
+      124,
+      132
+    ],
+    "examines": [
+      9
+    ],
+    "how": [
+      10
+    ],
+    "findings": [
+      11,
+      112
+    ],
+    "vary": [
+      12
+    ],
+    "by": [
+      13
+    ],
+    "work": [
+      14
+    ],
+    "context,": [
+      15
+    ],
+    "outcome": [
+      16
+    ],
+    "measure,": [
+      17
+    ],
+    "study": [
+      19
+    ],
+    "design.": [
+      20
+    ],
+    "Study": [
+      21
+    ],
+    "selection": [
+      22
+    ],
+    "followed": [
+      23
+    ],
+    "PRISMA": [
+      24
+    ],
+    "2020.": [
+      25
+    ],
+    "Of": [
+      26
+    ],
+    "200": [
+      27
+    ],
+    "records": [
+      28
+    ],
+    "in": [
+      29,
+      42,
+      122
+    ],
+    "a": [
+      30
+    ],
+    "Scopus": [
+      31
+    ],
+    "export": [
+      32
+    ],
+    "covering": [
+      33
+    ],
+    "2016–2026,": [
+      34
+    ],
+    "26": [
+      35
+    ],
+    "articles": [
+      36,
+      47
+    ],
+    "from": [
+      37
+    ],
+    "19": [
+      38
+    ],
+    "journals": [
+      39
+    ],
+    "were": [
+      40,
+      69,
+      98
+    ],
+    "included": [
+      41
+    ],
+    "the": [
+      43,
+      77,
+      125,
+      135
+    ],
+    "evidence": [
+      44
+    ],
+    "mapping.": [
+      45
+    ],
+    "Twelve": [
+      46
+    ],
+    "measured": [
+      48,
+      53
+    ],
+    "workplace-specific": [
+      49
+    ],
+    "14": [
+      52
+    ],
+    "general": [
+      54
+    ],
+    "among": [
+      56
+    ],
+    "workers.": [
+      57
+    ],
+    "Three": [
+      58
+    ],
+    "reports": [
+      59,
+      75
+    ],
+    "underwent": [
+      60
+    ],
+    "preliminary": [
+      61
+    ],
+    "Joanna": [
+      62
+    ],
+    "Briggs": [
+      63
+    ],
+    "Institute": [
+      64
+    ],
+    "(JBI)": [
+      65
+    ],
+    "appraisal": [
+      66
+    ],
+    "23": [
+      68
+    ],
+    "assessed": [
+      70
+    ],
+    "using": [
+      71
+    ],
+    "adapted": [
+      72
+    ],
+    "domains.": [
+      73
+    ],
+    "Twenty-five": [
+      74
+    ],
+    "informed": [
+      76
+    ],
+    "narrative": [
+      78
+    ],
+    "synthesis": [
+      79
+    ],
+    "of": [
+      80,
+      127,
+      137
+    ],
+    "associations,": [
+      81
+    ],
+    "one": [
+      83
+    ],
+    "contributed": [
+      84
+    ],
+    "descriptive": [
+      85
+    ],
+    "evidence.": [
+      86
+    ],
+    "Supportive": [
+      87
+    ],
+    "leadership,": [
+      88
+    ],
+    "organizational": [
+      89
+    ],
+    "support,": [
+      90
+    ],
+    "person–environment": [
+      91
+    ],
+    "fit,": [
+      92
+    ],
+    "meaningful": [
+      93
+    ],
+    "work,": [
+      94
+    ],
+    "psychological": [
+      96
+    ],
+    "capital": [
+      97
+    ],
+    "generally": [
+      99
+    ],
+    "higher": [
+      102
+    ],
+    "flourishing.": [
+      103
+    ],
+    "Workplace": [
+      104
+    ],
+    "bullying": [
+      105
+    ],
+    "was": [
+      106
+    ],
+    "lower": [
+      109
+    ],
+    "flourishing,": [
+      110
+    ],
+    "while": [
+      111
+    ],
+    "on": [
+      113
+    ],
+    "technostress": [
+      114
+    ],
+    "job": [
+      116
+    ],
+    "insecurity": [
+      117
+    ],
+    "varied": [
+      118
+    ],
+    "across": [
+      119
+    ],
+    "models.": [
+      120
+    ],
+    "Differences": [
+      121
+    ],
+    "measurement": [
+      123
+    ],
+    "predominance": [
+      126
+    ],
+    "observational": [
+      128
+    ],
+    "designs": [
+      129
+    ],
+    "limited": [
+      130
+    ],
+    "comparisons": [
+      131
+    ],
+    "conclusions": [
+      133
+    ],
+    "about": [
+      134
+    ],
+    "direction": [
+      136
+    ],
+    "associations.": [
+      138
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-14T0502Z",
+    "discovered_on": "2026-12-14",
+    "source": "openalex",
+    "facet": "F3",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22techno-unreliability%22+OR+%22techno-complexity%22+OR+%22technology+hassles%22+OR+%22technical+difficulties%22+OR+%22technical+problems%22+OR+%22enterprise+software%22+OR+%22IT+support%22+OR+technostress+OR+%22technische+St%C3%B6rungen%22+OR+%22IT-Support%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-30%2Cto_publication_date%3A2026-12-14%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "met",
+      "facet": "unclear",
+      "impact": "met",
+      "digital_lever": "not_met"
+    },
+    "facets": [],
+    "exclusion_signals": [],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

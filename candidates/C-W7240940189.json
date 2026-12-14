@@ -1,0 +1,613 @@
+{
+  "id": "C-W7240940189",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7240940189",
+  "title": "Knowledge Risk and Knowledge Management Strategies in a Multifinance Company: A Case Study of PT JACCS MPM Finance Indonesia",
+  "authors": [
+    "Rafi Aziizi Muchtar",
+    "Taqwim Bagus Nurzahid",
+    "Dana Indra Sensuse",
+    "Sofian Lusa",
+    "Yordan Yasin",
+    "Icha Mailinda"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-01",
+  "type": "article",
+  "language": "en",
+  "doi": "10.56347/jdtt.v5i2.503",
+  "url": "https://doi.org/10.56347/jdtt.v5i2.503",
+  "found_on": "Journal Digital Technology Trend",
+  "abstract_inverted_index": {
+    "Knowledge": [
+      0
+    ],
+    "management": [
+      1,
+      166
+    ],
+    "plays": [
+      2
+    ],
+    "a": [
+      3,
+      163,
+      199
+    ],
+    "vital": [
+      4
+    ],
+    "role": [
+      5
+    ],
+    "in": [
+      6,
+      60
+    ],
+    "financial": [
+      7
+    ],
+    "service": [
+      8
+    ],
+    "organizations": [
+      9
+    ],
+    "where": [
+      10
+    ],
+    "operational": [
+      11,
+      108,
+      144,
+      158,
+      207
+    ],
+    "performance": [
+      12
+    ],
+    "relies": [
+      13
+    ],
+    "heavily": [
+      14
+    ],
+    "on": [
+      15,
+      212
+    ],
+    "information": [
+      16,
+      72,
+      149
+    ],
+    "availability,": [
+      17
+    ],
+    "employee": [
+      18,
+      138
+    ],
+    "expertise,": [
+      19
+    ],
+    "and": [
+      20,
+      43,
+      67,
+      101,
+      107,
+      127,
+      148,
+      172,
+      187,
+      209
+    ],
+    "cross-divisional": [
+      21
+    ],
+    "coordination.": [
+      22
+    ],
+    "However,": [
+      23
+    ],
+    "organizational": [
+      24,
+      45,
+      193
+    ],
+    "knowledge": [
+      25,
+      46,
+      62,
+      65,
+      125,
+      134,
+      165,
+      214
+    ],
+    "is": [
+      26
+    ],
+    "frequently": [
+      27
+    ],
+    "undocumented,": [
+      28
+    ],
+    "dispersed": [
+      29
+    ],
+    "across": [
+      30,
+      95,
+      151
+    ],
+    "disconnected": [
+      31
+    ],
+    "platforms,": [
+      32
+    ],
+    "or": [
+      33
+    ],
+    "concentrated": [
+      34
+    ],
+    "within": [
+      35
+    ],
+    "specific": [
+      36
+    ],
+    "individuals,": [
+      37
+    ],
+    "thereby": [
+      38
+    ],
+    "creating": [
+      39
+    ],
+    "key": [
+      40,
+      54
+    ],
+    "person": [
+      41,
+      55
+    ],
+    "dependency": [
+      42
+    ],
+    "heightening": [
+      44
+    ],
+    "risk.": [
+      47
+    ],
+    "This": [
+      48
+    ],
+    "study": [
+      49,
+      83,
+      161
+    ],
+    "investigates": [
+      50
+    ],
+    "the": [
+      51,
+      96
+    ],
+    "factors": [
+      52
+    ],
+    "driving": [
+      53
+    ],
+    "dependency,": [
+      56
+    ],
+    "examines": [
+      57
+    ],
+    "how": [
+      58
+    ],
+    "limitations": [
+      59
+    ],
+    "tacit": [
+      61,
+      124
+    ],
+    "transfer": [
+      63
+    ],
+    "generate": [
+      64
+    ],
+    "risks,": [
+      66
+    ],
+    "analyzes": [
+      68
+    ],
+    "their": [
+      69
+    ],
+    "relationship": [
+      70
+    ],
+    "with": [
+      71,
+      90
+    ],
+    "fragmentation": [
+      73,
+      150
+    ],
+    "at": [
+      74
+    ],
+    "PT": [
+      75
+    ],
+    "JACCS": [
+      76
+    ],
+    "MPM": [
+      77
+    ],
+    "Finance": [
+      78
+    ],
+    "Indonesia.": [
+      79
+    ],
+    "A": [
+      80
+    ],
+    "qualitative": [
+      81
+    ],
+    "case": [
+      82
+    ],
+    "approach": [
+      84
+    ],
+    "was": [
+      85
+    ],
+    "conducted": [
+      86
+    ],
+    "through": [
+      87,
+      174
+    ],
+    "semi-structured": [
+      88
+    ],
+    "interviews": [
+      89
+    ],
+    "eight": [
+      91
+    ],
+    "purposively": [
+      92
+    ],
+    "selected": [
+      93
+    ],
+    "informants": [
+      94
+    ],
+    "Asset,": [
+      97
+    ],
+    "Collection,": [
+      98
+    ],
+    "IT,": [
+      99
+    ],
+    "Operational,": [
+      100
+    ],
+    "Procedure": [
+      102
+    ],
+    "divisions,": [
+      103
+    ],
+    "representing": [
+      104
+    ],
+    "managerial,": [
+      105
+    ],
+    "supervisory,": [
+      106
+    ],
+    "levels.": [
+      109
+    ],
+    "The": [
+      110,
+      119
+    ],
+    "interview": [
+      111
+    ],
+    "data": [
+      112
+    ],
+    "were": [
+      113
+    ],
+    "systematically": [
+      114
+    ],
+    "evaluated": [
+      115
+    ],
+    "using": [
+      116
+    ],
+    "thematic": [
+      117
+    ],
+    "analysis.": [
+      118
+    ],
+    "empirical": [
+      120
+    ],
+    "findings": [
+      121
+    ],
+    "reveal": [
+      122
+    ],
+    "that": [
+      123,
+      168
+    ],
+    "centralization": [
+      126
+    ],
+    "inadequate": [
+      128
+    ],
+    "documentation": [
+      129,
+      179
+    ],
+    "practices": [
+      130
+    ],
+    "not": [
+      131
+    ],
+    "only": [
+      132
+    ],
+    "elevate": [
+      133
+    ],
+    "loss": [
+      135
+    ],
+    "vulnerability": [
+      136
+    ],
+    "during": [
+      137
+    ],
+    "turnover,": [
+      139
+    ],
+    "but": [
+      140
+    ],
+    "also": [
+      141
+    ],
+    "lead": [
+      142
+    ],
+    "to": [
+      143,
+      202
+    ],
+    "delays,": [
+      145
+    ],
+    "decision": [
+      146
+    ],
+    "bottlenecks,": [
+      147
+    ],
+    "unintegrated": [
+      152
+    ],
+    "communication": [
+      153
+    ],
+    "channels.": [
+      154
+    ],
+    "To": [
+      155
+    ],
+    "mitigate": [
+      156
+    ],
+    "these": [
+      157,
+      195
+    ],
+    "disruptions,": [
+      159
+    ],
+    "this": [
+      160
+    ],
+    "formulates": [
+      162
+    ],
+    "sustainable": [
+      164
+    ],
+    "strategy": [
+      167
+    ],
+    "integrates": [
+      169
+    ],
+    "people,": [
+      170
+    ],
+    "processes,": [
+      171
+    ],
+    "technology": [
+      173
+    ],
+    "centralized": [
+      175
+    ],
+    "repository": [
+      176
+    ],
+    "implementation,": [
+      177
+    ],
+    "standardized": [
+      178
+    ],
+    "protocols,": [
+      180
+    ],
+    "structured": [
+      181
+    ],
+    "handover": [
+      182
+    ],
+    "procedures,": [
+      183
+    ],
+    "backup": [
+      184
+    ],
+    "personnel": [
+      185
+    ],
+    "assignments,": [
+      186
+    ],
+    "routine": [
+      188
+    ],
+    "knowledge-sharing": [
+      189
+    ],
+    "routines.": [
+      190
+    ],
+    "Validated": [
+      191
+    ],
+    "by": [
+      192
+    ],
+    "stakeholders,": [
+      194
+    ],
+    "strategic": [
+      196
+    ],
+    "initiatives": [
+      197
+    ],
+    "offer": [
+      198
+    ],
+    "practical": [
+      200
+    ],
+    "framework": [
+      201
+    ],
+    "preserve": [
+      203
+    ],
+    "institutional": [
+      204
+    ],
+    "memory,": [
+      205
+    ],
+    "ensure": [
+      206
+    ],
+    "continuity,": [
+      208
+    ],
+    "minimize": [
+      210
+    ],
+    "reliance": [
+      211
+    ],
+    "individual": [
+      213
+    ],
+    "holders.": [
+      215
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-14T0502Z",
+    "discovered_on": "2026-12-14",
+    "source": "openalex",
+    "facet": "F5",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22digital+literacy%22+OR+%22digital+skills%22+OR+%22digital+competence%22+OR+%22employee+training%22+OR+%22technology+acceptance%22+OR+%22technology+adoption%22+OR+%22knowledge+management%22+OR+intranet+OR+%22digitale+Kompetenz%22+OR+%22digitale+Kompetenzen%22+OR+Wissensmanagement%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-30%2Cto_publication_date%3A2026-12-14%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "met",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "unclear"
+    },
+    "facets": [
+      "F4",
+      "F5"
+    ],
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Recommend rejection",
+    "reason": "The study is a qualitative case study at one Indonesian finance company. It interviews eight employees to find out why knowledge depends on key individuals and how poor tacit knowledge transfer and scattered information create operational risk. The effects it reports are operational delays, decision bottlenecks and knowledge loss when staff leave. It reports no psychological effect on employees. Screening left digital_lever as unclear. On the remedy test, the causes are mostly organisational: undocumented tacit knowledge, missing handover and weak sharing practices. Most of the proposed remedy also lies in how people and the organisation behave: documentation protocols, handover procedures, backup personnel and sharing routines. Only the central repository falls within the provided digital workplace, so the test places the remedy mainly outside the scope. Cautions: (1) Narrow evidence applies because the study covers one site with a very small sample of eight informants, and both conditions together lead to rejection. (2) Cultural cohort applies because the sample is from Indonesia, outside Europe and North America. (3) Single industry applies because the sample comes from the finance sector (multifinance); this is not a ground for rejection."
+  },
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

@@ -1,0 +1,673 @@
+{
+  "id": "C-W7241973157",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7241973157",
+  "title": "Trade Protectionism, AI Adoption, and Employment Transitions: A Tripartite Dynamic Game",
+  "authors": [
+    "Yuxuan Huang"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-11-30",
+  "type": "article",
+  "language": "en",
+  "doi": "10.63313/ebm.9246",
+  "url": "https://doi.org/10.63313/ebm.9246",
+  "found_on": "Economics & Business Management",
+  "abstract_inverted_index": {
+    "Trade": [
+      0,
+      227
+    ],
+    "protectionism": [
+      1
+    ],
+    "raises": [
+      2
+    ],
+    "firms'": [
+      3
+    ],
+    "external": [
+      4
+    ],
+    "costs,": [
+      5
+    ],
+    "while": [
+      6
+    ],
+    "AI": [
+      7,
+      31,
+      89,
+      234
+    ],
+    "changes": [
+      8
+    ],
+    "the": [
+      9,
+      42,
+      55,
+      67,
+      117,
+      121,
+      125,
+      134,
+      168,
+      196,
+      212
+    ],
+    "internal": [
+      10
+    ],
+    "cost": [
+      11,
+      221
+    ],
+    "of": [
+      12
+    ],
+    "labor.": [
+      13
+    ],
+    "Studied": [
+      14
+    ],
+    "in": [
+      15,
+      65
+    ],
+    "isolation,": [
+      16
+    ],
+    "either": [
+      17,
+      32
+    ],
+    "force": [
+      18
+    ],
+    "misses": [
+      19
+    ],
+    "a": [
+      20,
+      24,
+      59
+    ],
+    "key": [
+      21
+    ],
+    "adjustment": [
+      22
+    ],
+    "channel:": [
+      23
+    ],
+    "firm": [
+      25
+    ],
+    "facing": [
+      26
+    ],
+    "trade": [
+      27
+    ],
+    "friction": [
+      28
+    ],
+    "can": [
+      29
+    ],
+    "use": [
+      30
+    ],
+    "to": [
+      33,
+      38,
+      87,
+      215,
+      225
+    ],
+    "substitute": [
+      34
+    ],
+    "for": [
+      35
+    ],
+    "workers": [
+      36,
+      85
+    ],
+    "or": [
+      37,
+      75,
+      81,
+      94
+    ],
+    "augment": [
+      39
+    ],
+    "them,": [
+      40
+    ],
+    "and": [
+      41,
+      50,
+      84,
+      106,
+      124,
+      150,
+      184,
+      203,
+      208,
+      217,
+      243
+    ],
+    "relative": [
+      43
+    ],
+    "return": [
+      44
+    ],
+    "depends": [
+      45
+    ],
+    "on": [
+      46,
+      136,
+      238
+    ],
+    "workers'": [
+      47
+    ],
+    "complementary": [
+      48,
+      239
+    ],
+    "skills": [
+      49
+    ],
+    "public": [
+      51
+    ],
+    "policy.": [
+      52
+    ],
+    "We": [
+      53,
+      132
+    ],
+    "formulate": [
+      54
+    ],
+    "PAW": [
+      56
+    ],
+    "(Protectionism–AI–Workforce)": [
+      57
+    ],
+    "model,": [
+      58
+    ],
+    "finite-horizon": [
+      60
+    ],
+    "tripartite": [
+      61
+    ],
+    "stochastic": [
+      62
+    ],
+    "Stackelberg": [
+      63
+    ],
+    "game": [
+      64
+    ],
+    "which": [
+      66
+    ],
+    "government": [
+      68
+    ],
+    "chooses": [
+      69
+    ],
+    "retraining": [
+      70,
+      119,
+      194
+    ],
+    "subsidies,": [
+      71
+    ],
+    "regulation,": [
+      72
+    ],
+    "industrial": [
+      73
+    ],
+    "protection,": [
+      74
+    ],
+    "laissez-faire;": [
+      76,
+      211
+    ],
+    "firms": [
+      77
+    ],
+    "choose": [
+      78,
+      86
+    ],
+    "substitution,": [
+      79
+    ],
+    "augmentation,": [
+      80
+    ],
+    "low": [
+      82
+    ],
+    "investment;": [
+      83
+    ],
+    "learn": [
+      88
+    ],
+    "skills,": [
+      90,
+      93,
+      240
+    ],
+    "maintain": [
+      91
+    ],
+    "existing": [
+      92
+    ],
+    "exit.": [
+      95
+    ],
+    "The": [
+      96
+    ],
+    "model": [
+      97
+    ],
+    "combines": [
+      98
+    ],
+    "incomplete-information": [
+      99
+    ],
+    "beliefs,": [
+      100
+    ],
+    "sequential": [
+      101
+    ],
+    "payoff": [
+      102
+    ],
+    "optimization,": [
+      103
+    ],
+    "endogenous": [
+      104
+    ],
+    "learning,": [
+      105
+    ],
+    "strategy-conditioned": [
+      107
+    ],
+    "transitions": [
+      108
+    ],
+    "across": [
+      109
+    ],
+    "four": [
+      110
+    ],
+    "economic": [
+      111
+    ],
+    "states.": [
+      112
+    ],
+    "Three": [
+      113
+    ],
+    "closed-form": [
+      114
+    ],
+    "propositions": [
+      115
+    ],
+    "identify": [
+      116
+    ],
+    "minimum": [
+      118
+    ],
+    "subsidy,": [
+      120
+    ],
+    "augmentation": [
+      122
+    ],
+    "threshold,": [
+      123
+    ],
+    "regulation": [
+      126
+    ],
+    "needed": [
+      127
+    ],
+    "when": [
+      128,
+      219
+    ],
+    "subsidies": [
+      129
+    ],
+    "alone": [
+      130
+    ],
+    "fail.": [
+      131
+    ],
+    "benchmark": [
+      133
+    ],
+    "mechanism": [
+      135
+    ],
+    "1,307": [
+      137
+    ],
+    "country–year": [
+      138
+    ],
+    "observations": [
+      139
+    ],
+    "from": [
+      140,
+      145,
+      223
+    ],
+    "144": [
+      141
+    ],
+    "economies": [
+      142
+    ],
+    "(2010–2022)": [
+      143
+    ],
+    "drawn": [
+      144
+    ],
+    "WITS,": [
+      146
+    ],
+    "WDI,": [
+      147
+    ],
+    "ILOSTAT,": [
+      148
+    ],
+    "ITU,": [
+      149
+    ],
+    "UNESCO.": [
+      151
+    ],
+    "Two-way": [
+      152
+    ],
+    "fixed": [
+      153
+    ],
+    "effects": [
+      154
+    ],
+    "show": [
+      155
+    ],
+    "no": [
+      156
+    ],
+    "stable": [
+      157
+    ],
+    "direct": [
+      158
+    ],
+    "tariff": [
+      159
+    ],
+    "association": [
+      160
+    ],
+    "with": [
+      161,
+      175,
+      199
+    ],
+    "labor": [
+      162
+    ],
+    "outcomes": [
+      163,
+      236
+    ],
+    "but": [
+      164
+    ],
+    "strong": [
+      165
+    ],
+    "digital-readiness–skill": [
+      166
+    ],
+    "complementarity:": [
+      167
+    ],
+    "Internet-use": [
+      169
+    ],
+    "×": [
+      170
+    ],
+    "tertiary-enrollment": [
+      171
+    ],
+    "interaction": [
+      172
+    ],
+    "is": [
+      173
+    ],
+    "associated": [
+      174
+    ],
+    "0.666": [
+      176
+    ],
+    "percentage": [
+      177
+    ],
+    "points": [
+      178,
+      186
+    ],
+    "lower": [
+      179
+    ],
+    "unemployment": [
+      180
+    ],
+    "(p": [
+      181,
+      190
+    ],
+    "=": [
+      182,
+      191
+    ],
+    "0.011)": [
+      183
+    ],
+    "0.951": [
+      185
+    ],
+    "higher": [
+      187
+    ],
+    "employment-to-population": [
+      188
+    ],
+    "ratio": [
+      189
+    ],
+    "0.003).": [
+      192
+    ],
+    "Structurally,": [
+      193
+    ],
+    "yields": [
+      195
+    ],
+    "subsidy–augmentation–learning": [
+      197
+    ],
+    "equilibrium": [
+      198,
+      213
+    ],
+    "normalized": [
+      200
+    ],
+    "welfare": [
+      201
+    ],
+    "107.0": [
+      202
+    ],
+    "stability": [
+      204
+    ],
+    "0.82,": [
+      205
+    ],
+    "versus": [
+      206
+    ],
+    "74.3": [
+      207
+    ],
+    "0.42": [
+      209
+    ],
+    "under": [
+      210
+    ],
+    "switches": [
+      214
+    ],
+    "substitution": [
+      216
+    ],
+    "exit": [
+      218
+    ],
+    "learning": [
+      220
+    ],
+    "rises": [
+      222
+    ],
+    "0.45": [
+      224
+    ],
+    "0.55.": [
+      226
+    ],
+    "pressure": [
+      228
+    ],
+    "therefore": [
+      229
+    ],
+    "does": [
+      230
+    ],
+    "not": [
+      231
+    ],
+    "mechanically": [
+      232
+    ],
+    "determine": [
+      233
+    ],
+    "displacement:": [
+      235
+    ],
+    "depend": [
+      237
+    ],
+    "adoption": [
+      241
+    ],
+    "mode,": [
+      242
+    ],
+    "policy": [
+      244
+    ],
+    "design.": [
+      245
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-14T0502Z",
+    "discovered_on": "2026-12-14",
+    "source": "openalex",
+    "facet": "F2",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22generative+AI%22+OR+%22generative+artificial+intelligence%22+OR+%22AI+assistant%22+OR+%22AI+adoption%22+OR+%22human-AI+collaboration%22+OR+%22algorithmic+management%22+OR+%22generative+KI%22+OR+%22k%C3%BCnstliche+Intelligenz%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-30%2Cto_publication_date%3A2026-12-14%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "not_met",
+      "facet": "met",
+      "impact": "not_met",
+      "digital_lever": "not_met"
+    },
+    "facets": [
+      "F2",
+      "F5"
+    ],
+    "exclusion_signals": [],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

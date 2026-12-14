@@ -1,0 +1,404 @@
+{
+  "id": "C-W7242633962",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7242633962",
+  "title": "Beyond AI Adoption: The Roles of Digital Readiness and Re-skilling in Enhancing Contact Center Agent Productivity",
+  "authors": [
+    "Astri Dewi Lestari",
+    "Dian Indiyati"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-03",
+  "type": "article",
+  "language": "en",
+  "doi": "10.24252/minds.v13i3.70074",
+  "url": "https://doi.org/10.24252/minds.v13i3.70074",
+  "found_on": "JURNAL MINDS Manajemen Ide dan Inspirasi",
+  "abstract_inverted_index": {
+    "Generative": [
+      0
+    ],
+    "artificial": [
+      1
+    ],
+    "intelligence": [
+      2
+    ],
+    "(GenAI)": [
+      3
+    ],
+    "is": [
+      4
+    ],
+    "transforming": [
+      5
+    ],
+    "customer": [
+      6
+    ],
+    "service": [
+      7,
+      35,
+      135
+    ],
+    "operations,": [
+      8
+    ],
+    "yet": [
+      9
+    ],
+    "its": [
+      10
+    ],
+    "contribution": [
+      11
+    ],
+    "to": [
+      12,
+      130
+    ],
+    "employee": [
+      13
+    ],
+    "productivity": [
+      14,
+      32,
+      132
+    ],
+    "remains": [
+      15
+    ],
+    "inconclusive.": [
+      16
+    ],
+    "This": [
+      17,
+      118
+    ],
+    "study": [
+      18,
+      54,
+      119
+    ],
+    "challenges": [
+      19
+    ],
+    "technology-centered": [
+      20
+    ],
+    "assumptions": [
+      21
+    ],
+    "by": [
+      22,
+      95
+    ],
+    "positioning": [
+      23
+    ],
+    "human": [
+      24,
+      100
+    ],
+    "capability": [
+      25
+    ],
+    "development": [
+      26
+    ],
+    "as": [
+      27,
+      81
+    ],
+    "a": [
+      28
+    ],
+    "central": [
+      29
+    ],
+    "determinant": [
+      30
+    ],
+    "of": [
+      31,
+      99,
+      123
+    ],
+    "in": [
+      33,
+      51,
+      105,
+      113,
+      133
+    ],
+    "AI-enabled": [
+      34,
+      134
+    ],
+    "environments.": [
+      36
+    ],
+    "Drawing": [
+      37
+    ],
+    "on": [
+      38
+    ],
+    "638": [
+      39
+    ],
+    "contact": [
+      40
+    ],
+    "center": [
+      41
+    ],
+    "agents": [
+      42
+    ],
+    "from": [
+      43
+    ],
+    "PT": [
+      44
+    ],
+    "Telkomsel’s": [
+      45
+    ],
+    "inbound": [
+      46
+    ],
+    "call": [
+      47
+    ],
+    "and": [
+      48,
+      67,
+      84,
+      111
+    ],
+    "E-Care": [
+      49
+    ],
+    "operations": [
+      50
+    ],
+    "Indonesia,": [
+      52
+    ],
+    "this": [
+      53
+    ],
+    "employs": [
+      55
+    ],
+    "covariance-based": [
+      56
+    ],
+    "structural": [
+      57
+    ],
+    "equation": [
+      58
+    ],
+    "modeling": [
+      59
+    ],
+    "(CB-SEM).": [
+      60
+    ],
+    "The": [
+      61
+    ],
+    "findings": [
+      62,
+      89
+    ],
+    "reveal": [
+      63
+    ],
+    "that": [
+      64
+    ],
+    "GenAI": [
+      65
+    ],
+    "implementation": [
+      66,
+      104
+    ],
+    "digital": [
+      68
+    ],
+    "readiness": [
+      69
+    ],
+    "have": [
+      70
+    ],
+    "positive": [
+      71
+    ],
+    "but": [
+      72
+    ],
+    "insignificant": [
+      73
+    ],
+    "associations": [
+      74
+    ],
+    "with": [
+      75
+    ],
+    "agent": [
+      76
+    ],
+    "productivity.": [
+      77,
+      107
+    ],
+    "Conversely,": [
+      78
+    ],
+    "reskilling": [
+      79,
+      126
+    ],
+    "emerges": [
+      80
+    ],
+    "the": [
+      82,
+      91,
+      97,
+      121
+    ],
+    "strongest": [
+      83
+    ],
+    "only": [
+      85
+    ],
+    "significant": [
+      86
+    ],
+    "predictor.": [
+      87
+    ],
+    "These": [
+      88
+    ],
+    "extend": [
+      90
+    ],
+    "AI": [
+      92,
+      109
+    ],
+    "adoption": [
+      93
+    ],
+    "literature": [
+      94
+    ],
+    "highlighting": [
+      96
+    ],
+    "primacy": [
+      98
+    ],
+    "capabilities": [
+      101
+    ],
+    "over": [
+      102
+    ],
+    "technological": [
+      103,
+      128
+    ],
+    "explaining": [
+      106
+    ],
+    "Actual": [
+      108
+    ],
+    "utilization": [
+      110
+    ],
+    "changes": [
+      112
+    ],
+    "task": [
+      114
+    ],
+    "complexity": [
+      115
+    ],
+    "remain": [
+      116
+    ],
+    "unexplored.": [
+      117
+    ],
+    "underscores": [
+      120
+    ],
+    "importance": [
+      122
+    ],
+    "prioritizing": [
+      124
+    ],
+    "workforce": [
+      125
+    ],
+    "alongside": [
+      127
+    ],
+    "investment": [
+      129
+    ],
+    "enhance": [
+      131
+    ],
+    "operations.": [
+      136
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-14T0502Z",
+    "discovered_on": "2026-12-14",
+    "source": "openalex",
+    "facet": "F2",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22generative+AI%22+OR+%22generative+artificial+intelligence%22+OR+%22AI+assistant%22+OR+%22AI+adoption%22+OR+%22human-AI+collaboration%22+OR+%22algorithmic+management%22+OR+%22generative+KI%22+OR+%22k%C3%BCnstliche+Intelligenz%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-30%2Cto_publication_date%3A2026-12-14%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "unclear",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "met"
+    },
+    "facets": [
+      "F2",
+      "F5"
+    ],
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Consider inclusion",
+    "reason": "The study uses a structural equation model on 638 contact center agents at one Indonesian telecom firm. It asks whether GenAI implementation, digital readiness and reskilling predict agent productivity. Screening met the facet (AI use and enablement), impact (productivity) and digital lever criteria. Reskilling is enablement to use the provided tools, so the remedy test places a remedy inside the digital workplace and does not call for rejection. The open point is the work context criterion, which screening left unclear. Contact center agents may count as a named group whose work is not general office or knowledge work, and the abstract does not describe the work beyond customer service calls and E-Care. Cautions: (1) Cultural cohort: the sample is from Indonesia, outside Europe and North America. (2) Single industry: the sample comes from the telecom and customer service industry, and the subject of AI and reskilling is fairly general. (3) Narrow evidence does not apply, because the sample is large, although it comes from one company. The reviewer should decide whether contact center work is close enough to knowledge work."
+  },
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

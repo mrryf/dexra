@@ -1,0 +1,554 @@
+{
+  "id": "C-W7242595009",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7242595009",
+  "title": "SIP-Based Management Information Systems and Employee Performance Effectiveness at BSI KCP Mojosari",
+  "authors": [
+    "Nurfadila Nurfadila",
+    "Aliful Aziz",
+    "Miftahul Huda",
+    "Lu’lu’il Maknuun"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-11-30",
+  "type": "article",
+  "language": "en",
+  "doi": "10.67756/jgemr.v1i3.101",
+  "url": "https://doi.org/10.67756/jgemr.v1i3.101",
+  "found_on": "Journal of Global Education and Multidisciplinary Research",
+  "abstract_inverted_index": {
+    "This": [
+      0
+    ],
+    "study": [
+      1,
+      192
+    ],
+    "examines": [
+      2
+    ],
+    "the": [
+      3,
+      6,
+      37,
+      51,
+      111,
+      152,
+      158,
+      173
+    ],
+    "implementation": [
+      4
+    ],
+    "of": [
+      5,
+      54,
+      154,
+      160
+    ],
+    "SIP": [
+      7,
+      155
+    ],
+    "application": [
+      8,
+      43
+    ],
+    "as": [
+      9
+    ],
+    "a": [
+      10,
+      169,
+      183
+    ],
+    "management": [
+      11
+    ],
+    "information": [
+      12,
+      82,
+      163
+    ],
+    "system": [
+      13,
+      116,
+      161
+    ],
+    "(MIS)": [
+      14
+    ],
+    "supporting": [
+      15
+    ],
+    "employee": [
+      16,
+      124,
+      134,
+      189
+    ],
+    "performance": [
+      17,
+      75,
+      100
+    ],
+    "effectiveness": [
+      18,
+      153
+    ],
+    "at": [
+      19
+    ],
+    "Bank": [
+      20
+    ],
+    "Syariah": [
+      21
+    ],
+    "Indonesia": [
+      22
+    ],
+    "(BSI)": [
+      23
+    ],
+    "KCP": [
+      24
+    ],
+    "Mojosari.": [
+      25
+    ],
+    "A": [
+      26
+    ],
+    "descriptive": [
+      27
+    ],
+    "qualitative": [
+      28,
+      171
+    ],
+    "approach": [
+      29
+    ],
+    "was": [
+      30
+    ],
+    "employed": [
+      31
+    ],
+    "using": [
+      32,
+      50
+    ],
+    "observation,": [
+      33
+    ],
+    "semi-structured": [
+      34
+    ],
+    "interviews": [
+      35
+    ],
+    "with": [
+      36,
+      59,
+      89
+    ],
+    "branch": [
+      38,
+      129
+    ],
+    "manager,": [
+      39
+    ],
+    "operational": [
+      40
+    ],
+    "staff,": [
+      41
+    ],
+    "and": [
+      42,
+      45,
+      57,
+      61,
+      74,
+      83,
+      92,
+      105,
+      121,
+      138,
+      140,
+      165,
+      177
+    ],
+    "users,": [
+      44
+    ],
+    "documentation.": [
+      46
+    ],
+    "Data": [
+      47
+    ],
+    "were": [
+      48,
+      108
+    ],
+    "analyzed": [
+      49
+    ],
+    "interactive": [
+      52
+    ],
+    "model": [
+      53
+    ],
+    "Miles,": [
+      55
+    ],
+    "Huberman,": [
+      56
+    ],
+    "Saldaña,": [
+      58
+    ],
+    "source": [
+      60
+    ],
+    "technique": [
+      62
+    ],
+    "triangulation": [
+      63
+    ],
+    "to": [
+      64,
+      80,
+      126
+    ],
+    "support": [
+      65
+    ],
+    "credibility.": [
+      66
+    ],
+    "Findings": [
+      67
+    ],
+    "indicate": [
+      68
+    ],
+    "that": [
+      69,
+      151
+    ],
+    "integrated": [
+      70
+    ],
+    "activity": [
+      71
+    ],
+    "recording,": [
+      72
+    ],
+    "reporting,": [
+      73
+    ],
+    "monitoring": [
+      76,
+      137
+    ],
+    "facilitate": [
+      77
+    ],
+    "faster": [
+      78
+    ],
+    "access": [
+      79
+    ],
+    "work": [
+      81,
+      103,
+      179
+    ],
+    "reduce": [
+      84
+    ],
+    "perceived": [
+      85
+    ],
+    "administrative": [
+      86
+    ],
+    "errors": [
+      87
+    ],
+    "compared": [
+      88
+    ],
+    "earlier": [
+      90
+    ],
+    "paper-based": [
+      91
+    ],
+    "Microsoft": [
+      93,
+      144
+    ],
+    "Excel": [
+      94,
+      145
+    ],
+    "records.": [
+      95
+    ],
+    "Informants": [
+      96
+    ],
+    "described": [
+      97
+    ],
+    "more": [
+      98
+    ],
+    "transparent": [
+      99
+    ],
+    "assessment": [
+      101
+    ],
+    "because": [
+      102
+    ],
+    "activities": [
+      104
+    ],
+    "target": [
+      106
+    ],
+    "achievement": [
+      107
+    ],
+    "documented": [
+      109
+    ],
+    "in": [
+      110,
+      123,
+      143,
+      201
+    ],
+    "system.": [
+      112
+    ],
+    "Implementation": [
+      113
+    ],
+    "nevertheless": [
+      114
+    ],
+    "faces": [
+      115
+    ],
+    "disruptions,": [
+      117
+    ],
+    "unstable": [
+      118
+    ],
+    "internet": [
+      119
+    ],
+    "connectivity,": [
+      120
+    ],
+    "differences": [
+      122
+    ],
+    "adaptation": [
+      125
+    ],
+    "updates.": [
+      127
+    ],
+    "The": [
+      128,
+      148,
+      191
+    ],
+    "addresses": [
+      130
+    ],
+    "these": [
+      131
+    ],
+    "challenges": [
+      132
+    ],
+    "through": [
+      133
+    ],
+    "training,": [
+      135
+    ],
+    "periodic": [
+      136
+    ],
+    "evaluation,": [
+      139
+    ],
+    "temporary": [
+      141
+    ],
+    "recording": [
+      142
+    ],
+    "during": [
+      146
+    ],
+    "outages.": [
+      147
+    ],
+    "findings": [
+      149
+    ],
+    "suggest": [
+      150
+    ],
+    "depends": [
+      156
+    ],
+    "on": [
+      157,
+      188
+    ],
+    "interaction": [
+      159
+    ],
+    "reliability,": [
+      162
+    ],
+    "quality,": [
+      164
+    ],
+    "user": [
+      166
+    ],
+    "readiness.": [
+      167
+    ],
+    "As": [
+      168
+    ],
+    "single-site": [
+      170
+    ],
+    "study,": [
+      172
+    ],
+    "comparison": [
+      174
+    ],
+    "reflects": [
+      175
+    ],
+    "reported": [
+      176
+    ],
+    "observed": [
+      178
+    ],
+    "processes": [
+      180
+    ],
+    "rather": [
+      181
+    ],
+    "than": [
+      182
+    ],
+    "statistically": [
+      184
+    ],
+    "measured": [
+      185
+    ],
+    "causal": [
+      186
+    ],
+    "effect": [
+      187
+    ],
+    "productivity.": [
+      190
+    ],
+    "provides": [
+      193
+    ],
+    "practical": [
+      194
+    ],
+    "implications": [
+      195
+    ],
+    "for": [
+      196
+    ],
+    "managing": [
+      197
+    ],
+    "internal": [
+      198
+    ],
+    "digital": [
+      199
+    ],
+    "transformation": [
+      200
+    ],
+    "Islamic": [
+      202
+    ],
+    "banking.": [
+      203
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-14T0502Z",
+    "discovered_on": "2026-12-14",
+    "source": "openalex",
+    "facet": "F5",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22digital+literacy%22+OR+%22digital+skills%22+OR+%22digital+competence%22+OR+%22employee+training%22+OR+%22technology+acceptance%22+OR+%22technology+adoption%22+OR+%22knowledge+management%22+OR+intranet+OR+%22digitale+Kompetenz%22+OR+%22digitale+Kompetenzen%22+OR+Wissensmanagement%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-11-30%2Cto_publication_date%3A2026-12-14%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "met",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "met"
+    },
+    "facets": [
+      "F1",
+      "F3",
+      "F5"
+    ],
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Consider inclusion",
+    "reason": "This single-site qualitative study looks at how a bank branch's internal management information application (SIP) affects employee performance effectiveness. It covers recording, reporting and monitoring compared with the earlier paper and Excel records. It also covers outages, unstable connectivity, uneven adaptation to updates, and how system reliability, information quality and user readiness interact. The cause is a property of the provided digital workplace (tool reliability, information quality, enablement). The remedies the study names, which are training and a fallback during outages, also lie there, so the remedy test places it inside the scope. All four criteria are met. It stays at Consider because two points are open. First, the study examines one bank's specific application, so a reviewer should check whether this is general office work or an industry-specific tool. Second, the performance-monitoring feature touches the excluded topic of digital monitoring, although the study treats it as a function of the information system and not as surveillance. The effect studied is mainly performance and perceived error reduction, with little psychological content. Cautions: cultural cohort, because the sample is from Indonesia, outside Europe and North America. Single industry, because the sample is from banking (Islamic banking) with a fairly general subject. Narrow evidence, because it is a single site and the abstract gives no sample size. This is not a ground for rejection here, because the sample is not stated to be very small."
+  },
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

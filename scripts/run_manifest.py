@@ -177,7 +177,7 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--run-id")
     parser.add_argument("--started-at")
     parser.add_argument("--ended-at")
-    parser.add_argument("--facet", choices=["F1", "F2", "F3", "F4", "F5"])
+    parser.add_argument("--facet", choices=["F1", "F3", "F4"])
     parser.add_argument("--published-from")
     parser.add_argument("--published-to")
     parser.add_argument("--query")

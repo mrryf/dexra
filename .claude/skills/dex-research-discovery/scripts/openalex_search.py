@@ -238,7 +238,7 @@ def run(args, root: Path = ROOT, fetch=fetch_all, now: datetime.datetime | None 
 
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description="Three-part keyword search in OpenAlex.")
-    parser.add_argument("--facet", required=True, choices=["F1", "F2", "F3", "F4", "F5", ALL_FACETS],
+    parser.add_argument("--facet", required=True, choices=["F1", "F3", "F4", ALL_FACETS],
                         help="one facet, or 'all' for every facet of the scope file in one run")
     parser.add_argument("--weeks", required=True, type=int, help="time window: published in the last N weeks")
     parser.add_argument("--run-id", help="default: flow1-<start time in UTC>")

@@ -46,7 +46,7 @@ Reply with exactly one JSON object and nothing else: no explanation, no reasons,
 The object has exactly three keys: `criteria`, `facets` and `exclusion_signals`. If you are in doubt about a verdict, express the doubt through the verdict: give `unclear`. Do not put the doubt into words, neither before nor after the object.
 
 ```
-{"criteria": {"work_context": "met", "facet": "met", "impact": "unclear", "digital_lever": "not_met"}, "facets": ["F2", "F4"], "exclusion_signals": ["digital_as_treatment"]}
+{"criteria": {"work_context": "met", "facet": "met", "impact": "unclear", "digital_lever": "not_met"}, "facets": ["F3", "F4"], "exclusion_signals": ["digital_as_treatment"]}
 ```
 
 The values above are only an example of the form.

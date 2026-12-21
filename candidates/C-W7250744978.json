@@ -1,0 +1,461 @@
+{
+  "id": "C-W7250744978",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7250744978",
+  "title": "Pengaruh Digital Competence dan Technostress terhadap Kinerja Pegawai dengan Perceived Organizational Support sebagai Variabel Moderasi pada Badan Pendapatan Daerah Kabupaten Malang",
+  "authors": [
+    "Fauziah Vitasari",
+    "Umu Khouroh",
+    "Tanto Gatot Sumarsono"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-12",
+  "type": "article",
+  "language": "en",
+  "doi": "10.61132/moneter.v4i1.2935",
+  "url": "https://doi.org/10.61132/moneter.v4i1.2935",
+  "found_on": "Moneter : Jurnal Ekonomi dan Keuangan",
+  "abstract_inverted_index": {
+    "This": [
+      0
+    ],
+    "study": [
+      1
+    ],
+    "analyzes": [
+      2
+    ],
+    "the": [
+      3,
+      15,
+      26,
+      105,
+      124,
+      149,
+      154,
+      162
+    ],
+    "effect": [
+      4,
+      73,
+      89,
+      125,
+      138
+    ],
+    "of": [
+      5,
+      17,
+      30,
+      42,
+      80,
+      107,
+      117,
+      126,
+      145,
+      153,
+      164
+    ],
+    "digital": [
+      6,
+      66,
+      108,
+      166,
+      177
+    ],
+    "competence": [
+      7,
+      67,
+      109,
+      167
+    ],
+    "and": [
+      8,
+      13,
+      71,
+      87,
+      136,
+      168,
+      176
+    ],
+    "technostress": [
+      9
+    ],
+    "on": [
+      10,
+      74,
+      90,
+      110,
+      139
+    ],
+    "employee": [
+      11,
+      75,
+      111,
+      140,
+      157,
+      183
+    ],
+    "performance": [
+      12,
+      76,
+      91,
+      112
+    ],
+    "tests": [
+      14
+    ],
+    "role": [
+      16
+    ],
+    "perceived": [
+      18,
+      129
+    ],
+    "organizational": [
+      19,
+      99,
+      130,
+      169
+    ],
+    "support": [
+      20,
+      100,
+      131,
+      170
+    ],
+    "as": [
+      21
+    ],
+    "a": [
+      22,
+      40,
+      69,
+      78,
+      85,
+      133
+    ],
+    "moderating": [
+      23
+    ],
+    "variable": [
+      24
+    ],
+    "at": [
+      25,
+      92
+    ],
+    "Regional": [
+      27
+    ],
+    "Revenue": [
+      28
+    ],
+    "Agency": [
+      29
+    ],
+    "Malang": [
+      31
+    ],
+    "Regency.": [
+      32
+    ],
+    "An": [
+      33,
+      142
+    ],
+    "explanatory": [
+      34
+    ],
+    "quantitative": [
+      35
+    ],
+    "approach": [
+      36
+    ],
+    "was": [
+      37
+    ],
+    "employed": [
+      38
+    ],
+    "with": [
+      39,
+      77,
+      113
+    ],
+    "sample": [
+      41
+    ],
+    "120": [
+      43
+    ],
+    "non-structural": [
+      44
+    ],
+    "civil": [
+      45
+    ],
+    "servants": [
+      46
+    ],
+    "selected": [
+      47
+    ],
+    "through": [
+      48,
+      171
+    ],
+    "proportionate": [
+      49
+    ],
+    "stratified": [
+      50
+    ],
+    "random": [
+      51
+    ],
+    "sampling.": [
+      52
+    ],
+    "Data": [
+      53
+    ],
+    "analysis": [
+      54
+    ],
+    "utilized": [
+      55
+    ],
+    "Structural": [
+      56
+    ],
+    "Equation": [
+      57
+    ],
+    "Modeling-Partial": [
+      58
+    ],
+    "Least": [
+      59
+    ],
+    "Squares": [
+      60
+    ],
+    "(SEM-PLS).": [
+      61
+    ],
+    "The": [
+      62
+    ],
+    "results": [
+      63
+    ],
+    "indicate": [
+      64
+    ],
+    "that": [
+      65,
+      148
+    ],
+    "has": [
+      68,
+      132
+    ],
+    "positive": [
+      70,
+      86,
+      135
+    ],
+    "significant": [
+      72,
+      88,
+      137
+    ],
+    "coefficient": [
+      79,
+      116
+    ],
+    "0.479.": [
+      81
+    ],
+    "Technostress": [
+      82
+    ],
+    "also": [
+      83
+    ],
+    "exerts": [
+      84
+    ],
+    "0.245,": [
+      93
+    ],
+    "contrary": [
+      94
+    ],
+    "to": [
+      95,
+      103,
+      180
+    ],
+    "initial": [
+      96
+    ],
+    "predictions.": [
+      97
+    ],
+    "Perceived": [
+      98
+    ],
+    "is": [
+      101
+    ],
+    "proven": [
+      102
+    ],
+    "strengthen": [
+      104
+    ],
+    "impact": [
+      106
+    ],
+    "an": [
+      114
+    ],
+    "interaction": [
+      115
+    ],
+    "0.188,": [
+      118
+    ],
+    "but": [
+      119
+    ],
+    "does": [
+      120
+    ],
+    "not": [
+      121
+    ],
+    "significantly": [
+      122
+    ],
+    "moderate": [
+      123
+    ],
+    "technostress.": [
+      127
+    ],
+    "Furthermore,": [
+      128
+    ],
+    "direct": [
+      134
+    ],
+    "performance.": [
+      141,
+      158,
+      184
+    ],
+    "R²": [
+      143
+    ],
+    "value": [
+      144
+    ],
+    "0.562": [
+      146
+    ],
+    "demonstrates": [
+      147
+    ],
+    "model": [
+      150
+    ],
+    "explains": [
+      151
+    ],
+    "56.2%": [
+      152
+    ],
+    "variance": [
+      155
+    ],
+    "in": [
+      156
+    ],
+    "These": [
+      159
+    ],
+    "findings": [
+      160
+    ],
+    "highlight": [
+      161
+    ],
+    "importance": [
+      163
+    ],
+    "enhancing": [
+      165
+    ],
+    "training,": [
+      172
+    ],
+    "technical": [
+      173
+    ],
+    "facilities,": [
+      174
+    ],
+    "appreciation,": [
+      175
+    ],
+    "workload": [
+      178
+    ],
+    "management": [
+      179
+    ],
+    "sustainably": [
+      181
+    ],
+    "optimize": [
+      182
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-21T0506Z",
+    "discovered_on": "2026-12-21",
+    "source": "openalex",
+    "facet": "F3",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22techno-unreliability%22+OR+%22techno-complexity%22+OR+%22technology+hassles%22+OR+%22technical+difficulties%22+OR+%22technical+problems%22+OR+%22enterprise+software%22+OR+%22IT+support%22+OR+technostress+OR+%22technische+St%C3%B6rungen%22+OR+%22IT-Support%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-12-07%2Cto_publication_date%3A2026-12-21%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "met",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "met"
+    },
+    "facets": [
+      "F1",
+      "F3"
+    ],
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Recommend inclusion",
+    "reason": "The study uses a survey of 120 civil servants to test how digital competence and technostress affect employee performance. It also tests whether perceived organizational support moderates those effects. All four criteria are met. The work context is employees, the facet is technostress and tool-related strain (F3, F1), and the effect is performance. The cause is digital competence, which is enablement to use the tools, and technostress. The moderator (organizational support) does not change the cause verdict. The remedy test places the remedy inside the digital workplace. The abstract names training, technical facilities and digital workload management, although it also mentions appreciation, which is an HR measure. Cultural cohort caution: the sample is Indonesian (a regional government agency in Malang), outside Europe and North America. This is not a ground for rejection. Single industry caution: the sample comes from one public-sector tax agency, but the subject is general, so I name the sector and do not count it against the study. Narrow evidence caution: this is a single site, but 120 respondents is not a very small sample, so rejection does not apply. Open point for the reviewer: technostress is reported with a positive effect on performance, contrary to the authors' expectation."
+  },
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

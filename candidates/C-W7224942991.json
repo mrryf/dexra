@@ -1,0 +1,728 @@
+{
+  "id": "C-W7224942991",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7224942991",
+  "title": "Beyond the Automation–Warmth Trade-off: How Human–AI Service Configurations Shape Relational Value in Hospitality: A Critical Integrative Literature Review and Multi-Level Conceptual Framework",
+  "authors": [
+    "Joshua Ngacha Weru"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-07",
+  "type": "article",
+  "language": "en",
+  "doi": "10.68018/jsshe.2026.012",
+  "url": "https://doi.org/10.68018/jsshe.2026.012",
+  "found_on": null,
+  "abstract_inverted_index": {
+    "Frontline": [
+      0
+    ],
+    "artificial": [
+      1
+    ],
+    "intelligence": [
+      2,
+      223
+    ],
+    "(AI)": [
+      3
+    ],
+    "and": [
+      4,
+      57,
+      91,
+      108,
+      112,
+      191,
+      198,
+      214,
+      232,
+      237
+    ],
+    "service": [
+      5,
+      11,
+      21,
+      54,
+      119,
+      234,
+      251
+    ],
+    "robotics": [
+      6
+    ],
+    "are": [
+      7,
+      242
+    ],
+    "fundamentally": [
+      8
+    ],
+    "transforming": [
+      9
+    ],
+    "hospitality": [
+      10,
+      24,
+      58
+    ],
+    "encoun": [
+      12
+    ],
+    "ters": [
+      13
+    ],
+    "from": [
+      14,
+      60
+    ],
+    "traditional": [
+      15
+    ],
+    "human-dominated": [
+      16
+    ],
+    "touchpoints": [
+      17
+    ],
+    "into": [
+      18,
+      174,
+      201
+    ],
+    "complex,": [
+      19
+    ],
+    "technology-infused": [
+      20
+    ],
+    "ecosystems.": [
+      22
+    ],
+    "However,": [
+      23
+    ],
+    "managers": [
+      25
+    ],
+    "face": [
+      26
+    ],
+    "a": [
+      27,
+      98,
+      216
+    ],
+    "strategic": [
+      28,
+      246
+    ],
+    "paradox:": [
+      29
+    ],
+    "balancing": [
+      30
+    ],
+    "operational": [
+      31
+    ],
+    "efficiency": [
+      32,
+      180
+    ],
+    "against": [
+      33
+    ],
+    "relational": [
+      34
+    ],
+    "value": [
+      35
+    ],
+    "co-creation.": [
+      36
+    ],
+    "Guided": [
+      37
+    ],
+    "by": [
+      38,
+      132
+    ],
+    "Torraco’s": [
+      39
+    ],
+    "integrative": [
+      40,
+      203
+    ],
+    "review": [
+      41
+    ],
+    "methodology,": [
+      42
+    ],
+    "this": [
+      43
+    ],
+    "study": [
+      44,
+      208
+    ],
+    "systematically": [
+      45
+    ],
+    "synthesizes": [
+      46
+    ],
+    "29": [
+      47
+    ],
+    "primary": [
+      48
+    ],
+    "source": [
+      49
+    ],
+    "studies": [
+      50
+    ],
+    "published": [
+      51
+    ],
+    "across": [
+      52
+    ],
+    "premier": [
+      53
+    ],
+    "management,": [
+      55
+    ],
+    "marketing,": [
+      56
+    ],
+    "journals": [
+      59
+    ],
+    "2004": [
+      61
+    ],
+    "to": [
+      62,
+      64,
+      154,
+      182
+    ],
+    "2025": [
+      63
+    ],
+    "reconcep": [
+      65
+    ],
+    "tualize": [
+      66
+    ],
+    "how": [
+      67
+    ],
+    "human–AI": [
+      68
+    ],
+    "frontline": [
+      69,
+      102,
+      250
+    ],
+    "configurations": [
+      70
+    ],
+    "shape": [
+      71
+    ],
+    "customer": [
+      72,
+      123,
+      225
+    ],
+    "relationships.": [
+      73
+    ],
+    "It": [
+      74,
+      96
+    ],
+    "unifies": [
+      75
+    ],
+    "four": [
+      76,
+      245
+    ],
+    "complementary": [
+      77
+    ],
+    "theo": [
+      78
+    ],
+    "retical": [
+      79
+    ],
+    "lenses:": [
+      80
+    ],
+    "Service-Dominant": [
+      81
+    ],
+    "Logic,": [
+      82
+    ],
+    "Automated": [
+      83
+    ],
+    "Social": [
+      84
+    ],
+    "Presence": [
+      85
+    ],
+    "Theory,": [
+      86
+    ],
+    "the": [
+      87,
+      92,
+      147,
+      207,
+      255
+    ],
+    "Stereotype": [
+      88
+    ],
+    "Content": [
+      89
+    ],
+    "Model,": [
+      90
+    ],
+    "Four": [
+      93
+    ],
+    "Intelligences": [
+      94
+    ],
+    "Framework.": [
+      95
+    ],
+    "establishes": [
+      97
+    ],
+    "structural": [
+      99
+    ],
+    "taxonomy": [
+      100
+    ],
+    "of": [
+      101,
+      150
+    ],
+    "configurations:": [
+      103
+    ],
+    "AI-Led": [
+      104
+    ],
+    "Substitution,": [
+      105
+    ],
+    "AI-Augmented": [
+      106
+    ],
+    "Hybrid,": [
+      107
+    ],
+    "Human-Led": [
+      109
+    ],
+    "AI-Mediated": [
+      110
+    ],
+    "encounters,": [
+      111
+    ],
+    "resolves": [
+      113
+    ],
+    "three": [
+      114
+    ],
+    "persistent": [
+      115
+    ],
+    "empirical": [
+      116
+    ],
+    "paradoxes.": [
+      117
+    ],
+    "First,": [
+      118
+    ],
+    "robots": [
+      120
+    ],
+    "significantly": [
+      121
+    ],
+    "mitigate": [
+      122
+    ],
+    "discomfort": [
+      124
+    ],
+    "during": [
+      125
+    ],
+    "awkward,": [
+      126
+    ],
+    "embarrassing,": [
+      127
+    ],
+    "or": [
+      128
+    ],
+    "evaluative": [
+      129
+    ],
+    "en": [
+      130
+    ],
+    "counters": [
+      131
+    ],
+    "eliminating": [
+      133
+    ],
+    "metaperception": [
+      134
+    ],
+    "processing": [
+      135
+    ],
+    "(judgment": [
+      136
+    ],
+    "anxiety).": [
+      137
+    ],
+    "Second,": [
+      138
+    ],
+    "high": [
+      139
+    ],
+    "robotic": [
+      140
+    ],
+    "social": [
+      141,
+      156
+    ],
+    "presence": [
+      142
+    ],
+    "is": [
+      143
+    ],
+    "at": [
+      144
+    ],
+    "tenuated": [
+      145
+    ],
+    "in": [
+      146,
+      254
+    ],
+    "direct": [
+      148
+    ],
+    "co-presence": [
+      149
+    ],
+    "human": [
+      151
+    ],
+    "staff": [
+      152
+    ],
+    "due": [
+      153
+    ],
+    "relative": [
+      155
+    ],
+    "cognition": [
+      157
+    ],
+    "comparison": [
+      158
+    ],
+    "penalties.": [
+      159
+    ],
+    "Third,": [
+      160
+    ],
+    "AI": [
+      161
+    ],
+    "aug": [
+      162
+    ],
+    "mentation": [
+      163
+    ],
+    "enhances": [
+      164
+    ],
+    "customer-perceived": [
+      165
+    ],
+    "warmth": [
+      166
+    ],
+    "only": [
+      167
+    ],
+    "when": [
+      168
+    ],
+    "organizational": [
+      169,
+      199
+    ],
+    "systems": [
+      170
+    ],
+    "convert": [
+      171
+    ],
+    "automated": [
+      172
+    ],
+    "time-savings": [
+      173
+    ],
+    "employee": [
+      175,
+      229
+    ],
+    "discretionary": [
+      176
+    ],
+    "decision": [
+      177
+    ],
+    "autonomy;": [
+      178
+    ],
+    "using": [
+      179
+    ],
+    "gains": [
+      181
+    ],
+    "accelerate": [
+      183
+    ],
+    "guest": [
+      184
+    ],
+    "throughput": [
+      185
+    ],
+    "quotas": [
+      186
+    ],
+    "triggers": [
+      187
+    ],
+    "technostress,": [
+      188
+    ],
+    "emotional": [
+      189
+    ],
+    "exhaustion,": [
+      190
+    ],
+    "surface": [
+      192
+    ],
+    "acting.": [
+      193
+    ],
+    "Synthesizing": [
+      194
+    ],
+    "these": [
+      195
+    ],
+    "cognitive,": [
+      196
+    ],
+    "affective,": [
+      197
+    ],
+    "mechanisms": [
+      200
+    ],
+    "an": [
+      202
+    ],
+    "conditional": [
+      204
+    ],
+    "process": [
+      205
+    ],
+    "model,": [
+      206
+    ],
+    "formulates": [
+      209
+    ],
+    "six": [
+      210
+    ],
+    "testable": [
+      211
+    ],
+    "theoretical": [
+      212,
+      238
+    ],
+    "propositions": [
+      213
+    ],
+    "delineates": [
+      215
+    ],
+    "multi-level": [
+      217
+    ],
+    "boundary": [
+      218
+    ],
+    "condition": [
+      219
+    ],
+    "matrix": [
+      220
+    ],
+    "spanning": [
+      221
+    ],
+    "task": [
+      222
+    ],
+    "tiers,": [
+      224
+    ],
+    "technology": [
+      226
+    ],
+    "readi": [
+      227
+    ],
+    "ness,": [
+      228
+    ],
+    "workload": [
+      230
+    ],
+    "density,": [
+      231
+    ],
+    "hotel": [
+      233
+    ],
+    "tiers.": [
+      235
+    ],
+    "Methodological": [
+      236
+    ],
+    "future": [
+      239
+    ],
+    "research": [
+      240
+    ],
+    "agendas": [
+      241
+    ],
+    "established": [
+      243
+    ],
+    "alongside": [
+      244
+    ],
+    "managerial": [
+      247
+    ],
+    "directives": [
+      248
+    ],
+    "for": [
+      249
+    ],
+    "ecosystem": [
+      252
+    ],
+    "design": [
+      253
+    ],
+    "machine": [
+      256
+    ],
+    "age": [
+      257
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-21T0506Z",
+    "discovered_on": "2026-12-21",
+    "source": "openalex",
+    "facet": "F3",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22techno-unreliability%22+OR+%22techno-complexity%22+OR+%22technology+hassles%22+OR+%22technical+difficulties%22+OR+%22technical+problems%22+OR+%22enterprise+software%22+OR+%22IT+support%22+OR+technostress+OR+%22technische+St%C3%B6rungen%22+OR+%22IT-Support%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-12-07%2Cto_publication_date%3A2026-12-21%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "not_met",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "unclear"
+    },
+    "facets": [
+      "F1"
+    ],
+    "exclusion_signals": [
+      "wrong_population"
+    ],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

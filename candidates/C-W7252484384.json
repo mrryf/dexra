@@ -1,0 +1,905 @@
+{
+  "id": "C-W7252484384",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7252484384",
+  "title": "ORGANIZATIONAL DIGITALIZATION AND WORK REDESIGN: A THEORETICAL APPROACH",
+  "authors": [
+    "Abdelhak Lebouazda"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-14",
+  "type": "article",
+  "language": "en",
+  "doi": "10.47172/2965-730x.sdgsreview.v6.n07.pe08384",
+  "url": "https://doi.org/10.47172/2965-730x.sdgsreview.v6.n07.pe08384",
+  "found_on": "Journal of Lifestyle and SDGs Review",
+  "abstract_inverted_index": {
+    "Organizational": [
+      0
+    ],
+    "digitalization": [
+      1,
+      112,
+      191,
+      219,
+      235,
+      321
+    ],
+    "has": [
+      2,
+      59
+    ],
+    "become": [
+      3
+    ],
+    "one": [
+      4
+    ],
+    "of": [
+      5,
+      9,
+      30,
+      43,
+      98,
+      119,
+      136,
+      155,
+      195,
+      325,
+      342,
+      383,
+      390
+    ],
+    "the": [
+      6,
+      25,
+      33,
+      93,
+      108,
+      117,
+      153,
+      165,
+      173,
+      178,
+      186,
+      193,
+      216,
+      264,
+      280,
+      296,
+      305,
+      308,
+      334,
+      388
+    ],
+    "main": [
+      7,
+      183
+    ],
+    "drivers": [
+      8
+    ],
+    "change": [
+      10
+    ],
+    "in": [
+      11,
+      333
+    ],
+    "contemporary": [
+      12,
+      169
+    ],
+    "organizations.": [
+      13
+    ],
+    "Its": [
+      14,
+      244
+    ],
+    "effects": [
+      15,
+      97,
+      245,
+      328
+    ],
+    "are": [
+      16,
+      64,
+      68,
+      329
+    ],
+    "no": [
+      17
+    ],
+    "longer": [
+      18
+    ],
+    "limited": [
+      19
+    ],
+    "to": [
+      20
+    ],
+    "technological": [
+      21,
+      252,
+      292,
+      376
+    ],
+    "infrastructure:": [
+      22
+    ],
+    "they": [
+      23,
+      283
+    ],
+    "reach": [
+      24
+    ],
+    "content,": [
+      26
+    ],
+    "structure": [
+      27
+    ],
+    "and": [
+      28,
+      32,
+      46,
+      49,
+      56,
+      74,
+      95,
+      113,
+      121,
+      131,
+      152,
+      177,
+      204,
+      220,
+      261,
+      263,
+      276,
+      291,
+      294,
+      300,
+      339,
+      354,
+      393
+    ],
+    "organization": [
+      29
+    ],
+    "work,": [
+      31
+    ],
+    "psychological": [
+      34,
+      96,
+      213,
+      355
+    ],
+    "experience": [
+      35
+    ],
+    "that": [
+      36,
+      234,
+      367
+    ],
+    "goes": [
+      37
+    ],
+    "with": [
+      38,
+      78
+    ],
+    "it.": [
+      39
+    ],
+    "The": [
+      40,
+      157,
+      230,
+      317,
+      364
+    ],
+    "growing": [
+      41
+    ],
+    "use": [
+      42
+    ],
+    "artificial": [
+      44
+    ],
+    "intelligence": [
+      45
+    ],
+    "automation,": [
+      47,
+      149
+    ],
+    "information": [
+      48
+    ],
+    "communication": [
+      50
+    ],
+    "technologies,": [
+      51,
+      148
+    ],
+    "digital": [
+      52,
+      147,
+      313,
+      348,
+      362,
+      368
+    ],
+    "platforms,": [
+      53
+    ],
+    "data": [
+      54
+    ],
+    "analytics": [
+      55
+    ],
+    "algorithmic": [
+      57
+    ],
+    "systems": [
+      58,
+      175
+    ],
+    "gradually": [
+      60
+    ],
+    "changed": [
+      61
+    ],
+    "how": [
+      62,
+      66,
+      70,
+      75,
+      248
+    ],
+    "tasks": [
+      63
+    ],
+    "distributed,": [
+      65
+    ],
+    "decisions": [
+      67
+    ],
+    "made,": [
+      69
+    ],
+    "performance": [
+      71
+    ],
+    "is": [
+      72,
+      87
+    ],
+    "monitored": [
+      73
+    ],
+    "workers": [
+      76
+    ],
+    "interact": [
+      77
+    ],
+    "their": [
+      79
+    ],
+    "work": [
+      80,
+      85,
+      114,
+      120,
+      145,
+      170,
+      228,
+      256,
+      287,
+      299,
+      314,
+      386
+    ],
+    "environment.": [
+      81
+    ],
+    "In": [
+      82
+    ],
+    "this": [
+      83
+    ],
+    "context,": [
+      84
+    ],
+    "redesign": [
+      86,
+      115,
+      315
+    ],
+    "a": [
+      88,
+      104,
+      133,
+      311,
+      380
+    ],
+    "central": [
+      89,
+      358
+    ],
+    "mechanism": [
+      90
+    ],
+    "for": [
+      91,
+      360
+    ],
+    "understanding": [
+      92
+    ],
+    "organizational": [
+      94,
+      111,
+      122,
+      150,
+      190,
+      254,
+      265,
+      320,
+      350
+    ],
+    "digitalization.": [
+      99
+    ],
+    "This": [
+      100
+    ],
+    "theoretical": [
+      101,
+      128,
+      163,
+      306
+    ],
+    "article": [
+      102,
+      309,
+      365
+    ],
+    "takes": [
+      103
+    ],
+    "critical": [
+      105,
+      134,
+      231
+    ],
+    "look": [
+      106
+    ],
+    "at": [
+      107
+    ],
+    "relationship": [
+      109,
+      217
+    ],
+    "between": [
+      110,
+      218,
+      298
+    ],
+    "from": [
+      116
+    ],
+    "standpoint": [
+      118
+    ],
+    "psychology.": [
+      123
+    ],
+    "It": [
+      124,
+      344
+    ],
+    "follows": [
+      125
+    ],
+    "an": [
+      126,
+      323
+    ],
+    "integrative": [
+      127
+    ],
+    "review": [
+      129
+    ],
+    "approach": [
+      130
+    ],
+    "offers": [
+      132
+    ],
+    "synthesis": [
+      135
+    ],
+    "eight": [
+      137
+    ],
+    "influential": [
+      138
+    ],
+    "English-language": [
+      139
+    ],
+    "scholarly": [
+      140
+    ],
+    "contributions": [
+      141
+    ],
+    "on": [
+      142,
+      160,
+      247,
+      304
+    ],
+    "job": [
+      143,
+      166,
+      179
+    ],
+    "design,": [
+      144,
+      146,
+      257
+    ],
+    "transformation": [
+      151,
+      369
+    ],
+    "future": [
+      154
+    ],
+    "work.": [
+      156,
+      343
+    ],
+    "analysis": [
+      158,
+      232
+    ],
+    "draws": [
+      159
+    ],
+    "four": [
+      161
+    ],
+    "complementary": [
+      162
+    ],
+    "perspectives:": [
+      164
+    ],
+    "characteristics": [
+      167,
+      194,
+      341
+    ],
+    "model,": [
+      168
+    ],
+    "design": [
+      171
+    ],
+    "theory,": [
+      172
+    ],
+    "sociotechnical": [
+      174,
+      381
+    ],
+    "perspective": [
+      176
+    ],
+    "demands-resources": [
+      180
+    ],
+    "perspective.": [
+      181
+    ],
+    "Four": [
+      182
+    ],
+    "questions": [
+      184
+    ],
+    "guide": [
+      185,
+      226
+    ],
+    "analysis.": [
+      187
+    ],
+    "How": [
+      188
+    ],
+    "does": [
+      189,
+      200,
+      208,
+      236
+    ],
+    "transform": [
+      192
+    ],
+    "work?": [
+      196
+    ],
+    "Under": [
+      197
+    ],
+    "what": [
+      198,
+      206
+    ],
+    "conditions": [
+      199,
+      207,
+      359
+    ],
+    "it": [
+      201,
+      209
+    ],
+    "enrich": [
+      202
+    ],
+    "jobs,": [
+      203
+    ],
+    "under": [
+      205
+    ],
+    "impoverish": [
+      210
+    ],
+    "them?": [
+      211
+    ],
+    "Which": [
+      212
+    ],
+    "mechanisms": [
+      214
+    ],
+    "mediate": [
+      215
+    ],
+    "worker": [
+      221,
+      346
+    ],
+    "outcomes?": [
+      222
+    ],
+    "What": [
+      223
+    ],
+    "principles": [
+      224
+    ],
+    "should": [
+      225,
+      370
+    ],
+    "human-centred": [
+      227,
+      312
+    ],
+    "redesign?": [
+      229
+    ],
+    "shows": [
+      233
+    ],
+    "not": [
+      237,
+      373
+    ],
+    "produce": [
+      238
+    ],
+    "uniformly": [
+      239
+    ],
+    "positive": [
+      240
+    ],
+    "or": [
+      241
+    ],
+    "negative": [
+      242
+    ],
+    "outcomes.": [
+      243
+    ],
+    "depend": [
+      246
+    ],
+    "several": [
+      249
+    ],
+    "factors": [
+      250
+    ],
+    "interact:": [
+      251
+    ],
+    "characteristics,": [
+      253
+    ],
+    "choices,": [
+      255
+    ],
+    "workers'": [
+      258
+    ],
+    "competencies,": [
+      259
+    ],
+    "participation": [
+      260
+    ],
+    "leadership,": [
+      262
+    ],
+    "context.": [
+      266
+    ],
+    "Digital": [
+      267
+    ],
+    "technologies": [
+      268
+    ],
+    "may": [
+      269,
+      284
+    ],
+    "increase": [
+      270
+    ],
+    "autonomy,": [
+      271,
+      337
+    ],
+    "skill": [
+      272
+    ],
+    "variety,": [
+      273
+    ],
+    "feedback,": [
+      274
+    ],
+    "flexibility": [
+      275
+    ],
+    "learning": [
+      277
+    ],
+    "opportunities.": [
+      278
+    ],
+    "At": [
+      279
+    ],
+    "same": [
+      281
+    ],
+    "time,": [
+      282
+    ],
+    "heighten": [
+      285
+    ],
+    "monitoring,": [
+      286
+    ],
+    "intensification,": [
+      288
+    ],
+    "cognitive": [
+      289
+    ],
+    "demands": [
+      290
+    ],
+    "complexity,": [
+      293
+    ],
+    "blur": [
+      295
+    ],
+    "boundary": [
+      297
+    ],
+    "personal": [
+      301
+    ],
+    "life.": [
+      302
+    ],
+    "Building": [
+      303
+    ],
+    "literature,": [
+      307
+    ],
+    "proposes": [
+      310
+    ],
+    "model.": [
+      316
+    ],
+    "model": [
+      318
+    ],
+    "treats": [
+      319
+    ],
+    "as": [
+      322,
+      357,
+      375,
+      379
+    ],
+    "antecedent": [
+      324
+    ],
+    "transformation,": [
+      326
+    ],
+    "whose": [
+      327
+    ],
+    "mediated": [
+      330
+    ],
+    "by": [
+      331
+    ],
+    "changes": [
+      332
+    ],
+    "task,": [
+      335
+    ],
+    "knowledge,": [
+      336
+    ],
+    "social": [
+      338
+    ],
+    "contextual": [
+      340
+    ],
+    "identifies": [
+      345
+    ],
+    "participation,": [
+      347
+    ],
+    "competence,": [
+      349
+    ],
+    "support,": [
+      351
+    ],
+    "meaningful": [
+      352
+    ],
+    "autonomy": [
+      353
+    ],
+    "well-being": [
+      356
+    ],
+    "sustainable": [
+      361
+    ],
+    "transformation.": [
+      363
+    ],
+    "concludes": [
+      366
+    ],
+    "be": [
+      371
+    ],
+    "understood": [
+      372
+    ],
+    "merely": [
+      374
+    ],
+    "substitution,": [
+      377
+    ],
+    "but": [
+      378
+    ],
+    "process": [
+      382
+    ],
+    "reorganizing": [
+      384
+    ],
+    "human": [
+      385,
+      391
+    ],
+    "around": [
+      387
+    ],
+    "integration": [
+      389
+    ],
+    "capabilities": [
+      392
+    ],
+    "technology.": [
+      394
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-21T0506Z",
+    "discovered_on": "2026-12-21",
+    "source": "openalex",
+    "facet": "F1",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22digital+workplace%22+OR+%22digital+work%22+OR+%22digitalization+of+work%22+OR+%22workplace+digitalization%22+OR+%22workplace+digitization%22+OR+%22digital+employee+experience%22+OR+%22digitaler+Arbeitsplatz%22+OR+%22digitale+Arbeit%22+OR+%22Digitalisierung+der+Arbeit%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-12-07%2Cto_publication_date%3A2026-12-21%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "met",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "unclear"
+    },
+    "facets": [
+      "F1",
+      "F3"
+    ],
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Recommend rejection",
+    "reason": "This theoretical review synthesises eight scholarly works on how organizational digitalization changes job and work design and what that does to workers' psychological outcomes. It then proposes a human-centred work redesign model. The criterion that tips the recommendation is digital_lever, which screening left unclear. The remedy test settles it. The abstract names the remedy as work redesign, worker participation, leadership, organizational support and competence building. Those sit in work design, leadership and organizational choices, not in more reliable, simpler or better-enabled provided tools. The scope excludes causes and levers of this kind, and the abstract treats digitalization only at a general, organization-wide level, with no property of the provided tools or information load as the cause. The remedy therefore lies outside the provided digital workplace, even though work context, facet and impact are met. No caution applies: the study is a theoretical review with no sample, so there is no cultural cohort, single-industry or narrow-evidence issue."
+  },
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

@@ -1,0 +1,724 @@
+{
+  "id": "C-W7252574945",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7252574945",
+  "title": "How generative AI fosters employee AI-enabled innovation behavior: the mediating role of learning and the moderating role of task complexity",
+  "authors": [
+    "Bao Lin Yap",
+    "Yan Liu"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-17",
+  "type": "article",
+  "language": "en",
+  "doi": "10.1108/jwl-10-2025-0376",
+  "url": "https://doi.org/10.1108/jwl-10-2025-0376",
+  "found_on": "Journal of Workplace Learning",
+  "abstract_inverted_index": {
+    "Purpose": [
+      0
+    ],
+    "This": [
+      1,
+      251
+    ],
+    "study": [
+      2,
+      53,
+      106,
+      252
+    ],
+    "aims": [
+      3
+    ],
+    "to": [
+      4,
+      133,
+      172,
+      254,
+      273
+    ],
+    "examine": [
+      5,
+      134
+    ],
+    "how": [
+      6,
+      75,
+      280
+    ],
+    "employees’": [
+      7,
+      35
+    ],
+    "artificial": [
+      8,
+      17
+    ],
+    "intelligence": [
+      9,
+      18
+    ],
+    "(AI)-enabled": [
+      10
+    ],
+    "innovation": [
+      11,
+      37,
+      71,
+      94,
+      150,
+      233,
+      248,
+      260
+    ],
+    "behavior": [
+      12,
+      38,
+      151,
+      261
+    ],
+    "is": [
+      13,
+      144,
+      183,
+      190
+    ],
+    "fostered": [
+      14
+    ],
+    "through": [
+      15,
+      39,
+      65,
+      95,
+      156
+    ],
+    "generative": [
+      16
+    ],
+    "(GenAI)": [
+      19
+    ],
+    "use.": [
+      20
+    ],
+    "While": [
+      21
+    ],
+    "prior": [
+      22
+    ],
+    "studies": [
+      23
+    ],
+    "have": [
+      24
+    ],
+    "examined": [
+      25
+    ],
+    "various": [
+      26
+    ],
+    "outcomes": [
+      27
+    ],
+    "of": [
+      28,
+      82
+    ],
+    "GenAI": [
+      29,
+      67,
+      91,
+      142,
+      199,
+      212,
+      236,
+      281
+    ],
+    "use,": [
+      30
+    ],
+    "its": [
+      31,
+      229
+    ],
+    "role": [
+      32
+    ],
+    "in": [
+      33,
+      48,
+      120
+    ],
+    "shaping": [
+      34
+    ],
+    "AI-enabled": [
+      36,
+      149,
+      259
+    ],
+    "underlying": [
+      40
+    ],
+    "learning": [
+      41,
+      59,
+      63,
+      97,
+      158,
+      170,
+      182,
+      203,
+      231,
+      245
+    ],
+    "processes": [
+      42,
+      246
+    ],
+    "has": [
+      43
+    ],
+    "received": [
+      44
+    ],
+    "relatively": [
+      45,
+      184
+    ],
+    "limited": [
+      46
+    ],
+    "attention": [
+      47
+    ],
+    "workplace": [
+      49,
+      202,
+      276
+    ],
+    "contexts.": [
+      50
+    ],
+    "Specifically,": [
+      51
+    ],
+    "this": [
+      52,
+      105
+    ],
+    "focuses": [
+      54
+    ],
+    "on": [
+      55,
+      101,
+      300
+    ],
+    "exploration": [
+      56,
+      157,
+      169,
+      284
+    ],
+    "and": [
+      57,
+      73,
+      127,
+      137,
+      154,
+      159,
+      205,
+      216,
+      232,
+      247,
+      285,
+      288,
+      303
+    ],
+    "exploitation": [
+      58,
+      160,
+      181,
+      286
+    ],
+    "as": [
+      60,
+      262,
+      292
+    ],
+    "two": [
+      61
+    ],
+    "salient": [
+      62,
+      175
+    ],
+    "pathways": [
+      64,
+      166
+    ],
+    "which": [
+      66,
+      90
+    ],
+    "use": [
+      68,
+      143
+    ],
+    "may": [
+      69,
+      227,
+      241
+    ],
+    "support": [
+      70
+    ],
+    "behavior,": [
+      72
+    ],
+    "examines": [
+      74
+    ],
+    "task": [
+      76,
+      178,
+      188,
+      206,
+      239,
+      290
+    ],
+    "complexity": [
+      77,
+      163,
+      189,
+      240,
+      291
+    ],
+    "shapes": [
+      78
+    ],
+    "the": [
+      79,
+      87,
+      219,
+      255,
+      274
+    ],
+    "relative": [
+      80
+    ],
+    "prominence": [
+      81
+    ],
+    "these": [
+      83,
+      165
+    ],
+    "pathways,": [
+      84
+    ],
+    "thereby": [
+      85
+    ],
+    "clarifying": [
+      86
+    ],
+    "conditions": [
+      88
+    ],
+    "under": [
+      89,
+      176
+    ],
+    "supports": [
+      92
+    ],
+    "employee": [
+      93,
+      148
+    ],
+    "differentiated": [
+      96
+    ],
+    "pathways.": [
+      98
+    ],
+    "Design/methodology/approach": [
+      99
+    ],
+    "Drawing": [
+      100
+    ],
+    "Experiential": [
+      102,
+      270
+    ],
+    "Learning": [
+      103,
+      271
+    ],
+    "Theory,": [
+      104
+    ],
+    "used": [
+      107,
+      124
+    ],
+    "a": [
+      108,
+      224,
+      263,
+      293
+    ],
+    "time-lagged": [
+      109
+    ],
+    "survey": [
+      110
+    ],
+    "design": [
+      111,
+      204
+    ],
+    "with": [
+      112,
+      131,
+      147,
+      238
+    ],
+    "400": [
+      113
+    ],
+    "full-time": [
+      114
+    ],
+    "employees": [
+      115
+    ],
+    "working": [
+      116
+    ],
+    "across": [
+      117
+    ],
+    "diverse": [
+      118
+    ],
+    "industries": [
+      119
+    ],
+    "China.": [
+      121
+    ],
+    "The": [
+      122,
+      194
+    ],
+    "authors": [
+      123
+    ],
+    "hierarchical": [
+      125
+    ],
+    "regression": [
+      126
+    ],
+    "conditional": [
+      128
+    ],
+    "process": [
+      129
+    ],
+    "analyses": [
+      130
+    ],
+    "bootstrapping": [
+      132
+    ],
+    "direct,": [
+      135
+    ],
+    "mediating": [
+      136
+    ],
+    "moderated": [
+      138
+    ],
+    "mediation": [
+      139
+    ],
+    "effects.": [
+      140
+    ],
+    "Findings": [
+      141
+    ],
+    "positively": [
+      145
+    ],
+    "associated": [
+      146
+    ],
+    "both": [
+      152,
+      244,
+      283
+    ],
+    "directly": [
+      153
+    ],
+    "indirectly": [
+      155
+    ],
+    "learning.": [
+      161
+    ],
+    "Task": [
+      162
+    ],
+    "moderates": [
+      164
+    ],
+    "such": [
+      167,
+      223
+    ],
+    "that": [
+      168,
+      222
+    ],
+    "appears": [
+      171
+    ],
+    "be": [
+      173
+    ],
+    "more": [
+      174,
+      185
+    ],
+    "higher": [
+      177
+    ],
+    "complexity,": [
+      179
+    ],
+    "whereas": [
+      180
+    ],
+    "prominent": [
+      186
+    ],
+    "when": [
+      187
+    ],
+    "lower.": [
+      191
+    ],
+    "Practical": [
+      192
+    ],
+    "implications": [
+      193
+    ],
+    "findings": [
+      195,
+      220
+    ],
+    "inform": [
+      196
+    ],
+    "strategies": [
+      197
+    ],
+    "for": [
+      198,
+      214
+    ],
+    "training,": [
+      200
+    ],
+    "digital": [
+      201,
+      275,
+      304
+    ],
+    "allocation.": [
+      207
+    ],
+    "Although": [
+      208
+    ],
+    "organizations": [
+      209
+    ],
+    "often": [
+      210
+    ],
+    "adopt": [
+      211
+    ],
+    "primarily": [
+      213
+    ],
+    "efficiency": [
+      215
+    ],
+    "productivity": [
+      217
+    ],
+    "gains,": [
+      218
+    ],
+    "suggest": [
+      221
+    ],
+    "narrow": [
+      225
+    ],
+    "framing": [
+      226
+    ],
+    "undercut": [
+      228
+    ],
+    "longer-term": [
+      230
+    ],
+    "potential.": [
+      234
+    ],
+    "Aligning": [
+      235
+    ],
+    "deployment": [
+      237
+    ],
+    "help": [
+      242
+    ],
+    "optimize": [
+      243
+    ],
+    "outcomes.": [
+      249
+    ],
+    "Originality/value": [
+      250
+    ],
+    "contributes": [
+      253
+    ],
+    "literature": [
+      256
+    ],
+    "by": [
+      257,
+      278
+    ],
+    "positioning": [
+      258
+    ],
+    "key": [
+      264
+    ],
+    "individual-level": [
+      265
+    ],
+    "behavioral": [
+      266
+    ],
+    "outcome.": [
+      267
+    ],
+    "It": [
+      268
+    ],
+    "applies": [
+      269
+    ],
+    "Theory": [
+      272
+    ],
+    "context": [
+      277
+    ],
+    "uncovering": [
+      279
+    ],
+    "activates": [
+      282
+    ],
+    "learning,": [
+      287
+    ],
+    "introduces": [
+      289
+    ],
+    "boundary": [
+      294
+    ],
+    "condition.": [
+      295
+    ],
+    "These": [
+      296
+    ],
+    "contributions": [
+      297
+    ],
+    "enrich": [
+      298
+    ],
+    "research": [
+      299
+    ],
+    "human–AI": [
+      301
+    ],
+    "collaboration": [
+      302
+    ],
+    "innovation.": [
+      305
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-21T0506Z",
+    "discovered_on": "2026-12-21",
+    "source": "openalex",
+    "facet": "F1",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22digital+workplace%22+OR+%22digital+work%22+OR+%22digitalization+of+work%22+OR+%22workplace+digitalization%22+OR+%22workplace+digitization%22+OR+%22digital+employee+experience%22+OR+%22digitaler+Arbeitsplatz%22+OR+%22digitale+Arbeit%22+OR+%22Digitalisierung+der+Arbeit%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-12-07%2Cto_publication_date%3A2026-12-21%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "met",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "unclear"
+    },
+    "facets": [
+      "F1"
+    ],
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Consider inclusion",
+    "reason": "The study uses a time-lagged survey of 400 full-time employees to test whether using generative AI at work leads to AI-enabled innovation behavior. It examines two mediating learning routes, exploration and exploitation, and task complexity as a moderator. Work context, facet and impact (performance-related and usage-related) are met. The criterion that tips the value is the digital lever, which screening left unclear. The cause is employees' use of a GenAI tool provided at work, which is probably a property of the digital workplace. The study concentrates on learning processes and task allocation, and its practical advice covers GenAI training and digital workplace learning design. Enablement to use the tools would be a lever inside the scope, but task allocation is work design, so the reviewer should confirm that the cause counts as a digital lever. The remedy test does not clearly place the remedy outside the scope, so I do not recommend rejection. Caution, cultural cohort: the sample comes from China, outside Europe and North America. This is not a ground for rejection. The sample spans diverse industries, so the single-industry caution does not apply. The sample is not narrow evidence."
+  },
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

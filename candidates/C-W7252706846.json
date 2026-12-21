@@ -1,0 +1,643 @@
+{
+  "id": "C-W7252706846",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7252706846",
+  "title": "Multitasking pressure, performance, and turnover intention among Vietnamese knowledge workers: A serial mediation model",
+  "authors": [
+    "Tam Thanh Nguyen"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-17",
+  "type": "article",
+  "language": "en",
+  "doi": "10.21511/ppm.25(1).2027.02",
+  "url": "https://doi.org/10.21511/ppm.25(1).2027.02",
+  "found_on": "Problems and Perspectives in Management",
+  "abstract_inverted_index": {
+    "Type": [
+      0
+    ],
+    "of": [
+      1,
+      38
+    ],
+    "the": [
+      2,
+      205,
+      211,
+      245
+    ],
+    "article:": [
+      3
+    ],
+    "Research": [
+      4
+    ],
+    "ArticleTam": [
+      5
+    ],
+    "Thanh": [
+      6
+    ],
+    "Nguyen": [
+      7
+    ],
+    "-": [
+      8
+    ],
+    "Corresponding": [
+      9
+    ],
+    "author,": [
+      10
+    ],
+    "email:": [
+      11
+    ],
+    "nttam@sgu.edu.vnAbstractTask": [
+      12
+    ],
+    "switching": [
+      13
+    ],
+    "and": [
+      14,
+      28,
+      40,
+      48,
+      58,
+      65,
+      68,
+      88,
+      91,
+      96,
+      124,
+      137,
+      157,
+      164
+    ],
+    "digital": [
+      15,
+      41,
+      97
+    ],
+    "interruptions": [
+      16
+    ],
+    "are": [
+      17
+    ],
+    "common": [
+      18
+    ],
+    "in": [
+      19
+    ],
+    "knowledge": [
+      20,
+      53
+    ],
+    "work,": [
+      21
+    ],
+    "but": [
+      22,
+      232
+    ],
+    "their": [
+      23
+    ],
+    "associations": [
+      24,
+      37,
+      152
+    ],
+    "with": [
+      25,
+      44,
+      79,
+      103,
+      116,
+      129,
+      140
+    ],
+    "employee": [
+      26
+    ],
+    "strain": [
+      27
+    ],
+    "organizational": [
+      29
+    ],
+    "outcomes": [
+      30
+    ],
+    "remain": [
+      31
+    ],
+    "unclear.": [
+      32
+    ],
+    "This": [
+      33
+    ],
+    "cross-sectional": [
+      34
+    ],
+    "study": [
+      35
+    ],
+    "examines": [
+      36
+    ],
+    "multitasking": [
+      39,
+      178,
+      183
+    ],
+    "interruption": [
+      42,
+      98
+    ],
+    "demands": [
+      43,
+      99
+    ],
+    "self-reported": [
+      45
+    ],
+    "job": [
+      46,
+      56,
+      104
+    ],
+    "performance": [
+      47,
+      130,
+      156
+    ],
+    "turnover": [
+      49,
+      141,
+      160,
+      185
+    ],
+    "intention": [
+      50,
+      142,
+      186
+    ],
+    "among": [
+      51
+    ],
+    "Vietnamese": [
+      52
+    ],
+    "workers,": [
+      54
+    ],
+    "using": [
+      55,
+      204
+    ],
+    "stress": [
+      57,
+      105,
+      112
+    ],
+    "work-related": [
+      59
+    ],
+    "exhaustion": [
+      60,
+      117,
+      125
+    ],
+    "as": [
+      61,
+      70
+    ],
+    "theory-ordered": [
+      62
+    ],
+    "statistical": [
+      63
+    ],
+    "mediators": [
+      64
+    ],
+    "work-scheduling": [
+      66
+    ],
+    "autonomy": [
+      67,
+      163
+    ],
+    "self-regulation": [
+      69,
+      165
+    ],
+    "resources.": [
+      71
+    ],
+    "Data": [
+      72
+    ],
+    "from": [
+      73
+    ],
+    "431": [
+      74
+    ],
+    "full-time": [
+      75
+    ],
+    "employees": [
+      76
+    ],
+    "were": [
+      77,
+      100,
+      153,
+      180,
+      242
+    ],
+    "analyzed": [
+      78
+    ],
+    "a": [
+      80,
+      225
+    ],
+    "31-indicator": [
+      81
+    ],
+    "partial": [
+      82
+    ],
+    "least": [
+      83
+    ],
+    "squares": [
+      84
+    ],
+    "structural": [
+      85
+    ],
+    "equation": [
+      86
+    ],
+    "model": [
+      87
+    ],
+    "10,000": [
+      89
+    ],
+    "bias-corrected": [
+      90
+    ],
+    "accelerated": [
+      92
+    ],
+    "bootstrap": [
+      93
+    ],
+    "resamples.": [
+      94
+    ],
+    "Multitasking": [
+      95
+    ],
+    "positively": [
+      101,
+      114,
+      138
+    ],
+    "associated": [
+      102,
+      115,
+      128,
+      139
+    ],
+    "(β": [
+      106,
+      118,
+      131,
+      143,
+      189
+    ],
+    "=": [
+      107,
+      119,
+      132,
+      144,
+      190,
+      193,
+      217
+    ],
+    "0.324,": [
+      108
+    ],
+    "p": [
+      109,
+      121,
+      134,
+      146,
+      192,
+      219
+    ],
+    "<": [
+      110,
+      122,
+      135,
+      147,
+      220
+    ],
+    "0.001);": [
+      111,
+      123
+    ],
+    "was": [
+      113,
+      126,
+      173,
+      187
+    ],
+    "0.408,": [
+      120
+    ],
+    "negatively": [
+      127
+    ],
+    "−0.402,": [
+      133
+    ],
+    "0.001)": [
+      136
+    ],
+    "0.449,": [
+      145
+    ],
+    "0.001).": [
+      148
+    ],
+    "The": [
+      149,
+      175
+    ],
+    "serial": [
+      150
+    ],
+    "indirect": [
+      151
+    ],
+    "−0.053": [
+      154
+    ],
+    "for": [
+      155,
+      159
+    ],
+    "0.059": [
+      158
+    ],
+    "intention.": [
+      161
+    ],
+    "Work-scheduling": [
+      162
+    ],
+    "had": [
+      166
+    ],
+    "negative": [
+      167
+    ],
+    "main": [
+      168
+    ],
+    "coefficients,": [
+      169
+    ],
+    "whereas": [
+      170
+    ],
+    "neither": [
+      171
+    ],
+    "interaction": [
+      172
+    ],
+    "significant.": [
+      174
+    ],
+    "three": [
+      176,
+      212
+    ],
+    "direct": [
+      177,
+      213
+    ],
+    "paths": [
+      179,
+      214
+    ],
+    "significant,": [
+      181
+    ],
+    "although": [
+      182
+    ],
+    "→": [
+      184
+    ],
+    "borderline": [
+      188
+    ],
+    "0.086,": [
+      191
+    ],
+    "0.0497,": [
+      194
+    ],
+    "95%": [
+      195
+    ],
+    "BCa": [
+      196
+    ],
+    "CI": [
+      197
+    ],
+    "[0.0004,": [
+      198
+    ],
+    "0.1718]).": [
+      199
+    ],
+    "A": [
+      200
+    ],
+    "robust": [
+      201
+    ],
+    "nested": [
+      202
+    ],
+    "comparison": [
+      203
+    ],
+    "same": [
+      206
+    ],
+    "31": [
+      207
+    ],
+    "indicators": [
+      208
+    ],
+    "supported": [
+      209
+    ],
+    "retaining": [
+      210
+    ],
+    "jointly,": [
+      215
+    ],
+    "Δχ²(3)": [
+      216
+    ],
+    "23.801,": [
+      218
+    ],
+    "0.001.": [
+      221
+    ],
+    "Supplemental": [
+      222
+    ],
+    "diagnostics": [
+      223
+    ],
+    "made": [
+      224
+    ],
+    "single": [
+      226
+    ],
+    "general": [
+      227
+    ],
+    "method": [
+      228
+    ],
+    "factor": [
+      229
+    ],
+    "less": [
+      230
+    ],
+    "plausible,": [
+      231
+    ],
+    "common-method": [
+      233
+    ],
+    "bias": [
+      234
+    ],
+    "cannot": [
+      235
+    ],
+    "be": [
+      236
+    ],
+    "ruled": [
+      237
+    ],
+    "out.": [
+      238
+    ],
+    "Because": [
+      239
+    ],
+    "all": [
+      240
+    ],
+    "variables": [
+      241
+    ],
+    "measured": [
+      243
+    ],
+    "concurrently,": [
+      244
+    ],
+    "coefficient": [
+      246
+    ],
+    "products": [
+      247
+    ],
+    "do": [
+      248
+    ],
+    "not": [
+      249
+    ],
+    "establish": [
+      250
+    ],
+    "temporal": [
+      251
+    ],
+    "mediation": [
+      252
+    ],
+    "or": [
+      253
+    ],
+    "causal": [
+      254
+    ],
+    "effects.": [
+      255
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-21T0506Z",
+    "discovered_on": "2026-12-21",
+    "source": "openalex",
+    "facet": "F4",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22information+overload%22+OR+%22techno-overload%22+OR+%22techno-invasion%22+OR+%22virtual+meetings%22+OR+videoconferencing+OR+%22digital+interruptions%22+OR+%22constant+connectivity%22+OR+%22digital+fatigue%22+OR+%22collaboration+tools%22+OR+Informations%C3%BCberflutung+OR+%22virtuelle+Meetings%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-12-07%2Cto_publication_date%3A2026-12-21%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "met",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "unclear"
+    },
+    "facets": [
+      "F4"
+    ],
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Recommend rejection",
+    "reason": "The study uses a cross-sectional survey of 431 Vietnamese knowledge workers. It tests whether multitasking and digital interruption demands are linked to job stress and exhaustion, and through them to self-reported performance and turnover intention. Work context, facet (F4, interruptions) and impact are met, but screening left digital_lever unclear, and that criterion tips the result. The cause is a pooled demand of task switching and interruptions. It is not a property of the provided tools, such as their reliability, usability or the amount of information. A remedy would lie in how people organise and manage work, which is work design, scheduling and availability norms, and self-regulation. The study's own resources, work-scheduling autonomy and self-regulation, point the same way. The remedy test therefore places it outside the scope. Caution, cultural cohort: the sample comes from Vietnam, outside Europe and North America, which is not a ground for rejection. The sample is not narrow, and no single industry is named. If the reviewer reads the digital interruption component as a tool-driven information flow, the case could be reopened as Consider inclusion, but the abstract does not separate it from multitasking."
+  },
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

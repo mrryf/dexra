@@ -1,0 +1,572 @@
+{
+  "id": "C-W7252913066",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7252913066",
+  "title": "Determinan Kinerja Karyawan Sektor Perikanan di Aertembaga Bitung: Peran Adopsi Digital HRIS, Dukungan Organisasi, dan Technostress",
+  "authors": [
+    "S.Kom. Chres Fransisco Patris Laoh",
+    "Genita Gracia Lumintang",
+    "Yudhi Dien"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-17",
+  "type": "article",
+  "language": "en",
+  "doi": "10.58192/ebismen.v6i1.5619",
+  "url": "https://doi.org/10.58192/ebismen.v6i1.5619",
+  "found_on": "Jurnal Ekonomi Bisnis dan Manajemen",
+  "abstract_inverted_index": {
+    "Digital": [
+      0,
+      35,
+      111,
+      149
+    ],
+    "transformation": [
+      1
+    ],
+    "in": [
+      2,
+      14,
+      44,
+      137,
+      168
+    ],
+    "human": [
+      3
+    ],
+    "resource": [
+      4
+    ],
+    "management": [
+      5
+    ],
+    "has": [
+      6,
+      114,
+      126
+    ],
+    "become": [
+      7
+    ],
+    "increasingly": [
+      8
+    ],
+    "relevant": [
+      9
+    ],
+    "for": [
+      10,
+      75,
+      98
+    ],
+    "fisheries-based": [
+      11
+    ],
+    "organizations,": [
+      12
+    ],
+    "particularly": [
+      13
+    ],
+    "coastal": [
+      15
+    ],
+    "and": [
+      16,
+      26,
+      38,
+      53,
+      103,
+      117,
+      129,
+      132,
+      152,
+      161,
+      182,
+      209
+    ],
+    "maritime": [
+      17
+    ],
+    "work": [
+      18
+    ],
+    "settings": [
+      19
+    ],
+    "where": [
+      20
+    ],
+    "employees": [
+      21,
+      68
+    ],
+    "operate": [
+      22
+    ],
+    "under": [
+      23
+    ],
+    "dynamic,": [
+      24
+    ],
+    "operational,": [
+      25
+    ],
+    "field-based": [
+      27
+    ],
+    "conditions.": [
+      28
+    ],
+    "This": [
+      29
+    ],
+    "study": [
+      30
+    ],
+    "examines": [
+      31
+    ],
+    "the": [
+      32,
+      45,
+      55,
+      96,
+      134,
+      138,
+      146,
+      156,
+      169,
+      187,
+      193
+    ],
+    "effects": [
+      33
+    ],
+    "of": [
+      34,
+      48,
+      58,
+      190
+    ],
+    "HRIS": [
+      36,
+      112,
+      150
+    ],
+    "Adoption": [
+      37,
+      113,
+      151
+    ],
+    "Organizational": [
+      39,
+      123,
+      159
+    ],
+    "Support": [
+      40,
+      124,
+      160
+    ],
+    "on": [
+      41,
+      120
+    ],
+    "Employee": [
+      42,
+      121,
+      153,
+      162
+    ],
+    "Performance": [
+      43
+    ],
+    "fisheries": [
+      46,
+      170,
+      199
+    ],
+    "sector": [
+      47,
+      171
+    ],
+    "Aertembaga": [
+      49
+    ],
+    "District,": [
+      50
+    ],
+    "Bitung": [
+      51
+    ],
+    "City,": [
+      52
+    ],
+    "investigates": [
+      54
+    ],
+    "moderating": [
+      56,
+      195
+    ],
+    "role": [
+      57
+    ],
+    "Technostress.": [
+      59,
+      191
+    ],
+    "A": [
+      60
+    ],
+    "quantitative": [
+      61
+    ],
+    "explanatory": [
+      62
+    ],
+    "survey": [
+      63
+    ],
+    "was": [
+      64
+    ],
+    "conducted": [
+      65
+    ],
+    "involving": [
+      66
+    ],
+    "86": [
+      67
+    ],
+    "who": [
+      69
+    ],
+    "had": [
+      70
+    ],
+    "used": [
+      71
+    ],
+    "digital": [
+      72,
+      204,
+      220
+    ],
+    "HR": [
+      73,
+      221
+    ],
+    "systems": [
+      74
+    ],
+    "at": [
+      76
+    ],
+    "least": [
+      77
+    ],
+    "three": [
+      78
+    ],
+    "months.": [
+      79
+    ],
+    "The": [
+      80,
+      92,
+      106
+    ],
+    "data": [
+      81
+    ],
+    "were": [
+      82
+    ],
+    "analyzed": [
+      83
+    ],
+    "using": [
+      84
+    ],
+    "Partial": [
+      85
+    ],
+    "Least": [
+      86
+    ],
+    "Squares": [
+      87
+    ],
+    "Structural": [
+      88
+    ],
+    "Equation": [
+      89
+    ],
+    "Modeling": [
+      90
+    ],
+    "(PLS-SEM).": [
+      91
+    ],
+    "measurement": [
+      93
+    ],
+    "model": [
+      94,
+      108
+    ],
+    "fulfilled": [
+      95
+    ],
+    "criteria": [
+      97
+    ],
+    "convergent": [
+      99
+    ],
+    "validity,": [
+      100,
+      102
+    ],
+    "discriminant": [
+      101
+    ],
+    "construct": [
+      104
+    ],
+    "reliability.": [
+      105
+    ],
+    "structural": [
+      107
+    ],
+    "indicates": [
+      109
+    ],
+    "that": [
+      110,
+      198,
+      215
+    ],
+    "a": [
+      115,
+      127
+    ],
+    "positive": [
+      116,
+      128
+    ],
+    "significant": [
+      118,
+      130
+    ],
+    "effect": [
+      119,
+      131,
+      189,
+      196
+    ],
+    "Performance.": [
+      122,
+      163
+    ],
+    "also": [
+      125
+    ],
+    "produces": [
+      133
+    ],
+    "strongest": [
+      135
+    ],
+    "contribution": [
+      136
+    ],
+    "model.": [
+      139
+    ],
+    "However,": [
+      140
+    ],
+    "Technostress": [
+      141
+    ],
+    "does": [
+      142
+    ],
+    "not": [
+      143
+    ],
+    "significantly": [
+      144
+    ],
+    "moderate": [
+      145
+    ],
+    "relationship": [
+      147,
+      157
+    ],
+    "between": [
+      148,
+      158
+    ],
+    "Performance,": [
+      154
+    ],
+    "nor": [
+      155
+    ],
+    "These": [
+      164
+    ],
+    "findings": [
+      165
+    ],
+    "indicate": [
+      166
+    ],
+    "that,": [
+      167
+    ],
+    "context,": [
+      172
+    ],
+    "employee": [
+      173
+    ],
+    "performance": [
+      174
+    ],
+    "is": [
+      175
+    ],
+    "more": [
+      176
+    ],
+    "directly": [
+      177
+    ],
+    "shaped": [
+      178
+    ],
+    "by": [
+      179,
+      186
+    ],
+    "technology": [
+      180
+    ],
+    "acceptance": [
+      181
+    ],
+    "organizational": [
+      183,
+      210
+    ],
+    "support": [
+      184,
+      211
+    ],
+    "than": [
+      185,
+      213
+    ],
+    "interaction": [
+      188
+    ],
+    "Practically,": [
+      192
+    ],
+    "non-significant": [
+      194
+    ],
+    "suggests": [
+      197
+    ],
+    "organizations": [
+      200
+    ],
+    "should": [
+      201
+    ],
+    "prioritize": [
+      202
+    ],
+    "basic": [
+      203
+    ],
+    "assistance,": [
+      205
+    ],
+    "training,": [
+      206
+    ],
+    "procedural": [
+      207
+    ],
+    "clarity,": [
+      208
+    ],
+    "rather": [
+      212
+    ],
+    "assuming": [
+      214
+    ],
+    "technology-related": [
+      216
+    ],
+    "stress": [
+      217
+    ],
+    "automatically": [
+      218
+    ],
+    "weakens": [
+      219
+    ],
+    "implementation.": [
+      222
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-21T0506Z",
+    "discovered_on": "2026-12-21",
+    "source": "openalex",
+    "facet": "F3",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22techno-unreliability%22+OR+%22techno-complexity%22+OR+%22technology+hassles%22+OR+%22technical+difficulties%22+OR+%22technical+problems%22+OR+%22enterprise+software%22+OR+%22IT+support%22+OR+technostress+OR+%22technische+St%C3%B6rungen%22+OR+%22IT-Support%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-12-07%2Cto_publication_date%3A2026-12-21%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "not_met",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "not_met"
+    },
+    "facets": [
+      "F1",
+      "F3"
+    ],
+    "exclusion_signals": [
+      "wrong_population"
+    ],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

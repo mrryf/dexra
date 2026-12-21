@@ -1,0 +1,1244 @@
+{
+  "id": "C-W7252687105",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7252687105",
+  "title": "FAKTOR PENYEBAB DAN INTERVENSI MANAJEMEN STRES KERJA DALAM ORGANISASI: SYSTEMATIC LITERATURE REVIEW",
+  "authors": [
+    "Pri Handyatama",
+    "Agil Rivaldo",
+    "Niken Dwilia",
+    "Vivi Nila Sari",
+    "Juna Eska"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-17",
+  "type": "review",
+  "language": "en",
+  "doi": "10.54314/ycd3a385",
+  "url": "https://doi.org/10.54314/ycd3a385",
+  "found_on": "JOURNAL OF SCIENCE AND SOCIAL RESEARCH",
+  "abstract_inverted_index": {
+    "Occupational": [
+      0
+    ],
+    "stress": [
+      1,
+      37,
+      68,
+      201
+    ],
+    "has": [
+      2
+    ],
+    "evolved": [
+      3
+    ],
+    "into": [
+      4
+    ],
+    "a": [
+      5
+    ],
+    "primary": [
+      6
+    ],
+    "psychosocial": [
+      7
+    ],
+    "hazard": [
+      8
+    ],
+    "that": [
+      9
+    ],
+    "diminishes": [
+      10
+    ],
+    "productivity,": [
+      11
+    ],
+    "escalates": [
+      12
+    ],
+    "employee": [
+      13,
+      163,
+      205
+    ],
+    "burnout,": [
+      14
+    ],
+    "and": [
+      15,
+      31,
+      50,
+      63,
+      87,
+      102,
+      125,
+      141,
+      152,
+      162,
+      172,
+      192,
+      310
+    ],
+    "drives": [
+      16
+    ],
+    "turnover": [
+      17
+    ],
+    "intentions": [
+      18
+    ],
+    "across": [
+      19,
+      82
+    ],
+    "modern": [
+      20
+    ],
+    "industrial": [
+      21
+    ],
+    "sectors.": [
+      22
+    ],
+    "The": [
+      23
+    ],
+    "complexity": [
+      24
+    ],
+    "of": [
+      25,
+      66
+    ],
+    "work": [
+      26,
+      121
+    ],
+    "demands,": [
+      27
+    ],
+    "accelerated": [
+      28
+    ],
+    "digital": [
+      29
+    ],
+    "transformation,": [
+      30
+    ],
+    "operational": [
+      32
+    ],
+    "restructuring": [
+      33
+    ],
+    "necessitate": [
+      34
+    ],
+    "structured,": [
+      35
+    ],
+    "evidence-based": [
+      36,
+      188
+    ],
+    "management": [
+      38,
+      69,
+      202
+    ],
+    "interventions.": [
+      39
+    ],
+    "This": [
+      40,
+      179
+    ],
+    "Systematic": [
+      41,
+      308
+    ],
+    "Literature": [
+      42,
+      72,
+      264
+    ],
+    "Review": [
+      43,
+      265
+    ],
+    "(SLR)": [
+      44
+    ],
+    "aims": [
+      45
+    ],
+    "to": [
+      46,
+      177,
+      186
+    ],
+    "comprehensively": [
+      47
+    ],
+    "identify,": [
+      48
+    ],
+    "map,": [
+      49
+    ],
+    "synthesize": [
+      51
+    ],
+    "empirical": [
+      52,
+      96
+    ],
+    "evidence": [
+      53
+    ],
+    "over": [
+      54
+    ],
+    "the": [
+      55,
+      64,
+      78,
+      107,
+      128,
+      145
+    ],
+    "past": [
+      56
+    ],
+    "five": [
+      57
+    ],
+    "years": [
+      58
+    ],
+    "(2020–2025)": [
+      59,
+      282
+    ],
+    "regarding": [
+      60
+    ],
+    "workplace": [
+      61,
+      193
+    ],
+    "stressors": [
+      62
+    ],
+    "efficacy": [
+      65
+    ],
+    "multilevel": [
+      67
+    ],
+    "intervention": [
+      70
+    ],
+    "strategies.": [
+      71
+    ],
+    "screening": [
+      73
+    ],
+    "was": [
+      74
+    ],
+    "systematically": [
+      75
+    ],
+    "conducted": [
+      76
+    ],
+    "following": [
+      77
+    ],
+    "PRISMA": [
+      79,
+      207,
+      468
+    ],
+    "2020": [
+      80,
+      313
+    ],
+    "statement": [
+      81
+    ],
+    "Crossref,": [
+      83,
+      318
+    ],
+    "Google": [
+      84,
+      319
+    ],
+    "Scholar,": [
+      85,
+      320
+    ],
+    "Garuda,": [
+      86,
+      321
+    ],
+    "reputable": [
+      88
+    ],
+    "repositories.": [
+      89
+    ],
+    "From": [
+      90
+    ],
+    "350": [
+      91,
+      327
+    ],
+    "initial": [
+      92
+    ],
+    "records": [
+      93
+    ],
+    "identified,": [
+      94
+    ],
+    "28": [
+      95,
+      333
+    ],
+    "articles": [
+      97
+    ],
+    "satisfied": [
+      98
+    ],
+    "all": [
+      99
+    ],
+    "inclusion": [
+      100
+    ],
+    "criteria": [
+      101
+    ],
+    "were": [
+      103
+    ],
+    "critically": [
+      104
+    ],
+    "appraised": [
+      105
+    ],
+    "using": [
+      106
+    ],
+    "Joanna": [
+      108,
+      347
+    ],
+    "Briggs": [
+      109,
+      348
+    ],
+    "Institute": [
+      110,
+      349
+    ],
+    "(JBI)": [
+      111
+    ],
+    "checklist.": [
+      112
+    ],
+    "Thematic": [
+      113
+    ],
+    "synthesis": [
+      114
+    ],
+    "reveals": [
+      115
+    ],
+    "three": [
+      116
+    ],
+    "core": [
+      117
+    ],
+    "insights:": [
+      118
+    ],
+    "(1)": [
+      119,
+      358
+    ],
+    "quantitative": [
+      120
+    ],
+    "overload,": [
+      122
+    ],
+    "role": [
+      123
+    ],
+    "ambiguity,": [
+      124
+    ],
+    "technostress": [
+      126,
+      370
+    ],
+    "represent": [
+      127
+    ],
+    "most": [
+      129,
+      146
+    ],
+    "pervasive": [
+      130
+    ],
+    "job": [
+      131,
+      139,
+      199
+    ],
+    "stressors;": [
+      132,
+      200
+    ],
+    "(2)": [
+      133,
+      381
+    ],
+    "primary-level": [
+      134
+    ],
+    "organizational": [
+      135
+    ],
+    "interventions": [
+      136
+    ],
+    "centered": [
+      137
+    ],
+    "on": [
+      138
+    ],
+    "redesign": [
+      140
+    ],
+    "schedule": [
+      142
+    ],
+    "flexibility": [
+      143
+    ],
+    "deliver": [
+      144
+    ],
+    "sustainable": [
+      147
+    ],
+    "long-term": [
+      148
+    ],
+    "buffer": [
+      149
+    ],
+    "against": [
+      150
+    ],
+    "distress;": [
+      151
+    ],
+    "(3)": [
+      153,
+      405
+    ],
+    "synergistic": [
+      154
+    ],
+    "integration": [
+      155
+    ],
+    "between": [
+      156
+    ],
+    "problem-focused": [
+      157
+    ],
+    "coping": [
+      158
+    ],
+    "training": [
+      159
+    ],
+    "(secondary": [
+      160
+    ],
+    "intervention)": [
+      161,
+      167
+    ],
+    "assistance": [
+      164
+    ],
+    "programs/counseling": [
+      165
+    ],
+    "(tertiary": [
+      166
+    ],
+    "significantly": [
+      168
+    ],
+    "restores": [
+      169
+    ],
+    "task": [
+      170
+    ],
+    "performance": [
+      171,
+      194
+    ],
+    "mitigates": [
+      173
+    ],
+    "burnout": [
+      174,
+      431
+    ],
+    "by": [
+      175
+    ],
+    "up": [
+      176
+    ],
+    "38%.": [
+      178,
+      433
+    ],
+    "study": [
+      180
+    ],
+    "establishes": [
+      181
+    ],
+    "an": [
+      182
+    ],
+    "integrative": [
+      183
+    ],
+    "conceptual": [
+      184
+    ],
+    "taxonomy": [
+      185
+    ],
+    "guide": [
+      187
+    ],
+    "mental": [
+      189,
+      449
+    ],
+    "health": [
+      190
+    ],
+    "policies": [
+      191
+    ],
+    "enhancement.": [
+      195
+    ],
+    "Keyword:": [
+      196
+    ],
+    "occupational": [
+      197
+    ],
+    "stress;": [
+      198
+    ],
+    "interventions;": [
+      203
+    ],
+    "burnout;": [
+      204,
+      465
+    ],
+    "performance;": [
+      206
+    ],
+    "2020;": [
+      208,
+      469
+    ],
+    "systematic": [
+      209,
+      470
+    ],
+    "literature": [
+      210,
+      471
+    ],
+    "review.": [
+      211,
+      472
+    ],
+    "Abstrak:": [
+      212
+    ],
+    "Stres": [
+      213
+    ],
+    "kerja": [
+      214,
+      287,
+      360,
+      375,
+      392,
+      442
+    ],
+    "(occupational": [
+      215
+    ],
+    "stress)": [
+      216
+    ],
+    "telah": [
+      217
+    ],
+    "berkembang": [
+      218
+    ],
+    "menjadi": [
+      219
+    ],
+    "ancaman": [
+      220
+    ],
+    "psikososial": [
+      221
+    ],
+    "utama": [
+      222
+    ],
+    "yang": [
+      223,
+      254,
+      330,
+      385,
+      398
+    ],
+    "mereduksi": [
+      224,
+      430
+    ],
+    "produktivitas,": [
+      225
+    ],
+    "meningkatkan": [
+      226
+    ],
+    "angka": [
+      227
+    ],
+    "kejenuhan": [
+      228
+    ],
+    "(burnout),": [
+      229
+    ],
+    "dan": [
+      230,
+      247,
+      256,
+      273,
+      288,
+      322,
+      341,
+      369,
+      390,
+      415,
+      429,
+      450
+    ],
+    "memicu": [
+      231
+    ],
+    "intensi": [
+      232
+    ],
+    "pengunduran": [
+      233
+    ],
+    "diri": [
+      234
+    ],
+    "karyawan": [
+      235
+    ],
+    "di": [
+      236,
+      378,
+      453
+    ],
+    "berbagai": [
+      237
+    ],
+    "sektor": [
+      238
+    ],
+    "industri": [
+      239
+    ],
+    "modern.": [
+      240
+    ],
+    "Kompleksitas": [
+      241
+    ],
+    "tuntutan": [
+      242
+    ],
+    "kerja,": [
+      243
+    ],
+    "akselerasi": [
+      244
+    ],
+    "transformasi": [
+      245
+    ],
+    "digital,": [
+      246
+    ],
+    "restrukturisasi": [
+      248
+    ],
+    "operasional": [
+      249
+    ],
+    "memerlukan": [
+      250
+    ],
+    "pendekatan": [
+      251
+    ],
+    "manajemen": [
+      252,
+      292,
+      440,
+      463
+    ],
+    "stres": [
+      253,
+      286,
+      293,
+      374,
+      441,
+      458
+    ],
+    "terstruktur": [
+      255
+    ],
+    "berbasis": [
+      257,
+      411
+    ],
+    "bukti": [
+      258,
+      277
+    ],
+    "(evidence-based).": [
+      259
+    ],
+    "Tinjauan": [
+      260
+    ],
+    "literatur": [
+      261
+    ],
+    "sistematis": [
+      262
+    ],
+    "(Systematic": [
+      263
+    ],
+    "-": [
+      266
+    ],
+    "SLR)": [
+      267
+    ],
+    "ini": [
+      268,
+      435
+    ],
+    "bertujuan": [
+      269
+    ],
+    "untuk": [
+      270
+    ],
+    "mengidentifikasi,": [
+      271
+    ],
+    "memetakan,": [
+      272
+    ],
+    "mensintesis": [
+      274
+    ],
+    "secara": [
+      275,
+      300,
+      422
+    ],
+    "komprehensif": [
+      276
+    ],
+    "empiris": [
+      278,
+      335
+    ],
+    "lima": [
+      279
+    ],
+    "tahun": [
+      280
+    ],
+    "terakhir": [
+      281
+    ],
+    "mengenai": [
+      283
+    ],
+    "faktor-faktor": [
+      284
+    ],
+    "penyebab": [
+      285,
+      373
+    ],
+    "efektivitas": [
+      289
+    ],
+    "strategi": [
+      290
+    ],
+    "intervensi": [
+      291,
+      382,
+      447,
+      462
+    ],
+    "bertingkat": [
+      294
+    ],
+    "dalam": [
+      295,
+      401
+    ],
+    "organisasi.": [
+      296,
+      455
+    ],
+    "Penelusuran": [
+      297
+    ],
+    "kepustakaan": [
+      298
+    ],
+    "dilakukan": [
+      299
+    ],
+    "rigor": [
+      301
+    ],
+    "mengikuti": [
+      302
+    ],
+    "protokol": [
+      303
+    ],
+    "Preferred": [
+      304
+    ],
+    "Reporting": [
+      305
+    ],
+    "Items": [
+      306
+    ],
+    "for": [
+      307
+    ],
+    "Reviews": [
+      309
+    ],
+    "Meta-Analyses": [
+      311
+    ],
+    "(PRISMA)": [
+      312
+    ],
+    "melalui": [
+      314
+    ],
+    "pangkalan": [
+      315
+    ],
+    "data": [
+      316
+    ],
+    "terindeks": [
+      317
+    ],
+    "repositori": [
+      323
+    ],
+    "ilmiah": [
+      324
+    ],
+    "bereputasi.": [
+      325
+    ],
+    "Dari": [
+      326
+    ],
+    "rekod": [
+      328
+    ],
+    "awal": [
+      329
+    ],
+    "teridentifikasi,": [
+      331
+    ],
+    "sebanyak": [
+      332
+    ],
+    "artikel": [
+      334
+    ],
+    "terpilih": [
+      336
+    ],
+    "memenuhi": [
+      337
+    ],
+    "seluruh": [
+      338
+    ],
+    "kriteria": [
+      339
+    ],
+    "kelayakan": [
+      340
+    ],
+    "dinilai": [
+      342
+    ],
+    "kualitas": [
+      343
+    ],
+    "metodologinya": [
+      344
+    ],
+    "menggunakan": [
+      345
+    ],
+    "instrumen": [
+      346
+    ],
+    "(JBI).": [
+      350
+    ],
+    "Hasil": [
+      351
+    ],
+    "sintesis": [
+      352
+    ],
+    "tematik": [
+      353
+    ],
+    "mengungkapkan": [
+      354
+    ],
+    "tiga": [
+      355
+    ],
+    "temuan": [
+      356
+    ],
+    "utama:": [
+      357
+    ],
+    "beban": [
+      359
+    ],
+    "kuantitatif": [
+      361
+    ],
+    "berlebih": [
+      362
+    ],
+    "(work": [
+      363
+    ],
+    "overload),": [
+      364
+    ],
+    "ambiguitas": [
+      365
+    ],
+    "peran": [
+      366
+    ],
+    "(role": [
+      367
+    ],
+    "ambiguity),": [
+      368
+    ],
+    "merupakan": [
+      371
+    ],
+    "determinan": [
+      372
+    ],
+    "paling": [
+      376,
+      399
+    ],
+    "dominan": [
+      377
+    ],
+    "tempat": [
+      379
+    ],
+    "kerja;": [
+      380,
+      459
+    ],
+    "tingkat": [
+      383
+    ],
+    "primer": [
+      384
+    ],
+    "berfokus": [
+      386
+    ],
+    "pada": [
+      387
+    ],
+    "redesain": [
+      388
+    ],
+    "pekerjaan": [
+      389
+    ],
+    "otonomi": [
+      391
+    ],
+    "memberikan": [
+      393
+    ],
+    "dampak": [
+      394
+    ],
+    "protektif": [
+      395
+    ],
+    "jangka": [
+      396
+    ],
+    "panjang": [
+      397
+    ],
+    "berkelanjutan": [
+      400
+    ],
+    "mencegah": [
+      402
+    ],
+    "distres;": [
+      403
+    ],
+    "serta": [
+      404
+    ],
+    "kombinasi": [
+      406
+    ],
+    "sinergis": [
+      407
+    ],
+    "antara": [
+      408
+    ],
+    "pelatihan": [
+      409
+    ],
+    "koping": [
+      410
+    ],
+    "masalah": [
+      412
+    ],
+    "(intervensi": [
+      413,
+      419
+    ],
+    "sekunder)": [
+      414
+    ],
+    "program": [
+      416
+    ],
+    "asistensi": [
+      417
+    ],
+    "karyawan/konseling": [
+      418
+    ],
+    "tersier)": [
+      420
+    ],
+    "terbukti": [
+      421
+    ],
+    "signifikan": [
+      423
+    ],
+    "memulihkan": [
+      424
+    ],
+    "performa": [
+      425
+    ],
+    "tugas": [
+      426
+    ],
+    "(task": [
+      427
+    ],
+    "performance)": [
+      428
+    ],
+    "hingga": [
+      432
+    ],
+    "Studi": [
+      434
+    ],
+    "merumuskan": [
+      436
+    ],
+    "taksonomi": [
+      437
+    ],
+    "konseptual": [
+      438
+    ],
+    "integratif": [
+      439
+    ],
+    "guna": [
+      443
+    ],
+    "memandu": [
+      444
+    ],
+    "perancangan": [
+      445
+    ],
+    "kebijakan": [
+      446
+    ],
+    "kesehatan": [
+      448
+    ],
+    "peningkatan": [
+      451
+    ],
+    "kinerja": [
+      452,
+      466
+    ],
+    "lingkungan": [
+      454
+    ],
+    "Kata": [
+      456
+    ],
+    "kunci:": [
+      457
+    ],
+    "anteseden": [
+      460
+    ],
+    "stresor;": [
+      461
+    ],
+    "stres;": [
+      464
+    ],
+    "karyawan;": [
+      467
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-21T0506Z",
+    "discovered_on": "2026-12-21",
+    "source": "openalex",
+    "facet": "F3",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22techno-unreliability%22+OR+%22techno-complexity%22+OR+%22technology+hassles%22+OR+%22technical+difficulties%22+OR+%22technical+problems%22+OR+%22enterprise+software%22+OR+%22IT+support%22+OR+technostress+OR+%22technische+St%C3%B6rungen%22+OR+%22IT-Support%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-12-07%2Cto_publication_date%3A2026-12-21%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "met",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "unclear"
+    },
+    "facets": [
+      "F3"
+    ],
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Recommend rejection",
+    "reason": "This systematic review covers general occupational stress: its causes (work overload, role ambiguity and technostress) and multilevel stress management interventions. Technostress is only one of several stressors it names. The digital lever criterion, which screening left unclear, tips the decision. The problem under study is occupational stress in general, not a property of the provided digital workplace. By the remedy test, the remedies it reports are job redesign, schedule flexibility, coping training and employee assistance or counselling programmes. All of these lie in work design, HR measures and individual coping, which the scope places outside the digital workplace. The abstract does not examine tool reliability, usability, complexity or enablement. Caution on cultural cohort: the review searched an Indonesian database (Garuda) and is written in Indonesian and English. The abstract does not state the regions of the 28 included studies, so a non-Western cohort is possible. This is not a ground for rejection."
+  },
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

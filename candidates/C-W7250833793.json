@@ -1,0 +1,652 @@
+{
+  "id": "C-W7250833793",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7250833793",
+  "title": "Hybrid Working and The Reconfiguration of Organisational Culture in A South African FMCG Company",
+  "authors": [
+    "Nolwazi Zamandulo Chauke",
+    "Cecile Gerwel Proches",
+    "MacDonald Kanyangale",
+    "Admire Mthombeni"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-12",
+  "type": "article",
+  "language": "en",
+  "doi": "10.52131/irasd-jom.2026.v8i4.3245",
+  "url": "https://doi.org/10.52131/irasd-jom.2026.v8i4.3245",
+  "found_on": "iRASD Journal of Management",
+  "abstract_inverted_index": {
+    "The": [
+      0,
+      90,
+      112,
+      151,
+      181,
+      205
+    ],
+    "rapid": [
+      1
+    ],
+    "adoption": [
+      2,
+      182
+    ],
+    "of": [
+      3,
+      46,
+      58,
+      83,
+      153,
+      183,
+      194,
+      224
+    ],
+    "hybrid": [
+      4,
+      28,
+      60,
+      73,
+      95,
+      158,
+      185,
+      218,
+      226,
+      252
+    ],
+    "working": [
+      5,
+      96
+    ],
+    "approach": [
+      6,
+      118
+    ],
+    "after": [
+      7
+    ],
+    "the": [
+      8,
+      14,
+      27,
+      44,
+      59,
+      81,
+      94,
+      135,
+      154,
+      192,
+      242,
+      246
+    ],
+    "COVID-19": [
+      9
+    ],
+    "pandemic": [
+      10
+    ],
+    "fundamentally": [
+      11
+    ],
+    "reshaped": [
+      12
+    ],
+    "how": [
+      13,
+      71,
+      93
+    ],
+    "business": [
+      15
+    ],
+    "community": [
+      16
+    ],
+    "and": [
+      17,
+      21,
+      34,
+      50,
+      173,
+      178,
+      199,
+      237,
+      263,
+      269
+    ],
+    "organisations": [
+      18
+    ],
+    "arrange": [
+      19
+    ],
+    "work": [
+      20,
+      29,
+      61,
+      74,
+      159,
+      186,
+      219,
+      227,
+      253
+    ],
+    "sustain": [
+      22
+    ],
+    "organisational": [
+      23,
+      47,
+      78,
+      100,
+      167,
+      203,
+      209,
+      214
+    ],
+    "culture.": [
+      24,
+      204
+    ],
+    "Even": [
+      25
+    ],
+    "though": [
+      26
+    ],
+    "arrangement": [
+      30,
+      97
+    ],
+    "brought": [
+      31
+    ],
+    "increased": [
+      32,
+      171
+    ],
+    "flexibility": [
+      33
+    ],
+    "employee": [
+      35,
+      270
+    ],
+    "autonomy,": [
+      36
+    ],
+    "it": [
+      37
+    ],
+    "has": [
+      38,
+      69,
+      98,
+      188
+    ],
+    "also": [
+      39,
+      189
+    ],
+    "presented": [
+      40
+    ],
+    "new": [
+      41
+    ],
+    "challenges": [
+      42
+    ],
+    "for": [
+      43
+    ],
+    "maintenance": [
+      45
+    ],
+    "values,": [
+      48
+    ],
+    "collaboration": [
+      49,
+      179,
+      267
+    ],
+    "social": [
+      51
+    ],
+    "cohesion.": [
+      52
+    ],
+    "Although": [
+      53
+    ],
+    "there": [
+      54,
+      63
+    ],
+    "is": [
+      55
+    ],
+    "growing": [
+      56
+    ],
+    "practice": [
+      57
+    ],
+    "model,": [
+      62
+    ],
+    "remains": [
+      64,
+      211
+    ],
+    "limited": [
+      65
+    ],
+    "empirical": [
+      66
+    ],
+    "evidence": [
+      67
+    ],
+    "that": [
+      68,
+      157,
+      208,
+      245
+    ],
+    "explored": [
+      70
+    ],
+    "such": [
+      72,
+      86,
+      241
+    ],
+    "practices": [
+      75
+    ],
+    "have": [
+      76,
+      161
+    ],
+    "influenced": [
+      77
+    ],
+    "culture": [
+      79,
+      101,
+      168,
+      210
+    ],
+    "in": [
+      80,
+      216,
+      265
+    ],
+    "context": [
+      82
+    ],
+    "developing": [
+      84
+    ],
+    "countries": [
+      85
+    ],
+    "as": [
+      87
+    ],
+    "South": [
+      88,
+      104
+    ],
+    "Africa.": [
+      89
+    ],
+    "study": [
+      91,
+      113,
+      155,
+      206,
+      243
+    ],
+    "investigated": [
+      92
+    ],
+    "affected": [
+      99
+    ],
+    "within": [
+      102,
+      134
+    ],
+    "a": [
+      103,
+      115,
+      164,
+      184,
+      195,
+      200,
+      212,
+      217,
+      225
+    ],
+    "African": [
+      105
+    ],
+    "fast": [
+      106
+    ],
+    "moving": [
+      107
+    ],
+    "consumer": [
+      108
+    ],
+    "goods": [
+      109
+    ],
+    "(FMCG)": [
+      110
+    ],
+    "company.": [
+      111,
+      138
+    ],
+    "adopted": [
+      114
+    ],
+    "qualitative": [
+      116
+    ],
+    "research": [
+      117,
+      122
+    ],
+    "with": [
+      119
+    ],
+    "an": [
+      120,
+      170
+    ],
+    "interpretivist": [
+      121
+    ],
+    "philosophy.": [
+      123
+    ],
+    "Purposive": [
+      124
+    ],
+    "sampling": [
+      125
+    ],
+    "technique": [
+      126
+    ],
+    "was": [
+      127,
+      147
+    ],
+    "used": [
+      128,
+      142
+    ],
+    "to": [
+      129,
+      143,
+      166,
+      191
+    ],
+    "select": [
+      130
+    ],
+    "15": [
+      131
+    ],
+    "senior": [
+      132
+    ],
+    "managers": [
+      133
+    ],
+    "selected": [
+      136
+    ],
+    "FMCG": [
+      137,
+      247
+    ],
+    "Semi-structured": [
+      139
+    ],
+    "interviews": [
+      140
+    ],
+    "were": [
+      141
+    ],
+    "gather": [
+      144
+    ],
+    "data": [
+      145
+    ],
+    "which": [
+      146
+    ],
+    "then": [
+      148
+    ],
+    "thematically": [
+      149
+    ],
+    "analysed.": [
+      150
+    ],
+    "results": [
+      152
+    ],
+    "revealed": [
+      156
+    ],
+    "arrangements": [
+      160
+    ],
+    "significantly": [
+      162
+    ],
+    "made": [
+      163
+    ],
+    "reconfiguration": [
+      165
+    ],
+    "through": [
+      169
+    ],
+    "dependence": [
+      172
+    ],
+    "reliance": [
+      174
+    ],
+    "on": [
+      175,
+      230
+    ],
+    "digital": [
+      176,
+      266
+    ],
+    "communication": [
+      177
+    ],
+    "tools.": [
+      180
+    ],
+    "environment": [
+      187
+    ],
+    "led": [
+      190
+    ],
+    "emergence": [
+      193
+    ],
+    "digitally": [
+      196
+    ],
+    "mediated,": [
+      197
+    ],
+    "intentional": [
+      198
+    ],
+    "human": [
+      201
+    ],
+    "centred": [
+      202
+    ],
+    "concluded": [
+      207
+    ],
+    "critical": [
+      213
+    ],
+    "resource": [
+      215
+    ],
+    "set": [
+      220
+    ],
+    "up.": [
+      221
+    ],
+    "However,": [
+      222
+    ],
+    "sustainability": [
+      223
+    ],
+    "model": [
+      228
+    ],
+    "depends": [
+      229
+    ],
+    "deliberate": [
+      231
+    ],
+    "cultural": [
+      232
+    ],
+    "management": [
+      233
+    ],
+    "rather": [
+      234
+    ],
+    "than": [
+      235
+    ],
+    "geographical": [
+      236
+    ],
+    "physical": [
+      238
+    ],
+    "proximity.": [
+      239
+    ],
+    "As": [
+      240
+    ],
+    "recommended": [
+      244
+    ],
+    "organisation": [
+      248
+    ],
+    "should": [
+      249
+    ],
+    "develop": [
+      250
+    ],
+    "formal": [
+      251
+    ],
+    "policies,": [
+      254
+    ],
+    "strengthen": [
+      255
+    ],
+    "leadership": [
+      256
+    ],
+    "communication,": [
+      257
+    ],
+    "strategically": [
+      258
+    ],
+    "utilise": [
+      259
+    ],
+    "structured": [
+      260
+    ],
+    "office": [
+      261
+    ],
+    "attendance,": [
+      262
+    ],
+    "invest": [
+      264
+    ],
+    "technologies": [
+      268
+    ],
+    "well-being": [
+      271
+    ],
+    "initiatives.": [
+      272
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-21T0506Z",
+    "discovered_on": "2026-12-21",
+    "source": "openalex",
+    "facet": "F4",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22information+overload%22+OR+%22techno-overload%22+OR+%22techno-invasion%22+OR+%22virtual+meetings%22+OR+videoconferencing+OR+%22digital+interruptions%22+OR+%22constant+connectivity%22+OR+%22digital+fatigue%22+OR+%22collaboration+tools%22+OR+Informations%C3%BCberflutung+OR+%22virtuelle+Meetings%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-12-07%2Cto_publication_date%3A2026-12-21%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "met",
+      "facet": "unclear",
+      "impact": "not_met",
+      "digital_lever": "not_met"
+    },
+    "facets": [
+      "F4"
+    ],
+    "exclusion_signals": [],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

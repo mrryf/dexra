@@ -1,0 +1,486 @@
+{
+  "id": "C-W7252695866",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7252695866",
+  "title": "Human-Centered Digital Transformation: A Socio-Technical Literature Review of Opportunities, Tensions, and Organizational Design Principles",
+  "authors": [
+    "Julian Hammerath"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-17",
+  "type": "article",
+  "language": "en",
+  "doi": "10.51137/wrp.ijcod.1614",
+  "url": "https://doi.org/10.51137/wrp.ijcod.1614",
+  "found_on": "International Journal of Coaching and Organizational Development",
+  "abstract_inverted_index": {
+    "Digital": [
+      0,
+      155
+    ],
+    "transformation": [
+      1,
+      156
+    ],
+    "reshapes": [
+      2
+    ],
+    "not": [
+      3
+    ],
+    "only": [
+      4
+    ],
+    "technologies": [
+      5
+    ],
+    "and": [
+      6,
+      15,
+      24,
+      42,
+      51,
+      72,
+      85,
+      92,
+      95,
+      108,
+      132,
+      147
+    ],
+    "processes": [
+      7
+    ],
+    "but": [
+      8
+    ],
+    "also": [
+      9
+    ],
+    "employees’": [
+      10
+    ],
+    "autonomy,": [
+      11
+    ],
+    "competencies,": [
+      12
+    ],
+    "social": [
+      13
+    ],
+    "relations,": [
+      14
+    ],
+    "organizational": [
+      16,
+      52,
+      93,
+      109,
+      116
+    ],
+    "conditions.": [
+      17
+    ],
+    "This": [
+      18
+    ],
+    "literature": [
+      19,
+      40
+    ],
+    "review": [
+      20,
+      119
+    ],
+    "examines": [
+      21
+    ],
+    "opportunities,": [
+      22
+    ],
+    "challenges,": [
+      23
+    ],
+    "structural": [
+      25
+    ],
+    "tensions": [
+      26
+    ],
+    "of": [
+      27,
+      33,
+      70,
+      102,
+      111,
+      139
+    ],
+    "digital": [
+      28,
+      112
+    ],
+    "work": [
+      29,
+      113
+    ],
+    "through": [
+      30
+    ],
+    "the": [
+      31,
+      46,
+      100,
+      105,
+      118,
+      137
+    ],
+    "lens": [
+      32
+    ],
+    "socio-technical": [
+      34,
+      163
+    ],
+    "systems": [
+      35
+    ],
+    "theory.": [
+      36
+    ],
+    "A": [
+      37
+    ],
+    "qualitative,": [
+      38
+    ],
+    "PRISMA-oriented": [
+      39
+    ],
+    "search": [
+      41
+    ],
+    "deductive-inductive": [
+      43
+    ],
+    "synthesis": [
+      44
+    ],
+    "structure": [
+      45
+    ],
+    "findings": [
+      47,
+      98
+    ],
+    "across": [
+      48
+    ],
+    "human,": [
+      49
+    ],
+    "technological,": [
+      50
+    ],
+    "dimensions.": [
+      53
+    ],
+    "The": [
+      54,
+      97
+    ],
+    "analysis": [
+      55
+    ],
+    "identifies": [
+      56
+    ],
+    "four": [
+      57
+    ],
+    "recurring": [
+      58
+    ],
+    "tensions:": [
+      59
+    ],
+    "autonomy": [
+      60
+    ],
+    "versus": [
+      61,
+      64,
+      68,
+      74
+    ],
+    "control,": [
+      62
+    ],
+    "flexibility": [
+      63
+    ],
+    "boundary": [
+      65
+    ],
+    "erosion,": [
+      66
+    ],
+    "efficiency": [
+      67
+    ],
+    "quality": [
+      69,
+      138
+    ],
+    "work,": [
+      71
+    ],
+    "transparency": [
+      73
+    ],
+    "surveillance.": [
+      75
+    ],
+    "Four": [
+      76
+    ],
+    "interrelated": [
+      77
+    ],
+    "design": [
+      78,
+      164
+    ],
+    "principles": [
+      79
+    ],
+    "are": [
+      80
+    ],
+    "derived:": [
+      81
+    ],
+    "employee": [
+      82
+    ],
+    "participation,": [
+      83
+    ],
+    "meaningful": [
+      84
+    ],
+    "holistic": [
+      86
+    ],
+    "task": [
+      87
+    ],
+    "design,": [
+      88
+    ],
+    "health-supportive": [
+      89
+    ],
+    "working": [
+      90
+    ],
+    "conditions,": [
+      91
+    ],
+    "learning": [
+      94
+    ],
+    "resilience.": [
+      96
+    ],
+    "underline": [
+      99
+    ],
+    "importance": [
+      101
+    ],
+    "jointly": [
+      103
+    ],
+    "designing": [
+      104
+    ],
+    "social,": [
+      106
+    ],
+    "technical,": [
+      107
+    ],
+    "elements": [
+      110
+    ],
+    "systems.": [
+      114
+    ],
+    "For": [
+      115
+    ],
+    "development,": [
+      117,
+      146
+    ],
+    "offers": [
+      120
+    ],
+    "a": [
+      121,
+      168
+    ],
+    "conceptual": [
+      122
+    ],
+    "framework": [
+      123
+    ],
+    "for": [
+      124
+    ],
+    "diagnosing": [
+      125
+    ],
+    "tensions,": [
+      126
+    ],
+    "engaging": [
+      127
+    ],
+    "employees": [
+      128
+    ],
+    "in": [
+      129,
+      143
+    ],
+    "technology-related": [
+      130
+    ],
+    "change,": [
+      131
+    ],
+    "aligning": [
+      133
+    ],
+    "performance": [
+      134
+    ],
+    "objectives": [
+      135
+    ],
+    "with": [
+      136
+    ],
+    "work.": [
+      140
+    ],
+    "Illustrative": [
+      141
+    ],
+    "applications": [
+      142
+    ],
+    "coaching,": [
+      144
+    ],
+    "leadership": [
+      145
+    ],
+    "participatory": [
+      148
+    ],
+    "change": [
+      149
+    ],
+    "interventions": [
+      150
+    ],
+    "extend": [
+      151
+    ],
+    "its": [
+      152
+    ],
+    "practical": [
+      153
+    ],
+    "scope.": [
+      154
+    ],
+    "is": [
+      157
+    ],
+    "thus": [
+      158
+    ],
+    "understood": [
+      159
+    ],
+    "as": [
+      160
+    ],
+    "an": [
+      161
+    ],
+    "ongoing": [
+      162
+    ],
+    "process": [
+      165
+    ],
+    "rather": [
+      166
+    ],
+    "than": [
+      167
+    ],
+    "solely": [
+      169
+    ],
+    "technical": [
+      170
+    ],
+    "implementation": [
+      171
+    ],
+    "task.": [
+      172
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-21T0506Z",
+    "discovered_on": "2026-12-21",
+    "source": "openalex",
+    "facet": "F1",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22digital+workplace%22+OR+%22digital+work%22+OR+%22digitalization+of+work%22+OR+%22workplace+digitalization%22+OR+%22workplace+digitization%22+OR+%22digital+employee+experience%22+OR+%22digitaler+Arbeitsplatz%22+OR+%22digitale+Arbeit%22+OR+%22Digitalisierung+der+Arbeit%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-12-07%2Cto_publication_date%3A2026-12-21%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "met",
+      "facet": "met",
+      "impact": "unclear",
+      "digital_lever": "unclear"
+    },
+    "facets": [
+      "F1"
+    ],
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Recommend rejection",
+    "reason": "This conceptual literature review uses socio-technical systems theory to look at digital transformation and digital work in general. It identifies four tensions: autonomy versus control, flexibility versus boundary erosion, efficiency versus work quality, and transparency versus surveillance. From these it derives four design principles. The criterion that tips the recommendation is digital_lever, which screening left unclear. Under the remedy test, the remedies the review proposes are all organisational. They are employee participation, holistic task design, health-supportive working conditions, organisational learning, and coaching, leadership development and participatory change interventions. None is a more reliable, simpler or better-enabled tool or infrastructure, so a remedy would lie in work design, management and organisational development and not in the provided digital workplace. Two of the tensions, control versus autonomy and transparency versus surveillance, also touch the excluded areas of monitoring and remote or flexible work as a form of work. The abstract gives no population details or sample, and no caution applies."
+  },
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

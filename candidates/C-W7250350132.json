@@ -1,0 +1,567 @@
+{
+  "id": "C-W7250350132",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7250350132",
+  "title": "Designing AI rollouts that don’t exhaust people: an HR playbook",
+  "authors": [
+    "Muskan Madaan",
+    "Shivani Kapoor"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-15",
+  "type": "article",
+  "language": "en",
+  "doi": "10.1108/shr-10-2026-0145",
+  "url": "https://doi.org/10.1108/shr-10-2026-0145",
+  "found_on": "Strategic HR Review",
+  "abstract_inverted_index": {
+    "Purpose": [
+      0
+    ],
+    "This": [
+      1,
+      51
+    ],
+    "paper": [
+      2,
+      205
+    ],
+    "aims": [
+      3
+    ],
+    "to": [
+      4,
+      21,
+      85,
+      150,
+      168,
+      182
+    ],
+    "show": [
+      5,
+      169
+    ],
+    "how": [
+      6,
+      23
+    ],
+    "human": [
+      7
+    ],
+    "resources": [
+      8,
+      135
+    ],
+    "professionals": [
+      9,
+      136
+    ],
+    "can": [
+      10,
+      121,
+      126,
+      137,
+      161,
+      200,
+      211
+    ],
+    "prevent": [
+      11,
+      202
+    ],
+    "mental": [
+      12
+    ],
+    "exhaustion": [
+      13,
+      33,
+      195
+    ],
+    "during": [
+      14,
+      79
+    ],
+    "artificial": [
+      15
+    ],
+    "intelligence": [
+      16
+    ],
+    "(AI)": [
+      17
+    ],
+    "adoption": [
+      18,
+      81,
+      111
+    ],
+    "by": [
+      19
+    ],
+    "helping": [
+      20
+    ],
+    "plan": [
+      22,
+      181
+    ],
+    "the": [
+      24,
+      59,
+      89,
+      107,
+      115,
+      130
+    ],
+    "AI": [
+      25,
+      80,
+      110,
+      158,
+      215
+    ],
+    "tool": [
+      26
+    ],
+    "is": [
+      27,
+      34,
+      52,
+      82,
+      174
+    ],
+    "rolled": [
+      28
+    ],
+    "out.": [
+      29
+    ],
+    "It": [
+      30,
+      56
+    ],
+    "argues": [
+      31
+    ],
+    "that": [
+      32
+    ],
+    "largely": [
+      35
+    ],
+    "a": [
+      36,
+      53,
+      71,
+      97,
+      139,
+      164,
+      178
+    ],
+    "design": [
+      37
+    ],
+    "problem": [
+      38
+    ],
+    "and": [
+      39,
+      63,
+      67,
+      96,
+      148,
+      177
+    ],
+    "does": [
+      40
+    ],
+    "not": [
+      41
+    ],
+    "mainly": [
+      42
+    ],
+    "come": [
+      43
+    ],
+    "from": [
+      44
+    ],
+    "lack": [
+      45
+    ],
+    "of": [
+      46,
+      88,
+      100,
+      109,
+      141,
+      156,
+      191
+    ],
+    "resilience": [
+      47
+    ],
+    "in": [
+      48,
+      216
+    ],
+    "employees.": [
+      49
+    ],
+    "Design/methodology/approach": [
+      50
+    ],
+    "practitioner": [
+      54
+    ],
+    "paper.": [
+      55
+    ],
+    "draws": [
+      57
+    ],
+    "on": [
+      58,
+      65
+    ],
+    "Job": [
+      60
+    ],
+    "Demands-Resources": [
+      61
+    ],
+    "model": [
+      62
+    ],
+    "research": [
+      64
+    ],
+    "technostress,": [
+      66
+    ],
+    "turns": [
+      68
+    ],
+    "them": [
+      69,
+      184
+    ],
+    "into": [
+      70
+    ],
+    "four-step": [
+      72
+    ],
+    "playbook": [
+      73
+    ],
+    "for": [
+      74
+    ],
+    "HR": [
+      75,
+      199
+    ],
+    "teams.": [
+      76
+    ],
+    "Findings": [
+      77
+    ],
+    "Exhaustion": [
+      78,
+      102
+    ],
+    "mostly": [
+      83
+    ],
+    "linked": [
+      84
+    ],
+    "three": [
+      86
+    ],
+    "features": [
+      87,
+      120
+    ],
+    "rollout,": [
+      90
+    ],
+    "namely": [
+      91,
+      144
+    ],
+    "learning": [
+      92
+    ],
+    "load,": [
+      93
+    ],
+    "unclear": [
+      94
+    ],
+    "roles": [
+      95
+    ],
+    "faster": [
+      98,
+      113
+    ],
+    "pace": [
+      99
+    ],
+    "work.": [
+      101
+    ],
+    "builds": [
+      103
+    ],
+    "among": [
+      104
+    ],
+    "employees": [
+      105
+    ],
+    "when": [
+      106,
+      213
+    ],
+    "demands": [
+      108
+    ],
+    "grow": [
+      112
+    ],
+    "than": [
+      114
+    ],
+    "support": [
+      116,
+      147
+    ],
+    "people": [
+      117,
+      152
+    ],
+    "receive.": [
+      118
+    ],
+    "These": [
+      119
+    ],
+    "be": [
+      122,
+      127
+    ],
+    "predicted,": [
+      123
+    ],
+    "so": [
+      124
+    ],
+    "they": [
+      125,
+      210
+    ],
+    "managed": [
+      128
+    ],
+    "before": [
+      129
+    ],
+    "launch.": [
+      131
+    ],
+    "Practical": [
+      132
+    ],
+    "implications": [
+      133
+    ],
+    "Human": [
+      134
+    ],
+    "use": [
+      138,
+      163,
+      212
+    ],
+    "cycle": [
+      140
+    ],
+    "four": [
+      142
+    ],
+    "steps,": [
+      143
+    ],
+    "diagnose,": [
+      145
+    ],
+    "design,": [
+      146
+    ],
+    "measure,": [
+      149
+    ],
+    "protect": [
+      151
+    ],
+    "at": [
+      153
+    ],
+    "each": [
+      154
+    ],
+    "phase": [
+      155
+    ],
+    "an": [
+      157
+    ],
+    "rollout.": [
+      159
+    ],
+    "They": [
+      160
+    ],
+    "also": [
+      162
+    ],
+    "few": [
+      165
+    ],
+    "simple": [
+      166
+    ],
+    "measures": [
+      167
+    ],
+    "leaders": [
+      170
+    ],
+    "why": [
+      171
+    ],
+    "this": [
+      172
+    ],
+    "work": [
+      173
+    ],
+    "worth": [
+      175
+    ],
+    "doing": [
+      176
+    ],
+    "short": [
+      179
+    ],
+    "action": [
+      180
+    ],
+    "help": [
+      183,
+      201
+    ],
+    "get": [
+      185
+    ],
+    "started": [
+      186
+    ],
+    "right": [
+      187
+    ],
+    "away.": [
+      188
+    ],
+    "Originality/value": [
+      189
+    ],
+    "Instead": [
+      190
+    ],
+    "dealing": [
+      192
+    ],
+    "with": [
+      193
+    ],
+    "AI-related": [
+      194
+    ],
+    "after": [
+      196
+    ],
+    "it": [
+      197
+    ],
+    "happens,": [
+      198
+    ],
+    "it.": [
+      203
+    ],
+    "The": [
+      204
+    ],
+    "gives": [
+      206
+    ],
+    "practitioners": [
+      207
+    ],
+    "one": [
+      208
+    ],
+    "framework": [
+      209
+    ],
+    "introducing": [
+      214
+    ],
+    "their": [
+      217
+    ],
+    "organisations.": [
+      218
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-21T0506Z",
+    "discovered_on": "2026-12-21",
+    "source": "openalex",
+    "facet": "F3",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22techno-unreliability%22+OR+%22techno-complexity%22+OR+%22technology+hassles%22+OR+%22technical+difficulties%22+OR+%22technical+problems%22+OR+%22enterprise+software%22+OR+%22IT+support%22+OR+technostress+OR+%22technische+St%C3%B6rungen%22+OR+%22IT-Support%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-12-07%2Cto_publication_date%3A2026-12-21%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "met",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "unclear"
+    },
+    "facets": [
+      "F1"
+    ],
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Recommend rejection",
+    "reason": "The paper is a practitioner playbook for HR teams on planning AI rollouts so that employees do not become mentally exhausted. It draws on the Job Demands-Resources model and technostress research. Work context, facet and impact are met. The digital_lever criterion, which screening left unclear, tips the result. The causes it names are learning load, unclear roles and a faster pace of work. Two of these, unclear roles and work pace, are work design and organisational causes, not properties of the tools. Learning load is the only one near enablement. The remedy test puts the remedy in how HR and the organisation plan, support and measure the rollout (an HR measure, in a diagnose, design, support and measure cycle). It does not put it in more reliable, simpler or better-supported tools, so the candidate lies outside the scope. No caution applies: the abstract names no sample, so there is no cultural cohort, single-industry or narrow-evidence concern. The abstract also describes a conceptual practitioner framework, not an empirical study, review or theory contribution. That is a further doubt, though the remedy test alone is enough."
+  },
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

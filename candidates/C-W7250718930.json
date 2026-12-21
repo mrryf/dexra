@@ -1,0 +1,435 @@
+{
+  "id": "C-W7250718930",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7250718930",
+  "title": "The Hidden Social Costs of Digitalization: Algorithmic Management, Employee Autonomy and Digital Inequality",
+  "authors": [
+    "Burçak Sarı"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-13",
+  "type": "article",
+  "language": "en",
+  "doi": "10.5281/zenodo.25139002",
+  "url": "https://doi.org/10.5281/zenodo.25139002",
+  "found_on": "Zenodo (CERN European Organization for Nuclear Research)",
+  "abstract_inverted_index": {
+    "Purpose.": [
+      0
+    ],
+    "This": [
+      1
+    ],
+    "study": [
+      2,
+      106
+    ],
+    "examines": [
+      3
+    ],
+    "the": [
+      4,
+      45,
+      50,
+      82,
+      90,
+      99
+    ],
+    "relationship": [
+      5
+    ],
+    "between": [
+      6
+    ],
+    "perceived": [
+      7
+    ],
+    "algorithmic": [
+      8,
+      67
+    ],
+    "management": [
+      9,
+      68
+    ],
+    "and": [
+      10,
+      13,
+      55,
+      103,
+      121
+    ],
+    "job": [
+      11,
+      143
+    ],
+    "autonomy,": [
+      12,
+      144
+    ],
+    "whether": [
+      14
+    ],
+    "it": [
+      15
+    ],
+    "varies": [
+      16
+    ],
+    "with": [
+      17,
+      72
+    ],
+    "workplace": [
+      18
+    ],
+    "digital": [
+      19,
+      123,
+      145
+    ],
+    "access": [
+      20,
+      53,
+      93,
+      124
+    ],
+    "disruptions.": [
+      21
+    ],
+    "Method.": [
+      22
+    ],
+    "An": [
+      23
+    ],
+    "email": [
+      24
+    ],
+    "chain": [
+      25
+    ],
+    "referral": [
+      26
+    ],
+    "survey": [
+      27
+    ],
+    "yielded": [
+      28
+    ],
+    "459": [
+      29
+    ],
+    "eligible": [
+      30
+    ],
+    "private": [
+      31
+    ],
+    "sector": [
+      32
+    ],
+    "white": [
+      33,
+      113,
+      147
+    ],
+    "collar": [
+      34,
+      114,
+      148
+    ],
+    "employees": [
+      35
+    ],
+    "in": [
+      36
+    ],
+    "Türkiye.": [
+      37
+    ],
+    "Complete": [
+      38
+    ],
+    "case": [
+      39
+    ],
+    "estimates": [
+      40
+    ],
+    "used": [
+      41
+    ],
+    "381": [
+      42
+    ],
+    "records": [
+      43
+    ],
+    "for": [
+      44,
+      49,
+      57
+    ],
+    "bivariate": [
+      46
+    ],
+    "association,": [
+      47
+    ],
+    "299": [
+      48
+    ],
+    "adjusted": [
+      51
+    ],
+    "software": [
+      52,
+      92
+    ],
+    "model,": [
+      54
+    ],
+    "263": [
+      56
+    ],
+    "a": [
+      58
+    ],
+    "joint": [
+      59,
+      83
+    ],
+    "model": [
+      60
+    ],
+    "of": [
+      61
+    ],
+    "three": [
+      62
+    ],
+    "disruption": [
+      63
+    ],
+    "types.": [
+      64
+    ],
+    "Findings.": [
+      65
+    ],
+    "Perceived": [
+      66
+    ],
+    "was": [
+      69
+    ],
+    "negatively": [
+      70
+    ],
+    "associated": [
+      71
+    ],
+    "autonomy": [
+      73
+    ],
+    "(r": [
+      74
+    ],
+    "=": [
+      75,
+      87,
+      96
+    ],
+    "−.412).": [
+      76
+    ],
+    "In": [
+      77
+    ],
+    "exploratory": [
+      78
+    ],
+    "moderation": [
+      79
+    ],
+    "analyses,": [
+      80
+    ],
+    "neither": [
+      81
+    ],
+    "omnibus": [
+      84
+    ],
+    "test": [
+      85
+    ],
+    "(p": [
+      86,
+      95
+    ],
+    ".069)": [
+      88
+    ],
+    "nor": [
+      89
+    ],
+    "Holm-adjusted": [
+      91
+    ],
+    "interaction": [
+      94
+    ],
+    ".063)": [
+      97
+    ],
+    "reached": [
+      98
+    ],
+    ".05": [
+      100
+    ],
+    "threshold.": [
+      101
+    ],
+    "Originality": [
+      102
+    ],
+    "implications.": [
+      104
+    ],
+    "The": [
+      105,
+      130
+    ],
+    "extends": [
+      107
+    ],
+    "platform": [
+      108
+    ],
+    "based": [
+      109
+    ],
+    "measurement": [
+      110
+    ],
+    "to": [
+      111
+    ],
+    "conventional": [
+      112
+    ],
+    "work,": [
+      115
+    ],
+    "distinguishes": [
+      116
+    ],
+    "exposure": [
+      117
+    ],
+    "by": [
+      118
+    ],
+    "managerial": [
+      119
+    ],
+    "function,": [
+      120
+    ],
+    "assesses": [
+      122
+    ],
+    "disruptions": [
+      125
+    ],
+    "as": [
+      126
+    ],
+    "potential": [
+      127
+    ],
+    "contextual": [
+      128
+    ],
+    "conditions.": [
+      129
+    ],
+    "cross": [
+      131
+    ],
+    "sectional": [
+      132
+    ],
+    "evidence": [
+      133
+    ],
+    "supports": [
+      134
+    ],
+    "associations": [
+      135
+    ],
+    "rather": [
+      136
+    ],
+    "than": [
+      137
+    ],
+    "causal": [
+      138
+    ],
+    "effects.": [
+      139
+    ],
+    "Keywords.": [
+      140
+    ],
+    "Algorithmic": [
+      141
+    ],
+    "management,": [
+      142
+    ],
+    "access,": [
+      146
+    ],
+    "work": [
+      149
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-21T0506Z",
+    "discovered_on": "2026-12-21",
+    "source": "openalex",
+    "facet": "F1",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22digital+workplace%22+OR+%22digital+work%22+OR+%22digitalization+of+work%22+OR+%22workplace+digitalization%22+OR+%22workplace+digitization%22+OR+%22digital+employee+experience%22+OR+%22digitaler+Arbeitsplatz%22+OR+%22digitale+Arbeit%22+OR+%22Digitalisierung+der+Arbeit%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-12-07%2Cto_publication_date%3A2026-12-21%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "met",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "not_met"
+    },
+    "facets": [
+      "F1",
+      "F3"
+    ],
+    "exclusion_signals": [],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

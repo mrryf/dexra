@@ -1,0 +1,553 @@
+{
+  "id": "C-W7250337869",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7250337869",
+  "title": "Technological social responsibility, employee’s psychological well-being and innovative performance",
+  "authors": [
+    "Jian Guo",
+    "Grichawat Lowatcharin",
+    "Peerasit Kamnuansilpa"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-11",
+  "type": "article",
+  "language": "en",
+  "doi": "10.18282/hrms260061",
+  "url": "https://doi.org/10.18282/hrms260061",
+  "found_on": "Human Resources Management and Services",
+  "abstract_inverted_index": {
+    "This": [
+      0,
+      171
+    ],
+    "conceptual": [
+      1,
+      44,
+      172
+    ],
+    "article": [
+      2,
+      41
+    ],
+    "aims": [
+      3
+    ],
+    "to": [
+      4,
+      124,
+      175
+    ],
+    "explore": [
+      5
+    ],
+    "the": [
+      6,
+      18,
+      26,
+      35,
+      48,
+      62,
+      69,
+      76,
+      79,
+      85,
+      104,
+      117,
+      143,
+      145,
+      159,
+      177,
+      182,
+      187,
+      192,
+      195,
+      204,
+      220,
+      227,
+      231
+    ],
+    "effect": [
+      7,
+      49
+    ],
+    "of": [
+      8,
+      20,
+      50,
+      81,
+      107,
+      120,
+      130,
+      149,
+      161,
+      184,
+      194,
+      206,
+      217,
+      226
+    ],
+    "technological": [
+      9
+    ],
+    "social": [
+      10,
+      163
+    ],
+    "responsibility": [
+      11,
+      164
+    ],
+    "(TSR)": [
+      12
+    ],
+    "on": [
+      13,
+      52,
+      122,
+      158,
+      203
+    ],
+    "employee": [
+      14,
+      53,
+      58
+    ],
+    "innovative": [
+      15,
+      59,
+      101,
+      126,
+      224
+    ],
+    "performance,": [
+      16,
+      127
+    ],
+    "addressing": [
+      17
+    ],
+    "lack": [
+      19
+    ],
+    "research": [
+      21,
+      140,
+      178
+    ],
+    "in": [
+      22,
+      33,
+      84,
+      89,
+      186,
+      197
+    ],
+    "this": [
+      23,
+      40,
+      210
+    ],
+    "area": [
+      24
+    ],
+    "and": [
+      25,
+      56,
+      94,
+      100,
+      136,
+      147,
+      155,
+      180,
+      223
+    ],
+    "key": [
+      27
+    ],
+    "role": [
+      28
+    ],
+    "that": [
+      29,
+      46,
+      78,
+      133,
+      137
+    ],
+    "TSR": [
+      30,
+      51,
+      150,
+      218
+    ],
+    "may": [
+      31
+    ],
+    "play": [
+      32
+    ],
+    "characterizing": [
+      34
+    ],
+    "workplace.": [
+      36
+    ],
+    "Applying": [
+      37
+    ],
+    "self-determination": [
+      38
+    ],
+    "theory,": [
+      39
+    ],
+    "develops": [
+      42
+    ],
+    "a": [
+      43,
+      90,
+      128,
+      152
+    ],
+    "framework": [
+      45,
+      74,
+      173,
+      211
+    ],
+    "analyzes": [
+      47
+    ],
+    "psychological": [
+      54,
+      65,
+      98,
+      221
+    ],
+    "well-being": [
+      55,
+      66,
+      99,
+      222
+    ],
+    "positions": [
+      57
+    ],
+    "performance": [
+      60,
+      225,
+      235
+    ],
+    "as": [
+      61,
+      68,
+      151
+    ],
+    "outcome,": [
+      63
+    ],
+    "with": [
+      64,
+      112
+    ],
+    "serving": [
+      67
+    ],
+    "central": [
+      70
+    ],
+    "mediating": [
+      71
+    ],
+    "factor.": [
+      72
+    ],
+    "The": [
+      73
+    ],
+    "bolsters": [
+      75
+    ],
+    "argument": [
+      77
+    ],
+    "integration": [
+      80,
+      208
+    ],
+    "digital": [
+      82,
+      113
+    ],
+    "innovations": [
+      83
+    ],
+    "workplace": [
+      86,
+      114
+    ],
+    "should": [
+      87
+    ],
+    "occur": [
+      88
+    ],
+    "socially": [
+      91
+    ],
+    "responsible": [
+      92,
+      200
+    ],
+    "way": [
+      93
+    ],
+    "thereby": [
+      95
+    ],
+    "strengthens": [
+      96
+    ],
+    "employees’": [
+      97
+    ],
+    "performance.": [
+      102
+    ],
+    "Consequently,": [
+      103
+    ],
+    "psychosocial": [
+      105
+    ],
+    "needs": [
+      106
+    ],
+    "employees": [
+      108
+    ],
+    "must": [
+      109
+    ],
+    "be": [
+      110
+    ],
+    "integrated": [
+      111
+    ],
+    "innovations.": [
+      115
+    ],
+    "Given": [
+      116
+    ],
+    "large": [
+      118
+    ],
+    "body": [
+      119
+    ],
+    "knowledge": [
+      121
+    ],
+    "how": [
+      123
+    ],
+    "improve": [
+      125
+    ],
+    "number": [
+      129
+    ],
+    "other": [
+      131
+    ],
+    "factors": [
+      132
+    ],
+    "remain": [
+      134
+    ],
+    "unarticulated": [
+      135
+    ],
+    "need": [
+      138
+    ],
+    "further": [
+      139
+    ],
+    "exist.": [
+      141
+    ],
+    "In": [
+      142
+    ],
+    "meantime,": [
+      144
+    ],
+    "theory": [
+      146,
+      205
+    ],
+    "practice": [
+      148
+    ],
+    "newer,": [
+      153
+    ],
+    "emergent": [
+      154
+    ],
+    "alternative": [
+      156
+    ],
+    "perspective": [
+      157
+    ],
+    "field": [
+      160
+    ],
+    "corporate": [
+      162
+    ],
+    "is": [
+      165
+    ],
+    "still": [
+      166
+    ],
+    "at": [
+      167
+    ],
+    "an": [
+      168,
+      198
+    ],
+    "infant": [
+      169
+    ],
+    "stage.": [
+      170
+    ],
+    "seeks": [
+      174
+    ],
+    "fill": [
+      176
+    ],
+    "gap": [
+      179
+    ],
+    "encourages": [
+      181
+    ],
+    "use": [
+      183
+    ],
+    "technology": [
+      185
+    ],
+    "workplace,": [
+      188
+    ],
+    "especially": [
+      189
+    ],
+    "for": [
+      190,
+      219
+    ],
+    "enhancing": [
+      191
+    ],
+    "wellbeing": [
+      193
+    ],
+    "public,": [
+      196
+    ],
+    "ethically": [
+      199
+    ],
+    "manner.": [
+      201
+    ],
+    "Drawing": [
+      202
+    ],
+    "urban-rural": [
+      207
+    ],
+    "governance,": [
+      209
+    ],
+    "also": [
+      212
+    ],
+    "delineates": [
+      213
+    ],
+    "some": [
+      214
+    ],
+    "contextual": [
+      215
+    ],
+    "implications": [
+      216
+    ],
+    "public": [
+      228
+    ],
+    "without": [
+      229
+    ],
+    "altering": [
+      230
+    ],
+    "core": [
+      232
+    ],
+    "TSR–psychological": [
+      233
+    ],
+    "well-being–innovative": [
+      234
+    ],
+    "framework.": [
+      236
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-21T0506Z",
+    "discovered_on": "2026-12-21",
+    "source": "openalex",
+    "facet": "F1",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22digital+workplace%22+OR+%22digital+work%22+OR+%22digitalization+of+work%22+OR+%22workplace+digitalization%22+OR+%22workplace+digitization%22+OR+%22digital+employee+experience%22+OR+%22digitaler+Arbeitsplatz%22+OR+%22digitale+Arbeit%22+OR+%22Digitalisierung+der+Arbeit%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-12-07%2Cto_publication_date%3A2026-12-21%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "met",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "not_met"
+    },
+    "facets": [
+      "F1"
+    ],
+    "exclusion_signals": [],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

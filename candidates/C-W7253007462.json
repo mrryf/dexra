@@ -1,0 +1,707 @@
+{
+  "id": "C-W7253007462",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7253007462",
+  "title": "Human Capital Management & Transformations in Systems, Practices, and Policies",
+  "authors": [
+    "Onkar Shinde"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-19",
+  "type": "article",
+  "language": "en",
+  "doi": "10.63148/01.2026048",
+  "url": "https://doi.org/10.63148/01.2026048",
+  "found_on": "Journal of Interdisciplinary and Multidisciplinary Research",
+  "abstract_inverted_index": {
+    "In": [
+      0
+    ],
+    "recent": [
+      1
+    ],
+    "years,": [
+      2
+    ],
+    "data": [
+      3
+    ],
+    "has": [
+      4,
+      9
+    ],
+    "become": [
+      5
+    ],
+    "so": [
+      6
+    ],
+    "important,": [
+      7
+    ],
+    "there": [
+      8
+    ],
+    "been": [
+      10
+    ],
+    "a": [
+      11,
+      49
+    ],
+    "growing": [
+      12
+    ],
+    "need": [
+      13
+    ],
+    "across": [
+      14
+    ],
+    "business": [
+      15,
+      81
+    ],
+    "landscapes": [
+      16
+    ],
+    "for": [
+      17,
+      22,
+      137
+    ],
+    "Human": [
+      18,
+      62,
+      104,
+      236
+    ],
+    "Capital": [
+      19,
+      63,
+      237
+    ],
+    "Management": [
+      20,
+      110
+    ],
+    "Transformation": [
+      21
+    ],
+    "sustainable": [
+      23,
+      276
+    ],
+    "organizational": [
+      24,
+      100,
+      157
+    ],
+    "growth": [
+      25
+    ],
+    "and": [
+      26,
+      34,
+      52,
+      75,
+      91,
+      131,
+      140,
+      175,
+      183,
+      192,
+      207,
+      213,
+      225,
+      253
+    ],
+    "adaptability.": [
+      27
+    ],
+    "As": [
+      28
+    ],
+    "companies": [
+      29
+    ],
+    "navigate": [
+      30,
+      269
+    ],
+    "an": [
+      31,
+      261
+    ],
+    "increasingly": [
+      32
+    ],
+    "dynamic": [
+      33,
+      222
+    ],
+    "competitive": [
+      35,
+      277
+    ],
+    "environment,": [
+      36
+    ],
+    "the": [
+      37,
+      58,
+      97,
+      144,
+      247,
+      258,
+      280
+    ],
+    "traditional": [
+      38
+    ],
+    "view": [
+      39
+    ],
+    "of": [
+      40,
+      61,
+      87
+    ],
+    "human": [
+      41,
+      270
+    ],
+    "resources": [
+      42
+    ],
+    "as": [
+      43,
+      103,
+      135,
+      160,
+      201
+    ],
+    "merely": [
+      44
+    ],
+    "administrative": [
+      45
+    ],
+    "is": [
+      46
+    ],
+    "evolving": [
+      47
+    ],
+    "into": [
+      48
+    ],
+    "more": [
+      50
+    ],
+    "strategic": [
+      51
+    ],
+    "transformative": [
+      53
+    ],
+    "function.": [
+      54
+    ],
+    "This": [
+      55
+    ],
+    "paper": [
+      56,
+      98
+    ],
+    "explores": [
+      57
+    ],
+    "multifaceted": [
+      59
+    ],
+    "concept": [
+      60
+    ],
+    "management": [
+      64,
+      117,
+      219,
+      238,
+      272
+    ],
+    "&": [
+      65,
+      123,
+      239
+    ],
+    "transformation,": [
+      66
+    ],
+    "emphasizing": [
+      67
+    ],
+    "how": [
+      68,
+      184
+    ],
+    "organizations": [
+      69,
+      244,
+      266
+    ],
+    "are": [
+      70,
+      155,
+      186
+    ],
+    "reshaping": [
+      71
+    ],
+    "their": [
+      72
+    ],
+    "systems,": [
+      73
+    ],
+    "practices": [
+      74,
+      154,
+      158,
+      193
+    ],
+    "policies": [
+      76,
+      185,
+      199
+    ],
+    "to": [
+      77,
+      148,
+      188,
+      264,
+      267
+    ],
+    "align": [
+      78
+    ],
+    "with": [
+      79
+    ],
+    "long-term": [
+      80
+    ],
+    "goals.": [
+      82
+    ],
+    "The": [
+      83,
+      231
+    ],
+    "study": [
+      84
+    ],
+    "explains": [
+      85,
+      181
+    ],
+    "transformations": [
+      86
+    ],
+    "HCM": [
+      88
+    ],
+    "Systems,": [
+      89
+    ],
+    "Practices": [
+      90
+    ],
+    "Policies": [
+      92
+    ],
+    "adopted": [
+      93
+    ],
+    "by": [
+      94,
+      243
+    ],
+    "businesses.": [
+      95
+    ],
+    "First,": [
+      96
+    ],
+    "analyzes": [
+      99,
+      146
+    ],
+    "systems": [
+      101,
+      152,
+      220
+    ],
+    "such": [
+      102,
+      134,
+      159,
+      200
+    ],
+    "Resource": [
+      105
+    ],
+    "Information": [
+      106
+    ],
+    "Systems": [
+      107,
+      111
+    ],
+    "(HRIS),": [
+      108
+    ],
+    "Learning": [
+      109
+    ],
+    "(LMS),": [
+      112
+    ],
+    "talent": [
+      113,
+      208
+    ],
+    "acquisition,": [
+      114
+    ],
+    "real-time": [
+      115
+    ],
+    "performance": [
+      116,
+      218
+    ],
+    "platforms,": [
+      118,
+      130
+    ],
+    "employee": [
+      119
+    ],
+    "engagement": [
+      120
+    ],
+    "ecosystems,": [
+      121
+    ],
+    "Predictive": [
+      122
+    ],
+    "Perspective": [
+      124
+    ],
+    "people": [
+      125
+    ],
+    "analytics,": [
+      126
+    ],
+    "integrated": [
+      127
+    ],
+    "digital": [
+      128,
+      281
+    ],
+    "workplace": [
+      129,
+      203,
+      228
+    ],
+    "next-generation": [
+      132
+    ],
+    "technologies": [
+      133
+    ],
+    "blockchain": [
+      136
+    ],
+    "HR": [
+      138
+    ],
+    "security": [
+      139
+    ],
+    "metaverse": [
+      141
+    ],
+    "workspaces.": [
+      142
+    ],
+    "Second,": [
+      143
+    ],
+    "research": [
+      145,
+      180,
+      232,
+      256
+    ],
+    "due": [
+      147,
+      187
+    ],
+    "change": [
+      149,
+      189
+    ],
+    "in": [
+      150,
+      190,
+      279
+    ],
+    "these": [
+      151
+    ],
+    "what": [
+      153,
+      182
+    ],
+    "changed,": [
+      156
+    ],
+    "agile": [
+      161,
+      217
+    ],
+    "workforce": [
+      162
+    ],
+    "development": [
+      163,
+      214
+    ],
+    "practices,": [
+      164
+    ],
+    "data-driven": [
+      165
+    ],
+    "decision-making,": [
+      166
+    ],
+    "hybrid": [
+      167
+    ],
+    "work": [
+      168,
+      259
+    ],
+    "enablement,": [
+      169
+    ],
+    "reverse": [
+      170
+    ],
+    "mentoring,": [
+      171
+    ],
+    "ethical": [
+      172
+    ],
+    "AI": [
+      173
+    ],
+    "governance,": [
+      174
+    ],
+    "cross-functional": [
+      176
+    ],
+    "integration.": [
+      177
+    ],
+    "Third,": [
+      178
+    ],
+    "this": [
+      179
+    ],
+    "system": [
+      191
+    ],
+    "it": [
+      194
+    ],
+    "gives": [
+      195
+    ],
+    "insights": [
+      196
+    ],
+    "about": [
+      197
+    ],
+    "organization": [
+      198
+    ],
+    "virtual": [
+      202
+    ],
+    "models,": [
+      204,
+      210,
+      224
+    ],
+    "AI-based": [
+      205
+    ],
+    "recruitment": [
+      206
+    ],
+    "acquisition": [
+      209
+    ],
+    "continuous": [
+      211
+    ],
+    "learning": [
+      212
+    ],
+    "(L&D)": [
+      215
+    ],
+    "programs,": [
+      216
+    ],
+    "(PMS),": [
+      221
+    ],
+    "compensation": [
+      223
+    ],
+    "digitally": [
+      226
+    ],
+    "empowered": [
+      227
+    ],
+    "culture": [
+      229
+    ],
+    "models.": [
+      230
+    ],
+    "largely": [
+      233
+    ],
+    "focuses": [
+      234
+    ],
+    "upon": [
+      235
+    ],
+    "transformation": [
+      240,
+      273
+    ],
+    "elements": [
+      241
+    ],
+    "pursued": [
+      242
+    ],
+    "all": [
+      245
+    ],
+    "over": [
+      246
+    ],
+    "world.": [
+      248
+    ],
+    "By": [
+      249
+    ],
+    "synthesizing": [
+      250
+    ],
+    "existing": [
+      251
+    ],
+    "literature": [
+      252
+    ],
+    "speculating": [
+      254
+    ],
+    "future": [
+      255
+    ],
+    "directions,": [
+      257
+    ],
+    "presents": [
+      260
+    ],
+    "inclusive": [
+      262
+    ],
+    "framework": [
+      263
+    ],
+    "enable": [
+      265
+    ],
+    "successfully": [
+      268
+    ],
+    "capital": [
+      271
+    ],
+    "while": [
+      274
+    ],
+    "sustaining": [
+      275
+    ],
+    "advantage": [
+      278
+    ],
+    "economy.": [
+      282
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-21T0506Z",
+    "discovered_on": "2026-12-21",
+    "source": "openalex",
+    "facet": "F1",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22digital+workplace%22+OR+%22digital+work%22+OR+%22digitalization+of+work%22+OR+%22workplace+digitalization%22+OR+%22workplace+digitization%22+OR+%22digital+employee+experience%22+OR+%22digitaler+Arbeitsplatz%22+OR+%22digitale+Arbeit%22+OR+%22Digitalisierung+der+Arbeit%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-12-07%2Cto_publication_date%3A2026-12-21%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "unclear",
+      "facet": "met",
+      "impact": "unclear",
+      "digital_lever": "not_met"
+    },
+    "facets": [
+      "F1"
+    ],
+    "exclusion_signals": [],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

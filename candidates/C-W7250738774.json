@@ -1,0 +1,539 @@
+{
+  "id": "C-W7250738774",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7250738774",
+  "title": "The Role of Psychological Well-Being and Work-Life Balance in Reducing Turnover Intention in Hybrid Work Models",
+  "authors": [
+    "Maulana Abdul Malik Ibrahim",
+    "Muhammad Zaky",
+    "Muhammad Sandi Marta",
+    "Ilyas Maulana ridwan",
+    "Anita Juliani"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-10",
+  "type": "article",
+  "language": "en",
+  "doi": "10.63922/ijebir.v6i01.7711",
+  "url": "https://doi.org/10.63922/ijebir.v6i01.7711",
+  "found_on": "International Journal of Economics Business and Innovation Research",
+  "abstract_inverted_index": {
+    "Background:": [
+      0
+    ],
+    "Hybrid": [
+      1
+    ],
+    "work": [
+      2,
+      130
+    ],
+    "combines": [
+      3
+    ],
+    "location": [
+      4
+    ],
+    "flexibility": [
+      5
+    ],
+    "with": [
+      6
+    ],
+    "digital": [
+      7,
+      114
+    ],
+    "coordination": [
+      8
+    ],
+    "demands": [
+      9
+    ],
+    "that": [
+      10
+    ],
+    "may": [
+      11,
+      102,
+      116
+    ],
+    "shape": [
+      12
+    ],
+    "employee": [
+      13,
+      85
+    ],
+    "well-being": [
+      14,
+      26,
+      136
+    ],
+    "and": [
+      15,
+      28,
+      36,
+      63,
+      77,
+      87,
+      99,
+      105,
+      113,
+      137,
+      144,
+      183
+    ],
+    "retention": [
+      16,
+      138
+    ],
+    "decisions.": [
+      17
+    ],
+    "Objective:": [
+      18
+    ],
+    "This": [
+      19
+    ],
+    "article": [
+      20
+    ],
+    "examines": [
+      21
+    ],
+    "the": [
+      22,
+      38
+    ],
+    "roles": [
+      23,
+      157
+    ],
+    "of": [
+      24
+    ],
+    "psychological": [
+      25
+    ],
+    "(PWB)": [
+      27
+    ],
+    "work-life": [
+      29
+    ],
+    "balance": [
+      30
+    ],
+    "(WLB)": [
+      31
+    ],
+    "in": [
+      32,
+      59,
+      90,
+      126,
+      158
+    ],
+    "explaining": [
+      33
+    ],
+    "turnover": [
+      34,
+      86,
+      125,
+      160,
+      188
+    ],
+    "intention": [
+      35,
+      161
+    ],
+    "identifies": [
+      37
+    ],
+    "conditions": [
+      39
+    ],
+    "under": [
+      40
+    ],
+    "which": [
+      41
+    ],
+    "hybrid": [
+      42,
+      129,
+      167
+    ],
+    "arrangements": [
+      43
+    ],
+    "become": [
+      44
+    ],
+    "resources": [
+      45
+    ],
+    "or": [
+      46
+    ],
+    "additional": [
+      47
+    ],
+    "demands.": [
+      48
+    ],
+    "Method:": [
+      49
+    ],
+    "An": [
+      50
+    ],
+    "integrative": [
+      51,
+      149
+    ],
+    "literature": [
+      52
+    ],
+    "review": [
+      53
+    ],
+    "was": [
+      54
+    ],
+    "conducted": [
+      55
+    ],
+    "through": [
+      56
+    ],
+    "targeted": [
+      57
+    ],
+    "searches": [
+      58
+    ],
+    "Scite,": [
+      60
+    ],
+    "SciSpace,": [
+      61
+    ],
+    "Consensus,": [
+      62
+    ],
+    "publisher": [
+      64
+    ],
+    "websites": [
+      65
+    ],
+    "up": [
+      66
+    ],
+    "to": [
+      67,
+      81,
+      165,
+      186
+    ],
+    "14": [
+      68
+    ],
+    "November": [
+      69
+    ],
+    "2026.": [
+      70
+    ],
+    "Twenty-four": [
+      71
+    ],
+    "relevant": [
+      72
+    ],
+    "publications": [
+      73
+    ],
+    "were": [
+      74
+    ],
+    "synthesized": [
+      75
+    ],
+    "narratively": [
+      76
+    ],
+    "thematically,": [
+      78
+    ],
+    "distinguishing": [
+      79
+    ],
+    "intentions": [
+      80
+    ],
+    "leave": [
+      82
+    ],
+    "from": [
+      83
+    ],
+    "actual": [
+      84,
+      124,
+      187
+    ],
+    "considering": [
+      88
+    ],
+    "differences": [
+      89
+    ],
+    "research": [
+      91,
+      177
+    ],
+    "design.": [
+      92
+    ],
+    "Results:": [
+      93
+    ],
+    "Autonomy,": [
+      94
+    ],
+    "reduced": [
+      95
+    ],
+    "commuting,": [
+      96
+    ],
+    "clear": [
+      97
+    ],
+    "boundaries,": [
+      98
+    ],
+    "managerial": [
+      100
+    ],
+    "support": [
+      101
+    ],
+    "improve": [
+      103
+    ],
+    "WLB": [
+      104,
+      145
+    ],
+    "PWB.": [
+      106
+    ],
+    "Conversely,": [
+      107
+    ],
+    "constant": [
+      108
+    ],
+    "availability": [
+      109
+    ],
+    "expectations,": [
+      110
+    ],
+    "work–family": [
+      111
+    ],
+    "conflict,": [
+      112
+    ],
+    "fatigue": [
+      115
+    ],
+    "erode": [
+      117
+    ],
+    "these": [
+      118
+    ],
+    "benefits.": [
+      119
+    ],
+    "Experimental": [
+      120
+    ],
+    "evidence": [
+      121
+    ],
+    "demonstrates": [
+      122
+    ],
+    "lower": [
+      123
+    ],
+    "a": [
+      127,
+      147
+    ],
+    "specific": [
+      128
+    ],
+    "intervention,": [
+      131
+    ],
+    "whereas": [
+      132
+    ],
+    "observational": [
+      133
+    ],
+    "findings": [
+      134
+    ],
+    "on": [
+      135
+    ],
+    "vary": [
+      139
+    ],
+    "across": [
+      140
+    ],
+    "contexts.": [
+      141
+    ],
+    "Conclusion:": [
+      142
+    ],
+    "PWB": [
+      143
+    ],
+    "offer": [
+      146
+    ],
+    "useful": [
+      148
+    ],
+    "explanation": [
+      150
+    ],
+    "for": [
+      151
+    ],
+    "retention-related": [
+      152
+    ],
+    "experiences,": [
+      153
+    ],
+    "but": [
+      154
+    ],
+    "their": [
+      155
+    ],
+    "causal": [
+      156
+    ],
+    "reducing": [
+      159
+    ],
+    "cannot": [
+      162
+    ],
+    "be": [
+      163
+    ],
+    "generalized": [
+      164
+    ],
+    "all": [
+      166
+    ],
+    "arrangements.": [
+      168
+    ],
+    "Organizations": [
+      169
+    ],
+    "should": [
+      170,
+      178
+    ],
+    "develop": [
+      171
+    ],
+    "resource-oriented": [
+      172
+    ],
+    "policies,": [
+      173
+    ],
+    "while": [
+      174
+    ],
+    "future": [
+      175
+    ],
+    "longitudinal": [
+      176
+    ],
+    "jointly": [
+      179
+    ],
+    "test": [
+      180
+    ],
+    "both": [
+      181
+    ],
+    "constructs": [
+      182
+    ],
+    "link": [
+      184
+    ],
+    "them": [
+      185
+    ],
+    "outcomes.": [
+      189
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-21T0506Z",
+    "discovered_on": "2026-12-21",
+    "source": "openalex",
+    "facet": "F4",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22information+overload%22+OR+%22techno-overload%22+OR+%22techno-invasion%22+OR+%22virtual+meetings%22+OR+videoconferencing+OR+%22digital+interruptions%22+OR+%22constant+connectivity%22+OR+%22digital+fatigue%22+OR+%22collaboration+tools%22+OR+Informations%C3%BCberflutung+OR+%22virtuelle+Meetings%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-12-07%2Cto_publication_date%3A2026-12-21%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "met",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "not_met"
+    },
+    "facets": [
+      "F1",
+      "F4"
+    ],
+    "exclusion_signals": [],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

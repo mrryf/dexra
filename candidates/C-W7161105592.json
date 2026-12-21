@@ -1,0 +1,403 @@
+{
+  "id": "C-W7161105592",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7161105592",
+  "title": "The Fragility of Trust in Digital Workplace Surveillance: Interpersonal and Governance Perspectives",
+  "authors": [
+    "OG Kayas"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-14",
+  "type": "article",
+  "language": "en",
+  "doi": "10.24908/ekgzqd31",
+  "url": "https://doi.org/10.24908/ekgzqd31",
+  "found_on": "Surveillance & Society",
+  "abstract_inverted_index": {
+    "Public": [
+      0
+    ],
+    "sector": [
+      1,
+      137
+    ],
+    "organisations": [
+      2
+    ],
+    "are": [
+      3
+    ],
+    "increasingly": [
+      4
+    ],
+    "using": [
+      5
+    ],
+    "surveillance": [
+      6,
+      28,
+      38,
+      61
+    ],
+    "practices": [
+      7
+    ],
+    "augmented": [
+      8
+    ],
+    "with": [
+      9
+    ],
+    "digital": [
+      10
+    ],
+    "technologies,": [
+      11
+    ],
+    "often": [
+      12
+    ],
+    "justified": [
+      13
+    ],
+    "through": [
+      14,
+      46
+    ],
+    "reform": [
+      15
+    ],
+    "agendas": [
+      16
+    ],
+    "centred": [
+      17
+    ],
+    "around": [
+      18
+    ],
+    "transparency,": [
+      19
+    ],
+    "accountability,": [
+      20
+    ],
+    "and": [
+      21,
+      55,
+      71,
+      99,
+      106,
+      131
+    ],
+    "performance": [
+      22
+    ],
+    "improvement,": [
+      23
+    ],
+    "yet": [
+      24
+    ],
+    "the": [
+      25
+    ],
+    "impact": [
+      26
+    ],
+    "of": [
+      27,
+      115,
+      125
+    ],
+    "on": [
+      29,
+      52
+    ],
+    "trust": [
+      30,
+      40,
+      64,
+      79,
+      103,
+      116,
+      127
+    ],
+    "remains": [
+      31
+    ],
+    "poorly": [
+      32
+    ],
+    "understood.": [
+      33
+    ],
+    "This": [
+      34
+    ],
+    "paper": [
+      35,
+      120
+    ],
+    "examines": [
+      36
+    ],
+    "how": [
+      37,
+      94,
+      126
+    ],
+    "shapes": [
+      39
+    ],
+    "within": [
+      41
+    ],
+    "a": [
+      42,
+      47,
+      104,
+      122
+    ],
+    "local": [
+      43
+    ],
+    "government": [
+      44
+    ],
+    "authority": [
+      45
+    ],
+    "qualitative": [
+      48
+    ],
+    "case": [
+      49
+    ],
+    "study": [
+      50
+    ],
+    "drawing": [
+      51
+    ],
+    "interviews,": [
+      53
+    ],
+    "observations,": [
+      54
+    ],
+    "documentation.": [
+      56
+    ],
+    "The": [
+      57,
+      90
+    ],
+    "findings": [
+      58
+    ],
+    "show": [
+      59
+    ],
+    "that": [
+      60
+    ],
+    "can": [
+      62,
+      77
+    ],
+    "reinforce": [
+      63
+    ],
+    "when": [
+      65,
+      80
+    ],
+    "it": [
+      66,
+      76,
+      81
+    ],
+    "supports": [
+      67
+    ],
+    "fairness,": [
+      68
+    ],
+    "protects": [
+      69
+    ],
+    "employees,": [
+      70
+    ],
+    "improves": [
+      72
+    ],
+    "decision": [
+      73
+    ],
+    "making,": [
+      74
+    ],
+    "but": [
+      75
+    ],
+    "erode": [
+      78
+    ],
+    "is": [
+      82,
+      128
+    ],
+    "perceived": [
+      83
+    ],
+    "as": [
+      84
+    ],
+    "disproportionate,": [
+      85
+    ],
+    "opaque,": [
+      86
+    ],
+    "or": [
+      87
+    ],
+    "selectively": [
+      88
+    ],
+    "applied.": [
+      89
+    ],
+    "analysis": [
+      91
+    ],
+    "also": [
+      92
+    ],
+    "highlights": [
+      93
+    ],
+    "tensions": [
+      95
+    ],
+    "between": [
+      96
+    ],
+    "interpersonal": [
+      97
+    ],
+    "experiences": [
+      98
+    ],
+    "governance": [
+      100
+    ],
+    "narratives": [
+      101
+    ],
+    "render": [
+      102
+    ],
+    "fragile": [
+      105
+    ],
+    "contested": [
+      107
+    ],
+    "organisational": [
+      108
+    ],
+    "condition.": [
+      109
+    ],
+    "By": [
+      110
+    ],
+    "moving": [
+      111
+    ],
+    "beyond": [
+      112
+    ],
+    "binary": [
+      113
+    ],
+    "framings": [
+      114
+    ],
+    "versus": [
+      117
+    ],
+    "control,": [
+      118
+    ],
+    "this": [
+      119
+    ],
+    "develops": [
+      121
+    ],
+    "multilevel": [
+      123
+    ],
+    "account": [
+      124
+    ],
+    "shaped,": [
+      129
+    ],
+    "negotiated,": [
+      130
+    ],
+    "destabilised": [
+      132
+    ],
+    "in": [
+      133
+    ],
+    "digitally": [
+      134
+    ],
+    "surveilled": [
+      135
+    ],
+    "public": [
+      136
+    ],
+    "workplaces.": [
+      138
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-21T0506Z",
+    "discovered_on": "2026-12-21",
+    "source": "openalex",
+    "facet": "F1",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22digital+workplace%22+OR+%22digital+work%22+OR+%22digitalization+of+work%22+OR+%22workplace+digitalization%22+OR+%22workplace+digitization%22+OR+%22digital+employee+experience%22+OR+%22digitaler+Arbeitsplatz%22+OR+%22digitale+Arbeit%22+OR+%22Digitalisierung+der+Arbeit%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-12-07%2Cto_publication_date%3A2026-12-21%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "met",
+      "facet": "met",
+      "impact": "unclear",
+      "digital_lever": "not_met"
+    },
+    "facets": [
+      "F1"
+    ],
+    "exclusion_signals": [],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

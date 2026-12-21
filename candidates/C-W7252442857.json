@@ -1,0 +1,692 @@
+{
+  "id": "C-W7252442857",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7252442857",
+  "title": "Algorithmic Technostress: extending technostress theory for generative artificial intelligence in knowledge work",
+  "authors": [
+    "Anurag Shekhar",
+    "Thulile L. Ngonyama-Ndou"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-15",
+  "type": "article",
+  "language": "en",
+  "doi": "10.3389/frai.2026.1971197",
+  "url": "https://doi.org/10.3389/frai.2026.1971197",
+  "found_on": "Frontiers in Artificial Intelligence",
+  "abstract_inverted_index": {
+    "Introduction": [
+      0
+    ],
+    "Generative": [
+      1
+    ],
+    "artificial": [
+      2
+    ],
+    "intelligence": [
+      3
+    ],
+    "(GenAI)": [
+      4
+    ],
+    "can": [
+      5,
+      16
+    ],
+    "now": [
+      6
+    ],
+    "write": [
+      7
+    ],
+    "code,": [
+      8
+    ],
+    "analyse": [
+      9,
+      71
+    ],
+    "information": [
+      10
+    ],
+    "and": [
+      11,
+      30,
+      81,
+      139,
+      176,
+      210,
+      246,
+      250,
+      259,
+      265
+    ],
+    "help": [
+      12
+    ],
+    "solve": [
+      13
+    ],
+    "problems.": [
+      14
+    ],
+    "It": [
+      15,
+      236
+    ],
+    "make": [
+      17
+    ],
+    "work": [
+      18
+    ],
+    "easier,": [
+      19
+    ],
+    "but": [
+      20
+    ],
+    "it": [
+      21
+    ],
+    "also": [
+      22,
+      57,
+      204
+    ],
+    "raises": [
+      23
+    ],
+    "concerns": [
+      24,
+      196,
+      251
+    ],
+    "about": [
+      25,
+      79
+    ],
+    "job": [
+      26,
+      135
+    ],
+    "security,": [
+      27
+    ],
+    "professional": [
+      28,
+      61,
+      146,
+      234
+    ],
+    "skills": [
+      29,
+      147
+    ],
+    "the": [
+      31,
+      41,
+      50,
+      88,
+      98,
+      222
+    ],
+    "value": [
+      32
+    ],
+    "of": [
+      33,
+      43,
+      60,
+      103,
+      120,
+      134,
+      201,
+      224,
+      244
+    ],
+    "human": [
+      34
+    ],
+    "expertise.": [
+      35
+    ],
+    "Traditional": [
+      36
+    ],
+    "technostress": [
+      37,
+      219
+    ],
+    "research": [
+      38
+    ],
+    "mainly": [
+      39,
+      167
+    ],
+    "examines": [
+      40,
+      49
+    ],
+    "pressures": [
+      42,
+      223,
+      240
+    ],
+    "using": [
+      44,
+      225
+    ],
+    "workplace": [
+      45,
+      239
+    ],
+    "technology.": [
+      46
+    ],
+    "This": [
+      47
+    ],
+    "study": [
+      48
+    ],
+    "strain": [
+      51,
+      229,
+      245
+    ],
+    "that": [
+      52,
+      194,
+      217,
+      248
+    ],
+    "may": [
+      53,
+      252
+    ],
+    "arise": [
+      54
+    ],
+    "when": [
+      55
+    ],
+    "AI": [
+      56,
+      182,
+      232
+    ],
+    "performs": [
+      58
+    ],
+    "parts": [
+      59
+    ],
+    "work.": [
+      62,
+      235
+    ],
+    "Methods": [
+      63
+    ],
+    "We": [
+      64,
+      213
+    ],
+    "used": [
+      65
+    ],
+    "a": [
+      66,
+      76,
+      169,
+      215
+    ],
+    "mixed-methods": [
+      67
+    ],
+    "critical-case": [
+      68
+    ],
+    "design": [
+      69
+    ],
+    "to": [
+      70,
+      142,
+      227
+    ],
+    "1,631": [
+      72
+    ],
+    "Reddit": [
+      73
+    ],
+    "comments": [
+      74
+    ],
+    "from": [
+      75,
+      126,
+      241
+    ],
+    "single": [
+      77
+    ],
+    "discussion": [
+      78
+    ],
+    "GenAI": [
+      80
+    ],
+    "software": [
+      82,
+      105
+    ],
+    "engineering.": [
+      83
+    ],
+    "Reflexive": [
+      84
+    ],
+    "thematic": [
+      85
+    ],
+    "analysis": [
+      86,
+      115
+    ],
+    "examined": [
+      87
+    ],
+    "400": [
+      89
+    ],
+    "highest-scoring": [
+      90
+    ],
+    "comments,": [
+      91
+    ],
+    "while": [
+      92
+    ],
+    "topic": [
+      93
+    ],
+    "modelling": [
+      94,
+      192
+    ],
+    "identified": [
+      95
+    ],
+    "patterns": [
+      96
+    ],
+    "across": [
+      97,
+      198,
+      263
+    ],
+    "full": [
+      99
+    ],
+    "discussion.": [
+      100,
+      202
+    ],
+    "A": [
+      101
+    ],
+    "survey": [
+      102
+    ],
+    "21": [
+      104
+    ],
+    "engineers": [
+      106
+    ],
+    "in": [
+      107,
+      157
+    ],
+    "India": [
+      108
+    ],
+    "provided": [
+      109
+    ],
+    "supplementary": [
+      110
+    ],
+    "practitioner": [
+      111
+    ],
+    "perspectives.": [
+      112
+    ],
+    "Results": [
+      113
+    ],
+    "Qualitative": [
+      114
+    ],
+    "refined": [
+      116
+    ],
+    "six": [
+      117,
+      255
+    ],
+    "provisional": [
+      118,
+      258
+    ],
+    "dimensions": [
+      119,
+      256
+    ],
+    "Algorithmic": [
+      121
+    ],
+    "Technostress.": [
+      122
+    ],
+    "Three": [
+      123
+    ],
+    "concerned": [
+      124,
+      154
+    ],
+    "pressure": [
+      125
+    ],
+    "AI-related": [
+      127,
+      238
+    ],
+    "performance": [
+      128
+    ],
+    "expectations": [
+      129
+    ],
+    "(Algorithmic": [
+      130,
+      173
+    ],
+    "Evaluation": [
+      131
+    ],
+    "Strain),": [
+      132,
+      164,
+      175
+    ],
+    "fear": [
+      133
+    ],
+    "displacement": [
+      136
+    ],
+    "(Automation": [
+      137
+    ],
+    "Insecurity),": [
+      138
+    ],
+    "fewer": [
+      140
+    ],
+    "opportunities": [
+      141
+    ],
+    "use": [
+      143
+    ],
+    "or": [
+      144,
+      171
+    ],
+    "develop": [
+      145
+    ],
+    "(Skill": [
+      148
+    ],
+    "Devaluation": [
+      149
+    ],
+    "Strain).": [
+      150,
+      190
+    ],
+    "The": [
+      151,
+      254
+    ],
+    "other": [
+      152
+    ],
+    "three": [
+      153
+    ],
+    "feeling": [
+      155,
+      165
+    ],
+    "involved": [
+      156
+    ],
+    "one's": [
+      158
+    ],
+    "own": [
+      159
+    ],
+    "possible": [
+      160
+    ],
+    "replacement": [
+      161
+    ],
+    "(Perceived": [
+      162
+    ],
+    "Complicity": [
+      163
+    ],
+    "valued": [
+      166
+    ],
+    "as": [
+      168,
+      181
+    ],
+    "cost": [
+      170
+    ],
+    "output": [
+      172
+    ],
+    "Dehumanisation": [
+      174
+    ],
+    "reduced": [
+      177
+    ],
+    "interaction": [
+      178
+    ],
+    "with": [
+      179,
+      231
+    ],
+    "colleagues": [
+      180
+    ],
+    "takes": [
+      183
+    ],
+    "on": [
+      184
+    ],
+    "some": [
+      185
+    ],
+    "shared": [
+      186
+    ],
+    "tasks": [
+      187
+    ],
+    "(Relational": [
+      188
+    ],
+    "Intermediation": [
+      189
+    ],
+    "Topic": [
+      191
+    ],
+    "showed": [
+      193
+    ],
+    "these": [
+      195
+    ],
+    "appeared": [
+      197
+    ],
+    "different": [
+      199
+    ],
+    "areas": [
+      200
+    ],
+    "Comments": [
+      203
+    ],
+    "described": [
+      205
+    ],
+    "benefits": [
+      206,
+      249
+    ],
+    "for": [
+      207
+    ],
+    "productivity,": [
+      208
+    ],
+    "learning": [
+      209
+    ],
+    "problem-solving.": [
+      211
+    ],
+    "Discussion": [
+      212
+    ],
+    "propose": [
+      214
+    ],
+    "framework": [
+      216
+    ],
+    "extends": [
+      218
+    ],
+    "theory": [
+      220
+    ],
+    "beyond": [
+      221
+    ],
+    "technology": [
+      226
+    ],
+    "include": [
+      228
+    ],
+    "associated": [
+      230
+    ],
+    "performing": [
+      233
+    ],
+    "distinguishes": [
+      237
+    ],
+    "workers'": [
+      242
+    ],
+    "experiences": [
+      243
+    ],
+    "recognises": [
+      247
+    ],
+    "coexist.": [
+      253
+    ],
+    "remain": [
+      257
+    ],
+    "require": [
+      260
+    ],
+    "further": [
+      261
+    ],
+    "testing": [
+      262
+    ],
+    "occupations": [
+      264
+    ],
+    "organisational": [
+      266
+    ],
+    "settings.": [
+      267
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-21T0506Z",
+    "discovered_on": "2026-12-21",
+    "source": "openalex",
+    "facet": "F3",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22techno-unreliability%22+OR+%22techno-complexity%22+OR+%22technology+hassles%22+OR+%22technical+difficulties%22+OR+%22technical+problems%22+OR+%22enterprise+software%22+OR+%22IT+support%22+OR+technostress+OR+%22technische+St%C3%B6rungen%22+OR+%22IT-Support%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-12-07%2Cto_publication_date%3A2026-12-21%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "met",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "not_met"
+    },
+    "facets": [
+      "F1",
+      "F3"
+    ],
+    "exclusion_signals": [],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

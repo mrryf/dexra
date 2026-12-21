@@ -1,0 +1,450 @@
+{
+  "id": "C-W7250389546",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7250389546",
+  "title": "Flexible Work Arrangements and Employees' Mental Well-Being: The Mediating Role of Work-Life Balance and the Moderating Role of Technostress among Hybrid Workers",
+  "authors": [
+    "Edi Yuwono",
+    "Hariandy Hasbi"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-11",
+  "type": "article",
+  "language": "en",
+  "doi": "10.38035/dijefa.v7i5.7552",
+  "url": "https://doi.org/10.38035/dijefa.v7i5.7552",
+  "found_on": "Dinasti International Journal of Economics Finance & Accounting",
+  "abstract_inverted_index": {
+    "Hybrid": [
+      0
+    ],
+    "work": [
+      1,
+      38,
+      101
+    ],
+    "has": [
+      2
+    ],
+    "become": [
+      3
+    ],
+    "a": [
+      4,
+      47,
+      52,
+      90,
+      134,
+      159
+    ],
+    "permanent": [
+      5
+    ],
+    "arrangement": [
+      6
+    ],
+    "in": [
+      7,
+      133
+    ],
+    "Indonesia,": [
+      8
+    ],
+    "yet": [
+      9
+    ],
+    "evidence": [
+      10,
+      154
+    ],
+    "on": [
+      11,
+      40
+    ],
+    "whether": [
+      12
+    ],
+    "flexibility": [
+      13,
+      26,
+      122,
+      156
+    ],
+    "protects": [
+      14
+    ],
+    "employees'": [
+      15
+    ],
+    "mental": [
+      16,
+      41,
+      68,
+      107,
+      112
+    ],
+    "well-being": [
+      17,
+      69
+    ],
+    "remains": [
+      18
+    ],
+    "inconsistent,": [
+      19
+    ],
+    "and": [
+      20,
+      49,
+      67,
+      96,
+      106,
+      114
+    ],
+    "the": [
+      21,
+      34,
+      73,
+      119,
+      128,
+      138,
+      143
+    ],
+    "digital": [
+      22
+    ],
+    "technologies": [
+      23
+    ],
+    "that": [
+      24,
+      155,
+      162
+    ],
+    "enable": [
+      25
+    ],
+    "may": [
+      27
+    ],
+    "also": [
+      28
+    ],
+    "create": [
+      29
+    ],
+    "technostress.": [
+      30,
+      170
+    ],
+    "This": [
+      31
+    ],
+    "study": [
+      32,
+      152
+    ],
+    "analyses": [
+      33
+    ],
+    "effect": [
+      35,
+      120,
+      129
+    ],
+    "of": [
+      36,
+      121,
+      130,
+      150
+    ],
+    "flexible": [
+      37
+    ],
+    "arrangements": [
+      39,
+      102
+    ],
+    "well-being,": [
+      42,
+      108,
+      113
+    ],
+    "with": [
+      43,
+      72,
+      82
+    ],
+    "work-life": [
+      44,
+      104,
+      109,
+      115
+    ],
+    "balance": [
+      45,
+      105,
+      110,
+      116
+    ],
+    "as": [
+      46,
+      51,
+      158
+    ],
+    "mediator": [
+      48
+    ],
+    "technostress": [
+      50
+    ],
+    "moderator.": [
+      53
+    ],
+    "A": [
+      54
+    ],
+    "quantitative": [
+      55
+    ],
+    "survey": [
+      56
+    ],
+    "was": [
+      57,
+      70,
+      146
+    ],
+    "conducted": [
+      58
+    ],
+    "among": [
+      59
+    ],
+    "175": [
+      60
+    ],
+    "hybrid": [
+      61
+    ],
+    "employees": [
+      62,
+      167
+    ],
+    "selected": [
+      63
+    ],
+    "by": [
+      64
+    ],
+    "purposive": [
+      65
+    ],
+    "sampling,": [
+      66
+    ],
+    "measured": [
+      71
+    ],
+    "Short": [
+      74
+    ],
+    "Warwick-Edinburgh": [
+      75
+    ],
+    "Mental": [
+      76
+    ],
+    "Well-being": [
+      77
+    ],
+    "Scale.": [
+      78
+    ],
+    "Data": [
+      79
+    ],
+    "were": [
+      80
+    ],
+    "analyzed": [
+      81
+    ],
+    "partial": [
+      83
+    ],
+    "least": [
+      84
+    ],
+    "squares": [
+      85
+    ],
+    "structural": [
+      86
+    ],
+    "equation": [
+      87
+    ],
+    "modelling": [
+      88
+    ],
+    "using": [
+      89
+    ],
+    "two-stage": [
+      91
+    ],
+    "approach": [
+      92
+    ],
+    "for": [
+      93
+    ],
+    "higher-order": [
+      94
+    ],
+    "constructs": [
+      95
+    ],
+    "5,000": [
+      97
+    ],
+    "bootstrap": [
+      98
+    ],
+    "subsamples.": [
+      99
+    ],
+    "Flexible": [
+      100
+    ],
+    "improved": [
+      103,
+      111
+    ],
+    "partially": [
+      117
+    ],
+    "mediated": [
+      118
+    ],
+    "(VAF": [
+      123
+    ],
+    "55.3%).": [
+      124
+    ],
+    "Technostress": [
+      125
+    ],
+    "significantly": [
+      126
+    ],
+    "moderated": [
+      127
+    ],
+    "flexibility,": [
+      131
+    ],
+    "but": [
+      132
+    ],
+    "strengthening": [
+      135
+    ],
+    "rather": [
+      136
+    ],
+    "than": [
+      137
+    ],
+    "hypothesized": [
+      139
+    ],
+    "weakening": [
+      140
+    ],
+    "direction,": [
+      141
+    ],
+    "so": [
+      142
+    ],
+    "moderation": [
+      144
+    ],
+    "hypothesis": [
+      145
+    ],
+    "rejected.": [
+      147
+    ],
+    "The": [
+      148
+    ],
+    "novelty": [
+      149
+    ],
+    "this": [
+      151
+    ],
+    "is": [
+      153,
+      163
+    ],
+    "functions": [
+      157
+    ],
+    "recovery": [
+      160
+    ],
+    "resource": [
+      161
+    ],
+    "most": [
+      164
+    ],
+    "valuable": [
+      165
+    ],
+    "to": [
+      166
+    ],
+    "under": [
+      168
+    ],
+    "high": [
+      169
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-21T0506Z",
+    "discovered_on": "2026-12-21",
+    "source": "openalex",
+    "facet": "F3",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22techno-unreliability%22+OR+%22techno-complexity%22+OR+%22technology+hassles%22+OR+%22technical+difficulties%22+OR+%22technical+problems%22+OR+%22enterprise+software%22+OR+%22IT+support%22+OR+technostress+OR+%22technische+St%C3%B6rungen%22+OR+%22IT-Support%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-12-07%2Cto_publication_date%3A2026-12-21%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "met",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "not_met"
+    },
+    "facets": [
+      "F3"
+    ],
+    "exclusion_signals": [],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

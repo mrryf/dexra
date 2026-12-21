@@ -1,0 +1,585 @@
+{
+  "id": "C-W7251800741",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7251800741",
+  "title": "Sustainable Digital Work Integration: An HRM-Centered Process Model of Employee Transition in Digital Transformation",
+  "authors": [
+    "R. J. A. N. P. Jayasundara",
+    "Samantha Rathnayake"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-14",
+  "type": "article",
+  "language": "en",
+  "doi": "10.4038/jhrmp.v11i2.92",
+  "url": "https://doi.org/10.4038/jhrmp.v11i2.92",
+  "found_on": "Journal of Human Resource Management Perspectives",
+  "abstract_inverted_index": {
+    "Digital": [
+      0,
+      54,
+      61,
+      71
+    ],
+    "transformation": [
+      1,
+      191
+    ],
+    "alters": [
+      2
+    ],
+    "more": [
+      3
+    ],
+    "than": [
+      4
+    ],
+    "the": [
+      5,
+      60,
+      128,
+      132,
+      154,
+      213
+    ],
+    "tools": [
+      6
+    ],
+    "available": [
+      7
+    ],
+    "to": [
+      8,
+      69,
+      162
+    ],
+    "employees.": [
+      9
+    ],
+    "It": [
+      10
+    ],
+    "changes": [
+      11
+    ],
+    "how": [
+      12
+    ],
+    "work": [
+      13,
+      151,
+      198
+    ],
+    "is": [
+      14,
+      101,
+      159,
+      173
+    ],
+    "carried": [
+      15
+    ],
+    "out,": [
+      16
+    ],
+    "coordinated": [
+      17
+    ],
+    "and": [
+      18,
+      24,
+      37,
+      65,
+      96,
+      112,
+      115,
+      119,
+      121,
+      135,
+      141,
+      153,
+      180,
+      197,
+      211
+    ],
+    "made": [
+      19
+    ],
+    "accountable.": [
+      20
+    ],
+    "Yet": [
+      21
+    ],
+    "implementation,": [
+      22,
+      181
+    ],
+    "acceptance": [
+      23
+    ],
+    "visible": [
+      25
+    ],
+    "use": [
+      26,
+      188
+    ],
+    "do": [
+      27
+    ],
+    "not": [
+      28,
+      168
+    ],
+    "show": [
+      29
+    ],
+    "whether": [
+      30
+    ],
+    "digital": [
+      31,
+      86,
+      88,
+      190
+    ],
+    "procedures": [
+      32
+    ],
+    "have": [
+      33
+    ],
+    "become": [
+      34
+    ],
+    "a": [
+      35,
+      104,
+      193
+    ],
+    "trusted": [
+      36
+    ],
+    "workable": [
+      38
+    ],
+    "basis": [
+      39
+    ],
+    "for": [
+      40
+    ],
+    "organisational": [
+      41,
+      92
+    ],
+    "activity.": [
+      42
+    ],
+    "This": [
+      43
+    ],
+    "paper": [
+      44,
+      201
+    ],
+    "addresses": [
+      45
+    ],
+    "unresolved": [
+      46
+    ],
+    "problems": [
+      47
+    ],
+    "through": [
+      48
+    ],
+    "an": [
+      49,
+      79
+    ],
+    "employee-centred": [
+      50
+    ],
+    "process": [
+      51
+    ],
+    "model": [
+      52
+    ],
+    "linking": [
+      53
+    ],
+    "Work": [
+      55,
+      62,
+      72
+    ],
+    "Compatibility,": [
+      56
+    ],
+    "Organisational": [
+      57
+    ],
+    "Support": [
+      58
+    ],
+    "Conditions,": [
+      59
+    ],
+    "Transition": [
+      63
+    ],
+    "Process": [
+      64
+    ],
+    "Employee": [
+      66
+    ],
+    "Response": [
+      67
+    ],
+    "Patterns": [
+      68
+    ],
+    "Sustainable": [
+      70,
+      157
+    ],
+    "Integration": [
+      73
+    ],
+    "(SDWI).": [
+      74
+    ],
+    "The": [
+      75,
+      176,
+      200
+    ],
+    "framework": [
+      76
+    ],
+    "emerged": [
+      77
+    ],
+    "from": [
+      78
+    ],
+    "integrative,": [
+      80
+    ],
+    "problem-centered": [
+      81
+    ],
+    "synthesis": [
+      82
+    ],
+    "of": [
+      83,
+      98,
+      131,
+      166,
+      195
+    ],
+    "research": [
+      84,
+      208
+    ],
+    "spanning": [
+      85
+    ],
+    "transformation,": [
+      87
+    ],
+    "work,": [
+      89
+    ],
+    "person-job": [
+      90
+    ],
+    "fit,": [
+      91
+    ],
+    "change,": [
+      93
+    ],
+    "technology": [
+      94
+    ],
+    "adaptation": [
+      95
+    ],
+    "Sociology": [
+      97
+    ],
+    "Work.": [
+      99
+    ],
+    "SDWI": [
+      100,
+      179
+    ],
+    "treated": [
+      102
+    ],
+    "as": [
+      103,
+      192
+    ],
+    "multidimensional,": [
+      105
+    ],
+    "higher-order": [
+      106
+    ],
+    "outcome:": [
+      107
+    ],
+    "work-practice": [
+      108
+    ],
+    "embedding;": [
+      109
+    ],
+    "information": [
+      110
+    ],
+    "integrity": [
+      111
+    ],
+    "authority;": [
+      113
+    ],
+    "coordination": [
+      114
+    ],
+    "traceability;": [
+      116
+    ],
+    "operational": [
+      117
+    ],
+    "workability;": [
+      118
+    ],
+    "temporal": [
+      120
+    ],
+    "social": [
+      122
+    ],
+    "sustainability.": [
+      123
+    ],
+    "Seven": [
+      124
+    ],
+    "conceptual": [
+      125
+    ],
+    "propositions": [
+      126
+    ],
+    "specify": [
+      127
+    ],
+    "recursive": [
+      129
+    ],
+    "logic": [
+      130
+    ],
+    "model.": [
+      133
+    ],
+    "Compatibility": [
+      134
+    ],
+    "support": [
+      136,
+      155
+    ],
+    "shape": [
+      137
+    ],
+    "transition,": [
+      138
+    ],
+    "while": [
+      139
+    ],
+    "transition": [
+      140
+    ],
+    "employee": [
+      142
+    ],
+    "responses": [
+      143,
+      147
+    ],
+    "develop": [
+      144
+    ],
+    "together;": [
+      145
+    ],
+    "those": [
+      146
+    ],
+    "may": [
+      148
+    ],
+    "subsequently": [
+      149
+    ],
+    "alter": [
+      150
+    ],
+    "arrangements": [
+      152
+    ],
+    "available.": [
+      156
+    ],
+    "integration": [
+      158
+    ],
+    "therefore": [
+      160
+    ],
+    "expected": [
+      161
+    ],
+    "depend": [
+      163
+    ],
+    "on": [
+      164,
+      169
+    ],
+    "configurations": [
+      165
+    ],
+    "conditions,": [
+      167
+    ],
+    "any": [
+      170
+    ],
+    "factor": [
+      171
+    ],
+    "that": [
+      172
+    ],
+    "independently": [
+      174
+    ],
+    "sufficient.": [
+      175
+    ],
+    "distinction": [
+      177
+    ],
+    "between": [
+      178
+    ],
+    "adoption,": [
+      182
+    ],
+    "acceptance,": [
+      183
+    ],
+    "routinisation,": [
+      184
+    ],
+    "assimilation": [
+      185
+    ],
+    "or": [
+      186
+    ],
+    "effective": [
+      187
+    ],
+    "reframes": [
+      189
+    ],
+    "problem": [
+      194
+    ],
+    "HRM": [
+      196
+    ],
+    "design.": [
+      199
+    ],
+    "sets": [
+      202
+    ],
+    "out": [
+      203
+    ],
+    "criteria": [
+      204
+    ],
+    "by": [
+      205
+    ],
+    "which": [
+      206
+    ],
+    "subsequent": [
+      207
+    ],
+    "could": [
+      209
+    ],
+    "assess": [
+      210
+    ],
+    "refine": [
+      212
+    ],
+    "framework.": [
+      214
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-21T0506Z",
+    "discovered_on": "2026-12-21",
+    "source": "openalex",
+    "facet": "F1",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22digital+workplace%22+OR+%22digital+work%22+OR+%22digitalization+of+work%22+OR+%22workplace+digitalization%22+OR+%22workplace+digitization%22+OR+%22digital+employee+experience%22+OR+%22digitaler+Arbeitsplatz%22+OR+%22digitale+Arbeit%22+OR+%22Digitalisierung+der+Arbeit%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-12-07%2Cto_publication_date%3A2026-12-21%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "met",
+      "facet": "met",
+      "impact": "unclear",
+      "digital_lever": "unclear"
+    },
+    "facets": [
+      "F1"
+    ],
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Recommend rejection",
+    "reason": "The paper is a conceptual process model of how employees move through digital transformation. It links work compatibility, organisational support, the transition process and employee responses to a broad outcome it calls sustainable digital work integration. The digital_lever criterion tips the recommendation, and screening left it unclear. The causes in the model are organisational support conditions, the transition process and employee response patterns, not properties of the tools, devices or information the workplace provides. The abstract frames the problem as one of HRM and work design. Under the remedy test, a remedy would therefore lie in how the organisation manages the transition, which is outside the scope, even though the work context and facet criteria are met. The impact criterion is also only loosely met, because the outcome is a usage- and integration-type construct and no psychological effect is examined. No caution applies: the paper is theoretical, with no sample, industry or site."
+  },
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

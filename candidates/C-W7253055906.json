@@ -1,0 +1,706 @@
+{
+  "id": "C-W7253055906",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7253055906",
+  "title": "Digital Fatigue Among Employees in Malaysia: A Conceptual Framework Integrating the Job Demands-Resources and Conservation of Resources Theories",
+  "authors": [
+    "Muhammad Syukri Abdullah",
+    "Abdul Qaiyum Abdul Razak",
+    "Syukurriah binti Idrus",
+    "Husnizam Hosin",
+    "Sharifah Khairol Musairah Syed Abdul Mutalib",
+    "Zatil Aqmar Zainudin"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-19",
+  "type": "article",
+  "language": "en",
+  "doi": "10.47772/ijriss.2026.101200443",
+  "url": "https://doi.org/10.47772/ijriss.2026.101200443",
+  "found_on": "International Journal of Research and Innovation in Social Science",
+  "abstract_inverted_index": {
+    "The": [
+      0,
+      95,
+      150,
+      204,
+      243
+    ],
+    "digitalisation": [
+      1
+    ],
+    "of": [
+      2,
+      54,
+      92,
+      137
+    ],
+    "work": [
+      3
+    ],
+    "has": [
+      4
+    ],
+    "transformed": [
+      5
+    ],
+    "how": [
+      6
+    ],
+    "employees": [
+      7,
+      58,
+      168,
+      186
+    ],
+    "communicate,": [
+      8
+    ],
+    "collaborate,": [
+      9
+    ],
+    "access": [
+      10
+    ],
+    "information": [
+      11
+    ],
+    "and": [
+      12,
+      20,
+      32,
+      52,
+      61,
+      80,
+      82,
+      90,
+      100,
+      123,
+      161,
+      174,
+      230,
+      250,
+      260,
+      263,
+      274
+    ],
+    "complete": [
+      13
+    ],
+    "tasks.": [
+      14
+    ],
+    "Although": [
+      15
+    ],
+    "digital": [
+      16,
+      38,
+      55,
+      76,
+      101,
+      107,
+      111,
+      140,
+      143,
+      155,
+      165,
+      172,
+      208,
+      233,
+      256
+    ],
+    "technologies": [
+      17
+    ],
+    "improve": [
+      18
+    ],
+    "flexibility": [
+      19
+    ],
+    "efficiency,": [
+      21
+    ],
+    "their": [
+      22,
+      176
+    ],
+    "continuous": [
+      23
+    ],
+    "use": [
+      24
+    ],
+    "may": [
+      25,
+      66,
+      235
+    ],
+    "also": [
+      26
+    ],
+    "produce": [
+      27
+    ],
+    "cognitive": [
+      28
+    ],
+    "overload,": [
+      29
+    ],
+    "emotional": [
+      30,
+      160
+    ],
+    "exhaustion": [
+      31,
+      216
+    ],
+    "physical": [
+      33,
+      162
+    ],
+    "discomfort,": [
+      34
+    ],
+    "collectively": [
+      35
+    ],
+    "described": [
+      36
+    ],
+    "as": [
+      37,
+      104,
+      130,
+      213,
+      220,
+      237,
+      239
+    ],
+    "fatigue.": [
+      39,
+      112,
+      144
+    ],
+    "This": [
+      40
+    ],
+    "conceptual": [
+      41
+    ],
+    "paper": [
+      42,
+      71,
+      151,
+      205
+    ],
+    "aims": [
+      43
+    ],
+    "to": [
+      44,
+      119,
+      169,
+      171,
+      246
+    ],
+    "develop": [
+      45
+    ],
+    "a": [
+      46,
+      131,
+      214,
+      221
+    ],
+    "framework": [
+      47,
+      96,
+      244
+    ],
+    "that": [
+      48,
+      65,
+      109,
+      133,
+      153,
+      207,
+      231,
+      277
+    ],
+    "explains": [
+      49
+    ],
+    "the": [
+      50,
+      62,
+      70,
+      86,
+      105,
+      135,
+      138
+    ],
+    "antecedents": [
+      51
+    ],
+    "consequences": [
+      53
+    ],
+    "fatigue": [
+      56,
+      209,
+      257
+    ],
+    "among": [
+      57
+    ],
+    "in": [
+      59,
+      115,
+      191
+    ],
+    "Malaysia": [
+      60,
+      192
+    ],
+    "personal": [
+      63
+    ],
+    "resource": [
+      64,
+      248
+    ],
+    "protect": [
+      67,
+      175
+    ],
+    "them.": [
+      68
+    ],
+    "Methodologically,": [
+      69
+    ],
+    "synthesises": [
+      72
+    ],
+    "research": [
+      73,
+      146,
+      253
+    ],
+    "on": [
+      74,
+      142,
+      268
+    ],
+    "technostress,": [
+      75
+    ],
+    "stress": [
+      77
+    ],
+    "measurement,": [
+      78
+    ],
+    "burnout": [
+      79
+    ],
+    "recovery,": [
+      81
+    ],
+    "integrates": [
+      83
+    ],
+    "it": [
+      84,
+      264
+    ],
+    "through": [
+      85,
+      197
+    ],
+    "Job": [
+      87
+    ],
+    "Demands-Resources": [
+      88
+    ],
+    "theory": [
+      89
+    ],
+    "Conservation": [
+      91
+    ],
+    "Resources": [
+      93
+    ],
+    "theory.": [
+      94
+    ],
+    "identifies": [
+      97
+    ],
+    "techno-overload,": [
+      98
+    ],
+    "techno-invasion": [
+      99
+    ],
+    "communication": [
+      102,
+      272
+    ],
+    "overload": [
+      103
+    ],
+    "principal": [
+      106
+    ],
+    "demands": [
+      108,
+      141,
+      156
+    ],
+    "increase": [
+      110
+    ],
+    "Digital": [
+      113,
+      126
+    ],
+    "fatigue,": [
+      114
+    ],
+    "turn,": [
+      116
+    ],
+    "is": [
+      117,
+      128,
+      193
+    ],
+    "proposed": [
+      118
+    ],
+    "reduce": [
+      120
+    ],
+    "employee": [
+      121
+    ],
+    "well-being": [
+      122
+    ],
+    "job": [
+      124
+    ],
+    "performance.": [
+      125
+    ],
+    "resilience": [
+      127,
+      166,
+      275
+    ],
+    "introduced": [
+      129
+    ],
+    "moderator": [
+      132
+    ],
+    "weakens": [
+      134
+    ],
+    "effects": [
+      136
+    ],
+    "three": [
+      139
+    ],
+    "Eight": [
+      145
+    ],
+    "propositions": [
+      147
+    ],
+    "are": [
+      148
+    ],
+    "developed.": [
+      149
+    ],
+    "argues": [
+      152
+    ],
+    "excessive": [
+      154
+    ],
+    "consume": [
+      157
+    ],
+    "employees'": [
+      158
+    ],
+    "cognitive,": [
+      159
+    ],
+    "resources,": [
+      163
+    ],
+    "whereas": [
+      164
+    ],
+    "enables": [
+      167
+    ],
+    "adapt": [
+      170
+    ],
+    "challenges": [
+      173
+    ],
+    "remaining": [
+      177
+    ],
+    "resources.": [
+      178
+    ],
+    "A": [
+      179
+    ],
+    "quantitative,": [
+      180
+    ],
+    "three-wave,": [
+      181
+    ],
+    "time-lagged": [
+      182
+    ],
+    "survey": [
+      183
+    ],
+    "design": [
+      184
+    ],
+    "involving": [
+      185
+    ],
+    "from": [
+      187,
+      258
+    ],
+    "technology-intensive": [
+      188
+    ],
+    "service": [
+      189
+    ],
+    "organisations": [
+      190
+    ],
+    "recommended,": [
+      194
+    ],
+    "with": [
+      195,
+      228
+    ],
+    "analysis": [
+      196
+    ],
+    "partial": [
+      198
+    ],
+    "least": [
+      199
+    ],
+    "squares": [
+      200
+    ],
+    "structural": [
+      201
+    ],
+    "equation": [
+      202
+    ],
+    "modelling.": [
+      203
+    ],
+    "concludes": [
+      206
+    ],
+    "should": [
+      210
+    ],
+    "be": [
+      211
+    ],
+    "treated": [
+      212
+    ],
+    "distinct": [
+      215
+    ],
+    "response": [
+      217
+    ],
+    "rather": [
+      218
+    ],
+    "than": [
+      219
+    ],
+    "general": [
+      222
+    ],
+    "label": [
+      223
+    ],
+    "for": [
+      224
+    ],
+    "all": [
+      225
+    ],
+    "negative": [
+      226
+    ],
+    "experiences": [
+      227
+    ],
+    "technology,": [
+      229
+    ],
+    "organisational": [
+      232,
+      251
+    ],
+    "practices": [
+      234
+    ],
+    "matter": [
+      236
+    ],
+    "much": [
+      238
+    ],
+    "individual": [
+      240
+    ],
+    "technology": [
+      241
+    ],
+    "habits.": [
+      242
+    ],
+    "contributes": [
+      245
+    ],
+    "human": [
+      247
+    ],
+    "management": [
+      249
+    ],
+    "behaviour": [
+      252
+    ],
+    "by": [
+      254
+    ],
+    "distinguishing": [
+      255
+    ],
+    "technostress": [
+      259
+    ],
+    "occupational": [
+      261
+    ],
+    "burnout,": [
+      262
+    ],
+    "offers": [
+      265
+    ],
+    "practical": [
+      266
+    ],
+    "guidance": [
+      267
+    ],
+    "platform": [
+      269
+    ],
+    "rationalisation,": [
+      270
+    ],
+    "after-hours": [
+      271
+    ],
+    "policies": [
+      273
+    ],
+    "development": [
+      276
+    ],
+    "does": [
+      278
+    ],
+    "not": [
+      279
+    ],
+    "shift": [
+      280
+    ],
+    "responsibility": [
+      281
+    ],
+    "entirely": [
+      282
+    ],
+    "onto": [
+      283
+    ],
+    "employees.": [
+      284
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-21T0506Z",
+    "discovered_on": "2026-12-21",
+    "source": "openalex",
+    "facet": "F3",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22techno-unreliability%22+OR+%22techno-complexity%22+OR+%22technology+hassles%22+OR+%22technical+difficulties%22+OR+%22technical+problems%22+OR+%22enterprise+software%22+OR+%22IT+support%22+OR+technostress+OR+%22technische+St%C3%B6rungen%22+OR+%22IT-Support%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-12-07%2Cto_publication_date%3A2026-12-21%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "met",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "met"
+    },
+    "facets": [
+      "F1",
+      "F4"
+    ],
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Consider inclusion",
+    "reason": "This conceptual paper proposes a framework for digital fatigue among employees. It treats techno-overload, techno-invasion and digital communication overload as demands that raise fatigue, which in turn lowers well-being and job performance. Digital resilience is proposed as a moderator. All four criteria are met, and theory contributions are an allowed publication type. The digital_lever criterion is met because the causes are properties of the provided digital workplace (F4, information and communication load), and a moderator does not change that verdict. The recommendation stays open because of the remedy test. Platform rationalisation lies inside the digital workplace, but after-hours communication policies are availability norms and resilience development is personal development, and both lie outside it. The paper treats organisational digital practices as mattering as much as individual habits, so the reviewer should decide how far the remedy side weighs. Cautions: (1) Cultural cohort: the framework targets employees in Malaysia, outside Europe and North America, which is not a ground for rejection. (2) Single industry: the proposed future survey would sample technology-intensive service organisations, but the subject is general and the paper has no sample of its own, so this is only a note. Narrow evidence does not apply."
+  },
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

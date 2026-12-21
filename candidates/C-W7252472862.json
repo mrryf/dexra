@@ -1,0 +1,549 @@
+{
+  "id": "C-W7252472862",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7252472862",
+  "title": "Self-Regulated Learning Mechanism of Young Knowledge Workers in a Digital Work Environment and Path to Organizational Performance Improvement",
+  "authors": [
+    "Hou Yongmei"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-10",
+  "type": "article",
+  "language": "en",
+  "doi": "10.55220/2641-533x.v9i4.3375",
+  "url": "https://doi.org/10.55220/2641-533x.v9i4.3375",
+  "found_on": "International Journal of Educational Studies",
+  "abstract_inverted_index": {
+    "The": [
+      0,
+      23,
+      182
+    ],
+    "psychological": [
+      1
+    ],
+    "mechanism": [
+      2
+    ],
+    "by": [
+      3,
+      145,
+      162,
+      179,
+      207
+    ],
+    "which": [
+      4
+    ],
+    "self-regulated": [
+      5,
+      64,
+      137,
+      183
+    ],
+    "learning": [
+      6,
+      29,
+      138,
+      141,
+      184,
+      201
+    ],
+    "among": [
+      7
+    ],
+    "young": [
+      8,
+      81,
+      187
+    ],
+    "knowledge": [
+      9,
+      82,
+      188
+    ],
+    "workers": [
+      10,
+      83,
+      189
+    ],
+    "in": [
+      11,
+      20,
+      47,
+      91,
+      220
+    ],
+    "digital": [
+      12,
+      52,
+      61,
+      200
+    ],
+    "work": [
+      13,
+      62
+    ],
+    "environments": [
+      14
+    ],
+    "influences": [
+      15
+    ],
+    "organizational": [
+      16,
+      32,
+      70,
+      227
+    ],
+    "performance": [
+      17,
+      33,
+      71,
+      158,
+      176,
+      223,
+      228
+    ],
+    "is": [
+      18,
+      35,
+      54,
+      77,
+      129,
+      143,
+      159,
+      177,
+      190
+    ],
+    "explored": [
+      19
+    ],
+    "this": [
+      21
+    ],
+    "paper.": [
+      22
+    ],
+    "research": [
+      24
+    ],
+    "gap": [
+      25
+    ],
+    "between": [
+      26
+    ],
+    "individual": [
+      27
+    ],
+    "active": [
+      28
+    ],
+    "behavior": [
+      30
+    ],
+    "and": [
+      31,
+      37,
+      69,
+      87,
+      97,
+      165,
+      217,
+      224
+    ],
+    "output": [
+      34
+    ],
+    "addressed,": [
+      36
+    ],
+    "targeted": [
+      38
+    ],
+    "empirical": [
+      39
+    ],
+    "support": [
+      40,
+      202
+    ],
+    "for": [
+      41,
+      59,
+      161
+    ],
+    "enterprise": [
+      42
+    ],
+    "human": [
+      43
+    ],
+    "resource": [
+      44
+    ],
+    "management": [
+      45
+    ],
+    "practices": [
+      46
+    ],
+    "the": [
+      48,
+      60,
+      106,
+      133,
+      150,
+      168
+    ],
+    "context": [
+      49
+    ],
+    "of": [
+      50,
+      126,
+      132,
+      136,
+      149,
+      153,
+      167,
+      171,
+      186
+    ],
+    "ongoing": [
+      51
+    ],
+    "transformation": [
+      53
+    ],
+    "provided.": [
+      55
+    ],
+    "Standardized": [
+      56
+    ],
+    "validated": [
+      57
+    ],
+    "scales": [
+      58
+    ],
+    "environment,": [
+      63
+    ],
+    "learning,": [
+      65
+    ],
+    "metacognitive": [
+      66,
+      127,
+      146,
+      163,
+      180
+    ],
+    "ability,": [
+      67
+    ],
+    "self-efficacy": [
+      68,
+      212
+    ],
+    "are": [
+      72,
+      101,
+      115
+    ],
+    "employed.": [
+      73
+    ],
+    "A": [
+      74,
+      121,
+      199
+    ],
+    "questionnaire": [
+      75
+    ],
+    "survey": [
+      76
+    ],
+    "administered": [
+      78
+    ],
+    "to": [
+      79,
+      103,
+      192,
+      196,
+      209
+    ],
+    "427": [
+      80
+    ],
+    "selected": [
+      84
+    ],
+    "from": [
+      85,
+      194
+    ],
+    "technology": [
+      86
+    ],
+    "modern": [
+      88
+    ],
+    "service": [
+      89
+    ],
+    "enterprises": [
+      90,
+      208
+    ],
+    "Guangdong": [
+      92
+    ],
+    "Province.": [
+      93
+    ],
+    "Multilevel": [
+      94
+    ],
+    "linear": [
+      95
+    ],
+    "models": [
+      96
+    ],
+    "Bootstrap": [
+      98
+    ],
+    "bias-corrected": [
+      99
+    ],
+    "tests": [
+      100
+    ],
+    "adopted": [
+      102
+    ],
+    "systematically": [
+      104
+    ],
+    "examine": [
+      105
+    ],
+    "hypothesized": [
+      107
+    ],
+    "mediating": [
+      108,
+      124
+    ],
+    "effects.": [
+      109
+    ],
+    "Significant": [
+      110
+    ],
+    "positive": [
+      111,
+      214
+    ],
+    "correlations": [
+      112
+    ],
+    "(r=.49–.63,": [
+      113
+    ],
+    "p<.01)": [
+      114
+    ],
+    "identified": [
+      116
+    ],
+    "across": [
+      117
+    ],
+    "all": [
+      118
+    ],
+    "core": [
+      119
+    ],
+    "variables.": [
+      120
+    ],
+    "robust": [
+      122
+    ],
+    "partial": [
+      123
+    ],
+    "effect": [
+      125,
+      135,
+      152,
+      170
+    ],
+    "ability": [
+      128
+    ],
+    "verified:": [
+      130
+    ],
+    "26.98%": [
+      131
+    ],
+    "total": [
+      134,
+      151,
+      169
+    ],
+    "strategies": [
+      139
+    ],
+    "on": [
+      140,
+      156,
+      174
+    ],
+    "outcomes": [
+      142
+    ],
+    "explained": [
+      144
+    ],
+    "planning,": [
+      147
+    ],
+    "48.68%": [
+      148
+    ],
+    "feedback": [
+      154,
+      172,
+      215
+    ],
+    "iteration": [
+      155,
+      173
+    ],
+    "operational": [
+      157,
+      222
+    ],
+    "accounted": [
+      160
+    ],
+    "monitoring,": [
+      164
+    ],
+    "47.57%": [
+      166
+    ],
+    "sustainable": [
+      175,
+      226
+    ],
+    "mediated": [
+      178
+    ],
+    "reflection.": [
+      181
+    ],
+    "process": [
+      185
+    ],
+    "demonstrated": [
+      191
+    ],
+    "evolve": [
+      193
+    ],
+    "performance-oriented": [
+      195
+    ],
+    "mastery-oriented": [
+      197
+    ],
+    "goals.": [
+      198
+    ],
+    "system": [
+      203
+    ],
+    "can": [
+      204,
+      229
+    ],
+    "be": [
+      205,
+      230
+    ],
+    "constructed": [
+      206
+    ],
+    "activate": [
+      210
+    ],
+    "employee": [
+      211
+    ],
+    "through": [
+      213
+    ],
+    "loops,": [
+      216
+    ],
+    "simultaneous": [
+      218
+    ],
+    "improvement": [
+      219
+    ],
+    "short-term": [
+      221
+    ],
+    "long-term": [
+      225
+    ],
+    "promoted.": [
+      231
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-21T0506Z",
+    "discovered_on": "2026-12-21",
+    "source": "openalex",
+    "facet": "F1",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22digital+workplace%22+OR+%22digital+work%22+OR+%22digitalization+of+work%22+OR+%22workplace+digitalization%22+OR+%22workplace+digitization%22+OR+%22digital+employee+experience%22+OR+%22digitaler+Arbeitsplatz%22+OR+%22digitale+Arbeit%22+OR+%22Digitalisierung+der+Arbeit%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-12-07%2Cto_publication_date%3A2026-12-21%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "met",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "unclear"
+    },
+    "facets": [
+      "F1"
+    ],
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Recommend rejection",
+    "reason": "The study surveys 427 young knowledge workers and tests whether metacognitive ability mediates the link between their self-regulated learning and organizational performance. The digital work environment is only one of several measured variables. The cause under study is the employees' own learning behavior and metacognition, which is personal development and not a property of the provided digital workplace. The digital_lever criterion, which screening left unclear, therefore tips this to rejection. Under the remedy test, a remedy would lie in how people learn and develop, which is outside the scope. The closing suggestion of an enterprise digital learning support system is a side recommendation and does not make the learning behavior a digital lever. Cautions: the sample comes from Guangdong Province, China, so the cultural cohort caution applies, though it is not a ground for rejection. The sample also comes from technology and modern service enterprises, so the single-industry caution may apply, though it is not a ground for rejection either. The narrow-evidence caution does not apply, because the sample is not small."
+  },
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

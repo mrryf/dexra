@@ -1,0 +1,693 @@
+{
+  "id": "C-W7252662045",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7252662045",
+  "title": "AI Literacy and Future Skills: Preparing Employees for the Digital Workplace",
+  "authors": [
+    "Vandana Kandukuri",
+    "D. Ramesh Babu"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-12",
+  "type": "article",
+  "language": "en",
+  "doi": null,
+  "url": "https://restitutionlawreview.co.uk/index.php/rlr/article/view/447",
+  "found_on": "Restitution Law Review",
+  "abstract_inverted_index": {
+    "The": [
+      0,
+      168,
+      224,
+      262,
+      286
+    ],
+    "fast": [
+      1
+    ],
+    "spread": [
+      2
+    ],
+    "of": [
+      3,
+      35,
+      100,
+      159,
+      187,
+      193,
+      210,
+      232,
+      302
+    ],
+    "artificial": [
+      4
+    ],
+    "intelligence": [
+      5
+    ],
+    "(AI)": [
+      6
+    ],
+    "and,": [
+      7
+    ],
+    "more": [
+      8
+    ],
+    "specifically,": [
+      9
+    ],
+    "generative": [
+      10
+    ],
+    "AI": [
+      11,
+      32,
+      70,
+      73,
+      82,
+      101,
+      105,
+      172,
+      179,
+      194,
+      200,
+      212,
+      254,
+      303
+    ],
+    "is": [
+      12,
+      25
+    ],
+    "redefining": [
+      13
+    ],
+    "the": [
+      14,
+      31,
+      36,
+      39,
+      43,
+      50,
+      55,
+      60,
+      95,
+      122,
+      160,
+      233,
+      239,
+      243,
+      246,
+      252,
+      257,
+      276,
+      299
+    ],
+    "skills": [
+      15,
+      113,
+      189,
+      226
+    ],
+    "employees": [
+      16,
+      37,
+      120
+    ],
+    "have": [
+      17,
+      288
+    ],
+    "to": [
+      18,
+      52,
+      80,
+      90,
+      198,
+      259,
+      269,
+      278
+    ],
+    "be": [
+      19,
+      47
+    ],
+    "productive": [
+      20
+    ],
+    "and": [
+      21,
+      38,
+      75,
+      85,
+      93,
+      97,
+      103,
+      125,
+      142,
+      145,
+      177,
+      201,
+      236,
+      245,
+      256,
+      280,
+      295
+    ],
+    "hireable.": [
+      22
+    ],
+    "However,": [
+      23
+    ],
+    "there": [
+      24
+    ],
+    "little": [
+      26
+    ],
+    "empirical": [
+      27
+    ],
+    "data": [
+      28
+    ],
+    "regarding": [
+      29
+    ],
+    "how": [
+      30,
+      69
+    ],
+    "literacy": [
+      33,
+      173,
+      195
+    ],
+    "level": [
+      34
+    ],
+    "support": [
+      40,
+      106,
+      180,
+      213,
+      255
+    ],
+    "offered": [
+      41
+    ],
+    "by": [
+      42,
+      152
+    ],
+    "making": [
+      44
+    ],
+    "organisations": [
+      45,
+      134
+    ],
+    "can": [
+      46
+    ],
+    "made": [
+      48
+    ],
+    "into": [
+      49
+    ],
+    "preparedness": [
+      51
+    ],
+    "work": [
+      53,
+      84
+    ],
+    "within": [
+      54
+    ],
+    "digital": [
+      56
+    ],
+    "realm": [
+      57
+    ],
+    "particularly": [
+      58
+    ],
+    "in": [
+      59,
+      107,
+      135,
+      267,
+      275,
+      283,
+      298
+    ],
+    "emerging": [
+      61
+    ],
+    "economies.": [
+      62
+    ],
+    "Thus,": [
+      63
+    ],
+    "this": [
+      64
+    ],
+    "study": [
+      65
+    ],
+    "concurrently": [
+      66
+    ],
+    "examines": [
+      67
+    ],
+    "(i)": [
+      68
+    ],
+    "literacy,": [
+      71,
+      102
+    ],
+    "organisational": [
+      72,
+      104,
+      178,
+      211,
+      253
+    ],
+    "support,": [
+      74
+    ],
+    "two": [
+      76,
+      109,
+      234
+    ],
+    "workplace": [
+      77
+    ],
+    "outcomes": [
+      78,
+      110,
+      235
+    ],
+    "(intention": [
+      79
+    ],
+    "adopt": [
+      81,
+      199,
+      260,
+      279
+    ],
+    "at": [
+      83,
+      121
+    ],
+    "perceived": [
+      86,
+      202,
+      215,
+      284
+    ],
+    "future": [
+      87,
+      112,
+      188,
+      203,
+      271
+    ],
+    "employability)": [
+      88
+    ],
+    "relate": [
+      89
+    ],
+    "each": [
+      91
+    ],
+    "other,": [
+      92
+    ],
+    "(ii)": [
+      94
+    ],
+    "direct": [
+      96,
+      208
+    ],
+    "indirect": [
+      98
+    ],
+    "impacts": [
+      99,
+      192,
+      209
+    ],
+    "these": [
+      108
+    ],
+    "via": [
+      111
+    ],
+    "readiness.": [
+      114,
+      190
+    ],
+    "Data": [
+      115
+    ],
+    "were": [
+      116,
+      149,
+      170,
+      184,
+      221
+    ],
+    "gathered": [
+      117
+    ],
+    "on": [
+      118,
+      196,
+      214,
+      291
+    ],
+    "200": [
+      119
+    ],
+    "IT/ITeS,": [
+      123
+    ],
+    "banking": [
+      124
+    ],
+    "financial": [
+      126
+    ],
+    "services,": [
+      127
+    ],
+    "manufacturing,": [
+      128
+    ],
+    "healthcare": [
+      129
+    ],
+    "as": [
+      130,
+      132,
+      205,
+      207
+    ],
+    "well": [
+      131,
+      206
+    ],
+    "education": [
+      133
+    ],
+    "four": [
+      136,
+      240
+    ],
+    "Indian": [
+      137
+    ],
+    "cities": [
+      138
+    ],
+    "(Hyderabad,": [
+      139
+    ],
+    "Bengaluru,": [
+      140
+    ],
+    "Chennai": [
+      141
+    ],
+    "Visakhapatnam).": [
+      143
+    ],
+    "Exploratory": [
+      144
+    ],
+    "confirmatory": [
+      146
+    ],
+    "factor": [
+      147
+    ],
+    "analyses": [
+      148
+    ],
+    "conducted": [
+      150
+    ],
+    "followed": [
+      151
+    ],
+    "a": [
+      153,
+      229
+    ],
+    "Maximum": [
+      154
+    ],
+    "Likelihood": [
+      155
+    ],
+    "Estimation": [
+      156
+    ],
+    "(MLE)": [
+      157
+    ],
+    "analysis": [
+      158
+    ],
+    "hypothesised": [
+      161
+    ],
+    "relationships": [
+      162,
+      241
+    ],
+    "using": [
+      163
+    ],
+    "Structural": [
+      164
+    ],
+    "Equation": [
+      165
+    ],
+    "Modeling": [
+      166
+    ],
+    "(SEM).": [
+      167
+    ],
+    "findings": [
+      169
+    ],
+    "that": [
+      171,
+      305
+    ],
+    "(": [
+      174,
+      181
+    ],
+    "=": [
+      175,
+      182
+    ],
+    "0.626)": [
+      176
+    ],
+    "0.225)": [
+      183
+    ],
+    "significant": [
+      185,
+      289
+    ],
+    "predictors": [
+      186
+    ],
+    "Direct": [
+      191
+    ],
+    "intention": [
+      197,
+      220,
+      258,
+      277
+    ],
+    "employability": [
+      204,
+      216
+    ],
+    "but": [
+      217
+    ],
+    "not": [
+      218
+    ],
+    "adoption": [
+      219
+    ],
+    "also": [
+      222
+    ],
+    "observed.": [
+      223
+    ],
+    "futures": [
+      225
+    ],
+    "readiness": [
+      227,
+      268
+    ],
+    "was": [
+      228
+    ],
+    "considerable": [
+      230
+    ],
+    "predictor": [
+      231
+    ],
+    "mediated": [
+      237
+    ],
+    "all": [
+      238
+    ],
+    "between": [
+      242,
+      251
+    ],
+    "antecedents": [
+      244
+    ],
+    "outcomes,": [
+      247
+    ],
+    "with": [
+      248
+    ],
+    "complete": [
+      249
+    ],
+    "mediation": [
+      250
+    ],
+    "AI.": [
+      261
+    ],
+    "model": [
+      263
+    ],
+    "accounted": [
+      264
+    ],
+    "57.3": [
+      265
+    ],
+    "percent": [
+      266,
+      274,
+      282
+    ],
+    "acquire": [
+      270
+    ],
+    "skills,": [
+      272
+    ],
+    "54.0": [
+      273
+    ],
+    "37.8": [
+      281
+    ],
+    "employability.": [
+      285
+    ],
+    "conclusions": [
+      287
+    ],
+    "consequences": [
+      290
+    ],
+    "HR": [
+      292
+    ],
+    "managers,": [
+      293
+    ],
+    "professionals": [
+      294
+    ],
+    "policymakers": [
+      296
+    ],
+    "involved": [
+      297
+    ],
+    "learning-and-development": [
+      300
+    ],
+    "programs": [
+      301
+    ],
+    "upskilling": [
+      304
+    ],
+    "workforce.": [
+      306
+    ]
+  },
+  "no_doi": true,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-21T0506Z",
+    "discovered_on": "2026-12-21",
+    "source": "openalex",
+    "facet": "F1",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22digital+workplace%22+OR+%22digital+work%22+OR+%22digitalization+of+work%22+OR+%22workplace+digitalization%22+OR+%22workplace+digitization%22+OR+%22digital+employee+experience%22+OR+%22digitaler+Arbeitsplatz%22+OR+%22digitale+Arbeit%22+OR+%22Digitalisierung+der+Arbeit%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-12-07%2Cto_publication_date%3A2026-12-21%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "met",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "unclear"
+    },
+    "facets": [
+      "F1"
+    ],
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Recommend rejection",
+    "reason": "The study surveys 200 employees in India and models how AI literacy and organisational AI support relate to future-skills readiness, intention to adopt AI at work and perceived employability. Work context, facet and impact (usage and employability) were met in screening. The digital_lever criterion tips the recommendation. The causes under study are employees' own AI literacy and organisational support for upskilling. These are not properties of the digital workplace as provided, such as tool reliability, usability or complexity. The remedy test puts the remedy in personal development and HR or learning-and-development programmes, which is how the abstract frames its conclusions. That places the study outside the scope. The organisational AI support variable could be read as enablement to use tools, so a reviewer may weigh that point differently. Caution, cultural cohort: the sample comes from four Indian cities, outside Europe and North America. This is not a ground for rejection."
+  },
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

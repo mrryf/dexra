@@ -1,0 +1,473 @@
+{
+  "id": "C-W7252892768",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7252892768",
+  "title": "Calculating the Costs of Toxic Leadership",
+  "authors": [
+    "Bilal Zaghmout",
+    "Christian Harrison"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-18",
+  "type": "book-chapter",
+  "language": "en",
+  "doi": "10.4324/9781003638315-13",
+  "url": "https://doi.org/10.4324/9781003638315-13",
+  "found_on": "Routledge eBooks",
+  "abstract_inverted_index": {
+    "Toxic": [
+      0
+    ],
+    "leadership": [
+      1,
+      51,
+      61,
+      94,
+      139,
+      170
+    ],
+    "represents": [
+      2
+    ],
+    "a": [
+      3,
+      31,
+      172
+    ],
+    "critical": [
+      4
+    ],
+    "yet": [
+      5
+    ],
+    "often": [
+      6
+    ],
+    "underestimated": [
+      7
+    ],
+    "source": [
+      8
+    ],
+    "of": [
+      9,
+      39,
+      74,
+      111,
+      117,
+      137
+    ],
+    "organisational": [
+      10,
+      26,
+      53,
+      75,
+      121
+    ],
+    "risk,": [
+      11
+    ],
+    "with": [
+      12
+    ],
+    "consequences": [
+      13
+    ],
+    "that": [
+      14
+    ],
+    "extend": [
+      15
+    ],
+    "beyond": [
+      16
+    ],
+    "individual": [
+      17
+    ],
+    "behaviour": [
+      18,
+      54
+    ],
+    "to": [
+      19,
+      63,
+      148,
+      167
+    ],
+    "affect": [
+      20
+    ],
+    "financial": [
+      21
+    ],
+    "performance,": [
+      22
+    ],
+    "employee": [
+      23,
+      65
+    ],
+    "wellbeing,": [
+      24
+    ],
+    "and": [
+      25,
+      45,
+      52,
+      71,
+      77,
+      88,
+      108,
+      120,
+      140,
+      152,
+      177
+    ],
+    "legitimacy.": [
+      27
+    ],
+    "This": [
+      28
+    ],
+    "chapter": [
+      29,
+      57,
+      104,
+      129
+    ],
+    "develops": [
+      30
+    ],
+    "comprehensive": [
+      32
+    ],
+    "framework": [
+      33
+    ],
+    "for": [
+      34,
+      133,
+      165
+    ],
+    "analysing": [
+      35
+    ],
+    "the": [
+      36,
+      56,
+      72,
+      103,
+      106,
+      115,
+      128,
+      135,
+      163
+    ],
+    "multidimensional": [
+      37
+    ],
+    "costs": [
+      38,
+      151
+    ],
+    "toxic": [
+      40,
+      60,
+      93,
+      112,
+      138,
+      169
+    ],
+    "leadership,": [
+      41,
+      113
+    ],
+    "integrating": [
+      42
+    ],
+    "financial,": [
+      43
+    ],
+    "human,": [
+      44
+    ],
+    "reputational": [
+      46
+    ],
+    "perspectives.": [
+      47
+    ],
+    "Drawing": [
+      48
+    ],
+    "on": [
+      49,
+      98
+    ],
+    "contemporary": [
+      50
+    ],
+    "literature,": [
+      55
+    ],
+    "examines": [
+      58
+    ],
+    "how": [
+      59,
+      92
+    ],
+    "contributes": [
+      62
+    ],
+    "increased": [
+      64
+    ],
+    "turnover,": [
+      66
+    ],
+    "reduced": [
+      67
+    ],
+    "productivity,": [
+      68
+    ],
+    "psychological": [
+      69
+    ],
+    "harm,": [
+      70
+    ],
+    "erosion": [
+      73
+    ],
+    "culture": [
+      76
+    ],
+    "trust.": [
+      78
+    ],
+    "The": [
+      79,
+      160
+    ],
+    "analysis": [
+      80
+    ],
+    "further": [
+      81
+    ],
+    "explores": [
+      82
+    ],
+    "sectoral": [
+      83
+    ],
+    "illustrations": [
+      84
+    ],
+    "across": [
+      85
+    ],
+    "corporate,": [
+      86
+    ],
+    "healthcare,": [
+      87
+    ],
+    "education": [
+      89
+    ],
+    "contexts,": [
+      90
+    ],
+    "demonstrating": [
+      91
+    ],
+    "manifests": [
+      95
+    ],
+    "differently": [
+      96
+    ],
+    "depending": [
+      97
+    ],
+    "institutional": [
+      99
+    ],
+    "environments.": [
+      100,
+      159
+    ],
+    "In": [
+      101
+    ],
+    "addition,": [
+      102
+    ],
+    "addresses": [
+      105
+    ],
+    "legal": [
+      107
+    ],
+    "ethical": [
+      109
+    ],
+    "implications": [
+      110
+    ],
+    "highlighting": [
+      114
+    ],
+    "role": [
+      116
+    ],
+    "governance,": [
+      118
+    ],
+    "accountability,": [
+      119
+    ],
+    "policy": [
+      122
+    ],
+    "in": [
+      123,
+      146,
+      156
+    ],
+    "mitigating": [
+      124
+    ],
+    "associated": [
+      125
+    ],
+    "risks.": [
+      126
+    ],
+    "Finally,": [
+      127
+    ],
+    "identifies": [
+      130
+    ],
+    "key": [
+      131
+    ],
+    "strategies": [
+      132
+    ],
+    "reducing": [
+      134
+    ],
+    "impact": [
+      136
+    ],
+    "outlines": [
+      141
+    ],
+    "future": [
+      142
+    ],
+    "research": [
+      143
+    ],
+    "directions,": [
+      144
+    ],
+    "particularly": [
+      145
+    ],
+    "relation": [
+      147
+    ],
+    "measuring": [
+      149
+    ],
+    "intangible": [
+      150
+    ],
+    "understanding": [
+      153
+    ],
+    "emerging": [
+      154
+    ],
+    "challenges": [
+      155
+    ],
+    "digital": [
+      157
+    ],
+    "work": [
+      158
+    ],
+    "findings": [
+      161
+    ],
+    "underscore": [
+      162
+    ],
+    "need": [
+      164
+    ],
+    "organisations": [
+      166
+    ],
+    "treat": [
+      168
+    ],
+    "as": [
+      171
+    ],
+    "systemic": [
+      173
+    ],
+    "issue": [
+      174
+    ],
+    "requiring": [
+      175
+    ],
+    "proactive": [
+      176
+    ],
+    "sustained": [
+      178
+    ],
+    "intervention.": [
+      179
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-21T0506Z",
+    "discovered_on": "2026-12-21",
+    "source": "openalex",
+    "facet": "F1",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22digital+workplace%22+OR+%22digital+work%22+OR+%22digitalization+of+work%22+OR+%22workplace+digitalization%22+OR+%22workplace+digitization%22+OR+%22digital+employee+experience%22+OR+%22digitaler+Arbeitsplatz%22+OR+%22digitale+Arbeit%22+OR+%22Digitalisierung+der+Arbeit%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-12-07%2Cto_publication_date%3A2026-12-21%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "met",
+      "facet": "not_met",
+      "impact": "met",
+      "digital_lever": "not_met"
+    },
+    "facets": [],
+    "exclusion_signals": [],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

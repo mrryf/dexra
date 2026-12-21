@@ -1,0 +1,412 @@
+{
+  "id": "C-W7222988168",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7222988168",
+  "title": "Visible Peers, Invisible Stress: The Interplay of Digital Visibility, Social Comparisons, and Technostressors in Coopetitive Work Environments",
+  "authors": [
+    "Haytham Siala"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-14",
+  "type": "article",
+  "language": "en",
+  "doi": null,
+  "url": "https://aisel.aisnet.org/icis2026/hti/hti/4",
+  "found_on": "AIS Electronic Library (AISeL)",
+  "abstract_inverted_index": {
+    "In": [
+      0
+    ],
+    "coopetitive": [
+      1,
+      142
+    ],
+    "digital": [
+      2,
+      10,
+      143
+    ],
+    "work": [
+      3,
+      144
+    ],
+    "environments–where": [
+      4
+    ],
+    "collaboration": [
+      5
+    ],
+    "and": [
+      6,
+      27,
+      63,
+      75,
+      98,
+      120,
+      132
+    ],
+    "competition": [
+      7
+    ],
+    "coexist–technology": [
+      8
+    ],
+    "creates": [
+      9
+    ],
+    "visibility": [
+      11
+    ],
+    "where": [
+      12
+    ],
+    "employees": [
+      13,
+      59
+    ],
+    "are": [
+      14
+    ],
+    "constantly": [
+      15
+    ],
+    "exposed": [
+      16
+    ],
+    "to": [
+      17,
+      37,
+      48,
+      112
+    ],
+    "their": [
+      18
+    ],
+    "peers’": [
+      19
+    ],
+    "achievements.": [
+      20
+    ],
+    "Drawing": [
+      21
+    ],
+    "on": [
+      22
+    ],
+    "Transactional": [
+      23
+    ],
+    "Theory": [
+      24
+    ],
+    "of": [
+      25,
+      57
+    ],
+    "Stress": [
+      26
+    ],
+    "Social": [
+      28
+    ],
+    "Comparison": [
+      29
+    ],
+    "Theory,": [
+      30
+    ],
+    "this": [
+      31
+    ],
+    "study": [
+      32,
+      117
+    ],
+    "adopts": [
+      33
+    ],
+    "a": [
+      34,
+      54,
+      141
+    ],
+    "configurational": [
+      35,
+      127
+    ],
+    "perspective": [
+      36
+    ],
+    "examine": [
+      38
+    ],
+    "how": [
+      39
+    ],
+    "social": [
+      40,
+      91,
+      100,
+      121
+    ],
+    "comparison": [
+      41,
+      122
+    ],
+    "in": [
+      42,
+      140
+    ],
+    "such": [
+      43
+    ],
+    "environments": [
+      44
+    ],
+    "interacts": [
+      45
+    ],
+    "with": [
+      46,
+      95,
+      104
+    ],
+    "technostressors": [
+      47
+    ],
+    "shape": [
+      49
+    ],
+    "psychological": [
+      50,
+      77,
+      114,
+      130
+    ],
+    "outcomes.": [
+      51
+    ],
+    "We": [
+      52
+    ],
+    "conducted": [
+      53
+    ],
+    "time-lagged": [
+      55
+    ],
+    "survey": [
+      56
+    ],
+    "1,979": [
+      58
+    ],
+    "across": [
+      60
+    ],
+    "different": [
+      61
+    ],
+    "industries": [
+      62
+    ],
+    "organisational": [
+      64
+    ],
+    "levels.": [
+      65
+    ],
+    "A": [
+      66
+    ],
+    "fuzzy-set": [
+      67
+    ],
+    "Qualitative": [
+      68
+    ],
+    "Comparative": [
+      69
+    ],
+    "Analysis": [
+      70
+    ],
+    "(fsQCA)": [
+      71
+    ],
+    "reveals": [
+      72
+    ],
+    "that": [
+      73
+    ],
+    "positive": [
+      74,
+      90,
+      96,
+      113
+    ],
+    "negative": [
+      76,
+      99,
+      105
+    ],
+    "responses": [
+      78
+    ],
+    "can": [
+      79
+    ],
+    "sometimes": [
+      80
+    ],
+    "ensue": [
+      81
+    ],
+    "from": [
+      82
+    ],
+    "counterintuitive": [
+      83
+    ],
+    "configurations.": [
+      84
+    ],
+    "For": [
+      85
+    ],
+    "instance,": [
+      86
+    ],
+    "configurations": [
+      87
+    ],
+    "comprising": [
+      88
+    ],
+    "both": [
+      89
+    ],
+    "comparisons": [
+      92,
+      101
+    ],
+    "(typically": [
+      93,
+      102
+    ],
+    "associated": [
+      94,
+      103
+    ],
+    "outcomes)": [
+      97,
+      106
+    ],
+    "can,": [
+      107
+    ],
+    "alongside": [
+      108
+    ],
+    "challenge": [
+      109
+    ],
+    "technostressors,": [
+      110
+    ],
+    "lead": [
+      111
+    ],
+    "responses.": [
+      115
+    ],
+    "Our": [
+      116
+    ],
+    "extends": [
+      118
+    ],
+    "technostress": [
+      119,
+      139
+    ],
+    "research": [
+      123
+    ],
+    "by": [
+      124
+    ],
+    "revealing": [
+      125
+    ],
+    "the": [
+      126
+    ],
+    "pathways": [
+      128
+    ],
+    "underpinning": [
+      129
+    ],
+    "well-being": [
+      131
+    ],
+    "offers": [
+      133
+    ],
+    "practical,": [
+      134
+    ],
+    "actionable": [
+      135
+    ],
+    "insights": [
+      136
+    ],
+    "for": [
+      137
+    ],
+    "managing": [
+      138
+    ],
+    "milieu.": [
+      145
+    ]
+  },
+  "no_doi": true,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-21T0506Z",
+    "discovered_on": "2026-12-21",
+    "source": "openalex",
+    "facet": "F1",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22digital+workplace%22+OR+%22digital+work%22+OR+%22digitalization+of+work%22+OR+%22workplace+digitalization%22+OR+%22workplace+digitization%22+OR+%22digital+employee+experience%22+OR+%22digitaler+Arbeitsplatz%22+OR+%22digitale+Arbeit%22+OR+%22Digitalisierung+der+Arbeit%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-12-07%2Cto_publication_date%3A2026-12-21%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "met",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "met"
+    },
+    "facets": [
+      "F3",
+      "F4"
+    ],
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Consider inclusion",
+    "reason": "The study uses a time-lagged survey of 1,979 employees from several industries and organisational levels. It asks how social comparison, triggered by digital visibility of peers' achievements, combines with technostressors to produce psychological outcomes and well-being. Work context, facet (technostress, F3 and F4) and impact are met. The criterion that tips the recommendation is the digital lever. It is only partly clear, because the cause is partly behavioural: social comparison and a competitive climate. Digital visibility and the technostressors are properties of the tools. On the remedy test, a remedy could lie in how visibility is configured in the provided tools, which is inside the scope. It could also lie in managing competition and team norms, which is outside the scope. The abstract does not say which, so the reviewer should judge this edge. No caution applies. The sample is cross-industry, its region is not stated, and it is large."
+  },
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

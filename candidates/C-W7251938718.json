@@ -1,0 +1,611 @@
+{
+  "id": "C-W7251938718",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7251938718",
+  "title": "Digital Leadership and Gen Z Turnover Intention: Simulation of Technostress and the Moderating Role of Organizational Identification",
+  "authors": [
+    "Fitra Mulya",
+    "Toni Ahmad Subekti",
+    "Junifar Akmal",
+    "Said Dedi Irawan"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-14",
+  "type": "article",
+  "language": "en",
+  "doi": "10.59261/bustechno.v7i6.869",
+  "url": "https://doi.org/10.59261/bustechno.v7i6.869",
+  "found_on": "Journal of Business Social and Technology",
+  "abstract_inverted_index": {
+    "Background:": [
+      0
+    ],
+    "Generation": [
+      1
+    ],
+    "Z": [
+      2,
+      108
+    ],
+    "(Gen": [
+      3
+    ],
+    "Z)": [
+      4
+    ],
+    "employees": [
+      5,
+      109
+    ],
+    "enter": [
+      6
+    ],
+    "digitally": [
+      7
+    ],
+    "saturated": [
+      8
+    ],
+    "workplaces": [
+      9
+    ],
+    "where": [
+      10
+    ],
+    "leadership": [
+      11,
+      28,
+      51,
+      167,
+      221
+    ],
+    "is": [
+      12
+    ],
+    "increasingly": [
+      13
+    ],
+    "exercised": [
+      14
+    ],
+    "through": [
+      15,
+      57,
+      184
+    ],
+    "technology,": [
+      16
+    ],
+    "yet": [
+      17
+    ],
+    "their": [
+      18,
+      232
+    ],
+    "turnover": [
+      19,
+      53,
+      122,
+      170,
+      194
+    ],
+    "intention": [
+      20,
+      54
+    ],
+    "remains": [
+      21
+    ],
+    "high,": [
+      22
+    ],
+    "and": [
+      23,
+      56,
+      66,
+      71,
+      92,
+      100,
+      202,
+      222
+    ],
+    "the": [
+      24,
+      63,
+      68,
+      89,
+      98,
+      136,
+      155,
+      159,
+      190,
+      211
+    ],
+    "mechanisms": [
+      25
+    ],
+    "linking": [
+      26
+    ],
+    "digital": [
+      27,
+      50,
+      166,
+      188,
+      220
+    ],
+    "to": [
+      29
+    ],
+    "retention": [
+      30
+    ],
+    "are": [
+      31
+    ],
+    "rarely": [
+      32
+    ],
+    "formalized": [
+      33
+    ],
+    "or": [
+      34
+    ],
+    "tested": [
+      35
+    ],
+    "with": [
+      36,
+      104,
+      139,
+      199,
+      206
+    ],
+    "adequate": [
+      37
+    ],
+    "statistical": [
+      38,
+      90
+    ],
+    "power.": [
+      39
+    ],
+    "Objective:": [
+      40
+    ],
+    "This": [
+      41
+    ],
+    "study": [
+      42,
+      84
+    ],
+    "formalizes": [
+      43
+    ],
+    "a": [
+      44,
+      126,
+      147,
+      172
+    ],
+    "job": [
+      45
+    ],
+    "demands–resources": [
+      46
+    ],
+    "model": [
+      47,
+      103,
+      214
+    ],
+    "in": [
+      48,
+      225
+    ],
+    "which": [
+      49,
+      182
+    ],
+    "reduces": [
+      52
+    ],
+    "directly": [
+      55
+    ],
+    "technostress,": [
+      58
+    ],
+    "while": [
+      59
+    ],
+    "organizational": [
+      60,
+      223
+    ],
+    "identification": [
+      61,
+      201,
+      224
+    ],
+    "buffers": [
+      62
+    ],
+    "technostress–turnover": [
+      64
+    ],
+    "link,": [
+      65
+    ],
+    "examines": [
+      67
+    ],
+    "model's": [
+      69
+    ],
+    "implications": [
+      70
+    ],
+    "empirical": [
+      72,
+      229
+    ],
+    "testability.": [
+      73
+    ],
+    "Methods:": [
+      74
+    ],
+    "A": [
+      75,
+      81
+    ],
+    "two-part": [
+      76
+    ],
+    "computational": [
+      77
+    ],
+    "simulation": [
+      78
+    ],
+    "was": [
+      79
+    ],
+    "conducted.": [
+      80
+    ],
+    "Monte": [
+      82
+    ],
+    "Carlo": [
+      83
+    ],
+    "(12,000": [
+      85
+    ],
+    "simulated": [
+      86,
+      106,
+      193,
+      212,
+      227
+    ],
+    "samples)": [
+      87
+    ],
+    "assessed": [
+      88
+    ],
+    "power": [
+      91,
+      141
+    ],
+    "bias": [
+      93
+    ],
+    "of": [
+      94,
+      97,
+      130,
+      149,
+      181,
+      231
+    ],
+    "composite-based": [
+      95
+    ],
+    "tests": [
+      96,
+      230
+    ],
+    "model,": [
+      99,
+      161
+    ],
+    "an": [
+      101
+    ],
+    "agent-based": [
+      102,
+      160
+    ],
+    "1,000": [
+      105
+    ],
+    "Gen": [
+      107
+    ],
+    "per": [
+      110,
+      117
+    ],
+    "organization": [
+      111
+    ],
+    "over": [
+      112
+    ],
+    "24": [
+      113
+    ],
+    "months": [
+      114
+    ],
+    "(500": [
+      115
+    ],
+    "replications": [
+      116
+    ],
+    "scenario,": [
+      118
+    ],
+    "18": [
+      119
+    ],
+    "scenarios)": [
+      120
+    ],
+    "examined": [
+      121
+    ],
+    "dynamics,": [
+      123
+    ],
+    "complemented": [
+      124
+    ],
+    "by": [
+      125,
+      175,
+      195,
+      203
+    ],
+    "global": [
+      127
+    ],
+    "sensitivity": [
+      128
+    ],
+    "analysis": [
+      129
+    ],
+    "1,500": [
+      131
+    ],
+    "parameter": [
+      132
+    ],
+    "sets.": [
+      133
+    ],
+    "Results:": [
+      134
+    ],
+    "Detecting": [
+      135
+    ],
+    "moderation": [
+      137
+    ],
+    "effect": [
+      138
+    ],
+    "80%": [
+      140
+    ],
+    "required": [
+      142
+    ],
+    "about": [
+      143
+    ],
+    "600": [
+      144
+    ],
+    "respondents": [
+      145,
+      153
+    ],
+    "at": [
+      146
+    ],
+    "reliability": [
+      148
+    ],
+    "0.80,": [
+      150
+    ],
+    "versus": [
+      151
+    ],
+    "250": [
+      152
+    ],
+    "for": [
+      154,
+      219
+    ],
+    "indirect": [
+      156
+    ],
+    "effect.": [
+      157
+    ],
+    "In": [
+      158
+    ],
+    "high": [
+      162,
+      207
+    ],
+    "rather": [
+      163
+    ],
+    "than": [
+      164
+    ],
+    "low": [
+      165,
+      200
+    ],
+    "reduced": [
+      168
+    ],
+    "24-month": [
+      169
+    ],
+    "during": [
+      171
+    ],
+    "technology": [
+      173
+    ],
+    "rollout": [
+      174,
+      191
+    ],
+    "31.7": [
+      176
+    ],
+    "percentage": [
+      177,
+      197
+    ],
+    "points,": [
+      178
+    ],
+    "approximately": [
+      179
+    ],
+    "61.8%": [
+      180
+    ],
+    "operated": [
+      183
+    ],
+    "technostress.": [
+      185
+    ],
+    "Under": [
+      186,
+      210
+    ],
+    "medium": [
+      187
+    ],
+    "leadership,": [
+      189
+    ],
+    "increased": [
+      192
+    ],
+    "10.4": [
+      196
+    ],
+    "points": [
+      198,
+      205
+    ],
+    "4.1": [
+      204
+    ],
+    "identification.": [
+      208
+    ],
+    "Conclusion:": [
+      209
+    ],
+    "conditions,": [
+      213
+    ],
+    "outputs": [
+      215
+    ],
+    "indicate": [
+      216
+    ],
+    "complementary": [
+      217
+    ],
+    "roles": [
+      218
+    ],
+    "reducing": [
+      226
+    ],
+    "turnover;": [
+      228
+    ],
+    "interplay": [
+      233
+    ],
+    "require": [
+      234
+    ],
+    "adequately": [
+      235
+    ],
+    "powered": [
+      236
+    ],
+    "samples.": [
+      237
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-21T0506Z",
+    "discovered_on": "2026-12-21",
+    "source": "openalex",
+    "facet": "F3",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22techno-unreliability%22+OR+%22techno-complexity%22+OR+%22technology+hassles%22+OR+%22technical+difficulties%22+OR+%22technical+problems%22+OR+%22enterprise+software%22+OR+%22IT+support%22+OR+technostress+OR+%22technische+St%C3%B6rungen%22+OR+%22IT-Support%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-12-07%2Cto_publication_date%3A2026-12-21%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "met",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "not_met"
+    },
+    "facets": [
+      "F3"
+    ],
+    "exclusion_signals": [],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

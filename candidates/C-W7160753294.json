@@ -1,0 +1,815 @@
+{
+  "id": "C-W7160753294",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7160753294",
+  "title": "Measuring workplace fear of missing out in French-speaking employees: psychometric evidence for 10-item and 6-item scales",
+  "authors": [
+    "Sara Badertscher",
+    "Raphaël Semaan",
+    "Urs Nater",
+    "Raphael C. Heinzer",
+    "José Haba‐Rubio",
+    "Peter Vlerick",
+    "Patrick Gomez"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-19",
+  "type": "article",
+  "language": "en",
+  "doi": "10.1186/s40359-026-06108-7",
+  "url": "https://doi.org/10.1186/s40359-026-06108-7",
+  "found_on": "BMC Psychology",
+  "abstract_inverted_index": {
+    "Background": [
+      0
+    ],
+    "The": [
+      1,
+      74
+    ],
+    "digitalization": [
+      2
+    ],
+    "of": [
+      3,
+      23,
+      48,
+      52,
+      103,
+      134,
+      164,
+      304
+    ],
+    "work": [
+      4,
+      325
+    ],
+    "has": [
+      5
+    ],
+    "increased": [
+      6
+    ],
+    "employees’": [
+      7
+    ],
+    "exposure": [
+      8
+    ],
+    "to": [
+      9,
+      28,
+      99,
+      127,
+      288
+    ],
+    "work-related": [
+      10,
+      33,
+      135,
+      292
+    ],
+    "information": [
+      11,
+      34
+    ],
+    "and": [
+      12,
+      37,
+      64,
+      66,
+      91,
+      106,
+      114,
+      121,
+      132,
+      152,
+      181,
+      189,
+      205,
+      221,
+      223,
+      231,
+      247,
+      251,
+      256,
+      291,
+      309,
+      314,
+      327
+    ],
+    "communication": [
+      13
+    ],
+    "demands,": [
+      14
+    ],
+    "sparking": [
+      15
+    ],
+    "interest": [
+      16
+    ],
+    "in": [
+      17,
+      81,
+      161
+    ],
+    "technology-related": [
+      18
+    ],
+    "workplace": [
+      19,
+      172,
+      239
+    ],
+    "stressors.": [
+      20
+    ],
+    "Workplace": [
+      21
+    ],
+    "Fear": [
+      22
+    ],
+    "Missing": [
+      24
+    ],
+    "Out": [
+      25
+    ],
+    "(wFoMO)": [
+      26
+    ],
+    "refers": [
+      27
+    ],
+    "concerns": [
+      29
+    ],
+    "about": [
+      30
+    ],
+    "missing": [
+      31
+    ],
+    "important": [
+      32
+    ],
+    "(Informational": [
+      35
+    ],
+    "wFoMO)": [
+      36
+    ],
+    "social": [
+      38
+    ],
+    "interactions": [
+      39
+    ],
+    "(Relational": [
+      40
+    ],
+    "wFoMO).": [
+      41
+    ],
+    "This": [
+      42,
+      299
+    ],
+    "study": [
+      43,
+      75,
+      300
+    ],
+    "examines": [
+      44
+    ],
+    "the": [
+      45,
+      53,
+      101,
+      104,
+      158,
+      162,
+      199,
+      227,
+      302,
+      305,
+      318
+    ],
+    "psychometric": [
+      46
+    ],
+    "properties": [
+      47
+    ],
+    "a": [
+      49,
+      68,
+      85
+    ],
+    "French": [
+      50,
+      306
+    ],
+    "translation": [
+      51
+    ],
+    "original": [
+      54
+    ],
+    "10-item": [
+      55
+    ],
+    "wFoMO": [
+      56,
+      207,
+      233,
+      307,
+      322
+    ],
+    "scale": [
+      57,
+      210,
+      308
+    ],
+    "introduced": [
+      58
+    ],
+    "by": [
+      59
+    ],
+    "Budnick": [
+      60
+    ],
+    "et": [
+      61
+    ],
+    "al.": [
+      62
+    ],
+    "(2020)": [
+      63
+    ],
+    "develops": [
+      65
+    ],
+    "evaluates": [
+      67
+    ],
+    "more": [
+      69
+    ],
+    "concise,": [
+      70
+    ],
+    "6-item": [
+      71,
+      107,
+      311
+    ],
+    "version.": [
+      72
+    ],
+    "Methods": [
+      73
+    ],
+    "sample": [
+      76
+    ],
+    "comprised": [
+      77
+    ],
+    "347": [
+      78
+    ],
+    "French-speaking": [
+      79
+    ],
+    "employees": [
+      80
+    ],
+    "Switzerland": [
+      82
+    ],
+    "who": [
+      83
+    ],
+    "completed": [
+      84
+    ],
+    "survey": [
+      86
+    ],
+    "assessing": [
+      87
+    ],
+    "wFoMO,": [
+      88,
+      165
+    ],
+    "occupational": [
+      89
+    ],
+    "variables,": [
+      90
+    ],
+    "wellbeing": [
+      92,
+      190
+    ],
+    "indicators.": [
+      93
+    ],
+    "Confirmatory": [
+      94
+    ],
+    "factor": [
+      95
+    ],
+    "analyses": [
+      96
+    ],
+    "were": [
+      97,
+      117,
+      124,
+      234
+    ],
+    "performed": [
+      98
+    ],
+    "test": [
+      100
+    ],
+    "structures": [
+      102
+    ],
+    "10-": [
+      105
+    ],
+    "versions.": [
+      108
+    ],
+    "Reliability,": [
+      109
+    ],
+    "as": [
+      110,
+      112
+    ],
+    "well": [
+      111
+    ],
+    "convergent": [
+      113
+    ],
+    "discriminant": [
+      115
+    ],
+    "validity,": [
+      116,
+      222
+    ],
+    "evaluated.": [
+      118
+    ],
+    "Measurement": [
+      119
+    ],
+    "invariance": [
+      120,
+      225
+    ],
+    "group": [
+      122
+    ],
+    "differences": [
+      123,
+      269,
+      279,
+      286
+    ],
+    "examined": [
+      125,
+      150
+    ],
+    "according": [
+      126,
+      287
+    ],
+    "gender,": [
+      128
+    ],
+    "age,": [
+      129
+    ],
+    "managerial": [
+      130,
+      289
+    ],
+    "position,": [
+      131
+    ],
+    "frequency": [
+      133
+    ],
+    "ICT": [
+      136,
+      175,
+      242,
+      293
+    ],
+    "use": [
+      137,
+      294
+    ],
+    "during": [
+      138,
+      295
+    ],
+    "leisure": [
+      139,
+      296
+    ],
+    "time.": [
+      140,
+      297
+    ],
+    "Nomological": [
+      141
+    ],
+    "validity": [
+      142,
+      303
+    ],
+    "was": [
+      143
+    ],
+    "assessed": [
+      144
+    ],
+    "through": [
+      145
+    ],
+    "associations": [
+      146
+    ],
+    "with": [
+      147,
+      212,
+      237,
+      254,
+      266
+    ],
+    "both": [
+      148,
+      209
+    ],
+    "previously": [
+      149
+    ],
+    "constructs": [
+      151,
+      155
+    ],
+    "theoretically": [
+      153
+    ],
+    "relevant": [
+      154
+    ],
+    "tested": [
+      156,
+      228
+    ],
+    "for": [
+      157,
+      208,
+      271
+    ],
+    "first": [
+      159
+    ],
+    "time": [
+      160
+    ],
+    "context": [
+      163
+    ],
+    "encompassing": [
+      166
+    ],
+    "personality": [
+      167
+    ],
+    "traits": [
+      168
+    ],
+    "(neuroticism,": [
+      169
+    ],
+    "conscientiousness),": [
+      170
+    ],
+    "mindfulness,": [
+      171
+    ],
+    "telepressure,": [
+      173,
+      240
+    ],
+    "workaholism,": [
+      174,
+      241
+    ],
+    "availability": [
+      176,
+      243
+    ],
+    "expectations,": [
+      177,
+      244
+    ],
+    "work–home": [
+      178,
+      272
+    ],
+    "segmentation": [
+      179,
+      273
+    ],
+    "preferences": [
+      180
+    ],
+    "supplies,": [
+      182
+    ],
+    "technostress": [
+      183,
+      245
+    ],
+    "creators,": [
+      184,
+      246
+    ],
+    "psychological": [
+      185,
+      257,
+      329
+    ],
+    "detachment": [
+      186,
+      258
+    ],
+    "from": [
+      187,
+      259
+    ],
+    "work,": [
+      188,
+      260
+    ],
+    "indicators": [
+      191
+    ],
+    "(depression,": [
+      192
+    ],
+    "anxiety,": [
+      193
+    ],
+    "stress,": [
+      194
+    ],
+    "insomnia).": [
+      195
+    ],
+    "Results": [
+      196
+    ],
+    "Analyses": [
+      197
+    ],
+    "supported": [
+      198
+    ],
+    "proposed": [
+      200
+    ],
+    "two-factor": [
+      201
+    ],
+    "structure,": [
+      202
+    ],
+    "distinguishing": [
+      203
+    ],
+    "Relational": [
+      204,
+      230
+    ],
+    "Informational": [
+      206,
+      232
+    ],
+    "versions,": [
+      211
+    ],
+    "good": [
+      213,
+      219
+    ],
+    "model": [
+      214
+    ],
+    "fit.": [
+      215
+    ],
+    "Both": [
+      216
+    ],
+    "scales": [
+      217
+    ],
+    "demonstrated": [
+      218
+    ],
+    "reliability": [
+      220
+    ],
+    "measurement": [
+      224
+    ],
+    "across": [
+      226,
+      280
+    ],
+    "groups.": [
+      229
+    ],
+    "positively": [
+      235
+    ],
+    "associated": [
+      236,
+      253
+    ],
+    "neuroticism,": [
+      238
+    ],
+    "mental": [
+      248
+    ],
+    "health": [
+      249
+    ],
+    "indicators,": [
+      250
+    ],
+    "negatively": [
+      252
+    ],
+    "mindfulness": [
+      255
+    ],
+    "while": [
+      261
+    ],
+    "showing": [
+      262
+    ],
+    "no": [
+      263,
+      278
+    ],
+    "significant": [
+      264,
+      285
+    ],
+    "association": [
+      265
+    ],
+    "conscientiousness.": [
+      267
+    ],
+    "Dimension-specific": [
+      268
+    ],
+    "emerged": [
+      270
+    ],
+    "variables.": [
+      274
+    ],
+    "Group": [
+      275
+    ],
+    "comparisons": [
+      276
+    ],
+    "revealed": [
+      277
+    ],
+    "gender": [
+      281
+    ],
+    "or": [
+      282
+    ],
+    "age": [
+      283
+    ],
+    "but": [
+      284
+    ],
+    "position": [
+      290
+    ],
+    "Conclusions": [
+      298
+    ],
+    "supports": [
+      301
+    ],
+    "its": [
+      310
+    ],
+    "short": [
+      312
+    ],
+    "version": [
+      313
+    ],
+    "extends": [
+      315
+    ],
+    "knowledge": [
+      316
+    ],
+    "on": [
+      317
+    ],
+    "distinct": [
+      319
+    ],
+    "relationships": [
+      320
+    ],
+    "between": [
+      321
+    ],
+    "dimensions,": [
+      323
+    ],
+    "digital": [
+      324
+    ],
+    "factors,": [
+      326
+    ],
+    "employee": [
+      328
+    ],
+    "health.": [
+      330
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-21T0506Z",
+    "discovered_on": "2026-12-21",
+    "source": "openalex",
+    "facet": "F1",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22digital+workplace%22+OR+%22digital+work%22+OR+%22digitalization+of+work%22+OR+%22workplace+digitalization%22+OR+%22workplace+digitization%22+OR+%22digital+employee+experience%22+OR+%22digitaler+Arbeitsplatz%22+OR+%22digitale+Arbeit%22+OR+%22Digitalisierung+der+Arbeit%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-12-07%2Cto_publication_date%3A2026-12-21%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "met",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "unclear"
+    },
+    "facets": [
+      "F3",
+      "F4"
+    ],
+    "exclusion_signals": [],
+    "passed": true
+  },
+  "recommendation": {
+    "value": "Recommend rejection",
+    "reason": "This is a psychometric validation of a French 10-item and a new 6-item scale for workplace fear of missing out among 347 Swiss employees. It also tests how the scale relates to telepressure, workaholism, availability expectations, technostress creators, detachment and mental health. Screening left the digital_lever criterion as unclear, and on a closer reading it tips the recommendation. The study examines a measurement instrument and a psychological state, not a property of the provided digital workplace such as tool reliability, usability, information amount or enablement. By the remedy test, a remedy for wFoMO would lie mostly in availability norms, telepressure, work-home boundaries, leadership and personal coping such as mindfulness and detachment. Those lie outside the digital workplace. Work context, facet (F3/F4) and impact are met, but they do not offset this. No caution applies: the sample is from Switzerland and is not tied to one industry, and the study is not narrow."
+  },
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

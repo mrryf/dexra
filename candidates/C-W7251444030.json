@@ -1,0 +1,576 @@
+{
+  "id": "C-W7251444030",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7251444030",
+  "title": "The Effects of Digital Work Autonomy, Career Security, and Employee Learning Agility on Employee Psychological Well-Being among Employees of State-Owned Enterprises",
+  "authors": [
+    "Sitti Rachmi Misbah",
+    "Siti Annisa Wahdiniawati",
+    "Sri Purwati",
+    "Hakim",
+    "Flora Grace Putrianti",
+    "M.Amin Fatulloh"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-12",
+  "type": "article",
+  "language": "en",
+  "doi": "10.63922/ijebir.v6i01.8370",
+  "url": "https://doi.org/10.63922/ijebir.v6i01.8370",
+  "found_on": "International Journal of Economics Business and Innovation Research",
+  "abstract_inverted_index": {
+    "This": [
+      0,
+      25
+    ],
+    "study": [
+      1,
+      88,
+      114,
+      161
+    ],
+    "aims": [
+      2,
+      162
+    ],
+    "to": [
+      3,
+      83,
+      119,
+      131,
+      138,
+      145,
+      153,
+      163,
+      165,
+      195,
+      208
+    ],
+    "analyze": [
+      4
+    ],
+    "the": [
+      5,
+      125,
+      166,
+      232,
+      238
+    ],
+    "effect": [
+      6,
+      104
+    ],
+    "of": [
+      7,
+      112,
+      127,
+      168,
+      188,
+      234,
+      240
+    ],
+    "Digital": [
+      8,
+      92
+    ],
+    "Work": [
+      9,
+      93
+    ],
+    "Autonomy,": [
+      10,
+      94
+    ],
+    "Career": [
+      11,
+      95
+    ],
+    "Security": [
+      12,
+      96
+    ],
+    "and": [
+      13,
+      38,
+      53,
+      60,
+      97,
+      136,
+      152,
+      181,
+      183,
+      218,
+      228,
+      237
+    ],
+    "Employee": [
+      14,
+      18,
+      98,
+      106
+    ],
+    "Learning": [
+      15,
+      99
+    ],
+    "Agility": [
+      16,
+      100
+    ],
+    "on": [
+      17,
+      105,
+      170
+    ],
+    "Psychological": [
+      19,
+      107
+    ],
+    "Well-Being": [
+      20
+    ],
+    "at": [
+      21
+    ],
+    "State-Owned": [
+      22
+    ],
+    "Enterprises": [
+      23
+    ],
+    "(SOEs).": [
+      24
+    ],
+    "research": [
+      26,
+      192
+    ],
+    "is": [
+      27,
+      193,
+      224
+    ],
+    "conducted": [
+      28
+    ],
+    "by": [
+      29
+    ],
+    "using": [
+      30,
+      69
+    ],
+    "a": [
+      31,
+      35,
+      70,
+      102,
+      197,
+      220
+    ],
+    "quantitative": [
+      32
+    ],
+    "approach": [
+      33
+    ],
+    "with": [
+      34,
+      42,
+      74,
+      122
+    ],
+    "survey": [
+      36
+    ],
+    "method": [
+      37
+    ],
+    "purposive": [
+      39
+    ],
+    "sample": [
+      40
+    ],
+    "methodology": [
+      41
+    ],
+    "SOE": [
+      43,
+      200
+    ],
+    "personnel": [
+      44
+    ],
+    "who": [
+      45
+    ],
+    "use": [
+      46
+    ],
+    "digital": [
+      47,
+      129,
+      174,
+      241
+    ],
+    "technology": [
+      48
+    ],
+    "in": [
+      49,
+      56,
+      58,
+      124,
+      141,
+      202,
+      230
+    ],
+    "their": [
+      50,
+      128,
+      133,
+      147,
+      155
+    ],
+    "job": [
+      51
+    ],
+    "activities": [
+      52
+    ],
+    "have": [
+      54,
+      101
+    ],
+    "experience": [
+      55
+    ],
+    "participating": [
+      57
+    ],
+    "learning": [
+      59,
+      157,
+      180
+    ],
+    "competence": [
+      61
+    ],
+    "development": [
+      62,
+      143,
+      167,
+      182
+    ],
+    "activities.": [
+      63
+    ],
+    "Data": [
+      64
+    ],
+    "collection": [
+      65
+    ],
+    "will": [
+      66
+    ],
+    "be": [
+      67,
+      120,
+      196
+    ],
+    "done": [
+      68
+    ],
+    "Google": [
+      71
+    ],
+    "Form": [
+      72
+    ],
+    "questionnaire": [
+      73
+    ],
+    "5": [
+      75
+    ],
+    "Likert": [
+      76
+    ],
+    "scale.": [
+      77
+    ],
+    "Multiple": [
+      78
+    ],
+    "linear": [
+      79
+    ],
+    "regressions": [
+      80
+    ],
+    "are": [
+      81,
+      115
+    ],
+    "used": [
+      82
+    ],
+    "perform": [
+      84
+    ],
+    "data": [
+      85
+    ],
+    "analysis.": [
+      86
+    ],
+    "The": [
+      87,
+      109
+    ],
+    "results": [
+      89
+    ],
+    "confirm": [
+      90
+    ],
+    "that": [
+      91,
+      116,
+      223
+    ],
+    "positive": [
+      103
+    ],
+    "Well-Being.": [
+      108
+    ],
+    "managerial": [
+      110
+    ],
+    "implications": [
+      111
+    ],
+    "this": [
+      113,
+      160,
+      191
+    ],
+    "employees": [
+      117
+    ],
+    "need": [
+      118
+    ],
+    "provided": [
+      121
+    ],
+    "autonomy": [
+      123
+    ],
+    "management": [
+      126,
+      201,
+      206
+    ],
+    "work,": [
+      130
+    ],
+    "increase": [
+      132
+    ],
+    "career": [
+      134,
+      142,
+      177,
+      216
+    ],
+    "security": [
+      135
+    ],
+    "sustainability,": [
+      137,
+      217
+    ],
+    "ensure": [
+      139
+    ],
+    "transparency": [
+      140
+    ],
+    "systems,": [
+      144
+    ],
+    "expand": [
+      146
+    ],
+    "opportunities": [
+      148
+    ],
+    "for": [
+      149,
+      199
+    ],
+    "competency": [
+      150
+    ],
+    "development,": [
+      151
+    ],
+    "strengthen": [
+      154
+    ],
+    "adaptive": [
+      156,
+      213
+    ],
+    "skills.": [
+      158
+    ],
+    "Theoretically,": [
+      159
+    ],
+    "contribute": [
+      164
+    ],
+    "literature": [
+      169
+    ],
+    "human": [
+      171,
+      204
+    ],
+    "resource": [
+      172,
+      205
+    ],
+    "management,": [
+      173,
+      176,
+      178
+    ],
+    "workplace": [
+      175
+    ],
+    "employee": [
+      179,
+      184
+    ],
+    "well-being.": [
+      185
+    ],
+    "In": [
+      186
+    ],
+    "terms": [
+      187
+    ],
+    "practical": [
+      189
+    ],
+    "application,": [
+      190
+    ],
+    "expected": [
+      194
+    ],
+    "foundation": [
+      198
+    ],
+    "developing": [
+      203
+    ],
+    "strategies": [
+      207
+    ],
+    "improve": [
+      209
+    ],
+    "psychological": [
+      210
+    ],
+    "well-being,": [
+      211
+    ],
+    "enhance": [
+      212
+    ],
+    "capacity,": [
+      214
+    ],
+    "maintain": [
+      215
+    ],
+    "create": [
+      219
+    ],
+    "work": [
+      221
+    ],
+    "environment": [
+      222
+    ],
+    "healthy,": [
+      225
+    ],
+    "supportive,": [
+      226
+    ],
+    "productive,": [
+      227
+    ],
+    "sustainable": [
+      229
+    ],
+    "facing": [
+      231
+    ],
+    "dynamics": [
+      233
+    ],
+    "business": [
+      235
+    ],
+    "transformation": [
+      236
+    ],
+    "progress": [
+      239
+    ],
+    "technology.": [
+      242
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-21T0506Z",
+    "discovered_on": "2026-12-21",
+    "source": "openalex",
+    "facet": "F1",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22digital+workplace%22+OR+%22digital+work%22+OR+%22digitalization+of+work%22+OR+%22workplace+digitalization%22+OR+%22workplace+digitization%22+OR+%22digital+employee+experience%22+OR+%22digitaler+Arbeitsplatz%22+OR+%22digitale+Arbeit%22+OR+%22Digitalisierung+der+Arbeit%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-12-07%2Cto_publication_date%3A2026-12-21%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "met",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "not_met"
+    },
+    "facets": [
+      "F1"
+    ],
+    "exclusion_signals": [],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

@@ -1,0 +1,589 @@
+{
+  "id": "C-W7252473021",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7252473021",
+  "title": "Transformational leadership and employee performance among SME employees in Ho Chi Minh City, Vietnam: The mediating role of work engagement and the moderating role of digital technology application capability",
+  "authors": [
+    "Xuân Kiên Phạm"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-15",
+  "type": "article",
+  "language": "en",
+  "doi": "10.21511/ppm.24(4).2026.54",
+  "url": "https://doi.org/10.21511/ppm.24(4).2026.54",
+  "found_on": "Problems and Perspectives in Management",
+  "abstract_inverted_index": {
+    "Type": [
+      0
+    ],
+    "of": [
+      1,
+      41,
+      50,
+      58,
+      159,
+      165,
+      172,
+      179,
+      233
+    ],
+    "the": [
+      2,
+      38,
+      45,
+      135,
+      185,
+      226,
+      234,
+      242
+    ],
+    "article:": [
+      3
+    ],
+    "Research": [
+      4
+    ],
+    "ArticleKien": [
+      5
+    ],
+    "Xuan": [
+      6
+    ],
+    "Pham": [
+      7
+    ],
+    "-": [
+      8
+    ],
+    "Corresponding": [
+      9
+    ],
+    "author,": [
+      10
+    ],
+    "email:": [
+      11
+    ],
+    "kienpx@hub.edu.vnAbstractUnderstanding": [
+      12
+    ],
+    "how": [
+      13
+    ],
+    "leadership": [
+      14,
+      34,
+      87
+    ],
+    "and": [
+      15,
+      35,
+      44,
+      47,
+      104,
+      134,
+      163,
+      174,
+      176,
+      181
+    ],
+    "digital": [
+      16,
+      51,
+      187,
+      236
+    ],
+    "capabilities": [
+      17
+    ],
+    "relate": [
+      18
+    ],
+    "to": [
+      19,
+      27
+    ],
+    "employee": [
+      20,
+      36,
+      92
+    ],
+    "performance": [
+      21,
+      93,
+      123,
+      166
+    ],
+    "is": [
+      22
+    ],
+    "important": [
+      23
+    ],
+    "for": [
+      24
+    ],
+    "SMEs": [
+      25
+    ],
+    "adapting": [
+      26
+    ],
+    "workplace": [
+      28
+    ],
+    "digitalization.": [
+      29
+    ],
+    "This": [
+      30
+    ],
+    "study": [
+      31
+    ],
+    "examines": [
+      32
+    ],
+    "transformational": [
+      33
+    ],
+    "performance,": [
+      37
+    ],
+    "mediating": [
+      39
+    ],
+    "role": [
+      40
+    ],
+    "work": [
+      42,
+      105,
+      160
+    ],
+    "engagement,": [
+      43
+    ],
+    "direct": [
+      46,
+      186
+    ],
+    "moderating": [
+      48
+    ],
+    "roles": [
+      49,
+      240
+    ],
+    "technology": [
+      52,
+      188,
+      237
+    ],
+    "application": [
+      53,
+      189,
+      238
+    ],
+    "capability.": [
+      54
+    ],
+    "A": [
+      55
+    ],
+    "cross-sectional": [
+      56,
+      243
+    ],
+    "survey": [
+      57
+    ],
+    "402": [
+      59
+    ],
+    "full-time": [
+      60
+    ],
+    "SME": [
+      61
+    ],
+    "employees": [
+      62
+    ],
+    "in": [
+      63,
+      70,
+      225
+    ],
+    "Ho": [
+      64
+    ],
+    "Chi": [
+      65
+    ],
+    "Minh": [
+      66
+    ],
+    "City,": [
+      67
+    ],
+    "Vietnam,": [
+      68
+    ],
+    "conducted": [
+      69
+    ],
+    "March–April": [
+      71
+    ],
+    "2026,": [
+      72
+    ],
+    "was": [
+      73,
+      88,
+      119,
+      138,
+      217
+    ],
+    "analyzed": [
+      74
+    ],
+    "using": [
+      75
+    ],
+    "partial": [
+      76,
+      152
+    ],
+    "least": [
+      77
+    ],
+    "squares": [
+      78
+    ],
+    "structural": [
+      79
+    ],
+    "equation": [
+      80
+    ],
+    "modeling": [
+      81
+    ],
+    "with": [
+      82,
+      91,
+      122,
+      151,
+      168,
+      205
+    ],
+    "5,000": [
+      83
+    ],
+    "bootstrap": [
+      84
+    ],
+    "resamples.": [
+      85
+    ],
+    "Transformational": [
+      86
+    ],
+    "positively": [
+      89,
+      120
+    ],
+    "associated": [
+      90,
+      121
+    ],
+    "(β": [
+      94,
+      107,
+      124,
+      140,
+      192,
+      207
+    ],
+    "=": [
+      95,
+      108,
+      125,
+      141,
+      193,
+      196,
+      208,
+      211
+    ],
+    "0.685,": [
+      96
+    ],
+    "p": [
+      97,
+      110,
+      127,
+      143,
+      195,
+      210
+    ],
+    "<": [
+      98,
+      111,
+      128,
+      144
+    ],
+    "0.001;": [
+      99,
+      112,
+      129,
+      145
+    ],
+    "95%": [
+      100,
+      113,
+      130,
+      146,
+      198,
+      213
+    ],
+    "CI": [
+      101,
+      114,
+      131,
+      147,
+      199,
+      214
+    ],
+    "[0.575,": [
+      102
+    ],
+    "0.780])": [
+      103
+    ],
+    "engagement": [
+      106,
+      118,
+      161,
+      206
+    ],
+    "0.828,": [
+      109
+    ],
+    "[0.788,": [
+      115
+    ],
+    "0.862]).": [
+      116
+    ],
+    "Work": [
+      117
+    ],
+    "0.238,": [
+      126
+    ],
+    "[0.128,": [
+      132
+    ],
+    "0.355]),": [
+      133
+    ],
+    "indirect": [
+      136
+    ],
+    "association": [
+      137,
+      191
+    ],
+    "significant": [
+      139
+    ],
+    "0.197,": [
+      142
+    ],
+    "[0.105,": [
+      148
+    ],
+    "0.298]),": [
+      149
+    ],
+    "consistent": [
+      150
+    ],
+    "statistical": [
+      153
+    ],
+    "mediation.": [
+      154
+    ],
+    "The": [
+      155
+    ],
+    "model": [
+      156
+    ],
+    "explained": [
+      157
+    ],
+    "68.5%": [
+      158
+    ],
+    "variance": [
+      162
+    ],
+    "79.7%": [
+      164
+    ],
+    "variance,": [
+      167
+    ],
+    "adjusted": [
+      169
+    ],
+    "R²": [
+      170
+    ],
+    "values": [
+      171,
+      178
+    ],
+    "0.684": [
+      173
+    ],
+    "0.795": [
+      175
+    ],
+    "Q²": [
+      177
+    ],
+    "0.463": [
+      180
+    ],
+    "0.513,": [
+      182
+    ],
+    "respectively.": [
+      183
+    ],
+    "Neither": [
+      184
+    ],
+    "capability": [
+      190,
+      239
+    ],
+    "0.016,": [
+      194
+    ],
+    "0.579;": [
+      197
+    ],
+    "[−0.046,": [
+      200
+    ],
+    "0.068])": [
+      201
+    ],
+    "nor": [
+      202
+    ],
+    "its": [
+      203
+    ],
+    "interaction": [
+      204
+    ],
+    "0.024,": [
+      209
+    ],
+    "0.429;": [
+      212
+    ],
+    "[−0.044,": [
+      215
+    ],
+    "0.079])": [
+      216
+    ],
+    "significant.": [
+      218
+    ],
+    "These": [
+      219
+    ],
+    "findings": [
+      220
+    ],
+    "support": [
+      221
+    ],
+    "a": [
+      222
+    ],
+    "leadership–engagement": [
+      223
+    ],
+    "pathway": [
+      224
+    ],
+    "sampled": [
+      227
+    ],
+    "SMEs,": [
+      228
+    ],
+    "while": [
+      229
+    ],
+    "providing": [
+      230
+    ],
+    "no": [
+      231
+    ],
+    "evidence": [
+      232
+    ],
+    "proposed": [
+      235
+    ],
+    "within": [
+      241
+    ],
+    "model.": [
+      244
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-21T0506Z",
+    "discovered_on": "2026-12-21",
+    "source": "openalex",
+    "facet": "F1",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22digital+workplace%22+OR+%22digital+work%22+OR+%22digitalization+of+work%22+OR+%22workplace+digitalization%22+OR+%22workplace+digitization%22+OR+%22digital+employee+experience%22+OR+%22digitaler+Arbeitsplatz%22+OR+%22digitale+Arbeit%22+OR+%22Digitalisierung+der+Arbeit%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-12-07%2Cto_publication_date%3A2026-12-21%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "met",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "not_met"
+    },
+    "facets": [
+      "F1"
+    ],
+    "exclusion_signals": [],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}

@@ -1,0 +1,424 @@
+{
+  "id": "C-W7252690778",
+  "record_type": "candidate",
+  "schema_version": "1",
+  "openalex_id": "W7252690778",
+  "title": "EFFECT OF EMPLOYEE WELL-BEING AND JOB SATISFACTION ON EMPLOYEE PERFORMANCE WITH TECHNOSTRESS AS A MODERATING VARIABLE AT PT SARANA LINTAS MEDIKA",
+  "authors": [
+    "Azhar Khairaan Satyaputra",
+    "Muhammad Febrilian Dwi Syahputra"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-12-16",
+  "type": "article",
+  "language": "en",
+  "doi": "10.37253/jgbmr.v8i2.12528",
+  "url": "https://doi.org/10.37253/jgbmr.v8i2.12528",
+  "found_on": "Journal of Global Business and Management Review",
+  "abstract_inverted_index": {
+    "Digital": [
+      0
+    ],
+    "transformation": [
+      1
+    ],
+    "and": [
+      2,
+      26,
+      32,
+      57,
+      73,
+      77,
+      125,
+      129,
+      142
+    ],
+    "the": [
+      3,
+      21,
+      33,
+      107,
+      110,
+      136
+    ],
+    "use": [
+      4
+    ],
+    "of": [
+      5,
+      23,
+      36,
+      109,
+      138
+    ],
+    "technology": [
+      6
+    ],
+    "can": [
+      7
+    ],
+    "create": [
+      8
+    ],
+    "technostress": [
+      9,
+      37,
+      83,
+      90,
+      147
+    ],
+    "that": [
+      10,
+      70
+    ],
+    "hinders": [
+      11
+    ],
+    "employee": [
+      12,
+      24,
+      30,
+      71,
+      80,
+      140
+    ],
+    "performance": [
+      13,
+      31
+    ],
+    "in": [
+      14,
+      148
+    ],
+    "medical": [
+      15
+    ],
+    "service": [
+      16
+    ],
+    "providers.": [
+      17
+    ],
+    "This": [
+      18,
+      97
+    ],
+    "study": [
+      19,
+      98
+    ],
+    "examines": [
+      20
+    ],
+    "effects": [
+      22
+    ],
+    "well-being": [
+      25,
+      72,
+      141
+    ],
+    "job": [
+      27,
+      74,
+      143
+    ],
+    "satisfaction": [
+      28,
+      75,
+      144
+    ],
+    "on": [
+      29
+    ],
+    "moderating": [
+      34
+    ],
+    "role": [
+      35
+    ],
+    "at": [
+      38
+    ],
+    "PT": [
+      39
+    ],
+    "Sarana": [
+      40
+    ],
+    "Lintas": [
+      41
+    ],
+    "Medika.": [
+      42
+    ],
+    "Using": [
+      43
+    ],
+    "a": [
+      44,
+      85
+    ],
+    "quantitative": [
+      45
+    ],
+    "approach,": [
+      46
+    ],
+    "data": [
+      47
+    ],
+    "were": [
+      48
+    ],
+    "collected": [
+      49
+    ],
+    "through": [
+      50
+    ],
+    "an": [
+      51
+    ],
+    "online": [
+      52
+    ],
+    "questionnaire": [
+      53
+    ],
+    "involving": [
+      54
+    ],
+    "150": [
+      55
+    ],
+    "employees": [
+      56
+    ],
+    "analyzed": [
+      58
+    ],
+    "using": [
+      59
+    ],
+    "Partial": [
+      60
+    ],
+    "Least": [
+      61
+    ],
+    "Squares": [
+      62
+    ],
+    "Structural": [
+      63
+    ],
+    "Equation": [
+      64
+    ],
+    "Modeling": [
+      65
+    ],
+    "(PLS-SEM).": [
+      66
+    ],
+    "The": [
+      67,
+      133
+    ],
+    "results": [
+      68
+    ],
+    "indicate": [
+      69
+    ],
+    "positively": [
+      76
+    ],
+    "significantly": [
+      78,
+      93
+    ],
+    "affect": [
+      79
+    ],
+    "performance,": [
+      81
+    ],
+    "while": [
+      82,
+      145
+    ],
+    "has": [
+      84
+    ],
+    "significant": [
+      86
+    ],
+    "negative": [
+      87
+    ],
+    "effect.": [
+      88
+    ],
+    "However,": [
+      89
+    ],
+    "does": [
+      91
+    ],
+    "not": [
+      92
+    ],
+    "moderate": [
+      94
+    ],
+    "either": [
+      95
+    ],
+    "relationship.": [
+      96
+    ],
+    "is": [
+      99
+    ],
+    "limited": [
+      100
+    ],
+    "to": [
+      101
+    ],
+    "one": [
+      102
+    ],
+    "organization,": [
+      103
+    ],
+    "which": [
+      104
+    ],
+    "may": [
+      105
+    ],
+    "restrict": [
+      106
+    ],
+    "generalizability": [
+      108
+    ],
+    "findings.": [
+      111
+    ],
+    "Future": [
+      112
+    ],
+    "research": [
+      113
+    ],
+    "should": [
+      114
+    ],
+    "involve": [
+      115
+    ],
+    "multiple": [
+      116
+    ],
+    "organizations,": [
+      117
+    ],
+    "examine": [
+      118
+    ],
+    "additional": [
+      119
+    ],
+    "variables": [
+      120
+    ],
+    "such": [
+      121
+    ],
+    "as": [
+      122
+    ],
+    "digital": [
+      123,
+      149
+    ],
+    "literacy": [
+      124
+    ],
+    "perceived": [
+      126
+    ],
+    "organizational": [
+      127
+    ],
+    "support,": [
+      128
+    ],
+    "consider": [
+      130
+    ],
+    "longitudinal": [
+      131
+    ],
+    "approaches.": [
+      132
+    ],
+    "findings": [
+      134
+    ],
+    "highlight": [
+      135
+    ],
+    "importance": [
+      137
+    ],
+    "strengthening": [
+      139
+    ],
+    "managing": [
+      146
+    ],
+    "work": [
+      150
+    ],
+    "environments.": [
+      151
+    ]
+  },
+  "no_doi": false,
+  "research_tier": 1,
+  "discovery": {
+    "run_id": "flow1-2026-12-21T0506Z",
+    "discovered_on": "2026-12-21",
+    "source": "openalex",
+    "facet": "F1",
+    "query": "https://api.openalex.org/works?search.title_and_abstract=%28employee+OR+employees+OR+worker+OR+workers+OR+workplace+OR+%22knowledge+work%22+OR+%22white-collar%22+OR+%22office+work%22+OR+Besch%C3%A4ftigte+OR+Mitarbeitende+OR+Arbeitnehmer+OR+Arbeitsplatz+OR+Wissensarbeit+OR+B%C3%BCroarbeit%29+AND+%28%22digital+workplace%22+OR+%22digital+work%22+OR+%22digitalization+of+work%22+OR+%22workplace+digitalization%22+OR+%22workplace+digitization%22+OR+%22digital+employee+experience%22+OR+%22digitaler+Arbeitsplatz%22+OR+%22digitale+Arbeit%22+OR+%22Digitalisierung+der+Arbeit%22%29+AND+%28stress+OR+technostress+OR+%22occupational+stress%22+OR+burnout+OR+%22emotional+exhaustion%22+OR+exhaustion+OR+anxiety+OR+%22mental+health%22+OR+%22digital+fatigue%22+OR+Stress+OR+Ersch%C3%B6pfung+OR+%22psychische+Gesundheit%22+OR+Arbeitsbelastung+OR+%22well-being%22+OR+wellbeing+OR+%22work+engagement%22+OR+%22job+satisfaction%22+OR+%22employee+autonomy%22+OR+%22digital+well-being%22+OR+Wohlbefinden+OR+Arbeitszufriedenheit+OR+Arbeitsengagement+OR+performance+OR+productivity+OR+%22turnover+intention%22+OR+retention+OR+Leistung+OR+Produktivit%C3%A4t+OR+adoption+OR+%22technology+acceptance%22+OR+%22continuance+intention%22+OR+Akzeptanz+OR+Nutzung%29&filter=from_publication_date%3A2026-12-07%2Cto_publication_date%3A2026-12-21%2Clanguage%3Ade%7Cen%2Ctype%3Aarticle%7Creview%7Cpreprint%7Cbook-chapter&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index&per_page=100"
+  },
+  "screening": {
+    "criteria": {
+      "work_context": "unclear",
+      "facet": "met",
+      "impact": "met",
+      "digital_lever": "unclear"
+    },
+    "facets": [
+      "F1",
+      "F3"
+    ],
+    "exclusion_signals": [
+      "wrong_population"
+    ],
+    "passed": false
+  },
+  "recommendation": null,
+  "decision": {
+    "status": "",
+    "decided_by": "",
+    "decided_on": "",
+    "note": ""
+  }
+}
